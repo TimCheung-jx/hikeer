@@ -85,15 +85,36 @@ export function ProfilePane({
       .join(" ");
     const area = `${line} L${PAD_LEFT + innerW},${PAD_TOP + innerH} L${PAD_LEFT},${PAD_TOP + innerH} Z`;
 
+    /*
+     * ⚠ 刻度循环**必须带容差**，否则会触发水合失败。
+     *
+     * `total` 是浮点计算的结果（`trackTotal × (routeTotal / trackTotal)`），
+     * 数学上恰好等于路线里程，浮点上不一定。实测雨崩：
+     *
+     *     服务端 total = 50
+     *     客户端 total = 49.99999999999999
+     *
+     * 原因是 **Node 和 Chrome 的 V8 对 `Math.sin/cos` 的实现有末位差异**
+     * （ECMAScript 不要求这些函数正确舍入），haversine 累加 400 个点后
+     * 把这点差异放大到 1e-14 量级。
+     *
+     * 后果不是"少一个刻度"这么简单：`50 <= total` 在服务端为真、客户端为假，
+     * 两边 SVG 元素数量不同，**React 判定 hydration 失败并重绘整棵子树**。
+     *
+     * 容差取 1e-6 km = 1 毫米，远小于任何真实的里程差别，
+     * 又远大于浮点噪声（1e-14）。**凡是拿计算出来的浮点做边界比较，都要这样。**
+     */
+    const EPS = 1e-6;
+
     // 等高线刻度
     const step = span > 2500 ? 1000 : span > 1000 ? 500 : 250;
     const ticks: number[] = [];
-    for (let v = Math.ceil(yMin / step) * step; v <= yMax; v += step) ticks.push(v);
+    for (let v = Math.ceil(yMin / step) * step; v <= yMax + EPS; v += step) ticks.push(v);
 
     // 里程刻度
     const kmStep = total > 120 ? 30 : total > 60 ? 20 : total > 25 ? 10 : 5;
     const kmTicks: number[] = [];
-    for (let v = 0; v <= total; v += kmStep) kmTicks.push(v);
+    for (let v = 0; v <= total + EPS; v += kmStep) kmTicks.push(v);
 
     return { pts, total, lo, hi, x, y, line, area, ticks, kmTicks, innerW, innerH };
   }, [profile]);
@@ -229,7 +250,15 @@ export function ProfilePane({
           const w = Math.max(Math.round((x(next.dist) - x(p.dist)) * 100) / 100, 0.6);
           return (
             <rect
-              key={p.dist}
+              /*
+               * ⚠ 不能只用 dist 当 key。
+               *
+               * 轨迹里如果有**重复坐标点**（OSM way 在路口复用节点时很常见），
+               * 两个点的 dist 完全相同 → key 冲突 → React 报
+               * "Encountered two children with the same key"。
+               * 崎藏沟的轨迹就会触发。
+               */
+              key={`${i}-${p.dist}`}
               x={x(p.dist)}
               y={bandY}
               width={w}
@@ -283,8 +312,9 @@ export function ProfilePane({
               ? true
               : false;
           const dim = activeDay !== null && m.dayId !== null && m.dayId !== activeDay;
+          // key 带上下标：同名同距离的两个里程碑并不违反数据约束
           return (
-            <g key={`${m.name}-${m.dist}`} opacity={dim ? 0.3 : 1}>
+            <g key={`${i}-${m.name}-${m.dist}`} opacity={dim ? 0.3 : 1}>
               <line
                 x1={cx}
                 x2={cx}

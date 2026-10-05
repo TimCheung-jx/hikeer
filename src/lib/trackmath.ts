@@ -99,8 +99,16 @@ export function buildTrackProfile(geometry: Geometry, days: AltitudeDay[]): Trac
     acc += d.distanceKm;
   }
 
+  /*
+   * ⚠ 区间比较同样要带容差。
+   *
+   * `km` 和 `r.to` 都是算出来的浮点。少了容差，"某天的最后一个点"
+   * 可能落到区间外、被判成 null —— 那一天在地图上就会缺一小截高亮。
+   * 这类丢失不会报错，只会静默少一点东西。
+   */
   const dayOf = (km: number): number | null => {
-    for (const r of dayRanges) if (km >= r.from && km <= r.to) return r.day;
+    const EPS = 1e-6;
+    for (const r of dayRanges) if (km >= r.from - EPS && km <= r.to + EPS) return r.day;
     return null;
   };
 

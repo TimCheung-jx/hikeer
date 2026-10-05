@@ -576,6 +576,49 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
   });
 
   /*
+   * **每一条**路线页都要零错误。
+   *
+   * 这条是被真实漏检逼出来的：原来只测 `/route/kailash-kora` 一条，
+   * 于是两个 bug 长期藏在别的路线里 ——
+   *
+   *   · 雨崩：里程刻度少画一个 → hydration 失败（浮点边界，见 ProfilePane 注释）
+   *   · 崎藏沟：坡度色带 key 冲突（轨迹含重复坐标点）
+   *
+   * 两条都只在**特定数据**下触发。抽查一条路线等于没查。
+   * 15 条 × 4 秒 ≈ 1 分钟，这个代价换"数据相关的 bug 无处可藏"是划算的。
+   */
+  test("全部路线页零控制台错误", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ viewport: { width: 1440, height: 900 } });
+    attachErrorCollector(page);
+
+    await page.goto(`${BASE}/?browse=1`, { waitUntil: "networkidle" });
+    const ids = await page.evaluate(() =>
+      [
+        ...new Set(
+          [...document.querySelectorAll('a[href^="/route/"]')].map((a) =>
+            (a.getAttribute("href") ?? "").split("?")[0].replace("/route/", ""),
+          ),
+        ),
+      ].filter(Boolean),
+    );
+    assert.ok(ids.length >= 10, `只发现 ${ids.length} 条路线，样本太少`);
+
+    const bad: string[] = [];
+    for (const id of ids) {
+      const before = consoleErrors.length;
+      await page.goto(`${BASE}/route/${id}`, { waitUntil: "domcontentloaded" });
+      await page.waitForTimeout(4000);
+      if (consoleErrors.length > before) {
+        bad.push(`${id}: ${consoleErrors[before]}`);
+      }
+    }
+
+    assert.deepEqual(bad, [], `${ids.length} 条路线中有 ${bad.length} 条报错：\n` + bad.join("\n"));
+    await page.close();
+  });
+
+  /*
    * 放在最后：它断言的是**整个流程累积下来的**控制台错误。
    * 上面两个真实 bug（Leaflet 生命周期、hydration 失败）都会在这里现形，
    * 而且不需要为它们各写一条专门的断言。
