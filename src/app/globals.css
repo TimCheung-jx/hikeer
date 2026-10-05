@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+/*
+ * hikeer 设计令牌
+ * ================
+ *
+ * 定位（见 docs/PRD.md §5.7）："一本做得很好看的路书"。
+ * 既不做旅游广告（大图 / 渐变），也不做仪表盘（边框网格 / 密集表格）。
+ *
+ * 基调取自高原本身：岩灰的文字、雪白的卡片、稀薄的浅色底，
+ * 只有一个强调色（高原蓝）用于交互，其余颜色全部让位给数据。
+ */
+@theme {
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", sans-serif;
+  /* 数字用等宽：里程 / 爬升 / 海拔要能对齐、能比较 */
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+
+  /* ── v2.0 设计令牌（按产品规范 §4 Design System Tokens）──
+     底色 slate-50、卡片纯白、1px slate-200 描边。
+     从暖纸色改成中性灰蓝，是为了高密度仪表盘：白卡片 + 细描边能让
+     大量数字和标签在同一屏里保持层次，暖色调在密集排布下会糊成一片。 */
+  --color-paper: #f8fafc; /* slate-50  页面底色 */
+  --color-card: #ffffff; /* 卡片面 */
+  --color-line: #e2e8f0; /* slate-200 描边 */
+  --color-line-soft: #f1f5f9; /* slate-100 分隔线 */
+
+  --color-ink: #0f172a; /* slate-900 主文字 */
+  --color-ink-soft: #334155; /* slate-700 正文数据 */
+  --color-ink-faint: #64748b; /* slate-500 说明与标注 */
+
+  /* 品牌 / 轨迹主色：Alpine Blue */
+  --color-brand: #2563eb;
+  --color-brand-soft: #eff6ff;
+
+  /* 警示：Amber Flame */
+  --color-warn: #d97706;
+  --color-warn-soft: #fffbeb;
+
+  /* 危险：Crimson Alert。只留给「现在就是去不了」 */
+  --color-danger: #dc2626;
+  --color-danger-soft: #fef2f2;
+
+  /* 安全：Emerald Forest */
+  --color-ok: #059669;
+  --color-ok-soft: #ecfdf5;
+
+  /* 「可进但有风险」单独一色。它和「需手续」是两件事：
+     前者是自然条件（雨季落石），后者是行政门槛（要办通行证）。
+     用同一种琥珀会让用户分不清该防天气还是该跑手续。 */
+  --color-advisory: #a16207;
+  --color-advisory-soft: #fefce8;
+
+  /* 海拔剖面 */
+  --color-alt: #64748b;
+  --color-alt-fill: #e2e8f0;
+
+  /* 规范 §4 指定的卡片阴影 */
+  --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.05);
+  --shadow-card-lift: 0 4px 16px -4px rgb(15 23 42 / 0.1);
+}
+
+html {
+  /* 锚点跳转平滑，chips 切换时不跳动 */
+  scroll-behavior: smooth;
+}
+
+body {
+  /* 中文正文行高比英文略松一点更好读 */
+  line-height: 1.65;
+}
+
+/* 隐藏滚动条但保留滚动能力（chip 行横向滚动用） */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* 详情面板从右侧滑入。纯 CSS，不需要 JS 状态。 */
+@keyframes slide-in-right {
+  from {
+    transform: translateX(24px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+.animate-slide-in {
+  animation: slide-in-right 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.animate-fade-in {
+  animation: fade-in 0.18s ease-out;
+}
+
+/* 卡片展开。用户要求"点开后动态张开"，而不是右侧弹出面板 —— 
+   所以展开的内容在卡片原位生长，视觉上必须有一个"张开"的过程，
+   否则会显得像页面跳变。 */
+@keyframes expand-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-expand {
+  animation: expand-in 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Leaflet 的 tooltip 默认样式太"网页"，压一下让它像地图标注 */
+.hikeer-tip {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #e9e6df;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(28, 28, 26, 0.12);
+  color: #1c1c1a;
+  font-size: 11px;
+  padding: 2px 6px;
+}
+.hikeer-tip::before {
+  display: none;
+}
+/* Leaflet 容器必须有高度，否则地图不显示 */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: #f2f0ea;
+}
+
+
+/* ────────────────────────  打印 / 存为 PDF  ──────────────────────── */
+
+/*
+ * 用户要"离线 PDF 攻略"。做真 PDF 要引渲染器，而浏览器自带的
+ * 打印到 PDF 质量更好、零依赖 —— 所以 /print/[id] 只做纸面排版。
+ *
+ * 纸面和屏幕的约束是相反的：没有 hover、没有滚动、地图瓦片经常加载不出来。
+ * 所以打印页根本不引 Leaflet，改画矢量轨迹图；这里再把装饰性元素去掉。
+ */
+@media print {
+  @page {
+    margin: 14mm 12mm;
+  }
+  body {
+    background: #fff;
+  }
+  /* 折叠全部展开：纸面上点不开 details */
+  details {
+    display: block;
+  }
+  details > summary {
+    display: none;
+  }
+  details > *:not(summary) {
+    display: block !important;
+  }
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  /* 不要为了塞进一页把内容切在表格中间 */
+  section,
+  table,
+  tr {
+    break-inside: avoid;
+  }
+}
+
+/* 地图上的"当前位置"游标。描边让它从一堆 POI 圆点里跳出来 */
+.hikeer-cursor {
+  filter: drop-shadow(0 0 3px rgba(47, 111, 237, 0.55));
+}

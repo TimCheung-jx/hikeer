@@ -1,0 +1,6 @@
+# pnpm 11 起，原 package.json 里的 "pnpm" 字段已不再被读取，设置统一放这里。
+#
+# esbuild（tsx 的依赖）需要执行 postinstall 才能落地平台二进制，
+# 默认被 pnpm 的供应链策略拦下。这里显式放行。
+allowBuilds:
+  esbuild: true

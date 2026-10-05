@@ -1,0 +1,35 @@
+# 依赖与构建产物
+node_modules/
+.next/
+out/
+next-env.d.ts
+
+# 工作区内的 npm/pnpm 缓存（沙箱不允许写 ~/.npm，所以落在这里）
+.cache/
+.npm/
+# pnpm 11 会把 store 建在工作区根（391MB），绝不能入库
+.pnpm-store/
+
+# TypeScript 增量构建信息
+*.tsbuildinfo
+
+# 数据库是索引，可随时由 data/routes/*.json 重建，不入库
+data/hikeer.db
+data/hikeer.db-wal
+data/hikeer.db-shm
+
+# 环境变量
+.env
+.env.local
+.env*.local
+
+# 开发过程中的迭代截图（16MB，可随时重新生成）
+# 编号的 docs/screenshots/*.png 保留，那些是正式文档
+docs/screenshots/new/
+
+# 编辑器与系统
+.DS_Store
+*.swp
+.idea/
+.vscode/
+.next-e2e/

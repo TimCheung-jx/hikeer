@@ -1,0 +1,592 @@
+/**
+ * 冒烟测试（真浏览器）
+ * ====================
+ *
+ * ── 为什么需要它 ──
+ *
+ * `scripts/test.ts` 那 75 个测试全是数据与逻辑测试，**碰不到浏览器**。
+ * 而实际踩到的两个 bug 都只存在于浏览器里：
+ *
+ *   1. Leaflet 的 map 生命周期 —— 从卡片列表跳进工作台时，
+ *      15 张地图同时卸载，其中一张抛 "Map container is being reused"。
+ *      这个 bug 的根因我第一遍判断错了，靠压力测试才逼出来。
+ *   2. SVG 浮点精度导致 hydration 失败 —— 服务端和客户端算出的
+ *      double 最后几位不同，React 判定不匹配并整棵子树重绘。
+ *
+ * 两个都是**流程级**的问题：我逐个页面访问都正常，只有走完整跳转才暴露。
+ * 所以这个文件测的不是"页面能不能打开"，而是**页面之间能不能连起来**。
+ *
+ * ── 它刻意不做什么 ──
+ *
+ * 不做视觉回归、不测具体文案、不测样式。那些东西改一次就要重写一遍，
+ * 维护成本高过收益。这里只断言三件事：
+ *
+ *   ① 关键流程能走通（列表 → 工作台 → 返回）
+ *   ② 页面真的渲染出了核心内容（地图、剖面、七个区块）
+ *   ③ **整个过程中控制台零错误** ← 这一条抓上面两个 bug 都够用
+ *
+ * 运行：pnpm test:e2e
+ */
+
+import { spawn, type ChildProcess } from "node:child_process";
+import assert from "node:assert/strict";
+import { after, before, describe, test } from "node:test";
+
+import { chromium, type Browser, type ConsoleMessage, type Page } from "playwright";
+
+const PORT = Number(process.env.E2E_PORT ?? 4399);
+const BASE = `http://127.0.0.1:${PORT}`;
+
+let server: ChildProcess | null = null;
+let browser: Browser | null = null;
+
+/** 控制台错误收集器。整个流程共用一个实例，最后一个测试统一断言 */
+const consoleErrors: string[] = [];
+/** 浏览器无法启动（比如没装 chromium）时跳过，而不是让整个测试挂掉 */
+let skipReason: string | null = null;
+
+function attachErrorCollector(page: Page): void {
+  page.on("console", (msg: ConsoleMessage) => {
+    if (msg.type() !== "error") return;
+    const text = msg.text();
+    // 开发模式下 Next 会为缺 favicon 之类的东西报 404，那是噪音
+    if (/favicon|_next\/static.*404/i.test(text)) return;
+    consoleErrors.push(text.slice(0, 300));
+  });
+  page.on("pageerror", (err) => {
+    consoleErrors.push(`PAGEERROR: ${String(err).slice(0, 300)}`);
+  });
+}
+
+async function waitForServer(timeoutMs = 90_000): Promise<void> {
+  const start = Date.now();
+  while (Date.now() - start < timeoutMs) {
+    try {
+      const res = await fetch(BASE, { signal: AbortSignal.timeout(3000) });
+      if (res.ok) return;
+    } catch {
+      /* 还没起来 */
+    }
+    await new Promise((r) => setTimeout(r, 700));
+  }
+  throw new Error(`开发服务器在 ${timeoutMs / 1000}s 内没起来（端口 ${PORT}）`);
+}
+
+before(async () => {
+  /*
+   * 用独立端口起一个服务器，避免撞上开发者正在用的 4321。
+   * 用 dev 而不是 build+start：冒烟测试要快，而且 hydration 那类问题
+   * 恰恰在严格模式下更容易暴露。
+   */
+  server = spawn("pnpm", ["dev", "--port", String(PORT)], {
+    cwd: process.cwd(),
+    stdio: "ignore",
+    detached: true,
+    env: {
+      ...process.env,
+      /*
+       * 用独立的构建目录。
+       * 否则开发者的 dev server 占着 `.next` 时，这里会**两个进程抢同一个目录**，
+       * 表现为所有测试一起失败 —— 看着像应用坏了，其实是环境冲突。
+       */
+      NEXT_DIST_DIR: ".next-e2e",
+    },
+  });
+
+  try {
+    await waitForServer();
+  } catch (e) {
+    server.kill();
+    throw e;
+  }
+
+  try {
+    browser = await chromium.launch();
+  } catch (e) {
+    skipReason = `浏览器无法启动（${(e as Error).message.split("\n")[0]}）—— 先运行 npx playwright install chromium`;
+  }
+});
+
+after(async () => {
+  await browser?.close();
+  if (server?.pid) {
+    try {
+      process.kill(-server.pid, "SIGTERM");
+    } catch {
+      server.kill();
+    }
+  }
+});
+
+describe("冒烟：流程能连起来，且控制台干净", () => {
+  /*
+   * 首页单独一条。
+   *
+   * 之前这套测试**从来没访问过 `/`** —— 只测了 `/?browse=1` 和工作台，
+   * 而首页是访问量最大的页面。背景纹理、页脚、hero 全都没有保护。
+   */
+  test("首页：hero、统一搜索、版权页脚", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ viewport: { width: 1440, height: 900 } });
+    attachErrorCollector(page);
+
+    // 记录背景纹理的响应状态 —— 缺了它页面不会报错，但会静默地少一层质感
+    let textureStatus: number | null = null;
+    page.on("response", (r) => {
+      if (r.url().includes("contour-texture")) textureStatus = r.status();
+    });
+
+    await page.goto(BASE, { waitUntil: "networkidle" });
+    await page.waitForTimeout(3000);
+
+    assert.equal(await page.locator("h1").count(), 1, "首页应有唯一 h1");
+    const slogan = (await page.locator("h1").innerText()).trim();
+    assert.ok(slogan.length > 0, "h1 不应为空");
+
+    /*
+     * 首页搜索容器：**只有关键词 + 提交**。
+     *
+     * 日期字段被移走了 —— 首页的动作是"找路线"，用户还没定去哪条线时，
+     * "什么时候去"没有意义。时间属于具体路线（同一天，雨崩能走、
+     * 冈仁波齐可能封山），所以它在路线详情页。
+     *
+     * 断言日期输入**不存在**，是防止它被无意加回来。
+     */
+    const form = page.locator('form[role="search"]');
+    assert.equal(await form.count(), 1, "应有统一搜索容器");
+    assert.equal(await form.locator('input[name="q"]').count(), 1, "搜索容器缺少关键词输入");
+    assert.equal(await form.locator('button[type="submit"]').count(), 1, "搜索容器缺少提交按钮");
+    assert.equal(
+      await form.locator('input[name="start"]').count(),
+      0,
+      "首页搜索容器不该有日期字段（日期在路线详情页设置）",
+    );
+
+    /*
+     * 安全文案：是产品对用户的安全承诺，改掉要有人知道。
+     *
+     * 只断言**句子**，不断言"安全提醒"这个标题 —— 那是视觉呈现，
+     * 用户可以要求去掉框、去掉标题（已发生过一次），
+     * 但两句话本身必须在。
+     */
+    const body = await page.locator("body").innerText();
+    assert.ok(body.includes("本站内容仅供参考，不构成建议"), "首页缺少免责句");
+    assert.ok(body.includes("户外有风险，出行需谨慎"), "首页缺少风险提示句");
+
+    // 版权
+    const footer = await page.locator("footer").innerText();
+    assert.ok(/©/.test(footer), "页脚缺少版权符号");
+    assert.ok(footer.includes("hikeer.vip"), "页脚缺少域名");
+
+    assert.equal(textureStatus, 200, `背景纹理应返回 200，实际 ${textureStatus}`);
+
+    await page.close();
+  });
+
+  test("列表页渲染出卡片与地图", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ viewport: { width: 1600, height: 950 } });
+    attachErrorCollector(page);
+
+    await page.goto(`${BASE}/?browse=1`, { waitUntil: "networkidle" });
+    await page.waitForTimeout(4000);
+
+    const cards = await page.locator("article").count();
+    assert.ok(cards >= 10, `卡片数应 ≥10，实际 ${cards}`);
+
+    const maps = await page.locator(".leaflet-container").count();
+    assert.ok(maps >= 10, `地图实例应 ≥10，实际 ${maps}`);
+
+    await page.close();
+  });
+
+  test("从列表点进工作台（这条路径曾经崩过）", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ viewport: { width: 1600, height: 950 } });
+    attachErrorCollector(page);
+
+    await page.goto(`${BASE}/?browse=1`, { waitUntil: "networkidle" });
+    await page.waitForTimeout(4000);
+
+    // 用 href 选择器而不是文案 —— 按钮改成"进入工作台"也不会让测试碎掉
+    const entry = page.locator('a[href^="/route/"]').first();
+    assert.ok((await entry.count()) > 0, "卡片上应有进入工作台的入口");
+
+    await entry.click();
+    await page.waitForURL(/\/route\//, { timeout: 20_000 });
+    await page.waitForTimeout(6000);
+
+    // 卸载 15 张地图时若生命周期有问题，会在这里炸出来
+    const maps = await page.locator(".leaflet-container").count();
+    assert.equal(maps, 1, `工作台应只有 1 张地图，实际 ${maps}`);
+
+    await page.close();
+  });
+
+  test("工作台渲染出左栏空间与右栏决策七块", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ viewport: { width: 1600, height: 950 } });
+    attachErrorCollector(page);
+
+    await page.goto(`${BASE}/route/kailash-kora`, { waitUntil: "networkidle" });
+    await page.waitForTimeout(6000);
+
+    assert.equal(await page.locator(".leaflet-container").count(), 1, "应有地图");
+    assert.equal(
+      await page.locator('svg[aria-label*="地形剖面"]').count(),
+      1,
+      "应有地形剖面",
+    );
+
+    // 右栏七块 —— 用 aria/语义定位，不绑具体文案
+    const text = await page.locator("body").innerText();
+    for (const section of ["总里程", "逐日分段", "准入与许可", "装备就绪度", "来源与时效"]) {
+      assert.ok(text.includes(section), `右栏缺少「${section}」`);
+    }
+
+    /*
+     * 来源默认折叠。
+     *
+     * 断言的是"折叠生效"而不是"显示 3 条" —— 具体条数是个会调整的版式选择，
+     * 写死它只会让测试变脆。真正要保住的是：**一屏之内看不完所有来源**，
+     * 否则二三十条会把右栏淹掉。
+     */
+    const sources = await page.evaluate(() => {
+      const card = [...document.querySelectorAll("section")].find((el) =>
+        el.textContent.includes("来源与时效"),
+      );
+      if (!card) return null;
+      const all = card.querySelectorAll("li a[target='_blank']");
+      const shown = [...all].filter((a) => !a.closest("details"));
+      return { total: all.length, shown: shown.length };
+    });
+    assert.ok(sources && sources.total > 0, "来源卡应有条目");
+    assert.ok(
+      sources!.shown < sources!.total,
+      `来源应折叠：实际全部 ${sources!.total} 条、可见 ${sources!.shown} 条`,
+    );
+
+    await page.close();
+  });
+
+  test("剖面悬停驱动地图定位点（双栏联动契约）", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ viewport: { width: 1600, height: 950 } });
+    attachErrorCollector(page);
+
+    await page.goto(`${BASE}/route/kailash-kora`, { waitUntil: "networkidle" });
+    await page.waitForTimeout(6000);
+
+    const svg = page.locator('svg[aria-label*="地形剖面"]');
+    const box = await svg.boundingBox();
+    assert.ok(box, "剖面应有可见区域");
+
+    const cursorPath = () =>
+      page.evaluate(() => {
+        const el = document.querySelector(".hikeer-cursor");
+        return el?.getAttribute("d") ?? null;
+      });
+
+    const before = await cursorPath();
+    await page.mouse.move(box!.x + box!.width * 0.35, box!.y + box!.height * 0.5);
+    await page.waitForTimeout(500);
+    const mid = await cursorPath();
+    await page.mouse.move(box!.x + box!.width * 0.8, box!.y + box!.height * 0.5);
+    await page.waitForTimeout(500);
+    const end = await cursorPath();
+
+    assert.ok(before && mid && end, "地图上应存在定位点（.hikeer-cursor）");
+    assert.ok(
+      before !== mid && mid !== end,
+      "悬停剖面时地图定位点必须移动 —— 这是双栏联动的核心契约",
+    );
+
+    await page.close();
+  });
+
+  test("往返导航不残留地图实例", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ viewport: { width: 1600, height: 950 } });
+    attachErrorCollector(page);
+
+    await page.goto(`${BASE}/?browse=1`, { waitUntil: "networkidle" });
+    await page.waitForTimeout(4000);
+
+    for (let i = 0; i < 2; i++) {
+      await page.locator('a[href^="/route/"]').first().click();
+      await page.waitForURL(/\/route\//, { timeout: 20_000 });
+      await page.waitForTimeout(3500);
+      await page.goBack();
+      await page.waitForTimeout(3500);
+    }
+
+    const maps = await page.locator(".leaflet-container").count();
+    assert.ok(maps >= 10, `返回列表后应重新渲染出卡片地图，实际 ${maps}`);
+
+    await page.close();
+  });
+
+  /*
+   * 三个底图图层都要能真的出图。
+   *
+   * 这条是被用户截图逼出来的：街道图那一档用了 Carto，
+   * 而 Carto 现在需要 API key —— 不带 key 会返回一张 2KB 的
+   * 「API KEY REQUIRED」占位图，**HTTP 状态码仍然是 200**。
+   *
+   * 我当初"验证"这个源时只看了状态码和字节数就放行了。
+   *
+   * ── 为什么不用网络监听 ──
+   *
+   * 第一版是监听 response 事件量体积，结果切回上一个图层时
+   * 瓦片命中**浏览器缓存、根本不发请求**，得到"一张都没请求到"的假失败。
+   * 改成从 DOM 取出当前实际加载的瓦片 URL，再主动请求它量体积 ——
+   * 既不受缓存影响，验的也确实是**页面上正在用的那个源**。
+   */
+  test("三个底图图层都返回真实瓦片（不是占位图）", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ viewport: { width: 1400, height: 900 } });
+    attachErrorCollector(page);
+
+    /*
+     * ⚠ 判据是"**瓦片之间是否有差异**"，不是单纯看体积大小。
+     *
+     * 一开始我设了"每张瓦片必须 ≥4KB"，实测直接把街道图判成了故障：
+     *    街道图(OSM)  最小 1,229B  中位 5,267B
+     * 青藏高原上大片空白区域的瓦片本来就只有 1KB 出头 ——
+     * **比 Carto 占位图（2,049B）还小**。体积阈值分不清"稀疏地形"和"占位图"。
+     *
+     * 真正能分清的是另一个特征：**占位图每张都完全一样**（服务方返回同一张图），
+     * 而真实瓦片各有各的内容，大小自然不同。实测三个源 12 张瓦片有 12 个不同值。
+     *
+     * 顺带保留一个"整体太小"的下限，用来兜住"整片都是空图"的情况。
+     */
+    const MIN_DISTINCT_SIZES = 3;
+    const MIN_LARGEST_BYTES = 1500;
+
+    /*
+     * 收集**浏览器自己收到的**瓦片响应。
+     *
+     * ── 为什么不用 page.request.get() ──
+     *
+     * 试过从 DOM 取瓦片 URL 再用 `page.request` 主动请求 ——
+     * 不行：Playwright 的 APIRequestContext 走的是 **Node 的 HTTP 栈**，
+     * 和 curl 同一套网络路径。而实测 opentopomap / OSM **只有浏览器能到达**
+     * （curl 一律 HTTP 000），于是那条测试稳定超时。
+     * 要验证"浏览器能不能用这个源"，就必须用浏览器自己的请求。
+     *
+     * ── 为什么每档只测一次 ──
+     *
+     * 更早的版本是"切回上一个图层再测"，结果命中**浏览器缓存、不发请求**，
+     * 得到"一张都没请求到"的假失败。这里的顺序是首屏(地形图) → 卫星 → 街道，
+     * 三个域名各不相同，每次切换都必然发新请求。
+     */
+    const buckets: Record<string, number[]> = { topo: [], satellite: [], street: [] };
+    let current = "topo";
+    page.on("response", (r) => {
+      if (!/tile|MapServer/.test(r.url()) || r.status() !== 200) return;
+      void r
+        .body()
+        .then((buf) => buckets[current].push(buf.length))
+        .catch(() => {});
+    });
+
+    // 首屏就是地形图
+    await page.goto(`${BASE}/route/kailash-kora`, { waitUntil: "networkidle" });
+    await page.waitForTimeout(5000);
+
+    for (const [label, key] of [
+      ["卫星影像", "satellite"],
+      ["街道图", "street"],
+    ] as const) {
+      current = key;
+      await page.locator(`button:has-text("${label}")`).click();
+      await page.waitForTimeout(4500);
+    }
+
+    for (const [key, label] of [
+      ["topo", "地形图"],
+      ["satellite", "卫星影像"],
+      ["street", "街道图"],
+    ] as const) {
+      const sizes = buckets[key];
+      assert.ok(sizes.length >= 6, `${label}：只请求到 ${sizes.length} 张瓦片，样本不足`);
+
+      const distinct = new Set(sizes).size;
+      assert.ok(
+        distinct >= MIN_DISTINCT_SIZES,
+        `${label}：${sizes.length} 张瓦片只有 ${distinct} 种大小（全部 ${sizes[0]}B）—— 疑似服务方返回同一张占位图`,
+      );
+
+      const largest = Math.max(...sizes);
+      assert.ok(
+        largest >= MIN_LARGEST_BYTES,
+        `${label}：最大的瓦片只有 ${largest}B —— 整片都是空图或错误响应`,
+      );
+    }
+
+    await page.close();
+  });
+
+  /*
+   * 底图源不可达时要自动降级，并且**署名跟着换、界面上说明**。
+   *
+   * 这条覆盖的是"服务方挂掉"这一整类风险：Carto 那次就是没人测这个，
+   * 结果街图层静默变成占位图。这里用请求拦截**主动制造**故障 ——
+   * 靠真实的网络故障不可复现，而这条链子必须每次都能被验证。
+   *
+   * 三件事都要成立：
+   *   ① 自动切到候选链里的下一个源
+   *   ② 署名同步（Leaflet 的 setUrl 不碰 attribution，署名错了等同没署名）
+   *   ③ 界面上明确告知，而不是静默换源
+   */
+  test("底图源不可达时自动降级，且署名与提示同步", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ viewport: { width: 1400, height: 900 } });
+    /*
+     * ⚠ 这里**故意不挂**全局错误收集器。
+     * 本测试主动拦截瓦片请求，浏览器必然报 ERR_CONNECTION_FAILED，
+     * 挂上去会让"全流程控制台零错误"那条稳定失败 —— 那是测试自己造的噪音，
+     * 不是应用的问题。
+     */
+
+    // 拦掉地形图的首选源（OpenTopoMap），模拟服务方不可达
+    await page.route("**/*opentopomap.org/**", (r) => r.abort("connectionfailed"));
+
+    await page.goto(`${BASE}/route/kailash-kora`, { waitUntil: "domcontentloaded" });
+    // 看门狗 6s + 换源重载，给足时间
+    await page.waitForTimeout(15000);
+
+    const r = await page.evaluate(() => {
+      const ok = [...document.querySelectorAll(".leaflet-tile")].filter(
+        (el) => (el as HTMLImageElement).naturalWidth > 0,
+      );
+      const host = ok.length ? new URL((ok[0] as HTMLImageElement).src).host : null;
+      const attr =
+        document.querySelector(".leaflet-control-attribution")?.textContent ?? "";
+      const cands = [...document.querySelectorAll("div")].filter((d) =>
+        /底图已降级/.test(d.textContent ?? ""),
+      );
+      return {
+        host,
+        tiles: ok.length,
+        attr,
+        note: cands.length ? (cands[cands.length - 1].textContent ?? "") : null,
+      };
+    });
+
+    assert.ok(r.tiles > 0, "降级后应当有瓦片加载成功");
+    assert.ok(
+      r.host && !r.host.includes("opentopomap"),
+      `降级后不该还在用被拦掉的源，实际 ${r.host}`,
+    );
+    assert.ok(
+      /Esri/i.test(r.attr) && !/OpenTopoMap/i.test(r.attr),
+      `署名应同步为降级后的源，实际「${r.attr}」`,
+    );
+    assert.ok(r.note && r.note.includes("降级"), "界面应提示已降级，而不是静默换源");
+
+    await page.close();
+  });
+
+  /*
+   * 剖面里的文字不能互相压、也不能压到色块上。
+   *
+   * 这条是被真实反馈逼出来的：坡度图例绝对定位在右下角，正好压住 km 刻度；
+   * 两端里程碑的标签被裁掉一半；末尾那个"卡斯村"掉进了坡度热力带里。
+   * 三个问题我的眼睛都没发现，是用户截图指出来的。
+   *
+   * 所以这里量**外接框**，而不是靠肉眼 —— 顺便覆盖多个视口宽度，
+   * 因为重叠是响应式的，某一档正常不代表别的档正常。
+   */
+  test("剖面文字不重叠、不压色块（跨视口宽度）", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+
+    for (const width of [1280, 1440, 1600, 1920]) {
+      const page = await browser!.newPage({ viewport: { width, height: 950 } });
+      attachErrorCollector(page);
+      await page.goto(`${BASE}/route/yading-grand-loop`, { waitUntil: "networkidle" });
+      await page.waitForTimeout(4000);
+
+      const r = await page.evaluate(() => {
+        const svg = document.querySelector('svg[aria-label*="地形剖面"]');
+        if (!svg) return { missing: true } as const;
+
+        const boxes: { s: string; x: number; y: number; r: number; b: number }[] = [];
+        svg.querySelectorAll("text").forEach((el) => {
+          const bb = el.getBoundingClientRect();
+          if (bb.width > 0 && bb.height > 0) {
+            boxes.push({
+              s: el.textContent.slice(0, 12),
+              x: bb.x,
+              y: bb.y,
+              r: bb.right,
+              b: bb.bottom,
+            });
+          }
+        });
+
+        // 坡度图例现在是 HTML，也要一起量
+        document.querySelectorAll("span").forEach((el) => {
+          if (!/平缓|缓坡|陡坡|极陡/.test(el.textContent) || el.children.length) return;
+          const bb = el.getBoundingClientRect();
+          if (bb.width > 0) {
+            boxes.push({ s: el.textContent.trim(), x: bb.x, y: bb.y, r: bb.right, b: bb.bottom });
+          }
+        });
+
+        const hits: string[] = [];
+        for (let i = 0; i < boxes.length; i++) {
+          for (let j = i + 1; j < boxes.length; j++) {
+            const a = boxes[i];
+            const c = boxes[j];
+            const ox = Math.min(a.r, c.r) - Math.max(a.x, c.x);
+            const oy = Math.min(a.b, c.b) - Math.max(a.y, c.y);
+            if (ox > 1 && oy > 1) hits.push(`${a.s} ↔ ${c.s}`);
+          }
+        }
+
+        // 文字不能掉进坡度热力带：拿坡带矩形的屏幕顶边比对
+        const bandTops: number[] = [];
+        svg.querySelectorAll("rect").forEach((el) => {
+          if (Number(el.getAttribute("height")) === 12) {
+            bandTops.push(el.getBoundingClientRect().top);
+          }
+        });
+        const bandTop = bandTops.length ? Math.min(...bandTops) : Infinity;
+        /*
+         * 只检查**图表内部**的标签。
+         * km 刻度（"20km"）本来就排在坡度带下方，那是刻意的版式 ——
+         * 把它们一起算进来会得到一个永远失败的断言。
+         * 真正要保证的是里程碑这类图内标签不掉进色块里。
+         */
+        const inBand = boxes
+          .filter((bx) => !/^\d+km$/.test(bx.s))
+          .filter((bx) => bandTop !== Infinity && bx.y > bandTop - 1)
+          .map((bx) => bx.s);
+
+        return { hits, inBand, count: boxes.length };
+      });
+
+      assert.ok(!("missing" in r), `${width}px：找不到剖面`);
+      assert.deepEqual(r.hits, [], `${width}px 剖面文字重叠：${r.hits.join(" / ")}`);
+      assert.deepEqual(r.inBand, [], `${width}px 有文字压进坡度带：${r.inBand.join(" / ")}`);
+
+      await page.close();
+    }
+  });
+
+  /*
+   * 放在最后：它断言的是**整个流程累积下来的**控制台错误。
+   * 上面两个真实 bug（Leaflet 生命周期、hydration 失败）都会在这里现形，
+   * 而且不需要为它们各写一条专门的断言。
+   */
+  test("全流程控制台零错误", () => {
+    if (skipReason) return;
+    assert.deepEqual(
+      consoleErrors,
+      [],
+      `控制台出现了 ${consoleErrors.length} 条错误：\n` +
+        consoleErrors.slice(0, 5).map((e) => `  · ${e}`).join("\n"),
+    );
+  });
+});

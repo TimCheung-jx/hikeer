@@ -1,0 +1,631 @@
+/**
+ * hikeer 数据契约
+ * ================
+ *
+ * 这是整个产品的核心资产：一条"高原徒步路线"到底由哪些字段构成。
+ * 界面、数据库、筛选逻辑全部从这里派生。改这里 = 改产品。
+ *
+ * 设计纪律（重要，勿违反）：
+ *
+ *  1. **未知就写 null，绝不猜。**
+ *     AI 最容易犯的错是把缺失字段用常识补圆——比如"它在西藏，所以需要边防证"。
+ *     但事实未必如此。所有可能拿不到的字段都是 nullable；
+ *     界面会把它显式渲染成「未核实」，而不是隐藏。
+ *     宁可告诉用户"我们不知道"，也不给一个自信的错误答案。
+ *
+ *  2. **每条信息可回溯。**
+ *     provenance.sources 里每一项都带 fetchedAt。这样系统将来能判断
+ *     "这条路线的窗口期信息是 3 年前抓的，该刷新了"。
+ *
+ *  3. **可信度支持逐字段覆盖。**
+ *     里程和爬升通常可靠，人流量和马帮价格通常不可靠。
+ *     provenance.fieldConfidence 允许对单个字段降级。
+ *
+ *  4. **units 写进字段名。**
+ *     distanceKm / maxAltitudeM / driveHoursFromCity —— 避免"78 是公里还是英里"的歧义。
+ */
+
+import { z } from "zod";
+
+/* ────────────────────────────  基础枚举  ──────────────────────────── */
+
+/** 界面上的地区切换 pill。与 province 分开，因为「川西」不是一个省。 */
+export const REGION_GROUPS = ["川西", "西藏", "云南", "其他"] as const;
+export const RegionGroupSchema = z.enum(REGION_GROUPS);
+
+export const TRAIL_TYPES = ["环线", "穿越", "往返", "多点进出"] as const;
+export const TrailTypeSchema = z.enum(TRAIL_TYPES);
+
+/** 1-5 难度。1=新手可走，5=需要技术经验与充分适应。 */
+export const DifficultySchema = z.number().int().min(1).max(5);
+
+/** 可信度：high=多源一致 / medium=单一可信源 / low=孤源或存疑 */
+export const CONFIDENCE_LEVELS = ["high", "medium", "low"] as const;
+export const ConfidenceSchema = z.enum(CONFIDENCE_LEVELS);
+
+/** 人流量。高原长线上这直接决定马帮/营地/客栈要不要提前订。 */
+export const CROWD_LEVELS = ["none", "few", "moderate", "many", "packed"] as const;
+export const CrowdLevelSchema = z.enum(CROWD_LEVELS);
+
+export const GUIDE_REQUIREMENTS = ["required", "recommended", "not_needed"] as const;
+export const GuideRequirementSchema = z.enum(GUIDE_REQUIREMENTS);
+
+/**
+ * 准入状态。
+ *
+ * 为什么必须独立成一个字段：
+ * `permit.required: true` 装不下真实差异 ——「季节性封山」「临时闭园」
+ * 「行政管控」「禁止进入」对"我能不能去"的含义完全不同，
+ * 却都会退化成同一句"需许可"。
+ *
+ * 冈仁波齐就是活例子：它在开山期内因暴雪闭园过两次，
+ * 用 required 完全看不出来，而闭园当天去了就是白跑一趟。
+ *
+ * ── managed 与 forbidden 的边界（这一条必须写死，否则每个人解释不同）──
+ *
+ *   判定标准：**普通徒步者有没有「可用的合法进入通道」？**
+ *
+ *     managed   有通道。报备/审批/许可/持证向导/购票预约都算，
+ *               哪怕很麻烦、很贵、要等很久。
+ *     forbidden 没有通道。官方禁止，或审批只对科学考察、生态监测、
+ *               文物保护、应急救援等法定特殊需求开放，旅游徒步不在其列。
+ *
+ *   边界情形「法条上规定了审批、但没有公开办理入口」：
+ *   算 managed，并在 statusNote 里明确写"未查到可操作的审批入口"。
+ *   理由：法律上通道是存在的，把它记为 forbidden 会掩盖"可以依法申请"这个事实。
+ *
+ * ── 关于「官方封闭令未解除、但实际已通行」──
+ *
+ *   这条极常见（虎跳峡、贡嘎、哈巴都撞到过）。判定原则：
+ *   **status 记录的是官方准入状态，不是执法实况。**
+ *   实际通行情况写进 statusNote，卡片上不体现为"可以去了"。
+ *   理由是后果不对称：误判"能去"导致的是罚款、救援费自担、事故无保障；
+ *   误判"不能去"只是少去一个地方。前者远比后者严重。
+ *
+ *   两档都会渲染成红色 danger，配色上不做区分 —— 它们对用户
+ *   都是"别直接去"，差别只在"要不要试着申请"。
+ */
+export const PERMIT_STATUSES = [
+  "open", // 正常开放
+  "seasonal_closed", // 季节性封山：有固定开闭时间表，挑对月份就行
+  "temp_closed", // 临时闭园：天气/抢修等，恢复时间待定 —— 最难防备
+  "managed", // 行政管控：需报备/审批，或官方限制组织进山
+  "forbidden", // 禁止进入：法律明确禁止（如保护区核心区）
+] as const;
+export const PermitStatusSchema = z.enum(PERMIT_STATUSES);
+
+/** 月份用 1-12 整数，不用字符串，方便筛选与排序。 */
+export const MonthSchema = z.number().int().min(1).max(12);
+
+/** 日期一律 ISO 8601（YYYY-MM-DD），避免时区歧义。 */
+export const IsoDateSchema = z
+  .string()
+  .regex(/^\d{4}-\d{2}-\d{2}$/, "日期必须是 YYYY-MM-DD 格式");
+
+/* ────────────────────  时间约束（v1.3）  ──────────────────── */
+
+/**
+ * 时间约束
+ * ========
+ *
+ * 为什么需要它：`season.bestMonths / closedMonths` 只能表达"几月"，
+ * 而真实世界里的约束是**带日期的**：
+ *
+ *   · 四姑娘山大峰 11-01 封山 —— 10 月 28 日去可以，11 月 5 日去不行，
+ *     但两者都在"11 月"，月份粒度永远说不清
+ *   · 冈仁波齐 2026-09-26 因暴雪闭园，恢复时间未公告 ——
+ *     这是个**开口的**时段，不是"某几个月"
+ *   · 松潘县防火期 2026-11-01 ~ 2027-05-31 —— 跨年、且每年重复
+ *   · 四姑娘山登山大会期间涉赛区域手续暂停 —— 一次性、只有几天
+ *
+ * 所以这里用「时段」而不是「月份」重新建模，目标是让
+ * 「我 10 月 20 日出发、走 4 天，这条线能不能进」变成**可以算的**。
+ *
+ * ── 与 season 的分工（很重要，不要混）──
+ *
+ *   season  回答「什么时候去**最好**」——体验质量，月份粒度
+ *   windows 回答「什么时候**根本进不去 / 要额外手续 / 有明确风险**」——硬约束，日期粒度
+ *
+ *   例：某条线 bestMonths=[9,10]，同时 windows 里有一个 11-01~04-30 的 blocked。
+ *   两者不冲突，各自回答不同的问题。
+ *
+ * ── 诚实性要求 ──
+ *
+ *   拿不准的时段**宁可不要写**。一个编出来的日期区间，
+ *   比"我们没有这条线的时段数据"危险得多 —— 前者会让人按错误的日子规划行程。
+ *   `to: null` 表示「截至最后一次核实，该约束仍未结束」，不是"永远"。
+ */
+
+/** 约束强度 */
+export const WINDOW_LEVELS = [
+  "blocked", // 不能进入
+  "restricted", // 可以进入，但需要额外手续（报备/审批/持证向导/保险/通行证）
+  "advisory", // 可以进入，但有明确且被官方指出的风险
+] as const;
+export const WindowLevelSchema = z.enum(WINDOW_LEVELS);
+
+/**
+ * 时段形态。两种，因为现实里就是两种：
+ *   dates  —— 具体日期（一次性事件："2026-09-26 起闭园"）
+ *   annual —— 每年重复的月日区间（防火期、季节性封山）
+ */
+export const TimeSpanSchema = z.discriminatedUnion("type", [
+  z.object({
+    type: z.literal("dates"),
+    from: IsoDateSchema,
+    /** null = 截至核实日仍未结束（恢复时间未公告）。绝不写成"永远" */
+    to: IsoDateSchema.nullable(),
+  }),
+  z.object({
+    type: z.literal("annual"),
+    fromMonth: z.number().int().min(1).max(12),
+    fromDay: z.number().int().min(1).max(31),
+    /** 支持跨年：如 11-01 ~ 次年 05-31 */
+    toMonth: z.number().int().min(1).max(12),
+    toDay: z.number().int().min(1).max(31),
+  }),
+]);
+
+export const TimeWindowSchema = z.object({
+  level: WindowLevelSchema,
+  span: TimeSpanSchema,
+  /** 为什么有这个约束。要能被用户直接读懂，不要写"相关政策规定"这种废话 */
+  reason: z.string().min(1),
+  /** 依据出处。nullable 但**强烈建议填** —— 没有出处的时段无法复核 */
+  sourceUrl: z.string().url().nullable(),
+  /** 这个约束是否只影响部分区域（如"仅涉赛区域手续暂停"） */
+  scope: z.string().nullable(),
+});
+
+export type WindowLevel = z.infer<typeof WindowLevelSchema>;
+export type TimeSpan = z.infer<typeof TimeSpanSchema>;
+export type TimeWindow = z.infer<typeof TimeWindowSchema>;
+
+export const WINDOW_LEVEL_LABEL: Record<WindowLevel, string> = {
+  blocked: "不可进入",
+  restricted: "需额外手续",
+  advisory: "有明确风险",
+};
+
+/**
+ * 准入要求（v1.5）
+ * ================
+ *
+ * 之前这些信息全在 `permit.how` 里，是一段两三千字的叙述 ——
+ * 对规划行程的人来说，那是**信息墙**：真正要的三个数字
+ * （去哪办、多少钱、要多久）埋在中间，得逐字读完才找得到。
+ *
+ * 所以拆成"**一项要求一行**"的结构。一类证件一行，
+ * 每行只放能在 3 秒内读完的字段，原文仍然保留在 note 里可以展开。
+ *
+ * ⚠ 抽字段时同样守纪律：原文没写的就 null，不要用"一般都需要"补。
+ */
+export const PermitRequirementSchema = z.object({
+  /** 要求名称，如「边防证」「景区门票」「登山报备」 */
+  name: z.string().min(1),
+  /** 是否强制。null = 原文没说清 */
+  mandatory: z.boolean().nullable(),
+  /** 是否免费 */
+  free: z.boolean().nullable(),
+  /** 费用描述，如「150 元/人次」 */
+  cost: z.string().nullable(),
+  /** 去哪办 / 在哪办 */
+  where: z.string().nullable(),
+  /** 提前多久 / 办理耗时，如「建议提前 5-7 天」「户籍地即时办」 */
+  leadTime: z.string().nullable(),
+  /** 所需材料 */
+  materials: z.array(z.string()).default([]),
+  /** 年龄或身体条件限制 */
+  ageLimit: z.string().nullable(),
+  /** 补充说明（可以是原文摘录） */
+  note: z.string().nullable(),
+  /** 依据来源 */
+  sourceUrl: z.string().url().nullable(),
+});
+export type PermitRequirement = z.infer<typeof PermitRequirementSchema>;
+
+/* ────────────────────  轨迹与地形（v1.4）  ──────────────────── */
+
+/**
+ * 轨迹几何
+ * ========
+ *
+ * 户外人看一条线，第一件事是在地图上看它长什么样。所以这一节是卡片的主角之一。
+ *
+ * ── 三个数据源，必须标明用的是哪个 ──
+ *
+ *   osm_relation   OpenStreetMap 里**真实测绘的路线关系** —— 别人真实走过的轨迹
+ *   osm_routed     用步行路由引擎，在**已验证的点位**之间沿 OSM 实测山径求解出的路径。
+ *                  几何是真的（贴着山径走），但"走哪条山径"是求解出来的，
+ *                  不一定等于实际徒步路线（真实路线可能包含未测绘的野径段）。
+ *   osm_waypoints  点位之间的**直线**连线。纯示意，绕山的弯道全被拉直了。
+ *   none           没有几何数据
+ *
+ * ⚠ 绝不允许把 `osm_waypoints` 渲染得像真实轨迹。地图上用虚线 + 明确标注区分，
+ * 因为"看起来像轨迹"的示意图会让人误以为我们掌握了精确路径。
+ *
+ * 高程来自 Open-Meteo 的 Copernicus DEM（真实地形数据，非插值），沿轨迹采样 ——
+ * 这正是"海拔曲线为什么应该是锯齿状"的答案。
+ */
+
+export const GEOMETRY_QUALITIES = [
+  "osm_relation",
+  "osm_routed",
+  "osm_waypoints",
+  "none",
+] as const;
+export const GeometryQualitySchema = z.enum(GEOMETRY_QUALITIES);
+export type GeometryQuality = z.infer<typeof GeometryQualitySchema>;
+
+export const WAYPOINT_KINDS = [
+  "start",
+  "end",
+  "camp",
+  "pass",
+  "village",
+  "summit",
+  "water",
+  "poi",
+] as const;
+
+export const WaypointSchema = z.object({
+  name: z.string().min(1),
+  lat: z.number().min(-90).max(90),
+  lon: z.number().min(-180).max(180),
+  /** 地形海拔，来自 DEM 采样。与手填的营地海拔可能不同 —— 两者都保留 */
+  altitudeM: z.number().nullable(),
+  kind: z.enum(WAYPOINT_KINDS),
+  day: z.number().int().positive().nullable(),
+  /** OSM 对象标识，如 "node/1234567"。**每个点位都要能回溯到它** */
+  osmId: z.string().nullable(),
+  note: z.string().nullable(),
+});
+
+/**
+ * 三维地形网格（v1.6）
+ * ==================
+ *
+ * `geometry.elevation` 是**沿轨迹的一条线**，做得了剖面，做不了三维地形 ——
+ * 三维要的是**面**。所以这里额外采样一块覆盖全线的 DEM 网格。
+ *
+ * 数据来自 Open-Meteo 的 Copernicus DEM：给定任意经纬度就返回该点地形高程，
+ * 所以网格是我们自己铺的，分辨率也是自己定的 —— 不是拿来的瓦片。
+ *
+ * ⚠ 网格是**地形**高程，不含植被与建筑。渲染出的三维地形是真实地表起伏，
+ * 但不是卫星影像，别让它看起来像"实景"。
+ */
+export const TerrainSchema = z.object({
+  /** 覆盖范围 [south, west, north, east] */
+  bbox: z.tuple([z.number(), z.number(), z.number(), z.number()]),
+  /** 经度方向列数 */
+  nx: z.number().int().positive(),
+  /** 纬度方向行数 */
+  ny: z.number().int().positive(),
+  /** 行优先（南→北）的高程数组，单位米。长度 = nx * ny */
+  alts: z.array(z.number().int()),
+  /** 数据来源与许可 */
+  source: z.string().nullable(),
+});
+export type Terrain = z.infer<typeof TerrainSchema>;
+
+export const GeometrySchema = z.object({
+  quality: GeometryQualitySchema,
+  /** 轨迹折线 [lat, lon][]，已抽稀到 ≤400 点 */
+  track: z.array(z.tuple([z.number(), z.number()])).default([]),
+  waypoints: z.array(WaypointSchema).default([]),
+  /** 沿轨迹的等距高程采样，用于绘制真实地形剖面 */
+  elevation: z.array(z.object({ km: z.number(), altM: z.number() })).default([]),
+  /** 数据来源与许可，必须显示在地图上 */
+  attribution: z.string().nullable(),
+  /** OSM 对象标识，用于回溯 */
+  osmIds: z.array(z.string()).default([]),
+  note: z.string().nullable(),
+
+  /**
+   * 三维地形网格。null = 还没采。给了它才能画三维地形。
+   */
+  terrain: TerrainSchema.nullable().default(null),
+});
+export type Geometry = z.infer<typeof GeometrySchema>;
+export type Waypoint = z.infer<typeof WaypointSchema>;
+
+
+/* ────────────────────────────  来源  ──────────────────────────── */
+
+/**
+ * 一条来源。这是"可回溯"的最小单元。
+ * url 必填——没有链接的"来源"等于没有来源。
+ */
+export const SourceSchema = z.object({
+  title: z.string().min(1),
+  url: z.string().url(),
+  /** 站点名，如「两步路」「知乎」「中国旅游新闻网」 */
+  site: z.string().min(1),
+  /** 来源类型：官方公告的可信度显著高于个人游记 */
+  type: z.enum(["官方公告", "景区/管理方", "商业俱乐部", "个人游记", "攻略集合站", "地图/轨迹库"]),
+  /** 原文发布时间。拿不到就 null —— 这正是最常拿不到的字段 */
+  publishedAt: IsoDateSchema.nullable(),
+  /** 我们抓取这条信息的时间。必填，用来判断信息是否过期 */
+  fetchedAt: IsoDateSchema,
+});
+
+/* ────────────────────────  每日海拔剖面  ──────────────────────── */
+
+/**
+ * 逐日海拔。这是高原徒步最核心的一屏数据：
+ * 一眼看出"第几天到 4,700、有没有留适应日"。
+ */
+export const AltitudeDaySchema = z.object({
+  day: z.number().int().positive(),
+  /** 当日晚间营地/住宿地海拔。若当日进出山则可为 null */
+  campAltM: z.number().int().nullable(),
+  /** 当日最高点海拔（垭口等） */
+  maxAltM: z.number().int().nullable(),
+  distanceKm: z.number().nonnegative().nullable(),
+  ascentM: z.number().int().nonnegative().nullable(),
+  /** 营地名，如「上日乌且营地」 */
+  campName: z.string().nullable(),
+  note: z.string().nullable(),
+});
+
+export const CampSchema = z.object({
+  day: z.number().int().positive().nullable(),
+  name: z.string().min(1),
+  altitudeM: z.number().int().nullable(),
+  /** 水源：如「有溪水，需过滤」 */
+  water: z.string().nullable(),
+  /** 营地条件：如「碎石地，避风一般」 */
+  condition: z.string().nullable(),
+  /** 是否有客栈/营地房，决定能否轻装 */
+  hasLodge: z.boolean().nullable(),
+});
+
+/* ────────────────────────  主 schema：一条路线  ──────────────────────── */
+
+export const RouteSchema = z.object({
+  /* ── A. 基础识别 ────────────────────────────────────────────── */
+  /** 稳定标识，用于文件名与 URL。一旦发布不要再改 */
+  id: z
+    .string()
+    .regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "id 必须是 kebab-case，如 yading-grand-loop"),
+  name: z.string().min(1),
+  /** 别名 / 英文名 / 俗称，帮助搜索命中 */
+  aliases: z.array(z.string()).default([]),
+
+  location: z.object({
+    regionGroup: RegionGroupSchema,
+    /** 省 / 自治区 */
+    province: z.string().min(1),
+    /** 更精确的位置，如「甘孜州·稻城县」 */
+    area: z.string().min(1),
+    startPoint: z.string().nullable(),
+    endPoint: z.string().nullable(),
+  }),
+
+  trail: z.object({
+    type: TrailTypeSchema,
+    /** 一句话概括，≤60 字。卡片和详情头部都用它 */
+    summary: z.string().max(80),
+  }),
+
+  /* ── B. 强度与海拔 ──────────────────────────────────────────── */
+  intensity: z.object({
+    distanceKm: z.number().positive().nullable(),
+    totalAscentM: z.number().int().nonnegative().nullable(),
+    totalDescentM: z.number().int().nonnegative().nullable(),
+    /** 天数区间（含进山出山）。有些路线 6 天和 8 天版本都存在 */
+    daysMin: z.number().int().positive().nullable(),
+    daysMax: z.number().int().positive().nullable(),
+    maxAltitudeM: z.number().int().positive().nullable(),
+    difficulty: DifficultySchema.nullable(),
+    /** 为什么是这个难度。不是干给一个分，而是给理由 */
+    difficultyRationale: z.string().nullable(),
+    /** 建议适应天数。高原线独有的关键字段 */
+    acclimatizationDays: z.number().int().nonnegative().nullable(),
+  }),
+
+  /** 逐日海拔剖面。空数组 = 尚未核到 */
+  altitudeProfile: z.array(AltitudeDaySchema).default([]),
+
+  /* ── C. 窗口期与封山 ────────────────────────────────────────── */
+  season: z.object({
+    bestMonths: z.array(MonthSchema).default([]),
+    okMonths: z.array(MonthSchema).default([]),
+    /** 封山 / 雪季 / 雨季不可行。冈仁波齐这类有官方开山日期的，这里必须有值 */
+    closedMonths: z.array(MonthSchema).default([]),
+    /** 如「雨季 7-8 月塌方，10 月中旬后垭口积雪」 */
+    note: z.string().nullable(),
+  }),
+
+  /* ── D. 准入与许可 ⚠ 一票否决项 ─────────────────────────────── */
+
+  permit: z.object({
+    required: z.boolean().nullable(),
+    /** 边防证 / 入藏函 / 进山证 / 保护区备案 */
+    types: z.array(z.string()).default([]),
+    /** 具体怎么办、去哪办、要多久。只写"需要边防证"没有用 */
+    how: z.string().nullable(),
+    guideRequired: GuideRequirementSchema.nullable(),
+    horseRequired: z.boolean().nullable(),
+    /**
+     * 当前准入状态。null = 未核实。
+     *
+     * ⚠ 绝不要把 null 渲染成"正常开放" —— 那是这个产品里最危险的一类错误：
+     * 把"我们不知道"显示成"没问题"。界面上 null 必须显示成「状态未核实」。
+     */
+    /**
+     * 结构化的准入要求，一项一行。空数组 = 还没有结构化（退回显示 how 全文）。
+     * 见 PermitRequirementSchema 上方注释：这是为了消除"信息墙"。
+     */
+    requirements: z.array(PermitRequirementSchema).default([]),
+    status: PermitStatusSchema.nullable(),
+    /** 状态的依据：生效时间、预计恢复时间、公告出处。闭园状态会过期，这里要写清楚是什么时候的事 */
+    statusNote: z.string().nullable(),
+    note: z.string().nullable(),
+  }),
+
+  /**
+   * 时间约束（v1.3）。**可以为空数组** —— 空表示"我们没有这条线的时段数据"，
+   * 由引擎渲染成「不确定」，而不是「没问题」。
+   *
+   * 这一节是「我 X 月 X 日出发能不能走」这个功能的数据基础。
+   */
+  windows: z.array(TimeWindowSchema).default([]),
+
+  /**
+   * 轨迹几何与地形剖面（v1.4）。
+   *
+   * ⚠ 给了默认值而不是必填：几何采集是**逐条逐步**进行的，
+   * 采集到一半时先入库是完全正常的中间状态。
+   * 默认值 `quality: "none"` 的语义是"没有几何数据"——
+   * 这本来就是诚实答案，不是掩盖。
+   */
+  geometry: GeometrySchema.default({
+    quality: "none",
+    track: [],
+    waypoints: [],
+    elevation: [],
+    attribution: null,
+    osmIds: [],
+    note: null,
+    terrain: null,
+  }),
+
+  /* ── E. 进山交通 ────────────────────────────────────────────── */
+  access: z.object({
+    nearestCity: z.string().nullable(),
+    nearestAirport: z.string().nullable(),
+    /** 从集散城市到登山口的车程（小时） */
+    driveHoursFromCity: z.number().nonnegative().nullable(),
+    selfDriveOk: z.boolean().nullable(),
+    charterNeeded: z.boolean().nullable(),
+    note: z.string().nullable(),
+  }),
+
+  /* ── F. 营地与补给 ──────────────────────────────────────────── */
+  logistics: z.object({
+    camps: z.array(CampSchema).default([]),
+    resupplyPoints: z.string().nullable(),
+    waterSources: z.string().nullable(),
+    /** 能否轻装（马帮驮包 / 沿途客栈）。决定要背多少 */
+    lightPackPossible: z.boolean().nullable(),
+  }),
+
+  /* ── G. 下撤与通讯 ──────────────────────────────────────────── */
+  safety: z.object({
+    escapeRoutes: z.array(z.string()).default([]),
+    nearestHospital: z.string().nullable(),
+    rescueNote: z.string().nullable(),
+    /** 是否建议/必须带卫星通讯设备 */
+    satelliteRequired: z.boolean().nullable(),
+    signalCoverage: z.string().nullable(),
+  }),
+
+  /* ── H. 体验与装备 ──────────────────────────────────────────── */
+  experience: z.object({
+    highlights: z.array(z.string()).default([]),
+    photographySpots: z.array(z.string()).default([]),
+    gearEssential: z.array(z.string()).default([]),
+    suitableFor: z.array(z.string()).default([]),
+  }),
+
+  /* ── I. 来源与可信度 ★ ──────────────────────────────────────── */
+  provenance: z.object({
+    /** 至少一条。空数组的路线不允许入库 */
+    sources: z.array(SourceSchema).min(1, "至少需要一条来源，否则这条路线不可回溯"),
+    /** 去过的人怎么说 */
+    reviewSummary: z.string().nullable(),
+    crowdLevel: CrowdLevelSchema.nullable(),
+    crowdNote: z.string().nullable(),
+    lastVerifiedAt: IsoDateSchema,
+    /** 整体可信度 */
+    confidence: ConfidenceSchema,
+    /** 逐字段可信度覆盖：{ "provenance.crowdLevel": "low" } */
+    fieldConfidence: z.record(z.string(), ConfidenceSchema).default({}),
+    /** 标记为待核实，卡片上会显示 ⚑ */
+    needsReview: z.boolean().default(false),
+  }),
+});
+
+export type Route = z.infer<typeof RouteSchema>;
+export type AltitudeDay = z.infer<typeof AltitudeDaySchema>;
+export type Camp = z.infer<typeof CampSchema>;
+export type Source = z.infer<typeof SourceSchema>;
+export type RegionGroup = z.infer<typeof RegionGroupSchema>;
+export type Confidence = z.infer<typeof ConfidenceSchema>;
+export type CrowdLevel = z.infer<typeof CrowdLevelSchema>;
+export type PermitStatus = z.infer<typeof PermitStatusSchema>;
+
+/* ────────────────────────────  展示辅助  ──────────────────────────── */
+
+export const CROWD_LABEL: Record<CrowdLevel, string> = {
+  none: "无人",
+  few: "少",
+  moderate: "中等",
+  many: "多",
+  packed: "爆满",
+};
+
+export const CONFIDENCE_LABEL: Record<Confidence, string> = {
+  high: "高",
+  medium: "中",
+  low: "低",
+};
+
+export const GUIDE_LABEL: Record<z.infer<typeof GuideRequirementSchema>, string> = {
+  required: "强制向导",
+  recommended: "建议向导",
+  not_needed: "无需向导",
+};
+
+export const PERMIT_STATUS_LABEL: Record<PermitStatus, string> = {
+  open: "正常开放",
+  seasonal_closed: "季节性封山",
+  temp_closed: "临时闭园",
+  managed: "行政管控",
+  forbidden: "禁止进入",
+};
+
+/**
+ * 状态的严重度，决定卡片上用哪种颜色。
+ *
+ * `temp_closed` 与 `forbidden` / `managed` 同级为 danger，而 `seasonal_closed`
+ * 只是 warn —— 因为"挑对月份就能去"和"现在就是去不了"是两回事。
+ * 把这两者用同一种红色表示，会让"季节性"这条线被无谓地劝退。
+ *
+ * `null` 单独一档 unknown：它既不是安全也不是危险，而是"我们不知道"。
+ */
+export function permitStatusSeverity(
+  s: PermitStatus | null,
+): "unknown" | "ok" | "warn" | "danger" {
+  switch (s) {
+    case null:
+      return "unknown";
+    case "open":
+      return "ok";
+    case "seasonal_closed":
+      return "warn";
+    default:
+      return "danger";
+  }
+}
+
+/** 除「正常开放」外，其余状态都值得在卡片上占用一级视觉位置 */
+export function statusNeedsAttention(s: PermitStatus | null): boolean {
+  return permitStatusSeverity(s) !== "ok";
+}
+
+/**
+ * 一条路线的"硬门槛"标签。卡片上以 ⚠ 高亮显示，
+ * 因为它决定的是"我能不能去"，而不是"我想不想去"。
+ */
+export function hardGates(route: Route): string[] {
+  const gates: string[] = [];
+  const { permit } = route;
+  if (permit.types.length > 0) gates.push(...permit.types);
+  if (permit.required === true && permit.types.length === 0) gates.push("需许可");
+  if (permit.guideRequired === "required") gates.push("需向导");
+  if (permit.horseRequired === true) gates.push("需马帮");
+  if (route.safety.satelliteRequired === true) gates.push("需卫星通讯");
+  return gates;
+}

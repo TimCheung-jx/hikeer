@@ -1,0 +1,584 @@
+/**
+ * 可用性判定引擎
+ * ==============
+ *
+ * 回答一个问题：**「我 X 月 X 日出发、走 N 天，这条线能不能进？」**
+ *
+ * ── 两个设计原则 ──
+ *
+ * ① **五态，而不是是/否。**
+ *
+ *    open        可以进
+ *    advisory    可以进，但有明确且被官方指出的风险（雨季落石、雪崩期）
+ *    restricted  可以进，但要先办手续（报备/审批/持证向导/防火通行证）
+ *    blocked     不可进入
+ *    unknown     **无法判断**
+ *
+ *    `unknown` 不是兜底，是**一等公民**。我们的数据里大量日期信息本身就是模糊的
+ *    （很多线"恢复时间未公告"）。在数据不清时输出一个自信的 yes/no，
+ *    正是这个产品最不该犯的错 —— 用户会照着它订机票。
+ *
+ * ② **基础准入与时段约束分开算，再取更严的那个。**
+ *
+ *    基础准入   来自 permit.status —— 它描述"这条线在性质上"要不要许可
+ *                （forbidden = 法律禁止，与日期无关）
+ *    时段约束   来自 windows —— 它描述"某个具体日期段"能不能进
+ *                （防火期、暴雪闭园、封山季）
+ *
+ *    两者维度不同，所以取 max（更严者胜），而不是互相覆盖。
+ *
+ *    ⚠ 唯一的例外：`seasonal_closed` 与 `temp_closed` **不作为基础**。
+ *    它们是"当下状态"，不是"性质" —— 一条线现在是封山期，
+ *    不代表 7 月去也不行。这两个状态完全交给 windows 按日期判断。
+ *    如果 windows 是空的，结论就是 unknown，而不是拿"现在是封山期"
+ *    去回答一个关于七月的提问。
+ */
+
+import type { PermitStatus, Route, TimeSpan, TimeWindow, WindowLevel } from "./schema";
+
+/* ────────────────────────  判定等级  ──────────────────────── */
+
+export const LEVEL = {
+  open: 0,
+  advisory: 1,
+  restricted: 2,
+  blocked: 3,
+  unknown: 4,
+} as const;
+
+export type Verdict = keyof typeof LEVEL;
+
+const WINDOW_NUM: Record<WindowLevel, number> = {
+  advisory: LEVEL.advisory,
+  restricted: LEVEL.restricted,
+  blocked: LEVEL.blocked,
+};
+
+const NUM_TO_VERDICT: Record<number, Verdict> = {
+  0: "open",
+  1: "advisory",
+  2: "restricted",
+  3: "blocked",
+  4: "unknown",
+};
+
+/** 基础准入等级。-1 表示"这两个状态完全交给时段判断" */
+function baseLevel(status: PermitStatus | null): number {
+  switch (status) {
+    case "open":
+      return LEVEL.open;
+    case "managed":
+      return LEVEL.restricted;
+    case "forbidden":
+      return LEVEL.blocked;
+    case "seasonal_closed":
+    case "temp_closed":
+      return -1;
+    case null:
+      return LEVEL.unknown;
+  }
+}
+
+/* ────────────────────────  日期运算  ──────────────────────── */
+
+/** 全部用 UTC 做日期运算，避免本地时区把日子算偏一天 */
+export function addDays(iso: string, n: number): string {
+  const d = new Date(`${iso}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+
+export function daysBetween(from: string, to: string): number {
+  return Math.round(
+    (Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / 86_400_000,
+  );
+}
+
+/** 生成闭区间内的每一天。**上限 400 天**，防止误传巨大天数把页面拖死 */
+export function dateRange(from: string, to: string): string[] {
+  const n = daysBetween(from, to);
+  if (n < 0) return [];
+  const capped = Math.min(n, 399);
+  return Array.from({ length: capped + 1 }, (_, i) => addDays(from, i));
+}
+
+export function isValidISODate(s: string): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(s)) return false;
+  const t = Date.parse(`${s}T00:00:00Z`);
+  return Number.isFinite(t) && new Date(t).toISOString().slice(0, 10) === s;
+}
+
+export const todayISO = (): string => new Date().toISOString().slice(0, 10);
+
+/* ────────────────────────  时段覆盖判断  ──────────────────────── */
+
+const md = (iso: string): number => Number(iso.slice(5, 7)) * 100 + Number(iso.slice(8, 10));
+
+/**
+ * 每年重复的时段是否覆盖某天。
+ * 支持跨年（如 11-01 ~ 次年 05-31）：起 > 止 时判为"跨年区间"。
+ */
+function annualCovers(span: Extract<TimeSpan, { type: "annual" }>, iso: string): boolean {
+  const from = span.fromMonth * 100 + span.fromDay;
+  const to = span.toMonth * 100 + span.toDay;
+  const cur = md(iso);
+  return from <= to ? cur >= from && cur <= to : cur >= from || cur <= to;
+}
+
+export function spanCovers(span: TimeSpan, iso: string): boolean {
+  if (span.type === "annual") return annualCovers(span, iso);
+
+  if (iso < span.from) return false;
+  // to === null 表示「截至最后一次核实仍未结束」，不是"永远"
+  if (span.to !== null && iso > span.to) return false;
+  return true;
+}
+
+/**
+ * 开口时段的保鲜期（天）
+ * ====================
+ *
+ * `to: null` 的语义是「**截至最后一次核实**，这个约束仍未结束」。
+ * 这句话有保质期 —— 它不是"永远关闭"。
+ *
+ * 不加这条规则会有一个很荒谬的后果：冈仁波齐 2026-09-26 因暴雪临时闭园，
+ * 于是 2027 年、2028 年的任何一天都会被判成"不可进入"。
+ * 一次「临时」闭园不可能持续两年，这样报出来的不是谨慎，是错误。
+ *
+ * 规则：
+ *   · 出发日在核实日之后 90 天内  → 该约束仍然生效（blocked 等）
+ *   · 超出 90 天                  → 降级为 **unknown**（"无法判断"）
+ *
+ * 为什么是降级成 unknown 而不是"当作已解除"：
+ * 我们确实不知道它有没有恢复。说"可以进"是编，说"不可进"也是编。
+ * 唯一诚实的答案是"我们去核实的那天它还关着，但那已经是很久以前了，请自行确认"。
+ *
+ * 90 天这个数字是权衡：太短会让两三个月后的行程全部变成"未知"，
+ * 太长则等于假装一条临时通知能管半年。临时闭园类信息一般以周计变化。
+ */
+export const OPEN_ENDED_TRUST_DAYS = 90;
+
+/** 某个时段对某一天的作用状态 */
+export type SpanState = "applies" | "stale" | "none";
+
+/**
+ * 判断时段在某天的有效状态。**这是唯一的口径** ——
+ * 卡片、时间轴、对比页都走它，保证三处不会算出不同结论。
+ */
+export function windowState(route: Route, w: TimeWindow, iso: string): SpanState {
+  const span = w.span;
+
+  if (span.type === "annual") {
+    return spanCovers(span, iso) ? "applies" : "none";
+  }
+
+  if (iso < span.from) return "none";
+  if (span.to !== null) return iso <= span.to ? "applies" : "none";
+
+  // 开口时段：距离核实日越远，越不该继续断言它仍然关闭
+  const sinceVerified = daysBetween(route.provenance.lastVerifiedAt, iso);
+  return sinceVerified <= OPEN_ENDED_TRUST_DAYS ? "applies" : "stale";
+}
+
+/* ────────────────────────  单日判定  ──────────────────────── */
+
+/**
+ * 常设门槛底线 —— 与日期无关的那部分准入要求。
+ *
+ * 只要需要许可/证件/强制向导，**无论哪一天都至少是「需手续」**。
+ * 不加这条会有一个隐蔽的错：冈仁波齐在非封山季没有时段冲突，
+ * 就会被报成"可以进入" —— 但它要边防证，不可能"买票就进"。
+ * "当天没有时段冲突" ≠ "没有任何门槛"，这是两件事。
+ */
+export function evergreenFloor(route: Route): number {
+  const p = route.permit;
+  if (p.required === true || p.types.length > 0 || p.guideRequired === "required") {
+    return LEVEL.restricted;
+  }
+  return LEVEL.open;
+}
+
+export interface DayVerdict {
+  date: string;
+  verdict: Verdict;
+  /** 当日生效的时段约束 */
+  hits: TimeWindow[];
+  /**
+   * 已过保鲜期的开口时段命中。它们**不参与定级**，
+   * 但会把结论从"可进"降级为"无法判断" —— 见 OPEN_ENDED_TRUST_DAYS。
+   */
+  staleHits: TimeWindow[];
+  /** 这个结论是"算出来的"还是"我们不知道" */
+  unknownReason: string | null;
+}
+
+/**
+ * 单日判定。时间轴、逐日着色、卡片都走这个函数 ——
+ * 它是唯一的事实来源，保证三处不会算出不同结论。
+ *
+ * ── 三档信号，按"能不能推翻结论"排序 ──
+ *
+ *   ① 确定等级 definite = max(基础准入, 常设门槛底线, 生效时段)
+ *      这三者都是**有依据的断言**，直接定级。
+ *
+ *   ② 过期时段 stales = 「截至核实日仍关闭，但那次核实已经太久」
+ *      它**不能直接定级** —— 说它还在关是编，说它开了也是编。
+ *      只有当它的等级**严格高于**确定等级时，才把结论拉成「无法判断」。
+ *
+ *      这条规则同时解决了两个真实的反例：
+ *        · 白马雪山：法律层面禁入（基础 blocked）不会被一条过期的
+ *          道路封闭通告削弱成"不知道" —— 3 > 3 不成立，仍是 blocked
+ *        · 贡嘎 2027 年：防火期 restricted 命中，而封闭令已过保鲜期。
+ *          被封禁的可能性(3) 高于确定等级(2) → 正确报"无法判断"
+ *
+ *   ③ unknown 状态：准入未核实，或季节性闭园但完全没有时段数据
+ */
+export function verdictOnDate(route: Route, iso: string): DayVerdict {
+  const hits: TimeWindow[] = [];
+  const staleHits: TimeWindow[] = [];
+  for (const w of route.windows) {
+    const st = windowState(route, w, iso);
+    if (st === "applies") hits.push(w);
+    else if (st === "stale") staleHits.push(w);
+  }
+
+  const hitNum = hits.reduce((m, w) => Math.max(m, WINDOW_NUM[w.level]), -1);
+  const base = baseLevel(route.permit.status);
+  const floor = evergreenFloor(route);
+
+  /* ③-A 季节性封山 / 临时闭园，且完全没有时段数据 → 不知道 */
+  if (base < 0 && route.windows.length === 0) {
+    return {
+      date: iso,
+      verdict: "unknown",
+      hits,
+      staleHits,
+      unknownReason:
+        route.permit.status === "temp_closed"
+          ? "这条线当前处于临时闭园状态，但我们没有可结构化的时段数据，无法判断你选的日期"
+          : "这条线有季节性封山，但我们没有可结构化的时段数据，无法判断你选的日期",
+    };
+  }
+
+  /* ① 确定等级 */
+  const definite =
+    base < 0
+      ? Math.max(LEVEL.open, floor, hitNum) // 状态只描述当下，由时段与门槛决定
+      : Math.max(base, floor, hitNum);
+
+  /* ② 过期时段能否推翻它 */
+  const staleMax = staleHits.reduce((m, w) => Math.max(m, WINDOW_NUM[w.level]), -1);
+  if (staleMax > definite) {
+    const ref = route.provenance.lastVerifiedAt;
+    const gap = daysBetween(ref, iso);
+    return {
+      date: iso,
+      verdict: "unknown",
+      hits,
+      staleHits,
+      unknownReason:
+        `这条线在最后一次核实（${ref}）时仍处于关闭或管控状态，` +
+        `那次核实距你的出发日已有 ${gap} 天（超过 ${OPEN_ENDED_TRUST_DAYS} 天），` +
+        `我们无法判断是否已经恢复开放`,
+    };
+  }
+
+  return {
+    date: iso,
+    verdict: NUM_TO_VERDICT[definite],
+    hits,
+    staleHits,
+    unknownReason: base === LEVEL.unknown ? "这条线的准入状态尚未核实" : null,
+  };
+}
+
+/* ────────────────────────  区间判定  ──────────────────────── */
+
+export interface WindowHit {
+  window: TimeWindow;
+  /** 行程区间内被这个约束覆盖了几天 */
+  coveredDays: number;
+  /** 覆盖的起止（用于显示"10-28 起生效"） */
+  coveredFrom: string;
+  coveredTo: string;
+}
+
+export interface Availability {
+  verdict: Verdict;
+  /** 行程区间 [from, to] */
+  from: string;
+  to: string;
+  days: number;
+  hits: WindowHit[];
+  /** 区间内命中的、但已过保鲜期的开口时段（结论因此变成「无法判断」） */
+  staleHits: WindowHit[];
+  headline: string;
+  /** 逐条说明为什么是这个结论 */
+  reasons: string[];
+  /** unknown 时的具体原因 */
+  unknownReason: string | null;
+  /** 区间内每天被哪个约束覆盖 */
+  perDay: DayVerdict[];
+}
+
+/** 把逐日命中汇总成区间命中 */
+function aggregate(perDay: DayVerdict[], pick: (d: DayVerdict) => TimeWindow[]): WindowHit[] {
+  const map = new Map<TimeWindow, WindowHit>();
+  for (const d of perDay) {
+    for (const w of pick(d)) {
+      const prev = map.get(w);
+      if (prev) {
+        prev.coveredDays += 1;
+        prev.coveredFrom = d.date < prev.coveredFrom ? d.date : prev.coveredFrom;
+        prev.coveredTo = d.date > prev.coveredTo ? d.date : prev.coveredTo;
+      } else {
+        map.set(w, { window: w, coveredDays: 1, coveredFrom: d.date, coveredTo: d.date });
+      }
+    }
+  }
+  return [...map.values()].sort((a, b) => b.coveredDays - a.coveredDays);
+}
+
+/**
+ * 行程区间判定。
+ *
+ * 取**最严的那一天**，而不是平均值 —— 一个 5 天行程里只要有一天
+ * 落在禁入期，整个行程就是不可行的。把人放进山里再遇到闭园是最糟的结果。
+ */
+export function availabilityFor(
+  route: Route,
+  startISO: string,
+  days: number,
+): Availability {
+  const n = Math.max(1, Math.min(Math.round(days) || 1, 60));
+  const to = addDays(startISO, n - 1);
+  const dates = Array.from({ length: n }, (_, i) => addDays(startISO, i));
+  const perDay = dates.map((d) => verdictOnDate(route, d));
+
+  const worstNum = perDay.reduce((m, d) => Math.max(m, LEVEL[d.verdict]), 0);
+  const verdict = NUM_TO_VERDICT[worstNum];
+
+  const hits = aggregate(perDay, (d) => d.hits);
+  const staleHits = aggregate(perDay, (d) => d.staleHits);
+
+  const unknownReason = perDay.find((d) => d.unknownReason)?.unknownReason ?? null;
+
+  const { headline, reasons } = explain(route, verdict, hits, staleHits, unknownReason, {
+    from: startISO,
+    to,
+    n,
+  });
+
+  return {
+    verdict,
+    from: startISO,
+    to,
+    days: n,
+    hits,
+    staleHits,
+    headline,
+    reasons,
+    unknownReason,
+    perDay,
+  };
+}
+
+/* ────────────────────────  文案  ──────────────────────── */
+
+function fmt(iso: string): string {
+  return `${Number(iso.slice(5, 7))} 月 ${Number(iso.slice(8, 10))} 日`;
+}
+
+/**
+ * 带年份的日期。**`dates` 型时段必须用这个。**
+ *
+ * 只用「月 日」会出大问题：哈巴雪山有一条 `dates 2025-10-21 → 2026-07-02`
+ * 的一次性封山，渲染成「10 月 21 日 — 7 月 2 日」看起来**完全像一个跨年年度时段**，
+ * 用户会以为每年都这样封。年份不是装饰，它区分的是"一次性事件"和"年度制度"。
+ */
+function fmtFull(iso: string): string {
+  return `${iso.slice(0, 4)} 年 ${fmt(iso)}`;
+}
+
+function spanText(span: TimeSpan): string {
+  if (span.type === "annual") {
+    return `每年 ${span.fromMonth} 月 ${span.fromDay} 日起至 ${span.toMonth} 月 ${span.toDay} 日`;
+  }
+  if (span.to === null) return `${fmtFull(span.from)} 起，恢复时间未公告`;
+  if (span.from === span.to) return fmtFull(span.from);
+  return `${fmtFull(span.from)} — ${fmtFull(span.to)}`;
+}
+
+function explain(
+  route: Route,
+  verdict: Verdict,
+  hits: WindowHit[],
+  staleHits: WindowHit[],
+  unknownReason: string | null,
+  trip: { from: string; to: string; n: number },
+): { headline: string; reasons: string[] } {
+  const range = trip.n === 1 ? fmt(trip.from) : `${fmt(trip.from)} — ${fmt(trip.to)}`;
+  const reasons: string[] = [];
+
+  if (verdict === "unknown") {
+    const out: string[] = [];
+    if (unknownReason) out.push(unknownReason);
+    for (const h of staleHits) {
+      out.push(
+        `相关记录：「${spanText(h.window.span)}」—— ${h.window.reason}（核实于 ${route.provenance.lastVerifiedAt}）`,
+      );
+    }
+    out.push("这不等于「没问题」——请向官方确认后再定行程。");
+    return { headline: `${range} 无法判断`, reasons: out };
+  }
+
+  for (const h of hits) {
+    const w = h.window;
+    const covered =
+      h.coveredDays === trip.n
+        ? "整个行程"
+        : `行程中的 ${h.coveredDays} 天（${fmt(h.coveredFrom)} 起）`;
+    reasons.push(`${covered}落在「${spanText(w.span)}」内：${w.reason}`);
+  }
+
+  if (verdict === "blocked") {
+    return {
+      headline: "这段日期不可进入",
+      reasons: [...reasons, "即使只有部分日期冲突，也应调整行程 —— 进山后再遇闭园是最糟的情况。"],
+    };
+  }
+
+  if (verdict === "restricted") {
+    if (reasons.length === 0) {
+      reasons.push(
+        route.permit.status === "managed"
+          ? "这条线属于行政管控：需要报备/审批或持证向导，不是买票就能进。"
+          : "这条线需要额外手续才能进入。",
+      );
+    }
+    if (route.permit.how) reasons.push(`手续：${route.permit.how}`);
+    return { headline: `${range} 可以进，但要先办手续`, reasons };
+  }
+
+  if (verdict === "advisory") {
+    return { headline: `${range} 可以进，但有明确风险`, reasons };
+  }
+
+  // open：还要说明"这个结论的把握有多大"
+  const notes: string[] = [...reasons];
+  if (route.windows.length === 0) {
+    notes.push("⚠ 这条线没有结构化的时段数据，「可进入」仅表示我们没查到冲突，不代表已验证。");
+  }
+  if (route.permit.types.length === 0 && route.permit.required !== true) {
+    notes.push("官方无特殊准入要求，按正常流程进入即可。");
+  }
+  return { headline: `${range} 可以进入`, reasons: notes };
+}
+
+/* ────────────────────────  展示元数据  ──────────────────────── */
+
+export interface VerdictMeta {
+  label: string;
+  short: string;
+  icon: string;
+  /** 用于色带/色块的 CSS 颜色变量名 */
+  tone: "ok" | "advisory" | "restricted" | "danger" | "unknown";
+}
+
+export const VERDICT_META: Record<Verdict, VerdictMeta> = {
+  open: { label: "可以进入", short: "可进", icon: "✓", tone: "ok" },
+  advisory: { label: "可进 · 有风险", short: "有风险", icon: "⚠", tone: "advisory" },
+  restricted: { label: "可进 · 需手续", short: "需手续", icon: "▣", tone: "restricted" },
+  blocked: { label: "不可进入", short: "不可进", icon: "⛔", tone: "danger" },
+  unknown: { label: "无法判断", short: "未知", icon: "?", tone: "unknown" },
+};
+
+export const VERDICT_HEX: Record<VerdictMeta["tone"], string> = {
+  ok: "#3f9142",
+  advisory: "#d4a017",
+  restricted: "#c2620a",
+  danger: "#b3261e",
+  unknown: "#c9c6be",
+};
+
+/* ────────────────────────  推荐窗口  ──────────────────────── */
+
+export interface RecommendedWindow {
+  start: string;
+  end: string;
+  /** 这段窗口里最差的一天决定整体性质 */
+  verdict: Verdict;
+  days: number;
+}
+
+/**
+ * 往前扫，找出下一个能走的窗口。
+ *
+ * 用户反馈里很关键的一点：判定"不可进入"之后就没下文了 ——
+ * 只告诉人"不能去"是没用的，得回答"那我什么时候能去"。
+ *
+ * 做法：从 `fromISO` 起逐日判定，把连续的"能走"日（open / advisory / restricted）
+ * 连成窗口；窗口长度达到行程所需天数才算数。最多向前看 24 个月 ——
+ * 再往后官方公告本身就不存在了，扫出来也是空的。
+ *
+ * ⚠ `unknown` 不算能走。把它算进去等于用"我们不知道"冒充"没问题"。
+ */
+export function recommendedWindows(
+  route: Route,
+  fromISO: string,
+  daysNeeded: number,
+  count = 3,
+  horizonDays = 730,
+): RecommendedWindow[] {
+  const WALKABLE: Verdict[] = ["open", "advisory", "restricted"];
+  const out: RecommendedWindow[] = [];
+
+  let runStart: string | null = null;
+  let runVerdict: Verdict = "open";
+  let runDays = 0;
+
+  for (let i = 0; i < horizonDays; i++) {
+    const iso = addDays(fromISO, i);
+    const v = verdictOnDate(route, iso).verdict;
+
+    if (WALKABLE.includes(v)) {
+      if (runStart === null) {
+        runStart = iso;
+        runVerdict = v;
+        runDays = 0;
+      }
+      // 窗口性质取最差的一天："有 3 天需手续"比"有 3 天自由进"更该被说出来
+      if (LEVEL[v] > LEVEL[runVerdict]) runVerdict = v;
+      runDays += 1;
+      continue;
+    }
+
+    if (runStart !== null) {
+      // 窗口要够放下整个行程，否则对用户没有意义
+      if (runDays >= daysNeeded) {
+        out.push({
+          start: runStart,
+          end: addDays(iso, -1),
+          verdict: runVerdict,
+          days: runDays,
+        });
+        if (out.length >= count) return out;
+      }
+      runStart = null;
+      runVerdict = "open";
+      runDays = 0;
+    }
+  }
+
+  // 收尾：窗口一直开到扫描边界
+  if (runStart !== null && runDays >= daysNeeded && out.length < count) {
+    out.push({
+      start: runStart,
+      end: addDays(fromISO, horizonDays - 1),
+      verdict: runVerdict,
+      days: runDays,
+    });
+  }
+
+  return out;
+}

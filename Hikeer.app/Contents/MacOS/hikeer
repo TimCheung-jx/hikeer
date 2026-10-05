@@ -1,0 +1,74 @@
+#!/bin/bash
+#
+# hikeer 启动器
+# =============
+#
+# 双击即用：确保服务在跑 → 打开浏览器。
+#
+# ⚠ 从 Finder 启动的进程 PATH 很干净，读不到 shell 配置里的 pnpm/node。
+#    所以这里显式补上 /usr/local/bin，否则会报 "pnpm: command not found"。
+#
+set -u
+
+PROJECT="/Users/tim/Documents/01_项目/AI产品/hikeer"
+PORT=4321
+export PATH="/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
+
+cd "$PROJECT" 2>/dev/null || {
+  echo "找不到项目目录：$PROJECT"
+  echo "（如果项目被移动过，请改这个脚本里的 PROJECT 变量）"
+  read -n 1 -s -r -p "按任意键关闭…"
+  exit 1
+}
+
+is_up() { curl -s -o /dev/null --max-time 2 "http://127.0.0.1:$PORT/"; }
+lan_ip() { ipconfig getifaddr en1 2>/dev/null || ipconfig getifaddr en0 2>/dev/null || true; }
+
+# 已经在跑就只开浏览器，不重复启动
+if is_up; then
+  echo "hikeer 已经在运行了。"
+  open "http://127.0.0.1:$PORT"
+  exit 0
+fi
+
+# 首次运行或构建产物缺失时要先构建
+if [ ! -f ".next/BUILD_ID" ]; then
+  echo "════ 首次启动，正在安装依赖并构建 ════"
+  echo "（只需要一次，之后启动是秒级的）"
+  echo
+  pnpm install || { echo "依赖安装失败"; read -n 1 -s -r; exit 1; }
+  echo
+  pnpm build   || { echo "构建失败"; read -n 1 -s -r; exit 1; }
+  echo
+fi
+
+echo "════ 正在启动 hikeer ════"
+pnpm serve &
+SERVER_PID=$!
+trap 'kill $SERVER_PID 2>/dev/null' EXIT
+
+# 等就绪
+for _ in $(seq 1 60); do is_up && break; sleep 1; done
+
+if is_up; then
+  IP="$(lan_ip)"
+  echo
+  echo "  ┌────────────────────────────────────────────┐"
+  echo "  │  hikeer 已启动                              │"
+  echo "  └────────────────────────────────────────────┘"
+  echo
+  echo "    本机      http://127.0.0.1:$PORT"
+  [ -n "$IP" ] && echo "    局域网    http://$IP:$PORT"
+  echo
+  echo "    手机 / 平板连同一个 Wi-Fi 即可用局域网那个地址。"
+  echo
+  echo "    ⚠ 关闭这个窗口就会停止服务。"
+  echo "      想让它一直开着（开机自启），双击「hikeer 开机自启.command」。"
+  echo
+  open "http://127.0.0.1:$PORT"
+else
+  echo
+  echo "启动失败 —— 请把上面的日志发给我。"
+fi
+
+wait $SERVER_PID

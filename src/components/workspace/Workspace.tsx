@@ -1,0 +1,294 @@
+"use client";
+
+import Link from "next/link";
+import { useMemo, useState, type ReactNode } from "react";
+
+import { DayItinerary } from "@/components/DayItinerary";
+import { WeatherPanel } from "@/components/WeatherPanel";
+import type { WeatherDay, WeatherSource } from "@/components/WeatherStrip";
+import { Logo } from "@/components/Logo";
+import { SiteFooter } from "@/components/SiteFooter";
+import { GearPanel } from "@/components/workspace/GearPanel";
+import { MapPane, type BaseLayer } from "@/components/workspace/MapPane";
+import { ProfilePane } from "@/components/workspace/ProfilePane";
+import { buildMilestones, buildTrackProfile } from "@/lib/trackmath";
+import type { Route } from "@/lib/schema";
+
+/**
+ * 双栏决策工作台
+ * ==============
+ *
+ * 产品规范 §2 的布局：左侧空间、右侧决策，两侧共享一个 `activeKm` / `activeDay`。
+ *
+ * ── 为什么左侧必须常驻 ──
+ *
+ * 规范的原话是"without loss of spatial context"。这条是整个设计的立足点：
+ * 在单栏页面里向下滚到"装备清单"时，地图早就滚出屏幕了 ——
+ * 于是"这条线的哪一段要冰爪"这个问题就没法在同一个视野里回答。
+ * 左栏固定之后，右侧滚到任何一块，地图和剖面都还在。
+ *
+ * ── 断点 ──
+ *
+ * 规范写明「最小 1440px、标准 1920px」。所以双栏从 `xl`（1280px）起启用，
+ * 更窄的视口退回纵向堆叠 —— 在 1024px 上硬挤两栏，两边都会变得没法看。
+ */
+interface Props {
+  route: Route;
+  startISO: string | null;
+  daysNeeded: number;
+  weather: { days: WeatherDay[]; demElevation: number | null; source: WeatherSource } | null;
+  weatherLabel: string;
+  /** 服务端渲染好的右侧面板 */
+  riskSlot: ReactNode;
+  kpiSlot: ReactNode;
+  policySlot: ReactNode;
+  sourcesSlot: ReactNode;
+}
+
+export function Workspace({
+  route,
+  startISO,
+  daysNeeded,
+  weather,
+  weatherLabel,
+  riskSlot,
+  kpiSlot,
+  policySlot,
+  sourcesSlot,
+}: Props) {
+  const [activeKm, setActiveKm] = useState<number | null>(null);
+  const [activeDay, setActiveDay] = useState<number | null>(null);
+  const [layer, setLayer] = useState<BaseLayer>("topo");
+
+  const profile = useMemo(
+    () => buildTrackProfile(route.geometry, route.altitudeProfile),
+    [route.geometry, route.altitudeProfile],
+  );
+  const milestones = useMemo(
+    () => buildMilestones(route.geometry.waypoints, profile, route.altitudeProfile),
+    [route.geometry.waypoints, profile, route.altitudeProfile],
+  );
+
+  const dayRanges = useMemo(() => {
+    let acc = 0;
+    return route.altitudeProfile
+      .filter((d) => d.distanceKm !== null)
+      .map((d) => {
+        const from = acc;
+        acc += d.distanceKm ?? 0;
+        return { day: d.day, from, to: acc };
+      });
+  }, [route.altitudeProfile]);
+
+  const activeEle = useMemo(() => {
+    if (activeKm === null || profile.length === 0) return null;
+    let best = profile[0];
+    let bd = Infinity;
+    for (const p of profile) {
+      const d = Math.abs(p.dist - activeKm);
+      if (d < bd) {
+        bd = d;
+        best = p;
+      }
+    }
+    return best.ele;
+  }, [activeKm, profile]);
+
+  const selectDay = (day: number | null) => {
+    setActiveDay(day);
+    if (day !== null) {
+      const r = dayRanges.find((x) => x.day === day);
+      if (r) setActiveKm((r.from + r.to) / 2);
+    }
+  };
+
+  return (
+    <div className="flex h-screen flex-col overflow-hidden bg-paper">
+      {/* ─────────── 全局顶栏（规范 §2） ─────────── */}
+      <header className="shrink-0 border-b border-line bg-white">
+        <div className="flex items-center gap-3 px-5 py-2.5">
+          <Logo size="sm" />
+
+          <span className="hidden shrink-0 truncate text-[13px] text-ink-faint lg:inline">
+            {route.location.regionGroup} · {route.name}
+          </span>
+
+          <form action="/" method="get" className="ml-2 min-w-0 flex-1">
+            <input
+              type="search"
+              name="q"
+              placeholder="搜路线或地区…"
+              aria-label="搜索路线"
+              className="w-full max-w-[320px] rounded-md border border-line bg-paper px-3 py-1.5 text-[13px] text-ink placeholder:text-ink-faint focus:border-brand focus:bg-white focus:outline-none"
+            />
+          </form>
+
+          <form action={`/route/${route.id}`} method="get" className="flex shrink-0 items-center gap-1.5">
+            <label className="flex items-center gap-1.5 text-[12px] text-ink-faint">
+              出发日
+              <input
+                type="date"
+                name="start"
+                defaultValue={startISO ?? ""}
+                className="rounded-md border border-line bg-paper px-2 py-1.5 font-mono text-[12px] tabular-nums text-ink focus:border-brand focus:bg-white focus:outline-none"
+              />
+            </label>
+            <button
+              type="submit"
+              className="rounded-md bg-ink px-2.5 py-1.5 text-[12px] font-medium text-white transition hover:bg-ink/90"
+            >
+              判定
+            </button>
+          </form>
+
+          <div className="ml-auto flex shrink-0 items-center gap-1.5">
+            <Link
+              href={`/route/${route.id}`}
+              className="hidden text-[12px] text-ink-faint transition hover:text-ink xl:inline"
+            >
+              清除出发日
+            </Link>
+            <a
+              href={`/api/routes/${route.id}/gpx`}
+              className="rounded-md border border-line px-2.5 py-1.5 text-[12px] font-medium text-ink-soft transition hover:border-brand/40 hover:text-brand"
+            >
+              导出 GPX
+            </a>
+            <Link
+              href={`/print/${route.id}${startISO ? `?start=${startISO}` : ""}`}
+              className="rounded-md border border-line px-2.5 py-1.5 text-[12px] font-medium text-ink-soft transition hover:border-brand/40 hover:text-brand"
+            >
+              打印 PDF
+            </Link>
+          </div>
+        </div>
+      </header>
+
+      {/* ─────────── 双栏 ─────────── */}
+      <div className="flex min-h-0 flex-1 flex-col xl:flex-row">
+        {/* 左栏：空间上下文，常驻不滚 */}
+        <div className="flex min-h-0 shrink-0 flex-col gap-2.5 border-b border-line p-2.5 xl:h-full xl:w-[55%] xl:border-b-0 xl:border-r">
+          <div className="h-[46vh] min-h-[280px] xl:h-auto xl:min-h-0 xl:flex-[65]">
+            <MapPane
+              geometry={route.geometry}
+              profile={profile}
+              milestones={milestones}
+              activeKm={activeKm}
+              activeDay={activeDay}
+              layer={layer}
+              onLayerChange={setLayer}
+              activeEle={activeEle}
+              routeName={route.name}
+            />
+          </div>
+          <div className="h-[24vh] min-h-[180px] xl:h-auto xl:min-h-0 xl:flex-[35]">
+            <ProfilePane
+              profile={profile}
+              milestones={milestones}
+              activeKm={activeKm}
+              activeDay={activeDay}
+              dayRanges={dayRanges}
+              onHover={setActiveKm}
+            />
+          </div>
+        </div>
+
+        {/* 右栏：决策内容，独立滚动 */}
+        <div className="min-h-0 flex-1 space-y-3 overflow-y-auto p-3">
+          {riskSlot}
+          {kpiSlot}
+
+          {/* §3.1 逐日分段矩阵 */}
+          <section>
+            <SectionTitle
+              title="逐日分段"
+              hint={
+                activeDay === null
+                  ? "点一天，地图与剖面同时高亮该段"
+                  : `D${activeDay} 已高亮 · 其余段淡出`
+              }
+              action={
+                activeDay !== null ? (
+                  <button
+                    type="button"
+                    onClick={() => setActiveDay(null)}
+                    className="text-[11.5px] text-brand hover:underline"
+                  >
+                    取消
+                  </button>
+                ) : undefined
+              }
+            />
+            <DayItinerary
+              days={route.altitudeProfile}
+              camps={route.logistics.camps}
+              routeMaxAlt={route.intensity.maxAltitudeM}
+              activeDay={activeDay}
+              onSelect={selectDay}
+            />
+          </section>
+
+          {/* §3.5 多海拔微气候 */}
+          <section>
+            <SectionTitle
+              title="多海拔微气候"
+              hint={weather ? undefined : "无坐标"}
+            />
+            {weather ? (
+              <WeatherPanel
+                route={route}
+                days={weather.days}
+                refAltM={weather.demElevation}
+                refLabel={weatherLabel}
+                source={weather.source}
+              />
+            ) : (
+              <p className="rounded-lg border border-dashed border-line bg-white px-3 py-2.5 text-[12.5px] text-ink-faint">
+                这条线还没有坐标数据，无法取天气。
+              </p>
+            )}
+          </section>
+
+          {/* §3.4 准入 */}
+          {policySlot}
+
+          {/* §3.6 装备 */}
+          <section>
+            <SectionTitle title="装备准备度" hint={`${route.experience.gearEssential.length} 项`} />
+            <GearPanel routeId={route.id} routeName={route.name} items={route.experience.gearEssential} />
+          </section>
+
+          {/* §3.7 来源 */}
+          {sourcesSlot}
+        </div>
+      </div>
+
+      {/*
+        常驻底栏，**不放在右栏的滚动内容里**。
+        用户最可能截图分享的就是这一页 —— 页脚要是跟着右栏滚走了，
+        截图里就永远看不到域名和来源署名，而那正是最该出现的场合。
+      */}
+      <SiteFooter variant="bar" />
+    </div>
+  );
+}
+
+function SectionTitle({
+  title,
+  hint,
+  action,
+}: {
+  title: string;
+  hint?: string;
+  action?: ReactNode;
+}) {
+  return (
+    <div className="mb-2 flex flex-wrap items-baseline justify-between gap-2">
+      <h2 className="text-[13px] font-semibold uppercase tracking-wide text-ink-faint">{title}</h2>
+      <span className="flex items-center gap-2 text-[11.5px] text-ink-faint">
+        {hint}
+        {action}
+      </span>
+    </div>
+  );
+}
