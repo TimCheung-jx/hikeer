@@ -204,8 +204,19 @@ export function RouteMap({
     );
   }
 
+  /*
+   * ⚠ `isolate` 不能去掉。
+   *
+   * Leaflet 内部面板自带 z-index（pane 400、control 800），而地图容器
+   * 默认 z-index:auto、不创建层叠上下文 —— 这些面板会**逃到根层叠上下文**，
+   * 盖住 sticky 头栏（z-30）和 TripBar（z-10）。
+   *
+   * 症状：滚动列表时卡片里的地图和署名压到顶部吸顶栏上面，看起来像"页面花了"。
+   * 实测 elementFromPoint(200,45)（本该是头栏）返回的是
+   * leaflet-control-attribution（z=800）。
+   */
   return (
-    <div className="relative overflow-hidden rounded-lg border border-line" style={{ height }}>
+    <div className="relative isolate overflow-hidden rounded-lg border border-line" style={{ height }}>
       <div ref={holder} className="h-full w-full bg-paper" />
       <div className="pointer-events-none absolute left-2 top-2 z-[400] rounded-md bg-card/92 px-2 py-1 text-[10px] leading-tight text-ink-soft shadow-sm backdrop-blur">
         <span className="font-medium">{name}</span>

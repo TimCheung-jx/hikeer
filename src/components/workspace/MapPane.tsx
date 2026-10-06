@@ -440,8 +440,13 @@ export function MapPane({
 
   const activePoint = activeKm !== null ? pointAtKm(profile, activeKm) : null;
 
+  /*
+   * `isolate` 不能去掉：Leaflet 内部面板自带 z-index（pane 400 / control 800），
+   * 而地图容器默认不创建层叠上下文 —— 它们会逃到根层叠上下文，
+   * 盖住 sticky 头栏（z-30）和 TripBar（z-10）。
+   */
   return (
-    <div className="relative h-full w-full overflow-hidden rounded-lg border border-line bg-white">
+    <div className="relative isolate h-full w-full overflow-hidden rounded-lg border border-line bg-white">
       <div ref={holder} className="h-full w-full" />
 
       {/* 图层切换 */}

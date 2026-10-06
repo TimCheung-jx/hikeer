@@ -51,6 +51,17 @@ function attachErrorCollector(page: Page): void {
     const text = msg.text();
     // 开发模式下 Next 会为缺 favicon 之类的东西报 404，那是噪音
     if (/favicon|_next\/static.*404/i.test(text)) return;
+    /*
+     * 机器断网造成的传输层错误，与应用无关。
+     *
+     * 实测这台机器的网络不稳（GitHub 推送连失败三次），跑测试时浏览器会随
+     * Wi-Fi 抖动报 ERR_NETWORK_CHANGED，把"全部路线页零控制台错误"整条打红 ——
+     * 而应用本身是干净的（单独复测三条路线 0 错误）。
+     *
+     * 只放行**明确表示本机失去连接**的两类。ERR_CONNECTION_REFUSED、
+     * ERR_NAME_NOT_RESOLVED 之类不放行 —— 那些可能是真的配置错了。
+     */
+    if (/net::ERR_NETWORK_CHANGED|net::ERR_INTERNET_DISCONNECTED/.test(text)) return;
     consoleErrors.push(text.slice(0, 300));
   });
   page.on("pageerror", (err) => {
@@ -571,6 +582,72 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
       assert.deepEqual(r.hits, [], `${width}px 剖面文字重叠：${r.hits.join(" / ")}`);
       assert.deepEqual(r.inBand, [], `${width}px 有文字压进坡度带：${r.inBand.join(" / ")}`);
 
+      await page.close();
+    }
+  });
+
+  /*
+   * Leaflet 的 z-index 必须被关在地图容器内。
+   *
+   * 用户的手机录屏暴露了这个 bug：滚动路线列表时，卡片里的地图和
+   * 署名（leaflet-control, z-index 800）**压到了吸顶头栏上面**，
+   * 整块顶部看起来"花了"。
+   *
+   * 根因：地图容器默认 z-index:auto、不创建层叠上下文，
+   * Leaflet 内部的 pane(400) / control(800) 于是逃到**根层叠上下文**，
+   * 直接盖过 sticky 头栏（z-30）和 TripBar（z-10）。
+   *
+   * 修法是给容器加 `isolation: isolate`。这条测试问浏览器
+   * "头栏位置最上层是谁" —— 只要答案里出现 leaflet，就是回归了。
+   */
+  test("Leaflet 不越出地图容器（头栏不被地图盖住）", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    for (const width of [390, 1440]) {
+      const page = await browser!.newPage({ viewport: { width, height: 844 } });
+      attachErrorCollector(page);
+      await page.goto(`${BASE}/?browse=1`, { waitUntil: "domcontentloaded" });
+      await page.waitForTimeout(6000);
+      // 滚动到卡片穿到吸顶栏下面，正是出问题的那一屏
+      await page.evaluate(() => window.scrollTo(0, 480));
+      await page.waitForTimeout(900);
+
+      const r = await page.evaluate(() => {
+        const header = document.querySelector("header");
+        const box = header?.getBoundingClientRect();
+        if (!box) return { missing: true } as const;
+        // 头栏区域取几个点，问最上层是谁
+        const pts: [number, number][] = [
+          [box.width * 0.5, box.top + box.height * 0.5],
+          [box.width * 0.15, box.top + box.height * 0.4],
+          [box.width * 0.85, box.top + box.height * 0.6],
+        ];
+        return {
+          hits: pts
+            .map(([x, y]) => document.elementFromPoint(x, y))
+            .filter(Boolean)
+            .map((e) => (e as HTMLElement).className?.toString().slice(0, 60) ?? ""),
+          // TripBar 区域也查一遍
+          trip: (() => {
+            const bar = document.querySelector('div.sticky[class*="top-"]');
+            const b = bar?.getBoundingClientRect();
+            if (!b) return [];
+            return [
+              document.elementFromPoint(b.width * 0.5, b.top + 20),
+              document.elementFromPoint(b.width * 0.2, b.top + 40),
+            ]
+              .filter(Boolean)
+              .map((e) => (e as HTMLElement).className?.toString().slice(0, 60) ?? "");
+          })(),
+        };
+      });
+
+      assert.ok(!("missing" in r), `${width}px：找不到头栏`);
+      const leaked = [...r.hits, ...r.trip].filter((c) => c.includes("leaflet"));
+      assert.deepEqual(
+        leaked,
+        [],
+        `${width}px：Leaflet 元素跑到了头栏/TripBar 上层 —— ${leaked.join(" / ")}`,
+      );
       await page.close();
     }
   });
