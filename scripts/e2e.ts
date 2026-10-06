@@ -576,6 +576,59 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
   });
 
   /*
+   * 滚动模型：移动端整页滚，桌面端固定一屏。
+   *
+   * 这是被真实反馈逼出来的。原来无条件 `h-screen overflow-hidden`，
+   * 在 iPhone 390×844 上实测：地图+剖面吃掉 515px，右栏只剩 **59px**，
+   * 而右栏有 3774px 内容要塞进这 59px 里滚 —— 用户的原话是
+   * "有的内容冻结，有的内容滑动，不协调"。
+   *
+   * 所以两种模式的边界必须钉死：小于 xl 交给整页滚动，xl 及以上才分栏。
+   * 断言的是**滚动归属**，不是具体像素 —— 版式可以调，但"内容区被压成一条缝"
+   * 这种结构性问题不该再出现。
+   */
+  test("滚动模型：移动端整页滚，桌面端固定一屏", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+
+    const probe = async (width: number) => {
+      const page = await browser!.newPage({ viewport: { width, height: 844 } });
+      attachErrorCollector(page);
+      await page.goto(`${BASE}/route/yubeng`, { waitUntil: "domcontentloaded" });
+      await page.waitForTimeout(5000);
+      const r = await page.evaluate(() => {
+        const kpi = [...document.querySelectorAll("div")].find(
+          (d) => d.textContent?.trim() === "总里程",
+        );
+        let box = kpi as HTMLElement | null;
+        while (box && getComputedStyle(box).overflowY !== "auto") box = box.parentElement;
+        return {
+          pageScrollable: document.documentElement.scrollHeight > window.innerHeight + 2,
+          innerScroll: box ? box.scrollHeight - box.clientHeight : 0,
+          boxHeight: box?.clientHeight ?? null,
+          mapHeight: Math.round(
+            document.querySelector(".leaflet-container")?.getBoundingClientRect().height ?? 0,
+          ),
+        };
+      });
+      await page.close();
+      return r;
+    };
+
+    const mobile = await probe(390);
+    assert.ok(mobile.pageScrollable, "移动端应当整页滚动");
+    assert.equal(mobile.innerScroll, 0, `移动端内容区不该有内部滚动（溢出 ${mobile.innerScroll}px）`);
+    assert.ok(mobile.mapHeight > 200, `移动端地图高度只有 ${mobile.mapHeight}px`);
+
+    const desktop = await probe(1440);
+    assert.ok(!desktop.pageScrollable, "桌面端应当是固定一屏");
+    assert.ok(desktop.innerScroll > 500, `桌面端内容区应当内部滚动（实测溢出 ${desktop.innerScroll}px）`);
+    assert.ok(
+      (desktop.boxHeight ?? 0) > 400,
+      `桌面端内容区可视高度只有 ${desktop.boxHeight}px，太窄`,
+    );
+  });
+
+  /*
    * **每一条**路线页都要零错误。
    *
    * 这条是被真实漏检逼出来的：原来只测 `/route/kailash-kora` 一条，

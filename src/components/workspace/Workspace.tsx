@@ -103,7 +103,17 @@ export function Workspace({
   };
 
   return (
-    <div className="flex h-screen flex-col overflow-hidden bg-paper">
+    /*
+       * ⚠ 固定一屏只在 xl（≥1280）成立。
+       *
+       * 原来无条件 `h-screen overflow-hidden`，在手机上就把地图+剖面
+       * 钉死在顶部（实测 iPhone 390×844：左栏占 515px，右栏只剩 59px），
+       * 而右栏有 3774px 内容要塞进这 59px 里滚 —— 根本没法用。
+       *
+       * 移动端改回**正常文档流 + 整页滚动**：地图 → 剖面 → 内容依次排下去，
+       * 手指滑动就是滚页面，不存在"有的冻结有的滑动"。
+       */
+      <div className="flex min-h-screen flex-col bg-paper xl:h-screen xl:overflow-hidden">
       {/* ─────────── 全局顶栏（规范 §2） ─────────── */}
       <header className="shrink-0 border-b border-line bg-white">
         <div className="flex items-center gap-3 px-5 py-2.5">
@@ -167,8 +177,8 @@ export function Workspace({
       {/* ─────────── 双栏 ─────────── */}
       <div className="flex min-h-0 flex-1 flex-col xl:flex-row">
         {/* 左栏：空间上下文，常驻不滚 */}
-        <div className="flex min-h-0 shrink-0 flex-col gap-2.5 border-b border-line p-2.5 xl:h-full xl:w-[55%] xl:border-b-0 xl:border-r">
-          <div className="h-[46vh] min-h-[280px] xl:h-auto xl:min-h-0 xl:flex-[65]">
+        <div className="flex shrink-0 flex-col gap-2.5 border-b border-line p-2.5 xl:h-full xl:min-h-0 xl:w-[55%] xl:border-b-0 xl:border-r">
+          <div className="h-[46vh] min-h-[260px] shrink-0 xl:h-auto xl:min-h-0 xl:flex-[65]">
             <MapPane
               geometry={route.geometry}
               profile={profile}
@@ -181,7 +191,7 @@ export function Workspace({
               routeName={route.name}
             />
           </div>
-          <div className="h-[24vh] min-h-[180px] xl:h-auto xl:min-h-0 xl:flex-[35]">
+          <div className="h-[26vh] min-h-[190px] shrink-0 xl:h-auto xl:min-h-0 xl:flex-[35]">
             <ProfilePane
               profile={profile}
               milestones={milestones}
@@ -194,7 +204,11 @@ export function Workspace({
         </div>
 
         {/* 右栏：决策内容，独立滚动 */}
-        <div className="min-h-0 flex-1 space-y-3 overflow-y-auto p-3">
+        {/*
+            右栏：内部滚动**只在 xl**。
+            移动端交给整页滚动 —— 否则又变成"上面的固定、下面的在小框里滚"。
+          */}
+        <div className="space-y-3 p-3 xl:min-h-0 xl:flex-1 xl:overflow-y-auto">
           {riskSlot}
           {kpiSlot}
 
