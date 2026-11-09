@@ -230,7 +230,17 @@ export function MapPane({
         resetLeafletContainer(holder.current);
 
         const map = L.map(holder.current, {
-          zoomControl: true,
+          /*
+            缩放按钮**不用 Leaflet 自带的**。
+
+            自带的会被钉在 top-left 的 10px 处，而那里正好是路线名牌的位置 ——
+            两者曾经完全叠在一起（实测：都在 x=21 / y=77）。更麻烦的是它的尺寸
+            由 Leaflet 的 CSS 决定，改名牌位置就得赌它多高，换个字体就错位。
+
+            改成自己渲染（见下面 render 里的纵向布局），把名牌和按钮放进同一个
+            flex 列：**结构上就不可能再重叠**，也不依赖任何魔数间距。
+          */
+          zoomControl: false,
           scrollWheelZoom: true, // 桌面端可以滚轮缩放，符合仪表盘预期
           attributionControl: true,
         });
@@ -465,17 +475,82 @@ export function MapPane({
         ))}
       </div>
 
-      {/* 左上：路线名 + 几何来源 */}
-      <div className="pointer-events-none absolute left-2.5 top-2.5 z-[400] max-w-[60%] rounded-lg border border-line bg-white/95 px-2.5 py-1.5 shadow-[var(--shadow-card)] backdrop-blur">
-        <div className="truncate text-[12px] font-semibold text-ink">{routeName}</div>
-        <div className="text-[10px] text-ink-faint">
-          {geometry.quality === "osm_relation"
-            ? "实测测绘轨迹"
-            : geometry.quality === "osm_routed"
-              ? "沿实测山径求解"
-              : "点位示意连线（非实际路径）"}
+      {/*
+        左上：路线名 + 几何来源 + 缩放按钮，**同一个纵向 flex 列**。
+
+        为什么放在一列里：这两样以前各自绝对定位，结果完全叠在一起
+        （Leaflet 的 zoom 控件和我方名牌都在 top-left 10px 处）。
+        放进同一个 normal-flow 列之后，名牌换行变高也好、字体变化也好，
+        下面的按钮会自动跟着走 —— 结构上不可能重叠，不需要猜偏移量。
+
+        宽度上限留出右上角图层切换器的位置（约 177px），否则长路线名会压过去。
+      */}
+      <div className="pointer-events-none absolute left-2.5 top-2.5 z-[400] flex max-w-[calc(100%-13rem)] flex-col items-start gap-1.5">
+        <div
+          data-map-overlay="name"
+          className="rounded-lg border border-line bg-white/95 px-2.5 py-1.5 shadow-[var(--shadow-card)] backdrop-blur"
+        >
+          <div className="truncate text-[12px] font-semibold text-ink">{routeName}</div>
+          <div className="text-[10px] text-ink-faint">
+            {/*
+              ⚠ 最后一档必须区分「点位示意」与「完全没有轨迹」。
+              原先是二元判断，quality=none 会落进"点位示意连线"——
+              而那时地图上根本没有线，等于告诉用户"有一条示意线"。
+            */}
+            {geometry.quality === "official_gis"
+              ? "官方开放数据轨迹"
+              : geometry.quality === "osm_relation"
+                ? "实测测绘轨迹"
+                : geometry.quality === "osm_routed"
+                  ? "沿实测山径求解"
+                  : geometry.quality === "osm_waypoints"
+                    ? "点位示意连线（非实际路径）"
+                    : "无轨迹数据"}
+          </div>
         </div>
+
+        {/* 只有地图就绪后按钮才有意义 */}
+        {mapReady && (
+          <div
+            data-map-overlay="zoom"
+            className="pointer-events-auto flex flex-col overflow-hidden rounded-lg border border-line bg-white/95 shadow-[var(--shadow-card)] backdrop-blur"
+          >
+            <button
+              type="button"
+              onClick={() => mapRef.current?.zoomIn()}
+              aria-label="放大"
+              title="放大"
+              className="flex h-8 w-8 items-center justify-center text-[17px] font-medium leading-none text-ink-soft transition hover:bg-paper hover:text-ink"
+            >
+              +
+            </button>
+            <span className="mx-1.5 h-px bg-line" aria-hidden />
+            <button
+              type="button"
+              onClick={() => mapRef.current?.zoomOut()}
+              aria-label="缩小"
+              title="缩小"
+              className="flex h-8 w-8 items-center justify-center text-[17px] font-medium leading-none text-ink-soft transition hover:bg-paper hover:text-ink"
+            >
+              −
+            </button>
+          </div>
+        )}
       </div>
+
+      {/*
+        非 OSM 来源的轨迹必须在地图上署名。
+
+        `geometry.attribution` 这个字段一直存在，但此前**没有任何地方渲染它** ——
+        等于许可要求写了却没人执行。官方开放数据（香港渔护署 / CSDI）尤其不能漏，
+        它的开放许可本来就以"注明出处"为前提。
+        OSM 来源不用重复：Leaflet 的 attribution 控件已经署了 OpenStreetMap。
+      */}
+      {geometry.quality === "official_gis" && (
+        <div className="pointer-events-none absolute bottom-2.5 left-1/2 z-[400] -translate-x-1/2 whitespace-nowrap rounded bg-white/85 px-2 py-0.5 text-[10px] text-ink-faint shadow-sm backdrop-blur">
+          轨迹 © 漁農自然護理署 / 空間數據共享平台 CSDI（香港政府開放數據）
+        </div>
+      )}
 
       {/*
         降级提示。

@@ -12,8 +12,10 @@ import { RouteCard } from "@/components/RouteCard";
 import { TripBar } from "@/components/TripBar";
 import { fetchWeather, weatherAnchor, type WeatherDay } from "@/components/WeatherStrip";
 import { availabilityFor, type Availability } from "@/lib/availability";
+import { countReportsByRoute } from "@/lib/community/db";
 import { getAllRoutes, getMeta, getRouteById, queryRoutes } from "@/lib/db";
 import { computeFacets } from "@/lib/facets";
+import { shortDateTime } from "@/lib/display";
 import { isFilterEmpty, parseFilter } from "@/lib/filter";
 import {
   MAX_COMPARE,
@@ -51,6 +53,9 @@ export default async function Page({
   const allRoutes = getAllRoutes();
 
   if (allRoutes.length === 0) return <NoData />;
+
+  // 一次取全部计数，避免每张卡片各查一次库
+  const reportCounts = countReportsByRoute();
 
   const q = first(sp.q)?.trim() ?? "";
   const browse = first(sp.browse) === "1";
@@ -172,8 +177,8 @@ export default async function Page({
           <p className="text-[12.5px] text-ink-faint">
             <span className="font-mono tabular-nums text-ink-soft">{routes.length}</span> 条路线
             {ingestedAt && (
-              <span className="ml-2 text-[11px]">
-                · 数据更新于 {ingestedAt.slice(0, 10).replaceAll("-", ".")}
+              <span className="ml-2 text-[11px]" title="源数据变化时会自动重建索引，无需手动操作">
+                · 索引更新于 {shortDateTime(ingestedAt)}
               </span>
             )}
           </p>
@@ -196,6 +201,7 @@ export default async function Page({
                   availability={availOf(route.id)}
                   weather={weatherByRoute.get(route.id)?.days ?? null}
                   weatherLabel={weatherByRoute.get(route.id)?.label}
+                  reportCount={reportCounts[route.id] ?? 0}
                 />
               );
             })}
@@ -203,7 +209,7 @@ export default async function Page({
         )}
 
         <footer className="mt-12 border-t border-line-soft pt-5 text-[11px] leading-relaxed text-ink-faint">
-          hikeer · 高原徒步路线情报。所有信息来自公开来源并逐条可回溯；标「未核实」的字段表示我们
+          hikeer · 徒步路线情报。所有信息来自公开来源并逐条可回溯；标「未核实」的字段表示我们
           没能找到可靠出处，请勿理解为「没问题」。轨迹与点位数据 © OpenStreetMap contributors（ODbL），
           地形高程 © Open-Meteo / Copernicus DEM。
         </footer>
@@ -227,7 +233,22 @@ export default async function Page({
  * 而"点一下看看会发生什么"是最低成本的引导。
  */
 function Landing({ allRoutes, sp }: { allRoutes: Route[]; sp: SearchParams }) {
-  const samples = ["雨崩", "冈仁波齐", "贡嘎", "虎跳峡"]
+  /*
+    首屏那句"覆盖 N 个地区"由数据算，不再写死"云南 / 川西 / 西藏"。
+    路线库扩到全国后，任何写死的地区清单都会立刻过期 ——
+    而这句是用户看到的第一句话，不值得让它说谎。
+  */
+  const regionsCovered = new Set(allRoutes.map((r) => r.location.regionGroup)).size;
+
+  /*
+    落地页的建议必须**优先给现在能去的线**。
+
+    原先这四条是雨崩 / 冈仁波齐 / 贡嘎 / 虎跳峡 —— 其中三条当前不是「正常开放」。
+    用户点进去第一眼看到「不可进入」，会以为整个库都是这个样子；
+    而这恰好是他要求扩库的原因（"很多路线都是官方禁止进入"）。
+    所以改成 3 条开放 + 1 条经典高原线，兼顾"现在能去"和"这个产品原本擅长什么"。
+  */
+  const samples = ["麦理浩径", "古蜀道", "武功山", "冈仁波齐"]
     .map((name) => allRoutes.find((r) => r.name.includes(name)))
     .filter((r): r is Route => Boolean(r));
 
@@ -251,7 +272,8 @@ function Landing({ allRoutes, sp }: { allRoutes: Route[]; sp: SearchParams }) {
           循此苦旅，以达繁星。
         </h1>
         <p className="mt-3 max-w-[620px] text-center text-[14px] leading-relaxed text-ink-faint">
-          收录 {allRoutes.length} 条云南 / 川西 / 西藏高危高原路线 · 官方公告与准入状态逐条可溯
+          收录 {allRoutes.length} 条热门徒步路线 · 覆盖 {regionsCovered} 个地区 ·
+          官方公告与准入状态逐条可溯
         </p>
 
         {/* §3.3 统一搜索容器 */}
@@ -350,7 +372,7 @@ function EmptyResult() {
     <div className="rounded-2xl border border-dashed border-line px-6 py-14 text-center">
       <p className="text-[15px] text-ink-soft">这个组合下没有路线</p>
       <p className="mt-1.5 text-[12.5px] text-ink-faint">
-        试试放宽一个条件 —— 高原长线本来就不多
+        试试放宽一个条件 —— 又长又开放的线本来就不多
       </p>
       <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
         {suggestions.map((s) => (

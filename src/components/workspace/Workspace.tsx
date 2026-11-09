@@ -43,6 +43,8 @@ interface Props {
   kpiSlot: ReactNode;
   policySlot: ReactNode;
   sourcesSlot: ReactNode;
+  /** 实测分区。插在装备之后、来源之前 —— 位置理由见 CommunitySection 的注释 */
+  communitySlot?: ReactNode;
 }
 
 export function Workspace({
@@ -55,6 +57,7 @@ export function Workspace({
   kpiSlot,
   policySlot,
   sourcesSlot,
+  communitySlot,
 }: Props) {
   const [activeKm, setActiveKm] = useState<number | null>(null);
   const [activeDay, setActiveDay] = useState<number | null>(null);
@@ -271,6 +274,13 @@ export function Workspace({
             <SectionTitle title="装备准备度" hint={`${route.experience.gearEssential.length} 项`} />
             <GearPanel routeId={route.id} routeName={route.name} items={route.experience.gearEssential} />
           </section>
+
+          {/*
+            实测 —— **必须**排在有出处的硬情报之后。
+            若提到「准入与许可」上面，读者会先读到"我 10 月 15 号进去了"、
+            后读到"这条线当前禁止进入"；顺序反过来，结论就反过来了。
+          */}
+          {communitySlot}
 
           {/* §3.7 来源 */}
           {sourcesSlot}

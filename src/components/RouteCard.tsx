@@ -4,7 +4,7 @@ import { ElevationChart } from "@/components/ElevationChart";
 import { RouteMap } from "@/components/RouteMap";
 import { WeatherMini, type WeatherDay } from "@/components/WeatherStrip";
 import type { Availability } from "@/lib/availability";
-import { VERDICT_META } from "@/lib/availability";
+import { OPEN_ENDED_TRUST_DAYS, VERDICT_META, daysSinceVerification } from "@/lib/availability";
 import { altShort, ascent, days as fmtDays, km, permitSummary } from "@/lib/display";
 import type { Route } from "@/lib/schema";
 
@@ -39,6 +39,11 @@ interface Props {
   weather?: WeatherDay[] | null;
   /** 天气锚点名称，用于说明这是哪里的预报 */
   weatherLabel?: string;
+  /**
+   * 公开实测条数。只统计**任何人（含未登录）都能读到**的那些，
+   * 所以在卡片上出现的数字，点进去一定看得到 —— 见 db.countReportsByRoute。
+   */
+  reportCount?: number;
 }
 
 export function RouteCard({
@@ -50,6 +55,7 @@ export function RouteCard({
   availability,
   weather,
   weatherLabel,
+  reportCount = 0,
 }: Props) {
   const { intensity, location, experience, provenance, geometry } = route;
   const isOpen = route.permit.status === "open";
@@ -195,8 +201,33 @@ export function RouteCard({
             可信度{" "}
             {provenance.confidence === "high" ? "高" : provenance.confidence === "medium" ? "中" : "低"}
             <span className="font-mono tabular-nums">{provenance.sources.length} 源</span>
+            {/*
+              「可信度」是抓取当时的判断，不是永久属性 —— 必须把它的年龄一起露出来。
+
+              尤其是 `open` 状态：超过 90 天未核实，判定会降级成「无法判断」。
+              如果卡片上只写「可信度 中 13 源」，用户会以为"可以进"，
+              进工作台才看到"无法判断"，那看起来像 bug 而不像纪律。
+              把年龄放在这里，降级就有了可见的原因。
+            */}
+            <VerifyAge lastVerifiedAt={provenance.lastVerifiedAt} />
             {provenance.needsReview && <span className="text-warn">⚑ 待核实</span>}
             {!isOpen && geometry.quality === "none" && <span>· 无轨迹</span>}
+
+            {/*
+              实测条数。**刻意用中性灰底，不用可信度那套红黄绿。**
+              两者若长得像，用户就分不清"这条线情报可靠"和"有人在下面聊过"——
+              而"实测不入情报层"正是这个功能的立身之本。
+            */}
+            {reportCount > 0 && (
+              <>
+                <span className="text-ink-faint/40" aria-hidden>
+                  |
+                </span>
+                <span className="rounded bg-paper px-1.5 py-0.5 font-medium text-ink-soft">
+                  <span className="font-mono tabular-nums">{reportCount}</span> 条实测
+                </span>
+              </>
+            )}
           </span>
 
           <span className="flex items-center gap-2">
@@ -224,4 +255,32 @@ export function RouteCard({
 
     </article>
   );
+}
+
+/**
+ * 核实年龄。
+ *
+ * 为什么必须显示：判定引擎里 `open` 状态有 90 天保鲜期，过期后结论从
+ * 「可以进入」降级为「无法判断」。如果卡片上只写「可信度 中」，
+ * 用户会以为这条线现在能进，进工作台却看到"无法判断"——那看起来像 bug。
+ * 把年龄露出来，那个降级就有了可见的原因。
+ *
+ * 阈值复用 availability.ts 的 `OPEN_ENDED_TRUST_DAYS`，**不另设一个数** ——
+ * 两处各写一个 90，改的时候必然只改一处。
+ */
+function VerifyAge({ lastVerifiedAt }: { lastVerifiedAt: string }) {
+  const age = daysSinceVerification(lastVerifiedAt);
+  if (age < 0) return null;
+
+  if (age > OPEN_ENDED_TRUST_DAYS) {
+    return (
+      <span
+        className="text-warn"
+        title={`超过 ${OPEN_ENDED_TRUST_DAYS} 天未核实：开放状态会被降级为「无法判断」，封禁类状态仍按保守方向取值`}
+      >
+        · 核实已过期 {age} 天
+      </span>
+    );
+  }
+  return <span className="text-ink-faint/80">· {age} 天前核实</span>;
 }

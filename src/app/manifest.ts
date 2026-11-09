@@ -28,10 +28,10 @@ import type { MetadataRoute } from "next";
  */
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "hikeer · 高原徒步决策引擎",
+    name: "hikeer · 徒步路线决策引擎",
     short_name: "hikeer",
     description:
-      "云南 / 川西 / 西藏高海拔徒步路线的准入判定、地形剖面与全链路溯源",
+      "热门徒步路线的准入判定、地形剖面与全链路溯源",
     start_url: "/",
     scope: "/",
     display: "standalone",

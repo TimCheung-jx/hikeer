@@ -188,3 +188,26 @@ export function permitSummary(route: {
   return { tone: "unknown", text: "准入状态未核实", link: null };
 }
 
+
+/**
+ * ISO 时间 → 「2026.10.19 23:47」（本机时区）。
+ *
+ * 为什么需要它：数据可能一天内更新多次，只显示日期的话
+ * "数据更新于 2026.10.19" 这一行**根本分不清是今天早上还是刚才** ——
+ * 而那正是判断"我看到的是不是最新数据"的唯一线索。
+ *
+ * 只在服务端组件里用（服务端时区即本机时区），因此不存在 hydration 不一致。
+ */
+export function shortDateTime(iso: string | null): string {
+  if (!iso) return UNKNOWN;
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return UNKNOWN;
+
+  const p = (n: number) => String(n).padStart(2, "0");
+  return (
+    `${d.getFullYear()}.${p(d.getMonth() + 1)}.${p(d.getDate())} ` +
+    `${p(d.getHours())}:${p(d.getMinutes())}`
+  );
+}
+
+

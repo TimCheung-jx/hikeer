@@ -21,8 +21,15 @@
  * App Router 不会在客户端重新执行服务端组件，不存在两端渲染不一致的问题。
  */
 
+/*
+  归属文案必须覆盖两种轨迹来源（v1.7）。
+
+  原先只写 "© OpenStreetMap contributors" —— 香港两条线的轨迹其实来自
+  渔护署的官方开放数据，统一署 OSM 既错标版权、也抹掉了真正该署名的发布机构。
+  逐条的真实出处写在 `geometry.sources` 里，地图上另有专门署名条。
+*/
 const DATA_CREDIT =
-  "轨迹与点位 © OpenStreetMap contributors（ODbL） · 地形高程 © Open-Meteo / Copernicus DEM";
+  "轨迹与点位 © OpenStreetMap contributors（ODbL）或官方开放数据（香港渔护署 / CSDI，逐条标注） · 地形高程 © Open-Meteo / Copernicus DEM";
 
 export function SiteFooter({ variant = "full" }: { variant?: "full" | "bar" }) {
   const year = new Date().getFullYear();

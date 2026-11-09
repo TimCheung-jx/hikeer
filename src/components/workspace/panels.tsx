@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 import type { Availability, RecommendedWindow } from "@/lib/availability";
-import { VERDICT_META } from "@/lib/availability";
+import { OPEN_ENDED_TRUST_DAYS, VERDICT_META, daysSinceVerification } from "@/lib/availability";
 import { shortDate } from "@/lib/display";
 import { SourceList } from "@/components/SourceList";
 import type { Route } from "@/lib/schema";
@@ -208,6 +208,7 @@ export function SourcesCard({ route }: { route: Route }) {
     Math.floor((today.getTime() - new Date(iso).getTime()) / 86_400_000);
 
   const staleCount = provenance.sources.filter((s) => ageDays(s.fetchedAt) > staleAfterDays).length;
+  const verifyAge = daysSinceVerification(provenance.lastVerifiedAt);
 
   return (
     <section className="rounded-lg border border-line bg-white p-3.5 shadow-[var(--shadow-card)]">
@@ -217,8 +218,25 @@ export function SourcesCard({ route }: { route: Route }) {
         </h2>
         <span className="text-[12px] text-ink-faint">
           共 {provenance.sources.length} 条 · 最近核实 {shortDate(provenance.lastVerifiedAt)}
+          <span className={verifyAge > OPEN_ENDED_TRUST_DAYS ? "text-warn" : ""}>
+            （{verifyAge} 天前）
+          </span>
         </span>
       </div>
+
+      {/*
+        核实年龄直接决定判定能断言到多远。
+        超过保鲜期后，标为「正常开放」的线会被降级成「无法判断」——
+        这个后果用户看不见原因就会当成 bug，所以在这里说清楚。
+      */}
+      {verifyAge > OPEN_ENDED_TRUST_DAYS && (
+        <p className="mb-2 rounded-md border border-warn/25 bg-warn-soft px-2.5 py-1.5 text-[11.5px] leading-relaxed text-warn">
+          核实已超过 {OPEN_ENDED_TRUST_DAYS} 天。
+          标为「正常开放」的路线，超出这个期限后的日期会被判为
+          <b className="font-medium">「无法判断」</b> —— 开放状态可能已经变化。
+          封禁 / 管控类状态不受影响，仍按保守方向取值。
+        </p>
+      )}
 
       {/*
         只展开最新 3 条，其余折叠。

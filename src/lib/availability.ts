@@ -180,6 +180,54 @@ export function windowState(route: Route, w: TimeWindow, iso: string): SpanState
   return sinceVerified <= OPEN_ENDED_TRUST_DAYS ? "applies" : "stale";
 }
 
+/**
+ * 核实距今多少天。
+ *
+ * 收拢成一处，是因为这个减法在界面里出现了三遍（卡片、来源区、准入徽标），
+ * 而三遍各自用不同的基准（`new Date()` / 字符串日期 / UTC 解析）
+ * 迟早会算出不同的天数 —— 这个项目已经为"同一份事实抄两遍"付过代价
+ * （docs/PRD.md §9 ②）。所有"核实过期了没有"的判断都走这里。
+ */
+export function daysSinceVerification(lastVerifiedAt: string, now: number = Date.now()): number {
+  const verified = new Date(`${lastVerifiedAt}T00:00:00Z`).getTime();
+  if (!Number.isFinite(verified)) return 0;
+  return Math.floor((now - verified) / 86_400_000);
+}
+
+/**
+ * 「正常开放」这个结论本身有没有过期。
+ *
+ * ── 为什么必须有这一条 ──
+ *
+ * 在那 90 天保鲜期之前，它只作用于 `windows` 里**没有结束日期的时段**，
+ * 而 `permit.status` 是不带日期的 —— 于是 `open` 成了一个**永不过期**的结论：
+ * 一条 2026 年核实为"正常开放"的线，到 2029 年仍然报「✓ 可以进入」，
+ * 不管它在这期间有没有被封闭。
+ *
+ * ── 为什么只让 `open` 过期 ──
+ *
+ * 15 条里只有 `managed` / `forbidden` / `open` 会直接参与定级：
+ *   · managed / forbidden 过期后给出的仍然是"需手续/别去" —— 保守方向，错得安全
+ *   · **open 过期后给出的却是"可以进"** —— 这正是产品自己划定的危险方向：
+ *     "误判「能去」的代价是罚款、救援费自担、事故无保障；
+ *      误判「不能去」只是少去一个地方"（docs/PRD.md §11）
+ *
+ * 所以判据不是"状态旧不旧"，而是**旧了之后会往哪边错**。
+ * 让 managed/forbidden 跟着变成"无法判断"反而会削弱一条本来成立的法律禁令
+ * —— 那正是"法律层面的禁入不会被过期通告削弱"那条规则要防的。
+ *
+ * ── 顺带说明这条规则的边界 ──
+ *
+ * 它**只**在其它一切都说"可以进"时才生效：如果同一天有 blocked 时段命中，
+ * 结论仍然是 blocked；如果常设门槛把它抬到"需手续"，也轮不到它。
+ * 也就是说这个保鲜期只会把「可以进」降级成「无法判断」，
+ * 绝不会把一个更严重的结论说轻。
+ */
+export function openStatusStale(route: Route, iso: string): boolean {
+  if (route.permit.status !== "open") return false;
+  return daysBetween(route.provenance.lastVerifiedAt, iso) > OPEN_ENDED_TRUST_DAYS;
+}
+
 /* ────────────────────────  单日判定  ──────────────────────── */
 
 /**
@@ -280,6 +328,29 @@ export function verdictOnDate(route: Route, iso: string): DayVerdict {
         `这条线在最后一次核实（${ref}）时仍处于关闭或管控状态，` +
         `那次核实距你的出发日已有 ${gap} 天（超过 ${OPEN_ENDED_TRUST_DAYS} 天），` +
         `我们无法判断是否已经恢复开放`,
+    };
+  }
+
+  /*
+    ④ 「可以进」这个结论本身也会过期。
+
+    放在最后：只有在①②③都没有给出更严重的结论、
+    且常设门槛也没有把它抬到「需手续」时，才轮到这里。
+    因此这个保鲜期**只会把 open 降级成 unknown**，
+    不可能把任何一个更严重的结论说轻。
+  */
+  if (definite === LEVEL.open && openStatusStale(route, iso)) {
+    const ref = route.provenance.lastVerifiedAt;
+    const gap = daysBetween(ref, iso);
+    return {
+      date: iso,
+      verdict: "unknown",
+      hits,
+      staleHits,
+      unknownReason:
+        `这条线最后一次核实「正常开放」是在 ${ref}，` +
+        `距你的出发日已有 ${gap} 天（超过 ${OPEN_ENDED_TRUST_DAYS} 天）。` +
+        `开放状态可能已经变化，我们不知道它现在是否仍然开放`,
     };
   }
 

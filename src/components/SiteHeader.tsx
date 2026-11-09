@@ -47,7 +47,7 @@ export function SiteHeader({
         <div className="flex shrink-0 items-center gap-2.5">
           <Logo size="sm" />
           <span className="hidden rounded-full border border-line bg-card px-2 py-0.5 text-[11px] text-ink-faint sm:inline">
-            高原徒步决策引擎
+            徒步路线决策引擎
           </span>
         </div>
 

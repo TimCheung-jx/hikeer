@@ -3,11 +3,18 @@ import { notFound } from "next/navigation";
 import { PermitRequirements } from "@/components/PermitRequirements";
 import { Tag, TagRow } from "@/components/Tag";
 import { fetchWeather, weatherAnchor } from "@/components/WeatherStrip";
+import { CommunitySection } from "@/components/community/CommunitySection";
 import { Workspace } from "@/components/workspace/Workspace";
 import { KpiGrid, RiskBanner, SourcesCard } from "@/components/workspace/panels";
-import { availabilityFor, recommendedWindows } from "@/lib/availability";
+import {
+  OPEN_ENDED_TRUST_DAYS,
+  availabilityFor,
+  daysSinceVerification,
+  recommendedWindows,
+} from "@/lib/availability";
+import { buildCommunityView } from "@/lib/community/view";
 import { getRouteById } from "@/lib/db";
-import { permitSummary } from "@/lib/display";
+import { permitSummary, shortDate } from "@/lib/display";
 import { GUIDE_LABEL, PERMIT_STATUS_LABEL, permitStatusSeverity, type Route } from "@/lib/schema";
 
 /**
@@ -57,6 +64,7 @@ export default async function RouteWorkspacePage({
   /* ── 服务端渲染的右栏面板 ── */
   const riskSlot = (
     <RiskBanner
+      key="risk"
       route={route}
       availability={availability}
       windows={windows}
@@ -65,11 +73,18 @@ export default async function RouteWorkspacePage({
     />
   );
 
-  const kpiSlot = <KpiGrid route={route} />;
+  const kpiSlot = <KpiGrid key="kpi" route={route} />;
 
-  const policySlot = <PolicySection route={route} />;
+  const policySlot = <PolicySection key="policy" route={route} />;
 
-  const sourcesSlot = <SourcesCard route={route} />;
+  const sourcesSlot = <SourcesCard key="sources" route={route} />;
+
+  /*
+    实测分区。`buildCommunityView` 内部已经做完鉴权 ——
+    交给客户端组件的数据，都是"这个访客有权看到的东西"。
+  */
+  const community = await buildCommunityView(route);
+  const communitySlot = <CommunitySection key="community" routeId={route.id} data={community} />;
 
   return (
     <Workspace
@@ -82,6 +97,7 @@ export default async function RouteWorkspacePage({
       kpiSlot={kpiSlot}
       policySlot={policySlot}
       sourcesSlot={sourcesSlot}
+      communitySlot={communitySlot}
     />
   );
 }
@@ -101,8 +117,31 @@ function PolicySection({ route }: { route: Route }) {
   const sev = permitStatusSeverity(permit.status);
   const summary = permitSummary(route);
 
-  const tone =
-    sev === "danger" ? "danger" : sev === "warn" ? "warn" : sev === "ok" ? "ok" : "unknown";
+  /*
+    「正常开放」过期后不能继续挂绿勾。
+
+    这一条是界面一致性，不是新逻辑：判定引擎已经把开放状态做了 90 天保鲜期，
+    顶部横幅会报「无法判断」，而这里若还显示一个绿色 ✓ 正常开放，
+    页面自己就自相矛盾了 —— 用户会挑那个绿的相信。
+
+    这与 PRD §9 ③ 记录的那个 bug 同一形态：`statusNeedsAttention(null)`
+    曾把「未核实」渲染成红色警告，方向相反但性质一样 ——
+    **状态过期与状态成立必须是两种视觉**。
+  */
+  const verifiedAge = daysSinceVerification(route.provenance.lastVerifiedAt);
+  const openExpired = permit.status === "open" && verifiedAge > OPEN_ENDED_TRUST_DAYS;
+
+  const tone = openExpired
+    ? "unknown"
+    : sev === "danger"
+      ? "danger"
+      : sev === "warn"
+        ? "warn"
+        : sev === "ok"
+          ? "ok"
+          : "unknown";
+
+  const icon = openExpired ? "?" : sev === "danger" ? "⛔" : sev === "warn" ? "▣" : "✓";
 
   return (
     <section>
@@ -111,14 +150,17 @@ function PolicySection({ route }: { route: Route }) {
           准入与许可
         </h2>
         <TagRow>
-          <Tag tone={tone as "danger"} icon={sev === "danger" ? "⛔" : sev === "warn" ? "▣" : "✓"}>
+          <Tag tone={tone as "danger"} icon={icon}>
             {permit.status ? PERMIT_STATUS_LABEL[permit.status] : "未核实"}
+            {openExpired && <span className="ml-1">（核实已过期）</span>}
           </Tag>
           <Tag tone="muted">{summary.text}</Tag>
         </TagRow>
       </div>
 
       <div className="rounded-lg border border-line bg-white p-3.5 shadow-[var(--shadow-card)]">
+        <StatusBasis route={route} />
+
         {/* 配套要素的键值网格 */}
         <div className="mb-3 grid grid-cols-2 gap-x-4 gap-y-2 border-b border-line-soft pb-3 sm:grid-cols-3">
           {[
@@ -189,5 +231,67 @@ function Fold({ summary, children }: { summary: string; children: React.ReactNod
         {children}
       </p>
     </details>
+  );
+}
+
+/**
+ * 准入状态的依据链
+ * ================
+ *
+ * v1.4 新增 `permit.statusSourceUrl` 之前，"为什么是这个状态"只存在于
+ * `statusNote` 那一段自由文本里 —— 读者读得到，但点不回去，程序也读不到。
+ * 现在状态本身带上了一条可点击、可核实的出处。
+ *
+ * ── 为什么必须允许"未关联" ──
+ *
+ * 15 条里 2 条故意没有关联（贡嘎是"综合判断"，哈巴的报备要求"未见公告原文"）。
+ * 如果为了整齐而给它俩硬指一条，那个链接就是**假的可核查入口** ——
+ * 看起来有出处、点开却是别的公告。所以未关联时如实显示，
+ * 并说明为什么这两类情况关联不了。
+ */
+function StatusBasis({ route }: { route: Route }) {
+  const { permit } = route;
+  const url = permit.statusSourceUrl;
+  const src = url ? route.provenance.sources.find((s) => s.url === url) : undefined;
+
+  if (!permit.status) return null;
+
+  if (!src) {
+    return (
+      <p className="mb-3 border-b border-line-soft pb-2.5 text-[11.5px] leading-relaxed text-ink-faint">
+        <span className="mr-1" aria-hidden>
+          ○
+        </span>
+        状态依据未关联到单一条来源 —— 这个判断由多条公告综合得出，
+        或依据本身只是转述而未见原文。
+        <span className="text-ink-soft">完整依据见下方「为什么是这个状态」。</span>
+      </p>
+    );
+  }
+
+  const age = src.publishedAt ? daysSinceVerification(src.publishedAt) : null;
+
+  return (
+    <p className="mb-3 flex flex-wrap items-baseline gap-x-1.5 border-b border-line-soft pb-2.5 text-[11.5px] leading-relaxed text-ink-faint">
+      <span aria-hidden>◆</span>
+      <span>状态依据：</span>
+      <a
+        href={src.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="max-w-full truncate font-medium text-brand hover:underline"
+        title={src.title}
+      >
+        {src.title}
+      </a>
+      {src.publishedAt ? (
+        <span className="whitespace-nowrap">
+          · 发布于 {shortDate(src.publishedAt)}
+          {age !== null && age >= 0 && <span className="text-ink-faint/80">（{age} 天前）</span>}
+        </span>
+      ) : (
+        <span className="whitespace-nowrap">· 发布时间未标注</span>
+      )}
+    </p>
   );
 }

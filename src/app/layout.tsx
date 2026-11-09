@@ -1,11 +1,14 @@
 import type { Metadata, Viewport } from "next";
 
+import { FreshnessNotice } from "@/components/FreshnessNotice";
+import { ensureFresh, ingestStatus } from "@/lib/freshness";
+
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "hikeer · 高原徒步路线情报",
+  title: "hikeer · 徒步路线情报",
   description:
-    "把散落在游记里的高原徒步情报，变成可筛选、可对比、可回溯出处的结构化数据。",
+    "把散落在游记里的徒步情报，变成可筛选、可对比、可回溯出处的结构化数据。",
   /*
    * iOS Safari 不读 manifest 的 display 字段，它看的是这几个 apple-* 标签。
    * 少了 `appleWebApp`，从主屏幕打开时**仍会带 Safari 的地址栏**，
@@ -47,9 +50,29 @@ export const viewport: Viewport = {
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
+  /*
+    ── 数据自动保鲜（v1.4）──
+
+    放在 layout 而不是各个页面：这里能覆盖所有入口，以后新增页面也不会漏。
+    "需要每个新页面记得加一行"的设计，迟早会漏掉一个。
+
+    它做的是：比对 data/routes/*.json 的修改时间与索引里记录的时间，
+    源数据更新了就自动重建索引。所以**改了 JSON 直接刷新页面即可**，
+    不需要记得跑 pnpm ingest。
+
+    同步调用是刻意的：fs.stat 与 node:sqlite 都是同步 API，数据量很小
+    （15 个文件），异步化只会引入竞态。内部有防抖、并发保护与失败退避，
+    且**永不抛异常** —— 源数据坏了也只是挂一条警告，不会让页面挂掉。
+  */
+  ensureFresh();
+  const freshness = ingestStatus();
+
   return (
     <html lang="zh-CN">
-      <body className="bg-paper text-ink font-sans antialiased">{children}</body>
+      <body className="bg-paper text-ink font-sans antialiased">
+        <FreshnessNotice status={freshness} />
+        {children}
+      </body>
     </html>
   );
 }

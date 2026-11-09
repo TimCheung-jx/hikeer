@@ -26,7 +26,7 @@ interface Props {
    * 几何数据来源。点位示意连线是**直线**，跨过的可能是实际路径没有的地形，
    * 所以沿它采样出来的剖面要明确标注"未必等于实际徒步路径"。
    */
-  quality?: "osm_relation" | "osm_routed" | "osm_waypoints" | "none";
+  quality?: "official_gis" | "osm_relation" | "osm_routed" | "osm_waypoints" | "none";
 }
 
 const SPARK = { w: 320, h: 64, padY: 6 };
@@ -196,7 +196,9 @@ export function ElevationChart({
 
       <p className="mt-2 text-[11px] leading-relaxed text-ink-faint">
         沿轨迹 {elevation.length} 点地形采样（Copernicus DEM），最高 {hi}m、最低 {lo}m。
-        {quality === "osm_relation" ? (
+        {quality === "official_gis" ? (
+          "这是**官方开放数据**里的测绘轨迹（带官方逐段里程），可信度高于 OSM。"
+        ) : quality === "osm_relation" ? (
           "这是实测轨迹沿线的真实地形。"
         ) : quality === "osm_routed" ? (
           <>
