@@ -18,14 +18,34 @@ data/hikeer.db
 data/hikeer.db-wal
 data/hikeer.db-shm
 
+# 社区功能的运行时数据：用户上传的照片与实测报告。
+# 这是**用户数据**而不是可重建的索引 —— 一旦入库就会随代码分发出去。
+data/community.db
+data/community.db-wal
+data/community.db-shm
+data/uploads/
+
+# 路线草稿区。data/routes/ 才是正式数据，这里是编辑中的工作副本
+data/routes-draft/
+
+# 记忆索引（本地工具产物，与项目内容无关）
+.memsearch/
+
 # 环境变量
 .env
 .env.local
 .env*.local
 
-# 开发过程中的迭代截图（16MB，可随时重新生成）
+# 开发过程中的迭代截图（可随时重新生成）
 # 编号的 docs/screenshots/*.png 保留，那些是正式文档
 docs/screenshots/new/
+docs/screenshots/community/
+docs/screenshots/freshness/
+docs/screenshots/geometry/
+docs/screenshots/mapfix/
+docs/screenshots/new-routes/
+docs/screenshots/staleness/
+docs/screenshots/status-basis/
 
 # 编辑器与系统
 .DS_Store
@@ -33,3 +53,4 @@ docs/screenshots/new/
 .idea/
 .vscode/
 .next-e2e/
+.next-staging/
