@@ -1,54 +1,26 @@
 /**
- * 摄取管线
- * =======
+ * 摄取管线（命令行入口）
+ * ======================
  *
  *   data/routes/*.json  ──zod 校验──▶  data/hikeer.db
  *
- * 三条硬性约定：
+ * ⚠ **逻辑不在这里。** 校验、写库、全量替换单事务、失败一字不写 ——
+ * 全部在 `src/lib/ingest-core.ts`，因为**运行时自动保鲜**也调用同一份。
  *
- *  1. **任何一条路线校验失败，就整体中止，一个字都不写库。**
- *     宁可这次没有新数据，也不要库里混进半真半假的数据——
- *     这个产品的全部价值建立在"库里每一条都是可核实的"之上。
+ * 这个文件只负责两件命令行才需要的事：好看的对齐报告、退出码。
+ * 把逻辑留在脚本里会让"自动刷新"不得不复制一份实现，
+ * 而那正是这个项目反复吃过的亏（同一份事实抄两遍，早晚不一致）。
  *
- *  2. **全量替换，一个事务。** 库是可重建的索引，不需要增量同步。
- *     所以永远不会有"半新半旧"的中间状态。
- *
- *  3. **缺失字段不填补。** null 就是 null，一路带到界面上的「未核实」。
- *     这一步是防线：任何试图"顺手补个默认值"的改动都是对这个产品的破坏。
- *
- * 用法：pnpm ingest
+ * 用法：
+ *   pnpm ingest                    校验 + 写库
+ *   pnpm check:data                只校验，不碰库
+ *   pnpm check:data kailash-kora   只校验指定 id
  */
 
-import fs from "node:fs";
-import path from "node:path";
+import { DB_PATH, ROUTES_DIR, ingestAll, readAndValidate } from "../src/lib/ingest-core";
 
-import {
-  DDL,
-  DB_PATH,
-  INSERT_ROUTE_SQL,
-  ROUTES_DIR,
-  ROUTE_COLUMNS,
-  openWritable,
-  toRow,
-} from "../src/lib/db";
-import { RouteSchema, type Route } from "../src/lib/schema";
+/* ────────────────────────  输出小工具  ──────────────────────── */
 
-/* ────────────────────────  列定义  ──────────────────────── */
-
-/** 顺序即 INSERT 的占位符顺序，只在这里定义一次，避免两边错位。 */
-
-
-/* ────────────────────────  输出  ──────────────────────── */
-
-/**
- * 命令行开关：
- *   pnpm ingest                       校验 + 写库
- *   pnpm check:data                   只校验，不碰库
- *   pnpm check:data kailash-kora      只校验指定 id 的文件
- *
- * 只校验模式的存在意义：多个采集任务并行时，大家可以各自自查格式，
- * 又不会互相争抢数据库的写锁。
- */
 const ARGS = process.argv.slice(2);
 const CHECK_ONLY = ARGS.includes("--check");
 const ONLY_IDS = ARGS.filter((a) => !a.startsWith("--"));
@@ -80,89 +52,27 @@ function pad(s: string, width: number): string {
 
 function main() {
   console.log(c.bold("\nhikeer · 摄取管线\n"));
-
-  if (!fs.existsSync(ROUTES_DIR)) {
-    die(`找不到数据目录：${ROUTES_DIR}`);
-  }
-
-  let files = fs
-    .readdirSync(ROUTES_DIR)
-    .filter((f) => f.endsWith(".json"))
-    .sort();
-
-  if (ONLY_IDS.length > 0) {
-    const wanted = new Set(ONLY_IDS.map((id) => `${id}.json`));
-    const missing = ONLY_IDS.filter((id) => !files.includes(`${id}.json`));
-    if (missing.length > 0) {
-      die(`找不到这些文件：${missing.map((m) => `${m}.json`).join(", ")}`);
-    }
-    files = files.filter((f) => wanted.has(f));
-  }
-
-  if (files.length === 0) {
-    die(`${ROUTES_DIR} 下没有任何 .json 文件`);
-  }
-
   console.log(c.dim(`数据源  ${ROUTES_DIR}`));
-  console.log(c.dim(`目标库  ${DB_PATH}`));
-  console.log(c.dim(`文件数  ${files.length}\n`));
+  console.log(c.dim(`目标库  ${DB_PATH}\n`));
 
-  /* ── 1. 逐文件校验，收集全部错误后再决定是否中止 ── */
-  const valid: Route[] = [];
-  const errors: string[] = [];
-  const seenIds = new Map<string, string>();
-
-  for (const file of files) {
-    const full = path.join(ROUTES_DIR, file);
-
-    let raw: unknown;
-    try {
-      raw = JSON.parse(fs.readFileSync(full, "utf8"));
-    } catch (e) {
-      errors.push(`${file}\n    JSON 解析失败 — ${(e as Error).message}`);
-      continue;
-    }
-
-    const result = RouteSchema.safeParse(raw);
-    if (!result.success) {
-      const issues = result.error.issues
-        .map((i) => `    ${i.path.length ? i.path.join(".") : "(根)"}: ${i.message}`)
-        .join("\n");
-      errors.push(`${file}\n${issues}`);
-      continue;
-    }
-
-    const route = result.data;
-
-    // 文件名必须等于 id。否则 git 历史、URL、报错信息三处对不上。
-    if (path.basename(file, ".json") !== route.id) {
-      errors.push(`${file}\n    文件名必须与 id 一致，但 id = "${route.id}"`);
-      continue;
-    }
-
-    const dup = seenIds.get(route.id);
-    if (dup) {
-      errors.push(`${file}\n    id "${route.id}" 与 ${dup} 重复`);
-      continue;
-    }
-    seenIds.set(route.id, file);
-
-    valid.push(route);
-  }
-
-  if (errors.length > 0) {
-    console.error(c.red(`✗ ${errors.length} 个文件未通过校验：\n`));
-    for (const e of errors) console.error(`  ${e}\n`);
-    console.error(
-      c.yellow("  库未被改动。修好上述问题后重新运行 pnpm ingest。\n"),
-    );
-    process.exit(1);
-  }
-
-  /* ── 1.5 只校验模式：到此为止，不碰数据库 ── */
+  /* ── 只校验模式：不碰数据库 ── */
   if (CHECK_ONLY) {
-    console.log(c.green(`✓ ${valid.length} 个文件校验通过（未写库）\n`));
-    for (const r of valid) {
+    let result;
+    try {
+      result = readAndValidate(ONLY_IDS);
+    } catch (e) {
+      die((e as Error).message);
+    }
+
+    if (result.errors.length > 0) {
+      console.error(c.red(`✗ ${result.errors.length} 个文件未通过校验：\n`));
+      for (const e of result.errors) console.error(`  ${e}\n`);
+      console.error(c.yellow("  库未被改动。修好上述问题后重新运行 pnpm check:data。\n"));
+      process.exit(1);
+    }
+
+    console.log(c.green(`✓ ${result.valid.length} 个文件校验通过（未写库）\n`));
+    for (const r of result.valid) {
       console.log(
         "  " +
           pad(r.name, 22) +
@@ -175,37 +85,26 @@ function main() {
     return;
   }
 
-  /* ── 2. 全量替换，单事务 ── */
-  const db = openWritable();
-  db.exec(DDL);
+  /* ── 校验 + 写库，走与运行时完全相同的核心 ── */
+  const outcome = ingestAll(ONLY_IDS);
 
-  try {
-    db.exec("BEGIN");
-    db.exec("DELETE FROM routes");
-
-    const stmt = db.prepare(INSERT_ROUTE_SQL);
-    for (const route of valid) {
-      const row = toRow(route);
-      stmt.run(...(ROUTE_COLUMNS.map((k) => row[k]) as never[]));
+  if (!outcome.ok) {
+    if (outcome.fatal) {
+      die(outcome.fatal);
     }
-
-    const upsertMeta = db.prepare(
-      "INSERT INTO meta (key, value) VALUES (?, ?) " +
-        "ON CONFLICT(key) DO UPDATE SET value = excluded.value",
-    );
-    upsertMeta.run("ingested_at", new Date().toISOString());
-    upsertMeta.run("route_count", String(valid.length));
-
-    db.exec("COMMIT");
-  } catch (e) {
-    db.exec("ROLLBACK");
-    die(`写库失败，已回滚：${(e as Error).message}`);
-  } finally {
-    db.close();
+    console.error(c.red(`✗ ${outcome.errors.length} 个文件未通过校验：\n`));
+    for (const e of outcome.errors) console.error(`  ${e}\n`);
+    console.error(c.yellow("  库未被改动。修好上述问题后重新运行 pnpm ingest。\n"));
+    process.exit(1);
   }
 
-  /* ── 3. 报告 ── */
-  console.log(c.green(`✓ ${valid.length} 条路线已写入\n`));
+  // 报告用的是这一次真正写进库的路线，不再读一遍盘
+  const valid = outcome.routes;
+
+  /* ── 报告 ── */
+  console.log(
+    c.green(`✓ ${outcome.written} 条路线已写入`) + c.dim(`（${outcome.durationMs}ms）\n`),
+  );
 
   console.log(
     c.dim(
@@ -261,6 +160,27 @@ function main() {
       c.dim("     准入状态会过期。卡片与详情页都会显示核实时间，出发前请再查一次官方公告。"),
     );
   }
+
+  /*
+    准入状态的依据链覆盖率（v1.4）。
+    没关联不等于错 —— 有些判断本来就是多条公告综合得出的。
+    但它是**待补清单**：关联上的状态，读者能一键点回原文核实。
+  */
+  const withStatus = valid.filter((r) => r.permit.status !== null);
+  const linked = withStatus.filter((r) => r.permit.statusSourceUrl !== null);
+  console.log("");
+  console.log(
+    c.dim("  准入状态依据：") +
+      c.bold(`${linked.length}/${withStatus.length} 条已关联到具体来源`) +
+      (linked.length < withStatus.length
+        ? c.yellow(
+            `  ·  待补：${withStatus
+              .filter((r) => r.permit.statusSourceUrl === null)
+              .map((r) => r.name)
+              .join("、")}`,
+          )
+        : c.green("  ·  全部已关联")),
+  );
 
   console.log("");
 }

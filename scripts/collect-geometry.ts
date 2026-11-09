@@ -33,6 +33,13 @@ const ROUTES_DIR = path.join(process.cwd(), "data", "routes");
 // 于是不带参数运行时一条都不会跑 —— 而且因为它"正常结束"，很难发现。
 const ARGS = process.argv.slice(2);
 const WRITE = ARGS.includes("--write");
+/**
+ * 只补高程，不动轨迹（v1.9）。
+ *
+ * 用在"轨迹本身没问题、只是当初 DEM 采样失败导致没有剖面"的路线：
+ * 重跑完整采集会把轨迹重新算一遍，反而可能引入变化；这里直接复用文件里的 track。
+ */
+const ELEV_ONLY = ARGS.includes("--elev-only");
 const ONLY = ARGS.filter((a) => !a.startsWith("--"));
 
 const UA = "hikeer/0.1 (personal hiking route library; contact: local)";
@@ -73,6 +80,33 @@ interface RouteConfig {
   id: string;
   /** 明确对应的 OSM 关系 id。null 表示没有，用点位连线 */
   relationId: number | null;
+  /**
+   * 多段 OSM 关系（v1.7）。长距离步道在 OSM 里常被拆成分段关系：
+   * 麦理浩径 10 段、凤凰径 12 段。顺序 = 实际行走顺序。
+   * **必须全部段成功才采用** —— 拼半条线会让人以为这条线就那么长。
+   */
+  relationIds?: number[];
+  /**
+   * 官方开放数据（v1.7）。
+   * 香港渔护署把「郊野公園的遠足徑」发布在「空間數據共享平台」，
+   * 是带**官方逐段里程**的测绘折线，可信度高于 OSM。
+   */
+  officialGis?: {
+    queryUrl: string;
+    /** TRAIL_NAME_TC LIKE 的模式，如 "%鳳凰%" */
+    trailPattern: string;
+    /** 数据集主页，写进 geometry.sources 供回溯 */
+    datasetUrl: string;
+    title: string;
+    license: string | null;
+  };
+  /** 按名称抓 OSM way 再拼（v1.7）。用于"有 way 但关系不完整"的线路。 */
+  wayMatch?: { regex: string };
+  /**
+   * 有界桥接（v1.9）：关系里的 way 分成多个连通分量、但分量间只差**共享节点**时，
+   * 允许用直线把相邻分量接起来。单位 km。超过这个缺口就判定数据缺失、拒绝拼。
+   */
+  bridgeComponentsKm?: number;
   /** 关系名，用于报告时人工确认 */
   relationName?: string;
   /** 搜索范围 [south, west, north, east] */
@@ -83,6 +117,73 @@ interface RouteConfig {
 }
 
 const CONFIG: RouteConfig[] = [
+  /*
+    ── v1.7 新增：香港两条长距离步道，用**官方开放数据** ──
+
+    渔护署在「空間數據共享平台 (CSDI)」发布了「郊野公園的遠足徑」，
+    是带官方逐段里程的测绘折线。比 OSM 可靠：
+    · 麦理浩径 OSM 拼出 99.8km（官方 100km）
+    · 凤凰径 OSM 只能拼出 63.8km（官方 69.5km，两点处关系是分叉图）
+    官方数据的逐段里程可以直接用来核对拼接是否正确。
+  */
+  /*
+    ── 2026-10-30 新增候选（先过几何体检，再做准入调研）──
+    两条的 OSM 关系在体检里都是 100% 连通：
+    · 新疆乌孙古道 17573223：16/16 条 way，105.6km
+    · 五台山环线  19309089：43/43 条 way，71.0km
+  */
+  {
+    id: "wusun-gudao",
+    relationId: 17573223,
+    relationName: "新疆乌孙古道",
+    bbox: [41.5, 80.5, 43.0, 82.5],
+  },
+  {
+    id: "wutai-loop",
+    relationId: 19309089,
+    relationName: "五台山环线",
+    bbox: [38.8, 113.2, 39.3, 113.8],
+  },
+  {
+    id: "maclehose-trail",
+    relationId: null,
+    relationName: "麥理浩徑（官方開放數據）",
+    bbox: [22.15, 113.85, 22.55, 114.45],
+    officialGis: {
+      queryUrl:
+        "https://portal.csdi.gov.hk/server/rest/services/common/afcd_rcd_1665568199103_4360/FeatureServer/0/query",
+      trailPattern: "%麥理浩%",
+      datasetUrl: "https://portal.csdi.gov.hk/geoportal/?datasetId=afcd_rcd_1665568199103_4360",
+      title: "漁農自然護理署《郊野公園的遠足徑》（空間數據共享平台 CSDI）",
+      license: "香港特別行政區政府開放數據（DATA.GOV.HK）",
+    },
+    note:
+      "轨迹来自香港渔护署官方开放数据「郊野公園的遠足徑」，按第 1–10 段拼接；" +
+      "官方逐段里程合计 100.0 km，并已用官方里程核对几何长度。",
+  },
+  {
+    id: "lantau-trail",
+    relationId: null,
+    relationName: "鳳凰徑（官方開放數據）",
+    bbox: [22.19, 113.83, 22.34, 114.05],
+    officialGis: {
+      queryUrl:
+        "https://portal.csdi.gov.hk/server/rest/services/common/afcd_rcd_1665568199103_4360/FeatureServer/0/query",
+      trailPattern: "%鳳凰徑%",
+      datasetUrl: "https://portal.csdi.gov.hk/geoportal/?datasetId=afcd_rcd_1665568199103_4360",
+      title: "漁農自然護理署《郊野公園的遠足徑》（空間數據共享平台 CSDI）",
+      license: "香港特別行政區政府開放數據（DATA.GOV.HK）",
+    },
+    note:
+      "轨迹来自香港渔护署官方开放数据，按第 1–12 段拼接；官方逐段里程合计 69.5 km。" +
+      "注意第七段部分路段自 2025-10-10 起因山泥倾泻官方局部封闭（见 permit.statusNote）。",
+  },
+  /*
+    2026-10-27：「没有轨迹/地图的路线不收录」。
+    徽杭古道、古蜀道、东西涌、武功山、库布齐、腾格里、乌兰布统、呼伦贝尔
+    八条采集不到可信轨迹，已从 data/routes/ 删除。
+    它们的配置一并移除，避免脚本里留着"能跑但没数据文件"的死条目。
+  */
   {
     id: "kailash-kora",
     relationId: 1661963,
@@ -90,13 +191,7 @@ const CONFIG: RouteConfig[] = [
     bbox: [30.6, 80.9, 31.3, 81.6],
     note: "OSM 关系「冈仁波齐外环」与本线一致（塔尔钦起止的转山环线）。",
   },
-  {
-    id: "meili-kora",
-    relationId: 10548105,
-    relationName: "梅里外转徒步",
-    bbox: [27.9, 98.2, 29.0, 99.2],
-    note: "OSM 关系「梅里外转徒步」与本线一致。",
-  },
+
   {
     id: "qizanggou",
     relationId: 12390888,
@@ -111,13 +206,7 @@ const CONFIG: RouteConfig[] = [
     bbox: [26.9, 99.9, 27.5, 100.4],
     note: "OSM 关系「虎跳峡徒步」对应高路主线。",
   },
-  {
-    id: "genie-snow-mountain",
-    relationId: 19324226,
-    relationName: "甘孜格聂C线",
-    bbox: [29.2, 99.2, 30.2, 100.1],
-    note: "OSM 关系「甘孜格聂C线」与本库收录的走法一致。",
-  },
+
   {
     // 雨崩不接关系：OSM 里是冰湖线/神瀑线/尼农线等**单日支线**，
     // 拼起来会在村寨处产生断裂，反而不如点位连线诚实。
@@ -149,44 +238,26 @@ const CONFIG: RouteConfig[] = [
     ],
     note: "无对应 OSM 关系；用 OSM 具名点位（含 camp_site / saddle）连成示意折线。",
   },
-  {
-    id: "yading-grand-loop",
-    relationId: null,
-    bbox: [28.20, 100.15, 28.60, 100.55],
-    waypoints: [
-      { match: "冲古寺", label: "冲古寺（起终点）", kind: "start", day: 1 },
-      { match: "波拥措", label: "波拥措", kind: "poi", day: 2 },
-      { match: "洛绒牛场", label: "洛绒牛场", kind: "camp", day: 3 },
-      { match: "蛇湖營地|蛇湖营地", label: "蛇湖营地", kind: "camp", day: 5 },
-      { match: "蛇湖垭口", label: "蛇湖垭口", kind: "pass", day: 5 },
-      { match: "五色海", label: "五色海", kind: "poi", day: 6 },
-      { match: "牛奶海", label: "牛奶海", kind: "poi", day: 6 },
-      { match: "卡斯村", label: "卡斯村（备用出山）", kind: "village", day: 7 },
-    ],
-    note: "无对应 OSM 关系；用 OSM 具名点位连成示意折线，可看出环线绕三神山的形态。",
-  },
-  {
-    id: "gongga-loop",
-    relationId: null,
-    bbox: [29.3, 101.60, 30.0, 102.20],
-    waypoints: [
-      { match: "格西草原", label: "格西草原（起点）", kind: "start", day: 1 },
-      { match: "日乌且", label: "日乌且", kind: "camp", day: 2 },
-      { match: "日达曼", label: "日达曼垭口", kind: "pass", day: 3 },
-      { match: "贡嘎寺", label: "贡嘎寺", kind: "poi", day: 4 },
-      { match: "子梅村", label: "子梅村", kind: "village", day: 5 },
-      { match: "巴望海|巴王海", label: "巴望海（出山）", kind: "end", day: 5 },
-    ],
-    note: "⚠ 刻意**没有**使用 OSM 的「贡嘎南坡山脊线」「贡嘎北坡山脊线」等关系 —— 那是别的线，不是本库收录的贡嘎大环线。此处为具名点位连线。",
-  },
+
   {
     id: "siguniang-dafeng",
     relationId: null,
     bbox: [30.95, 102.75, 31.25, 103.00],
+    /*
+      本线是**往返**（原路进、原路出），不是穿越。
+      所以示意折线按真实走法来回各走一遍，否则地图上是一条单程线，
+      而卡片的官方里程 32km 是含返程的。
+    */
     waypoints: [
-      { match: "四姑娘山", label: "四姑娘山镇（日隆）", kind: "start", day: 1 },
-      { match: "海子沟", label: "海子沟", kind: "poi", day: 1 },
-      { match: "大峰|大姑娘", label: "大峰（5025m）", kind: "summit", day: 3 },
+      { match: "海子沟门票站", exact: "海子沟门票站", label: "海子沟门票站（徒步起点）", kind: "start", day: 2 },
+      { match: "朝山坪", exact: "朝山坪（锅庄坪）", label: "朝山坪（锅庄坪）", kind: "poi", day: 2 },
+      { match: "打尖包", exact: "打尖包", label: "打尖包", kind: "poi", day: 2 },
+      { match: "鸡棚子", exact: "鸡棚子", label: "鸡棚子", kind: "poi", day: 2 },
+      { match: "大峰大本营", exact: "大峰大本营", label: "大峰大本营", kind: "camp", day: 2 },
+      { match: "大姑娘峰", exact: "大姑娘峰", label: "大峰（5025m，登顶）", kind: "summit", day: 3 },
+      { match: "大峰大本营", exact: "大峰大本营", label: "大峰大本营（下撤）", kind: "camp", day: 3 },
+      { match: "打尖包", exact: "打尖包", label: "打尖包（下撤）", kind: "poi", day: 3 },
+      { match: "海子沟门票站", exact: "海子沟门票站", label: "海子沟门票站（出山）", kind: "end", day: 3 },
     ],
     note: "无对应 OSM 关系；用具名点位连成示意折线。",
   },
@@ -194,33 +265,37 @@ const CONFIG: RouteConfig[] = [
     id: "yala-xueshan-traverse",
     relationId: null,
     bbox: [30.20, 101.30, 30.60, 101.90],
+    /*
+      官方走法（正穿）：中谷村 → 雅拉河谷 → 姊妹湖/雅拉友措 → 热浪谷 →
+      塔公垭口 → 塔公草原牧道 → 多日阿嘎莫二村。
+      OSM 里取得到的是中谷村、新店子、雅拉友措营地、塔公垭口、塔公镇；
+      终点多日阿嘎莫二村未在 OSM 找到，故折线止于塔公镇（同属出山方向）。
+    */
     waypoints: [
-      { match: "中谷村", label: "中谷村（起点）", kind: "start", day: 1 },
-      { match: "雅拉友措|雅拉雍措", label: "雅拉友措", kind: "poi", day: 2 },
-      { match: "雅拉雪山|亚拉雪山", label: "雅拉雪山", kind: "summit", day: 3 },
-      { match: "塔公", label: "塔公（出山）", kind: "end", day: 4 },
+      { match: "中谷村", exact: "中谷村", label: "中谷村（起点）", kind: "start", day: 1 },
+      { match: "新店子", exact: "新店子", label: "新店子一带", kind: "poi", day: 1 },
+      { match: "雅拉友措", exact: "雅拉友措营地", label: "雅拉友措（姊妹湖）", kind: "poi", day: 2 },
+      { match: "塔公垭口", exact: "塔公垭口", label: "塔公垭口", kind: "pass", day: 4 },
+      { match: "塔公镇", exact: "塔公镇", label: "塔公镇（出山方向）", kind: "end", day: 4 },
     ],
     note: "OSM 的「甘孜雅拉温泉线」与本库收录的穿越走法不同，故未采用；此处为具名点位连线。",
   },
-  {
-    id: "haba-snow-mountain",
-    relationId: null,
-    bbox: [27.20, 100.00, 27.50, 100.30],
-    waypoints: [
-      { match: "^哈巴$|哈巴村", exact: "哈巴", label: "哈巴村（起点）", kind: "start", day: 1 },
-      { match: "哈巴雪山大本营", exact: "哈巴雪山大本营", label: "哈巴雪山大本营", kind: "camp", day: 2 },
-      { match: "^哈巴雪山$", exact: "哈巴雪山", label: "哈巴雪山（5396m）", kind: "summit", day: 3 },
-    ],
-    note: "无对应 OSM 关系；点位稀疏，仅能示意方位。",
-  },
+
   {
     id: "baima-xueshan-traverse",
     relationId: null,
     bbox: [28.10, 98.90, 28.60, 99.40],
+    /*
+      官方走法：红坡村起点 → 环穿 → 白马雪山隧道口/G214 终点（约 4,040m）。
+      OSM 里这条线上可用的真实地名很稀疏，只能取到下面几个；点位之间仍是直线，
+      所以本线只能算"示意方位"，不能当轨迹用。
+    */
     waypoints: [
-      { match: "红坡", label: "红坡村（起点）", kind: "start", day: 1 },
-      { match: "白马雪山", label: "白马雪山", kind: "summit", day: 2 },
-      { match: "普金", label: "普金垭口", kind: "pass", day: 3 },
+      { match: "红坡", exact: "红坡", label: "红坡村（起点）", kind: "start", day: 1 },
+      { match: "普金", exact: "普金", label: "普金一带", kind: "poi", day: 2 },
+      { match: "白马雪山", exact: "白马雪山/ང་ད་མ་གངས་རི", label: "白马雪山主峰", kind: "summit", day: 2 },
+      { match: "白马雪山东峰", exact: "白马雪山东峰", label: "白马雪山东峰", kind: "summit", day: 3 },
+      { match: "白马雪山观景台", exact: "白马雪山观景台", label: "白马雪山观景台（隧道口一带终点）", kind: "end", day: 4 },
     ],
     note: "无对应 OSM 关系；点位稀疏，仅能示意方位。",
   },
@@ -228,29 +303,16 @@ const CONFIG: RouteConfig[] = [
     id: "cangshan-yudai-trail",
     relationId: null,
     bbox: [25.55, 100.04, 25.85, 100.36],
+    // 玉带云游路沿线真实地名（均为 OSM node），南端感通上站 → 北端中和一带
     waypoints: [
-      { match: "感通索道上站", exact: "苍山感通索道上站", label: "感通索道上站（起点）", kind: "start", day: 1 },
-      { match: "中和峰", exact: "中和峰", label: "中和峰", kind: "summit", day: 1 },
-      { match: "中和村", exact: "中和村", label: "中和村（终点）", kind: "end", day: 1 },
+      { match: "感通索道上站", exact: "苍山感通索道上站", label: "感通索道上站（南端起点）", kind: "start", day: 1 },
+      { match: "七龙女池", exact: "七龙女池", label: "七龙女池", kind: "poi", day: 1 },
+      { match: "凤眼洞", exact: "凤眼洞", label: "凤眼洞", kind: "poi", day: 1 },
+      { match: "中和村", exact: "中和村", label: "中和村（北端，中和寺下方）", kind: "end", day: 1 },
     ],
     note: "无对应 OSM 关系；点位稀疏，仅能示意方位。",
   },
-  {
-    id: "taniantaweng-traverse",
-    relationId: null,
-    bbox: [28.70, 98.30, 29.60, 99.40],
-    waypoints: [
-      { match: "拉岗", exact: "拉岗", label: "拉岗村（起点）", kind: "start", day: 1 },
-      { match: "大米勇", exact: "大米勇", label: "大米勇（他念他翁主峰）", kind: "summit", day: 3 },
-      { match: "一字泵", label: "一字泵营地", kind: "camp", day: 1 },
-      { match: "切坛", label: "切坛营地", kind: "camp", day: 2 },
-      { match: "南加曲隆", label: "南加曲隆营地", kind: "camp", day: 3 },
-      { match: "乌格曲隆", label: "乌格曲隆措", kind: "camp", day: 4 },
-      { match: "地泵", label: "地泵", kind: "camp", day: 5 },
-      { match: "班藏村|巴藏村", label: "班藏村（出山）", kind: "end", day: 7 },
-    ],
-    note: "OSM 里另有「他念他翁盐登线」，但与拉岗—班藏走法不同，未采用；此处为具名点位连线。",
-  },
+
 ];
 
 /* ────────────────────────  网络  ──────────────────────── */
@@ -347,6 +409,446 @@ async function fetchRelationTrack(id: number): Promise<{ name: string; points: [
     }
   }
   return { name: tags.name ?? `relation/${id}`, points };
+}
+
+/**
+ * 一次查询取多个关系，返回**每条关系的 way 几何**（v1.7）。
+ *
+ * 为什么返回 way 而不是拼好的点串：OSM 关系里 way 的**成员顺序不保证是地理顺序**
+ * （麦理浩径第 4 段 10/23 处接不上、第 6 段 7/24 处接不上），
+ * 直接按成员顺序拼会来回折返、长度翻倍。所以交给上层做连续性重排。
+ */
+async function fetchRelationsWays(
+  ids: number[],
+): Promise<Map<number, { name: string; ways: [number, number][][] }>> {
+  const q = `[out:json][timeout:300];relation(id:${ids.join(",")});out geom;`;
+  const d = await overpass(q);
+  const out = new Map<number, { name: string; ways: [number, number][][] }>();
+  for (const el of d.elements as Record<string, unknown>[]) {
+    if (el.type !== "relation") continue;
+    const id = Number(el.id);
+    const tags = (el.tags ?? {}) as Record<string, string>;
+    const ways: [number, number][][] = [];
+    for (const m of (el.members ?? []) as Record<string, unknown>[]) {
+      if (m.type !== "way" || !m.geometry) continue;
+      const pts = (m.geometry as { lat: number; lon: number }[]).map(
+        (g) => [g.lat, g.lon] as [number, number],
+      );
+      if (pts.length >= 2) ways.push(pts);
+    }
+    out.set(id, { name: tags.name ?? `relation/${id}`, ways });
+  }
+  return out;
+}
+
+/**
+ * 把一堆 way 拼成一条按地理顺序的连续折线 —— 用**欧拉路径**，不是贪心。
+ *
+ * 把每条 way 看成一条边、端点看成结点：连续步道在图上就是一条
+ * **每条边恰好走一次的路径**。只要图连通、奇数度结点 ≤ 2，Hierholzer 必定一遍走完。
+ * 贪心（"接上最近的未用 way"）在密集路网里会走进死胡同：实测麦理浩径第 10 段
+ * 38 条 way 只用上 23 条，整条算出 84km（实际 100km）。
+ *
+ * 图有分叉时欧拉路径不适用，Hierholzer 会拼出不相邻的边序列 ——
+ * 所以加一道自检：**拼接长度不得超过"用到的 way 长度之和"**（连续折线不可能更长），
+ * 超了就退回最长连通链。偏短好过跳变：跳变会在地图上画出不存在的直线段。
+ */
+export function chainWays(ways: [number, number][][]): { points: [number, number][]; used: number } {
+  const KEY = (pt: [number, number]) => `${pt[0].toFixed(5)},${pt[1].toFixed(5)}`; // ≈1m 合并共享端点
+  const edges = ways.map((w) => ({ a: KEY(w[0]), b: KEY(w[w.length - 1]), w }));
+  const adj = new Map<string, number[]>();
+  for (let i = 0; i < edges.length; i++) {
+    for (const k of [edges[i].a, edges[i].b]) {
+      if (!adj.has(k)) adj.set(k, []);
+      adj.get(k)!.push(i);
+    }
+  }
+  if (adj.size === 0) return { points: [], used: 0 };
+
+  // 并查集：只在最大连通分量里走
+  const parent = new Map<string, string>();
+  for (const k of adj.keys()) parent.set(k, k);
+  const find = (x: string): string => {
+    let r = x;
+    while (parent.get(r) !== r && parent.get(r) !== undefined) r = parent.get(r)!;
+    return r;
+  };
+  for (const e of edges) {
+    const ra = find(e.a);
+    const rb = find(e.b);
+    if (ra !== rb) parent.set(ra, rb);
+  }
+  const compSize = new Map<string, number>();
+  for (const k of adj.keys()) {
+    const r = find(k);
+    compSize.set(r, (compSize.get(r) ?? 0) + 1);
+  }
+  const mainRoot = [...compSize.entries()].sort((x, y) => y[1] - x[1])[0]?.[0];
+  if (mainRoot === undefined) return { points: [], used: 0 };
+  const inMain = (i: number) => find(edges[i].a) === mainRoot;
+
+  const localAdj = new Map<string, number[]>();
+  const deg = new Map<string, number>();
+  for (let i = 0; i < edges.length; i++) {
+    if (!inMain(i)) continue;
+    for (const k of [edges[i].a, edges[i].b]) {
+      if (!localAdj.has(k)) localAdj.set(k, []);
+      localAdj.get(k)!.push(i);
+      deg.set(k, (deg.get(k) ?? 0) + 1);
+    }
+  }
+  const odd = [...deg.entries()].filter(([, d]) => d % 2 === 1).map(([k]) => k);
+  const startNode = odd[0] ?? [...deg.keys()][0]!;
+
+  const usedEdge = new Array<boolean>(edges.length).fill(false);
+  const stack: { node: string; via: number | null }[] = [{ node: startNode, via: null }];
+  const reversedPath: number[] = [];
+  while (stack.length > 0) {
+    const top = stack[stack.length - 1];
+    const next = (localAdj.get(top.node) ?? []).find((i) => !usedEdge[i]);
+    if (next === undefined) {
+      stack.pop();
+      if (top.via !== null) reversedPath.push(top.via);
+      continue;
+    }
+    usedEdge[next] = true;
+    const e = edges[next];
+    stack.push({ node: e.a === top.node ? e.b : e.a, via: next });
+  }
+  const edgeOrder = reversedPath.reverse();
+
+  const points: [number, number][] = [];
+  for (const ei of edgeOrder) {
+    const w = edges[ei].w;
+    let seq = w;
+    if (points.length > 0) {
+      const last = points[points.length - 1];
+      const dStart = Math.hypot(last[0] - w[0][0], last[1] - w[0][1]);
+      const dEnd = Math.hypot(last[0] - w[w.length - 1][0], last[1] - w[w.length - 1][1]);
+      if (dEnd < dStart) seq = [...w].reverse();
+    }
+    for (const pt of seq) {
+      const last = points[points.length - 1];
+      if (last && last[0] === pt[0] && last[1] === pt[1]) continue;
+      points.push(pt);
+    }
+  }
+
+  // 自检：连续折线不可能长于各段之和；超了就是有跳变
+  let waySumKm = 0;
+  for (const ei of edgeOrder) {
+    const w = edges[ei].w;
+    for (let i = 1; i < w.length; i++) waySumKm += haversine(w[i - 1], w[i]);
+  }
+  let chainKm = 0;
+  for (let i = 1; i < points.length; i++) chainKm += haversine(points[i - 1], points[i]);
+  if (waySumKm > 0 && chainKm > waySumKm * 1.05) {
+    console.log(
+      `     · 欧拉拼接出现跳变（${chainKm.toFixed(1)}km > way 之和 ${waySumKm.toFixed(1)}km），退回最长连通链`,
+    );
+    return greedyChain(ways);
+  }
+  return { points, used: usedEdge.filter(Boolean).length };
+}
+
+/**
+ * 有界桥接：按连通分量分组 → 每个分量内部用 chainWays 拼 → 分量之间按最近端点接龙。
+ *
+ * 为什么需要：OSM 关系里相邻 way 偶尔没共享节点（编辑遗留），于是被切成十几个分量。
+ * 这时"只取最大分量"会丢掉大半条线（梅里外转 65 条 way 只接上 10 条、49km / 实际 152km）；
+ * 而无脑桥接又会把**真的缺失数据**（格聂C 有 10km 空洞）连成一条假轨迹。
+ *
+ * 所以阈值是关键：`maxBridgeKm` 以内认为是缺节点，桥接；超过就停，并把剩余分量数报出来，
+ * 由上层决定不采用。桥接处会记录缺口距离，写进 note 供复查。
+ */
+export function chainWithBridges(
+  ways: [number, number][][],
+  maxBridgeKm: number,
+): { points: [number, number][]; used: number; bridges: number[]; leftover: number } {
+  const key = (p: [number, number]) => `${p[0].toFixed(5)},${p[1].toFixed(5)}`;
+
+  // 分组：端点共享即为同一分量
+  const parent = new Map<string, string>();
+  const find = (x: string): string => {
+    let r = x;
+    while (parent.get(r) !== r && parent.get(r) !== undefined) r = parent.get(r)!;
+    return r;
+  };
+  for (const w of ways) {
+    for (const k of [key(w[0]), key(w[w.length - 1])]) if (!parent.has(k)) parent.set(k, k);
+  }
+  for (const w of ways) {
+    const a = find(key(w[0]));
+    const b = find(key(w[w.length - 1]));
+    if (a !== b) parent.set(a, b);
+  }
+  const groups = new Map<string, number[]>();
+  ways.forEach((w, i) => {
+    const r = find(key(w[0]));
+    if (!groups.has(r)) groups.set(r, []);
+    groups.get(r)!.push(i);
+  });
+
+  const comps = [...groups.values()].map((idxs) => {
+    const chained = chainWays(idxs.map((i) => ways[i]));
+    return { pts: chained.points, used: idxs.length, len: lineKm(chained.points) };
+  });
+  comps.sort((a, b) => b.len - a.len);
+  if (comps.length === 0) return { points: [], used: 0, bridges: [], leftover: 0 };
+
+  const pts: [number, number][] = [...comps[0].pts];
+  const done = new Set<number>([0]);
+  const bridges: number[] = [];
+
+  for (;;) {
+    const tail = pts[pts.length - 1];
+    let best: { i: number; d: number; flip: boolean } | null = null;
+    for (let i = 0; i < comps.length; i++) {
+      if (done.has(i)) continue;
+      const c = comps[i];
+      /*
+        方向约定（这里错过一次，值得写清楚）：
+        flip=false → 接 c.pts[0]，顺序追加（c.pts 本身从首点开始）
+        flip=true  → 接 c.pts[最后一点]，追加**反转后**的数组
+        之前把 end 取成 `flip ? pts[0] : pts[last]`，和在用的 seq 方向相反，
+        结果桥一次之后所有分量都"超出阈值"，误判成数据缺失。
+      */
+      for (const flip of [false, true]) {
+        const end = flip ? c.pts[c.pts.length - 1] : c.pts[0];
+        const d = haversine(tail, end);
+        if (!best || d < best.d) best = { i, d, flip };
+      }
+    }
+    if (!best || best.d > maxBridgeKm) break;
+    const c = comps[best.i];
+    const seq = best.flip ? [...c.pts].reverse() : c.pts;
+    for (let k = 0; k < seq.length; k++) pts.push(seq[k]);
+    bridges.push(best.d);
+    done.add(best.i);
+  }
+
+  return {
+    points: pts,
+    used: comps.filter((_, i) => done.has(i)).reduce((a, c) => a + c.used, 0),
+    bridges,
+    leftover: comps.length - done.size,
+  };
+}
+
+function lineKm(pts: [number, number][]): number {
+  let km = 0;
+  for (let i = 1; i < pts.length; i++) km += haversine(pts[i - 1], pts[i]);
+  return km;
+}
+
+/** 贪心建最长连通链：保证连续、可能少走分叉。仅作为欧拉失败时的兜底。 */
+function greedyChain(ways: [number, number][][]): { points: [number, number][]; used: number } {
+  const distM = (a: [number, number], b: [number, number]) => {
+    const dLat = (a[0] - b[0]) * 111_000;
+    const dLon = (a[1] - b[1]) * 111_000 * Math.cos((a[0] * Math.PI) / 180);
+    return Math.hypot(dLat, dLon);
+  };
+  // 200m 而不是 60m：真实数据偶有几十米级的接点缺失，放宽能把小缺口接上
+  const TOL = 200;
+  let best: { points: [number, number][]; used: number } = { points: [], used: 0 };
+  for (let si = 0; si < ways.length; si++) {
+    for (const rev of [false, true]) {
+      const used = new Set<number>([si]);
+      let chain: [number, number][] = rev ? [...ways[si]].reverse() : [...ways[si]];
+      for (;;) {
+        const tail = chain[chain.length - 1];
+        let picked = -1;
+        let flip = false;
+        let bestD = Infinity;
+        for (let i = 0; i < ways.length; i++) {
+          if (used.has(i)) continue;
+          const w = ways[i];
+          const cands: [[number, number], boolean][] = [
+            [w[0], false],
+            [w[w.length - 1], true],
+          ];
+          for (const [cand, isFlip] of cands) {
+            const d = distM(tail, cand);
+            if (d <= TOL && d < bestD) {
+              bestD = d;
+              picked = i;
+              flip = isFlip;
+            }
+          }
+        }
+        if (picked < 0) break;
+        used.add(picked);
+        const next = flip ? [...ways[picked]].reverse() : ways[picked];
+        for (let i = 1; i < next.length; i++) chain.push(next[i]);
+      }
+      if (chain.length > best.points.length) best = { points: chain, used: used.size };
+    }
+  }
+  return best;
+}
+
+/**
+ * 用 Node 内置 fetch 取文本（v1.7）。
+ *
+ * 为什么不用脚本原有的 curlGet：实测本机的 **curl（LibreSSL）连 portal.csdi.gov.hk
+ * 一律 SSL_ERROR_SYSCALL / HTTP 000，而同一台机器上 Node 的 fetch 正常返回**。
+ * 换客户端比换镜像靠谱 —— 这不是对方服务器的问题。
+ */
+async function httpGetText(url: string, attempts = 4): Promise<string> {
+  let lastErr: unknown = new Error("未尝试");
+  for (let i = 0; i < attempts; i++) {
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 90_000);
+      const res = await fetch(url, {
+        signal: ctrl.signal,
+        headers: { "User-Agent": UA, Accept: "application/json,text/plain,*/*" },
+      });
+      clearTimeout(timer);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return await res.text();
+    } catch (e) {
+      lastErr = e;
+      if (i < attempts - 1) await sleep(2_000 * (i + 1));
+    }
+  }
+  throw lastErr;
+}
+
+/**
+ * 从官方开放数据（ArcGIS FeatureServer）抓一条步道的几何（v1.7）。
+ *
+ * 香港渔护署的远足径数据返回 GeoJSON，字段里有**官方逐段里程 MEASURE_LEN** ——
+ * 这是校验拼接正确性的硬标准：OSM 只能跟"官方标称总里程"比，这里能逐段比。
+ */
+async function fetchOfficialGis(gis: NonNullable<RouteConfig["officialGis"]>): Promise<{
+  track: [number, number][];
+  officialKm: number;
+  sectionCount: number;
+  sources: { title: string; url: string; license: string | null; fetchedAt: string }[];
+}> {
+  const params = [
+    `where=${encodeURIComponent(`TRAIL_NAME_TC LIKE '${gis.trailPattern}'`)}`,
+    "outFields=TRAIL_ID,TRAIL_NAME_TC,SECTION_NO,MEASURE_LEN",
+    "outSR=4326",
+    "returnGeometry=true",
+    "f=geojson",
+  ].join("&");
+  const url = `${gis.queryUrl}?${params}`;
+
+  const cache = cachePath(`gis:${url}`);
+  let raw: string;
+  if (fs.existsSync(cache)) {
+    raw = fs.readFileSync(cache, "utf8");
+  } else {
+    raw = await httpGetText(url);
+    fs.mkdirSync(CACHE_DIR, { recursive: true });
+    fs.writeFileSync(cache, raw);
+  }
+
+  const parsed = JSON.parse(raw) as {
+    features?: {
+      /** f=json 时属性在 attributes；f=geojson 时在 properties —— 两种都兜住 */
+      attributes?: Record<string, unknown>;
+      properties?: Record<string, unknown>;
+      geometry: { type: string; coordinates: unknown };
+    }[];
+  };
+  const feats = parsed.features ?? [];
+  if (feats.length === 0) throw new Error("官方查询返回 0 个要素");
+
+  const toLatLon = (c: unknown): [number, number] | null => {
+    if (!Array.isArray(c) || c.length < 2) return null;
+    const [lon, lat] = c as number[];
+    if (typeof lat !== "number" || typeof lon !== "number") return null;
+    return [lat, lon];
+  };
+
+  const sections = feats
+    .map((f) => {
+      const a = f.properties ?? f.attributes ?? {};
+      const ways: [number, number][][] = [];
+      const g = f.geometry;
+      if (g?.type === "LineString") {
+        const pts = (g.coordinates as unknown[])
+          .map(toLatLon)
+          .filter((x): x is [number, number] => !!x);
+        if (pts.length >= 2) ways.push(pts);
+      } else if (g?.type === "MultiLineString") {
+        for (const line of g.coordinates as unknown[][]) {
+          const pts = line.map(toLatLon).filter((x): x is [number, number] => !!x);
+          if (pts.length >= 2) ways.push(pts);
+        }
+      }
+      return {
+        section: Number(a.SECTION_NO ?? 0),
+        officialM: Number(a.MEASURE_LEN ?? 0),
+        ways,
+      };
+    })
+    .filter((x) => x.ways.length > 0)
+    .sort((a, b) => a.section - b.section);
+
+  if (sections.length === 0) throw new Error("官方要素里没有可用几何");
+
+  // 先把每段各自拼成连续折线（段内用欧拉路径）
+  const sectionParts = sections.map((sec) => chainWays(sec.ways).points);
+  const officialKm = sections.reduce((a, s) => a + s.officialM / 1000, 0);
+
+  /*
+    段序拼装：**首段有两种朝向，都要试**。
+
+    官方数据里几何的点序不一定与属性里的「起点→终点」一致 ——
+    实测凤凰径第 1 段属性写「梅窩→南山」，但几何是从南山画到梅窩的。
+    如果只按"接上上一段"贪心，首段朝向一错，整条链就歪了（原来是 1.7km 的接缝）。
+
+    做法：分别以首段正向 / 反向为起点，逐段按最近端点接龙，统计**接缝总长**，
+    取更小的那个。接缝总长是可量化的错误指标，不需要人工判断哪一头是起点。
+  */
+  const assemble = (reverseFirst: boolean) => {
+    const parts: [number, number][][] = [];
+    let prevTail: [number, number] | null = null;
+    let gapSum = 0;
+    sectionParts.forEach((raw, i) => {
+      let pts = raw;
+      if (i === 0 && reverseFirst) pts = [...pts].reverse();
+      if (prevTail && pts.length >= 2) {
+        const dHead = haversine(prevTail, pts[0]);
+        const dTail = haversine(prevTail, pts[pts.length - 1]);
+        if (dTail < dHead) pts = [...pts].reverse();
+        gapSum += Math.min(dHead, dTail);
+      }
+      parts.push(pts);
+      prevTail = pts[pts.length - 1];
+    });
+
+    const track: [number, number][] = [];
+    for (const part of parts) {
+      for (const pt of part) {
+        const last = track[track.length - 1];
+        if (last && last[0] === pt[0] && last[1] === pt[1]) continue;
+        track.push(pt);
+      }
+    }
+    return { track, gapSum };
+  };
+
+  const forward = assemble(false);
+  const backward = assemble(true);
+  const best = forward.gapSum <= backward.gapSum ? forward : backward;
+  const track = best.track;
+  if (best.gapSum > 0.5) {
+    console.log(`       · 段间接缝合计 ${best.gapSum.toFixed(2)} km（官方数据分段处的小缺口）`);
+  }
+
+  return {
+    track,
+    officialKm: Math.round(officialKm * 10) / 10,
+    sectionCount: sections.length,
+    sources: [
+      { title: gis.title, url: gis.datasetUrl, license: gis.license, fetchedAt: TODAY },
+    ],
+  };
 }
 
 /**
@@ -501,11 +1003,19 @@ async function sampleElevation(
   const idx = Array.from({ length: n }, (_, i) => Math.round((i * (points.length - 1)) / (n - 1)));
   const picked = idx.map((i) => points[i]);
 
-  // 累计里程
+  /*
+    里程必须按**完整轨迹**累计，再取采样点对应的里程。
+
+    以前是"先抽稀、再在抽稀后的点之间量距离"，等于用 140 条（或 400 个点）弦线
+    去近似一条满是回头弯的山径 —— 弦线切掉拐弯，长度系统性偏短。
+    实测凤凰径：完整折线 66.4km，抽稀后只量出 53.4km（−20%）。
+    高程剖面横轴标的就是里程，偏 20% 等于把"第 40 公里"标成"第 32 公里"。
+  */
   const cum: number[] = [0];
-  for (let i = 1; i < picked.length; i++) {
-    cum.push(cum[i - 1] + haversine(picked[i - 1], picked[i]));
+  for (let i = 1; i < points.length; i++) {
+    cum.push(cum[i - 1] + haversine(points[i - 1], points[i]));
   }
+  const sampledKm = idx.map((i) => cum[i] ?? 0);
 
   const out: { km: number; altM: number }[] = [];
   const CHUNK = 90;
@@ -515,7 +1025,7 @@ async function sampleElevation(
     const lons = chunk.map((p) => p[1].toFixed(5)).join(",");
     const j = { elevation: await fetchElevations(lats.split(",").map(Number), lons.split(",").map(Number)) };
     j.elevation.forEach((altM, k) => {
-      out.push({ km: Math.round(cum[start + k] * 10) / 10, altM });
+      out.push({ km: Math.round((sampledKm[start + k] ?? 0) * 10) / 10, altM });
     });
     await sleep(400);
   }
@@ -669,7 +1179,7 @@ async function sampleTerrain(
 /* ────────────────────────  几何工具  ──────────────────────── */
 
 const R = 6371;
-function haversine(a: [number, number], b: [number, number]): number {
+export function haversine(a: [number, number], b: [number, number]): number {
   const dLat = ((b[0] - a[0]) * Math.PI) / 180;
   const dLon = ((b[1] - a[1]) * Math.PI) / 180;
   const la1 = (a[0] * Math.PI) / 180;
@@ -690,6 +1200,8 @@ function decimate(pts: [number, number][], max: number): [number, number][] {
 
 const TARGET_TRACK_POINTS = 400;
 const ELEVATION_SAMPLES = 140;
+/** 采集当天，写进 geometry.sources[].fetchedAt 供回溯 */
+const TODAY = new Date().toISOString().slice(0, 10);
 
 async function processRoute(cfg: RouteConfig) {
   const file = path.join(ROUTES_DIR, `${cfg.id}.json`);
@@ -700,20 +1212,194 @@ async function processRoute(cfg: RouteConfig) {
   console.log(`\n  ── ${name} (${cfg.id}) ──`);
 
   let track: [number, number][] = [];
-  let quality: "osm_relation" | "osm_routed" | "osm_waypoints" | "none" = "none";
+  let quality: "official_gis" | "osm_relation" | "osm_routed" | "osm_waypoints" | "none" = "none";
   const osmIds: string[] = [];
   const waypoints: Record<string, unknown>[] = [];
+  /** 非 OSM 来源的出处（官方开放数据等），写进 geometry.sources 供回溯 */
+  let geometrySources: { title: string; url: string; license: string | null; fetchedAt: string }[] = [];
 
-  /* ① 先试 OSM 关系 */
-  if (cfg.relationId !== null) {
+  if (ELEV_ONLY) {
+    const prev = route.geometry as
+      | {
+          track?: [number, number][];
+          quality?: string;
+          waypoints?: Record<string, unknown>[];
+          osmIds?: string[];
+          sources?: { title: string; url: string; license: string | null; fetchedAt: string }[];
+          note?: string | null;
+          attribution?: string | null;
+        }
+      | undefined;
+    if (!prev?.track || prev.track.length < 2) {
+      console.log("     ✗ 没有可复用的轨迹（--elev-only 只补高程）");
+      return;
+    }
+    track = prev.track;
+    quality = (prev.quality ?? "none") as typeof quality;
+    // 名称点位 / 来源 / 归属都保留，别因为补高程把它们弄丢
+    for (const w of prev.waypoints ?? []) waypoints.push(w);
+    for (const o of prev.osmIds ?? []) osmIds.push(o);
+    geometrySources = prev.sources ?? [];
+    console.log(`     · 复用现有轨迹 ${track.length} 点（quality=${quality}），只补高程与地形`);
+  }
+
+  /* ⓪ 官方开放数据（最高优先级：带官方逐段里程，可逐段核对） */
+  if (!ELEV_ONLY && cfg.officialGis) {
     try {
-      const rel = await fetchRelationTrack(cfg.relationId);
-      track = rel.points;
-      quality = "osm_relation";
-      osmIds.push(`relation/${cfg.relationId}`);
-      console.log(`     ✓ OSM 关系「${rel.name}」 原始 ${rel.points.length} 点`);
+      const gis = await fetchOfficialGis(cfg.officialGis);
+      geometrySources = gis.sources;
+      track = gis.track;
+      quality = "official_gis";
+      let calcKm = 0;
+      for (let i = 1; i < track.length; i++) calcKm += haversine(track[i - 1], track[i]);
+      console.log(
+        `     ✓ 官方开放数据：${gis.sectionCount} 段拼成 ${track.length} 点；` +
+          `官方里程 ${gis.officialKm} km，几何量得 ${calcKm.toFixed(1)} km`,
+      );
+      const dev = (calcKm - gis.officialKm) / gis.officialKm;
+      if (Math.abs(dev) > 0.02) {
+        console.log(`     ⚠ 几何长度与官方里程偏差 ${(dev * 100).toFixed(1)}%`);
+      }
     } catch (e) {
-      console.log(`     ✗ 关系 ${cfg.relationId} 获取失败: ${(e as Error).message}`);
+      console.log(`     ✗ 官方开放数据获取失败: ${(e as Error).message.slice(0, 80)}`);
+    }
+    await sleep(600);
+  }
+
+  /* ⓪b 按名称抓 OSM way（关系不完整时的替代路径） */
+  if (!ELEV_ONLY && quality === "none" && cfg.wayMatch) {
+    try {
+      const [s0, w0, n0, e0] = cfg.bbox;
+      const q = `[out:json][timeout:180];way["name"~"${cfg.wayMatch.regex}",i](${s0},${w0},${n0},${e0});out geom;`;
+      const d = await overpass(q);
+      const ways: [number, number][][] = [];
+      for (const el of d.elements as Record<string, unknown>[]) {
+        if (el.type !== "way" || !el.geometry) continue;
+        const pts = (el.geometry as { lat: number; lon: number }[]).map(
+          (g) => [g.lat, g.lon] as [number, number],
+        );
+        if (pts.length >= 2) ways.push(pts);
+        osmIds.push(`way/${el.id}`);
+      }
+      if (ways.length > 0) {
+        const chained = chainWays(ways);
+        console.log(
+          `     · 按名称命中 ${ways.length} 条 way，${chained.used} 条接上，拼成 ${chained.points.length} 点`,
+        );
+        if (chained.points.length >= 2) {
+          track = chained.points;
+          quality = "osm_relation";
+        }
+      }
+    } catch (e) {
+      console.log(`     ✗ 按名称抓 way 失败: ${(e as Error).message.slice(0, 70)}`);
+    }
+    await sleep(900);
+  }
+
+  /* ① OSM 关系（单段，或多段拼接）—— 有官方数据时跳过 */
+  const relIds = cfg.relationIds ?? (cfg.relationId !== null ? [cfg.relationId] : []);
+
+  if (!ELEV_ONLY && quality === "none" && relIds.length === 1) {
+    try {
+      /*
+        单关系也必须做连续性重排，不能按成员顺序直接拼。
+        徽杭古道按成员顺序拼出的折线最大相邻间距 3.62km（等于地图上拉了一条直线），
+        因为它和香港那两条一样，way 的成员顺序不是地理顺序。
+      */
+      const found = await fetchRelationsWays([relIds[0]]);
+      const rel = found.get(relIds[0]);
+      if (!rel || rel.ways.length === 0) throw new Error("关系里没有可用的 way 几何");
+      const chained = cfg.bridgeComponentsKm
+        ? chainWithBridges(rel.ways, cfg.bridgeComponentsKm)
+        : { ...chainWays(rel.ways), bridges: [] as number[], leftover: 0 };
+
+      if ("bridges" in chained && chained.bridges.length > 0) {
+        console.log(
+          `     · 桥接 ${chained.bridges.length} 处缺节点，最大缺口 ${(Math.max(...chained.bridges) * 1000).toFixed(0)} m`,
+        );
+      }
+      if (chained.leftover > 0) {
+        /*
+          还有分量超出桥接阈值 = 关系里确实缺了一段路。
+          这时整条不采用：拼出来的轨迹会有一段不存在的直线，
+          而剖面上的里程也会凭空变化。
+        */
+        console.log(
+          `     ✗ 仍有 ${chained.leftover} 个分量超出桥接阈值（数据缺失），不采用残缺轨迹`,
+        );
+      } else {
+        if (chained.used < rel.ways.length) {
+          console.log(`     · 关系 ${relIds[0]}：${chained.used}/${rel.ways.length} 条 way 接上`);
+        }
+        track = chained.points;
+        quality = "osm_relation";
+        osmIds.push(`relation/${relIds[0]}`);
+        console.log(
+          `     ✓ OSM 关系「${rel.name}」 ${rel.ways.length} 条 way → 原始 ${chained.points.length} 点`,
+        );
+      }
+    } catch (e) {
+      console.log(`     ✗ 关系 ${relIds[0]} 获取失败: ${(e as Error).message}`);
+    }
+    await sleep(1200);
+  } else if (!ELEV_ONLY && quality === "none" && relIds.length > 1) {
+    try {
+      let found: Map<number, { name: string; ways: [number, number][][] }>;
+      try {
+        found = await fetchRelationsWays(relIds);
+      } catch (batchErr) {
+        // 批量查询对公共 Overpass 偏重（实测 10 段一起会吃 502），退回逐段取
+        console.log(`     · 批量查询失败，改为逐段获取（较慢）：${(batchErr as Error).message.slice(0, 60)}`);
+        found = new Map();
+        for (const id of relIds) {
+          try {
+            const rel = await fetchRelationsWays([id]);
+            const hit = rel.get(id);
+            if (hit && hit.ways.length > 0) found.set(id, hit);
+          } catch (e) {
+            console.log(`       ✗ 关系 ${id} 失败：${(e as Error).message.slice(0, 60)}`);
+          }
+          await sleep(1_500);
+        }
+      }
+
+      const missing = relIds.filter((id) => !found.has(id));
+      const empty = relIds.filter((id) => (found.get(id)?.ways.length ?? 0) === 0);
+      if (missing.length > 0 || empty.length > 0) {
+        // 缺段就整体不采用：拼半条线会让人以为这条线就那么长
+        console.log(`     ✗ 分段关系不完整（缺 ${missing.length} 段、空 ${empty.length} 段），不采用残缺拼接`);
+      } else {
+        const parts: [number, number][][] = [];
+        let prevTail: [number, number] | null = null;
+        for (const id of relIds) {
+          const rel = found.get(id)!;
+          const chained = chainWays(rel.ways);
+          let pts = chained.points;
+          // 段间朝向：本段两个端点里离上一段出口更近的那端作为入口
+          if (prevTail && pts.length >= 2) {
+            const dHead = haversine(prevTail, pts[0]);
+            const dTail = haversine(prevTail, pts[pts.length - 1]);
+            if (dTail < dHead) pts = [...pts].reverse();
+          }
+          parts.push(pts);
+          prevTail = pts[pts.length - 1];
+          osmIds.push(`relation/${id}`);
+        }
+        const merged: [number, number][] = [];
+        for (const part of parts) {
+          for (const pt of part) {
+            const last = merged[merged.length - 1];
+            if (last && last[0] === pt[0] && last[1] === pt[1]) continue;
+            merged.push(pt);
+          }
+        }
+        track = merged;
+        quality = "osm_relation";
+        console.log(`     ✓ ${relIds.length} 段关系拼接成「${cfg.relationName ?? cfg.id}」，原始 ${merged.length} 点`);
+      }
+    } catch (e) {
+      console.log(`     ✗ 多段关系获取失败: ${(e as Error).message}`);
     }
     await sleep(1200);
   }
@@ -798,9 +1484,21 @@ async function processRoute(cfg: RouteConfig) {
     source: string;
   } | null = null;
   if (track.length >= 2) {
+    /*
+      抽稀前先量一次真实长度。
+      抽稀是有代价的：400 个点去近似一条满是回头弯的山径，弦线会削掉一部分长度。
+      把两个数都打出来，才能判断"里程对不上"是采集问题还是抽稀问题。
+      同时：**里程与高程按完整轨迹算，抽稀只影响画图**（见下面的 sampleElevation）。
+    */
+    let rawKm = 0;
+    for (let i = 1; i < track.length; i++) rawKm += haversine(track[i - 1], track[i]);
+    const fullTrack = track;
     track = decimate(track, TARGET_TRACK_POINTS);
+    console.log(
+      `     · 抽稀至 ${track.length} 点；原始折线 ${rawKm.toFixed(1)} km`,
+    );
     try {
-      elevation = await sampleElevation(track, ELEVATION_SAMPLES);
+      elevation = await sampleElevation(fullTrack, ELEVATION_SAMPLES);
       const alts = elevation.map((e) => e.altM);
       console.log(
         `     ✓ DEM 采样 ${elevation.length} 点，海拔 ${Math.min(...alts)}~${Math.max(...alts)} m`,
@@ -850,16 +1548,35 @@ async function processRoute(cfg: RouteConfig) {
     track: track.map((p) => [Number(p[0].toFixed(5)), Number(p[1].toFixed(5))]),
     waypoints,
     elevation,
+    /*
+      归属必须随来源变。
+      官方开放数据的轨迹不是 OSM 的 —— 如果这里仍写 "© OpenStreetMap contributors"，
+      既错标了版权，也抹掉了真正该署名的发布机构。
+    */
     attribution:
       quality === "none"
         ? null
-        : "轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © Open-Meteo / Copernicus DEM",
+        : quality === "official_gis"
+          ? "轨迹 © 漁農自然護理署 / 空間數據共享平台 CSDI（香港政府開放數據）；地形高程 © Open-Meteo / Copernicus DEM"
+          : "轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © Open-Meteo / Copernicus DEM",
     osmIds,
+    sources: geometrySources,
     note: cfg.note ?? null,
     terrain: terrainData,
   };
 
   if (WRITE) {
+    /*
+      ⚠ 采集失败时绝不能写文件。
+
+      2026-10-27 起「没有轨迹/地图的路线不收录」是 ingest 的硬校验：
+      如果这里把 quality=none 写进去，下一次 ingest 就会直接失败，
+      而且原来可能还凑合的轨迹也被覆盖掉了 —— 一次失败的采集不该产生副作用。
+    */
+    if (quality === "none") {
+      console.log("     ✗ 采集未得到可信轨迹，不写入（保留原数据）");
+      return;
+    }
     route.geometry = geometry;
     fs.writeFileSync(file, JSON.stringify(route, null, 2) + "\n");
     console.log(`     → 已写入（track ${geometry.track.length} 点, waypoints ${waypoints.length}, elev ${elevation.length}）`);
@@ -884,4 +1601,15 @@ async function main() {
   console.log("\n完成。\n");
 }
 
-main();
+/*
+  只有直接运行时才执行 main()。
+  否则被 `import { chainWays } from "./collect-geometry"` 引用（筛查脚本要用同一个拼接实现）
+  就会把整个采集流程跑一遍 —— 这类"import 即执行"的坑很难在 review 时看出来。
+*/
+if (process.argv[1] && process.argv[1].endsWith("collect-geometry.ts")) {
+  main();
+}
+
+
+
+

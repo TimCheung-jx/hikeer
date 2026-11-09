@@ -16,7 +16,7 @@
  *    否则 SQLite 就退化成一个 JSON 文件读取器，白引入了。
  */
 
-import type { Confidence, CrowdLevel, RegionGroup } from "./schema";
+import { REGION_GROUPS, type Confidence, type CrowdLevel, type RegionGroup } from "./schema";
 
 /* ────────────────────────  天数分段  ──────────────────────── */
 
@@ -104,8 +104,14 @@ function many(v: string | string[] | undefined): string[] {
  * 非法值一律静默丢弃 —— 用户手改 URL 不应该把页面搞崩。
  */
 export function parseFilter(params: ParamBag): RouteFilter {
+  /*
+    ⚠ 这里**必须用 schema 里的 REGION_GROUPS**，不要再抄一份字面量。
+    原先这里硬编码了 ["川西","西藏","云南","其他"] —— 于是加地区时
+    schema 改了、这里没改，URL 里 region=华南 会被静默丢弃（点了没反应，且不报错）。
+    这正是 docs/PRD.md §9 ② 记的那个坑的又一次复发。
+  */
   const regions = many(params.region).filter((r): r is RegionGroup =>
-    (["川西", "西藏", "云南", "其他"] as const).includes(r as RegionGroup),
+    (REGION_GROUPS as readonly string[]).includes(r),
   );
 
   const days = many(params.days).filter((d): d is DayBucket => d in DAY_BUCKETS);

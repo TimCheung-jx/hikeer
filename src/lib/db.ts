@@ -28,7 +28,15 @@ import { RouteSchema, type Route } from "./schema";
 export const DB_PATH =
   process.env.HIKEER_DB ?? path.join(process.cwd(), "data", "hikeer.db");
 
-export const ROUTES_DIR = path.join(process.cwd(), "data", "routes");
+/**
+ * 数据源目录。
+ *
+ * 允许用环境变量覆盖，与 `HIKEER_DB` 同理：测试要用临时目录，
+ * 否则"自动保鲜"这类行为只能靠手动点页面验证 —— 而那种验证不会进 CI，
+ * 下次改动就可能悄悄坏掉。
+ */
+export const ROUTES_DIR =
+  process.env.HIKEER_ROUTES_DIR ?? path.join(process.cwd(), "data", "routes");
 
 /**
  * 建表语句。ingest 与运行时共用，避免两边 schema 漂移。

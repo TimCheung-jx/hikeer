@@ -2,7 +2,8 @@
  * hikeer 数据契约
  * ================
  *
- * 这是整个产品的核心资产：一条"高原徒步路线"到底由哪些字段构成。
+ * 这是整个产品的核心资产：一条徒步路线到底由哪些字段构成。
+ *（v1.7 起不再限于高原线，但字段设计仍按高原长线的复杂度打底。）
  * 界面、数据库、筛选逻辑全部从这里派生。改这里 = 改产品。
  *
  * 设计纪律（重要，勿违反）：
@@ -29,8 +30,25 @@ import { z } from "zod";
 
 /* ────────────────────────────  基础枚举  ──────────────────────────── */
 
-/** 界面上的地区切换 pill。与 province 分开，因为「川西」不是一个省。 */
-export const REGION_GROUPS = ["川西", "西藏", "云南", "其他"] as const;
+/**
+ * 界面上的地区切换 pill。与 province 分开，因为「川西」「川北」不是一个省。
+ *
+ * v1.7：路线库从"高原徒步"扩到全国热门徒步（香港/华南/华东/华北/西北），
+ * 原来只有「其他」一个兜底会让 10 条新线全挤在一个 pill 里，等于没有筛选价值，
+ * 所以补了四个地理大区 + 川北（古蜀道在广元，不属于川西）。
+ * 顺序即 pills 的显示顺序，按现有路线数从多到少排。
+ */
+export const REGION_GROUPS = [
+  "川西",
+  "云南",
+  "西藏",
+  "华南",
+  "华北",
+  "华东",
+  "西北",
+  "川北",
+  "其他",
+] as const;
 export const RegionGroupSchema = z.enum(REGION_GROUPS);
 
 export const TRAIL_TYPES = ["环线", "穿越", "往返", "多点进出"] as const;
@@ -238,6 +256,9 @@ export type PermitRequirement = z.infer<typeof PermitRequirementSchema>;
  *   osm_routed     用步行路由引擎，在**已验证的点位**之间沿 OSM 实测山径求解出的路径。
  *                  几何是真的（贴着山径走），但"走哪条山径"是求解出来的，
  *                  不一定等于实际徒步路线（真实路线可能包含未测绘的野径段）。
+ *   official_gis   政府/景区**官方开放数据**里的测绘线（v1.7 新增）。
+ *                  目前来源是香港「空間數據共享平台」的渔护署远足径图层，
+ *                  带官方逐段里程，可信度高于 OSM。
  *   osm_waypoints  点位之间的**直线**连线。纯示意，绕山的弯道全被拉直了。
  *   none           没有几何数据
  *
@@ -249,6 +270,7 @@ export type PermitRequirement = z.infer<typeof PermitRequirementSchema>;
  */
 
 export const GEOMETRY_QUALITIES = [
+  "official_gis",
   "osm_relation",
   "osm_routed",
   "osm_waypoints",
@@ -319,6 +341,20 @@ export const GeometrySchema = z.object({
   attribution: z.string().nullable(),
   /** OSM 对象标识，用于回溯 */
   osmIds: z.array(z.string()).default([]),
+  /**
+   * 几何的来源出处（v1.7）。**非 OSM 来源必须填** —— 否则就是"一条没人知道哪来的轨迹"。
+   * OSM 来源的历史数据留空（attribution + osmIds 已能回溯）。
+   */
+  sources: z
+    .array(
+      z.object({
+        title: z.string().min(1),
+        url: z.string().url(),
+        license: z.string().nullable(),
+        fetchedAt: z.string(),
+      }),
+    )
+    .default([]),
   note: z.string().nullable(),
 
   /**
@@ -387,7 +423,7 @@ export const RouteSchema = z.object({
   /** 稳定标识，用于文件名与 URL。一旦发布不要再改 */
   id: z
     .string()
-    .regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "id 必须是 kebab-case，如 yading-grand-loop"),
+    .regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "id 必须是 kebab-case，如 qizanggou"),
   name: z.string().min(1),
   /** 别名 / 英文名 / 俗称，帮助搜索命中 */
   aliases: z.array(z.string()).default([]),
@@ -461,6 +497,22 @@ export const RouteSchema = z.object({
     status: PermitStatusSchema.nullable(),
     /** 状态的依据：生效时间、预计恢复时间、公告出处。闭园状态会过期，这里要写清楚是什么时候的事 */
     statusNote: z.string().nullable(),
+    /**
+     * ★ v1.4 新增：**确定当前 `status` 的那一条来源**，必须等于 `sources[].url` 之一。
+     *
+     * 为什么必须结构化：
+     *
+     * `status` 是整个产品里最要紧也最易变的字段，而在此之前它**没有可审计的依据链**——
+     * `statusNote` 是自由文本，提到多份公告，但读者/程序都无法回答
+     * "这个「禁止进入」到底是哪份公告定的、那份公告多旧"。
+     *
+     * 允许 null：表示"我们说不清是哪一条定的"。**留空比填错好** ——
+     * 填一个看起来合理的 URL，等于给读者一个假的核查入口，
+     * 那比明确说"未关联依据"糟糕得多。
+     *
+     * 交叉校验见文件末尾的 `RouteSchema.superRefine`：必须命中 sources 里的 url。
+     */
+    statusSourceUrl: z.string().url().nullable().default(null),
     note: z.string().nullable(),
   }),
 
@@ -487,6 +539,7 @@ export const RouteSchema = z.object({
     elevation: [],
     attribution: null,
     osmIds: [],
+    sources: [],
     note: null,
     terrain: null,
   }),
@@ -545,7 +598,30 @@ export const RouteSchema = z.object({
     /** 标记为待核实，卡片上会显示 ⚑ */
     needsReview: z.boolean().default(false),
   }),
-});
+})
+  /*
+    ── 交叉校验：准入状态的依据必须真的在 sources 里 ──
+
+    这是本 schema 里唯一一处跨字段约束，理由是它防的错特别隐蔽：
+    `permit.statusSourceUrl` 如果指向一个 sources 里不存在的 URL，
+    界面上就会出现一个**点不开的核查入口** —— 看起来有出处，实际是假的。
+    那种"看起来可核查"比明确标注"未关联依据"更危险。
+
+    同理，若 `status` 已经确定却完全没有关联依据，不报错（历史数据允许），
+    但摄入报告会把它列为待补 —— 见 scripts/ingest.ts。
+  */
+  .superRefine((route, ctx) => {
+    const url = route.permit.statusSourceUrl;
+    if (url && !route.provenance.sources.some((s) => s.url === url)) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["permit", "statusSourceUrl"],
+        message:
+          `statusSourceUrl 指向的链接不在 provenance.sources 里（${url}）。` +
+          `准入状态的依据必须是已收录的来源，否则界面会给出一个假的核查入口。`,
+      });
+    }
+  });
 
 export type Route = z.infer<typeof RouteSchema>;
 export type AltitudeDay = z.infer<typeof AltitudeDaySchema>;
