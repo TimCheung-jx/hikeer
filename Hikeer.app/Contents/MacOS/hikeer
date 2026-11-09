@@ -43,7 +43,10 @@ if [ ! -f ".next/BUILD_ID" ]; then
 fi
 
 echo "════ 正在启动 hikeer ════"
-pnpm serve &
+# watch 模式：源码改动会自动重建并重启（构建失败则继续跑上一版）。
+# 数据（data/routes/*.json）不需要重建，运行时自动保鲜。
+# 想要纯粹的稳定模式（不自动重建），把下面这行换成 `pnpm serve &`。
+pnpm serve:watch &
 SERVER_PID=$!
 trap 'kill $SERVER_PID 2>/dev/null' EXIT
 

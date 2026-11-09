@@ -39,6 +39,8 @@ const {
   availabilityFor,
   windowState,
   evergreenFloor,
+  openStatusStale,
+  daysSinceVerification,
 } = await import("../src/lib/availability");
 
 /* ────────────────────────  测试数据  ──────────────────────── */
@@ -665,7 +667,12 @@ describe("开口时段的保鲜期", () => {
     // 只有 to === null 的开口时段才有保鲜期问题
     const r = availRoute("av-bounded", "open", [dates("2026-09-26", "2026-10-31")]);
     assert.equal(windowState(r, r.windows[0], "2027-06-15"), "none");
-    assert.equal(availabilityFor(r, "2027-06-15", 3).verdict, "open");
+    /*
+      这里刻意把出发日放在核实日后 90 天**以内**。
+      本用例要测的是"有时段不会过期"；而「开放状态本身」另有一条保鲜期
+      （见下一组用例）。把两件事压在一个断言里，改一条规则就会误伤另一条。
+    */
+    assert.equal(availabilityFor(r, "2026-12-20", 3).verdict, "open");
   });
 
   it("保鲜期从「核实日」算起，不是从「时段起始日」算起", () => {
@@ -723,6 +730,201 @@ describe("开口时段的保鲜期", () => {
       windows: [dates("2025-11-20", null, "advisory")],
     });
     assert.equal(availabilityFor(r, "2027-02-01", 3).verdict, "restricted");
+  });
+});
+
+describe("「正常开放」本身的保鲜期", () => {
+  /*
+   * ── 这一组修的是什么 ──
+   *
+   * 90 天保鲜期原先只作用于 `windows` 里没有结束日期的时段，
+   * 而 `permit.status` 不带日期，于是 `open` 成了**永不过期**的结论：
+   * 一条 2026 年核实为"正常开放"的线，到 2029 年仍然报「✓ 可以进入」。
+   *
+   * 15 条里只有两个"绿灯"（苍山玉带、四姑娘山大峰），
+   * 恰好就是唯一两个会永不过期的 —— 而它们过期后错的方向正是危险的：
+   * 说"能去"，用户订了机票才发现封山。
+   *
+   * 判据不是"状态旧不旧"，而是**旧了会往哪边错**。
+   */
+
+  const openRoute = (verified: string) =>
+    route("av-open-stale", "开放保鲜测试", {
+      permit: { ...BASE.permit, status: "open" },
+      provenance: { ...BASE.provenance, lastVerifiedAt: verified },
+    });
+
+  it("核实日后 90 天内仍然报「可以进」", () => {
+    const r = openRoute("2026-10-05");
+    assert.equal(availabilityFor(r, "2026-10-20", 3).verdict, "open");
+    assert.equal(availabilityFor(r, "2026-12-31", 3).verdict, "open", "第 87 天，仍在保鲜期内");
+  });
+
+  it("超过 90 天必须降级为「无法判断」，而不是继续说「可以进」", () => {
+    const r = openRoute("2026-10-05");
+    const a = availabilityFor(r, "2027-06-15", 3);
+    assert.equal(a.verdict, "unknown", "开放状态过期后不能继续断言可以进");
+    assert.ok(a.unknownReason?.includes("253 天"), `理由应说清距核实日多久，实际：${a.unknownReason}`);
+    assert.ok(a.unknownReason?.includes("正常开放"), "理由应说明过期的是「正常开放」这个结论");
+  });
+
+  it("过期既不能说「可以进」，也不能反过来编一个「不可进」", () => {
+    const a = availabilityFor(openRoute("2026-10-05"), "2027-06-15", 3);
+    assert.notEqual(a.verdict, "open");
+    assert.notEqual(a.verdict, "blocked");
+    assert.equal(a.verdict, "unknown");
+  });
+
+  it("重新核实一次就恢复：保鲜期跟着核实日走", () => {
+    const fresh = openRoute("2027-05-01");
+    assert.equal(availabilityFor(fresh, "2027-06-15", 3).verdict, "open");
+  });
+
+  it("只让 open 过期：managed / forbidden 过期后仍给保守结论", () => {
+    /*
+      这条是方向性断言。如果哪天有人"顺手把保鲜期推广到所有状态"，
+      forbidden 会从「法律禁止进入」被降级成「我们不知道」——
+      那正是"法律层面的禁入不会被过期通告削弱"那条规则要防的事。
+    */
+    const mk = (status: string) =>
+      route("av-stale-status", "状态过期测试", {
+        permit: { ...BASE.permit, status },
+        provenance: { ...BASE.provenance, lastVerifiedAt: "2026-10-05" },
+      });
+
+    assert.equal(availabilityFor(mk("forbidden"), "2027-06-15", 3).verdict, "blocked");
+    assert.equal(availabilityFor(mk("managed"), "2027-06-15", 3).verdict, "restricted");
+  });
+
+  it("更严重的结论优先：open + 年度封山时段命中时，仍是「不可进」", () => {
+    // 四姑娘山大峰就是这种形态：正常开放，但每年 11-01 ~ 04-30 封山
+    const r = route("av-open-with-closure", "开放但封山", {
+      permit: { ...BASE.permit, status: "open" },
+      windows: [annual(11, 1, 4, 30, "blocked")],
+    });
+    assert.equal(
+      availabilityFor(r, "2027-12-15", 3).verdict,
+      "blocked",
+      "新年份的封山期与核实日无关，不该被「开放状态过期」冲淡成 unknown",
+    );
+  });
+
+  it("常设门槛优先：open + 需边防证时，过期后也不该掉成「未知」或「可以进」", () => {
+    // 需手续的线本来就不是"买票就进"，保鲜期轮不到它
+    const r = route("av-open-but-permit", "开放但需证件", {
+      permit: { ...BASE.permit, status: "open", types: ["边防证"] },
+      provenance: { ...BASE.provenance, lastVerifiedAt: "2026-10-05" },
+    });
+    assert.equal(availabilityFor(r, "2027-06-15", 3).verdict, "restricted");
+  });
+
+  it("过去日期的提问不受影响（保鲜期只看未来）", () => {
+    const r = openRoute("2026-10-05");
+    assert.equal(availabilityFor(r, "2025-07-01", 3).verdict, "open");
+  });
+
+  it("核实天数只在一处计算（卡片 / 来源区 / 准入徽标共用）", () => {
+    const now = new Date("2026-10-19T00:00:00Z").getTime();
+    assert.equal(daysSinceVerification("2026-10-05", now), 14);
+    assert.equal(daysSinceVerification("2026-10-19", now), 0);
+    assert.equal(daysSinceVerification("2026-07-21", now), 90);
+    // 非法日期返回 0 而不是 NaN —— NaN 会让所有比较静默变成 false，
+    // 于是"过期了"永远判不出来，这正是最难发现的那种错。
+    assert.equal(daysSinceVerification("not-a-date", now), 0);
+  });
+
+  it("openStatusStale 只对 open 成立，且与判定引擎同阈值", () => {
+    const mk = (status: string, verified: string) =>
+      route("av-oss", "保鲜期判据", {
+        permit: { ...BASE.permit, status },
+        provenance: { ...BASE.provenance, lastVerifiedAt: verified },
+      });
+
+    // 第 90 天仍在保鲜期内，第 91 天过期（边界必须说清楚）
+    assert.equal(openStatusStale(mk("open", "2026-10-05"), "2027-01-03"), false);
+    assert.equal(openStatusStale(mk("open", "2026-10-05"), "2027-01-04"), true);
+    // 其它状态一律不适用这条规则
+    for (const st of ["managed", "forbidden", "temp_closed", "seasonal_closed", null]) {
+      assert.equal(openStatusStale(mk(st as string, "2020-01-01"), "2029-01-01"), false, `${st} 不该走 open 保鲜期`);
+    }
+  });
+});
+
+/* ════════════════════  准入状态的依据链（v1.4 P1）  ════════════════════ */
+
+describe("permit.statusSourceUrl：状态依据必须可核查", () => {
+  /*
+   * 为什么要约束到这个程度：
+   *
+   * 这个字段一旦指向 sources 里不存在的 URL，界面上就会渲染出一个
+   * **点不开或不相关的核查入口** —— 看起来"有出处"，实际是假的。
+   * 假的可核查入口比明确标注"未关联依据"危险得多，因为读者不会再怀疑它。
+   *
+   * 所以校验放在 schema 层：写数据时就炸，而不是等界面上出现一个死链。
+   */
+
+  const withBasis = (url: string | null) =>
+    route("av-basis", "依据测试", {
+      permit: { ...BASE.permit, status: "forbidden", statusSourceUrl: url },
+    });
+
+  it("指向 sources 里存在的 URL → 通过", () => {
+    // BASE.provenance.sources[0].url = https://example.com/a
+    assert.ok(withBasis("https://example.com/a"));
+  });
+
+  it("null 是合法值（说不清是哪一条就留空，不猜）", () => {
+    assert.ok(withBasis(null));
+    // 不给这个字段时默认 null，历史数据不需要一次性补齐
+    assert.equal(route("av-basis2", "依据测试").permit.statusSourceUrl, null);
+  });
+
+  it("指向 sources 里不存在的 URL → 校验失败，并指出字段路径", () => {
+    assert.throws(
+      () => withBasis("https://example.com/not-in-sources"),
+      (err: unknown) => {
+        const msg = String(err);
+        return msg.includes("不在 provenance.sources") || msg.includes("statusSourceUrl");
+      },
+    );
+  });
+
+  it("空字符串 / 非 URL → 拒绝", () => {
+    assert.throws(() => withBasis(""));
+    assert.throws(() => withBasis("not-a-url"));
+  });
+
+  it("真实数据：已关联的那些 URL 确实都在各自 sources 里", async () => {
+    const fs = await import("node:fs");
+    const pathMod = await import("node:path");
+    const dir = pathMod.join(process.cwd(), "data", "routes");
+    const files = fs.readdirSync(dir).filter((f) => f.endsWith(".json"));
+
+    let linked = 0;
+    for (const f of files) {
+      const raw = JSON.parse(fs.readFileSync(pathMod.join(dir, f), "utf8"));
+      const url = raw.permit.statusSourceUrl;
+      if (url) {
+        linked++;
+        const hit = raw.provenance.sources.some((s: { url: string }) => s.url === url);
+        assert.ok(hit, `${raw.name} 的 statusSourceUrl 指向了不在 sources 里的链接`);
+      } else {
+        // 留空必须是**有理由的**：状态本身存在却不关联，要能在 statusNote 里看出原因
+        assert.ok(raw.permit.status !== null, `${raw.name} 状态为空时不该有依据`);
+      }
+    }
+    /*
+      覆盖率断言：回填后不应退化。全空也能让校验"通过"，所以要盯住这个数。
+
+      这里用**比例**而不是绝对条数：库里路线会因收录政策增删，
+      写死 ">= 13" 会让一次正当的删线把测试打挂（2026-10-28 删 6 条就是这样）。
+      比例同样能抓住"有人把 statusSourceUrl 全清空"这种退化。
+    */
+    const ratio = linked / files.length;
+    assert.ok(
+      ratio >= 0.85,
+      `状态依据覆盖率不应退化，当前 ${linked}/${files.length}（${Math.round(ratio * 100)}%）`,
+    );
   });
 });
 

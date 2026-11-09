@@ -27,7 +27,7 @@ cat > "$DEST" <<PLISTEOF
   <key>ProgramArguments</key>
   <array>
     <string>/usr/local/bin/pnpm</string>
-    <string>serve</string>
+    <string>serve:watch</string>
   </array>
   <key>WorkingDirectory</key>  <string>$PROJECT</string>
   <key>EnvironmentVariables</key>

@@ -10,9 +10,14 @@
     "ingest": "tsx scripts/ingest.ts",
     "check:data": "tsx scripts/ingest.ts --check",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test scripts/test.ts",
+    "test": "tsx --test scripts/test.ts scripts/test-community.ts scripts/test-freshness.ts",
+    "test:intel": "tsx --test scripts/test.ts",
+    "test:community": "tsx --test scripts/test-community.ts",
     "test:e2e": "tsx --test scripts/e2e.ts",
-    "serve": "next start -H 0.0.0.0 -p 4321"
+    "demo:seed": "tsx scripts/seed-demo.ts",
+    "serve": "next start -H 0.0.0.0 -p 4321",
+    "test:freshness": "tsx --test scripts/test-freshness.ts",
+    "serve:watch": "tsx scripts/serve-watch.ts"
   },
   "dependencies": {
     "leaflet": "^1.9.4",

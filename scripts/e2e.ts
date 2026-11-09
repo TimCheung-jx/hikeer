@@ -515,7 +515,7 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
     for (const width of [1280, 1440, 1600, 1920]) {
       const page = await browser!.newPage({ viewport: { width, height: 950 } });
       attachErrorCollector(page);
-      await page.goto(`${BASE}/route/yading-grand-loop`, { waitUntil: "networkidle" });
+      await page.goto(`${BASE}/route/changpinggou-bipenggou-traverse`, { waitUntil: "networkidle" });
       await page.waitForTimeout(4000);
 
       const r = await page.evaluate(() => {
