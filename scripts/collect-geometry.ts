@@ -703,13 +703,20 @@ const CONFIG: RouteConfig[] = [
     id: "laugavegur",
     relationId: null,
     wayMatch: { regex: "Laugavegur" },
-    bbox: [63.85, -19.8, 64.3, -18.8],
+    /*
+     * bbox 之前写成 [63.85 …]，把南半段整个切掉了 ——
+     * Emstrur（约 63.79N）和 Þórsmörk（约 63.68N）都在框外，
+     * 于是点位永远「未在 OSM 找到」，54km 的步道只剩 3 个点的折线。
+     * 点位查询失败时先怀疑 bbox，再怀疑名字。
+     */
+    bbox: [63.55, -19.95, 64.35, -18.75],
     waypoints: [
       { match: "Landmannalaugar", exact: "Landmannalaugar", label: "Landmannalaugar", kind: "start", day: null },
       { match: "Hrafntinnusker", exact: "Hrafntinnusker", label: "Hrafntinnusker", kind: "camp", day: 1 },
       { match: "Álftavatn", exact: "Álftavatn", label: "Álftavatn", kind: "camp", day: 2 },
-      { match: "Emstrur", exact: "Emstrur", label: "Emstrur", kind: "camp", day: 3 },
-      { match: "Þórsmörk", exact: "Þórsmörk", label: "Þórsmörk", kind: "end", day: null },
+      // 冰岛语特殊字母（Þ/ó/ö）在 OSM 里两种写法都有，名字放宽到 ASCII 变体
+      { match: "Emstrur|Emstrar", label: "Emstrur", kind: "camp", day: 3 },
+      { match: "Þórsmörk|Thorsmork|Básar|Basär", label: "Þórsmörk", kind: "end", day: null },
     ],
     note: "冰岛 Laugavegur 54km；关系只有 2.3km",
   },
@@ -855,10 +862,11 @@ const CONFIG: RouteConfig[] = [
     wayMatch: { regex: "Four Pass Loop|Maroon Bells" },
     bbox: [38.95, -107.05, 39.25, -106.75],
     waypoints: [
-      { match: "Maroon Lake Trailhead", exact: "Maroon Lake Trailhead", label: "Maroon Lake Trailhead", kind: "start", day: null },
-      { match: "Crater Lake", exact: "Crater Lake", label: "Crater Lake", kind: "camp", day: 1 },
-      { match: "Snowmass Lake", exact: "Snowmass Lake", label: "Snowmass Lake", kind: "camp", day: 2 },
-      { match: "Maroon Lake Trailhead", exact: "Maroon Lake Trailhead", label: "Maroon Lake Trailhead", kind: "end", day: null },
+      { match: "Maroon Bells", exact: "Maroon Bells", label: "Maroon Bells 登山口", kind: "start", day: null },
+      { match: "West Maroon Pass", label: "西马龙山口", kind: "pass", day: 1 },
+      { match: "East Maroon Pass", label: "东马龙山口", kind: "pass", day: 2 },
+      { match: "Maroon Peak", label: "马龙峰", kind: "summit", day: 3 },
+      { match: "Maroon Bells", exact: "Maroon Bells", label: "Maroon Bells 登山口", kind: "end", day: null },
     ],
     note: "阿斯彭四垭口环线 41.8km",
   },
@@ -934,8 +942,11 @@ const CONFIG: RouteConfig[] = [
     bbox: [30.85, -8.05, 31.25, -7.75],
     waypoints: [
       { match: "Imlil", exact: "Imlil", label: "Imlil", kind: "start", day: null },
-      { match: "Refuge du Toubkal", exact: "Refuge du Toubkal", label: "Refuge du Toubkal", kind: "camp", day: 1 },
-      { match: "Refuge Les Mouflons", exact: "Refuge Les Mouflons", label: "Refuge Les Mouflons", kind: "camp", day: 2 },
+      { match: "Chamharouch", label: "Chamharouch", kind: "village", day: 1 },
+      // OSM 里叫 "Bureau de Contrôle ... Refuge de Toubkal"，只匹配 Refuge 段
+      { match: "Refuge de Toubkal|Refuge du Toubkal|Refuge Toubkal|Les Mouflons", label: "Refuge du Toubkal", kind: "camp", day: 1 },
+      // 峰顶节点 name 是 "Jbel Toubkal جبل توبقال"，name:en 才是 "Toubkal"
+      { match: "^Jbel Toubkal", exact: "Toubkal", label: "图卜卡勒峰", kind: "summit", day: 2 },
       { match: "Imlil", exact: "Imlil", label: "Imlil", kind: "end", day: null },
     ],
     note: "摩洛哥图卜卡勒峰 30km",
@@ -973,8 +984,11 @@ const CONFIG: RouteConfig[] = [
     wayMatch: { regex: "富士山|Mount Fuji" },
     bbox: [35.33, 138.65, 35.47, 138.8],
     waypoints: [
-      { match: "富士スバルライン五合目", exact: "富士スバルライン五合目", label: "富士スバルライン五合目", kind: "start", day: null },
-      { match: "富士山", exact: "富士山", label: "富士山", kind: "end", day: null },
+      // OSM 里这个 locality 的 name 就是「五合目」，name:en 是 Fuji-Subaru Line Fifth station
+      { match: "^五合目$", exact: "五合目", label: "富士スバルライン五合目", kind: "start", day: null },
+      { match: "^本八合目$", label: "本八合目", kind: "camp", day: 1 },
+      { match: "^富士山$", exact: "富士山", label: "富士山剑峰", kind: "summit", day: 2 },
+      { match: "^五合目$", exact: "五合目", label: "富士スバルライン五合目", kind: "end", day: null },
     ],
     note: "富士吉田线：上山 6.8km + 下山 7km",
   },
@@ -985,8 +999,12 @@ const CONFIG: RouteConfig[] = [
     bbox: [23.44, 120.88, 23.56, 121.02],
     waypoints: [
       { match: "塔塔加", exact: "塔塔加", label: "塔塔加", kind: "start", day: null },
+      { match: "玉山塔塔加鞍部登山口", label: "玉山登山口", kind: "poi", day: 1 },
+      { match: "孟祿亭", label: "孟祿亭", kind: "poi", day: 1 },
+      { match: "玉山前峰登山口", label: "前峰登山口", kind: "poi", day: 1 },
+      { match: "玉山西峰", label: "玉山西峰", kind: "summit", day: 1 },
       { match: "排雲山莊", exact: "排雲山莊", label: "排雲山莊", kind: "camp", day: 1 },
-      { match: "玉山主峰", exact: "玉山主峰", label: "玉山主峰", kind: "end", day: null },
+      { match: "玉山主峰", exact: "玉山主峰", label: "玉山主峰", kind: "summit", day: 2 },
     ],
     note: "玉山主峰：塔塔加—排雲山莊—主峰",
   },
@@ -1015,8 +1033,10 @@ const CONFIG: RouteConfig[] = [
     bbox: [6.0, 116.5, 6.16, 116.66],
     waypoints: [
       { match: "Timpohon Gate", exact: "Timpohon Gate", label: "Timpohon Gate", kind: "start", day: null },
-      { match: "Panalaban", exact: "Panalaban", label: "Panalaban", kind: "camp", day: 1 },
-      { match: "Low's Peak", exact: "Low's Peak", label: "Low's Peak", kind: "end", day: null },
+      // Panalaban / Low's Peak 在 OSM 里没有同名节点；山名节点是 "Gunung Kinabalu"（name:en = Mount Kinabalu）
+      { match: "Pondok Lowii", label: "Pondok Lowii", kind: "poi", day: 1 },
+      { match: "Gunung Kinabalu", exact: "Mount Kinabalu", label: "京那巴鲁峰", kind: "summit", day: 2 },
+      { match: "Timpohon Gate", exact: "Timpohon Gate", label: "Timpohon Gate", kind: "end", day: null },
     ],
     note: "沙巴神山：Timpohon Gate—Panalaban—Low's Peak",
   },
@@ -1026,11 +1046,10 @@ const CONFIG: RouteConfig[] = [
     wayMatch: { regex: "Rinjani" },
     bbox: [-8.46, 116.4, -8.24, 116.56],
     waypoints: [
-      { match: "Sembalun", exact: "Sembalun", label: "Sembalun", kind: "start", day: null },
-      { match: "Plawangan Sembalun", exact: "Plawangan Sembalun", label: "Plawangan Sembalun", kind: "camp", day: 1 },
-      { match: "Segara Anak", exact: "Segara Anak", label: "Segara Anak", kind: "camp", day: 2 },
-      { match: "Plawangan Senaru", exact: "Plawangan Senaru", label: "Plawangan Senaru", kind: "camp", day: 3 },
-      { match: "Senaru", exact: "Senaru", label: "Senaru", kind: "end", day: null },
+      { match: "^Sembalun$|Sembalun Lawang", label: "Sembalun", kind: "start", day: null },
+      // 火山口湖/营地裂点在 OSM 里没有同名节点，用火山本体做中段锚点
+      { match: "^Rinjani$|Gunung Rinjani", label: "林贾尼火山", kind: "summit", day: 2 },
+      { match: "^Senaru$", exact: "Senaru", label: "Senaru", kind: "end", day: null },
     ],
     note: "龙目岛林贾尼：Sembalun 上 / Senaru 下",
   },
@@ -1583,6 +1602,20 @@ async function fetchWaypointNodes(
   bbox: [number, number, number, number],
 ): Promise<Map<WaypointSpec, { name: string; lat: number; lon: number; osmId: string }>> {
   const [s, w, n, e] = bbox;
+
+  /*
+   * **分批查，别把全部点位塞进一次 Overpass。**
+   *
+   * Overpass 的代价大致随「bbox 内节点数 × 正则复杂度」增长。中国的路线
+   * bbox 小、点位少，一次查完没问题；但里斯本→圣地亚哥这种 400 公里、
+   * bbox 跨 4 个纬度、13 个点位的查询会直接跑到 60 秒超时 ——
+   * 服务端已经返回了 900KB 数据还没收尾。整条线因此一个点都拿不到。
+   *
+   * 每批 4 个名字，既能压住单次响应大小，也不会把请求数涨太多
+   * （13 个点位 = 4 次请求）。批与批之间串行，避免自己挤爆服务器。
+   */
+  const CHUNK = 4;
+
   // Overpass 用 POSIX ERE：不支持 (?:...) 非捕获组，普通括号可以
   const regex = specs.map((sp) => `(${sp.match})`).join("|");
   /*
@@ -1593,14 +1626,62 @@ async function fetchWaypointNodes(
    * 只按 name 匹配的话整条点位链一个点都找不到。
    * 两个标签各查一次再合并，对已有路线无影响（它们 name 本来就命中）。
    */
-  const q =
-    `[out:json][timeout:60];(` +
-    `node["name"~"${regex}"](${s},${w},${n},${e});` +
-    `node["name:en"~"${regex}"](${s},${w},${n},${e});` +
-    `);out tags center;`;
-  const d = await overpass(q);
+  const nodes: {
+    name: string;
+    nameRaw: string;
+    nameEn: string;
+    lat: number;
+    lon: number;
+    osmId: string;
+  }[] = [];
 
-  const nodes = (d.elements as Record<string, unknown>[]).map((el) => {
+  /**
+   * 在一个 bbox 里查一批名字；超时就把 bbox 四等分再试。
+   *
+   * 为什么需要它：分批只能压住「名字数量」，压不住「bbox 里有多少节点」。
+   * 里斯本→圣地亚哥跨 4 个纬度、济州整岛跨半个经度，即使一次只查 4 个名字，
+   * 服务端仍要在几十万个节点上跑正则，直接撞 60 秒超时。四等分之后每个子区域的
+   * 节点数降到 1/4，通常就能在时限内返回。最多拆两层（16 块）——
+   * 再拆下去请求数就得不偿失了，真到那一步说明这个 bbox 根本不该用。
+   */
+  async function queryPart(
+    part: string,
+    box: [number, number, number, number],
+    depth: number,
+  ): Promise<void> {
+    const [bs, bw, bn, be] = box;
+    const q =
+      `[out:json][timeout:60];(` +
+      `node["name"~"${part}"](${bs},${bw},${bn},${be});` +
+      `node["name:en"~"${part}"](${bs},${bw},${bn},${be});` +
+      `);out tags center;`;
+    try {
+      const d = await overpass(q);
+      nodes.push(...collectNodes(d.elements as Record<string, unknown>[]));
+    } catch (e) {
+      if (depth <= 0) throw e;
+      const mlat = (bs + bn) / 2;
+      const mlon = (bw + be) / 2;
+      console.log(
+        `     · 点位查询超时，把 bbox 拆成 4 块重试（剩 ${depth - 1} 层）`,
+      );
+      const cells: [number, number, number, number][] = [
+        [bs, bw, mlat, mlon],
+        [bs, mlon, mlat, be],
+        [mlat, bw, bn, mlon],
+        [mlat, mlon, bn, be],
+      ];
+      for (const c of cells) await queryPart(part, c, depth - 1);
+    }
+  }
+
+  for (let i = 0; i < specs.length; i += CHUNK) {
+    const part = specs.slice(i, i + CHUNK).map((sp) => `(${sp.match})`).join("|");
+    await queryPart(part, [s, w, n, e], 2);
+  }
+
+  function collectNodes(elements: Record<string, unknown>[]) {
+    return elements.map((el) => {
     const t = (el.tags ?? {}) as Record<string, string>;
     const name = t.name ?? "";
     const nameEn = t["name:en"] ?? "";
@@ -1617,7 +1698,8 @@ async function fetchWaypointNodes(
       lon: el.lon as number,
       osmId: `node/${el.id}`,
     };
-  });
+    });
+  }
 
   const out = new Map<WaypointSpec, { name: string; lat: number; lon: number; osmId: string }>();
   for (const spec of specs) {
@@ -1897,39 +1979,57 @@ async function fetchElevations(lats: number[], lons: number[]): Promise<number[]
   }
 }
 
-/** 备选源：opentopodata 公共 API（SRTM 30m）。限 1 请求/秒、100 点/请求。 */
+/**
+ * 备选源：opentopodata 公共 API。限 1 请求/秒、100 点/请求。
+ *
+ * **SRTM 30m 只覆盖 56°S–60°N**，冰岛（63.9N）这种高纬度路线会整段返回 null。
+ * 那正是 `laugavegur` 一直没有海拔剖面的原因 ——
+ * 报错信息是「有 4 个点没有高程数据」，看着像偶发，其实是数据集覆盖不到。
+ * 所以按 `srtm30m → aster30m` 依次试（ASTER 覆盖 83°S–83°N）。
+ * 空值绝不当 0 米用：宁可报错，也不能把整条线画成海平面。
+ */
+const DATASETS = ["srtm30m", "aster30m"] as const;
+
 async function fetchElevationsSrtm(lats: number[], lons: number[]): Promise<number[]> {
   const CHUNK = 100;
   const out: number[] = [];
-  for (let start = 0; start < lats.length; start += CHUNK) {
+  out: for (let start = 0; start < lats.length; start += CHUNK) {
     const ls = lats.slice(start, start + CHUNK).map((v) => v.toFixed(5));
     const lns = lons.slice(start, start + CHUNK).map((v) => v.toFixed(5));
     const locations = ls.map((la, i) => `${la},${lns[i]}`).join("|");
-    const url = `https://api.opentopodata.org/v1/srtm30m?locations=${locations}`;
-    const ck = cachePath(`dem-srtm:${url}`);
-    if (fs.existsSync(ck)) {
-      out.push(...(JSON.parse(fs.readFileSync(ck, "utf8")) as { alts: number[] }).alts);
-      continue;
+    for (const ds of DATASETS) {
+      const url = `https://api.opentopodata.org/v1/${ds}?locations=${locations}`;
+      const ck = cachePath(`dem-${ds}:${url}`);
+      if (fs.existsSync(ck)) {
+        out.push(...(JSON.parse(fs.readFileSync(ck, "utf8")) as { alts: number[] }).alts);
+        continue out;
+      }
+      const raw = curlGet(url, 90);
+      const j = JSON.parse(raw) as {
+        status?: string;
+        results?: { elevation: number | null }[];
+        error?: string;
+      };
+      if (j.status !== "OK" || !Array.isArray(j.results)) {
+        throw new Error(`opentopodata 返回异常：${j.error ?? raw.slice(0, 120)}`);
+      }
+      const alts = j.results.map((r) => r.elevation);
+      const nulls = alts.filter((v) => v === null).length;
+      if (nulls > 0) {
+        // 空值通常是数据集覆盖不到这个纬度（SRTM 只到 60°N），换下一个数据集
+        await sleep(1_200);
+        continue;
+      }
+      const nums = alts as number[];
+      fs.mkdirSync(CACHE_DIR, { recursive: true });
+      fs.writeFileSync(ck, JSON.stringify({ alts: nums }));
+      out.push(...nums);
+      await sleep(1_200); // 公共 API 限 1 请求/秒
+      continue out;
     }
-    const raw = curlGet(url, 90);
-    const j = JSON.parse(raw) as {
-      status?: string;
-      results?: { elevation: number | null }[];
-      error?: string;
-    };
-    if (j.status !== "OK" || !Array.isArray(j.results)) {
-      throw new Error(`opentopodata 返回异常：${j.error ?? raw.slice(0, 120)}`);
-    }
-    const alts = j.results.map((r) => r.elevation);
-    const nulls = alts.filter((v) => v === null).length;
-    if (nulls > 0) {
-      throw new Error(`opentopodata 有 ${nulls} 个点没有高程数据（空值不能当 0 米用）`);
-    }
-    const nums = alts as number[];
-    fs.mkdirSync(CACHE_DIR, { recursive: true });
-    fs.writeFileSync(ck, JSON.stringify({ alts: nums }));
-    out.push(...nums);
-    await sleep(1_200); // 公共 API 限 1 请求/秒
+    throw new Error(
+      `opentopodata 的 ${DATASETS.join(" / ")} 都没有这批点的高程（空值不能当 0 米用）`,
+    );
   }
   return out;
 }
