@@ -1,0 +1,131 @@
+/**
+ * 把调研产出的「知识层」合并进 data/routes/<id>.json。
+ *
+ * 分工：
+ *   - 调研 JSON（research/*.json）= 事实 + 出处，字段是研究口径（permits / currentStatus / …）
+ *   - 知识层（research/knowledge/*.json）= 本项目 schema 口径的非几何字段，人工审定
+ *   - 几何（geometry）= scripts/collect-geometry.ts 负责，本脚本**绝不触碰**
+ *
+ * 为什么要分两步：几何是机器采集的，知识是人工判读的。
+ * 混在一起写，一次采集失败就会把已经写好的知识层冲掉；反之亦然。
+ * 所以这里只做一次「非几何字段的浅层替换」，geometry 原样保留。
+ *
+ * 用法：
+ *   pnpm tsx scripts/apply-knowledge.ts                # 全部
+ *   pnpm tsx scripts/apply-knowledge.ts <id> [...]     # 指定
+ *   pnpm tsx scripts/apply-knowledge.ts --check        # 只校验不写
+ */
+
+/**
+ * 逐层合并而不是整块替换。
+ *
+ * 为什么必须逐层：知识层草稿只带了它关心的分支（比如 `trail.summary`），
+ * 浅合并 `{...route, ...patch}` 会把整个 `trail` 对象换掉，
+ * 于是 `trail.type` 这种「草稿不管、但 schema 必填」的字段就被抹成 undefined，
+ * 报出来的却是一句莫名其妙的 `trail.type: Invalid option`。
+ * 数组和标量仍然整体替换 —— 那是内容，不该被拼起来。
+ */
+function mergeDeep(base: unknown, patch: unknown): unknown {
+  if (Array.isArray(patch)) return patch;
+  if (patch === null || typeof patch !== "object") return patch;
+  const b = base !== null && typeof base === "object" && !Array.isArray(base) ? (base as Record<string, unknown>) : {};
+  const out: Record<string, unknown> = { ...b };
+  for (const [k, v] of Object.entries(patch as Record<string, unknown>)) {
+    out[k] = mergeDeep(b[k], v);
+  }
+  return out;
+}
+
+import fs from "node:fs";
+import path from "node:path";
+import { RouteSchema, type Route } from "../src/lib/schema.js";
+
+const ROOT = process.cwd();
+const PATCH_DIR = path.join(ROOT, "research", "knowledge");
+const ROUTES_DIR = path.join(ROOT, "data", "routes");
+
+/** 知识层里允许出现的键。geometry 明确排除——它只能由采集脚本写。 */
+const ALLOWED = new Set([
+  "id",
+  "name",
+  "aliases",
+  "location",
+  "trail",
+  "intensity",
+  "altitudeProfile",
+  "season",
+  "permit",
+  "windows",
+  "access",
+  "logistics",
+  "safety",
+  "experience",
+  "provenance",
+]);
+
+const ARGS = process.argv.slice(2);
+const CHECK = ARGS.includes("--check");
+const ONLY = ARGS.filter((a) => !a.startsWith("--"));
+
+function fail(msg: string): never {
+  console.error(`  ✗ ${msg}`);
+  process.exit(1);
+}
+
+function main() {
+  if (!fs.existsSync(PATCH_DIR)) fail(`知识层目录不存在：${PATCH_DIR}`);
+  const files = fs
+    .readdirSync(PATCH_DIR)
+    .filter((f) => f.endsWith(".json"))
+    .filter((f) => (ONLY.length ? ONLY.includes(f.replace(/\.json$/, "")) : true));
+
+  if (files.length === 0) fail("没有匹配的知识层文件");
+
+  let ok = 0;
+  for (const f of files) {
+    const patchPath = path.join(PATCH_DIR, f);
+    const patch = JSON.parse(fs.readFileSync(patchPath, "utf8")) as Record<string, unknown>;
+    const id = patch.id as string;
+
+    // 1. 拦住越权写 geometry —— 这类错误一旦放过，机器采集的轨迹会被人工内容覆盖
+    for (const key of Object.keys(patch)) {
+      if (!ALLOWED.has(key)) fail(`${f}: 不允许的键 "${key}"（geometry 只能由 collect-geometry 写）`);
+    }
+
+    const routePath = path.join(ROUTES_DIR, `${id}.json`);
+    if (!fs.existsSync(routePath)) fail(`${f}: 找不到 ${routePath}`);
+
+    const route = JSON.parse(fs.readFileSync(routePath, "utf8")) as Route;
+
+    // 2. 合并：知识层覆盖非几何字段，geometry 原样保留
+    const merged = mergeDeep(route, patch) as Route;
+    merged.geometry = route.geometry; // 几何只由采集脚本负责，这里原样保留
+
+    // 3. 用正式 schema 校验 —— 宁可在这里失败，也不要把坏数据写进仓库
+    const parsed = RouteSchema.safeParse(merged);
+    if (!parsed.success) {
+      console.error(`  ✗ ${id} 未通过 schema 校验：`);
+      for (const issue of parsed.error.issues.slice(0, 12)) {
+        console.error(`      ${issue.path.join(".") || "(root)"}: ${issue.message}`);
+      }
+      process.exitCode = 1;
+      continue;
+    }
+
+    const geo = route.geometry;
+    const geoNote =
+      geo.quality === "none"
+        ? "几何尚未采集"
+        : `${geo.quality} · ${geo.track.length} 点 · ${geo.elevation.length} 段高程`;
+
+    if (!CHECK) {
+      fs.writeFileSync(routePath, JSON.stringify(parsed.data, null, 2) + "\n");
+    }
+    console.log(`  ✓ ${id.padEnd(30)} ${geoNote}${CHECK ? "（仅校验）" : ""}`);
+    ok += 1;
+  }
+
+  console.log(`\n${CHECK ? "校验" : "合并"}完成：${ok}/${files.length} 条\n`);
+}
+
+main();

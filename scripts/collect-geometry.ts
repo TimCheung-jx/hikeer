@@ -313,6 +313,91 @@ const CONFIG: RouteConfig[] = [
     note: "无对应 OSM 关系；点位稀疏，仅能示意方位。",
   },
 
+  /*
+    ══ v2.0：世界路线 ══
+
+    2026-11-21 用 scripts/screen-world.ts 对 25 条世界热门路线做了几何体检：
+    按 OSM 关系名在 bbox 内查 relation["route"]，用与麦理浩径相同的
+    chainWays（欧拉路径）评估连通性，判据是「跳变」与「way 使用率」。
+    全量跑完 53+ 次 Overpass 查询，结果是 可用 9 / 勉强 10 / 不可用或未找到 6。
+
+    这里只收**可用**的 9 条：它们的 way 使用率 ≥96% 且无拼接跳变，
+    可以直接把 OSM 关系当轨迹用。长度都落在该线的公认区间内（体检时逐条核过）。
+
+    「勉强」的 10 条（ABC、Langtang、Camino Francés、TMB、West Highland Way、
+    Laugavegur、Kungsleden、Overland Track、Laguna de los Tres、
+    Transcaucasian Trail）未被收录，原因是同一个：
+    **长线在 OSM 里被拆成分段关系或抓错了单段**，只取到其中一段会把
+    一条 170km 的线画成 1.4km（TMB 实测如此）。等补到全部分段关系
+    写成 relationIds[] 再收，宁可暂时不收，也不要画一条骗人的轨迹。
+
+    「不可用」的 6 条（EBC、Milford Track 无同名关系；Annapurna Circuit 46%、
+    Alta Via 1 69%、Machame 76%、Likya Yolu 70% 的 way 接不上）暂不收录。
+  */
+  {
+    id: "kumano-kodo-nakahechi",
+    relationId: 17094646,
+    relationName: "熊野古道 中辺路",
+    bbox: [33.55, 135.4, 34.15, 136.05],
+    note: "OSM 关系「熊野古道 中辺路」130/130 条 way 全连通，体检长度 36.0 km。",
+  },
+  {
+    id: "gr20-corsica",
+    relationId: 12484370,
+    relationName: "GR 20 Principale",
+    bbox: [41.35, 8.55, 42.75, 9.55],
+    note: "OSM 关系「GR 20 Principale」161/161 条 way 全连通，体检长度 183.6 km（公认约 180 km）。",
+  },
+  {
+    id: "routeburn-track",
+    relationId: 1385139,
+    relationName: "GW - 06 Routeburn Track",
+    bbox: [-45.0, 168.0, -44.5, 168.6],
+    note: "OSM 关系「GW - 06 Routeburn Track」60/60 条 way 全连通，体检长度 31.5 km（DOC 公布 32 km）。",
+  },
+  {
+    id: "kepler-track",
+    relationId: 1385141,
+    relationName: "GW - 08 Kepler Track",
+    bbox: [-45.6, 167.3, -45.2, 167.9],
+    note: "OSM 关系「GW - 08 Kepler Track」26/27 条 way 连通，体检长度 61.7 km（DOC 公布 60 km）。",
+  },
+  {
+    id: "tongariro-northern-circuit",
+    relationId: 173345,
+    relationName: "GW - 02 Tongariro Northern Circuit",
+    bbox: [-39.4, 175.4, -38.9, 175.9],
+    note: "OSM 关系「GW - 02 Tongariro Northern Circuit」57/57 条 way 全连通，体检长度 44.6 km（DOC 公布 41 km，环线含支线差异）。",
+  },
+  {
+    id: "torres-del-paine-w",
+    relationId: 2203617,
+    relationName: "La Ruta del W",
+    bbox: [-51.2, -73.4, -50.7, -72.7],
+    note: "OSM 关系「La Ruta del W」188/188 条 way 全连通，体检长度 72.1 km（CONAF 口径 W 线约 71 km）。",
+  },
+  {
+    id: "inca-trail",
+    relationId: 15703494,
+    relationName: "Camino Inca a Machu Picchu",
+    bbox: [-13.45, -72.55, -13.05, -72.15],
+    note: "OSM 关系「Camino Inca a Machu Picchu」57/57 条 way 全连通，体检长度 40.2 km（秘鲁官方口径 43 km 含支线）。",
+  },
+  {
+    id: "john-muir-trail",
+    relationId: 1244828,
+    relationName: "John Muir Trail",
+    bbox: [36.2, -119.5, 38.2, -118.0],
+    note: "OSM 关系「John Muir Trail」94/94 条 way 全连通，体检长度 335.8 km（公认约 340 km）。",
+  },
+  {
+    id: "wonderland-trail",
+    relationId: 4111743,
+    relationName: "Wonderland Trail",
+    bbox: [46.7, -121.95, 47.0, -121.55],
+    note: "OSM 关系「Wonderland Trail」89/89 条 way 全连通，体检长度 139.0 km（NPS 公布 93 英里 ≈ 150 km，环线口径差异）。",
+  },
+
 ];
 
 /* ────────────────────────  网络  ──────────────────────── */
