@@ -38,16 +38,19 @@ export function RegionPills({ sp, facets }: Props) {
 
       {REGION_GROUPS.map((r) => {
         const on = active.has(r);
-        // 数量为 0 且未选中 → 置灰不可点，避免"点了之后一片空白"
         const n = facets.regions[r as RegionGroup] ?? 0;
 
-        if (n === 0 && !on) {
-          return (
-            <span key={r} className={pill(false, true)} title="该地区下暂无路线">
-              {r}
-            </span>
-          );
-        }
+        /*
+          数量为 0 且未选中 → **直接不渲染**。
+
+          以前是渲染成灰色不可点，理由是"让人知道这个地区存在"。但 v2.0
+          地区从 9 个扩到 14 个（加了日本/欧洲/大洋洲/南北美），
+          7 条线撑起 13 个 pill，其中 3 个是 0 条 —— 一屏灰点比有用信息还多。
+
+          而且灰点提供的信息量为零：用户不会因为看到"华东 0"就改变决策。
+          隐藏反而让剩下的 pill 更密、更快扫到。
+        */
+        if (n === 0 && !on) return null;
 
         return (
           <Link

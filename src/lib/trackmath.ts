@@ -11,9 +11,18 @@ import type { AltitudeDay, Geometry, Waypoint } from "@/lib/schema";
  * `altitudeProfile` 有逐日里程、`waypoints` 有具名点位。地图和剖面要联动，
  * 就必须先把它们**对齐到同一条里程轴上**。这个文件只干这一件事。
  *
- * ⚠ 里程轴以 `geometry.elevation[].km` 为准 —— 它是 DEM 采样时算出来的，
- * 剖面图用的就是它。如果这里另算一套里程，剖面和地图就会对不上，
- * 而且是那种"看着差不多、细看错几十米"的对不上，最难查。
+ * ⚠ 这里其实同时存在**三套里程**，必须显式换算，不能混用：
+ *
+ *   ① `cum[i]`         沿 400 点抽稀轨迹累计 —— 会系统性偏短（抽稀切掉折返）
+ *   ② `elevation[].km` 沿**未抽稀的原始折线**累计 —— 采集时算的
+ *   ③ 路线里程          逐日里程合计 —— 用户实际要走的路程，也是剖面 x 轴
+ *
+ * 三者比例并不相同。实测约翰缪尔步道：抽稀轨迹 258.2km / 原始折线 335.8km /
+ * 路线 340km —— 如果拿 ②的公里数去查 ①的累计，剖面只会画到路线的 77%，
+ * 而且不报错：曲线的右端被截断，KPI 写着 4,421m，剖面最高只到 3,715m。
+ * 这种"两处数字对不上"的 bug 用户一眼能看出来，代码里却毫无痕迹。
+ *
+ * 所以下面每次查高程都做两次换算（路线 → 轨迹 → 原始折线），一步都不能省。
  */
 
 export interface TrackPoint {
@@ -119,9 +128,17 @@ export function buildTrackProfile(geometry: Geometry, days: AltitudeDay[]): Trac
    * 按轨迹算出来的，和我们现在的里程轴差一个 scale。
    * 不换算的话，整条高程曲线会相对里程轴错位。
    */
+  /*
+   * `elevation[].km` 的终点是**原始折线**的总长，和抽稀后的轨迹总长不是一回事。
+   * 两者比值见上：约翰缪尔 1.30、GR20 1.23、仙境步道 1.25。
+   * 不换算就等于把整条高程曲线挤进前 `trackTotal/elevTotal` 那段轴上。
+   */
+  const elevTotal = elevation.length > 0 ? elevation[elevation.length - 1].km : 0;
+  const elevScale = elevTotal > 0 && trackTotal > 0 ? elevTotal / trackTotal : 1;
+
   const eleAt = (routeKm: number): number | null => {
     if (elevation.length === 0) return null;
-    const trackKm = scale > 0 ? routeKm / scale : routeKm;
+    const trackKm = (scale > 0 ? routeKm / scale : routeKm) * elevScale;
     let best = elevation[0];
     let bd = Infinity;
     for (const e of elevation) {

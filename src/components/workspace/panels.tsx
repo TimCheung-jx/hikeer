@@ -258,6 +258,19 @@ export function SourcesCard({ route }: { route: Route }) {
           标「未核实」的字段表示我们没能找到可靠出处 —— <b className="font-medium text-ink-soft">请勿理解为「没问题」</b>。
           准入状态会变化，出发前请再查一次官方公告。
         </p>
+        {/*
+          轨迹说明。
+          `geometry.note` 里写的是「这条线是怎么来的、和我们标的里程差多少」，
+          以前没有任何界面展示它 —— 等于把最重要的免责说明藏在了 JSON 里。
+          尤其像汤加里罗这种「官方已改线、但 OSM 还是旧环线」的情况，
+          不看这句话会以为地图就是现行路线。
+        */}
+        {route.geometry.note && (
+          <p>
+            <b className="font-medium text-ink-soft">轨迹：</b>
+            {route.geometry.note}
+          </p>
+        )}
         <p>
           轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © Open-Meteo / Copernicus DEM；
           地图底图 © Esri。
