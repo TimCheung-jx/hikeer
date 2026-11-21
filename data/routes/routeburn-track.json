@@ -2891,5 +2891,61 @@
     "confidence": "high",
     "fieldConfidence": {},
     "needsReview": false
-  }
+  },
+  "photos": [
+    {
+      "title": "Routeburn track emergency shelters",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Routeburn_track_emergency_shelters.jpg/1280px-Routeburn_track_emergency_shelters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Routeburn_track_emergency_shelters.jpg",
+      "author": "Nomad Tales",
+      "license": "CC BY 2.1 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.1/au/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Panoramic mountain view from the Routeburn Track",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Panoramic_mountain_view_from_the_Routeburn_Track.jpg/1280px-Panoramic_mountain_view_from_the_Routeburn_Track.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Panoramic_mountain_view_from_the_Routeburn_Track.jpg",
+      "author": "Zoharby",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Lake Howden on the Routeburn Track",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Lake_Howden_on_the_Routeburn_Track.jpg/1280px-Lake_Howden_on_the_Routeburn_Track.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lake_Howden_on_the_Routeburn_Track.jpg",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Routeburn Track banner Panoramic Mountain View",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Routeburn_Track_banner_Panoramic_Mountain_View.jpg/1280px-Routeburn_Track_banner_Panoramic_Mountain_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Routeburn_Track_banner_Panoramic_Mountain_View.jpg",
+      "author": "Zoharby",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Routeburn Track (Key Summit) 2 (261409029)",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Routeburn_Track_%28Key_Summit%29_2_%28261409029%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Routeburn_Track_(Key_Summit)_2_(261409029).jpg",
+      "author": "Phil Whitehouse from London, United Kingdom",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Harris Saddle Routeburn Track New Zealand (152474867)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Harris_Saddle_Routeburn_Track_New_Zealand_%28152474867%29.jpeg/1280px-Harris_Saddle_Routeburn_Track_New_Zealand_%28152474867%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Harris_Saddle_Routeburn_Track_New_Zealand_(152474867).jpeg",
+      "author": "Ilya Grigorik",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

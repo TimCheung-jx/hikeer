@@ -3301,5 +3301,61 @@
       "location.startPoint": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Fishermen's Trail (Vila Nova de Milfontes - Almograve)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Fishermen%27s_Trail_%28Vila_Nova_de_Milfontes_-_Almograve%29.jpg/1280px-Fishermen%27s_Trail_%28Vila_Nova_de_Milfontes_-_Almograve%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fishermen%27s_Trail_(Vila_Nova_de_Milfontes_-_Almograve).jpg",
+      "author": "Hteixeira",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Start of the Fishermen's Trail, Porto Covo, Portugal julesvernex2",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Start_of_the_Fishermen%27s_Trail%2C_Porto_Covo%2C_Portugal_julesvernex2.jpg/1280px-Start_of_the_Fishermen%27s_Trail%2C_Porto_Covo%2C_Portugal_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Start_of_the_Fishermen%27s_Trail,_Porto_Covo,_Portugal_julesvernex2.jpg",
+      "author": "Jules Verne Times Two",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Queimado Beach, Fishermen's Trail, Porto Covo, Portugal julesvernex2",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Queimado_Beach%2C_Fishermen%27s_Trail%2C_Porto_Covo%2C_Portugal_julesvernex2.jpg/1280px-Queimado_Beach%2C_Fishermen%27s_Trail%2C_Porto_Covo%2C_Portugal_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Queimado_Beach,_Fishermen%27s_Trail,_Porto_Covo,_Portugal_julesvernex2.jpg",
+      "author": "Jules Verne Times Two",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Fireboat 'Chief Seattle' at Fishermen's Terminal January 2019 - 01",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Fireboat_%27Chief_Seattle%27_at_Fishermen%27s_Terminal_January_2019_-_01.jpg/1280px-Fireboat_%27Chief_Seattle%27_at_Fishermen%27s_Terminal_January_2019_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fireboat_%27Chief_Seattle%27_at_Fishermen%27s_Terminal_January_2019_-_01.jpg",
+      "author": "Joe Mabel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Explore Oregon Recreation- Fishermen's Bend Area (32042231084)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Explore_Oregon_Recreation-_Fishermen%27s_Bend_Area_%2832042231084%29.jpg/1280px-Explore_Oregon_Recreation-_Fishermen%27s_Bend_Area_%2832042231084%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Explore_Oregon_Recreation-_Fishermen%27s_Bend_Area_(32042231084).jpg",
+      "author": "BLM Oregon & Washington",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Explore Oregon Recreation- Fishermen's Bend Area (32042225544)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Explore_Oregon_Recreation-_Fishermen%27s_Bend_Area_%2832042225544%29.jpg/1280px-Explore_Oregon_Recreation-_Fishermen%27s_Bend_Area_%2832042225544%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Explore_Oregon_Recreation-_Fishermen%27s_Bend_Area_(32042225544).jpg",
+      "author": "BLM Oregon & Washington",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

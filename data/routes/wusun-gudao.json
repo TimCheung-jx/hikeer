@@ -3081,5 +3081,16 @@
       ],
       "source": "Copernicus DEM via Open-Meteo（地形高程，不含植被与建筑）"
     }
-  }
+  },
+  "photos": [
+    {
+      "title": "Xinjiang Mt.Wusun Xinjiang (HDR) (6977817220)",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Xinjiang_Mt.Wusun_Xinjiang_%28HDR%29_%286977817220%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Xinjiang_Mt.Wusun_Xinjiang_(HDR)_(6977817220).jpg",
+      "author": "lwtt93 from Shanghai, China",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

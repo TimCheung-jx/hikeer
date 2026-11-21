@@ -2816,5 +2816,52 @@
       "windows": "medium"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Kalalau Trail, Napali Coast, Kapaa (502860) (16876591572)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Kalalau_Trail%2C_Napali_Coast%2C_Kapaa_%28502860%29_%2816876591572%29.jpg/1280px-Kalalau_Trail%2C_Napali_Coast%2C_Kapaa_%28502860%29_%2816876591572%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kalalau_Trail,_Napali_Coast,_Kapaa_(502860)_(16876591572).jpg",
+      "author": "Robert Linsdell from St. Andrews, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Kalalau Trail, Napali Coast, Kapaa (502862) (16690132148)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Kalalau_Trail%2C_Napali_Coast%2C_Kapaa_%28502862%29_%2816690132148%29.jpg/1280px-Kalalau_Trail%2C_Napali_Coast%2C_Kapaa_%28502862%29_%2816690132148%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kalalau_Trail,_Napali_Coast,_Kapaa_(502862)_(16690132148).jpg",
+      "author": "Robert Linsdell from St. Andrews, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Kalalau trail 2011 2",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Kalalau_trail_2011_2.JPG/1280px-Kalalau_trail_2011_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kalalau_trail_2011_2.JPG",
+      "author": "Humanoid one",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Kalalau trail (22324808190)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Kalalau_trail_%2822324808190%29.jpg/1280px-Kalalau_trail_%2822324808190%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kalalau_trail_(22324808190).jpg",
+      "author": "California Cow from Seattle, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Kalalau trail (22499322512)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Kalalau_trail_%2822499322512%29.jpg/1280px-Kalalau_trail_%2822499322512%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kalalau_trail_(22499322512).jpg",
+      "author": "California Cow from Seattle, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

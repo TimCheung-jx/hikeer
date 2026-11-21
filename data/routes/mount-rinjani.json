@@ -825,5 +825,61 @@
       "safety.nearestHospital": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Bunga adel always gunung rinjani 3720 MDPL",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bunga_adel_always_gunung_rinjani_3720_MDPL.jpg/1280px-Bunga_adel_always_gunung_rinjani_3720_MDPL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bunga_adel_always_gunung_rinjani_3720_MDPL.jpg",
+      "author": "Ar09",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Gunung Rinjani dari Jalur Sembalun",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Gunung_Rinjani_dari_Jalur_Sembalun.jpg/1280px-Gunung_Rinjani_dari_Jalur_Sembalun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gunung_Rinjani_dari_Jalur_Sembalun.jpg",
+      "author": "Giovari max",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Bunga Edelweis Gunung Rinjani Lombok",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Bunga_Edelweis_Gunung_Rinjani_Lombok.jpg/1280px-Bunga_Edelweis_Gunung_Rinjani_Lombok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bunga_Edelweis_Gunung_Rinjani_Lombok.jpg",
+      "author": "Anwarahmad1996",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Savana Timur Gunung Rinjani",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Savana_Timur_Gunung_Rinjani.jpg/1280px-Savana_Timur_Gunung_Rinjani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Savana_Timur_Gunung_Rinjani.jpg",
+      "author": "Suryasriyama",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Gunung Rinjani dan danau Segara Anak",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Gunung_Rinjani_dan_danau_Segara_Anak.jpg/1280px-Gunung_Rinjani_dan_danau_Segara_Anak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gunung_Rinjani_dan_danau_Segara_Anak.jpg",
+      "author": "Suryasriyama",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Lanksap Gunung Rinjani",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lanksap_Gunung_Rinjani.jpg/1280px-Lanksap_Gunung_Rinjani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lanksap_Gunung_Rinjani.jpg",
+      "author": "Gugumpermana",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

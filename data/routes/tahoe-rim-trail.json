@@ -3018,5 +3018,52 @@
       "windows": "medium"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Tahoe Rim Trail SL",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Tahoe_Rim_Trail_SL.jpg/1280px-Tahoe_Rim_Trail_SL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tahoe_Rim_Trail_SL.jpg",
+      "author": "No machine-readable author provided. AT2663~commonswiki assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Crossing Ski Lift - Tahoe Rim trail (2979561779)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Crossing_Ski_Lift_-_Tahoe_Rim_trail_%282979561779%29.jpg/1280px-Crossing_Ski_Lift_-_Tahoe_Rim_trail_%282979561779%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Crossing_Ski_Lift_-_Tahoe_Rim_trail_(2979561779).jpg",
+      "author": "brewbooks from near Seattle, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Knife Edge Rock - Tahoe Rim trail (2980419100)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Knife_Edge_Rock_-_Tahoe_Rim_trail_%282980419100%29.jpg/1280px-Knife_Edge_Rock_-_Tahoe_Rim_trail_%282980419100%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Knife_Edge_Rock_-_Tahoe_Rim_trail_(2980419100).jpg",
+      "author": "brewbooks from near Seattle, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Watson Creek headwaters meadow and Tahoe Rim Trail",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Watson_Creek_headwaters_meadow_and_Tahoe_Rim_Trail.jpg/1280px-Watson_Creek_headwaters_meadow_and_Tahoe_Rim_Trail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Watson_Creek_headwaters_meadow_and_Tahoe_Rim_Trail.jpg",
+      "author": "Dicklyon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Tahoe Rim Trail approaching the Watson Creek headwaters meadow",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Tahoe_Rim_Trail_approaching_the_Watson_Creek_headwaters_meadow.jpg/1280px-Tahoe_Rim_Trail_approaching_the_Watson_Creek_headwaters_meadow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tahoe_Rim_Trail_approaching_the_Watson_Creek_headwaters_meadow.jpg",
+      "author": "Dicklyon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

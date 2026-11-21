@@ -2831,5 +2831,61 @@
     "confidence": "medium",
     "fieldConfidence": {},
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Cerro Madsen (west face) and Laguna de los tres",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Cerro_Madsen_%28west_face%29_and_Laguna_de_los_tres.JPG/1280px-Cerro_Madsen_%28west_face%29_and_Laguna_de_los_tres.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cerro_Madsen_(west_face)_and_Laguna_de_los_tres.JPG",
+      "author": "Gagea",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Laguna de los Tres mono",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Laguna_de_los_Tres_mono.jpg/1280px-Laguna_de_los_Tres_mono.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Laguna_de_los_Tres_mono.jpg",
+      "author": "Almonroth",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Laguna de los Tres color",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Laguna_de_los_Tres_color.jpg/1280px-Laguna_de_los_Tres_color.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Laguna_de_los_Tres_color.jpg",
+      "author": "Almonroth",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "View from Laguna de los Tres",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/View_from_Laguna_de_los_Tres.JPG/1280px-View_from_Laguna_de_los_Tres.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:View_from_Laguna_de_los_Tres.JPG",
+      "author": "Fredlyfish4",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "LOS TRES HERMANITOS DESDE LA LAGUNA - panoramio",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/LOS_TRES_HERMANITOS_DESDE_LA_LAGUNA_-_panoramio.jpg/1280px-LOS_TRES_HERMANITOS_DESDE_LA_LAGUNA_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:LOS_TRES_HERMANITOS_DESDE_LA_LAGUNA_-_panoramio.jpg",
+      "author": "Manuel Velazquez",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "LAGUNA DE TRES PALOS (6588498641)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/LAGUNA_DE_TRES_PALOS_%286588498641%29.jpg/1280px-LAGUNA_DE_TRES_PALOS_%286588498641%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:LAGUNA_DE_TRES_PALOS_(6588498641).jpg",
+      "author": "Eduardo Francisco Vazquez Murillo from Acapulco, Mexico",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

@@ -2742,5 +2742,52 @@
       "permit.requirements": "medium"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Everest Base Camp Trek banne",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Everest_Base_Camp_Trek_banne.jpg/1280px-Everest_Base_Camp_Trek_banne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Everest_Base_Camp_Trek_banne.jpg",
+      "author": "Kyle Taylor https://www.flickr.com/photos/kyletaylor/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "View of Everest Base Camp Trek",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/View_of_Everest_Base_Camp_Trek.jpg/1280px-View_of_Everest_Base_Camp_Trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:View_of_Everest_Base_Camp_Trek.jpg",
+      "author": "Parashu98512",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "A group of trekkers on the way to Everest Base Camp",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/A_group_of_trekkers_on_the_way_to_Everest_Base_Camp.jpg/1280px-A_group_of_trekkers_on_the_way_to_Everest_Base_Camp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:A_group_of_trekkers_on_the_way_to_Everest_Base_Camp.jpg",
+      "author": "Icicles Adventure Treks & Tours (P.) Ltd.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Everest base camp trek-0097",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Everest_base_camp_trek-0097.jpg/1280px-Everest_base_camp_trek-0097.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Everest_base_camp_trek-0097.jpg",
+      "author": "Nepal Trek Adventures",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Best time to trek Everest Base Camp.",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Best_time_to_trek_Everest_Base_Camp..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Best_time_to_trek_Everest_Base_Camp..jpg",
+      "author": "Trekking Planner Nepal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

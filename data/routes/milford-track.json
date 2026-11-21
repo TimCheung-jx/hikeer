@@ -2964,5 +2964,61 @@
     "confidence": "high",
     "fieldConfidence": {},
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "MilfordTrack02",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/MilfordTrack02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:MilfordTrack02.jpg",
+      "author": "Wuhte",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Clouds Boiling Over The Milford Track Pass",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Clouds_Boiling_Over_The_Milford_Track_Pass.jpg/1280px-Clouds_Boiling_Over_The_Milford_Track_Pass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Clouds_Boiling_Over_The_Milford_Track_Pass.jpg",
+      "author": "Ingolfson",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Milford track",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Milford_track.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Milford_track.jpg",
+      "author": "Harv4 at English Wikibooks",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Milford Track Glade House",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Milford_Track_Glade_House.jpg/1280px-Milford_Track_Glade_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Milford_Track_Glade_House.jpg",
+      "author": "AlasdairW",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Milford Track Clinton Hut",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Milford_Track_Clinton_Hut.jpg/1280px-Milford_Track_Clinton_Hut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Milford_Track_Clinton_Hut.jpg",
+      "author": "AlasdairW",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "The Milford Track - panoramio",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/The_Milford_Track_-_panoramio.jpg/1280px-The_Milford_Track_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Milford_Track_-_panoramio.jpg",
+      "author": "Ray Hayward",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

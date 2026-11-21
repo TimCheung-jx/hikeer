@@ -2891,5 +2891,61 @@
       ],
       "source": "Copernicus DEM via Open-Meteo（地形高程，不含植被与建筑）"
     }
-  }
+  },
+  "photos": [
+    {
+      "title": "View west toward Lantau from Finger Hill trail, Peng Chau, Hong Kong",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/View_west_toward_Lantau_from_Finger_Hill_trail%2C_Peng_Chau%2C_Hong_Kong.jpg/1280px-View_west_toward_Lantau_from_Finger_Hill_trail%2C_Peng_Chau%2C_Hong_Kong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:View_west_toward_Lantau_from_Finger_Hill_trail,_Peng_Chau,_Hong_Kong.jpg",
+      "author": "Daniel Case",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Lantau trail (51062086623)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lantau_trail_%2851062086623%29.jpg/1280px-Lantau_trail_%2851062086623%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lantau_trail_(51062086623).jpg",
+      "author": "Raita Futo from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Fan Lau Tsuen, Lantau Island, Hong Kong",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Fan_Lau_Tsuen%2C_Lantau_Island%2C_Hong_Kong.jpg/1280px-Fan_Lau_Tsuen%2C_Lantau_Island%2C_Hong_Kong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fan_Lau_Tsuen,_Lantau_Island,_Hong_Kong.jpg",
+      "author": "Opaque8",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Tung Chung North Park, Trail of Health, West Entrance (Hong Kong)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Tung_Chung_North_Park%2C_Trail_of_Health%2C_West_Entrance_%28Hong_Kong%29.jpg/1280px-Tung_Chung_North_Park%2C_Trail_of_Health%2C_West_Entrance_%28Hong_Kong%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tung_Chung_North_Park,_Trail_of_Health,_West_Entrance_(Hong_Kong).jpg",
+      "author": "Mk2010",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Lantau peak 4",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Lantau_peak_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lantau_peak_4.JPG",
+      "author": "(WT-shared) Orel zion",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Lantau Camp part 3 in December 2022",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Lantau_Camp_part_3_in_December_2022.jpg/1280px-Lantau_Camp_part_3_in_December_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lantau_Camp_part_3_in_December_2022.jpg",
+      "author": "姒姓賢寧",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

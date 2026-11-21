@@ -2628,5 +2628,61 @@
       "safety.nearestHospital": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Frost - Nakasendo between Magome and Tsumago - P1010085",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Frost_-_Nakasendo_between_Magome_and_Tsumago_-_P1010085.jpg/1280px-Frost_-_Nakasendo_between_Magome_and_Tsumago_-_P1010085.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Frost_-_Nakasendo_between_Magome_and_Tsumago_-_P1010085.jpg",
+      "author": "Daderot",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Persimmon - Nakasendo between Magome and Tsumago - P1010103",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Persimmon_-_Nakasendo_between_Magome_and_Tsumago_-_P1010103.jpg/1280px-Persimmon_-_Nakasendo_between_Magome_and_Tsumago_-_P1010103.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Persimmon_-_Nakasendo_between_Magome_and_Tsumago_-_P1010103.jpg",
+      "author": "Daderot",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Nakasendo between Tsumago and Magome - Nov 2005",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Nakasendo_between_Tsumago_and_Magome_-_Nov_2005.jpg/1280px-Nakasendo_between_Tsumago_and_Magome_-_Nov_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Nakasendo_between_Tsumago_and_Magome_-_Nov_2005.jpg",
+      "author": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "\"Kiso-goboku\" in front of Magome Sub-honjin Museum",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/%22Kiso-goboku%22_in_front_of_Magome_Sub-honjin_Museum.JPG/1280px-%22Kiso-goboku%22_in_front_of_Magome_Sub-honjin_Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Kiso-goboku%22_in_front_of_Magome_Sub-honjin_Museum.JPG",
+      "author": "そらみみ",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Tateba tea house, Tsumago-juku, Nagiso, 2016",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Tateba_tea_house%2C_Tsumago-juku%2C_Nagiso%2C_2016.jpg/1280px-Tateba_tea_house%2C_Tsumago-juku%2C_Nagiso%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tateba_tea_house,_Tsumago-juku,_Nagiso,_2016.jpg",
+      "author": "DimiTalen",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Magomejo02",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Magomejo02.jpg/1280px-Magomejo02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Magomejo02.jpg",
+      "author": "takami torao ( Koiroha ( talk ) 15:02, 9 December 2009 (UTC))",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

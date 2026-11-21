@@ -3661,5 +3661,61 @@
       "intensity.maxAltitudeM": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Caminho Português Impressions 01",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Caminho_Portugu%C3%AAs_Impressions_01.jpg/1280px-Caminho_Portugu%C3%AAs_Impressions_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Caminho_Portugu%C3%AAs_Impressions_01.jpg",
+      "author": "Jacobeo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Caminho Português Impressions 02",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Caminho_Portugu%C3%AAs_Impressions_02.jpg/1280px-Caminho_Portugu%C3%AAs_Impressions_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Caminho_Portugu%C3%AAs_Impressions_02.jpg",
+      "author": "Jacobeo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "GR40 - Caminho Português Interior de Santiago – Etapa de Nisa 02",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/GR40_-_Caminho_Portugu%C3%AAs_Interior_de_Santiago_%E2%80%93_Etapa_de_Nisa_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:GR40_-_Caminho_Portugu%C3%AAs_Interior_de_Santiago_%E2%80%93_Etapa_de_Nisa_02.jpg",
+      "author": "GualdimG",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "GR40 - Caminho Português Interior de Santiago – Etapa de Nisa 01",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/GR40_-_Caminho_Portugu%C3%AAs_Interior_de_Santiago_%E2%80%93_Etapa_de_Nisa_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:GR40_-_Caminho_Portugu%C3%AAs_Interior_de_Santiago_%E2%80%93_Etapa_de_Nisa_01.jpg",
+      "author": "GualdimG",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Caminho Português de Santiago de Leon de Rosmithal 2",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Caminho_Portugu%C3%AAs_de_Santiago_de_Leon_de_Rosmithal_2.jpg/1280px-Caminho_Portugu%C3%AAs_de_Santiago_de_Leon_de_Rosmithal_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Caminho_Portugu%C3%AAs_de_Santiago_de_Leon_de_Rosmithal_2.jpg",
+      "author": "Joseolgon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Camino de Santiago - Camino Portugués (2846560014)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Camino_de_Santiago_-_Camino_Portugu%C3%A9s_%282846560014%29.jpg/1280px-Camino_de_Santiago_-_Camino_Portugu%C3%A9s_%282846560014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_de_Santiago_-_Camino_Portugu%C3%A9s_(2846560014).jpg",
+      "author": "José Antonio Gil Martínez from Vigo, Spain",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

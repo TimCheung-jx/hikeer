@@ -2722,5 +2722,61 @@
     "confidence": "high",
     "fieldConfidence": {},
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Overland Track, Tasmania",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Overland_Track%2C_Tasmania.JPG/1280px-Overland_Track%2C_Tasmania.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Overland_Track,_Tasmania.JPG",
+      "author": "Igorgalli",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Overland Track Landscape, Tasmania",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Overland_Track_Landscape%2C_Tasmania.jpg/1280px-Overland_Track_Landscape%2C_Tasmania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Overland_Track_Landscape,_Tasmania.jpg",
+      "author": "Quinn Kacic-Midson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Tasmanian Early Morning on the Overland Track",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Tasmanian_Early_Morning_on_the_Overland_Track.jpg/1280px-Tasmanian_Early_Morning_on_the_Overland_Track.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tasmanian_Early_Morning_on_the_Overland_Track.jpg",
+      "author": "Andrew Jenssen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Alpine Scrub on Overland Track (919798283)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Alpine_Scrub_on_Overland_Track_%28919798283%29.jpg/1280px-Alpine_Scrub_on_Overland_Track_%28919798283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Alpine_Scrub_on_Overland_Track_(919798283).jpg",
+      "author": "Jason Hollinger",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Alpine Scrub on Overland Track - Flickr - pellaea",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Alpine_Scrub_on_Overland_Track_-_Flickr_-_pellaea.jpg/1280px-Alpine_Scrub_on_Overland_Track_-_Flickr_-_pellaea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Alpine_Scrub_on_Overland_Track_-_Flickr_-_pellaea.jpg",
+      "author": "Jason Hollinger",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Looking back at Overland Track - Flickr - brewbooks",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Looking_back_at_Overland_Track_-_Flickr_-_brewbooks.jpg/1280px-Looking_back_at_Overland_Track_-_Flickr_-_brewbooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Looking_back_at_Overland_Track_-_Flickr_-_brewbooks.jpg",
+      "author": "brewbooks from near Seattle, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

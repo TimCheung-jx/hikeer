@@ -3110,5 +3110,16 @@
       ],
       "source": "Copernicus DEM via Open-Meteo（地形高程，不含植被与建筑）"
     }
-  }
+  },
+  "photos": [
+    {
+      "title": "Approaching Yubeng through the Rhododendrons - panoramio",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Approaching_Yubeng_through_the_Rhododendrons_-_panoramio.jpg/1280px-Approaching_Yubeng_through_the_Rhododendrons_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Approaching_Yubeng_through_the_Rhododendrons_-_panoramio.jpg",
+      "author": "kimbridges",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

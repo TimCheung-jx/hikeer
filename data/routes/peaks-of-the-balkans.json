@@ -2875,5 +2875,25 @@
       "permit.requirements": "medium"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Peaks of the Balkans - Hridsko Lake, Montenegro",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Peaks_of_the_Balkans_-_Hridsko_Lake%2C_Montenegro.jpg/1280px-Peaks_of_the_Balkans_-_Hridsko_Lake%2C_Montenegro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Peaks_of_the_Balkans_-_Hridsko_Lake,_Montenegro.jpg",
+      "author": "Bruno Rijsman",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Peaks of the Balkans - 132 (25019625278)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Peaks_of_the_Balkans_-_132_%2825019625278%29.jpg/1280px-Peaks_of_the_Balkans_-_132_%2825019625278%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Peaks_of_the_Balkans_-_132_(25019625278).jpg",
+      "author": "Bruno Rijsman",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

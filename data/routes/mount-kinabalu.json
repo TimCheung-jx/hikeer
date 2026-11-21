@@ -785,5 +785,61 @@
       "logistics.lightPackPossible": "medium"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "The Peak of Mount Kinabalu",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/The_Peak_of_Mount_Kinabalu.jpg/1280px-The_Peak_of_Mount_Kinabalu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Peak_of_Mount_Kinabalu.jpg",
+      "author": "MissZu2020",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Morning view of Mount Kinabalu in Malaysia, with its peak clearly visible",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Morning_view_of_Mount_Kinabalu_in_Malaysia%2C_with_its_peak_clearly_visible.jpg/1280px-Morning_view_of_Mount_Kinabalu_in_Malaysia%2C_with_its_peak_clearly_visible.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Morning_view_of_Mount_Kinabalu_in_Malaysia,_with_its_peak_clearly_visible.jpg",
+      "author": "This photo was taken by Anton Zelenov . Please credit this with : Photo : Anton Zelenov in the immediate vicinity of the image. If you use one of my photos, please email me (account needed) or leave me a short message on my discussion page . It would be greatly appreciated. Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me to negotiate terms.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "St. John's Peak Mount Kinabalu 4",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/St._John%27s_Peak_Mount_Kinabalu_4.jpg/1280px-St._John%27s_Peak_Mount_Kinabalu_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:St._John%27s_Peak_Mount_Kinabalu_4.jpg",
+      "author": "kallerna",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Victoria Peak Mount Kinabalu 1",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Victoria_Peak_Mount_Kinabalu_1.jpg/1280px-Victoria_Peak_Mount_Kinabalu_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Victoria_Peak_Mount_Kinabalu_1.jpg",
+      "author": "kallerna",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Gunung Kinabalu Sabah",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Gunung_Kinabalu_Sabah.jpg/1280px-Gunung_Kinabalu_Sabah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gunung_Kinabalu_Sabah.jpg",
+      "author": "Angah hfz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Gunung Kinabalu during sunset",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Gunung_Kinabalu_during_sunset.jpg/1280px-Gunung_Kinabalu_during_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gunung_Kinabalu_during_sunset.jpg",
+      "author": "Angah hfz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

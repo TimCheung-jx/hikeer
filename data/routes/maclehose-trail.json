@@ -2861,5 +2861,61 @@
       ],
       "source": "Copernicus DEM via Open-Meteo（地形高程，不含植被与建筑）"
     }
-  }
+  },
+  "photos": [
+    {
+      "title": "R38943436146 Tai Po, as seen from top of Tai Mo Shan. MacLehose Trail Stage 8 on ridge.",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/R38943436146_Tai_Po%2C_as_seen_from_top_of_Tai_Mo_Shan._MacLehose_Trail_Stage_8_on_ridge..JPG/1280px-R38943436146_Tai_Po%2C_as_seen_from_top_of_Tai_Mo_Shan._MacLehose_Trail_Stage_8_on_ridge..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:R38943436146_Tai_Po,_as_seen_from_top_of_Tai_Mo_Shan._MacLehose_Trail_Stage_8_on_ridge..JPG",
+      "author": "The original uploader was C J B Scholten at English Wikipedia .",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "麦理浩径起点 - Starting Point of MacLehose Trail - 2015.01 - panoramio",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%E9%BA%A6%E7%90%86%E6%B5%A9%E5%BE%84%E8%B5%B7%E7%82%B9_-_Starting_Point_of_MacLehose_Trail_-_2015.01_-_panoramio.jpg/1280px-%E9%BA%A6%E7%90%86%E6%B5%A9%E5%BE%84%E8%B5%B7%E7%82%B9_-_Starting_Point_of_MacLehose_Trail_-_2015.01_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%E9%BA%A6%E7%90%86%E6%B5%A9%E5%BE%84%E8%B5%B7%E7%82%B9_-_Starting_Point_of_MacLehose_Trail_-_2015.01_-_panoramio.jpg",
+      "author": "rheins",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "麦理浩径 - MacLehose Trail - 2015.01 - panoramio",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/%E9%BA%A6%E7%90%86%E6%B5%A9%E5%BE%84_-_MacLehose_Trail_-_2015.01_-_panoramio.jpg/1280px-%E9%BA%A6%E7%90%86%E6%B5%A9%E5%BE%84_-_MacLehose_Trail_-_2015.01_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%E9%BA%A6%E7%90%86%E6%B5%A9%E5%BE%84_-_MacLehose_Trail_-_2015.01_-_panoramio.jpg",
+      "author": "rheins",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "20190604 Maclehose trail sai wan1",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/20190604_Maclehose_trail_sai_wan1.jpg/1280px-20190604_Maclehose_trail_sai_wan1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:20190604_Maclehose_trail_sai_wan1.jpg",
+      "author": "WFan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "20190604 Maclehose trail plate",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/20190604_Maclehose_trail_plate.jpg/1280px-20190604_Maclehose_trail_plate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:20190604_Maclehose_trail_plate.jpg",
+      "author": "WFan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "MacLehose Trail Section 4 near Buffalo Hill 03",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/MacLehose_Trail_Section_4_near_Buffalo_Hill_03.jpg/1280px-MacLehose_Trail_Section_4_near_Buffalo_Hill_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:MacLehose_Trail_Section_4_near_Buffalo_Hill_03.jpg",
+      "author": "Underwaterbuffalo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

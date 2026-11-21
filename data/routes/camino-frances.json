@@ -3879,5 +3879,61 @@
       "intensity.maxAltitudeM": "low"
     },
     "needsReview": false
-  }
+  },
+  "photos": [
+    {
+      "title": "Camino de Santiago francés in Spain (22612044754)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Camino_de_Santiago_franc%C3%A9s_in_Spain_%2822612044754%29.jpg/1280px-Camino_de_Santiago_franc%C3%A9s_in_Spain_%2822612044754%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_de_Santiago_franc%C3%A9s_in_Spain_(22612044754).jpg",
+      "author": "Edmir Silvestre from Rio de Janeiro-RJ, Brasil",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Camino Francés, Santiago de Compostela 02",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Camino_Franc%C3%A9s%2C_Santiago_de_Compostela_02.jpg/1280px-Camino_Franc%C3%A9s%2C_Santiago_de_Compostela_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_Franc%C3%A9s,_Santiago_de_Compostela_02.jpg",
+      "author": "Simon Burchell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Camino Francés, Vilamaior, Santiago de Compostela",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Camino_Franc%C3%A9s%2C_Vilamaior%2C_Santiago_de_Compostela.jpg/1280px-Camino_Franc%C3%A9s%2C_Vilamaior%2C_Santiago_de_Compostela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_Franc%C3%A9s,_Vilamaior,_Santiago_de_Compostela.jpg",
+      "author": "Simon Burchell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Camino francés 01",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Camino_franc%C3%A9s_01.JPG/1280px-Camino_franc%C3%A9s_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_franc%C3%A9s_01.JPG",
+      "author": "Sebbe xy",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Camino francés 02",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Camino_franc%C3%A9s_02.JPG/1280px-Camino_franc%C3%A9s_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_franc%C3%A9s_02.JPG",
+      "author": "Sebbe xy",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Camino de Santiago. Ruesta",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Camino_de_Santiago._Ruesta.jpg/1280px-Camino_de_Santiago._Ruesta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_de_Santiago._Ruesta.jpg",
+      "author": "Gunnar Wrobel",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

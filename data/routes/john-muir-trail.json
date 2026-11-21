@@ -2815,5 +2815,61 @@
       "intensity.totalAscentM": "low"
     },
     "needsReview": false
-  }
+  },
+  "photos": [
+    {
+      "title": "Southern end of John Muir Trail",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Southern_end_of_John_Muir_Trail.JPG/1280px-Southern_end_of_John_Muir_Trail.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Southern_end_of_John_Muir_Trail.JPG",
+      "author": "Cullen328",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "John Muir Trail-54 (4896500065)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/John_Muir_Trail-54_%284896500065%29.jpg/1280px-John_Muir_Trail-54_%284896500065%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Muir_Trail-54_(4896500065).jpg",
+      "author": "Peretz Partensky from San Francisco, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "John Muir Trail-46 (4896493473)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/John_Muir_Trail-46_%284896493473%29.jpg/1280px-John_Muir_Trail-46_%284896493473%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Muir_Trail-46_(4896493473).jpg",
+      "author": "Peretz Partensky from San Francisco, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "John Muir Trail",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/John_Muir_Trail.jpg/1280px-John_Muir_Trail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Muir_Trail.jpg",
+      "author": "Mat Honan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Descending the John Muir Trail between Nevada Fall and Vernal Fall",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Descending_the_John_Muir_Trail_between_Nevada_Fall_and_Vernal_Fall.jpg/1280px-Descending_the_John_Muir_Trail_between_Nevada_Fall_and_Vernal_Fall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Descending_the_John_Muir_Trail_between_Nevada_Fall_and_Vernal_Fall.jpg",
+      "author": "Fabio Achilli",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "John Muir Trail switchbacks between Nevada Fall and Vernal Fall",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/John_Muir_Trail_switchbacks_between_Nevada_Fall_and_Vernal_Fall.jpg/1280px-John_Muir_Trail_switchbacks_between_Nevada_Fall_and_Vernal_Fall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Muir_Trail_switchbacks_between_Nevada_Fall_and_Vernal_Fall.jpg",
+      "author": "Fabio Achilli",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

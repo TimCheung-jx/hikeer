@@ -3080,5 +3080,61 @@
       "altitudeProfile.campAltM": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Croda Rossa from 34 Alta Via delle Dolomiti 3 to Monte Specie, Pustertal, Trentino-Alto Adige, Italy, 2025 October",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Croda_Rossa_from_34_Alta_Via_delle_Dolomiti_3_to_Monte_Specie%2C_Pustertal%2C_Trentino-Alto_Adige%2C_Italy%2C_2025_October.jpg/1280px-Croda_Rossa_from_34_Alta_Via_delle_Dolomiti_3_to_Monte_Specie%2C_Pustertal%2C_Trentino-Alto_Adige%2C_Italy%2C_2025_October.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Croda_Rossa_from_34_Alta_Via_delle_Dolomiti_3_to_Monte_Specie,_Pustertal,_Trentino-Alto_Adige,_Italy,_2025_October.jpg",
+      "author": "Ximonic (Simo Räsänen)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Croda Rossa from 34 Alta Via delle Dolomiti 3 to Monte Specie, Pustertal, Trentino-Alto Adige, Italy, 2025 October - 2",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Croda_Rossa_from_34_Alta_Via_delle_Dolomiti_3_to_Monte_Specie%2C_Pustertal%2C_Trentino-Alto_Adige%2C_Italy%2C_2025_October_-_2.jpg/1280px-Croda_Rossa_from_34_Alta_Via_delle_Dolomiti_3_to_Monte_Specie%2C_Pustertal%2C_Trentino-Alto_Adige%2C_Italy%2C_2025_October_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Croda_Rossa_from_34_Alta_Via_delle_Dolomiti_3_to_Monte_Specie,_Pustertal,_Trentino-Alto_Adige,_Italy,_2025_October_-_2.jpg",
+      "author": "Ximonic (Simo Räsänen)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "SpillaAltaVia1",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/SpillaAltaVia1.JPG/1280px-SpillaAltaVia1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:SpillaAltaVia1.JPG",
+      "author": "Llorenzi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Alta Via 1 - Valle d'Aosta - Tour du Mont-Blanc TMB",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Alta_Via_1_-_Valle_d%27Aosta_-_Tour_du_Mont-Blanc_TMB.jpg/1280px-Alta_Via_1_-_Valle_d%27Aosta_-_Tour_du_Mont-Blanc_TMB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Alta_Via_1_-_Valle_d%27Aosta_-_Tour_du_Mont-Blanc_TMB.jpg",
+      "author": "Christopher Boon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Panorama Alta via 1 nei pressi di orrido betenda 2",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Panorama_Alta_via_1_nei_pressi_di_orrido_betenda_2.jpg/1280px-Panorama_Alta_via_1_nei_pressi_di_orrido_betenda_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Panorama_Alta_via_1_nei_pressi_di_orrido_betenda_2.jpg",
+      "author": "Patafisik",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Alta Via 1 banner",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Alta_Via_1_banner.jpg/1280px-Alta_Via_1_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Alta_Via_1_banner.jpg",
+      "author": "Ka23 13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

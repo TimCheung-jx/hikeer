@@ -3169,5 +3169,16 @@
       "windows": "medium"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "King's Trail (Kungsleden) in Abisko National Park",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/King%27s_Trail_%28Kungsleden%29_in_Abisko_National_Park.jpg/1280px-King%27s_Trail_%28Kungsleden%29_in_Abisko_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:King%27s_Trail_(Kungsleden)_in_Abisko_National_Park.jpg",
+      "author": "Zaki Habibi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

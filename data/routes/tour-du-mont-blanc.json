@@ -2991,5 +2991,61 @@
       "access.driveHoursFromCity": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "GR5 - GRP Tour du Pays du Mont Blanc (51052592351)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/GR5_-_GRP_Tour_du_Pays_du_Mont_Blanc_%2851052592351%29.jpg/1280px-GR5_-_GRP_Tour_du_Pays_du_Mont_Blanc_%2851052592351%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:GR5_-_GRP_Tour_du_Pays_du_Mont_Blanc_(51052592351).jpg",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "GR5 - GRP Tour du Pays du Mont Blanc (51051864683)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/GR5_-_GRP_Tour_du_Pays_du_Mont_Blanc_%2851051864683%29.jpg/1280px-GR5_-_GRP_Tour_du_Pays_du_Mont_Blanc_%2851051864683%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:GR5_-_GRP_Tour_du_Pays_du_Mont_Blanc_(51051864683).jpg",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "GR Tour du Mont-Blanc @ Les Montets",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/GR_Tour_du_Mont-Blanc_%40_Les_Montets.jpg/1280px-GR_Tour_du_Mont-Blanc_%40_Les_Montets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:GR_Tour_du_Mont-Blanc_@_Les_Montets.jpg",
+      "author": "Rémih",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Tour du Mont-Blanc @ Col des Montets 02",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Tour_du_Mont-Blanc_%40_Col_des_Montets_02.jpg/1280px-Tour_du_Mont-Blanc_%40_Col_des_Montets_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tour_du_Mont-Blanc_@_Col_des_Montets_02.jpg",
+      "author": "Rémih",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Glacier du Mont Mallet (Glacier du Géant) & Mont Blanc, 2010 July",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Glacier_du_Mont_Mallet_%28Glacier_du_G%C3%A9ant%29_%26_Mont_Blanc%2C_2010_July.jpg/1280px-Glacier_du_Mont_Mallet_%28Glacier_du_G%C3%A9ant%29_%26_Mont_Blanc%2C_2010_July.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Glacier_du_Mont_Mallet_(Glacier_du_G%C3%A9ant)_%26_Mont_Blanc,_2010_July.jpg",
+      "author": "Ximonic , Simo Räsänen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Mont Blanc, Mont Maudit, Mont Blanc du Tacul",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Mont_Blanc%2C_Mont_Maudit%2C_Mont_Blanc_du_Tacul.jpg/1280px-Mont_Blanc%2C_Mont_Maudit%2C_Mont_Blanc_du_Tacul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mont_Blanc,_Mont_Maudit,_Mont_Blanc_du_Tacul.jpg",
+      "author": "Franco Pecchio",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

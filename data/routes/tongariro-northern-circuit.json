@@ -2902,5 +2902,52 @@
     "confidence": "medium",
     "fieldConfidence": {},
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Tongariro Northern Circuit Steckenprofil",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Tongariro_Northern_Circuit_Steckenprofil.png/1280px-Tongariro_Northern_Circuit_Steckenprofil.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tongariro_Northern_Circuit_Steckenprofil.png",
+      "author": "Jamiri",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Tongariro Northern Circuit, New Zealand (10)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tongariro_Northern_Circuit%2C_New_Zealand_%2810%29.JPG/1280px-Tongariro_Northern_Circuit%2C_New_Zealand_%2810%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tongariro_Northern_Circuit,_New_Zealand_(10).JPG",
+      "author": "Michal Klajban",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Tongariro Northern Circuit, New Zealand (11)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Tongariro_Northern_Circuit%2C_New_Zealand_%2811%29.JPG/1280px-Tongariro_Northern_Circuit%2C_New_Zealand_%2811%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tongariro_Northern_Circuit,_New_Zealand_(11).JPG",
+      "author": "Michal Klajban",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Tongariro Northern Circuit banner",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tongariro_Northern_Circuit_banner.jpg/1280px-Tongariro_Northern_Circuit_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tongariro_Northern_Circuit_banner.jpg",
+      "author": "Javier Sánchez Portero",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Tongariro Waihohonu old",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Tongariro_Waihohonu_old.jpg/1280px-Tongariro_Waihohonu_old.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tongariro_Waihohonu_old.jpg",
+      "author": "sarang Sarang",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

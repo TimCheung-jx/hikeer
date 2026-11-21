@@ -2880,5 +2880,61 @@
     "confidence": "high",
     "fieldConfidence": {},
     "needsReview": false
-  }
+  },
+  "photos": [
+    {
+      "title": "Kepler track alpine ridgeline",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kepler_track_alpine_ridgeline.jpg/1280px-Kepler_track_alpine_ridgeline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kepler_track_alpine_ridgeline.jpg",
+      "author": "Nomad Tales",
+      "license": "CC BY 2.1 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.1/au/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Kepler Track, New Zealand (11)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Kepler_Track%2C_New_Zealand_%2811%29.JPG/1280px-Kepler_Track%2C_New_Zealand_%2811%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kepler_Track,_New_Zealand_(11).JPG",
+      "author": "Michal Klajban",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Luxmore Hut, Kepler Track, New Zealand (27)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Luxmore_Hut%2C_Kepler_Track%2C_New_Zealand_%2827%29.JPG/1280px-Luxmore_Hut%2C_Kepler_Track%2C_New_Zealand_%2827%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Luxmore_Hut,_Kepler_Track,_New_Zealand_(27).JPG",
+      "author": "Michal Klajban",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "NZ170315 Kepler Track 02",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/NZ170315_Kepler_Track_02.jpg/1280px-NZ170315_Kepler_Track_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:NZ170315_Kepler_Track_02.jpg",
+      "author": "Oren Rozen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "NZ170315 Kepler Track 03",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/NZ170315_Kepler_Track_03.jpg/1280px-NZ170315_Kepler_Track_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:NZ170315_Kepler_Track_03.jpg",
+      "author": "Oren Rozen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "The Kepler Track NZ",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/The_Kepler_Track_NZ.JPG/1280px-The_Kepler_Track_NZ.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Kepler_Track_NZ.JPG",
+      "author": "Motorau",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

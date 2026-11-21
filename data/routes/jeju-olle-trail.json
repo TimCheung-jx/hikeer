@@ -3357,5 +3357,43 @@
       "safety.nearestHospital": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Jeju Olle Trail Route 01",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Jeju_Olle_Trail_Route_01.jpg/1280px-Jeju_Olle_Trail_Route_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Jeju_Olle_Trail_Route_01.jpg",
+      "author": "Jeju Olle Foundation",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Jeju Olle Trail Route 01 (2)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Jeju_Olle_Trail_Route_01_%282%29.jpg/1280px-Jeju_Olle_Trail_Route_01_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Jeju_Olle_Trail_Route_01_(2).jpg",
+      "author": "Jeju Olle Foundation",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Jeju-olle-trail-ribbons",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Jeju-olle-trail-ribbons.JPG/1280px-Jeju-olle-trail-ribbons.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Jeju-olle-trail-ribbons.JPG",
+      "author": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Jeju-olle-trail-route1-malmi-oreum-summit",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Jeju-olle-trail-route1-malmi-oreum-summit.jpg/1280px-Jeju-olle-trail-route1-malmi-oreum-summit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Jeju-olle-trail-route1-malmi-oreum-summit.jpg",
+      "author": null,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

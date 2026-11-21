@@ -3155,5 +3155,61 @@
       ],
       "source": "Copernicus DEM via Open-Meteo（地形高程，不含植被与建筑）"
     }
-  }
+  },
+  "photos": [
+    {
+      "title": "Burning incense sticks at Wutai Shan",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Burning_incense_sticks_at_Wutai_Shan.jpg/1280px-Burning_incense_sticks_at_Wutai_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Burning_incense_sticks_at_Wutai_Shan.jpg",
+      "author": "David Wilmot",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Wutai Shan temple grounds",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Wutai_Shan_temple_grounds.jpg/1280px-Wutai_Shan_temple_grounds.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Wutai_Shan_temple_grounds.jpg",
+      "author": "David Wilmot",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Wutai Shan from the air - p-ad20080116-10h51m49s-cdr1b",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Wutai_Shan_from_the_air_-_p-ad20080116-10h51m49s-cdr1b.jpg/1280px-Wutai_Shan_from_the_air_-_p-ad20080116-10h51m49s-cdr1b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Wutai_Shan_from_the_air_-_p-ad20080116-10h51m49s-cdr1b.jpg",
+      "author": "Baptiste Marcel",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Mount Wutai 2",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Mount_Wutai_2.JPG/1280px-Mount_Wutai_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mount_Wutai_2.JPG",
+      "author": "Zcm11",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Mount Wutai 五台山 - panoramio",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Mount_Wutai_%E4%BA%94%E5%8F%B0%E5%B1%B1_-_panoramio.jpg/1280px-Mount_Wutai_%E4%BA%94%E5%8F%B0%E5%B1%B1_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mount_Wutai_%E4%BA%94%E5%8F%B0%E5%B1%B1_-_panoramio.jpg",
+      "author": "lienyuan lee",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Mount Wutai 五台山 - panoramio (1)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mount_Wutai_%E4%BA%94%E5%8F%B0%E5%B1%B1_-_panoramio_%281%29.jpg/1280px-Mount_Wutai_%E4%BA%94%E5%8F%B0%E5%B1%B1_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mount_Wutai_%E4%BA%94%E5%8F%B0%E5%B1%B1_-_panoramio_(1).jpg",
+      "author": "lienyuan lee",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

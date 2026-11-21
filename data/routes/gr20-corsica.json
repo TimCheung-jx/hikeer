@@ -3215,5 +3215,61 @@
       "intensity.distanceKm": "low"
     },
     "needsReview": false
-  }
+  },
+  "photos": [
+    {
+      "title": "CorsicaMountains",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/CorsicaMountains.jpg/1280px-CorsicaMountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:CorsicaMountains.jpg",
+      "author": "Elgaard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Mountains of Corsica",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mountains_of_Corsica.jpg/1280px-Mountains_of_Corsica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mountains_of_Corsica.jpg",
+      "author": "Иерей Максим Массалитин",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "View from mountains, Corsica",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/View_from_mountains%2C_Corsica.jpg/1280px-View_from_mountains%2C_Corsica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:View_from_mountains,_Corsica.jpg",
+      "author": "Bj.schoenmakers",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "CorsicaMountainsWT",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/CorsicaMountainsWT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:CorsicaMountainsWT.jpg",
+      "author": "Niels Elgaard Larsen - (WT-en) Elgaard at English Wikivoyage",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Schippiate chjatru bustanico castagniccia corsica",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Schippiate_chjatru_bustanico_castagniccia_corsica.jpg/1280px-Schippiate_chjatru_bustanico_castagniccia_corsica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Schippiate_chjatru_bustanico_castagniccia_corsica.jpg",
+      "author": "Ghjseppu",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Brandona (Corsica)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Brandona_%28Corsica%29.JPG/1280px-Brandona_%28Corsica%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Brandona_(Corsica).JPG",
+      "author": "Paulu",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

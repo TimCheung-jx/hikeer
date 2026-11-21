@@ -1765,5 +1765,61 @@
       "windows": "high"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "West coast trail tsusiat falls1",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/West_coast_trail_tsusiat_falls1.jpg/1280px-West_coast_trail_tsusiat_falls1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:West_coast_trail_tsusiat_falls1.jpg",
+      "author": "Burtonpe and Nikater",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "West Coast Trail",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/West_Coast_Trail.jpg/1280px-West_Coast_Trail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:West_Coast_Trail.jpg",
+      "author": "Paula Reedyk",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "WestCoastTrailCost2",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/WestCoastTrailCost2.jpg/1280px-WestCoastTrailCost2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:WestCoastTrailCost2.jpg",
+      "author": "User:Jonathan.s.kt",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "West Coast Wilderness Trail 176",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/West_Coast_Wilderness_Trail_176.JPG/1280px-West_Coast_Wilderness_Trail_176.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:West_Coast_Wilderness_Trail_176.JPG",
+      "author": "Schwede66",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "West Coast Wilderness Trail 172",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/West_Coast_Wilderness_Trail_172.JPG/1280px-West_Coast_Wilderness_Trail_172.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:West_Coast_Wilderness_Trail_172.JPG",
+      "author": "Schwede66",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Another day in Canada. West Coast Trail, Vancouver Island, BC, Canada (6404631935)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Another_day_in_Canada._West_Coast_Trail%2C_Vancouver_Island%2C_BC%2C_Canada_%286404631935%29.jpg/1280px-Another_day_in_Canada._West_Coast_Trail%2C_Vancouver_Island%2C_BC%2C_Canada_%286404631935%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Another_day_in_Canada._West_Coast_Trail,_Vancouver_Island,_BC,_Canada_(6404631935).jpg",
+      "author": "Paxson Woelber",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

@@ -4003,5 +4003,61 @@
       "altitudeProfile": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Long Trail Lodge, Sherburne Pass. Elevation 2220 ft., Rutland, Vermont (66377)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Long_Trail_Lodge%2C_Sherburne_Pass._Elevation_2220_ft.%2C_Rutland%2C_Vermont_%2866377%29.jpg/1280px-Long_Trail_Lodge%2C_Sherburne_Pass._Elevation_2220_ft.%2C_Rutland%2C_Vermont_%2866377%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Long_Trail_Lodge,_Sherburne_Pass._Elevation_2220_ft.,_Rutland,_Vermont_(66377).jpg",
+      "author": "Tichnor Brothers, Publisher",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "2017-09-11 12 30 18 View south along the Long Trail at the north end of the Forehead Bypass (Bad Weather Bypass) within Mount Mansfield State Forest in Stowe, Lamoille County, Vermont",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/2017-09-11_12_30_18_View_south_along_the_Long_Trail_at_the_north_end_of_the_Forehead_Bypass_%28Bad_Weather_Bypass%29_within_Mount_Mansfield_State_Forest_in_Stowe%2C_Lamoille_County%2C_Vermont.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2017-09-11_12_30_18_View_south_along_the_Long_Trail_at_the_north_end_of_the_Forehead_Bypass_(Bad_Weather_Bypass)_within_Mount_Mansfield_State_Forest_in_Stowe,_Lamoille_County,_Vermont.jpg",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "2017-09-11 12 47 51 View west along the Halfway House Trail at its junction with the Long Trail within Mount Mansfield State Forest in Stowe, Lamoille County, Vermont",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/2017-09-11_12_47_51_View_west_along_the_Halfway_House_Trail_at_its_junction_with_the_Long_Trail_within_Mount_Mansfield_State_Forest_in_Stowe%2C_Lamoille_County%2C_Vermont.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2017-09-11_12_47_51_View_west_along_the_Halfway_House_Trail_at_its_junction_with_the_Long_Trail_within_Mount_Mansfield_State_Forest_in_Stowe,_Lamoille_County,_Vermont.jpg",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Long Trail Lodge, Sherburne Pass. Elevation 2220 ft., Rutland, Vermont (2381096317)",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Long_Trail_Lodge%2C_Sherburne_Pass._Elevation_2220_ft.%2C_Rutland%2C_Vermont_%282381096317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Long_Trail_Lodge,_Sherburne_Pass._Elevation_2220_ft.,_Rutland,_Vermont_(2381096317).jpg",
+      "author": "Boston Public Library",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Long Trail - Mt. Mansfield VT - panoramio",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Long_Trail_-_Mt._Mansfield_VT_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Long_Trail_-_Mt._Mansfield_VT_-_panoramio.jpg",
+      "author": "matt.a",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Long Trail (Unsplash)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Long_Trail_%28Unsplash%29.jpg/1280px-Long_Trail_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Long_Trail_(Unsplash).jpg",
+      "author": "Alex Iby ibydesigns",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

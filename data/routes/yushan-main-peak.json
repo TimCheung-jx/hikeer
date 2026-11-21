@@ -862,5 +862,61 @@
       "safety.nearestHospital": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Yushan main east peak+Huang Chung Yu黃中佑+9030",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Yushan_main_east_peak%2BHuang_Chung_Yu%E9%BB%83%E4%B8%AD%E4%BD%91%2B9030.png/1280px-Yushan_main_east_peak%2BHuang_Chung_Yu%E9%BB%83%E4%B8%AD%E4%BD%91%2B9030.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Yushan_main_east_peak%2BHuang_Chung_Yu%E9%BB%83%E4%B8%AD%E4%BD%91%2B9030.png",
+      "author": "Huang Chung Yu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "View along the ridge towards snow-covered Mt. Jade Main Peak",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/View_along_the_ridge_towards_snow-covered_Mt._Jade_Main_Peak.jpg/1280px-View_along_the_ridge_towards_snow-covered_Mt._Jade_Main_Peak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:View_along_the_ridge_towards_snow-covered_Mt._Jade_Main_Peak.jpg",
+      "author": "Damian Kania",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Late morning sunlight shining on the summit of Mt. Jade Main Peak",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Late_morning_sunlight_shining_on_the_summit_of_Mt._Jade_Main_Peak.jpg/1280px-Late_morning_sunlight_shining_on_the_summit_of_Mt._Jade_Main_Peak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Late_morning_sunlight_shining_on_the_summit_of_Mt._Jade_Main_Peak.jpg",
+      "author": "Jirka Matousek",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Yushan Main Peak Trail through a misty cliff",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Yushan_Main_Peak_Trail_through_a_misty_cliff.jpg/1280px-Yushan_Main_Peak_Trail_through_a_misty_cliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Yushan_Main_Peak_Trail_through_a_misty_cliff.jpg",
+      "author": "Jirka Matousek",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Walking along misty Yushan Main Peak Trail",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Walking_along_misty_Yushan_Main_Peak_Trail.jpg/1280px-Walking_along_misty_Yushan_Main_Peak_Trail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Walking_along_misty_Yushan_Main_Peak_Trail.jpg",
+      "author": "Wei-Te Wong",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Summit of Mt. Jade Main Peak in the overcast weather on 30 April 2016",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Summit_of_Mt._Jade_Main_Peak_in_the_overcast_weather_on_30_April_2016.jpg/1280px-Summit_of_Mt._Jade_Main_Peak_in_the_overcast_weather_on_30_April_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Summit_of_Mt._Jade_Main_Peak_in_the_overcast_weather_on_30_April_2016.jpg",
+      "author": "Wei-Te Wong",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

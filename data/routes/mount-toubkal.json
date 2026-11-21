@@ -1837,5 +1837,61 @@
     "confidence": "medium",
     "fieldConfidence": {},
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Jebel Toubkal in Atlas Mountains, 31.10.2022",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jebel_Toubkal_in_Atlas_Mountains%2C_31.10.2022.jpg/1280px-Jebel_Toubkal_in_Atlas_Mountains%2C_31.10.2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Jebel_Toubkal_in_Atlas_Mountains,_31.10.2022.jpg",
+      "author": "Kaur Virunurm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Mount Toubkal in Winter",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mount_Toubkal_in_Winter.jpg/1280px-Mount_Toubkal_in_Winter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mount_Toubkal_in_Winter.jpg",
+      "author": "Anass ERRIHANI",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Jebel Toubkal and a group of hikers",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Jebel_Toubkal_and_a_group_of_hikers.jpg/1280px-Jebel_Toubkal_and_a_group_of_hikers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Jebel_Toubkal_and_a_group_of_hikers.jpg",
+      "author": "Kurinurm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Mount Toubkal, Atlas Mountains, Morocco",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mount_Toubkal%2C_Atlas_Mountains%2C_Morocco.jpg/1280px-Mount_Toubkal%2C_Atlas_Mountains%2C_Morocco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mount_Toubkal,_Atlas_Mountains,_Morocco.jpg",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Imlil-Jebel Toubkal-kitetraveller-01",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Imlil-Jebel_Toubkal-kitetraveller-01.jpg/1280px-Imlil-Jebel_Toubkal-kitetraveller-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Imlil-Jebel_Toubkal-kitetraveller-01.jpg",
+      "author": "Kitetraveller.com from Vienna, Austria",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Toubkal, high atlas mountains",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Toubkal%2C_high_atlas_mountains.jpg/1280px-Toubkal%2C_high_atlas_mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Toubkal,_high_atlas_mountains.jpg",
+      "author": "amine iken",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

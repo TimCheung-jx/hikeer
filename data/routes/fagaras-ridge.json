@@ -2261,5 +2261,61 @@
       "permit.how": "medium"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Gory Fogaraskie (Fagaras Mountains) 09",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Gory_Fogaraskie_%28Fagaras_Mountains%29_09.jpg/1280px-Gory_Fogaraskie_%28Fagaras_Mountains%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gory_Fogaraskie_(Fagaras_Mountains)_09.jpg",
+      "author": "Krzysztof Dudzik-Górnicki ( User:ToSter )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Fagaras Mountains Carpathians Romania 2017 (233304217)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Fagaras_Mountains_Carpathians_Romania_2017_%28233304217%29.jpeg/1280px-Fagaras_Mountains_Carpathians_Romania_2017_%28233304217%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fagaras_Mountains_Carpathians_Romania_2017_(233304217).jpeg",
+      "author": "Marian Predescu",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Fly Over Mountains - Fagaras Mountains",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Fly_Over_Mountains_-_Fagaras_Mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fly_Over_Mountains_-_Fagaras_Mountains.jpg",
+      "author": "Fly Over Mountains",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Fagaras Mountains plane",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Fagaras_Mountains_plane.jpg/1280px-Fagaras_Mountains_plane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fagaras_Mountains_plane.jpg",
+      "author": "Bogdan Giuşcă",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Gory Fogaraskie (Fagaras Mountains) 01",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Gory_Fogaraskie_%28Fagaras_Mountains%29_01.jpg/1280px-Gory_Fogaraskie_%28Fagaras_Mountains%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gory_Fogaraskie_(Fagaras_Mountains)_01.jpg",
+      "author": "Krzysztof Dudzik-Górnicki ( User:ToSter )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Fagaras Mountains viewed from Sibiu",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Fagaras_Mountains_viewed_from_Sibiu.png/1280px-Fagaras_Mountains_viewed_from_Sibiu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Fagaras_Mountains_viewed_from_Sibiu.png",
+      "author": "Saturnian",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

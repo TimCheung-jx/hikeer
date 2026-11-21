@@ -2344,5 +2344,52 @@
       "access.driveHoursFromCity": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Walker's Haute Route banner",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Walker%27s_Haute_Route_banner.jpg/1280px-Walker%27s_Haute_Route_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Walker%27s_Haute_Route_banner.jpg",
+      "author": "Jean Schmitt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Route de Burbe, avec Soubeyron et Filhol, août 1862, Luchon (environs) (8115467734)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Route_de_Burbe%2C_avec_Soubeyron_et_Filhol%2C_ao%C3%BBt_1862%2C_Luchon_%28environs%29_%288115467734%29.jpg/1280px-Route_de_Burbe%2C_avec_Soubeyron_et_Filhol%2C_ao%C3%BBt_1862%2C_Luchon_%28environs%29_%288115467734%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Route_de_Burbe,_avec_Soubeyron_et_Filhol,_ao%C3%BBt_1862,_Luchon_(environs)_(8115467734).jpg",
+      "author": "Bibliothèque de Toulouse from Toulouse, France",
+      "license": "No restrictions",
+      "licenseUrl": "https://www.flickr.com/commons/usage/",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "En route, avec Souleyron et Filhol, Luchon (environs) (8115460187)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/En_route%2C_avec_Souleyron_et_Filhol%2C_Luchon_%28environs%29_%288115460187%29.jpg/1280px-En_route%2C_avec_Souleyron_et_Filhol%2C_Luchon_%28environs%29_%288115460187%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:En_route,_avec_Souleyron_et_Filhol,_Luchon_(environs)_(8115460187).jpg",
+      "author": "Bibliothèque de Toulouse from Toulouse, France",
+      "license": "No restrictions",
+      "licenseUrl": "https://www.flickr.com/commons/usage/",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Route de Burbe, avec Soubeyron et Filhol, août 1862, Luchon (environs) - btv1b105764017",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Route_de_Burbe%2C_avec_Soubeyron_et_Filhol%2C_ao%C3%BBt_1862%2C_Luchon_%28environs%29_-_btv1b105764017.jpg/1280px-Route_de_Burbe%2C_avec_Soubeyron_et_Filhol%2C_ao%C3%BBt_1862%2C_Luchon_%28environs%29_-_btv1b105764017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Route_de_Burbe,_avec_Soubeyron_et_Filhol,_ao%C3%BBt_1862,_Luchon_(environs)_-_btv1b105764017.jpg",
+      "author": "Trutat, Eugène (1840-1910). Photographe",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "En route, avec Souleyron et Filhol, Luchon (environs) - btv1b10576396t",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/En_route%2C_avec_Souleyron_et_Filhol%2C_Luchon_%28environs%29_-_btv1b10576396t.jpg/1280px-En_route%2C_avec_Souleyron_et_Filhol%2C_Luchon_%28environs%29_-_btv1b10576396t.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:En_route,_avec_Souleyron_et_Filhol,_Luchon_(environs)_-_btv1b10576396t.jpg",
+      "author": "Trutat, Eugène (1840-1910). Photographe",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

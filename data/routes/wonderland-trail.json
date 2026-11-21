@@ -2650,5 +2650,61 @@
       "intensity.maxAltitudeM": "low"
     },
     "needsReview": false
-  }
+  },
+  "photos": [
+    {
+      "title": "Aurora Lake is a popular landmark in Klapatche Park along the Wonderland Trail, with views of Mount Rainier. (051e4fca-330d-4607-821a-c22908b92baf)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Aurora_Lake_is_a_popular_landmark_in_Klapatche_Park_along_the_Wonderland_Trail%2C_with_views_of_Mount_Rainier._%28051e4fca-330d-4607-821a-c22908b92baf%29.JPG/1280px-Aurora_Lake_is_a_popular_landmark_in_Klapatche_Park_along_the_Wonderland_Trail%2C_with_views_of_Mount_Rainier._%28051e4fca-330d-4607-821a-c22908b92baf%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Aurora_Lake_is_a_popular_landmark_in_Klapatche_Park_along_the_Wonderland_Trail,_with_views_of_Mount_Rainier._(051e4fca-330d-4607-821a-c22908b92baf).JPG",
+      "author": "NPS Photo",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "From 1st Burroughs. Wonderland trail through Berkeley Park. Snow and ponds. Skyscraper Mountain. (7759b15f88da4a2891f4382cda806053)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/From_1st_Burroughs._Wonderland_trail_through_Berkeley_Park._Snow_and_ponds._Skyscraper_Mountain._%287759b15f88da4a2891f4382cda806053%29.JPG/1280px-From_1st_Burroughs._Wonderland_trail_through_Berkeley_Park._Snow_and_ponds._Skyscraper_Mountain._%287759b15f88da4a2891f4382cda806053%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:From_1st_Burroughs._Wonderland_trail_through_Berkeley_Park._Snow_and_ponds._Skyscraper_Mountain._(7759b15f88da4a2891f4382cda806053).JPG",
+      "author": "Steve Redman ( MORA )",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Wonderland trail intersection - Flickr - brewbooks",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Wonderland_trail_intersection_-_Flickr_-_brewbooks.jpg/1280px-Wonderland_trail_intersection_-_Flickr_-_brewbooks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Wonderland_trail_intersection_-_Flickr_-_brewbooks.jpg",
+      "author": "brewbooks from near Seattle, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Wonderland Trail Suspension Bridge (20578513585)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Wonderland_Trail_Suspension_Bridge_%2820578513585%29.jpg/1280px-Wonderland_Trail_Suspension_Bridge_%2820578513585%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Wonderland_Trail_Suspension_Bridge_(20578513585).jpg",
+      "author": "Mount Rainier National Park from Ashford, WA, United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Wonderland Trail Suspension Bridge (20585061131)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Wonderland_Trail_Suspension_Bridge_%2820585061131%29.jpg/1280px-Wonderland_Trail_Suspension_Bridge_%2820585061131%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Wonderland_Trail_Suspension_Bridge_(20585061131).jpg",
+      "author": "Mount Rainier National Park from Ashford, WA, United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "This waterfall is located along the Wonderland Trail above Cougar Rock Campground. (e6311dfb-e8fd-427b-a1d1-39b351df7416)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/This_waterfall_is_located_along_the_Wonderland_Trail_above_Cougar_Rock_Campground._%28e6311dfb-e8fd-427b-a1d1-39b351df7416%29.jpg/1280px-This_waterfall_is_located_along_the_Wonderland_Trail_above_Cougar_Rock_Campground._%28e6311dfb-e8fd-427b-a1d1-39b351df7416%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:This_waterfall_is_located_along_the_Wonderland_Trail_above_Cougar_Rock_Campground._(e6311dfb-e8fd-427b-a1d1-39b351df7416).jpg",
+      "author": "NPS Photo",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

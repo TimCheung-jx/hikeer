@@ -2448,5 +2448,61 @@
       "intensity.maxAltitudeM": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "West Highland Way - geograph.org.uk - 762406",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/West_Highland_Way_-_geograph.org.uk_-_762406.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:West_Highland_Way_-_geograph.org.uk_-_762406.jpg",
+      "author": "Nigel Brown",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "West Highland Way - geograph.org.uk - 2694307",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/West_Highland_Way_-_geograph.org.uk_-_2694307.jpg/1280px-West_Highland_Way_-_geograph.org.uk_-_2694307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:West_Highland_Way_-_geograph.org.uk_-_2694307.jpg",
+      "author": "Alan Reid",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Sheepfold on the West Highland Way - geograph.org.uk - 3759183",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Sheepfold_on_the_West_Highland_Way_-_geograph.org.uk_-_3759183.jpg/1280px-Sheepfold_on_the_West_Highland_Way_-_geograph.org.uk_-_3759183.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sheepfold_on_the_West_Highland_Way_-_geograph.org.uk_-_3759183.jpg",
+      "author": "Steven Brown",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "The West Highland Way - geograph.org.uk - 3993277",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_West_Highland_Way_-_geograph.org.uk_-_3993277.jpg/1280px-The_West_Highland_Way_-_geograph.org.uk_-_3993277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_West_Highland_Way_-_geograph.org.uk_-_3993277.jpg",
+      "author": "M J Richardson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Bluebells on the West Highland Way - geograph.org.uk - 3997352",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Bluebells_on_the_West_Highland_Way_-_geograph.org.uk_-_3997352.jpg/1280px-Bluebells_on_the_West_Highland_Way_-_geograph.org.uk_-_3997352.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bluebells_on_the_West_Highland_Way_-_geograph.org.uk_-_3997352.jpg",
+      "author": "Chris Heaton",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Hanging on by the West Highland Way - geograph.org.uk - 4043322",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Hanging_on_by_the_West_Highland_Way_-_geograph.org.uk_-_4043322.jpg/1280px-Hanging_on_by_the_West_Highland_Way_-_geograph.org.uk_-_4043322.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hanging_on_by_the_West_Highland_Way_-_geograph.org.uk_-_4043322.jpg",
+      "author": "Tim Heaton",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

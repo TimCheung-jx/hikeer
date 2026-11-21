@@ -3838,5 +3838,61 @@
       "intensity.daysMax": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Bos grunniens at Letdar on Annapurna Circuit",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Bos_grunniens_at_Letdar_on_Annapurna_Circuit.jpg/1280px-Bos_grunniens_at_Letdar_on_Annapurna_Circuit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bos_grunniens_at_Letdar_on_Annapurna_Circuit.jpg",
+      "author": "travelwayoflife",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Annapurna Circuit 2",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Annapurna_Circuit_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Annapurna_Circuit_2.jpg",
+      "author": "Flickr user: krakluski https://www.flickr.com/photos/krakluski/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Buffaloes - Annapurna Circuit, Nepal - panoramio",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Buffaloes_-_Annapurna_Circuit%2C_Nepal_-_panoramio.jpg/1280px-Buffaloes_-_Annapurna_Circuit%2C_Nepal_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Buffaloes_-_Annapurna_Circuit,_Nepal_-_panoramio.jpg",
+      "author": "Sergey Ashmarin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "High Camp - Annapurna Circuit, Nepal - panoramio",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/High_Camp_-_Annapurna_Circuit%2C_Nepal_-_panoramio.jpg/1280px-High_Camp_-_Annapurna_Circuit%2C_Nepal_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:High_Camp_-_Annapurna_Circuit,_Nepal_-_panoramio.jpg",
+      "author": "Sergey Ashmarin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Annapurna Circuit High Camp",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Annapurna_Circuit_High_Camp.jpg/1280px-Annapurna_Circuit_High_Camp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Annapurna_Circuit_High_Camp.jpg",
+      "author": "Kondephy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Annapurna Circuit 1",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Annapurna_Circuit_1.jpg/1280px-Annapurna_Circuit_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Annapurna_Circuit_1.jpg",
+      "author": "RyanHanna109",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

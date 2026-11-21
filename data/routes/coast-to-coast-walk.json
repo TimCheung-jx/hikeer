@@ -3958,5 +3958,25 @@
       "intensity.totalAscentM": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Bog on the Coast to Coast Walk",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Bog_on_the_Coast_to_Coast_Walk.jpg/1280px-Bog_on_the_Coast_to_Coast_Walk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Bog_on_the_Coast_to_Coast_Walk.jpg",
+      "author": "Amada44",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Start of coast to coast - winter",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Start_of_coast_to_coast_-_winter.jpg/1280px-Start_of_coast_to_coast_-_winter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Start_of_coast_to_coast_-_winter.jpg",
+      "author": "Dougsim",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

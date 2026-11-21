@@ -857,5 +857,52 @@
       "windows": "medium"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Roman covered loop terret (FindID 123532)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Roman_covered_loop_terret_%28FindID_123532%29.jpg/1280px-Roman_covered_loop_terret_%28FindID_123532%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Roman_covered_loop_terret_(FindID_123532).jpg",
+      "author": "Suffolk County Council Archaeology Service, Faye Minter, 2006-03-09 16:29:38",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Roman covered loop terret (FindID 162374)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Roman_covered_loop_terret_%28FindID_162374%29.jpg/1280px-Roman_covered_loop_terret_%28FindID_162374%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Roman_covered_loop_terret_(FindID_162374).jpg",
+      "author": "Suffolk County Council, Faye Minter, 2007-03-15 10:19:32",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Late Iron Age to Roman button and loop fastener (FindID 142594)",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Late_Iron_Age_to_Roman_button_and_loop_fastener_%28FindID_142594%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Late_Iron_Age_to_Roman_button_and_loop_fastener_(FindID_142594).jpg",
+      "author": "Northamptonshire County Council, Tom Brindle, 2006-09-14 11:46:37",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "CPtrainleavesBoltonpassingsiding",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/CPtrainleavesBoltonpassingsiding.jpg/1280px-CPtrainleavesBoltonpassingsiding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:CPtrainleavesBoltonpassingsiding.jpg",
+      "author": "Kelisi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Restrooms and Showers in Loop A of the Silver Falls State Park Campground",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Restrooms_and_Showers_in_Loop_A_of_the_Silver_Falls_State_Park_Campground.jpg/1280px-Restrooms_and_Showers_in_Loop_A_of_the_Silver_Falls_State_Park_Campground.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Restrooms_and_Showers_in_Loop_A_of_the_Silver_Falls_State_Park_Campground.jpg",
+      "author": "Rick Obst",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

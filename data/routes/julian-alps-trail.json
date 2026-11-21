@@ -2910,5 +2910,61 @@
       "season.bestMonths": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Juliana trail",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Juliana_trail.jpg/1280px-Juliana_trail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Juliana_trail.jpg",
+      "author": "Hladnikm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Panoramic view \"The Walk of Peace from the Alps to the Adriatic\" Alpe Adria Trail Sentiero 747 Route 27 Tolmin (Slovenia) Tribil di Sopra, Friuli Venezia Guilia, Italy",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Panoramic_view_%22The_Walk_of_Peace_from_the_Alps_to_the_Adriatic%22_Alpe_Adria_Trail_Sentiero_747_Route_27_Tolmin_%28Slovenia%29_Tribil_di_Sopra%2C_Friuli_Venezia_Guilia%2C_Italy.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Panoramic_view_%22The_Walk_of_Peace_from_the_Alps_to_the_Adriatic%22_Alpe_Adria_Trail_Sentiero_747_Route_27_Tolmin_(Slovenia)_Tribil_di_Sopra,_Friuli_Venezia_Guilia,_Italy.jpg",
+      "author": "Naturpuur",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Soca-trail-49",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Soca-trail-49.jpg/1280px-Soca-trail-49.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Soca-trail-49.jpg",
+      "author": "MartinThoma",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Soca-trail-50",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Soca-trail-50.jpg/1280px-Soca-trail-50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Soca-trail-50.jpg",
+      "author": "MartinThoma",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "0557jfSanta Juliana Roads Wing Capas Tarlacfvf 02",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/0557jfSanta_Juliana_Roads_Wing_Capas_Tarlacfvf_02.JPG/1280px-0557jfSanta_Juliana_Roads_Wing_Capas_Tarlacfvf_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:0557jfSanta_Juliana_Roads_Wing_Capas_Tarlacfvf_02.JPG",
+      "author": "Judgefloro",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "0557jfSanta Juliana Roads Wing Capas Tarlacfvf 14",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/0557jfSanta_Juliana_Roads_Wing_Capas_Tarlacfvf_14.JPG/1280px-0557jfSanta_Juliana_Roads_Wing_Capas_Tarlacfvf_14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:0557jfSanta_Juliana_Roads_Wing_Capas_Tarlacfvf_14.JPG",
+      "author": "Judgefloro",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

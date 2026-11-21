@@ -2833,5 +2833,61 @@
       "intensity.maxAltitudeM": "low"
     },
     "needsReview": false
-  }
+  },
+  "photos": [
+    {
+      "title": "Torres del Paine - Janvier 2010",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Torres_del_Paine_-_Janvier_2010.jpg/1280px-Torres_del_Paine_-_Janvier_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Torres_del_Paine_-_Janvier_2010.jpg",
+      "author": "Martin St-Amant ( S23678 )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Torres del Paine (5484276647)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Torres_del_Paine_%285484276647%29.jpg/1280px-Torres_del_Paine_%285484276647%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Torres_del_Paine_(5484276647).jpg",
+      "author": "Liam Quinn from Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Cumbre Paine Grande Torres del Paine",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Cumbre_Paine_Grande_Torres_del_Paine.jpg/1280px-Cumbre_Paine_Grande_Torres_del_Paine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cumbre_Paine_Grande_Torres_del_Paine.jpg",
+      "author": "Natalia Reyes Escobar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Macizo Paine al amanecer Torres del Paine",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Macizo_Paine_al_amanecer_Torres_del_Paine.jpg/1280px-Macizo_Paine_al_amanecer_Torres_del_Paine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Macizo_Paine_al_amanecer_Torres_del_Paine.jpg",
+      "author": "Natalia Reyes Escobar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Guanacos -Torres del Paine",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Guanacos_-Torres_del_Paine.jpg/1280px-Guanacos_-Torres_del_Paine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Guanacos_-Torres_del_Paine.jpg",
+      "author": "Kiefer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Parque nacional Torres del Paine, 2019 0387",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Parque_nacional_Torres_del_Paine%2C_2019_0387.jpg/1280px-Parque_nacional_Torres_del_Paine%2C_2019_0387.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Parque_nacional_Torres_del_Paine,_2019_0387.jpg",
+      "author": "Draceane",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

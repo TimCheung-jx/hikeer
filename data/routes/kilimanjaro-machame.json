@@ -3051,5 +3051,25 @@
     "confidence": "high",
     "fieldConfidence": {},
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Machame Gate, Mt. Kilimanjaro",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Machame_Gate%2C_Mt._Kilimanjaro.jpg/1280px-Machame_Gate%2C_Mt._Kilimanjaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Machame_Gate,_Mt._Kilimanjaro.jpg",
+      "author": "BerotBurns",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Africa natural tours kilimanjaro climbing (159)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Africa_natural_tours_kilimanjaro_climbing_%28159%29.jpg/1280px-Africa_natural_tours_kilimanjaro_climbing_%28159%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Africa_natural_tours_kilimanjaro_climbing_(159).jpg",
+      "author": "Africanaturaltours21",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

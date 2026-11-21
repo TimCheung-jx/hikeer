@@ -851,5 +851,61 @@
       "access.driveHoursFromCity": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "View on Landmannalaugar area from Laugavegur 2012 panoramic 3",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/View_on_Landmannalaugar_area_from_Laugavegur_2012_panoramic_3.jpg/1280px-View_on_Landmannalaugar_area_from_Laugavegur_2012_panoramic_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:View_on_Landmannalaugar_area_from_Laugavegur_2012_panoramic_3.jpg",
+      "author": "Borvan53",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "View on Landmannalaugar area from Laugavegur 2012 panoramic 2",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/View_on_Landmannalaugar_area_from_Laugavegur_2012_panoramic_2.jpg/1280px-View_on_Landmannalaugar_area_from_Laugavegur_2012_panoramic_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:View_on_Landmannalaugar_area_from_Laugavegur_2012_panoramic_2.jpg",
+      "author": "Borvan53",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Laugavegur, Reykjavik",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Laugavegur%2C_Reykjavik.jpg/1280px-Laugavegur%2C_Reykjavik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Laugavegur,_Reykjavik.jpg",
+      "author": "Marek Ślusarczyk ( Tupungato ) Photo gallery",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Landscape during Laugavegur hiking trail 2",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Landscape_during_Laugavegur_hiking_trail_2.jpg/1280px-Landscape_during_Laugavegur_hiking_trail_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Landscape_during_Laugavegur_hiking_trail_2.jpg",
+      "author": "Chmee2 / Valtameri",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Landscape during Laugavegur hiking trail 2-CA reduced",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Landscape_during_Laugavegur_hiking_trail_2-CA_reduced.jpg/1280px-Landscape_during_Laugavegur_hiking_trail_2-CA_reduced.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Landscape_during_Laugavegur_hiking_trail_2-CA_reduced.jpg",
+      "author": "Chmee2 / Valtameri",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Laugavegur (4050065882)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Laugavegur_%284050065882%29.jpg/1280px-Laugavegur_%284050065882%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Laugavegur_(4050065882).jpg",
+      "author": "allen watkin from London, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

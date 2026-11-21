@@ -3098,5 +3098,16 @@
       ],
       "source": "Copernicus DEM via Open-Meteo（地形高程，不含植被与建筑）"
     }
-  }
+  },
+  "photos": [
+    {
+      "title": "Tiger Leaping Gorge Trekking Route (48395406616)",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Tiger_Leaping_Gorge_Trekking_Route_%2848395406616%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tiger_Leaping_Gorge_Trekking_Route_(48395406616).jpg",
+      "author": "David Stanley from Nanaimo, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

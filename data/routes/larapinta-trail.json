@@ -3653,5 +3653,52 @@
     "confidence": "medium",
     "fieldConfidence": {},
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Larapinta Trail",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Larapinta_Trail.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Larapinta_Trail.JPG",
+      "author": "Felix Dance at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Larapinta Trail 3",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Larapinta_Trail_3.jpg/1280px-Larapinta_Trail_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Larapinta_Trail_3.jpg",
+      "author": "Andrew Dolman",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Larapinta Trail Banner",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Larapinta_Trail_Banner.jpg/1280px-Larapinta_Trail_Banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Larapinta_Trail_Banner.jpg",
+      "author": "Andrew Dolman",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "West Macdonnell Ranges Larapinta Trail section 4 view 1",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/West_Macdonnell_Ranges_Larapinta_Trail_section_4_view_1.jpg/1280px-West_Macdonnell_Ranges_Larapinta_Trail_section_4_view_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:West_Macdonnell_Ranges_Larapinta_Trail_section_4_view_1.jpg",
+      "author": "Kattastroffee1976",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "West Macdonnell Ranges Larapinta Trail section 5 sunset",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/West_Macdonnell_Ranges_Larapinta_Trail_section_5_sunset.jpg/1280px-West_Macdonnell_Ranges_Larapinta_Trail_section_5_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:West_Macdonnell_Ranges_Larapinta_Trail_section_5_sunset.jpg",
+      "author": "Kattastroffee1976",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

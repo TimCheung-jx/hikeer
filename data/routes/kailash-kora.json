@@ -3104,5 +3104,25 @@
       ],
       "source": "Copernicus DEM via Open-Meteo（地形高程，不含植被与建筑）"
     }
-  }
+  },
+  "photos": [
+    {
+      "title": "KailashKoraTibetans",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/KailashKoraTibetans.jpg/1280px-KailashKoraTibetans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:KailashKoraTibetans.jpg",
+      "author": "Jean-Marie Hullot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "KailashKoraProsternation",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/KailashKoraProsternation.jpg/1280px-KailashKoraProsternation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:KailashKoraProsternation.jpg",
+      "author": "Jean-Marie Hullot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

@@ -1463,5 +1463,34 @@
       ],
       "source": "Copernicus DEM via Open-Meteo（地形高程，不含植被与建筑）"
     }
-  }
+  },
+  "photos": [
+    {
+      "title": "Baima Snow Mountain 白马雪山, Yunnan, 2009 (51990853498)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Baima_Snow_Mountain_%E7%99%BD%E9%A9%AC%E9%9B%AA%E5%B1%B1%2C_Yunnan%2C_2009_%2851990853498%29.jpg/1280px-Baima_Snow_Mountain_%E7%99%BD%E9%A9%AC%E9%9B%AA%E5%B1%B1%2C_Yunnan%2C_2009_%2851990853498%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Baima_Snow_Mountain_%E7%99%BD%E9%A9%AC%E9%9B%AA%E5%B1%B1,_Yunnan,_2009_(51990853498).jpg",
+      "author": "Cogburn CC",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Baima Snow Mountain 白马雪山, Yunnan, 2009 (51991076474)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Baima_Snow_Mountain_%E7%99%BD%E9%A9%AC%E9%9B%AA%E5%B1%B1%2C_Yunnan%2C_2009_%2851991076474%29.jpg/1280px-Baima_Snow_Mountain_%E7%99%BD%E9%A9%AC%E9%9B%AA%E5%B1%B1%2C_Yunnan%2C_2009_%2851991076474%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Baima_Snow_Mountain_%E7%99%BD%E9%A9%AC%E9%9B%AA%E5%B1%B1,_Yunnan,_2009_(51991076474).jpg",
+      "author": "Cogburn CC",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Baima Xueshan, Yunnan",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Baima_Xueshan%2C_Yunnan.jpg/1280px-Baima_Xueshan%2C_Yunnan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Baima_Xueshan,_Yunnan.jpg",
+      "author": "Michael Woodhead",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

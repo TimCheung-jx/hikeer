@@ -2927,5 +2927,61 @@
     "confidence": "medium",
     "fieldConfidence": {},
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Inca Trail Machu Picchu",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Inca_Trail_Machu_Picchu.JPG/1280px-Inca_Trail_Machu_Picchu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Inca_Trail_Machu_Picchu.JPG",
+      "author": "Inca Trail To Machu Picchu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Camino Inca, Machu Picchu - panoramio",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Camino_Inca%2C_Machu_Picchu_-_panoramio.jpg/1280px-Camino_Inca%2C_Machu_Picchu_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_Inca,_Machu_Picchu_-_panoramio.jpg",
+      "author": "Vlad Podvorny",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "022 Inca Trail Machu Picchu Peru 2279 (14976418817)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/022_Inca_Trail_Machu_Picchu_Peru_2279_%2814976418817%29.jpg/1280px-022_Inca_Trail_Machu_Picchu_Peru_2279_%2814976418817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:022_Inca_Trail_Machu_Picchu_Peru_2279_(14976418817).jpg",
+      "author": "bobistraveling",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "183 Cemetery Inca Trail to Sun Gate Machu Picchu Peru 2446 (15164087045)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/183_Cemetery_Inca_Trail_to_Sun_Gate_Machu_Picchu_Peru_2446_%2815164087045%29.jpg/1280px-183_Cemetery_Inca_Trail_to_Sun_Gate_Machu_Picchu_Peru_2446_%2815164087045%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:183_Cemetery_Inca_Trail_to_Sun_Gate_Machu_Picchu_Peru_2446_(15164087045).jpg",
+      "author": "bobistraveling",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Inca Trail to Machupicchu 4 Days - Peru Adventure Trek",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Inca_Trail_to_Machupicchu_4_Days_-_Peru_Adventure_Trek.jpg/1280px-Inca_Trail_to_Machupicchu_4_Days_-_Peru_Adventure_Trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Inca_Trail_to_Machupicchu_4_Days_-_Peru_Adventure_Trek.jpg",
+      "author": "Richardlarotag",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Train going to Aguas Calientes (Machu Picchu City) at Inca Trail, Peru",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Train_going_to_Aguas_Calientes_%28Machu_Picchu_City%29_at_Inca_Trail%2C_Peru.jpg/1280px-Train_going_to_Aguas_Calientes_%28Machu_Picchu_City%29_at_Inca_Trail%2C_Peru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Train_going_to_Aguas_Calientes_(Machu_Picchu_City)_at_Inca_Trail,_Peru.jpg",
+      "author": "Christoph Strässler",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

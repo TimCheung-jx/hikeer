@@ -2662,5 +2662,61 @@
       "intensity.daysMax": "low"
     },
     "needsReview": true
-  }
+  },
+  "photos": [
+    {
+      "title": "Annapurna Base Camp Trekking Route, Ghandruk, Nepal (Unsplash)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Annapurna_Base_Camp_Trekking_Route%2C_Ghandruk%2C_Nepal_%28Unsplash%29.jpg/1280px-Annapurna_Base_Camp_Trekking_Route%2C_Ghandruk%2C_Nepal_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Annapurna_Base_Camp_Trekking_Route,_Ghandruk,_Nepal_(Unsplash).jpg",
+      "author": "Rosan Harmens rooszan",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Annapurna Base Camp Trekk (211511105)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Annapurna_Base_Camp_Trekk_%28211511105%29.jpeg/1280px-Annapurna_Base_Camp_Trekk_%28211511105%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Annapurna_Base_Camp_Trekk_(211511105).jpeg",
+      "author": "Жанна Сорокина",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Tea House during Annapurna Base Camp trek, Chhomrong Hill-2991",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tea_House_during_Annapurna_Base_Camp_trek%2C_Chhomrong_Hill-2991.jpg/1280px-Tea_House_during_Annapurna_Base_Camp_trek%2C_Chhomrong_Hill-2991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tea_House_during_Annapurna_Base_Camp_trek,_Chhomrong_Hill-2991.jpg",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Modi river along trekking way to Annapurna Base Camp- Kaski District-3302",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Modi_river_along_trekking_way_to_Annapurna_Base_Camp-_Kaski_District-3302.jpg/1280px-Modi_river_along_trekking_way_to_Annapurna_Base_Camp-_Kaski_District-3302.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Modi_river_along_trekking_way_to_Annapurna_Base_Camp-_Kaski_District-3302.jpg",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Trekkers at Annapurna Base Camp, Nepal",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Trekkers_at_Annapurna_Base_Camp%2C_Nepal.jpg/1280px-Trekkers_at_Annapurna_Base_Camp%2C_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Trekkers_at_Annapurna_Base_Camp,_Nepal.jpg",
+      "author": "Heaven Himalaya",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "ABC - Mountain river near the start of the Annapurna Base Camp trek, Nepal, 2016",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/ABC_-_Mountain_river_near_the_start_of_the_Annapurna_Base_Camp_trek%2C_Nepal%2C_2016.jpg/1280px-ABC_-_Mountain_river_near_the_start_of_the_Annapurna_Base_Camp_trek%2C_Nepal%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:ABC_-_Mountain_river_near_the_start_of_the_Annapurna_Base_Camp_trek,_Nepal,_2016.jpg",
+      "author": "Josep M. Gracia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }
