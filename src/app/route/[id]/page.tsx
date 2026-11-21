@@ -93,6 +93,7 @@ export default async function RouteWorkspacePage({
       daysNeeded={daysNeeded}
       weather={weather}
       weatherLabel={anchor?.label ?? "轨迹起点"}
+      weatherHasCoord={anchor !== null}
       riskSlot={riskSlot}
       kpiSlot={kpiSlot}
       policySlot={policySlot}

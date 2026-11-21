@@ -38,6 +38,14 @@ interface Props {
   daysNeeded: number;
   weather: { days: WeatherDay[]; demElevation: number | null; source: WeatherSource } | null;
   weatherLabel: string;
+  /**
+   * 这条路线在几何里到底有没有可用坐标。
+   *
+   * 之前把「没有坐标」和「有坐标但天气源挂了」两件事合并成一句话，
+   * 于是 TMB 明明有 318 点轨迹，页面却写「这条线还没有坐标数据」——
+   * 把外部服务偶发失败说成产品缺数据，是错的。
+   */
+  weatherHasCoord: boolean;
   /** 服务端渲染好的右侧面板 */
   riskSlot: ReactNode;
   kpiSlot: ReactNode;
@@ -53,6 +61,7 @@ export function Workspace({
   daysNeeded,
   weather,
   weatherLabel,
+  weatherHasCoord,
   riskSlot,
   kpiSlot,
   policySlot,
@@ -249,7 +258,7 @@ export function Workspace({
           <section>
             <SectionTitle
               title="多海拔微气候"
-              hint={weather ? undefined : "无坐标"}
+              hint={weather ? undefined : weatherHasCoord ? "暂时取不到" : "无坐标"}
             />
             {weather ? (
               <WeatherPanel
@@ -261,7 +270,9 @@ export function Workspace({
               />
             ) : (
               <p className="rounded-lg border border-dashed border-line bg-white px-3 py-2.5 text-[12.5px] text-ink-faint">
-                这条线还没有坐标数据，无法取天气。
+                {weatherHasCoord
+                  ? "天气数据源暂时没有响应，刷新页面或稍后再试。路线本身的数据不受影响。"
+                  : "这条线还没有坐标数据，无法取天气。"}
               </p>
             )}
           </section>
