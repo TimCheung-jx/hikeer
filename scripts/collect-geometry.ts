@@ -40,6 +40,16 @@ const WRITE = ARGS.includes("--write");
  * 重跑完整采集会把轨迹重新算一遍，反而可能引入变化；这里直接复用文件里的 track。
  */
 const ELEV_ONLY = ARGS.includes("--elev-only");
+/*
+ * --waypoints-only：跳过「按名称抓 way」那一步，直接用点位连线。
+ *
+ * 为什么需要它：按名称抓 way 的 Overpass 查询要在一大片 bbox 里做正则名称扫描，
+ * 服务端过载时会挂到 curl 超时（实测单次 60s、连试 4 次 = 4 分钟/条），
+ * 而同一批路线解析具名点位只需一两秒。缺几何的世界长线有 27 条，
+ * 每条先白等 4 分钟再退到点位，纯浪费。这个开关让「先让路线有地图」和
+ * 「以后再升级成真实轨迹」分成两次运行。
+ */
+const WAYPOINTS_ONLY = ARGS.includes("--waypoints-only");
 const ONLY = ARGS.filter((a) => !a.startsWith("--"));
 
 const UA = "hikeer/0.1 (personal hiking route library; contact: local)";
@@ -1848,16 +1858,37 @@ function demCredit(): string {
   return [...demUsed].map((p) => DEM_LABEL[p]).join(" + ");
 }
 
-/** 取高程的统一入口：Copernicus 优先，日限满了整条线切 SRTM。 */
+/**
+ * 本轮进程内 Copernicus 是否已经确定额度用尽。
+ *
+ * 和 `demUsed` 不同：`demUsed` 每条路线会重置（署名要按线记），
+ * 这个标志**全程有效**。原因是 Copernicus 的额度是账号级的，
+ * 一条线撞满之后后面每条线必然也满；如果每条都先老老实实重试 4 次
+ * 20 秒退避才发现，采 5 条线光等待就要二十分钟，纯浪费。
+ */
+let copernicusExhausted = false;
+
+/** 取高程的统一入口：Copernicus 优先，额度满了之后整轮改用 SRTM。 */
 async function fetchElevations(lats: number[], lons: number[]): Promise<number[]> {
-  if (demUsed.has("srtm30m")) return fetchElevationsSrtm(lats, lons);
+  if (demUsed.has("srtm30m") || copernicusExhausted) {
+    demUsed.add("srtm30m");
+    return fetchElevationsSrtm(lats, lons);
+  }
   try {
     const alts = await fetchElevationsCopernicus(lats, lons);
     demUsed.add("copernicus");
     return alts;
   } catch (e) {
-    if (/daily/i.test(String(e))) {
-      console.log(`     · Open-Meteo DEM 日限已满 → 整条线改用 ${DEM_LABEL.srtm30m}`);
+    /*
+     * Open-Meteo 会返回两种额度错误：Daily API request limit exceeded
+     * 和 Hourly API request limit exceeded。原来只匹配 daily，
+     * 于是撞到 hourly 上限时不会切备选源，整条线的高程直接采空
+     * （14 条路线因此没有剖面，但文件照样写了）。
+     * 两种都要落到 SRTM 兜底。
+     */
+    if (/daily|hourly|limit/i.test(String(e))) {
+      copernicusExhausted = true;
+      console.log(`     · Open-Meteo DEM 额度已满 → 本轮改用 ${DEM_LABEL.srtm30m}`);
       const alts = await fetchElevationsSrtm(lats, lons);
       demUsed.add("srtm30m");
       return alts;
@@ -2172,7 +2203,7 @@ async function processRoute(cfg: RouteConfig) {
   }
 
   /* ⓪b 按名称抓 OSM way（关系不完整时的替代路径） */
-  if (!ELEV_ONLY && quality === "none" && cfg.wayMatch) {
+  if (!ELEV_ONLY && !WAYPOINTS_ONLY && quality === "none" && cfg.wayMatch) {
     try {
       const [s0, w0, n0, e0] = cfg.bbox;
       const q = `[out:json][timeout:180];way["name"~"${cfg.wayMatch.regex}",i](${s0},${w0},${n0},${e0});out geom;`;
