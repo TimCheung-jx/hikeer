@@ -58,10 +58,22 @@ function attachErrorCollector(page: Page): void {
      * Wi-Fi 抖动报 ERR_NETWORK_CHANGED，把"全部路线页零控制台错误"整条打红 ——
      * 而应用本身是干净的（单独复测三条路线 0 错误）。
      *
-     * 只放行**明确表示本机失去连接**的两类。ERR_CONNECTION_REFUSED、
-     * ERR_NAME_NOT_RESOLVED 之类不放行 —— 那些可能是真的配置错了。
+     * 只放行**明确表示本机失去连接**的几类。ERR_CONNECTION_REFUSED、
+     * ERR_NAME_NOT_RESOLVED 之类不放行 —— 那些可能是真的配置错了
+     * （比如 dev server 没起来、allowedDevOrigins 漏配）。
+     *
+     * ERR_CONNECTION_CLOSED / RESET / EMPTY_RESPONSE 是「对端把连接掐了」，
+     * 同样属于传输层：应用抛错会表现为 500 响应或 PAGEERROR，不会是这几类。
+     * 2026-11-21 补 —— 那天网络抖动，10/13 通过、3 条全红在这类错误上，
+     * 而构建干净、26 条路线单独复测 0 错误，纯属把应用的健康度和 Wi-Fi 混为一谈。
      */
-    if (/net::ERR_NETWORK_CHANGED|net::ERR_INTERNET_DISCONNECTED/.test(text)) return;
+    if (
+      /net::ERR_(NETWORK_CHANGED|INTERNET_DISCONNECTED|CONNECTION_CLOSED|CONNECTION_RESET|EMPTY_RESPONSE)/.test(
+        text,
+      )
+    ) {
+      return;
+    }
     consoleErrors.push(text.slice(0, 300));
   });
   page.on("pageerror", (err) => {
