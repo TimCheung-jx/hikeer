@@ -1,0 +1,1727 @@
+{
+  "id": "berg-lake-trail",
+  "name": "加拿大 伯格湖步道",
+  "aliases": [
+    "Berg Lake Trail",
+    "Mount Robson Berg Lake",
+    "Berg Lake"
+  ],
+  "location": {
+    "regionGroup": "北美",
+    "province": "加拿大·不列颠哥伦比亚省",
+    "area": "Mount Robson 省立公园：Robson River 步道口 → Kinney Lake → Berg Lake → Robson Pass",
+    "startPoint": "Berg Lake Trailhead（Mount Robson Park）",
+    "endPoint": "Robson Pass / Berg Lake"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "罗布森山（3,954 m）北壁下的 23 km 步道，7 个营地串起湖泊与冰川。"
+  },
+  "intensity": {
+    "distanceKm": 46,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 2,
+    "daysMax": 4,
+    "maxAltitudeM": 1649,
+    "difficulty": 3,
+    "difficultyRationale": "单程 23 km、7 个营地可分段，路面为成熟步道；但爬升集中在 Whitehorn 至 Emperor Falls 段，负重 2–4 天仍有强度。官方未给累计爬升。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 11,
+      "ascentM": null,
+      "campName": "Whitehorn",
+      "note": "官方营地里程 11 km；步道口 853 m / 2,800 ft。"
+    },
+    {
+      "day": 2,
+      "campAltM": 1649,
+      "maxAltM": null,
+      "distanceKm": 10,
+      "ascentM": null,
+      "campName": "Berg Lake",
+      "note": "Whitehorn 11 km→Berg Lake 21 km；官方图上 Berg Lake 1,649 m / 约 5,410 ft。"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 2,
+      "ascentM": null,
+      "campName": "Rearguard / Robson Pass",
+      "note": "Berg Lake 21 km→Rearguard 22 km→Robson Pass 23 km；可当日往返或加住一晚。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      6,
+      10
+    ],
+    "closedMonths": [],
+    "note": "2026 季需预订期为 5/27–9/29；季外部分营地先到先得。官方称步道全年开放（冬季可用），但冬季为雪地行进。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "BC Parks 营地预订（旺季）",
+      "免费日行（无需许可）"
+    ],
+    "how": "旺季（5/27–9/29）过夜必须在 BC Parks 预订系统订营地，全季营地一次性在开售日 07:00 PT 放出（2026 季为 2025-12-02）；出发前须到 Welcome Centre 登记全队并领取覆膜许可，挂在帐篷上。日间徒步不需许可。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "BC Parks 营地预订（旺季）",
+        "mandatory": true,
+        "free": false,
+        "cost": null,
+        "where": "camping.bcparks.ca 或电话 1-800-689-9025",
+        "leadTime": "2026 季开售 2025-12-02 07:00 PT，全季一次性放出；最晚可订到到达日 15:00 PT",
+        "materials": [
+          "BC Parks 账号",
+          "营地与日期",
+          "组内人数"
+        ],
+        "ageLimit": null,
+        "note": "tent pad 3 m×3 m、最多 6 人；一次最多订 2 个 pad、全队上限 12 人（至少 1 人满 16 岁）。费用官方页未抓到，故 cost 为 null。",
+        "sourceUrl": "https://bcparks.ca/reservations/backcountry-camping/reservations/"
+      },
+      {
+        "name": "Welcome Centre 登记",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": "Berg Lake Trail Welcome Centre",
+        "leadTime": "出发前（当日）",
+        "materials": [
+          "预订确认",
+          "全队信息"
+        ],
+        "ageLimit": null,
+        "note": "官方：出发前必须到 Welcome Centre 登记全队、领覆膜许可并看步道视频；许可须挂在帐篷上。",
+        "sourceUrl": "https://bcparks.ca/reservations/backcountry-camping/reservations/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "BC Parks 称步道在极端天气关闭后已「completely repaired」并分阶段重开，2026 季正常开放并开放预订；官方仍提示出发前查 advisories。",
+    "statusSourceUrl": "https://bcparks.ca/mount-robson-park/berg-lake-trail/",
+    "note": "全年有永久 boil-water advisory 与永久禁火令；狗只允许日行、不得过夜。"
+  },
+  "windows": [
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 5,
+        "fromDay": 27,
+        "toMonth": 9,
+        "toDay": 29
+      },
+      "reason": "需预订期：所有过夜营地必须提前在 BC Parks 预订，季外部分营地改为先到先得。",
+      "sourceUrl": "https://archive.news.gov.bc.ca/releases/news_releases_2024-2028/2025ENV0037-001143.htm",
+      "scope": "7 个营地"
+    },
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 5,
+        "fromDay": 1,
+        "toMonth": 7,
+        "toDay": 1
+      },
+      "reason": "Snowbird Pass 年度关闭（5/1–7/1），保护驯鹿产仔；该段同时禁止狗进入。",
+      "sourceUrl": "https://bcparks.ca/mount-robson-park/berg-lake-trail/",
+      "scope": "Snowbird Pass 支线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 10,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "冬季条件：步道虽全年开放，但 10 月至次年 5 月为雪地行进，营地无维护，须自备冬季装备。",
+      "sourceUrl": "https://bcparks.ca/mount-robson-park/",
+      "scope": "全线"
+    }
+  ],
+  "geometry": {
+    "quality": "osm_waypoints",
+    "track": [
+      [
+        53.08715,
+        -119.1955
+      ],
+      [
+        53.08722,
+        -119.19555
+      ],
+      [
+        53.08769,
+        -119.19584
+      ],
+      [
+        53.08842,
+        -119.19579
+      ],
+      [
+        53.08862,
+        -119.19562
+      ],
+      [
+        53.0887,
+        -119.19566
+      ],
+      [
+        53.08882,
+        -119.19571
+      ],
+      [
+        53.08891,
+        -119.19579
+      ],
+      [
+        53.08893,
+        -119.19582
+      ],
+      [
+        53.08894,
+        -119.19604
+      ],
+      [
+        53.08909,
+        -119.19634
+      ],
+      [
+        53.08934,
+        -119.19684
+      ],
+      [
+        53.08975,
+        -119.19752
+      ],
+      [
+        53.08994,
+        -119.19799
+      ],
+      [
+        53.09006,
+        -119.19834
+      ],
+      [
+        53.09018,
+        -119.19863
+      ],
+      [
+        53.09026,
+        -119.19875
+      ],
+      [
+        53.09036,
+        -119.1989
+      ],
+      [
+        53.09054,
+        -119.19965
+      ],
+      [
+        53.09076,
+        -119.2005
+      ],
+      [
+        53.09103,
+        -119.2012
+      ],
+      [
+        53.09127,
+        -119.20151
+      ],
+      [
+        53.09163,
+        -119.20233
+      ],
+      [
+        53.09183,
+        -119.20281
+      ],
+      [
+        53.09209,
+        -119.20355
+      ],
+      [
+        53.09224,
+        -119.20408
+      ],
+      [
+        53.09258,
+        -119.20482
+      ],
+      [
+        53.09262,
+        -119.20505
+      ],
+      [
+        53.09278,
+        -119.20543
+      ],
+      [
+        53.0929,
+        -119.20556
+      ],
+      [
+        53.09298,
+        -119.20582
+      ],
+      [
+        53.09312,
+        -119.20596
+      ],
+      [
+        53.09336,
+        -119.20641
+      ],
+      [
+        53.09343,
+        -119.2067
+      ],
+      [
+        53.09351,
+        -119.20681
+      ],
+      [
+        53.09358,
+        -119.20677
+      ],
+      [
+        53.09361,
+        -119.20684
+      ],
+      [
+        53.09367,
+        -119.20687
+      ],
+      [
+        53.0937,
+        -119.20698
+      ],
+      [
+        53.09379,
+        -119.20698
+      ],
+      [
+        53.09395,
+        -119.20716
+      ],
+      [
+        53.09399,
+        -119.20734
+      ],
+      [
+        53.09416,
+        -119.20753
+      ],
+      [
+        53.0945,
+        -119.20771
+      ],
+      [
+        53.09478,
+        -119.20831
+      ],
+      [
+        53.09524,
+        -119.20882
+      ],
+      [
+        53.09566,
+        -119.20905
+      ],
+      [
+        53.09599,
+        -119.20919
+      ],
+      [
+        53.0962,
+        -119.20912
+      ],
+      [
+        53.09657,
+        -119.2089
+      ],
+      [
+        53.09668,
+        -119.20871
+      ],
+      [
+        53.09681,
+        -119.20865
+      ],
+      [
+        53.09699,
+        -119.20847
+      ],
+      [
+        53.09715,
+        -119.20835
+      ],
+      [
+        53.09745,
+        -119.20851
+      ],
+      [
+        53.09772,
+        -119.20866
+      ],
+      [
+        53.09793,
+        -119.20893
+      ],
+      [
+        53.09831,
+        -119.20908
+      ],
+      [
+        53.09859,
+        -119.20926
+      ],
+      [
+        53.09878,
+        -119.20948
+      ],
+      [
+        53.09896,
+        -119.20959
+      ],
+      [
+        53.09912,
+        -119.20964
+      ],
+      [
+        53.09938,
+        -119.20976
+      ],
+      [
+        53.0995,
+        -119.20978
+      ],
+      [
+        53.09956,
+        -119.20996
+      ],
+      [
+        53.09957,
+        -119.21012
+      ],
+      [
+        53.09962,
+        -119.21039
+      ],
+      [
+        53.09982,
+        -119.21062
+      ],
+      [
+        53.09995,
+        -119.21063
+      ],
+      [
+        53.09999,
+        -119.21061
+      ],
+      [
+        53.10011,
+        -119.21071
+      ],
+      [
+        53.1002,
+        -119.21026
+      ],
+      [
+        53.10031,
+        -119.21047
+      ],
+      [
+        53.10035,
+        -119.21044
+      ],
+      [
+        53.10027,
+        -119.21016
+      ],
+      [
+        53.10037,
+        -119.21004
+      ],
+      [
+        53.1005,
+        -119.21019
+      ],
+      [
+        53.10053,
+        -119.21039
+      ],
+      [
+        53.1005,
+        -119.21062
+      ],
+      [
+        53.10059,
+        -119.2105
+      ],
+      [
+        53.10068,
+        -119.21024
+      ],
+      [
+        53.10081,
+        -119.21001
+      ],
+      [
+        53.10097,
+        -119.20972
+      ],
+      [
+        53.10116,
+        -119.20941
+      ],
+      [
+        53.10124,
+        -119.20904
+      ],
+      [
+        53.10124,
+        -119.20874
+      ],
+      [
+        53.10119,
+        -119.20861
+      ],
+      [
+        53.10133,
+        -119.20865
+      ],
+      [
+        53.10142,
+        -119.20884
+      ],
+      [
+        53.10144,
+        -119.20925
+      ],
+      [
+        53.1014,
+        -119.20982
+      ],
+      [
+        53.10139,
+        -119.21002
+      ],
+      [
+        53.10151,
+        -119.2098
+      ],
+      [
+        53.10167,
+        -119.2092
+      ],
+      [
+        53.10178,
+        -119.20929
+      ],
+      [
+        53.10184,
+        -119.2096
+      ],
+      [
+        53.10196,
+        -119.20994
+      ],
+      [
+        53.10219,
+        -119.20973
+      ],
+      [
+        53.10238,
+        -119.20948
+      ],
+      [
+        53.10254,
+        -119.20927
+      ],
+      [
+        53.10268,
+        -119.20932
+      ],
+      [
+        53.10275,
+        -119.20947
+      ],
+      [
+        53.10311,
+        -119.21016
+      ],
+      [
+        53.10315,
+        -119.21022
+      ],
+      [
+        53.10341,
+        -119.21039
+      ],
+      [
+        53.10361,
+        -119.21061
+      ],
+      [
+        53.10372,
+        -119.21078
+      ],
+      [
+        53.10377,
+        -119.21104
+      ],
+      [
+        53.10407,
+        -119.21141
+      ],
+      [
+        53.10422,
+        -119.21153
+      ],
+      [
+        53.10439,
+        -119.21183
+      ],
+      [
+        53.10449,
+        -119.21197
+      ],
+      [
+        53.10453,
+        -119.21217
+      ],
+      [
+        53.10466,
+        -119.21221
+      ],
+      [
+        53.10479,
+        -119.21206
+      ],
+      [
+        53.10495,
+        -119.21215
+      ],
+      [
+        53.10514,
+        -119.21236
+      ],
+      [
+        53.10533,
+        -119.21234
+      ],
+      [
+        53.10556,
+        -119.21244
+      ],
+      [
+        53.10567,
+        -119.21257
+      ],
+      [
+        53.1058,
+        -119.21265
+      ],
+      [
+        53.10607,
+        -119.21269
+      ],
+      [
+        53.1062,
+        -119.21277
+      ],
+      [
+        53.10637,
+        -119.21275
+      ],
+      [
+        53.10674,
+        -119.21262
+      ],
+      [
+        53.10695,
+        -119.21229
+      ],
+      [
+        53.10722,
+        -119.21225
+      ],
+      [
+        53.10742,
+        -119.21211
+      ],
+      [
+        53.10758,
+        -119.21196
+      ],
+      [
+        53.1078,
+        -119.212
+      ],
+      [
+        53.10796,
+        -119.21211
+      ],
+      [
+        53.10811,
+        -119.21207
+      ],
+      [
+        53.10836,
+        -119.21229
+      ],
+      [
+        53.10863,
+        -119.21228
+      ],
+      [
+        53.10883,
+        -119.21215
+      ],
+      [
+        53.10896,
+        -119.21201
+      ],
+      [
+        53.10895,
+        -119.21188
+      ],
+      [
+        53.109,
+        -119.21163
+      ],
+      [
+        53.10918,
+        -119.21138
+      ],
+      [
+        53.10933,
+        -119.21157
+      ],
+      [
+        53.12757,
+        -119.20475
+      ],
+      [
+        53.1416,
+        -119.17246
+      ],
+      [
+        53.14188,
+        -119.17194
+      ],
+      [
+        53.14216,
+        -119.17194
+      ],
+      [
+        53.14235,
+        -119.17179
+      ],
+      [
+        53.14281,
+        -119.17131
+      ],
+      [
+        53.14318,
+        -119.17084
+      ],
+      [
+        53.14367,
+        -119.17
+      ],
+      [
+        53.14395,
+        -119.16933
+      ],
+      [
+        53.14438,
+        -119.1687
+      ],
+      [
+        53.14488,
+        -119.16843
+      ],
+      [
+        53.14609,
+        -119.16747
+      ],
+      [
+        53.14656,
+        -119.16672
+      ],
+      [
+        53.14789,
+        -119.16507
+      ],
+      [
+        53.1506,
+        -119.16189
+      ],
+      [
+        53.15226,
+        -119.15985
+      ],
+      [
+        53.15304,
+        -119.15805
+      ],
+      [
+        53.15406,
+        -119.15593
+      ],
+      [
+        53.1548,
+        -119.15391
+      ],
+      [
+        53.15492,
+        -119.15373
+      ],
+      [
+        53.15513,
+        -119.15376
+      ],
+      [
+        53.15518,
+        -119.15378
+      ],
+      [
+        53.15514,
+        -119.15404
+      ],
+      [
+        53.1439,
+        -119.1264
+      ],
+      [
+        53.16874,
+        -119.12555
+      ]
+    ],
+    "waypoints": [
+      {
+        "name": "Kinney Lake",
+        "lat": 53.08718,
+        "lon": -119.19537,
+        "altitudeM": 978,
+        "kind": "camp",
+        "day": 1,
+        "osmId": "node/1894927872",
+        "note": "OSM 名称：Kinney Lake Campground"
+      },
+      {
+        "name": "Whitehorn",
+        "lat": 53.10933,
+        "lon": -119.21157,
+        "altitudeM": 1119,
+        "kind": "camp",
+        "day": 1,
+        "osmId": "node/1894927875",
+        "note": "OSM 名称：Whitehorn Campground"
+      },
+      {
+        "name": "Emperor Falls",
+        "lat": 53.12757,
+        "lon": -119.20475,
+        "altitudeM": 1473,
+        "kind": "camp",
+        "day": 2,
+        "osmId": "node/1720021376",
+        "note": null
+      },
+      {
+        "name": "Marmot",
+        "lat": 53.1416,
+        "lon": -119.17246,
+        "altitudeM": 1648,
+        "kind": "camp",
+        "day": 2,
+        "osmId": "node/3056369302",
+        "note": "OSM 名称：Marmot Campground"
+      },
+      {
+        "name": "Berg Lake",
+        "lat": 53.15514,
+        "lon": -119.15404,
+        "altitudeM": 1655,
+        "kind": "camp",
+        "day": 2,
+        "osmId": "node/3056357732",
+        "note": "OSM 名称：Berg Lake Campground"
+      },
+      {
+        "name": "Rearguard",
+        "lat": 53.1439,
+        "lon": -119.1264,
+        "altitudeM": 2721,
+        "kind": "camp",
+        "day": 3,
+        "osmId": "node/2699332845",
+        "note": "OSM 名称：Rearguard Mountain"
+      },
+      {
+        "name": "Robson Pass",
+        "lat": 53.16874,
+        "lon": -119.12555,
+        "altitudeM": 1671,
+        "kind": "camp",
+        "day": 3,
+        "osmId": "node/1720021418",
+        "note": null
+      }
+    ],
+    "elevation": [
+      {
+        "km": 0,
+        "altM": 978
+      },
+      {
+        "km": 0.1,
+        "altM": 996
+      },
+      {
+        "km": 0.2,
+        "altM": 1003
+      },
+      {
+        "km": 0.4,
+        "altM": 996
+      },
+      {
+        "km": 0.4,
+        "altM": 984
+      },
+      {
+        "km": 0.6,
+        "altM": 981
+      },
+      {
+        "km": 0.7,
+        "altM": 985
+      },
+      {
+        "km": 0.8,
+        "altM": 983
+      },
+      {
+        "km": 0.9,
+        "altM": 992
+      },
+      {
+        "km": 1,
+        "altM": 996
+      },
+      {
+        "km": 1.1,
+        "altM": 991
+      },
+      {
+        "km": 1.2,
+        "altM": 1000
+      },
+      {
+        "km": 1.4,
+        "altM": 996
+      },
+      {
+        "km": 1.4,
+        "altM": 994
+      },
+      {
+        "km": 1.5,
+        "altM": 995
+      },
+      {
+        "km": 1.7,
+        "altM": 1000
+      },
+      {
+        "km": 1.8,
+        "altM": 1000
+      },
+      {
+        "km": 1.9,
+        "altM": 1008
+      },
+      {
+        "km": 2,
+        "altM": 1020
+      },
+      {
+        "km": 2.1,
+        "altM": 1042
+      },
+      {
+        "km": 2.2,
+        "altM": 1075
+      },
+      {
+        "km": 2.3,
+        "altM": 1090
+      },
+      {
+        "km": 2.5,
+        "altM": 1102
+      },
+      {
+        "km": 2.5,
+        "altM": 1118
+      },
+      {
+        "km": 2.7,
+        "altM": 1131
+      },
+      {
+        "km": 2.7,
+        "altM": 1130
+      },
+      {
+        "km": 2.9,
+        "altM": 1118
+      },
+      {
+        "km": 3,
+        "altM": 1126
+      },
+      {
+        "km": 3.1,
+        "altM": 1127
+      },
+      {
+        "km": 3.2,
+        "altM": 1137
+      },
+      {
+        "km": 3.3,
+        "altM": 1128
+      },
+      {
+        "km": 3.4,
+        "altM": 1122
+      },
+      {
+        "km": 5.6,
+        "altM": 1473
+      },
+      {
+        "km": 8.2,
+        "altM": 1648
+      },
+      {
+        "km": 8.3,
+        "altM": 1649
+      },
+      {
+        "km": 8.5,
+        "altM": 1647
+      },
+      {
+        "km": 8.6,
+        "altM": 1654
+      },
+      {
+        "km": 8.7,
+        "altM": 1657
+      },
+      {
+        "km": 8.9,
+        "altM": 1655
+      },
+      {
+        "km": 8.9,
+        "altM": 1652
+      },
+      {
+        "km": 9.1,
+        "altM": 1655
+      },
+      {
+        "km": 9.5,
+        "altM": 1670
+      },
+      {
+        "km": 9.7,
+        "altM": 1671
+      },
+      {
+        "km": 9.9,
+        "altM": 1661
+      },
+      {
+        "km": 10,
+        "altM": 1653
+      },
+      {
+        "km": 10.2,
+        "altM": 1650
+      },
+      {
+        "km": 10.2,
+        "altM": 1649
+      },
+      {
+        "km": 12.5,
+        "altM": 2721
+      },
+      {
+        "km": 15.3,
+        "altM": 1671
+      }
+    ],
+    "attribution": "轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © SRTM 30m（opentopodata.org）",
+    "osmIds": [
+      "node/1894927872",
+      "node/1894927875",
+      "node/1720021376",
+      "node/3056369302",
+      "node/3056357732",
+      "node/2699332845",
+      "node/1720021418"
+    ],
+    "sources": [],
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "terrain": {
+      "bbox": [
+        53.07062,
+        -119.22975,
+        53.18527,
+        -119.10857
+      ],
+      "nx": 16,
+      "ny": 26,
+      "alts": [
+        2045,
+        1779,
+        1463,
+        1176,
+        1064,
+        1088,
+        1024,
+        1153,
+        1330,
+        1421,
+        1555,
+        1574,
+        1490,
+        1916,
+        2046,
+        2178,
+        1947,
+        2056,
+        1682,
+        1547,
+        1408,
+        1222,
+        1003,
+        1270,
+        1490,
+        1362,
+        1367,
+        1401,
+        1550,
+        2070,
+        2279,
+        2489,
+        1818,
+        1868,
+        1692,
+        1548,
+        1242,
+        978,
+        994,
+        1330,
+        1838,
+        1677,
+        1576,
+        1620,
+        1757,
+        2027,
+        2202,
+        2542,
+        1783,
+        1506,
+        1288,
+        1112,
+        978,
+        989,
+        1082,
+        1467,
+        1983,
+        2093,
+        1924,
+        2156,
+        2012,
+        2212,
+        2311,
+        2567,
+        1540,
+        1238,
+        1018,
+        981,
+        989,
+        1096,
+        1347,
+        1477,
+        1876,
+        2228,
+        2214,
+        2574,
+        2162,
+        2412,
+        2516,
+        2912,
+        1479,
+        1114,
+        984,
+        1013,
+        1174,
+        1392,
+        1748,
+        1901,
+        2078,
+        2429,
+        2576,
+        2913,
+        2617,
+        2893,
+        2927,
+        3053,
+        1633,
+        1243,
+        1002,
+        1132,
+        1686,
+        1755,
+        2133,
+        2492,
+        2419,
+        2861,
+        2871,
+        3272,
+        3126,
+        2817,
+        2698,
+        2908,
+        1756,
+        1374,
+        1119,
+        1259,
+        1737,
+        2215,
+        2308,
+        2461,
+        3037,
+        3104,
+        3165,
+        3295,
+        3116,
+        2827,
+        2493,
+        2561,
+        1843,
+        1418,
+        1141,
+        1320,
+        1693,
+        2279,
+        2403,
+        2592,
+        3136,
+        3568,
+        3585,
+        3074,
+        2914,
+        2688,
+        2435,
+        2428,
+        1812,
+        1486,
+        1138,
+        1316,
+        1643,
+        2280,
+        2647,
+        3023,
+        3378,
+        3871,
+        3528,
+        3198,
+        2719,
+        2543,
+        2345,
+        2353,
+        1842,
+        1500,
+        1160,
+        1281,
+        1585,
+        2244,
+        2591,
+        3038,
+        3382,
+        3223,
+        3091,
+        3304,
+        2698,
+        2407,
+        2288,
+        2281,
+        1916,
+        1639,
+        1159,
+        1352,
+        1588,
+        2068,
+        2503,
+        2605,
+        2499,
+        2687,
+        2827,
+        2832,
+        2540,
+        2318,
+        2270,
+        2234,
+        1794,
+        1542,
+        1323,
+        1410,
+        1576,
+        1877,
+        2273,
+        2108,
+        2099,
+        2496,
+        2609,
+        2529,
+        2702,
+        2333,
+        2215,
+        2165,
+        1868,
+        1613,
+        1482,
+        1512,
+        1659,
+        1784,
+        1758,
+        1818,
+        1941,
+        2392,
+        2269,
+        2407,
+        2487,
+        2249,
+        2208,
+        2124,
+        1948,
+        1708,
+        1639,
+        1606,
+        1647,
+        1647,
+        1636,
+        1640,
+        1717,
+        1960,
+        2023,
+        2203,
+        2330,
+        2321,
+        2345,
+        1944,
+        1960,
+        1832,
+        1765,
+        1872,
+        1766,
+        1807,
+        1729,
+        1649,
+        1641,
+        1659,
+        1814,
+        2133,
+        2293,
+        2464,
+        2382,
+        1829,
+        2012,
+        1898,
+        1893,
+        2192,
+        2134,
+        1994,
+        1788,
+        1708,
+        1641,
+        1641,
+        1672,
+        2032,
+        2514,
+        2659,
+        2009,
+        1759,
+        2055,
+        1971,
+        2037,
+        2386,
+        2119,
+        1960,
+        1875,
+        1819,
+        1672,
+        1641,
+        1641,
+        1779,
+        2058,
+        2071,
+        1728,
+        1709,
+        2180,
+        2091,
+        2200,
+        2257,
+        2080,
+        1878,
+        1882,
+        1955,
+        1770,
+        1649,
+        1641,
+        1645,
+        1787,
+        1736,
+        1672,
+        1758,
+        2227,
+        2215,
+        2411,
+        2229,
+        2081,
+        2007,
+        2150,
+        2082,
+        1882,
+        1746,
+        1660,
+        1646,
+        1661,
+        1670,
+        1705,
+        1980,
+        2365,
+        2341,
+        2417,
+        2201,
+        2128,
+        2168,
+        2226,
+        2045,
+        1911,
+        1911,
+        1837,
+        1717,
+        1653,
+        1663,
+        1804,
+        2081,
+        2453,
+        2527,
+        2318,
+        2275,
+        2242,
+        2391,
+        2190,
+        2024,
+        2076,
+        2127,
+        1969,
+        1808,
+        1688,
+        1651,
+        1714,
+        1837,
+        2509,
+        2409,
+        2351,
+        2315,
+        2419,
+        2525,
+        2134,
+        2161,
+        2215,
+        2380,
+        2108,
+        1974,
+        1770,
+        1685,
+        1652,
+        1690,
+        2590,
+        2425,
+        2396,
+        2380,
+        2805,
+        2425,
+        2153,
+        2261,
+        2557,
+        2218,
+        2198,
+        2142,
+        1984,
+        1781,
+        1671,
+        1665,
+        2567,
+        2470,
+        2453,
+        2670,
+        2762,
+        2436,
+        2393,
+        2504,
+        2480,
+        2341,
+        2280,
+        2261,
+        2134,
+        1886,
+        1659,
+        1648,
+        2519,
+        2503,
+        2548,
+        2974,
+        2619,
+        2432,
+        2464,
+        2587,
+        2601,
+        2724,
+        2596,
+        2405,
+        2349,
+        1986,
+        1688,
+        1644
+      ],
+      "source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）"
+    }
+  },
+  "access": {
+    "nearestCity": "Valemount, BC / Jasper, AB",
+    "nearestAirport": "Edmonton International Airport (YEG) / Prince George Airport (YXS)",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "步道口在 Mount Robson 公园的 Robson River 一带，紧邻 Yellowhead Highway 16；官方未给车程小时数。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Kinney Lake",
+        "altitudeM": null,
+        "water": "湖水/溪水，需煮沸（永久 advisory）",
+        "condition": "7 km 处、18 个 tent pads；前 7 km 允许骑车",
+        "hasLodge": false
+      },
+      {
+        "day": 1,
+        "name": "Whitehorn",
+        "altitudeM": null,
+        "water": "溪水，需煮沸",
+        "condition": "11 km、22 个 tent pads；有运营站",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Emperor Falls",
+        "altitudeM": null,
+        "water": "溪水，需煮沸",
+        "condition": "16 km、9 个 tent pads",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Marmot",
+        "altitudeM": null,
+        "water": "溪水，需煮沸",
+        "condition": "19 km、7 个 tent pads",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Berg Lake",
+        "altitudeM": 1649,
+        "water": "湖水，需煮沸",
+        "condition": "21 km、26 个 tent pads；官方图注 1,649 m",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Rearguard",
+        "altitudeM": null,
+        "water": "湖水，需煮沸",
+        "condition": "22 km、6 个 tent pads",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Robson Pass",
+        "altitudeM": null,
+        "water": "溪水，需煮沸",
+        "condition": "23 km、15 个 tent pads；有护林站，紧邻 Jasper 边界",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "无补给点；Mount Robson 公园入口有游客中心，Valemount 与 Jasper 是最近市镇。",
+    "waterSources": "Kinney Lake、Robson River、Emperor Falls 溪流、Berg Lake、Rearson/Robson Pass 溪流；官方为全线设永久 boil-water advisory。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "原路返回步道口（7 个营地均可分段下撤）",
+      "Robson Pass 经 Jasper 侧步道下撤（Adolphus Lake 方向）"
+    ],
+    "nearestHospital": "McBride and District Hospital, McBride, BC / Jasper 健康中心",
+    "rescueNote": "BC Parks 与 Mount Robson 公园运营方负责；步道大部分无手机信号，雪崩季（冬春）需 avalanche 装备与训练。",
+    "satelliteRequired": true,
+    "signalCoverage": "除步道口与 Kinney Lake 局部外基本无信号"
+  },
+  "experience": {
+    "highlights": [
+      "罗布森山北壁（公园最高点）与 Berg Glacier 的崩冰",
+      "Kinney Lake 的 turquoise 湖水",
+      "Emperor Falls 的瀑布群",
+      "Berg Lake 清晨的冰山倒影"
+    ],
+    "photographySpots": [
+      "Kinney Lake 观景点",
+      "Whitehorn 望罗布森山",
+      "Emperor Falls",
+      "Berg Lake 湖畔望 Berg Glacier"
+    ],
+    "gearEssential": [
+      "净水器（永久 boil-water）",
+      "防熊喷雾",
+      "防风防雨外层",
+      "露营炉（永久禁火）",
+      "2–4 天食物"
+    ],
+    "suitableFor": [
+      "有 2–3 天负重徒步经验者",
+      "想看罗布森山北壁与冰川湖的人",
+      "能接受多雨天气的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Berg Lake Trail - Mount Robson Park",
+        "url": "https://bcparks.ca/mount-robson-park/berg-lake-trail/",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Mount Robson Park - BC Parks",
+        "url": "https://bcparks.ca/mount-robson-park/",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry camping reservations - BC Parks",
+        "url": "https://bcparks.ca/reservations/backcountry-camping/reservations/",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Reservations open for two popular BC Parks backcountry adventures",
+        "url": "https://archive.news.gov.bc.ca/releases/news_releases_2024-2028/2025ENV0037-001143.htm",
+        "site": "BC 省政府新闻稿",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Berg Lake Trail map (PDF)",
+        "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/berg_lake_trail_map_fce7c2b377.pdf",
+        "site": "BC Parks",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "BC Parks Reservations",
+        "url": "https://camping.bcparks.ca/",
+        "site": "BC Parks",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry camping - BC Parks",
+        "url": "https://bcparks.ca/reservations/backcountry-camping/",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry camping - Jasper National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "距离取官方 23 km 单程（BC Parks 与省府新闻稿一致），本条目按往返 46 km 记。营地里程与 tent pad 数取官方地图 PDF（Kinney 7/18、Whitehorn 11/22、Emperor Falls 16/9、Marmot 19/7、Berg Lake 21/26、Rearguard 22/6、Robson Pass 23/15）。海拔只有步道口 853 m 与 Berg Lake 1,649 m 有官方值，其余营地与累计爬升为 null。**营地费用未取到**（BC Parks 费用页为 JS 渲染，抓不到正文），故 cost 写 null；未做任何估算。",
+    "crowdLevel": "many",
+    "crowdNote": "2026 季全季营地一次性在 2025-12-02 开售，热门周末很快售罄；Kinney Lake 日行段夏季人流大。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.distanceKm": "high",
+      "logistics.camps": "high",
+      "permit.requirements": "high",
+      "intensity.totalAscentM": "low",
+      "intensity.maxAltitudeM": "medium",
+      "permit.requirements.cost": "low"
+    },
+    "needsReview": true
+  },
+  "photos": []
+}

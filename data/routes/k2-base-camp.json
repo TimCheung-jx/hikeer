@@ -1,0 +1,1349 @@
+{
+  "id": "k2-base-camp",
+  "name": "K2 大本营 K2 Base Camp",
+  "aliases": [
+    "K2 Base Camp Trek",
+    "K2 BC Trek",
+    "Concordia Trek",
+    "K2 大本营徒步",
+    "Baltoro Glacier Trek"
+  ],
+  "location": {
+    "regionGroup": "南亚",
+    "province": "吉尔吉特-巴尔蒂斯坦 Gilgit-Baltistan",
+    "area": "Shigar 区 · CKNP 核心区（Askole–Baltoro 冰川–Concordia–K2 BC）",
+    "startPoint": "Askole",
+    "endPoint": "Askole"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "沿巴尔托洛冰川上溯到 Concordia，在 8,000 米群峰环抱中往返 K2 大本营"
+  },
+  "intensity": {
+    "distanceKm": 160,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 12,
+    "daysMax": 16,
+    "maxAltitudeM": 5150,
+    "difficulty": 5,
+    "difficultyRationale": "徒步 12-16 天、往返约 160 公里，从 Askole（3,000 m）一路抬到 K2 大本营（5,150 m），连续六晚在 3,900-4,600 m 的冰川营地过夜。路线不需要绳索技术，但每天 6-8 小时在冰碛、冰面与碎石上走，负重由背夫承担、个人仍需背 10-15 kg 日包。Core Zone 禁止独行、必须持证向导，任何伤病都意味着 4 天以上的撤离路程。",
+    "acclimatizationDays": 2
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 2228,
+      "maxAltM": 2228,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Skardu",
+      "note": "办许可、雇背夫与向导；伊斯兰堡飞 Skardu 约 75 分钟，公路 18-22 小时"
+    },
+    {
+      "day": 2,
+      "campAltM": 3000,
+      "maxAltM": 3000,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Askole",
+      "note": "吉普 6-10 小时，公路在此结束"
+    },
+    {
+      "day": 3,
+      "campAltM": 3150,
+      "maxAltM": 3150,
+      "distanceKm": 17,
+      "ascentM": 250,
+      "campName": "Jhola",
+      "note": "沿 Braldu 河谷，6-7 小时"
+    },
+    {
+      "day": 4,
+      "campAltM": 3350,
+      "maxAltM": 3350,
+      "distanceKm": 12,
+      "ascentM": 300,
+      "campName": "Paiyu",
+      "note": "Baltoro 冰川末端前最后一个有植被的营地"
+    },
+    {
+      "day": 5,
+      "campAltM": 3350,
+      "maxAltM": 3500,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Paiyu（适应日）",
+      "note": "休整一天，为冰川段铺垫"
+    },
+    {
+      "day": 6,
+      "campAltM": 3930,
+      "maxAltM": 3930,
+      "distanceKm": 15,
+      "ascentM": 600,
+      "campName": "Khoburtse",
+      "note": "上冰川侧碛，路径碎石松动"
+    },
+    {
+      "day": 7,
+      "campAltM": 4100,
+      "maxAltM": 4130,
+      "distanceKm": 12,
+      "ascentM": 250,
+      "campName": "Urdukas",
+      "note": "冰川旁草坡营地，看 Cathedral 群峰"
+    },
+    {
+      "day": 8,
+      "campAltM": 4380,
+      "maxAltM": 4380,
+      "distanceKm": 14,
+      "ascentM": 300,
+      "campName": "Goro II",
+      "note": "全程在冰面上走，午后强风"
+    },
+    {
+      "day": 9,
+      "campAltM": 4600,
+      "maxAltM": 4600,
+      "distanceKm": 12,
+      "ascentM": 250,
+      "campName": "Concordia",
+      "note": "Baltoro 与 Godwin-Austen 冰川交汇处，K2、Broad Peak、Gasherbrum 环绕"
+    },
+    {
+      "day": 10,
+      "campAltM": 5150,
+      "maxAltM": 5150,
+      "distanceKm": 16,
+      "ascentM": 550,
+      "campName": "K2 Base Camp",
+      "note": "轻装往返，单程 3-4 小时，到 Gilkey Memorial"
+    },
+    {
+      "day": 11,
+      "campAltM": 4600,
+      "maxAltM": 5150,
+      "distanceKm": 16,
+      "ascentM": 200,
+      "campName": "Concordia",
+      "note": "回撤"
+    },
+    {
+      "day": 12,
+      "campAltM": 4100,
+      "maxAltM": 4600,
+      "distanceKm": 26,
+      "ascentM": 150,
+      "campName": "Urdukas",
+      "note": "长日回撤"
+    },
+    {
+      "day": 13,
+      "campAltM": 3350,
+      "maxAltM": 4100,
+      "distanceKm": 24,
+      "ascentM": 100,
+      "campName": "Paiyu",
+      "note": ""
+    },
+    {
+      "day": 14,
+      "campAltM": 3000,
+      "maxAltM": 3350,
+      "distanceKm": 29,
+      "ascentM": 100,
+      "campName": "Askole",
+      "note": "出山，次日吉普回 Skardu"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8
+    ],
+    "okMonths": [
+      6,
+      9
+    ],
+    "closedMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+    ],
+    "note": "窗口只有 6 月底到 8 月初：Askole 的吉普路要在融雪后抢通，9 月起冰川营地开始封冻。7-8 月也是喀喇昆仑的季风边缘，午后云与短时降水多，但白天最长。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "限制区徒步许可（Restricted Area Trekking Permit）",
+      "CKNP 国家公园许可与园费",
+      "持证向导/注册背夫"
+    ],
+    "how": "限制区徒步许可由伊斯兰堡的旅游部（Ministry of Tourism）签发，多数国籍约 USD 50/人；进 CKNP 核心区还要在 Skardu 的 Sadpara Road 公园办公室或 Askole/Hushe 检查站办 CKNP 徒步许可并缴园费（外国徒步者约 PKR 2,000/次，巴基斯坦人半价）。Core Zone 禁止独行：至少 1 名注册背夫，3 人以上必须有注册向导。",
+    "guideRequired": "required",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "限制区徒步许可（Restricted Area Trekking Permit）",
+        "mandatory": true,
+        "free": false,
+        "cost": "约 USD 50/人（多数国籍；以旅游部当期费率为准）",
+        "where": "伊斯兰堡 Ministry of Tourism；一般由注册运营商代办",
+        "leadTime": "建议提前 2-4 周",
+        "materials": [
+          "护照复印件",
+          "签证复印件",
+          "行程与团队名单",
+          "向导/运营商资料"
+        ],
+        "ageLimit": null,
+        "note": "费率随国籍与政策调整，2026 年未见新的官方费率表。",
+        "sourceUrl": "https://www.passagetopakistan.pk/k2-base-camp-trek-a-complete-guide-for-international-trekkers/"
+      },
+      {
+        "name": "CKNP 国家公园许可与园费",
+        "mandatory": true,
+        "free": false,
+        "cost": "外国徒步者约 PKR 2,000/人/次；巴基斯坦人半价。许可本身免费",
+        "where": "Skardu 的 Sadpara Road 公园办公室，或 Askole／Hushe 检查站",
+        "leadTime": "现场办理，随团队行程",
+        "materials": [
+          "护照复印件",
+          "许可申请单",
+          "团队名单"
+        ],
+        "ageLimit": null,
+        "note": "cknp.org 是带联盟链接的商业站，费率数字需以公园办公室现场为准。",
+        "sourceUrl": "https://cknp.org/visiting-cknp-permits-season-logistics/"
+      },
+      {
+        "name": "持证向导与注册背夫",
+        "mandatory": true,
+        "free": false,
+        "cost": "含在团队报价内（16 天团常见 USD 2,500-4,500/人）",
+        "where": "Skardu 的注册运营商",
+        "leadTime": "随许可一并安排",
+        "materials": [
+          "护照复印件",
+          "保险单（含直升机救援）"
+        ],
+        "ageLimit": null,
+        "note": "Core Zone 明令禁止独行；Gondogoro La 等技术垭口还需 Alpine Club of Pakistan 认证向导。",
+        "sourceUrl": "https://cknp.org/visiting-cknp-permits-season-logistics/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，巴基斯坦旅游部与 Gilgit-Baltistan 官方页面无针对 CKNP 核心区或 K2 大本营线的封闭公告；10 月至次年 5 月的不可进入属季节条件，不是行政封闭。",
+    "statusSourceUrl": "https://tourism.gov.pk/",
+    "note": "许可与园费之外，救援成本必须单列：直升机约 USD 6,000-10,000/飞行小时且须先付款。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "冰川融水最强，冰面裂缝与融水沟增多；午后云雨影响 Skardu 航班与直升机救援",
+      "sourceUrl": "https://cknp.org/visiting-cknp-permits-season-logistics/",
+      "scope": "Baltoro 冰川段与 Skardu 航班"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 10,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "Askole 吉普路封闭、营地封冻，全线停运",
+      "sourceUrl": "https://www.elhamasia.com/trips/k2-base-camp-trek",
+      "scope": "全线"
+    }
+  ],
+  "geometry": {
+    "quality": "osm_routed",
+    "track": [
+      [
+        35.74173,
+        76.5119
+      ],
+      [
+        35.74166,
+        76.51267
+      ],
+      [
+        35.7415,
+        76.5136
+      ],
+      [
+        35.74114,
+        76.51394
+      ],
+      [
+        35.74234,
+        76.51577
+      ],
+      [
+        35.74408,
+        76.51658
+      ],
+      [
+        35.74562,
+        76.51668
+      ],
+      [
+        35.74671,
+        76.51807
+      ],
+      [
+        35.74883,
+        76.51905
+      ],
+      [
+        35.7512,
+        76.52164
+      ],
+      [
+        35.75177,
+        76.52225
+      ],
+      [
+        35.752,
+        76.52267
+      ],
+      [
+        35.75248,
+        76.52291
+      ],
+      [
+        35.75295,
+        76.52333
+      ],
+      [
+        35.75354,
+        76.52378
+      ],
+      [
+        35.75398,
+        76.52408
+      ],
+      [
+        35.75456,
+        76.52429
+      ],
+      [
+        35.75543,
+        76.52444
+      ],
+      [
+        35.75584,
+        76.52455
+      ],
+      [
+        35.75674,
+        76.52484
+      ],
+      [
+        35.75747,
+        76.52518
+      ],
+      [
+        35.75817,
+        76.52525
+      ],
+      [
+        35.75882,
+        76.52527
+      ],
+      [
+        35.75992,
+        76.52545
+      ],
+      [
+        35.76064,
+        76.52536
+      ],
+      [
+        35.7612,
+        76.52545
+      ],
+      [
+        35.76388,
+        76.52498
+      ],
+      [
+        35.76533,
+        76.52461
+      ],
+      [
+        35.76645,
+        76.52419
+      ],
+      [
+        35.76714,
+        76.52398
+      ],
+      [
+        35.7678,
+        76.52383
+      ],
+      [
+        35.7683,
+        76.52361
+      ],
+      [
+        35.769,
+        76.52339
+      ],
+      [
+        35.77058,
+        76.52299
+      ],
+      [
+        35.77138,
+        76.52289
+      ],
+      [
+        35.7723,
+        76.52252
+      ],
+      [
+        35.77292,
+        76.52246
+      ],
+      [
+        35.77343,
+        76.52235
+      ],
+      [
+        35.77382,
+        76.52227
+      ],
+      [
+        35.77466,
+        76.52203
+      ],
+      [
+        35.77722,
+        76.52138
+      ],
+      [
+        35.77888,
+        76.52102
+      ],
+      [
+        35.78151,
+        76.52016
+      ],
+      [
+        35.78267,
+        76.51988
+      ],
+      [
+        35.78424,
+        76.51944
+      ],
+      [
+        35.80001,
+        76.51707
+      ],
+      [
+        35.82072,
+        76.51267
+      ],
+      [
+        35.82646,
+        76.5084
+      ],
+      [
+        35.82832,
+        76.50748
+      ],
+      [
+        35.83192,
+        76.50769
+      ],
+      [
+        35.83452,
+        76.50866
+      ],
+      [
+        35.83477,
+        76.50894
+      ]
+    ],
+    "waypoints": [
+      {
+        "name": "Concordia",
+        "lat": 35.74162,
+        "lon": 76.51189,
+        "altitudeM": 4572,
+        "kind": "camp",
+        "day": 9,
+        "osmId": "node/1407583985",
+        "note": null
+      },
+      {
+        "name": "K2 Base Camp",
+        "lat": 35.83454,
+        "lon": 76.50927,
+        "altitudeM": 4962,
+        "kind": "camp",
+        "day": 10,
+        "osmId": "node/4844636351",
+        "note": null
+      }
+    ],
+    "elevation": [
+      {
+        "km": 0,
+        "altM": 4572
+      },
+      {
+        "km": 0.1,
+        "altM": 4570
+      },
+      {
+        "km": 0.2,
+        "altM": 4578
+      },
+      {
+        "km": 0.2,
+        "altM": 4578
+      },
+      {
+        "km": 0.4,
+        "altM": 4576
+      },
+      {
+        "km": 0.6,
+        "altM": 4581
+      },
+      {
+        "km": 0.8,
+        "altM": 4588
+      },
+      {
+        "km": 1,
+        "altM": 4586
+      },
+      {
+        "km": 1.2,
+        "altM": 4596
+      },
+      {
+        "km": 1.6,
+        "altM": 4597
+      },
+      {
+        "km": 1.7,
+        "altM": 4602
+      },
+      {
+        "km": 1.7,
+        "altM": 4606
+      },
+      {
+        "km": 1.8,
+        "altM": 4607
+      },
+      {
+        "km": 1.8,
+        "altM": 4616
+      },
+      {
+        "km": 1.9,
+        "altM": 4620
+      },
+      {
+        "km": 2,
+        "altM": 4619
+      },
+      {
+        "km": 2,
+        "altM": 4623
+      },
+      {
+        "km": 2.1,
+        "altM": 4628
+      },
+      {
+        "km": 2.2,
+        "altM": 4628
+      },
+      {
+        "km": 2.3,
+        "altM": 4637
+      },
+      {
+        "km": 2.4,
+        "altM": 4645
+      },
+      {
+        "km": 2.4,
+        "altM": 4651
+      },
+      {
+        "km": 2.5,
+        "altM": 4655
+      },
+      {
+        "km": 2.6,
+        "altM": 4661
+      },
+      {
+        "km": 2.7,
+        "altM": 4662
+      },
+      {
+        "km": 2.8,
+        "altM": 4662
+      },
+      {
+        "km": 3.1,
+        "altM": 4665
+      },
+      {
+        "km": 3.2,
+        "altM": 4668
+      },
+      {
+        "km": 3.4,
+        "altM": 4672
+      },
+      {
+        "km": 3.5,
+        "altM": 4677
+      },
+      {
+        "km": 3.5,
+        "altM": 4679
+      },
+      {
+        "km": 3.6,
+        "altM": 4683
+      },
+      {
+        "km": 3.7,
+        "altM": 4681
+      },
+      {
+        "km": 3.8,
+        "altM": 4688
+      },
+      {
+        "km": 3.9,
+        "altM": 4691
+      },
+      {
+        "km": 4,
+        "altM": 4692
+      },
+      {
+        "km": 4.1,
+        "altM": 4692
+      },
+      {
+        "km": 4.2,
+        "altM": 4693
+      },
+      {
+        "km": 4.2,
+        "altM": 4696
+      },
+      {
+        "km": 4.3,
+        "altM": 4699
+      },
+      {
+        "km": 4.6,
+        "altM": 4703
+      },
+      {
+        "km": 4.8,
+        "altM": 4716
+      },
+      {
+        "km": 5.1,
+        "altM": 4732
+      },
+      {
+        "km": 5.2,
+        "altM": 4738
+      },
+      {
+        "km": 5.4,
+        "altM": 4738
+      },
+      {
+        "km": 7.2,
+        "altM": 4796
+      },
+      {
+        "km": 9.5,
+        "altM": 4882
+      },
+      {
+        "km": 10.3,
+        "altM": 4940
+      },
+      {
+        "km": 10.5,
+        "altM": 4943
+      },
+      {
+        "km": 10.9,
+        "altM": 4947
+      },
+      {
+        "km": 11.2,
+        "altM": 4957
+      },
+      {
+        "km": 11.2,
+        "altM": 4959
+      }
+    ],
+    "attribution": "轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © SRTM 30m（opentopodata.org）",
+    "osmIds": [
+      "node/1407583985",
+      "node/4844636351"
+    ],
+    "sources": [],
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "terrain": {
+      "bbox": [
+        35.72365,
+        76.49604,
+        35.85226,
+        76.53689
+      ],
+      "nx": 10,
+      "ny": 40,
+      "alts": [
+        5171,
+        5699,
+        5440,
+        4908,
+        4783,
+        4792,
+        4628,
+        4631,
+        4639,
+        4651,
+        4850,
+        5207,
+        5238,
+        4992,
+        4701,
+        4631,
+        4627,
+        4632,
+        4619,
+        4624,
+        4659,
+        4736,
+        4844,
+        4740,
+        4675,
+        4621,
+        4620,
+        4619,
+        4631,
+        4612,
+        4509,
+        4542,
+        4566,
+        4574,
+        4576,
+        4596,
+        4607,
+        4601,
+        4605,
+        4622,
+        4526,
+        4556,
+        4572,
+        4576,
+        4585,
+        4580,
+        4579,
+        4611,
+        4600,
+        4618,
+        4525,
+        4540,
+        4546,
+        4550,
+        4559,
+        4583,
+        4597,
+        4589,
+        4609,
+        4610,
+        4534,
+        4541,
+        4547,
+        4557,
+        4561,
+        4581,
+        4590,
+        4595,
+        4599,
+        4602,
+        4539,
+        4548,
+        4557,
+        4564,
+        4579,
+        4588,
+        4593,
+        4593,
+        4597,
+        4570,
+        4526,
+        4545,
+        4551,
+        4559,
+        4574,
+        4590,
+        4604,
+        4591,
+        4595,
+        4614,
+        4625,
+        4538,
+        4555,
+        4576,
+        4600,
+        4601,
+        4611,
+        4611,
+        4604,
+        4697,
+        4747,
+        4610,
+        4762,
+        4698,
+        4606,
+        4631,
+        4613,
+        4619,
+        4620,
+        4824,
+        4913,
+        4810,
+        5038,
+        4876,
+        4616,
+        4642,
+        4629,
+        4630,
+        4631,
+        4660,
+        5074,
+        5063,
+        5255,
+        4972,
+        4642,
+        4648,
+        4640,
+        4638,
+        4649,
+        4658,
+        5201,
+        5328,
+        5234,
+        4986,
+        4652,
+        4665,
+        4661,
+        4649,
+        4634,
+        4670,
+        5462,
+        5550,
+        5159,
+        4854,
+        4680,
+        4677,
+        4686,
+        4669,
+        4670,
+        5011,
+        5599,
+        5422,
+        4963,
+        4816,
+        4677,
+        4678,
+        4687,
+        4676,
+        4773,
+        5132,
+        5448,
+        5321,
+        5019,
+        4801,
+        4708,
+        4693,
+        4682,
+        4689,
+        4836,
+        5223,
+        4918,
+        5017,
+        4845,
+        4744,
+        4724,
+        4704,
+        4710,
+        4706,
+        5078,
+        5385,
+        4825,
+        4800,
+        4762,
+        4736,
+        4731,
+        4717,
+        4729,
+        4734,
+        5120,
+        5407,
+        4831,
+        4797,
+        4762,
+        4741,
+        4746,
+        4749,
+        4738,
+        4725,
+        4996,
+        5269,
+        4833,
+        4774,
+        4759,
+        4749,
+        4755,
+        4766,
+        4742,
+        4777,
+        5023,
+        5339,
+        5119,
+        5004,
+        4843,
+        4758,
+        4758,
+        4771,
+        4757,
+        4878,
+        5071,
+        5508,
+        5396,
+        5385,
+        5064,
+        4765,
+        4774,
+        4783,
+        4777,
+        4850,
+        5197,
+        5649,
+        5775,
+        5431,
+        5079,
+        4795,
+        4786,
+        4790,
+        4792,
+        4952,
+        5358,
+        5796,
+        5809,
+        5363,
+        5005,
+        4823,
+        4796,
+        4795,
+        4799,
+        4919,
+        5290,
+        5809,
+        5617,
+        5191,
+        4912,
+        4835,
+        4810,
+        4814,
+        4823,
+        4985,
+        5299,
+        5707,
+        5446,
+        5326,
+        4864,
+        4836,
+        4832,
+        4834,
+        4834,
+        5099,
+        5452,
+        5785,
+        5478,
+        5144,
+        4877,
+        4856,
+        4849,
+        4840,
+        4847,
+        4972,
+        5222,
+        5561,
+        5329,
+        5098,
+        4882,
+        4867,
+        4860,
+        4858,
+        4910,
+        5070,
+        5197,
+        5442,
+        5051,
+        4958,
+        4903,
+        4879,
+        4872,
+        4877,
+        4929,
+        5216,
+        5404,
+        5565,
+        5040,
+        4980,
+        4943,
+        4902,
+        4893,
+        4885,
+        4993,
+        5132,
+        5319,
+        5524,
+        5006,
+        4976,
+        4952,
+        4936,
+        4905,
+        4903,
+        5096,
+        5381,
+        5514,
+        5744,
+        5000,
+        4970,
+        4943,
+        4942,
+        4933,
+        4936,
+        5232,
+        5464,
+        5752,
+        5977,
+        5290,
+        5124,
+        4954,
+        4954,
+        4965,
+        5006,
+        5015,
+        5204,
+        5407,
+        5700,
+        5532,
+        5244,
+        4963,
+        4964,
+        4982,
+        5011,
+        5018,
+        5015,
+        5203,
+        5496,
+        5829,
+        5397,
+        5119,
+        4988,
+        5007,
+        5013,
+        5030,
+        5041,
+        5066,
+        5306,
+        6256,
+        5692,
+        5372,
+        5066,
+        5015,
+        5023,
+        5047,
+        5054,
+        5056,
+        5178,
+        6332,
+        5771,
+        5346,
+        5144,
+        5120,
+        5037,
+        5047,
+        5074,
+        5072,
+        5103,
+        6256,
+        5703,
+        5337,
+        5264,
+        5298,
+        5198,
+        5057,
+        5070,
+        5093,
+        5100,
+        6185,
+        5762,
+        5433,
+        5445,
+        5513,
+        5472,
+        5217,
+        5121,
+        5113,
+        5122
+      ],
+      "source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）"
+    }
+  },
+  "access": {
+    "nearestCity": "Skardu",
+    "nearestAirport": "Skardu（KDU）；国际段经伊斯兰堡（ISB）",
+    "driveHoursFromCity": 8,
+    "selfDriveOk": false,
+    "charterNeeded": true,
+    "note": "伊斯兰堡—Skardu 航班约 75 分钟但常因天气取消，应留 2 天缓冲；改走公路 18-22 小时（经 Chilas）。Skardu—Askole 只能包吉普，6-10 小时，路况随融雪与塌方变化。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Skardu",
+        "altitudeM": 2228,
+        "water": "城镇自来水",
+        "condition": "办许可与雇团队的后方基地，有客栈、医院与机场",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Askole",
+        "altitudeM": 3000,
+        "water": "Braldu 河与村内水渠",
+        "condition": "公路尽头村庄，有简易客栈与检查站",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Jhola",
+        "altitudeM": 3150,
+        "water": "Braldu 河，含泥沙需过滤",
+        "condition": "河滩营地，有柳树遮蔽",
+        "hasLodge": false
+      },
+      {
+        "day": 4,
+        "name": "Paiyu",
+        "altitudeM": 3350,
+        "water": "冰川融水溪流",
+        "condition": "冰川前最后一个有草的营地，风大",
+        "hasLodge": false
+      },
+      {
+        "day": 6,
+        "name": "Khoburtse",
+        "altitudeM": 3930,
+        "water": "融水溪，需处理",
+        "condition": "侧碛上的碎石营地，不平整",
+        "hasLodge": false
+      },
+      {
+        "day": 7,
+        "name": "Urdukas",
+        "altitudeM": 4100,
+        "water": "冰川融水",
+        "condition": "冰川旁草坡，是全线最舒服的高营",
+        "hasLodge": false
+      },
+      {
+        "day": 8,
+        "name": "Goro II",
+        "altitudeM": 4380,
+        "water": "冰面融水，必须处理",
+        "condition": "冰面上的营地，夜间极冷、午后强风",
+        "hasLodge": false
+      },
+      {
+        "day": 9,
+        "name": "Concordia",
+        "altitudeM": 4600,
+        "water": "冰川融水",
+        "condition": "两条冰川交汇的碎石平地，K2 与 Broad Peak 正对",
+        "hasLodge": false
+      },
+      {
+        "day": 10,
+        "name": "K2 Base Camp",
+        "altitudeM": 5150,
+        "water": "冰川融水，需煮沸",
+        "condition": "冰碛上的临时营地，只住一晚，风极大",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "Skardu 是唯一补给点（气罐、干粮、药品、租装备），Askole 可补面粉与鸡蛋；Jhola 以上无任何补给，全部靠背夫驮运。",
+    "waterSources": "Braldu 河、Baltoro 冰川融水；全线必须过滤或煮沸，冰川融水含细沙，需先沉淀。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Concordia 沿 Baltoro 原路下撤 Urdukas–Paiyu–Askole（4-5 天）",
+      "Gondogoro La 版本遇封路时改回 Baltoro 原路",
+      "Paiyu 或 Askole 有村庄与吉普，可回 Skardu",
+      "Skardu 有机场，可安排直升机或固定翼撤离"
+    ],
+    "nearestHospital": "Skardu 的 DHQ Hospital；重伤转伊斯兰堡",
+    "rescueNote": "过 Paju 后离公路至少 4 天，直升机从 Skardu 调机，费用约 USD 6,000-10,000/飞行小时且须先付款；保险必须明确覆盖 5,000 米以上徒步与直升机救援。",
+    "satelliteRequired": true,
+    "signalCoverage": "Askole 之后完全无手机信号；Skardu 以 Zong 覆盖最好。"
+  },
+  "experience": {
+    "highlights": [
+      "Concordia 的 8,000 米群峰全景：K2、Broad Peak、Gasherbrum I/II",
+      "K2 大本营与 Gilkey Memorial",
+      "Baltoro 冰川上的冰塔与冰面行走",
+      "Urdukas 看 Cathedral 峰群日落"
+    ],
+    "photographySpots": [
+      "Concordia 看 K2 的日照金山",
+      "K2 BC 的 Gilkey Memorial",
+      "Urdukas 的 Cathedral 群峰",
+      "Goro II 的冰面与裂缝"
+    ],
+    "gearEssential": [
+      "-20℃ 睡袋",
+      "冰爪（Gondogoro 版必需）",
+      "高帮防水靴",
+      "登山杖",
+      "雪镜",
+      "防晒",
+      "净水器"
+    ],
+    "suitableFor": [
+      "有 2 周以上高原徒步经验的人",
+      "想看喀喇昆仑 8,000 米群峰",
+      "能接受简陋营地与长距离撤离"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Pakistan Tourism Development — Official Tourism Portal",
+        "url": "https://tourism.gov.pk/",
+        "site": "Government of Pakistan, Ministry of Tourism",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Government of Gilgit-Baltistan",
+        "url": "https://gilgitbaltistan.gov.pk/",
+        "site": "Government of Gilgit-Baltistan",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Visit Gilgit-Baltistan — Tourism Department",
+        "url": "http://visitgilgitbaltistan.gov.pk/",
+        "site": "Tourism Department, Government of Gilgit-Baltistan",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Visiting CKNP — Permits, Season & Logistics",
+        "url": "https://cknp.org/visiting-cknp-permits-season-logistics/",
+        "site": "CKNP.org",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "About CKNP",
+        "url": "https://cknp.org/about/",
+        "site": "CKNP.org",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "K2 Base Camp Trek — A Complete Guide for International Trekkers",
+        "url": "https://www.passagetopakistan.pk/k2-base-camp-trek-a-complete-guide-for-international-trekkers/",
+        "site": "Passage to Pakistan",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "K2 Base Camp Trek — 21-Day Itinerary",
+        "url": "https://www.elhamasia.com/trips/k2-base-camp-trek",
+        "site": "Elham Asia",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "K2 & Gondogoro La Trek — 23-Day Itinerary",
+        "url": "https://www.elhamasia.com/trips/k2-gondogoro-la-trek",
+        "site": "Elham Asia",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "cknp.org 自称「我们在 Skardu Sadpara Road 的办公室」，但页脚有 Operators / List Your Operator / Affiliate Disclosure，是带销售联盟的商业站，只能按商业俱乐部计，不作官方。真正的官方来源（旅游部、GB 政府、GB 旅游局）只给区域与产品层面的表述，没有 K2 线的许可费率表，因此园费与 USD 50 的限制区许可费都来自商业站，可信度打折。里程 160 km 只有一家给往返口径，其余只给天数；天数为徒步 12-16 天（不含伊斯兰堡进出）。K2 BC 5,150 m 与 Concordia 4,600 m 三家一致。Gondogoro La 版（5,585 m、23 天）在 note 中提及但不计入本条的强度字段。",
+    "crowdLevel": "few",
+    "crowdNote": "旺季整个 Baltoro 走廊每天约 100-200 名徒步者，Concordia 营地可同时有 5-10 支队伍；比 EBC 少一个数量级。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.daysMin": "medium",
+      "permit.requirements": "low",
+      "permit.status": "low",
+      "logistics.camps": "medium"
+    },
+    "needsReview": true
+  },
+  "photos": []
+}

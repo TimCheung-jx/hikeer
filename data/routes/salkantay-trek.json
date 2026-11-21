@@ -1,0 +1,1527 @@
+{
+  "id": "salkantay-trek",
+  "name": "萨尔坎泰徒步",
+  "aliases": [
+    "Salkantay Trek",
+    "Camino Salkantay",
+    "Salkantay Trek to Machu Picchu"
+  ],
+  "location": {
+    "regionGroup": "南美",
+    "province": "秘鲁·库斯科",
+    "area": "Vilcabamba 山脉—Machu Picchu 山麓（Mollepata—Soraypampa—Aguas Calientes）",
+    "startPoint": "Mollepata（约 2,900 m）/ Soraypampa（3,886 m）",
+    "endPoint": "Machu Picchu（约 2,430 m）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "库斯科 5 天穿越，翻 4,630 m Salkantay 垭口，终点马丘比丘。"
+  },
+  "intensity": {
+    "distanceKm": 74,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 4,
+    "daysMax": 5,
+    "maxAltitudeM": 4630,
+    "difficulty": 3,
+    "difficultyRationale": "5 天约 74 km，第 2 天翻 4,630 m 垭口后连降 1,600 m；日均 6–8 h，路径清晰，主要难点是高海拔与长下坡。",
+    "acclimatizationDays": 2
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 3886,
+      "maxAltM": 3886,
+      "distanceKm": 7,
+      "ascentM": null,
+      "campName": "Soraypampa",
+      "note": "Mollepata→Soraypampa，4–5 h"
+    },
+    {
+      "day": 2,
+      "campAltM": 3000,
+      "maxAltM": 4630,
+      "distanceKm": 16,
+      "ascentM": null,
+      "campName": "Challway",
+      "note": "翻 Salkantay 垭口（4,630 m），约 8 h"
+    },
+    {
+      "day": 3,
+      "campAltM": 2500,
+      "maxAltM": 3000,
+      "distanceKm": 15,
+      "ascentM": null,
+      "campName": "La Playa",
+      "note": "下行至咖啡种植带，约 6 h"
+    },
+    {
+      "day": 4,
+      "campAltM": 2040,
+      "maxAltM": 2500,
+      "distanceKm": 12,
+      "ascentM": null,
+      "campName": "Aguas Calientes",
+      "note": "经 Hidroeléctrica 沿铁路至 Aguas Calientes，约 6 h"
+    },
+    {
+      "day": 5,
+      "campAltM": 2430,
+      "maxAltM": 2430,
+      "distanceKm": 4,
+      "ascentM": null,
+      "campName": "Machu Picchu",
+      "note": "巴士或步行上马丘比丘，参观后火车返 Cusco"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "okMonths": [
+      4,
+      11
+    ],
+    "closedMonths": [],
+    "note": "全年可走（与 2 月闭园的印加古道不同）；4–11 月旱季最佳，12–3 月多雨、滑坡与蚂蟥多。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Machu Picchu 实名门票",
+      "火车票",
+      "Santuario Histórico 入场"
+    ],
+    "how": "徒步本身无许可配额；需在 tuboleto.cultura.pe 预订 Machu Picchu 指定日期/时段门票（实名护照），并订 Aguas Calientes 火车与巴士。",
+    "guideRequired": "recommended",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "Machu Picchu 入场门票",
+        "mandatory": true,
+        "free": false,
+        "cost": "外籍成人 S/152（约 US$41）；学生 S/77；另计巴士往返 US$24",
+        "where": "tuboleto.cultura.pe 或 Aguas Calientes 售票处",
+        "leadTime": "旺季提前 1–2 个月，淡季 2–4 周",
+        "materials": [
+          "护照（实名）",
+          "信用卡"
+        ],
+        "ageLimit": null,
+        "note": "门票限定时段与单行线路（Circuitos），需与徒步结束日匹配；不退不改。",
+        "sourceUrl": "https://tuboleto.cultura.pe/"
+      },
+      {
+        "name": "Aguas Calientes 火车票",
+        "mandatory": true,
+        "free": false,
+        "cost": "单程 US$60–120（PeruRail / Inca Rail，视舱位）",
+        "where": "PeruRail、Inca Rail 官网",
+        "leadTime": "提前 2–4 周",
+        "materials": [
+          "护照"
+        ],
+        "ageLimit": null,
+        "note": "返程从 Aguas Calientes 或 Hidroeléctrica 上车；旺季常售罄。",
+        "sourceUrl": "https://www.peru.travel/en/attractions/machu-picchu"
+      },
+      {
+        "name": "向导/全包团（非强制）",
+        "mandatory": false,
+        "free": false,
+        "cost": "US$400–800/人（5 天，含营地、餐食、骡马）",
+        "where": "Cusco 旅行社",
+        "leadTime": "旺季提前 1–2 个月",
+        "materials": [
+          "护照",
+          "旅行保险"
+        ],
+        "ageLimit": null,
+        "note": "独立徒步可行，但营地多为私人土地，需付费或跟团。",
+        "sourceUrl": "https://www.10adventures.com/machu-picchu-salkantay-route/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "徒步全年开放，无封闭公告；雨季有滑坡与临时封路，仅 Machu Picchu 门票限流。",
+    "statusSourceUrl": "https://tuboleto.cultura.pe/",
+    "note": "官方仅对马丘比丘入场限流，Salkantay 徒步线无许可配额，故许可压力小于印加古道。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 12,
+        "fromDay": 1,
+        "toMonth": 3,
+        "toDay": 31
+      },
+      "reason": "雨季：垭口降雪、河谷涨水与滑坡风险上升，部分路段需绕行。",
+      "sourceUrl": "https://www.10adventures.com/machu-picchu-salkantay-route/",
+      "scope": "全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "旱季旺季：Machu Picchu 门票、火车与营地需提前 1–2 个月预订。",
+      "sourceUrl": "https://tuboleto.cultura.pe/",
+      "scope": "Machu Picchu 与 Aguas Calientes"
+    }
+  ],
+  "geometry": {
+    "quality": "osm_waypoints",
+    "track": [
+      [
+        -13.38718,
+        -72.57373
+      ],
+      [
+        -13.15409,
+        -72.52652
+      ],
+      [
+        -13.15412,
+        -72.5267
+      ],
+      [
+        -13.15435,
+        -72.52744
+      ],
+      [
+        -13.15434,
+        -72.52813
+      ],
+      [
+        -13.15496,
+        -72.52899
+      ],
+      [
+        -13.15557,
+        -72.52955
+      ],
+      [
+        -13.1559,
+        -72.53023
+      ],
+      [
+        -13.15641,
+        -72.53103
+      ],
+      [
+        -13.15726,
+        -72.53182
+      ],
+      [
+        -13.15778,
+        -72.53212
+      ],
+      [
+        -13.15859,
+        -72.53234
+      ],
+      [
+        -13.1594,
+        -72.53252
+      ],
+      [
+        -13.16023,
+        -72.53294
+      ],
+      [
+        -13.16104,
+        -72.53329
+      ],
+      [
+        -13.16164,
+        -72.53402
+      ],
+      [
+        -13.16194,
+        -72.53495
+      ],
+      [
+        -13.16173,
+        -72.53565
+      ],
+      [
+        -13.16109,
+        -72.53643
+      ],
+      [
+        -13.16044,
+        -72.5376
+      ],
+      [
+        -13.16024,
+        -72.53787
+      ],
+      [
+        -13.15945,
+        -72.53827
+      ],
+      [
+        -13.15885,
+        -72.5395
+      ],
+      [
+        -13.15848,
+        -72.54032
+      ],
+      [
+        -13.1583,
+        -72.54078
+      ],
+      [
+        -13.15768,
+        -72.54122
+      ],
+      [
+        -13.1569,
+        -72.54088
+      ],
+      [
+        -13.15628,
+        -72.54029
+      ],
+      [
+        -13.15523,
+        -72.53941
+      ],
+      [
+        -13.15497,
+        -72.53902
+      ],
+      [
+        -13.15483,
+        -72.53821
+      ],
+      [
+        -13.15494,
+        -72.53742
+      ],
+      [
+        -13.15443,
+        -72.53675
+      ],
+      [
+        -13.15342,
+        -72.53612
+      ],
+      [
+        -13.15269,
+        -72.53576
+      ],
+      [
+        -13.15119,
+        -72.5358
+      ],
+      [
+        -13.1504,
+        -72.53643
+      ],
+      [
+        -13.14995,
+        -72.53675
+      ],
+      [
+        -13.14963,
+        -72.53777
+      ],
+      [
+        -13.1492,
+        -72.53843
+      ],
+      [
+        -13.14896,
+        -72.53987
+      ],
+      [
+        -13.1489,
+        -72.54026
+      ],
+      [
+        -13.14799,
+        -72.54125
+      ],
+      [
+        -13.14721,
+        -72.54208
+      ],
+      [
+        -13.14686,
+        -72.54288
+      ],
+      [
+        -13.14626,
+        -72.54438
+      ],
+      [
+        -13.14619,
+        -72.54477
+      ],
+      [
+        -13.14598,
+        -72.54603
+      ],
+      [
+        -13.1459,
+        -72.54643
+      ],
+      [
+        -13.14565,
+        -72.54727
+      ],
+      [
+        -13.14545,
+        -72.54809
+      ],
+      [
+        -13.14566,
+        -72.54901
+      ],
+      [
+        -13.14616,
+        -72.5496
+      ],
+      [
+        -13.14669,
+        -72.55042
+      ],
+      [
+        -13.14723,
+        -72.55142
+      ],
+      [
+        -13.14758,
+        -72.55212
+      ],
+      [
+        -13.14819,
+        -72.55304
+      ],
+      [
+        -13.14846,
+        -72.55344
+      ],
+      [
+        -13.14913,
+        -72.55407
+      ],
+      [
+        -13.14966,
+        -72.55496
+      ],
+      [
+        -13.15052,
+        -72.55573
+      ],
+      [
+        -13.15094,
+        -72.55602
+      ],
+      [
+        -13.15226,
+        -72.55642
+      ],
+      [
+        -13.15256,
+        -72.55653
+      ],
+      [
+        -13.1535,
+        -72.55649
+      ],
+      [
+        -13.15463,
+        -72.55637
+      ],
+      [
+        -13.15516,
+        -72.55631
+      ],
+      [
+        -13.15595,
+        -72.5559
+      ],
+      [
+        -13.15659,
+        -72.55549
+      ],
+      [
+        -13.15744,
+        -72.55535
+      ],
+      [
+        -13.15825,
+        -72.5548
+      ],
+      [
+        -13.15898,
+        -72.55408
+      ],
+      [
+        -13.15943,
+        -72.55357
+      ],
+      [
+        -13.16036,
+        -72.55313
+      ],
+      [
+        -13.16207,
+        -72.55249
+      ],
+      [
+        -13.16275,
+        -72.55241
+      ],
+      [
+        -13.16454,
+        -72.5525
+      ],
+      [
+        -13.16572,
+        -72.55268
+      ],
+      [
+        -13.16709,
+        -72.55294
+      ],
+      [
+        -13.16795,
+        -72.55284
+      ],
+      [
+        -13.16873,
+        -72.55235
+      ],
+      [
+        -13.16995,
+        -72.55263
+      ],
+      [
+        -13.17035,
+        -72.55276
+      ],
+      [
+        -13.17158,
+        -72.55221
+      ],
+      [
+        -13.17188,
+        -72.55189
+      ],
+      [
+        -13.17257,
+        -72.55144
+      ],
+      [
+        -13.17344,
+        -72.55147
+      ],
+      [
+        -13.17424,
+        -72.55182
+      ],
+      [
+        -13.17475,
+        -72.5526
+      ],
+      [
+        -13.17491,
+        -72.55343
+      ],
+      [
+        -13.17475,
+        -72.55422
+      ],
+      [
+        -13.17505,
+        -72.55527
+      ],
+      [
+        -13.17509,
+        -72.55595
+      ],
+      [
+        -13.17488,
+        -72.55687
+      ],
+      [
+        -13.17499,
+        -72.55778
+      ],
+      [
+        -13.17489,
+        -72.55876
+      ],
+      [
+        -13.17462,
+        -72.55995
+      ],
+      [
+        -13.17437,
+        -72.56082
+      ],
+      [
+        -13.17419,
+        -72.56127
+      ],
+      [
+        -13.17383,
+        -72.56189
+      ],
+      [
+        -13.17379,
+        -72.5627
+      ],
+      [
+        -13.17427,
+        -72.56349
+      ],
+      [
+        -13.17385,
+        -72.56411
+      ],
+      [
+        -13.1741,
+        -72.56495
+      ],
+      [
+        -13.17359,
+        -72.56589
+      ],
+      [
+        -13.17307,
+        -72.56735
+      ],
+      [
+        -13.17304,
+        -72.56748
+      ],
+      [
+        -13.17324,
+        -72.56833
+      ],
+      [
+        -13.17317,
+        -72.56913
+      ],
+      [
+        -13.17314,
+        -72.57009
+      ],
+      [
+        -13.17305,
+        -72.57091
+      ],
+      [
+        -13.17319,
+        -72.5718
+      ],
+      [
+        -13.17355,
+        -72.57287
+      ],
+      [
+        -13.17362,
+        -72.57363
+      ],
+      [
+        -13.17346,
+        -72.57471
+      ],
+      [
+        -13.17324,
+        -72.57643
+      ],
+      [
+        -13.17302,
+        -72.57752
+      ],
+      [
+        -13.1727,
+        -72.5782
+      ],
+      [
+        -13.17208,
+        -72.57866
+      ],
+      [
+        -13.17207,
+        -72.57913
+      ],
+      [
+        -13.1713,
+        -72.57956
+      ],
+      [
+        -13.17051,
+        -72.57961
+      ],
+      [
+        -13.16933,
+        -72.57986
+      ],
+      [
+        -13.16867,
+        -72.58009
+      ],
+      [
+        -13.1678,
+        -72.57974
+      ],
+      [
+        -13.16725,
+        -72.57941
+      ],
+      [
+        -13.16642,
+        -72.5792
+      ]
+    ],
+    "waypoints": [
+      {
+        "name": "Soraypampa",
+        "lat": -13.38718,
+        "lon": -72.57373,
+        "altitudeM": 3910,
+        "kind": "camp",
+        "day": 1,
+        "osmId": "node/497118622",
+        "note": null
+      },
+      {
+        "name": "Aguas Calientes",
+        "lat": -13.15409,
+        "lon": -72.52652,
+        "altitudeM": 2050,
+        "kind": "camp",
+        "day": 4,
+        "osmId": "node/4553838696",
+        "note": "OSM 名称：Casa Machu Picchu Hostel Aguas Calientes"
+      },
+      {
+        "name": "Machu Picchu",
+        "lat": -13.16642,
+        "lon": -72.57927,
+        "altitudeM": 1839,
+        "kind": "end",
+        "day": null,
+        "osmId": "node/635174753",
+        "note": "OSM 名称：Descarga C hidroelectrica de Machu Picchu"
+      }
+    ],
+    "elevation": [
+      {
+        "km": 0,
+        "altM": 3910
+      },
+      {
+        "km": 26.4,
+        "altM": 2050
+      },
+      {
+        "km": 26.5,
+        "altM": 2029
+      },
+      {
+        "km": 26.8,
+        "altM": 2094
+      },
+      {
+        "km": 27.1,
+        "altM": 2044
+      },
+      {
+        "km": 27.4,
+        "altM": 2008
+      },
+      {
+        "km": 27.7,
+        "altM": 1982
+      },
+      {
+        "km": 27.9,
+        "altM": 1989
+      },
+      {
+        "km": 28.2,
+        "altM": 1995
+      },
+      {
+        "km": 28.6,
+        "altM": 1992
+      },
+      {
+        "km": 28.8,
+        "altM": 2020
+      },
+      {
+        "km": 29.1,
+        "altM": 1976
+      },
+      {
+        "km": 29.4,
+        "altM": 1990
+      },
+      {
+        "km": 29.6,
+        "altM": 1966
+      },
+      {
+        "km": 29.9,
+        "altM": 1956
+      },
+      {
+        "km": 30.2,
+        "altM": 1951
+      },
+      {
+        "km": 30.5,
+        "altM": 1933
+      },
+      {
+        "km": 30.8,
+        "altM": 1915
+      },
+      {
+        "km": 31,
+        "altM": 1917
+      },
+      {
+        "km": 31.3,
+        "altM": 1897
+      },
+      {
+        "km": 31.6,
+        "altM": 1900
+      },
+      {
+        "km": 31.9,
+        "altM": 1891
+      },
+      {
+        "km": 32.2,
+        "altM": 1899
+      },
+      {
+        "km": 32.4,
+        "altM": 1879
+      },
+      {
+        "km": 32.7,
+        "altM": 1896
+      },
+      {
+        "km": 33,
+        "altM": 1889
+      },
+      {
+        "km": 33.3,
+        "altM": 1878
+      },
+      {
+        "km": 33.6,
+        "altM": 1872
+      },
+      {
+        "km": 33.9,
+        "altM": 1883
+      },
+      {
+        "km": 34.2,
+        "altM": 1862
+      },
+      {
+        "km": 34.4,
+        "altM": 1867
+      },
+      {
+        "km": 34.8,
+        "altM": 1872
+      },
+      {
+        "km": 35,
+        "altM": 1863
+      },
+      {
+        "km": 35.3,
+        "altM": 1855
+      },
+      {
+        "km": 35.6,
+        "altM": 1804
+      },
+      {
+        "km": 35.8,
+        "altM": 1791
+      },
+      {
+        "km": 36.1,
+        "altM": 1791
+      },
+      {
+        "km": 36.4,
+        "altM": 1783
+      },
+      {
+        "km": 36.7,
+        "altM": 1777
+      },
+      {
+        "km": 37,
+        "altM": 1784
+      },
+      {
+        "km": 37.3,
+        "altM": 1785
+      },
+      {
+        "km": 37.5,
+        "altM": 1775
+      },
+      {
+        "km": 37.9,
+        "altM": 1780
+      },
+      {
+        "km": 38.2,
+        "altM": 1763
+      },
+      {
+        "km": 38.4,
+        "altM": 1755
+      },
+      {
+        "km": 38.7,
+        "altM": 1738
+      },
+      {
+        "km": 38.9,
+        "altM": 1719
+      },
+      {
+        "km": 39.2,
+        "altM": 1853
+      }
+    ],
+    "attribution": "轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © SRTM 30m（opentopodata.org）",
+    "osmIds": [
+      "node/497118622",
+      "node/4553838696",
+      "node/635174753"
+    ],
+    "sources": [],
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "terrain": {
+      "bbox": [
+        -13.41652,
+        -72.59438,
+        -13.11611,
+        -72.51223
+      ],
+      "nx": 11,
+      "ny": 38,
+      "alts": [
+        4646,
+        4834,
+        4359,
+        3907,
+        3556,
+        3917,
+        4345,
+        4605,
+        4348,
+        4071,
+        3656,
+        4890,
+        4569,
+        4339,
+        3814,
+        4040,
+        4259,
+        4708,
+        4666,
+        4366,
+        3918,
+        4101,
+        4560,
+        4165,
+        4182,
+        3800,
+        4338,
+        4834,
+        4813,
+        4388,
+        4167,
+        4203,
+        3912,
+        4917,
+        4602,
+        4126,
+        4023,
+        4588,
+        5095,
+        4616,
+        4405,
+        4460,
+        4409,
+        4367,
+        4500,
+        4213,
+        4023,
+        3947,
+        4412,
+        4890,
+        4680,
+        4531,
+        4742,
+        4399,
+        4758,
+        4435,
+        4317,
+        4523,
+        4280,
+        4273,
+        4785,
+        4765,
+        4819,
+        4879,
+        4594,
+        4895,
+        5037,
+        4850,
+        5070,
+        4629,
+        4156,
+        4614,
+        4877,
+        5098,
+        4800,
+        4790,
+        4720,
+        5671,
+        5338,
+        5546,
+        4941,
+        4518,
+        4454,
+        4874,
+        4837,
+        4645,
+        4495,
+        4779,
+        5033,
+        4788,
+        4888,
+        4788,
+        4624,
+        4506,
+        4752,
+        4923,
+        4798,
+        4439,
+        4496,
+        4729,
+        4432,
+        4321,
+        4482,
+        4588,
+        4597,
+        5029,
+        5169,
+        4652,
+        4494,
+        4243,
+        4114,
+        4116,
+        4448,
+        4779,
+        5144,
+        5669,
+        5983,
+        5786,
+        5086,
+        4879,
+        4560,
+        4102,
+        4310,
+        4818,
+        4925,
+        4752,
+        5386,
+        5703,
+        5329,
+        5187,
+        4685,
+        4384,
+        4565,
+        4803,
+        5160,
+        4634,
+        4459,
+        4868,
+        5152,
+        4788,
+        4636,
+        4560,
+        4164,
+        4772,
+        5093,
+        5006,
+        4477,
+        4097,
+        4386,
+        4771,
+        4374,
+        4197,
+        4343,
+        4116,
+        4912,
+        4718,
+        5097,
+        4542,
+        4121,
+        3723,
+        4276,
+        3903,
+        3783,
+        3900,
+        4158,
+        4067,
+        4791,
+        4913,
+        4722,
+        4281,
+        3717,
+        3499,
+        3633,
+        4358,
+        4341,
+        4548,
+        3949,
+        4563,
+        4501,
+        4073,
+        3973,
+        3354,
+        4046,
+        4127,
+        4397,
+        4755,
+        4657,
+        3959,
+        4513,
+        4381,
+        3803,
+        3740,
+        3367,
+        4047,
+        4534,
+        4472,
+        4477,
+        4626,
+        3998,
+        4472,
+        4314,
+        3925,
+        3705,
+        3314,
+        3969,
+        4186,
+        4043,
+        4073,
+        4462,
+        3633,
+        3968,
+        4131,
+        3947,
+        3863,
+        3123,
+        3581,
+        3849,
+        3791,
+        4171,
+        4561,
+        3308,
+        3653,
+        4059,
+        3890,
+        3751,
+        2979,
+        3530,
+        3423,
+        3841,
+        4253,
+        4645,
+        3709,
+        3875,
+        4038,
+        3791,
+        3481,
+        2880,
+        3635,
+        3904,
+        4159,
+        4199,
+        4194,
+        3372,
+        3776,
+        3709,
+        3763,
+        3390,
+        2781,
+        3524,
+        3776,
+        3877,
+        3919,
+        4120,
+        3148,
+        3571,
+        3589,
+        3505,
+        3118,
+        2669,
+        3390,
+        3347,
+        3546,
+        3545,
+        3798,
+        3322,
+        3098,
+        2964,
+        3152,
+        2733,
+        2507,
+        2784,
+        3090,
+        3222,
+        3553,
+        3973,
+        3226,
+        3165,
+        2639,
+        2611,
+        2333,
+        2467,
+        2983,
+        3258,
+        3355,
+        3746,
+        3516,
+        3186,
+        3002,
+        2665,
+        2459,
+        2270,
+        2845,
+        3388,
+        3533,
+        3550,
+        3109,
+        2950,
+        2786,
+        2916,
+        2484,
+        2019,
+        2310,
+        2857,
+        3443,
+        2782,
+        3074,
+        3172,
+        2488,
+        2671,
+        2770,
+        2204,
+        2098,
+        2612,
+        2994,
+        3203,
+        2622,
+        2265,
+        2488,
+        2330,
+        2560,
+        2516,
+        2178,
+        1818,
+        2280,
+        2288,
+        2776,
+        2289,
+        2547,
+        2444,
+        2569,
+        2574,
+        2153,
+        1755,
+        1783,
+        1775,
+        1834,
+        2412,
+        2830,
+        2279,
+        2557,
+        2936,
+        2303,
+        2114,
+        1925,
+        2613,
+        2685,
+        1909,
+        2455,
+        2148,
+        2557,
+        2377,
+        3097,
+        2081,
+        1953,
+        1874,
+        2575,
+        2461,
+        1916,
+        2425,
+        2338,
+        2264,
+        2179,
+        2649,
+        2094,
+        1923,
+        1688,
+        2352,
+        2594,
+        1891,
+        2015,
+        2066,
+        2453,
+        2258,
+        2889,
+        1748,
+        1627,
+        1836,
+        2336,
+        2771,
+        2283,
+        2161,
+        2192,
+        2472,
+        2646,
+        2904,
+        1523,
+        1660,
+        1823,
+        2349,
+        2691,
+        2694,
+        2390,
+        2717,
+        2399,
+        3111,
+        3223,
+        1520,
+        1726,
+        2291,
+        2379,
+        3013,
+        3147,
+        2808,
+        2987,
+        2758,
+        3170,
+        3782,
+        1540,
+        2108,
+        2561,
+        2943,
+        3101,
+        3259,
+        3158,
+        3395,
+        2968,
+        2976,
+        3433
+      ],
+      "source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）"
+    }
+  },
+  "access": {
+    "nearestCity": "Cusco",
+    "nearestAirport": "Aeropuerto Internacional Alejandro Velasco Astete（CUZ）",
+    "driveHoursFromCity": 3,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Cusco→Mollepata 约 3 h（90 km）；返程 Aguas Calientes→Cusco 火车 3.5–4 h（或 Hidroeléctrica 转巴士）。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Soraypampa",
+        "altitudeM": 3886,
+        "water": "溪流与营地供水",
+        "condition": "草甸营地，有穹顶帐篷客栈与餐厅",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Challway",
+        "altitudeM": 3000,
+        "water": "溪流",
+        "condition": "农户营地，简易棚屋与厕所",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "La Playa",
+        "altitudeM": 2500,
+        "water": "溪流与客栈供水",
+        "condition": "河谷营地，有家庭旅馆、淋浴",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Aguas Calientes",
+        "altitudeM": 2040,
+        "water": "城镇自来水",
+        "condition": "旅馆镇，热水淋浴与餐馆",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Mollepata、Soraypampa、Challway、La Playa、Hidroeléctrica、Aguas Calientes 均有小卖部或餐馆；Hidroeléctrica 可买瓶装水与零食。",
+    "waterSources": "沿途溪流多（Soraypampa、Challway、La Playa），村庄有自来水；高海拔段建议过滤。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Challway→Santa Teresa 公路（约 2 h 车程）",
+      "La Playa→Santa Teresa→Hidroeléctrica（公路）",
+      "Aguas Calientes 乘火车下撤 Cusco"
+    ],
+    "nearestHospital": "Cusco：Hospital Regional de Cusco",
+    "rescueNote": "Salkantay 垭口无手机信号，商业团配卫星电话；最近医院 Cusco（车程 3–4 h）。 第 2 天从 3,886 m 升至 4,630 m 再降到 3,000 m，高反与膝伤常见；雨季注意滑坡。",
+    "satelliteRequired": false,
+    "signalCoverage": "Soraypampa 有微弱信号，垭口无；Challway 以下与 Aguas Calientes 有信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Salkantay 峰（6,271 m）南壁",
+      "Humantay 冰川湖",
+      "咖啡与牛油果种植带",
+      "马丘比丘日出"
+    ],
+    "photographySpots": [
+      "Salkantay 垭口经幡",
+      "Humantay 湖",
+      "La Playa 河谷",
+      "Machu Picchu 太阳门"
+    ],
+    "gearEssential": [
+      "防水徒步鞋",
+      "雨衣",
+      "保暖层",
+      "过滤器",
+      "头灯",
+      "护照（门票实名）"
+    ],
+    "suitableFor": [
+      "订不到印加古道名额的徒步者",
+      "想 5 天从雪山走到雨林的人",
+      "可接受家庭旅馆与商业营地者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Machu Picchu 官方门票平台",
+        "url": "https://tuboleto.cultura.pe/",
+        "site": "Ministerio de Cultura del Perú",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Machu Picchu 官方网站",
+        "url": "https://www.machupicchu.gob.pe/",
+        "site": "Ministerio de Cultura del Perú",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Salkantay",
+        "url": "https://www.peru.travel/en/attractions/salkantay",
+        "site": "PROMPERÚ",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Machu Picchu",
+        "url": "https://www.peru.travel/en/attractions/machu-picchu",
+        "site": "PROMPERÚ",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Ministerio de Comercio Exterior y Turismo",
+        "url": "https://www.gob.pe/mincetur",
+        "site": "Gobierno del Perú",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Machu Picchu Salkantay Route",
+        "url": "https://www.10adventures.com/machu-picchu-salkantay-route/",
+        "site": "10Adventures",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Salkantay Trek",
+        "url": "https://www.peru-travels.com/adventure-trek-tours/salkantay-trek",
+        "site": "Peru Travels",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Salkantay Trek Permits & Tickets Guide",
+        "url": "https://www.inkajungletour.com/en/ausangate-trek-permits-tickets-guide/",
+        "site": "Inka Jungle Tour",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "官方可确认马丘比丘实名限流门票（S/152）与开放状态；74 km、5 天、4,630 m 垭口来自 10Adventures 与运营商，逐日里程为常见商业行程，独立走法可能不同。",
+    "crowdLevel": "many",
+    "crowdNote": "旺季每天数百人走 Salkantay，Soraypampa 与 Challway 营地集中；马丘比丘本身限流。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "distanceKm": "medium",
+      "maxAltitudeM": "high",
+      "permitFees": "medium",
+      "campAltitudes": "medium"
+    },
+    "needsReview": true
+  },
+  "photos": []
+}

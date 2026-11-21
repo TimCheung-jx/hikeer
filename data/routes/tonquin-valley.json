@@ -1,0 +1,1728 @@
+{
+  "id": "tonquin-valley",
+  "name": "加拿大 汤昆谷",
+  "aliases": [
+    "Tonquin Valley",
+    "Tonquin Valley Trail",
+    "Amethyst Lake",
+    "Maccarib Pass"
+  ],
+  "location": {
+    "regionGroup": "北美",
+    "province": "加拿大·阿尔伯塔省",
+    "area": "Jasper 国家公园：Portal Creek → Maccarib Pass → Amethyst Lake → Astoria River →（原 Astoria 步道口，现封闭）",
+    "startPoint": "Portal Creek Trailhead（Marmot Road）",
+    "endPoint": "Astoria Trailhead（Edith Cavell Road）"
+  },
+  "trail": {
+    "type": "多点进出",
+    "summary": "Jasper 马蹄形山谷线 43.1 km，Amethyst Lake 与 Ramparts 岩壁是主角。"
+  },
+  "intensity": {
+    "distanceKm": 43.1,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 2,
+    "daysMax": 3,
+    "maxAltitudeM": 2205,
+    "difficulty": 3,
+    "difficultyRationale": "官方 43.1 km 单程、2–3 天；Maccarib Pass 2,205 m 是最高点。谷内以泥泞与蚊虫出名，无技术难度但负重与天气要求高。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 2012,
+      "maxAltM": null,
+      "distanceKm": 19.6,
+      "ascentM": null,
+      "campName": "Maccarib",
+      "note": "官方：Portal Creek 步道口 1,480 m→Maccarib 营地 19.6 km、2,012 m。"
+    },
+    {
+      "day": 2,
+      "campAltM": 1985,
+      "maxAltM": 2205,
+      "distanceKm": 3.4,
+      "ascentM": null,
+      "campName": "Amethyst",
+      "note": "Maccarib→Maccarib Pass（2,205 m，上升 7.1 km 的后段）→下降 3.8 km→Portal 营地 1,979 m→Amethyst 另 3.4 km；官方给 Maccarib→Amethyst 3.4 km。"
+    },
+    {
+      "day": 3,
+      "campAltM": 1690,
+      "maxAltM": 2080,
+      "distanceKm": 20.1,
+      "ascentM": null,
+      "campName": "出山（Astoria 方向，当前封闭）/ 返回 Portal",
+      "note": "Amethyst 20.1 km→Astoria 营地 1,690 m（官方里程）；因 Edith Cavell Road 封闭，实际须原路返回 Portal Creek。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      8,
+      9
+    ],
+    "okMonths": [
+      7
+    ],
+    "closedMonths": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "note": "官方：11/1–5/15 全面禁入（驯鹿冬季栖息地）；官方称晚夏与秋季最佳，谷内以泥泞与蚊虫著称。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Backcountry Camping Permit",
+      "国家公园门票"
+    ],
+    "how": "在 Parks Canada 预订系统（reservations.pc.gc.ca）或电话 1-877-737-3783 预订指定营地，须持国家公园露营许可与门票；营地按夜计费。2027 季 backcountry 预订于 2027-01-27 08:00 ABT 开放（2026 季已结束）。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "Backcountry Camping Permit",
+        "mandatory": true,
+        "free": false,
+        "cost": "$15/人/夜",
+        "where": "Parks Canada 预订系统 / Jasper 游客中心",
+        "leadTime": "2027 季预订 2027-01-27 08:00 ABT 开放；2026 季已结束",
+        "materials": [
+          "Parks Canada 账号",
+          "营地与日期",
+          "国家公园门票"
+        ],
+        "ageLimit": null,
+        "note": "仅限指定营地；须持许可与门票。官方营地共 7 个（Astoria 4、Switchback 8、Clitheroe 8、Surprise Point 4、Amethyst 8、Maccarib 8、Portal 4 营位）。",
+        "sourceUrl": "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry"
+      }
+    ],
+    "status": "seasonal_closed",
+    "statusNote": "驯鹿保护季：11/1–5/15（含）Tonquin 驯鹿区全面禁入，官方明确 closed 的范围含 Cavell Road、Tonquin Valley、Astoria-Portal Creek Trail (105)、Whistlers Creek 与 Whistlers Trail (5)；5/16 重开。",
+    "statusSourceUrl": "https://parks.canada.ca/pn-np/ab/jasper/nature/conservation/retablissement-caribou-recovery/mesuresap-bcactions",
+    "note": "另有一条长期封闭：Edith Cavell Road 因 2024 年山火损毁「closed until further notice」，Astoria 步道口不可达，只能从 Portal Creek 进出。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 15
+      },
+      "reason": "驯鹿保护季：Tonquin 驯鹿群冬季栖息地全面禁入，官方列明关闭 Cavell Road、Tonquin Valley、Astoria-Portal Creek Trail (105)、Whistlers Creek 与 Whistlers Trail (5)；5/16 重开。",
+      "sourceUrl": "https://parks.canada.ca/pn-np/ab/jasper/nature/conservation/retablissement-caribou-recovery/mesuresap-bcactions",
+      "scope": "Tonquin 驯鹿区全域"
+    },
+    {
+      "level": "blocked",
+      "span": {
+        "type": "dates",
+        "from": "2024-07-25",
+        "to": null
+      },
+      "reason": "Edith Cavell Road 因 2024 年山火损毁，官方 2025 版步道指南与地图标注「closed until further notice」，Astoria 步道口不可达，须改用 Portal Creek 步道口。起算日按 2024 年 7 月 Jasper 大火记，官方未给具体封路日期。",
+      "sourceUrl": "https://pcweb2.azureedge.net/-/media/pn-np/ab/jasper/WET4/pdf/activ/guides-maps/backcountry-guide/tonquin/Tonquin-backcountry-guide-EN_2025.pdf",
+      "scope": "Astoria 步道口与 Cavell Road"
+    }
+  ],
+  "geometry": {
+    "quality": "osm_waypoints",
+    "track": [
+      [
+        52.73384,
+        -118.15919
+      ],
+      [
+        52.70399,
+        -118.20017
+      ],
+      [
+        52.7192,
+        -118.18855
+      ],
+      [
+        52.71968,
+        -118.18967
+      ],
+      [
+        52.72011,
+        -118.19105
+      ],
+      [
+        52.7205,
+        -118.19227
+      ],
+      [
+        52.72088,
+        -118.19374
+      ],
+      [
+        52.72104,
+        -118.1952
+      ],
+      [
+        52.72151,
+        -118.19659
+      ],
+      [
+        52.72197,
+        -118.19815
+      ],
+      [
+        52.72205,
+        -118.19952
+      ],
+      [
+        52.7222,
+        -118.20106
+      ],
+      [
+        52.72245,
+        -118.2027
+      ],
+      [
+        52.72216,
+        -118.20418
+      ],
+      [
+        52.72246,
+        -118.2057
+      ],
+      [
+        52.72261,
+        -118.20672
+      ],
+      [
+        52.72254,
+        -118.20844
+      ],
+      [
+        52.72216,
+        -118.20982
+      ],
+      [
+        52.72196,
+        -118.21117
+      ],
+      [
+        52.72215,
+        -118.21262
+      ],
+      [
+        52.72238,
+        -118.21412
+      ],
+      [
+        52.72256,
+        -118.21603
+      ],
+      [
+        52.72259,
+        -118.2173
+      ],
+      [
+        52.72294,
+        -118.2185
+      ],
+      [
+        52.72351,
+        -118.21973
+      ],
+      [
+        52.72376,
+        -118.22116
+      ],
+      [
+        52.72375,
+        -118.22287
+      ],
+      [
+        52.7236,
+        -118.2242
+      ],
+      [
+        52.72373,
+        -118.2257
+      ],
+      [
+        52.72382,
+        -118.22726
+      ],
+      [
+        52.72348,
+        -118.22868
+      ],
+      [
+        52.7238,
+        -118.23008
+      ],
+      [
+        52.7241,
+        -118.23167
+      ],
+      [
+        52.72414,
+        -118.23316
+      ],
+      [
+        52.72441,
+        -118.23459
+      ],
+      [
+        52.72483,
+        -118.23595
+      ],
+      [
+        52.72481,
+        -118.23737
+      ],
+      [
+        52.72496,
+        -118.23895
+      ],
+      [
+        52.72519,
+        -118.24046
+      ],
+      [
+        52.72559,
+        -118.24167
+      ],
+      [
+        52.72566,
+        -118.24313
+      ],
+      [
+        52.72554,
+        -118.2444
+      ],
+      [
+        52.72589,
+        -118.24549
+      ],
+      [
+        52.72572,
+        -118.24689
+      ],
+      [
+        52.72607,
+        -118.24812
+      ],
+      [
+        52.72636,
+        -118.24966
+      ],
+      [
+        52.72672,
+        -118.25023
+      ],
+      [
+        52.72736,
+        -118.25148
+      ],
+      [
+        52.72778,
+        -118.25293
+      ],
+      [
+        52.72798,
+        -118.25446
+      ],
+      [
+        52.72834,
+        -118.25568
+      ],
+      [
+        52.72839,
+        -118.25727
+      ],
+      [
+        52.7289,
+        -118.25847
+      ],
+      [
+        52.7294,
+        -118.25982
+      ],
+      [
+        52.72936,
+        -118.26135
+      ],
+      [
+        52.72943,
+        -118.26279
+      ],
+      [
+        52.72936,
+        -118.2642
+      ],
+      [
+        52.72886,
+        -118.26548
+      ],
+      [
+        52.72813,
+        -118.26621
+      ],
+      [
+        52.72755,
+        -118.26738
+      ],
+      [
+        52.72702,
+        -118.26844
+      ],
+      [
+        52.72643,
+        -118.26954
+      ],
+      [
+        52.72564,
+        -118.27034
+      ],
+      [
+        52.72482,
+        -118.27098
+      ],
+      [
+        52.72391,
+        -118.27142
+      ],
+      [
+        52.72322,
+        -118.27235
+      ],
+      [
+        52.72228,
+        -118.27254
+      ],
+      [
+        52.7214,
+        -118.27277
+      ],
+      [
+        52.72051,
+        -118.27219
+      ],
+      [
+        52.71958,
+        -118.27179
+      ],
+      [
+        52.7187,
+        -118.27147
+      ],
+      [
+        52.71783,
+        -118.27122
+      ],
+      [
+        52.71691,
+        -118.27086
+      ],
+      [
+        52.71605,
+        -118.27044
+      ],
+      [
+        52.71505,
+        -118.26998
+      ],
+      [
+        52.71376,
+        -118.26963
+      ],
+      [
+        52.71329,
+        -118.26963
+      ],
+      [
+        52.71241,
+        -118.26935
+      ],
+      [
+        52.71143,
+        -118.2692
+      ],
+      [
+        52.71059,
+        -118.26918
+      ],
+      [
+        52.70929,
+        -118.26851
+      ],
+      [
+        52.70878,
+        -118.26834
+      ],
+      [
+        52.70785,
+        -118.26821
+      ],
+      [
+        52.70693,
+        -118.26748
+      ],
+      [
+        52.70602,
+        -118.26754
+      ],
+      [
+        52.70524,
+        -118.26759
+      ],
+      [
+        52.70466,
+        -118.26691
+      ],
+      [
+        52.70392,
+        -118.26594
+      ],
+      [
+        52.70391,
+        -118.26739
+      ],
+      [
+        52.70296,
+        -118.26747
+      ],
+      [
+        52.70183,
+        -118.26765
+      ],
+      [
+        52.70107,
+        -118.26786
+      ],
+      [
+        52.70013,
+        -118.26798
+      ],
+      [
+        52.69933,
+        -118.26723
+      ],
+      [
+        52.69835,
+        -118.26629
+      ],
+      [
+        52.69773,
+        -118.26558
+      ],
+      [
+        52.69692,
+        -118.26444
+      ],
+      [
+        52.69559,
+        -118.26292
+      ],
+      [
+        52.69544,
+        -118.2628
+      ],
+      [
+        52.69472,
+        -118.26184
+      ],
+      [
+        52.69411,
+        -118.26069
+      ],
+      [
+        52.69328,
+        -118.25936
+      ],
+      [
+        52.69281,
+        -118.25846
+      ],
+      [
+        52.69207,
+        -118.25756
+      ],
+      [
+        52.69142,
+        -118.25636
+      ],
+      [
+        52.69081,
+        -118.25496
+      ],
+      [
+        52.69036,
+        -118.25386
+      ],
+      [
+        52.68987,
+        -118.25198
+      ],
+      [
+        52.68956,
+        -118.25098
+      ],
+      [
+        52.68941,
+        -118.24944
+      ],
+      [
+        52.68896,
+        -118.24746
+      ],
+      [
+        52.68893,
+        -118.24658
+      ],
+      [
+        52.68906,
+        -118.24521
+      ],
+      [
+        52.68836,
+        -118.24622
+      ],
+      [
+        52.68758,
+        -118.247
+      ],
+      [
+        52.68672,
+        -118.24642
+      ],
+      [
+        52.68586,
+        -118.24618
+      ],
+      [
+        52.68511,
+        -118.24664
+      ],
+      [
+        52.68443,
+        -118.24723
+      ],
+      [
+        52.6837,
+        -118.24823
+      ],
+      [
+        52.68261,
+        -118.24826
+      ],
+      [
+        52.68183,
+        -118.24825
+      ],
+      [
+        52.68089,
+        -118.24855
+      ],
+      [
+        52.67988,
+        -118.24914
+      ],
+      [
+        52.67907,
+        -118.24864
+      ],
+      [
+        52.67841,
+        -118.24791
+      ],
+      [
+        52.67739,
+        -118.24653
+      ],
+      [
+        52.67699,
+        -118.24586
+      ],
+      [
+        52.67612,
+        -118.24567
+      ],
+      [
+        52.67561,
+        -118.24459
+      ],
+      [
+        52.675,
+        -118.24349
+      ],
+      [
+        52.67433,
+        -118.24259
+      ],
+      [
+        52.67375,
+        -118.2416
+      ],
+      [
+        52.67288,
+        -118.24131
+      ],
+      [
+        52.67198,
+        -118.24115
+      ],
+      [
+        52.67105,
+        -118.24092
+      ],
+      [
+        52.6702,
+        -118.24087
+      ],
+      [
+        52.6693,
+        -118.24046
+      ],
+      [
+        52.66858,
+        -118.24004
+      ],
+      [
+        52.66768,
+        -118.24024
+      ],
+      [
+        52.66711,
+        -118.24115
+      ],
+      [
+        52.66645,
+        -118.24218
+      ],
+      [
+        52.6658,
+        -118.24314
+      ],
+      [
+        52.66499,
+        -118.24408
+      ],
+      [
+        52.66488,
+        -118.24491
+      ],
+      [
+        52.66542,
+        -118.2462
+      ],
+      [
+        52.66569,
+        -118.24767
+      ],
+      [
+        52.66546,
+        -118.2489
+      ],
+      [
+        52.66558,
+        -118.25019
+      ],
+      [
+        52.66561,
+        -118.25141
+      ],
+      [
+        52.66536,
+        -118.25299
+      ],
+      [
+        52.67285,
+        -118.26118
+      ],
+      [
+        52.71053,
+        -118.23124
+      ],
+      [
+        52.67841,
+        -118.20105
+      ],
+      [
+        52.70799,
+        -118.14209
+      ],
+      [
+        52.70252,
+        -118.05998
+      ]
+    ],
+    "waypoints": [
+      {
+        "name": "Portal",
+        "lat": 52.73384,
+        "lon": -118.15919,
+        "altitudeM": 1967,
+        "kind": "camp",
+        "day": 1,
+        "osmId": "node/9968961619",
+        "note": "OSM 名称：Portal Campground"
+      },
+      {
+        "name": "Maccarib",
+        "lat": 52.70399,
+        "lon": -118.20017,
+        "altitudeM": 2627,
+        "kind": "camp",
+        "day": 1,
+        "osmId": "node/2698521583",
+        "note": "OSM 名称：Mount Maccarib"
+      },
+      {
+        "name": "Amethyst",
+        "lat": 52.7039,
+        "lon": -118.26605,
+        "altitudeM": 1979,
+        "kind": "camp",
+        "day": 2,
+        "osmId": "node/6653485385",
+        "note": "OSM 名称：Amethyst Campground"
+      },
+      {
+        "name": "Surprise Point",
+        "lat": 52.67285,
+        "lon": -118.26118,
+        "altitudeM": 2365,
+        "kind": "camp",
+        "day": 2,
+        "osmId": "node/2698521682",
+        "note": null
+      },
+      {
+        "name": "Clitheroe",
+        "lat": 52.71053,
+        "lon": -118.23124,
+        "altitudeM": 2729,
+        "kind": "camp",
+        "day": 2,
+        "osmId": "node/2698521548",
+        "note": "OSM 名称：Mount Clitheroe"
+      },
+      {
+        "name": "Switchback",
+        "lat": 52.67841,
+        "lon": -118.20105,
+        "altitudeM": 2063,
+        "kind": "camp",
+        "day": 2,
+        "osmId": "node/9012773771",
+        "note": "OSM 名称：Switchback Campground"
+      },
+      {
+        "name": "Astoria",
+        "lat": 52.70799,
+        "lon": -118.14209,
+        "altitudeM": 2343,
+        "kind": "camp",
+        "day": 3,
+        "osmId": "node/3705066106",
+        "note": "OSM 名称：Astoria Pass"
+      },
+      {
+        "name": "Astoria Trailhead",
+        "lat": 52.70252,
+        "lon": -118.05998,
+        "altitudeM": 1731,
+        "kind": "end",
+        "day": null,
+        "osmId": "node/13799832260",
+        "note": null
+      }
+    ],
+    "elevation": [
+      {
+        "km": 0,
+        "altM": 1967
+      },
+      {
+        "km": 4.3,
+        "altM": 2627
+      },
+      {
+        "km": 6.2,
+        "altM": 2203
+      },
+      {
+        "km": 6.4,
+        "altM": 2194
+      },
+      {
+        "km": 6.7,
+        "altM": 2188
+      },
+      {
+        "km": 7,
+        "altM": 2170
+      },
+      {
+        "km": 7.3,
+        "altM": 2135
+      },
+      {
+        "km": 7.7,
+        "altM": 2126
+      },
+      {
+        "km": 7.9,
+        "altM": 2105
+      },
+      {
+        "km": 8.2,
+        "altM": 2100
+      },
+      {
+        "km": 8.5,
+        "altM": 2082
+      },
+      {
+        "km": 8.9,
+        "altM": 2072
+      },
+      {
+        "km": 9.2,
+        "altM": 2064
+      },
+      {
+        "km": 9.5,
+        "altM": 2051
+      },
+      {
+        "km": 9.8,
+        "altM": 2042
+      },
+      {
+        "km": 10.1,
+        "altM": 2036
+      },
+      {
+        "km": 10.4,
+        "altM": 2034
+      },
+      {
+        "km": 10.7,
+        "altM": 2035
+      },
+      {
+        "km": 11,
+        "altM": 2032
+      },
+      {
+        "km": 11.3,
+        "altM": 2023
+      },
+      {
+        "km": 11.6,
+        "altM": 2014
+      },
+      {
+        "km": 11.9,
+        "altM": 2006
+      },
+      {
+        "km": 12.2,
+        "altM": 2008
+      },
+      {
+        "km": 12.5,
+        "altM": 1995
+      },
+      {
+        "km": 12.8,
+        "altM": 1985
+      },
+      {
+        "km": 13.1,
+        "altM": 1979
+      },
+      {
+        "km": 13.4,
+        "altM": 1971
+      },
+      {
+        "km": 13.7,
+        "altM": 1981
+      },
+      {
+        "km": 14,
+        "altM": 1983
+      },
+      {
+        "km": 14.3,
+        "altM": 1980
+      },
+      {
+        "km": 14.7,
+        "altM": 1977
+      },
+      {
+        "km": 15,
+        "altM": 1973
+      },
+      {
+        "km": 15.3,
+        "altM": 1978
+      },
+      {
+        "km": 15.6,
+        "altM": 1975
+      },
+      {
+        "km": 15.9,
+        "altM": 1975
+      },
+      {
+        "km": 16.2,
+        "altM": 1974
+      },
+      {
+        "km": 16.5,
+        "altM": 1985
+      },
+      {
+        "km": 16.8,
+        "altM": 1976
+      },
+      {
+        "km": 17.1,
+        "altM": 1972
+      },
+      {
+        "km": 17.4,
+        "altM": 1976
+      },
+      {
+        "km": 17.7,
+        "altM": 1979
+      },
+      {
+        "km": 18,
+        "altM": 1976
+      },
+      {
+        "km": 18.3,
+        "altM": 1969
+      },
+      {
+        "km": 18.6,
+        "altM": 1972
+      },
+      {
+        "km": 18.9,
+        "altM": 1973
+      },
+      {
+        "km": 19.2,
+        "altM": 1970
+      },
+      {
+        "km": 19.5,
+        "altM": 1957
+      },
+      {
+        "km": 19.9,
+        "altM": 1913
+      },
+      {
+        "km": 20.1,
+        "altM": 1872
+      },
+      {
+        "km": 20.4,
+        "altM": 1879
+      },
+      {
+        "km": 20.8,
+        "altM": 1846
+      },
+      {
+        "km": 21.1,
+        "altM": 1846
+      },
+      {
+        "km": 21.4,
+        "altM": 1837
+      },
+      {
+        "km": 21.7,
+        "altM": 1846
+      },
+      {
+        "km": 22.9,
+        "altM": 2365
+      },
+      {
+        "km": 27.6,
+        "altM": 2729
+      },
+      {
+        "km": 31.7,
+        "altM": 2063
+      },
+      {
+        "km": 36.9,
+        "altM": 2343
+      },
+      {
+        "km": 42.4,
+        "altM": 1731
+      }
+    ],
+    "attribution": "轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © SRTM 30m（opentopodata.org）",
+    "osmIds": [
+      "node/9968961619",
+      "node/2698521583",
+      "node/6653485385",
+      "node/2698521682",
+      "node/2698521548",
+      "node/9012773771",
+      "node/3705066106",
+      "node/13799832260"
+    ],
+    "sources": [],
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "terrain": {
+      "bbox": [
+        52.64936,
+        -118.29979,
+        52.74936,
+        -118.03296
+      ],
+      "nx": 26,
+      "ny": 16,
+      "alts": [
+        2786,
+        2554,
+        2383,
+        2469,
+        2649,
+        1972,
+        1924,
+        2113,
+        2438,
+        2283,
+        1963,
+        2085,
+        2195,
+        2370,
+        2735,
+        2288,
+        2052,
+        2445,
+        2384,
+        2078,
+        2150,
+        2258,
+        2689,
+        2844,
+        2292,
+        2373,
+        2995,
+        2786,
+        2348,
+        2094,
+        2107,
+        1975,
+        1865,
+        2073,
+        2124,
+        2124,
+        1955,
+        1996,
+        2177,
+        2233,
+        2296,
+        2666,
+        2227,
+        2058,
+        2141,
+        2031,
+        2155,
+        2375,
+        2291,
+        2811,
+        2405,
+        2360,
+        2710,
+        2333,
+        2055,
+        1933,
+        1924,
+        1831,
+        1816,
+        1946,
+        1838,
+        1831,
+        1806,
+        1773,
+        1909,
+        2098,
+        2572,
+        3054,
+        2551,
+        2125,
+        1964,
+        2027,
+        2325,
+        2355,
+        2888,
+        2981,
+        2478,
+        2449,
+        2696,
+        2398,
+        2216,
+        2305,
+        1968,
+        1880,
+        1848,
+        1780,
+        1756,
+        1775,
+        1776,
+        1782,
+        1710,
+        1909,
+        2300,
+        2619,
+        2006,
+        2003,
+        1919,
+        2119,
+        2566,
+        2780,
+        3053,
+        2956,
+        2715,
+        2491,
+        2220,
+        2846,
+        2268,
+        2110,
+        2090,
+        1958,
+        1905,
+        1886,
+        1923,
+        2002,
+        2044,
+        2013,
+        1834,
+        1719,
+        1807,
+        1886,
+        2047,
+        1822,
+        1944,
+        2327,
+        2593,
+        2524,
+        2383,
+        2250,
+        1841,
+        2093,
+        2425,
+        2464,
+        2002,
+        1968,
+        1971,
+        1966,
+        1981,
+        2005,
+        2090,
+        2143,
+        2164,
+        2264,
+        2163,
+        1856,
+        1723,
+        1666,
+        1664,
+        1682,
+        1753,
+        1973,
+        2394,
+        2853,
+        2543,
+        1794,
+        1917,
+        2100,
+        2798,
+        2198,
+        2014,
+        1967,
+        1967,
+        1991,
+        2038,
+        2122,
+        2225,
+        2337,
+        2453,
+        2636,
+        2502,
+        1962,
+        1952,
+        1879,
+        1827,
+        1687,
+        1626,
+        1710,
+        1904,
+        2086,
+        2043,
+        1778,
+        1991,
+        2077,
+        2170,
+        2104,
+        1967,
+        1972,
+        1981,
+        2051,
+        2140,
+        2224,
+        2242,
+        2324,
+        2343,
+        2256,
+        2091,
+        2137,
+        2368,
+        2059,
+        2029,
+        2061,
+        1816,
+        1625,
+        1647,
+        1799,
+        1816,
+        1811,
+        1958,
+        2116,
+        2030,
+        1967,
+        1967,
+        1974,
+        2037,
+        2165,
+        2242,
+        2237,
+        2308,
+        2474,
+        2393,
+        2312,
+        2280,
+        2486,
+        2307,
+        2205,
+        2374,
+        2333,
+        2194,
+        1932,
+        1631,
+        1577,
+        1712,
+        1798,
+        1949,
+        2170,
+        2004,
+        1969,
+        1967,
+        1985,
+        2097,
+        2310,
+        2532,
+        2695,
+        2392,
+        2343,
+        2463,
+        2253,
+        2220,
+        2266,
+        2298,
+        2303,
+        2562,
+        2403,
+        2245,
+        2364,
+        1830,
+        1579,
+        1597,
+        1729,
+        1892,
+        2059,
+        1950,
+        1984,
+        1967,
+        1998,
+        2157,
+        2283,
+        2314,
+        2225,
+        2205,
+        2287,
+        2321,
+        2184,
+        2128,
+        2152,
+        2186,
+        2242,
+        2413,
+        2493,
+        2597,
+        2502,
+        2021,
+        1682,
+        1549,
+        1670,
+        1784,
+        2000,
+        1926,
+        1958,
+        1972,
+        2032,
+        2146,
+        2102,
+        2078,
+        2072,
+        2103,
+        2141,
+        2220,
+        2302,
+        2113,
+        2073,
+        2220,
+        2348,
+        2141,
+        2267,
+        2389,
+        2462,
+        2013,
+        1792,
+        1555,
+        1579,
+        1734,
+        1936,
+        1930,
+        1938,
+        1968,
+        1997,
+        2026,
+        2059,
+        2113,
+        2153,
+        2208,
+        2251,
+        2390,
+        2284,
+        2150,
+        1989,
+        2275,
+        2082,
+        2223,
+        2599,
+        2377,
+        2211,
+        2179,
+        1926,
+        1618,
+        1532,
+        1702,
+        2004,
+        1897,
+        1936,
+        1982,
+        2066,
+        2166,
+        2221,
+        2196,
+        2238,
+        2284,
+        2330,
+        2367,
+        2287,
+        2258,
+        2036,
+        1989,
+        2091,
+        2518,
+        2592,
+        2691,
+        2407,
+        2165,
+        1926,
+        1700,
+        1466,
+        1642,
+        1974,
+        1891,
+        1934,
+        2014,
+        2163,
+        2302,
+        2368,
+        2290,
+        2290,
+        2450,
+        2565,
+        2681,
+        2413,
+        2339,
+        2349,
+        1922,
+        2057,
+        2083,
+        2386,
+        2469,
+        2299,
+        2313,
+        2034,
+        1818,
+        1468,
+        1580,
+        1902,
+        1871,
+        1923,
+        2035,
+        2203,
+        2248,
+        2322,
+        2416,
+        2378,
+        2551,
+        2708,
+        2283,
+        2183,
+        2191,
+        2543,
+        2174,
+        1905,
+        1999,
+        2466,
+        2237,
+        2341,
+        2269,
+        2137,
+        1873,
+        1465,
+        1501,
+        1851
+      ],
+      "source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）"
+    }
+  },
+  "access": {
+    "nearestCity": "Jasper, AB",
+    "nearestAirport": "Edmonton International Airport (YEG)",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": true,
+    "note": "Portal Creek 步道口在 Marmot Road（距 Jasper 约 16 km）；因 Astoria 端封闭，原本的「一头进一头出」需改为原路往返或安排接驳。官方未给车程小时数。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Portal",
+        "altitudeM": 1979,
+        "water": "溪水，需过滤",
+        "condition": "4 营位、桶式旱厕、食物柜；Portal Creek 步道口 8.7 km",
+        "hasLodge": false
+      },
+      {
+        "day": 1,
+        "name": "Maccarib",
+        "altitudeM": 2012,
+        "water": "溪水，需过滤",
+        "condition": "8 营位、桶式旱厕、食物柜；树线视野",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Amethyst",
+        "altitudeM": 1985,
+        "water": "Amethyst Lake 水，需过滤",
+        "condition": "8 营位、桶式旱厕、食物柜；谷内最居中、最热门",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Surprise Point",
+        "altitudeM": 1978,
+        "water": "湖水，需过滤",
+        "condition": "4 营位、桶式旱厕、食物柜；Ramparts 山脚",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Clitheroe",
+        "altitudeM": 2080,
+        "water": "溪水，需过滤",
+        "condition": "8 营位、桶式旱厕、食物柜；可作 Eremite Valley 基地",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Switchback",
+        "altitudeM": 2067,
+        "water": "溪水，需过滤",
+        "condition": "8 营位、王座式旱厕、食物柜",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Astoria",
+        "altitudeM": 1690,
+        "water": "Astoria River 水，需过滤",
+        "condition": "4 营位、王座式旱厕、食物柜；当前因 Cavell Road 封闭不可达",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Wates-Gibson Hut（ACC）",
+        "altitudeM": null,
+        "water": "需处理",
+        "condition": "Alpine Club of Canada 小屋，Amethyst 南侧 8.3 km；另行向 ACC 预订",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "无补给点；Jasper 镇是最近补给地。",
+    "waterSources": "Portal Creek、Maccarib Creek、Amethyst Lake、Astoria River 沿线；全部需过滤或煮沸。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "原路返回 Portal Creek 步道口（当前唯一可行出口）",
+      "经 Chrome Lake / Eremite Valley 支线回 Amethyst（环路，维护较差）",
+      "Astoria 方向下撤（当前因 Cavell Road 封闭不可用）"
+    ],
+    "nearestHospital": "Jasper 健康中心（Seton-Jasper Healthcare Centre）",
+    "rescueNote": "Parks Canada 负责搜救；谷内无手机信号，灰熊与黑熊活动频繁，须结组、带防熊喷雾、食物存柜。",
+    "satelliteRequired": true,
+    "signalCoverage": "除 Portal 步道口外基本无信号"
+  },
+  "experience": {
+    "highlights": [
+      "Amethyst Lake 与 Ramparts 岩壁的倒影",
+      "Maccarib Pass 的高山草甸",
+      "Wates-Gibson Hut 的 ACC 小屋文化",
+      "Eremite Valley 与 Moat Lake 的日行支线"
+    ],
+    "photographySpots": [
+      "Amethyst Lake 湖畔",
+      "Maccarib Pass 望 Tonquin Valley",
+      "Surprise Point 望 Ramparts",
+      "Chrome Lake"
+    ],
+    "gearEssential": [
+      "防熊喷雾",
+      "防水靴（谷内极泥泞）",
+      "蚊虫防护（7 月）",
+      "净水器",
+      "防风防雨外层"
+    ],
+    "suitableFor": [
+      "有 2–3 天负重经验者",
+      "能接受泥泞与蚊虫的人",
+      "想在落基山看湖与岩壁的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Tonquin Valley Trail - Jasper National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/sugg-sentiers_trip-ideas/Tonquin",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Tonquin Valley Backcountry Guide (PDF, 2025)",
+        "url": "https://pcweb2.azureedge.net/-/media/pn-np/ab/jasper/WET4/pdf/activ/guides-maps/backcountry-guide/tonquin/Tonquin-backcountry-guide-EN_2025.pdf",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": "2025-01-01",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Seasonal closures for caribou conservation - Jasper National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/jasper/nature/conservation/retablissement-caribou-recovery/mesuresap-bcactions",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry camping - Jasper National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Fees - Jasper National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/jasper/visit/tarifs-fees",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Trail conditions - Jasper National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/experience/sentiers-trails/etat-sentiers-trail-conditions",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry camping reservations - Jasper National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/reservations",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Tonquin Valley Backpacking From The Wates Gibson Hut",
+        "url": "https://www.jasper.travel/experiences/tonquin-valley-wates-gibson-hut",
+        "site": "Tourism Jasper",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "距离、逐营地里程与营地海拔全部取 Parks Canada 官方 Tonquin 页与 2025 版官方指南（43.1 km、Maccarib Pass 2,205 m、7 个营地与其 UTM 坐标）。当前状态取驯鹿保护页：11/1–5/15 全域禁入，故 2026-11-22 记 seasonal_closed。**Astoria 端长期封闭**：Edith Cavell Road 因 2024 年山火「until further notice」关闭，官方指南明确「Astoria trailhead is not accessible. Use Portal Creek trailhead.」；该窗口的起算日 2024-07-25 是按下令时间记的近似值，官方未给具体日期。Edith Cavell Road 通常开放期为 6 月底–10/15（官方页），但 2026 季受火灾影响未恢复。",
+    "crowdLevel": "many",
+    "crowdNote": "Amethyst 是谷内最热门营地，夏季周末与长周末需开售即订；Portal 端进出使前 8.7 km 人流更集中。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.distanceKm": "high",
+      "intensity.maxAltitudeM": "high",
+      "logistics.camps": "high",
+      "permit.status": "high",
+      "windows": "medium",
+      "altitudeProfile": "medium"
+    },
+    "needsReview": true
+  },
+  "photos": []
+}

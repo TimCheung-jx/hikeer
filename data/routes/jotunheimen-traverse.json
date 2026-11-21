@@ -1,0 +1,1195 @@
+{
+  "id": "jotunheimen-traverse",
+  "name": "约通黑门穿越（Jotunheimen traverse）",
+  "aliases": [
+    "Jotunheimen",
+    "Historic Trail Jotunheimen",
+    "约通黑门历史路线",
+    "Gjendesheim–Fondsbu"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "挪威·内陆郡（Innlandet）",
+    "area": "Gjendesheim → Fondsbu（Eidsbugarden），经 Memurubu、Gjendebu、Torfinnsbu",
+    "startPoint": "Gjendesheim",
+    "endPoint": "Fondsbu（Eidsbugarden）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "挪威巨人之家四天山屋穿越，翻越 Besseggen 山脊"
+  },
+  "intensity": {
+    "distanceKm": 59,
+    "totalAscentM": 3209,
+    "totalDescentM": null,
+    "daysMin": 4,
+    "daysMax": 4,
+    "maxAltitudeM": null,
+    "difficulty": 4,
+    "difficultyRationale": "DNT 官方将其定为 Red/Challenging：59 km、4 天、累计爬升 3,209 m，第 1 天翻越 Besseggen 山脊（暴露、需手脚并用），第 2 天经 Bukkelægeret 铁链段；每日 10–22 km，需山屋住宿与渡船接驳安排。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 13,
+      "ascentM": 800,
+      "campName": "Memurubu",
+      "note": "Gjendesheim→Besseggen 山脊→Memurubu，官方 13 km、+800 m；Besseggen 段暴露，需手脚并用。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 10,
+      "ascentM": null,
+      "campName": "Gjendebu",
+      "note": "Memurubu→Gjendebu，官方 10 km，经 Bukkelægeret 铁链与陡坡段。"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 15,
+      "ascentM": null,
+      "campName": "Torfinnsbu",
+      "note": "Gjendebu→Torfinnsbu，官方 15 km，沿 Gjende 湖西岸/山谷。"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 22,
+      "ascentM": null,
+      "campName": "Fondsbu（Eidsbugarden）",
+      "note": "Torfinnsbu→Fondsbu，官方 22 km，最长一天，终点有巴士/船。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8
+    ],
+    "okMonths": [
+      6,
+      9
+    ],
+    "closedMonths": [],
+    "note": "官方季节 6–10 月；DNT 山屋多在 6 月中–9 月底营业，Besseggen 渡船季通常 6 月初–9 月底。10 月后山屋关闭、积雪，需自备帐篷与雪具。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": "无需许可；必须提前预订 DNT 山屋床位（会员价），并预订 Gjende 湖渡船（Besseggen 段常以船接驳）。Jotunheimen 国家公园内遵守露营规则（距山屋/湖岸一定距离）。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [],
+    "status": "open",
+    "statusNote": "2026-11-22 核查：DNT 官方页面未发布封闭公告；线路为红标山径，季节 6–10 月，山屋关闭期仍可通行但需自给自足。",
+    "statusSourceUrl": "https://www.dnt.no/en/About-DNT/english/tour-suggestions/summer/historic-trail-jotunheimen/",
+    "note": "DNT 另有一条「MASSIV Jotunheimen」66.1 km/4 天（Sognefjellshytta→Slettningsbu，+2,796 m，7–9 月），与本条 59 km 历史路线不同，勿混淆。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 10,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "DNT 山屋关闭、高段积雪，Besseggen 山脊在湿滑/结冰时危险；此窗口需帐篷与冬季装备，不属常规徒步季。",
+      "sourceUrl": "https://www.dnt.no/en/About-DNT/english/tour-suggestions/summer/historic-trail-jotunheimen/",
+      "scope": "山屋与高段"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 15
+      },
+      "reason": "Besseggen 与山屋的绝对高峰，渡船与床位需提前数月预订；午后雷暴时山脊暴露。",
+      "sourceUrl": "https://www.dnt.no/hytter/betjente/gjendesheim/besseggen/",
+      "scope": "Besseggen 段"
+    }
+  ],
+  "geometry": {
+    "quality": "osm_routed",
+    "track": [
+      [
+        61.49047,
+        8.63398
+      ],
+      [
+        61.49047,
+        8.63398
+      ],
+      [
+        61.4893,
+        8.63517
+      ],
+      [
+        61.48862,
+        8.63523
+      ],
+      [
+        61.48778,
+        8.63518
+      ],
+      [
+        61.48701,
+        8.63431
+      ],
+      [
+        61.48605,
+        8.63257
+      ],
+      [
+        61.48503,
+        8.62949
+      ],
+      [
+        61.48366,
+        8.62414
+      ],
+      [
+        61.48275,
+        8.61974
+      ],
+      [
+        61.48081,
+        8.61057
+      ],
+      [
+        61.47846,
+        8.6017
+      ],
+      [
+        61.47649,
+        8.59405
+      ],
+      [
+        61.4742,
+        8.58606
+      ],
+      [
+        61.47174,
+        8.57637
+      ],
+      [
+        61.46925,
+        8.56676
+      ],
+      [
+        61.46581,
+        8.55319
+      ],
+      [
+        61.46253,
+        8.54013
+      ],
+      [
+        61.4593,
+        8.52748
+      ],
+      [
+        61.45715,
+        8.51894
+      ],
+      [
+        61.45463,
+        8.50917
+      ],
+      [
+        61.45355,
+        8.50531
+      ],
+      [
+        61.45296,
+        8.50129
+      ],
+      [
+        61.45273,
+        8.49912
+      ],
+      [
+        61.45254,
+        8.49687
+      ],
+      [
+        61.45256,
+        8.49665
+      ],
+      [
+        61.4526,
+        8.49658
+      ],
+      [
+        61.45264,
+        8.49654
+      ],
+      [
+        61.45278,
+        8.49653
+      ],
+      [
+        61.45285,
+        8.49653
+      ],
+      [
+        61.45286,
+        8.49651
+      ],
+      [
+        61.4529,
+        8.49647
+      ],
+      [
+        61.45293,
+        8.49641
+      ],
+      [
+        61.45298,
+        8.49637
+      ],
+      [
+        61.45296,
+        8.49626
+      ],
+      [
+        61.45289,
+        8.49557
+      ],
+      [
+        61.45285,
+        8.4951
+      ],
+      [
+        61.45284,
+        8.4948
+      ],
+      [
+        61.4528,
+        8.49462
+      ],
+      [
+        61.45276,
+        8.49445
+      ],
+      [
+        61.45273,
+        8.49429
+      ],
+      [
+        61.45266,
+        8.49354
+      ],
+      [
+        61.45262,
+        8.49319
+      ],
+      [
+        61.45252,
+        8.49258
+      ],
+      [
+        61.45243,
+        8.49204
+      ],
+      [
+        61.45215,
+        8.49063
+      ],
+      [
+        61.45204,
+        8.49025
+      ],
+      [
+        61.45184,
+        8.48976
+      ],
+      [
+        61.45162,
+        8.48936
+      ],
+      [
+        61.45154,
+        8.48882
+      ],
+      [
+        61.45147,
+        8.48851
+      ]
+    ],
+    "waypoints": [
+      {
+        "name": "Memurubu",
+        "lat": 61.49047,
+        "lon": 8.63398,
+        "altitudeM": 987,
+        "kind": "camp",
+        "day": 1,
+        "osmId": "node/281686711",
+        "note": null
+      },
+      {
+        "name": "Gjendebu",
+        "lat": 61.45141,
+        "lon": 8.48857,
+        "altitudeM": 991,
+        "kind": "camp",
+        "day": 2,
+        "osmId": "node/288156091",
+        "note": null
+      }
+    ],
+    "elevation": [
+      {
+        "km": 0,
+        "altM": 987
+      },
+      {
+        "km": 0,
+        "altM": 987
+      },
+      {
+        "km": 0.1,
+        "altM": 984
+      },
+      {
+        "km": 0.2,
+        "altM": 981
+      },
+      {
+        "km": 0.3,
+        "altM": 978
+      },
+      {
+        "km": 0.4,
+        "altM": 999
+      },
+      {
+        "km": 0.6,
+        "altM": 982
+      },
+      {
+        "km": 0.8,
+        "altM": 975
+      },
+      {
+        "km": 1.1,
+        "altM": 982
+      },
+      {
+        "km": 1.3,
+        "altM": 986
+      },
+      {
+        "km": 1.9,
+        "altM": 1046
+      },
+      {
+        "km": 2.4,
+        "altM": 990
+      },
+      {
+        "km": 2.9,
+        "altM": 995
+      },
+      {
+        "km": 3.4,
+        "altM": 1001
+      },
+      {
+        "km": 3.9,
+        "altM": 982
+      },
+      {
+        "km": 4.5,
+        "altM": 1018
+      },
+      {
+        "km": 5.3,
+        "altM": 985
+      },
+      {
+        "km": 6.1,
+        "altM": 986
+      },
+      {
+        "km": 6.9,
+        "altM": 984
+      },
+      {
+        "km": 7.4,
+        "altM": 966
+      },
+      {
+        "km": 8,
+        "altM": 980
+      },
+      {
+        "km": 8.2,
+        "altM": 999
+      },
+      {
+        "km": 8.4,
+        "altM": 1000
+      },
+      {
+        "km": 8.6,
+        "altM": 993
+      },
+      {
+        "km": 8.7,
+        "altM": 998
+      },
+      {
+        "km": 8.7,
+        "altM": 997
+      },
+      {
+        "km": 8.7,
+        "altM": 995
+      },
+      {
+        "km": 8.7,
+        "altM": 994
+      },
+      {
+        "km": 8.7,
+        "altM": 992
+      },
+      {
+        "km": 8.7,
+        "altM": 992
+      },
+      {
+        "km": 8.7,
+        "altM": 991
+      },
+      {
+        "km": 8.7,
+        "altM": 991
+      },
+      {
+        "km": 8.7,
+        "altM": 991
+      },
+      {
+        "km": 8.7,
+        "altM": 991
+      },
+      {
+        "km": 8.8,
+        "altM": 990
+      },
+      {
+        "km": 8.8,
+        "altM": 990
+      },
+      {
+        "km": 8.8,
+        "altM": 988
+      },
+      {
+        "km": 8.8,
+        "altM": 989
+      },
+      {
+        "km": 8.8,
+        "altM": 989
+      },
+      {
+        "km": 8.9,
+        "altM": 989
+      },
+      {
+        "km": 8.9,
+        "altM": 989
+      },
+      {
+        "km": 8.9,
+        "altM": 992
+      },
+      {
+        "km": 8.9,
+        "altM": 993
+      },
+      {
+        "km": 9,
+        "altM": 994
+      },
+      {
+        "km": 9,
+        "altM": 994
+      },
+      {
+        "km": 9.1,
+        "altM": 994
+      },
+      {
+        "km": 9.1,
+        "altM": 994
+      },
+      {
+        "km": 9.1,
+        "altM": 994
+      },
+      {
+        "km": 9.2,
+        "altM": 991
+      },
+      {
+        "km": 9.2,
+        "altM": 991
+      },
+      {
+        "km": 9.2,
+        "altM": 991
+      }
+    ],
+    "attribution": "轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © SRTM 30m（opentopodata.org）",
+    "osmIds": [
+      "node/281686711",
+      "node/288156091"
+    ],
+    "sources": [],
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "terrain": {
+      "bbox": [
+        61.43835,
+        8.46678,
+        61.50359,
+        8.65696
+      ],
+      "nx": 24,
+      "ny": 18,
+      "alts": [
+        1071,
+        1082,
+        1180,
+        1222,
+        1361,
+        1230,
+        1516,
+        1606,
+        1763,
+        1893,
+        1905,
+        1782,
+        1514,
+        1619,
+        1766,
+        1986,
+        2028,
+        1857,
+        1885,
+        1937,
+        1960,
+        1777,
+        1832,
+        1751,
+        1085,
+        1027,
+        1006,
+        1013,
+        1090,
+        1161,
+        1474,
+        1576,
+        1671,
+        1750,
+        1858,
+        1647,
+        1426,
+        1684,
+        1851,
+        1947,
+        1759,
+        1789,
+        1826,
+        1938,
+        2074,
+        2145,
+        2105,
+        2040,
+        1079,
+        1021,
+        1001,
+        987,
+        994,
+        1043,
+        1208,
+        1451,
+        1590,
+        1709,
+        1730,
+        1542,
+        1434,
+        1720,
+        1955,
+        1735,
+        1698,
+        1744,
+        1870,
+        2047,
+        2172,
+        2046,
+        2208,
+        2128,
+        1035,
+        1005,
+        990,
+        986,
+        1002,
+        984,
+        994,
+        1132,
+        1229,
+        1461,
+        1447,
+        1435,
+        1484,
+        1774,
+        1617,
+        1615,
+        1711,
+        1813,
+        2016,
+        2110,
+        2013,
+        1778,
+        1839,
+        2140,
+        1229,
+        1301,
+        1169,
+        1033,
+        986,
+        988,
+        986,
+        994,
+        1019,
+        1112,
+        1169,
+        1185,
+        1542,
+        1490,
+        1532,
+        1620,
+        1751,
+        1824,
+        1881,
+        2034,
+        1752,
+        1719,
+        1729,
+        2036,
+        1456,
+        1479,
+        1452,
+        1427,
+        1228,
+        1015,
+        970,
+        980,
+        984,
+        1004,
+        999,
+        1100,
+        1321,
+        1488,
+        1451,
+        1604,
+        1708,
+        1720,
+        1866,
+        1923,
+        1671,
+        1676,
+        1691,
+        1898,
+        1460,
+        1487,
+        1467,
+        1499,
+        1481,
+        1286,
+        1094,
+        989,
+        981,
+        988,
+        981,
+        970,
+        997,
+        1161,
+        1154,
+        1401,
+        1498,
+        1627,
+        1819,
+        1873,
+        1587,
+        1624,
+        1799,
+        1902,
+        1457,
+        1493,
+        1558,
+        1514,
+        1506,
+        1502,
+        1409,
+        1282,
+        1209,
+        1021,
+        998,
+        985,
+        998,
+        977,
+        1004,
+        1065,
+        1191,
+        1441,
+        1732,
+        1699,
+        1542,
+        1688,
+        1939,
+        1772,
+        1487,
+        1536,
+        1560,
+        1529,
+        1483,
+        1519,
+        1484,
+        1470,
+        1417,
+        1427,
+        1166,
+        999,
+        1012,
+        972,
+        1031,
+        1004,
+        1036,
+        1238,
+        1509,
+        1543,
+        1520,
+        1665,
+        1701,
+        1708,
+        1543,
+        1600,
+        1659,
+        1591,
+        1548,
+        1477,
+        1456,
+        1450,
+        1394,
+        1313,
+        1263,
+        1229,
+        1089,
+        1001,
+        992,
+        987,
+        990,
+        1005,
+        1180,
+        1178,
+        1385,
+        1597,
+        1634,
+        1642,
+        1543,
+        1560,
+        1612,
+        1604,
+        1600,
+        1504,
+        1465,
+        1390,
+        1387,
+        1287,
+        1296,
+        1295,
+        1281,
+        1307,
+        1238,
+        995,
+        985,
+        1002,
+        981,
+        988,
+        1082,
+        1365,
+        1436,
+        1530,
+        1576,
+        1541,
+        1600,
+        1609,
+        1581,
+        1468,
+        1396,
+        1348,
+        1356,
+        1359,
+        1360,
+        1377,
+        1373,
+        1331,
+        1295,
+        1288,
+        1082,
+        982,
+        999,
+        976,
+        1010,
+        1085,
+        1335,
+        1134,
+        1672,
+        1489,
+        1468,
+        1460,
+        1451,
+        1409,
+        1389,
+        1367,
+        1372,
+        1341,
+        1340,
+        1394,
+        1449,
+        1460,
+        1402,
+        1377,
+        1362,
+        1285,
+        1149,
+        980,
+        980,
+        990,
+        1012,
+        983,
+        1708,
+        1574,
+        1558,
+        1477,
+        1369,
+        1369,
+        1347,
+        1302,
+        1255,
+        1237,
+        1257,
+        1320,
+        1409,
+        1452,
+        1331,
+        1154,
+        1093,
+        1084,
+        1101,
+        1076,
+        984,
+        1007,
+        979,
+        1012,
+        1529,
+        1544,
+        1494,
+        1428,
+        1385,
+        1367,
+        1315,
+        1250,
+        1228,
+        1209,
+        1183,
+        1180,
+        1176,
+        1171,
+        1147,
+        1151,
+        1155,
+        1121,
+        1075,
+        1035,
+        1027,
+        1018,
+        1062,
+        1071,
+        1546,
+        1542,
+        1534,
+        1461,
+        1417,
+        1388,
+        1330,
+        1263,
+        1234,
+        1216,
+        1211,
+        1223,
+        1175,
+        1185,
+        1224,
+        1295,
+        1377,
+        1345,
+        1219,
+        1161,
+        1223,
+        1323,
+        1369,
+        1317,
+        1551,
+        1581,
+        1585,
+        1576,
+        1489,
+        1456,
+        1383,
+        1265,
+        1235,
+        1315,
+        1366,
+        1369,
+        1365,
+        1399,
+        1424,
+        1512,
+        1500,
+        1403,
+        1312,
+        1323,
+        1385,
+        1402,
+        1438,
+        1459,
+        1556,
+        1577,
+        1643,
+        1561,
+        1539,
+        1545,
+        1360,
+        1278,
+        1311,
+        1383,
+        1412,
+        1451,
+        1514,
+        1584,
+        1480,
+        1478,
+        1473,
+        1485,
+        1419,
+        1450,
+        1351,
+        1289,
+        1400,
+        1488
+      ],
+      "source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）"
+    }
+  },
+  "access": {
+    "nearestCity": "Oslo（奥斯陆）/ Otta / Beitostølen",
+    "nearestAirport": "Oslo Gardermoen（OSL）",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Oslo 乘巴士/火车到 Otta 或 Beitostølen，转巴士到 Gjendesheim；终点 Fondsbu 有巴士经 Tyin 回 Oslo/Årdal。Gjende 湖有渡船连接 Gjendesheim–Memurubu–Gjendebu。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Gjendesheim",
+        "altitudeM": null,
+        "water": "山屋有饮水",
+        "condition": "起点 DNT 山屋，餐食与床位",
+        "hasLodge": true
+      },
+      {
+        "day": 1,
+        "name": "Memurubu",
+        "altitudeM": null,
+        "water": "山屋有饮水",
+        "condition": "第 1 晚 DNT 山屋，湖岸",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Gjendebu",
+        "altitudeM": null,
+        "water": "山屋有饮水",
+        "condition": "第 2 晚 DNT 山屋，Gjende 湖西端",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Torfinnsbu",
+        "altitudeM": null,
+        "water": "山屋有饮水",
+        "condition": "第 3 晚 DNT 山屋，Bygdin 湖畔",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Fondsbu（Eidsbugarden）",
+        "altitudeM": null,
+        "water": "山屋有饮水",
+        "condition": "终点 DNT 山屋，有巴士",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Gjendesheim、Memurubu、Gjendebu、Torfinnsbu、Fondsbu 山屋提供餐食与少量补给；无商店，需自带行动粮。",
+    "waterSources": "山屋有饮水；溪流与湖泊水可直接饮用（挪威山区水质好），仍建议过滤。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Gjende 湖渡船可随时接驳回 Gjendesheim",
+      "Memurubu 有渡船码头",
+      "Gjendebu 有渡船与步道下撤",
+      "Fondsbu 有巴士"
+    ],
+    "nearestHospital": "Otta 与 Lillehammer 有医院；山区救援由挪威红十字会救援队与直升机负责。",
+    "rescueNote": "紧急电话 113（医疗）/112（警察）；Besseggen 山脊在雨天湿滑，每年有救援案例，不建议恐高者独行。",
+    "satelliteRequired": false,
+    "signalCoverage": "山屋与湖岸部分有信号，山脊与深谷无信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Besseggen 山脊与 Gjende 湖",
+      "Bukkelægeret 铁链段",
+      "挪威最高峰群（Galdhøpiggen 2,469 m 在附近）",
+      "Jotunheimen 国家公园"
+    ],
+    "photographySpots": [
+      "Besseggen 山脊俯瞰 Gjende",
+      "Memurubu 湖岸",
+      "Bygdin 湖"
+    ],
+    "gearEssential": [
+      "登山鞋",
+      "硬壳",
+      "保暖层",
+      "登山杖",
+      "DNT 会员卡",
+      "现金/卡"
+    ],
+    "suitableFor": [
+      "有多日山屋经验者",
+      "能走暴露山脊者",
+      "想体验挪威山屋文化者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Jotunheimen — The Historical Hiking Route（DNT 官方）",
+        "url": "https://www.dnt.no/en/About-DNT/english/tour-suggestions/summer/historic-trail-jotunheimen/",
+        "site": "dnt.no（Den Norske Turistforening）",
+        "type": "景区/管理方",
+        "publishedAt": "2025-02-26",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Cabin-to-cabin in Jotunheimen（DNT 官方）",
+        "url": "https://www.dnt.no/en/Trips/Hiking-areas/Jotunheimen/Hiking-Routes-in-Jotunheimen/Cabin-to-cabin-in-Jotunheimen/",
+        "site": "dnt.no（Den Norske Turistforening）",
+        "type": "景区/管理方",
+        "publishedAt": "2025-02-26",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Besseggen — DNT 官方路线页",
+        "url": "https://www.dnt.no/hytter/betjente/gjendesheim/besseggen/",
+        "site": "dnt.no（Den Norske Turistforening）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "MASSIV Jotunheimen（DNT 官方，另一条线）",
+        "url": "https://www.dnt.no/en/About-DNT/english/tour-suggestions/summer/massiv-jotunheimen/",
+        "site": "dnt.no（Den Norske Turistforening）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Jotunheimen — 官方目的地站",
+        "url": "https://jotunheimen.com/",
+        "site": "jotunheimen.com（Jotunheimen Travel）",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Trekking in Jotunheimen — 商业行程",
+        "url": "https://jotunheimen.com/trekking/",
+        "site": "jotunheimen.com（Jotunheimen Travel）",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Miljødirektoratet — 挪威环境署（国家公园管理）",
+        "url": "https://www.miljodirektoratet.no/",
+        "site": "miljodirektoratet.no",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "UT.no — 挪威徒步路线库（Jotunheimen）",
+        "url": "https://ut.no/tur/1115804/",
+        "site": "ut.no（DNT/挪威广播公司）",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Norges nasjonalparker — 挪威国家公园官方",
+        "url": "https://www.norgesnasjonalparker.no/",
+        "site": "norgesnasjonalparker.no",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "DNT 官方「Historic Trail Jotunheimen」给出：59 km、4 天、累计爬升 3,209 m、季节 6–10 月、Red/Challenging，分段为 Gjendesheim→Memurubu 13 km（+800 m，Besseggen 山脊）、→Gjendebu 10 km（Bukkelægeret 铁链）、→Torfinnsbu 15 km、→Fondsbu 22 km，终点 Eidsbugarden 有巴士。DNT 的 Besseggen 单页另给约 14 km、约 1,100 m 爬升、6–8 小时，与 13 km/+800 m 的口径略有出入，本条目以历史路线页的分段数字为准。官方未公布全线最高点，maxAltitudeM 留空（Besseggen 1,743 m 一说未在官方页面确认）。jotunheimen.com 为商业运营方（Jotunheimen Travel），其 6–8 天套餐不计入官方数字。",
+    "crowdLevel": "many",
+    "crowdNote": "Besseggen 是挪威最热门的山脊徒步，7–8 月晴天单日数百人；Memurubu 山屋与渡船需提前数月预订。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "fieldConfidence": {
+      "distanceKm": "high",
+      "totalAscentM": "high",
+      "daysMin": "high",
+      "daysMax": "high",
+      "maxAltitudeM": "low",
+      "altitudeProfile": "medium"
+    },
+    "needsReview": true
+  },
+  "photos": []
+}
