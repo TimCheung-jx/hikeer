@@ -1,0 +1,493 @@
+{
+  "id": "camino-del-norte",
+  "name": "北方朝圣之路",
+  "aliases": [
+    "Camino del Norte",
+    "Camino de la Costa",
+    "北海岸朝圣之路"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "西班牙·巴斯克—坎塔布里亚—阿斯图里亚斯—加利西亚",
+    "area": "西班牙北海岸·Irún → Santiago de Compostela",
+    "startPoint": "Irún（巴斯克，法国边境）",
+    "endPoint": "Santiago de Compostela（加利西亚）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "沿西班牙北海岸的朝圣路，从 Irún 走到圣地亚哥"
+  },
+  "intensity": {
+    "distanceKm": 820.9,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 34,
+    "daysMax": 40,
+    "maxAltitudeM": null,
+    "difficulty": 3,
+    "difficultyRationale": "按 Gronze 分段逐段相加约 821 km（Irún→Arzúa 782.2 km + 并入法国之路后 38.7 km）；日爬升多为 200-500 m，路基以柏油、土路与海岸台阶为主。难在连续性与天气，不在技术难度。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      9
+    ],
+    "okMonths": [
+      4,
+      7,
+      8,
+      10
+    ],
+    "closedMonths": [],
+    "note": "全年可行，无封路制度；坎塔布里亚海岸秋冬多雨多风，7-8 月为欧洲假期人流高峰，床位紧张。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": null,
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "朝圣者凭证（Credencial）",
+        "mandatory": false,
+        "free": false,
+        "cost": "约 2 欧元（各教区/朝圣旅馆售价不一）",
+        "where": "出发地教堂、教区、朝圣者旅馆或朝圣之友协会",
+        "leadTime": "出发前办理即可",
+        "materials": [
+          "护照或身份证件"
+        ],
+        "ageLimit": null,
+        "note": "住公立朝圣旅馆（albergue）与终点领取 Compostela 证书需要；徒步/骑行最后 100 km 以上并盖满印章才可领证书。",
+        "sourceUrl": "https://oficinadelperegrino.com/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，未见 Xunta 或朝圣者办公室发布全线封闭或限流公告；冬季部分公立旅馆轮休属常态，非封闭。",
+    "statusSourceUrl": "https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-del-norte",
+    "note": "无需许可与通行证；实际约束是床位（旺季公立 albergue 先到先得）与部分路段潮汐/渡口。"
+  },
+  "windows": [],
+  "access": {
+    "nearestCity": "San Sebastián（起点侧）/ Santiago de Compostela（终点侧）",
+    "nearestAirport": "Biarritz（BIQ）或 San Sebastián（EAS）；终点 Santiago（SCQ）",
+    "driveHoursFromCity": 0.5,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Irún 有 Renfe Cercanías 与法国 TER 衔接；全线沿途城镇密集，可随时用 FEVE/ALSA 大巴下撤或跳段，适合分段走。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "San Sebastián",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 2,
+        "name": "Zarautz",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 3,
+        "name": "Deba",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 4,
+        "name": "Markina-Xemein",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 5,
+        "name": "Gernika",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 6,
+        "name": "Lezama",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 7,
+        "name": "Bilbao",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 8,
+        "name": "Portugalete",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 9,
+        "name": "Castro Urdiales",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 10,
+        "name": "Laredo",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 11,
+        "name": "Güemes",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 12,
+        "name": "Santander",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 13,
+        "name": "Santillana del Mar",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 14,
+        "name": "Comillas",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 15,
+        "name": "Colombres",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 16,
+        "name": "Llanes",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 17,
+        "name": "Ribadesella",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 18,
+        "name": "Colunga",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 19,
+        "name": "Villaviciosa",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 20,
+        "name": "Gijón",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 21,
+        "name": "Avilés",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 22,
+        "name": "Muros de Nalón",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 23,
+        "name": "Soto de Luiña",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 24,
+        "name": "Cadavedo",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 25,
+        "name": "Luarca",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 26,
+        "name": "La Caridad",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 27,
+        "name": "Ribadeo",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 28,
+        "name": "Gondán",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 29,
+        "name": "Mondoñedo",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 30,
+        "name": "Abadín",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 31,
+        "name": "Vilalba",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 32,
+        "name": "Baamonde",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 33,
+        "name": "Sobrado",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 34,
+        "name": "Arzúa",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 35,
+        "name": "O Pedrouzo",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 36,
+        "name": "Santiago de Compostela",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      }
+    ],
+    "resupplyPoints": "每个阶段终点都是村镇，有超市、药房与 ATM；Bilbao、Santander、Gijón、Avilés 为大补给城市。食品与饮水可每日补给。",
+    "waterSources": "村镇有公共饮水点（fuente），沿途教堂与酒吧可补水；夏季部分长段（如 Portugalete–Castro Urdiales）需自带 2 L。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "全线基本沿 N-634/A-8 走廊，任一村镇可乘 FEVE 窄轨或 ALSA 大巴撤离",
+      "Bilbao、Santander、Gijón 有大型医院",
+      "海岸段涨潮时部分沙滩与岩石路段不可通行，需按潮汐表绕行公路"
+    ],
+    "nearestHospital": "Bilbao（Hospital de Cruces）、Santander（Marqués de Valdecilla）、Gijón（Cabueñes）为沿线主要医院。",
+    "rescueNote": "紧急电话 112；海岸段与城镇密集，救援响应快。夏季中暑与过度疲劳是主要风险。",
+    "satelliteRequired": false,
+    "signalCoverage": "全线 4G 覆盖良好，仅个别海岸峡谷弱信号。"
+  },
+  "experience": {
+    "highlights": [
+      "坎塔布里亚海岸的悬崖、沙滩与渔村",
+      "Bilbao 古根海姆美术馆与 Gernika",
+      "Altamira 洞穴周边与阿斯图里亚斯山地牧道"
+    ],
+    "photographySpots": [
+      "San Juan de Gaztelugatxe 石阶",
+      "Güemes 海岸",
+      "Ribadeo 的 Playa de las Catedrales（需预约）"
+    ],
+    "gearEssential": [
+      "防水鞋",
+      "雨衣",
+      "登山杖",
+      "睡袋内胆",
+      "头灯"
+    ],
+    "suitableFor": [
+      "首次长距离徒步者",
+      "朝圣者",
+      "想轻装住旅馆的休假徒步者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Camino del Norte — Xunta de Galicia",
+        "url": "https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-del-norte",
+        "site": "caminodesantiago.gal（加利西亚自治区政府官方）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Las rutas del Camino de Santiago — Xunta de Galicia",
+        "url": "https://www.caminodesantiago.gal/es/planifica/las-rutas",
+        "site": "caminodesantiago.gal（加利西亚自治区政府官方）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Oficina del Peregrino — Catedral de Santiago",
+        "url": "https://oficinadelperegrino.com/",
+        "site": "oficinadelperegrino.com（圣地亚哥朝圣者办公室官方）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Etapas del Camino del Norte — Gronze",
+        "url": "https://www.gronze.com/camino-norte/etapas",
+        "site": "gronze.com（朝圣路数据库）",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Etapas del Camino Francés — Gronze",
+        "url": "https://www.gronze.com/camino-frances/etapas",
+        "site": "gronze.com（朝圣路数据库）",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Camino del Norte 轨迹 — Komoot",
+        "url": "https://www.komoot.com/",
+        "site": "komoot.com",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Camino del Norte 轨迹 — Wikiloc",
+        "url": "https://www.wikiloc.com/",
+        "site": "wikiloc.com",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Camino del Norte 路段资料 — Eroski Consumer",
+        "url": "https://caminodesantiago.consumer.es/",
+        "site": "caminodesantiago.consumer.es（朝圣路攻略站）",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "总里程并非官方数字：Gronze 的分段表逐段相加为 782.2 km（Irún→Arzúa），并入法国之路后 Arzúa→Santiago 为 38.7 km，合计 820.9 km；Xunta 只公布加利西亚境内段。累计爬升与最高海拔没有可靠来源，留 null（全程最高点约在 Basque 丘陵段，未核到官方数值）。逐日海拔分解待采集，camps 采用 Gronze 阶段终点，仅作地图点位，非官方营地。",
+    "crowdLevel": "many",
+    "crowdNote": "夏季（7-8 月）与圣年人流量大，公立 albergue 常在午后满员；春秋相对舒适。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "medium",
+      "intensity.totalAscentM": "low",
+      "intensity.maxAltitudeM": "low",
+      "logistics.camps": "medium"
+    },
+    "needsReview": true
+  }
+}

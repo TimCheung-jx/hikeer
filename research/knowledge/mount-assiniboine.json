@@ -1,0 +1,347 @@
+{
+  "id": "mount-assiniboine",
+  "name": "加拿大 阿西尼博因山",
+  "aliases": [
+    "Mount Assiniboine",
+    "Assiniboine Provincial Park",
+    "Nub Peak",
+    "Magog Lake"
+  ],
+  "location": {
+    "regionGroup": "北美",
+    "province": "加拿大·不列颠哥伦比亚省 / 阿尔伯塔省",
+    "area": "Mount Assiniboine 省立公园：Sunshine Village（Banff）→ Citadel Pass → Magog Lake → Wonder Pass → Mount Shark",
+    "startPoint": "Sunshine Village Ski Area（Banff National Park）",
+    "endPoint": "Mount Shark / Spray Reservoir Trailhead"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "加拿大落基「北美马特洪峰」：经 Citadel Pass 进、Wonder Pass 出的 53.5 km 穿越。"
+  },
+  "intensity": {
+    "distanceKm": 53.5,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 4,
+    "daysMax": 5,
+    "maxAltitudeM": 2408,
+    "difficulty": 4,
+    "difficultyRationale": "官方给 Sunshine Village→Magog 27 km / 约 8 h、爬升 488 m、最高 2,408 m；Wonder Pass 线到 Mount Shark 为 22 km + 4.5 km、爬升 700 m、最高 2,378 m。两天各 8 小时以上负重行进，无公路、无补给，天气窗口短。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": 2408,
+      "distanceKm": 21.4,
+      "ascentM": 488,
+      "campName": "Og Lake",
+      "note": "Sunshine Village→Magog 官方 27 km，减去 Lodge→Og Lake 5.6 km 得 21.4 km（派生值）；当日经 Citadel Pass，最高 2,408 m。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 5.6,
+      "ascentM": null,
+      "campName": "Magog Lake",
+      "note": "官方 Lodge→Og Lake 5.6 km；下午可轻装登 Nub Peak 或走到 Assiniboine Lodge。"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": 2378,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Magog Lake（第二晚）",
+      "note": "留一天给 Nub Peak、Gog Lake、Wonder Pass 观景点等日行支线；官方未给这些支线里程（Lodge→Wonder Pass 观景点 5.6 km）。"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": 2378,
+      "distanceKm": 26.5,
+      "ascentM": 700,
+      "campName": "出山（Mount Shark）",
+      "note": "Magog→Wonder Pass→Mount Shark：官方 4.5 km 到 Wonder Pass 线 + 22 km 到 Mount Shark，爬升 700 m、最高 2,378 m。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      6,
+      10
+    ],
+    "closedMonths": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "note": "无公路进入，冬季只能滑雪进或乘直升机；Magog 营地全年须预订，旺季（夏）建议提前 4 个月。官方未给封山日期，但 11 月–5 月为雪季。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "BC Parks 营地预订",
+      "Banff 国家公园荒野许可（如在 Banff 侧过夜）"
+    ],
+    "how": "BC 侧营地（Magog、Og Lake、Porcupine）在 BC Parks 预订系统订位，可提前 4 个月、07:00 PT 开订，最晚到达日 17:00 PT；Magog 全年须预订。Naiset Huts/Hind Hut 只能经 Assiniboine Lodge 电话预订（403-678-2883）。若在 Banff 侧（Bryant Creek、Marvel Lake）过夜，另需 Banff 荒野许可。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "BC Parks 营地预订（Magog / Og Lake / Porcupine）",
+        "mandatory": true,
+        "free": false,
+        "cost": "$10/人/夜",
+        "where": "BC Parks 预订系统 camping.bcparks.ca 或电话 1-800-689-9025",
+        "leadTime": "可提前 4 个月，07:00 PT 开订（例：7/25 入住→4/25 订）；Magog 全年须预订",
+        "materials": [
+          "BC Parks 账号",
+          "入住日期与营位",
+          "组内人数"
+        ],
+        "ageLimit": null,
+        "note": "Magog 40 营位、Og Lake 10、Porcupine 10；单园每年最多 14 夜；到达日 17:00 PT 前须抵达。",
+        "sourceUrl": "https://bcparks.ca/reservations/backcountry-camping/reservations/"
+      },
+      {
+        "name": "Banff 国家公园荒野许可（Banff 侧过夜）",
+        "mandatory": false,
+        "free": false,
+        "cost": "$15/人/夜",
+        "where": "Parks Canada 预订系统 / Banff 与 Lake Louise 游客中心 / 电话 403-762-1556",
+        "leadTime": "按 Parks Canada 预订窗口",
+        "materials": [
+          "国家公园门票",
+          "行程与营地",
+          "熊罐（随机露营）"
+        ],
+        "ageLimit": null,
+        "note": "仅当在 Banff 侧过夜时需要（本线营地均在 BC 侧，通常不需）：4/1–11/15 随机露营强制 IGBC 认证熊罐；指定营地有熊柜/吊杆；每营地最多连住 3 晚。",
+        "sourceUrl": "https://parks.canada.ca/pn-np/ab/banff/activ/arrierepays-backcountry"
+      },
+      {
+        "name": "直升机进出（可选）",
+        "mandatory": false,
+        "free": false,
+        "cost": null,
+        "where": "Mount Assiniboine Lodge 直升机服务",
+        "leadTime": "每周三、五、日飞行，旺季长周末可能调整",
+        "materials": [
+          "有效营地预订（飞入核心区的前提）"
+        ],
+        "ageLimit": null,
+        "note": "官方：飞入核心区必须有有效营地预订；预订经 Assiniboine Lodge。",
+        "sourceUrl": "https://bcparks.ca/mount-assiniboine-park/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，BC Parks 公园页与徒步页未列全园封闭；营地按季开放并须预订。冬季进入为滑雪或直升机。",
+    "statusSourceUrl": "https://bcparks.ca/mount-assiniboine-park/",
+    "note": "公园内无公路，进出只有步道与直升机两条路；旺季营地与 Naiset Huts 都很紧张。"
+  },
+  "windows": [
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 15,
+        "toMonth": 9,
+        "toDay": 30
+      },
+      "reason": "旺季营地必须提前预订（Magog 全年须预订），可提前 4 个月、07:00 PT 开订；无预订不得在核心区扎营。",
+      "sourceUrl": "https://bcparks.ca/reservations/backcountry-camping/reservations/",
+      "scope": "Magog / Og Lake / Porcupine 营地"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "雪季：步道被雪覆盖，常规徒步不可行，只能滑雪进入或乘直升机；Naiset Huts 冬季按整栋预订（$150–240/晚）。",
+      "sourceUrl": "https://bcparks.ca/mount-assiniboine-park/",
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Banff, AB / Canmore, AB",
+    "nearestAirport": "Calgary International Airport (YYC)",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": true,
+    "note": "西端 Sunshine Village 距 Banff 约 20 分钟（官方：Sunshine 通道在 Trans-Canada 以西 10 km，私家车只到 Bourgeau 停车场，再走 6 km 到村）；东端 Mount Shark 在 Smith Dorrien 公路旁。两端相距远，需接驳。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Og Lake",
+        "altitudeM": null,
+        "water": "取 Og 湖水，须过滤/煮沸",
+        "condition": "10 营位、1 旱厕、金属熊箱+吊食、无自来水龙头、中央炊事区",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Magog Lake",
+        "altitudeM": null,
+        "water": "3 个水龙头（煮沸后饮用）",
+        "condition": "40 营位、4 旱厕、熊箱+吊食、2023 年新建半封闭炊事棚、禁火",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Magog Lake（第二晚）",
+        "altitudeM": null,
+        "water": "同上",
+        "condition": "同上；可改住 Naiset Huts（由 Assiniboine Lodge 运营，冬季 $30/人/夜）",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "出山（Mount Shark）",
+        "altitudeM": null,
+        "water": "沿途溪水，需处理",
+        "condition": "当日 26.5 km 翻 Wonder Pass 出山",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "无任何补给点；Assiniboine Lodge 只提供住宿与餐饮（住客），不对外补给。食物须一次背足 4–5 天。",
+    "waterSources": "Og Lake、Magog Lake（水龙头需煮沸）、Wonder Pass 沿线溪流；官方对 Magog 与 Og Lake 均标注 boil water。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "经 Assiniboine Pass 下撤至 Mount Shark / Spray Reservoir（21 km + 4 km）",
+      "经 Wonder Pass 下撤至 Mount Shark（22 km + 4.5 km）",
+      "乘直升机撤离（Assiniboine Lodge 每周三、五、日航班）"
+    ],
+    "nearestHospital": "Banff Mineral Springs Hospital, Banff, AB",
+    "rescueNote": "园内无公路，救援依赖直升机或步道进入，响应以小时到天计；无手机信号。",
+    "satelliteRequired": true,
+    "signalCoverage": "全程基本无信号，Lodge 附近偶有"
+  },
+  "experience": {
+    "highlights": [
+      "Assiniboine 峰（3,618 m）的「北美马特洪峰」金字塔造型",
+      "Magog Lake 与 Sunburst Lake 的倒影",
+      "Nub Peak 360° 视野",
+      "Citadel Pass 的高山草甸"
+    ],
+    "photographySpots": [
+      "Nub Peak 望 Assiniboine 与 Magog Lake",
+      "Sunburst Lake 日出",
+      "Wonder Pass 观景点",
+      "Citadel Pass 草甸"
+    ],
+    "gearEssential": [
+      "熊罐或按营地规定的储粮方式",
+      "4–5 天食物",
+      "净水器",
+      "防风防雨外层",
+      "登山杖"
+    ],
+    "suitableFor": [
+      "有 4 天以上负重徒步经验者",
+      "想看不列颠哥伦比亚省落基山标志性山峰的人",
+      "能接受无信号、无补给的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Mount Assiniboine Park - BC Parks",
+        "url": "https://bcparks.ca/mount-assiniboine-park/",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Mount Assiniboine Park: Hiking - BC Parks",
+        "url": "https://bcparks.ca/mount-assiniboine-park/hiking/",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry camping reservations - BC Parks",
+        "url": "https://bcparks.ca/reservations/backcountry-camping/reservations/",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Mount Assiniboine Provincial Park: Campgrounds, Huts & Shelters",
+        "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/mount_assiniboine_campground_report_e6a84762a3.pdf",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": "2024-02-14",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry camping - Banff National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/banff/activ/arrierepays-backcountry",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Fees - Banff National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/banff/visit/tarifs-fees",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Assiniboine Lodge",
+        "url": "https://assiniboinelodge.com/",
+        "site": "Assiniboine Lodge",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "PNOA's Epic Mount Assiniboine Backpacking Adventure (September 9–14, 2025)",
+        "url": "https://pnoa.ca/pnoas-epic-mount-assiniboine-backpacking-adventure-september-9-14-2025/",
+        "site": "PNOA",
+        "type": "个人游记",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "里程为官方分段值相加：Sunshine Village→Magog 27 km + Magog→Wonder Pass 线 4.5 km + Wonder Pass 线→Mount Shark 22 km = 53.5 km（派生值，官方未给整条穿越的总里程）。最高点取 Sunshine 线官方 max 2,408 m（Wonder Pass 线为 2,378 m）。营地海拔官方未给（仅有营地设施表），故 camps[].altitudeM 全部为 null；第 1 天里程 21.4 km 为 27−5.6 的派生值。Assiniboine 峰 3,618 m 是官方公园页数值，但不在本线路上（需另攀或日行至山脚）。",
+    "crowdLevel": "many",
+    "crowdNote": "Magog Lake 是最热门营地，夏季周末与长周末提前 4 个月即被订满；Naiset Huts 与 Lodge 需更早。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.distanceKm": "medium",
+      "intensity.maxAltitudeM": "high",
+      "permit.requirements": "high",
+      "logistics.camps": "high",
+      "altitudeProfile": "medium",
+      "season.bestMonths": "medium"
+    },
+    "needsReview": true
+  }
+}

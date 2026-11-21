@@ -1,0 +1,319 @@
+{
+  "id": "three-capes-track",
+  "name": "三海角步道",
+  "aliases": [
+    "Three Capes Track",
+    "Three Capes Walk",
+    "Tasman Peninsula Three Capes"
+  ],
+  "location": {
+    "regionGroup": "大洋洲",
+    "province": "澳大利亚·塔斯马尼亚",
+    "area": "Tasman National Park（Tasman Peninsula，Port Arthur 附近）",
+    "startPoint": "Denmans Cove（Port Arthur 乘船抵达）",
+    "endPoint": "Fortescue Bay"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "塔斯曼半岛 4 天 48 km 单向线，宿三座山屋，看海崖。"
+  },
+  "intensity": {
+    "distanceKm": 48,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 4,
+    "daysMax": 4,
+    "maxAltitudeM": null,
+    "difficulty": 3,
+    "difficultyRationale": "4 天 48 km、日行 4–7 h，路径为修整过的碎石与木栈道；难点是每日 600 m 级起伏、负重 4 天食物与暴露海崖天气。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 4,
+      "ascentM": null,
+      "campName": "Surveyors Cove",
+      "note": "Denmans Cove→Surveyors，1.5–2 h"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 11,
+      "ascentM": null,
+      "campName": "Munro",
+      "note": "4–4.5 h，经 Crescent Bay 与 Mount Munro 山肩"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 19,
+      "ascentM": null,
+      "campName": "Retakunna",
+      "note": "约 6 h，含 Cape Pillar 与 The Blade，累计爬升约 650 m"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 14,
+      "ascentM": null,
+      "campName": "Fortescue Bay",
+      "note": "6–7 h，经 Cape Hauy 出山"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "okMonths": [
+      5,
+      9
+    ],
+    "closedMonths": [],
+    "note": "全年可订、全年开放；10–4 月最佳，6–8 月湿冷多雨但人少。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Three Capes Track 全程预订（含船、山屋、回程巴士、公园门票）"
+    ],
+    "how": "必须通过 Parks & Wildlife Service 官方渠道预订固定出发日，含 Port Arthur 船班、3 晚山屋与回程巴士；全程禁止自带帐篷露营。",
+    "requirements": [
+      {
+        "name": "Three Capes Track 全程预订",
+        "mandatory": true,
+        "free": false,
+        "cost": "成人 A$650；儿童/优惠 A$515（4 天 3 晚，含船、山屋、回程巴士与 Port Arthur 门票）",
+        "where": "parks.tas.gov.au 在线预订",
+        "leadTime": "旺季（12–2 月）提前 3–6 个月",
+        "materials": [
+          "姓名与人数",
+          "信用卡",
+          "紧急联系人"
+        ],
+        "ageLimit": "儿童须成人陪同",
+        "note": "每日最多 48 人出发，无候补名单；取消提前 14 天以上扣 25%，改期提前 3 天免费。",
+        "sourceUrl": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park/three-capes-track"
+      },
+      {
+        "name": "睡袋与炉具（山屋不提供）",
+        "mandatory": true,
+        "free": false,
+        "cost": "自备或 Port Arthur 租借（约 A$30–60）",
+        "where": "自备",
+        "leadTime": "出发前",
+        "materials": [
+          "睡袋",
+          "炉具与气罐",
+          "餐具"
+        ],
+        "ageLimit": null,
+        "note": "山屋有床垫与 USB 充电，无被褥、无燃气、无餐具。",
+        "sourceUrl": "https://www.permitsnag.com/australia/guides/three-capes-track-booking"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "全年开放、无封闭公告；只需预订出发日。",
+    "statusSourceUrl": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park/three-capes-track",
+    "note": "官方页为 SharePoint 动态渲染，价格与逐日里程经二手源复核；预订系统中的价格为准。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "冬季湿冷、日照短，海崖路段风大；出发日班次减少。",
+      "sourceUrl": "https://www.soledrift.com/blogs/travel-blog/three-capes-track",
+      "scope": "全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 12,
+        "fromDay": 20,
+        "toMonth": 1,
+        "toDay": 31
+      },
+      "reason": "圣诞—新年旺季，48 人/日名额常提前数月售罄。",
+      "sourceUrl": "https://www.permitsnag.com/australia/guides/three-capes-track-booking",
+      "scope": "预订"
+    }
+  ],
+  "access": {
+    "nearestCity": "Hobart",
+    "nearestAirport": "Hobart International Airport（HBA）",
+    "driveHoursFromCity": 1.5,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Hobart→Port Arthur 约 1.5 h（100 km）；出发日上午到 Port Arthur 码头乘船至 Denmans Cove（≤75 min）。回程从 Fortescue Bay 乘巴士返 Port Arthur（末班 14:30/16:00）。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Surveyors Cove 山屋",
+        "altitudeM": null,
+        "water": "雨水罐（需处理）",
+        "condition": "官方山屋：床垫、厨房、USB 充电、厕所",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Munro 山屋",
+        "altitudeM": null,
+        "water": "雨水罐（需处理）",
+        "condition": "官方山屋：床垫、2 个户外淋浴、厨房",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Retakunna 山屋",
+        "altitudeM": null,
+        "water": "雨水罐（需处理）",
+        "condition": "官方山屋：床垫、厨房、厕所",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "无补给点：4 天食物须自带；Port Arthur 为最后商店，山屋无售卖。",
+    "waterSources": "山屋雨水罐（需过滤/煮沸），沿途无可靠溪流；建议每天 2 L。",
+    "lightPackPossible": false,
+    "note": "无行李转运，需背 4 天食物、睡袋与炉具；山屋床位为上下铺。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Cape Hauy 岔口→Fortescue Bay 公路（D4 前撤离）",
+      "Retakunna→Cape Pillar 岔路返回山屋",
+      "山屋应急无线电联系 Parks 护林员"
+    ],
+    "nearestHospital": "Hobart：Royal Hobart Hospital",
+    "rescueNote": "Parks 护林员驻山屋，紧急情况用山屋无线电；海崖段直升机或船后送，最近医院 Hobart（1.5–2 h）。 主要风险为暴露海崖的强风、湿滑木栈道与失温；Cape Pillar/The Blade 段勿靠近无护栏崖边。",
+    "satelliteRequired": false,
+    "signalCoverage": "大部分路段无手机信号；Cape Hauy、Fortescue Bay 与 Port Arthur 断续有信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Cape Pillar 300 m 海崖与 The Blade",
+      "Cape Hauy 柱状玄武岩",
+      "Tasman Island 灯塔视野",
+      "三座现代山屋建筑"
+    ],
+    "photographySpots": [
+      "The Blade",
+      "Cape Hauy 观景台",
+      "Cape Pillar 灯塔方向",
+      "Crescent Bay 沙滩"
+    ],
+    "gearEssential": [
+      "防风防水外套",
+      "保暖层",
+      "睡袋",
+      "炉具",
+      "2 L 水袋",
+      "头灯"
+    ],
+    "suitableFor": [
+      "想住山屋、不愿露营的 4 天徒步者",
+      "首次多日徒步但体力良好者",
+      "摄影爱好者（海崖地貌）"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Three Capes Track",
+        "url": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park/three-capes-track",
+        "site": "Parks & Wildlife Service Tasmania",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Tasman National Park",
+        "url": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park",
+        "site": "Parks & Wildlife Service Tasmania",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Parks & Wildlife Service Tasmania",
+        "url": "https://parks.tas.gov.au/",
+        "site": "Parks & Wildlife Service Tasmania",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Three Capes Track booking guide",
+        "url": "https://www.permitsnag.com/australia/guides/three-capes-track-booking",
+        "site": "PermitSnag",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Three Capes Track: the complete guide",
+        "url": "https://www.soledrift.com/blogs/travel-blog/three-capes-track",
+        "site": "Soledrift",
+        "type": "个人游记",
+        "publishedAt": "2026-11-01",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Tasmanian Walking Company",
+        "url": "https://www.taswalkingco.com.au/",
+        "site": "Tasmanian Walking Company",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Discover Tasmania",
+        "url": "https://www.discovertasmania.com.au/",
+        "site": "Tourism Tasmania",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Port Arthur Historic Site",
+        "url": "https://www.portarthur.org.au/",
+        "site": "Port Arthur Historic Site Management Authority",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "官方确认 48 km、4 天 3 晚、每日 48 人上限与全年可订；价格 A$650 来自引述 Parks 的游记，官方价格页为 JS 壳未直接取得，需在预订系统复核。",
+    "crowdLevel": "moderate",
+    "crowdNote": "每日限 48 人，山屋不拥挤；12–2 月与周末名额最早售罄。",
+    "fieldConfidence": {
+      "distanceKm": "high",
+      "permitFees": "medium",
+      "maxAltitudeM": "low",
+      "campAltitudes": "low"
+    },
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "needsReview": true
+  }
+}

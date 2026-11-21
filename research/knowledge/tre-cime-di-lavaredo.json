@@ -1,0 +1,268 @@
+{
+  "id": "tre-cime-di-lavaredo",
+  "name": "多洛米蒂三峰山环线（Tre Cime di Lavaredo）",
+  "aliases": [
+    "Drei Zinnen",
+    "Tre Cime",
+    "三峰山",
+    "Giro delle Tre Cime"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "意大利·威尼托/上阿迪杰（Belluno 与 Bolzano 交界）",
+    "area": "Misurina–Rifugio Auronzo–Forcella Lavaredo–Rifugio Locatelli 环线",
+    "startPoint": "Rifugio Auronzo（Auronzo 山屋，2,333 m）",
+    "endPoint": "Rifugio Auronzo（环线回到起点）"
+  },
+  "trail": {
+    "type": "环线",
+    "summary": "多洛米蒂三峰环线，一日看尽北壁与 Locatelli 山屋"
+  },
+  "intensity": {
+    "distanceKm": null,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 1,
+    "daysMax": 1,
+    "maxAltitudeM": null,
+    "difficulty": 2,
+    "difficultyRationale": "从 Rifugio Auronzo（2,333 m）出发的经典环线以缓坡土石路为主，只有 Forcella Lavaredo 一段短爬升，属于有徒步经验者即可完成的一日线；官方旅游页未给出环线里程与累计爬升，故这些数字留空。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      6,
+      10
+    ],
+    "closedMonths": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "note": "官方口径夏季 6–9 月步道无雪、适合环线；冬季通往 Rifugio Auronzo 的收费公路关闭，只能从 Misurina/Antorno 徒步或雪鞋进入。10 月后山屋陆续停业。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "停车预约",
+      "收费公路"
+    ],
+    "how": "自驾需经 Misurina–Rifugio Auronzo 收费公路，旺季停车位必须提前在 dreizinnen.com 在线预约；也可从 Dobbiaco 乘 444 路穿梭巴士直达 Auronzo 山屋，免去停车预约。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "Auronzo 收费公路停车预约",
+        "mandatory": true,
+        "free": false,
+        "cost": null,
+        "where": "dreizinnen.com 在线预约系统",
+        "leadTime": "旺季建议提前数日",
+        "materials": [
+          "车牌号",
+          "预约确认单"
+        ],
+        "ageLimit": null,
+        "note": "官方明确旺季停车必须提前在线预约；费用与开放日期以预约页当季公布为准。",
+        "sourceUrl": "https://www.dreizinnen.com/en/region/highlights/three-peaks"
+      }
+    ],
+    "status": "managed",
+    "statusNote": "2026-11-22 核查：dreizinnen.com 说明收费公路与山屋为季节性运营（通常 6 月–10 月），旺季停车需预约；冬季公路关闭。未见步道封闭公告。",
+    "statusSourceUrl": "https://www.dreizinnen.com/en/region/highlights/three-peaks",
+    "note": "环线本身无门票；费用来自收费公路与停车预约，走 444 巴士则只需车票。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "冬季收费公路关闭、山屋停业，环线只能以雪鞋/滑雪方式进入，且需自行判断雪崩风险。",
+      "sourceUrl": "https://www.dreizinnen.com/en/region/highlights/three-peaks",
+      "scope": "Rifugio Auronzo 公路与山屋"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 15,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "暑期停车位与山屋极紧张，未预约车辆常被拦在 Misurina；建议改乘 444 巴士或清晨进入。",
+      "sourceUrl": "https://www.dreizinnen.com/en/region/highlights/three-peaks",
+      "scope": "Auronzo 停车场"
+    }
+  ],
+  "access": {
+    "nearestCity": "Cortina d'Ampezzo（18 km）/ Auronzo di Cadore（25 km）",
+    "nearestAirport": "Venice Marco Polo（VCE）/ Treviso（TSF）/ Innsbruck（INN）",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "官方给出的距离：Rifugio Auronzo 距 Cortina d'Ampezzo 18 km、距 Auronzo di Cadore 25 km、距 Alta Pusteria 16 km；从 Dobbiaco 有 444 路穿梭巴士直达。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Rifugio Auronzo（2,333 m）",
+        "altitudeM": 2333,
+        "water": "山屋有饮水与餐食",
+        "condition": "收费公路终点、环线起点，99 个床位",
+        "hasLodge": true
+      },
+      {
+        "day": 1,
+        "name": "Forcella Lavaredo",
+        "altitudeM": null,
+        "water": null,
+        "condition": "环线最高处的垭口，短爬升",
+        "hasLodge": false
+      },
+      {
+        "day": 1,
+        "name": "Rifugio Locatelli（Drei Zinnen Hütte）",
+        "altitudeM": null,
+        "water": "山屋有饮水与餐食",
+        "condition": "环线西侧山屋，观三峰北壁最佳位置",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Auronzo 与 Locatelli 山屋提供餐食；Misurina 与 Cortina 有超市。环线本身无补给点。",
+    "waterSources": "山屋有饮水；步道沿线无可靠水源，夏季需自带 1–1.5 L。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "沿收费公路直接返回 Misurina（约 7 km 公路）",
+      "经 Rifugio Lavaredo 短线下到 Auronzo 停车场",
+      "从 Locatelli 经 Val Fiscalina 方向下撤至 Sesto（需接驳）"
+    ],
+    "nearestHospital": "Cortina d'Ampezzo 有医院；重症转 Belluno 或 Bolzano。",
+    "rescueNote": "山区救援由 CNSAS（国家山地救援）负责，紧急电话 112；夏季午后雷暴常见，山脊段需尽早通过。",
+    "satelliteRequired": false,
+    "signalCoverage": "Auronzo 与山屋附近有信号，环线背阴面断续。"
+  },
+  "experience": {
+    "highlights": [
+      "三峰北壁与 Cima Grande",
+      "Forcella Lavaredo 俯瞰",
+      "Rifugio Locatelli 的经典机位",
+      "Dolomiti UNESCO 地貌"
+    ],
+    "photographySpots": [
+      "Rifugio Locatelli 平台",
+      "Forcella Lavaredo",
+      "Auronzo 山屋前的三峰全景"
+    ],
+    "gearEssential": [
+      "登山鞋",
+      "硬壳",
+      "防晒",
+      "饮水",
+      "现金（山屋）"
+    ],
+    "suitableFor": [
+      "一日徒步者",
+      "摄影爱好者",
+      "家庭（体力较好者）"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Three Peaks — 3 Zinnen Dolomites 官方旅游页",
+        "url": "https://www.dreizinnen.com/en/region/highlights/three-peaks",
+        "site": "dreizinnen.com（3 Zinnen Dolomites 旅游局）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Drei Zinnen im Sommer — 官方季节说明",
+        "url": "https://www.dreizinnen.com/en/region/highlights/drei-zinnen-im-sommer",
+        "site": "dreizinnen.com（3 Zinnen Dolomites 旅游局）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Rifugio Auronzo — 山屋官网",
+        "url": "https://rifugioauronzo.it/",
+        "site": "rifugioauronzo.it（Auronzo 山屋）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Cortina d'Ampezzo — 官方旅游门户",
+        "url": "https://cortina.dolomiti.org/en/",
+        "site": "cortina.dolomiti.org（Cortina 旅游局）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Dolomiti.org — Cortina 官方旅游门户",
+        "url": "https://www.dolomiti.org/en/cortina-dampezzo/",
+        "site": "dolomiti.org",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Dolomiti UNESCO — 世界遗产官方站",
+        "url": "https://www.dolomitiunesco.info/",
+        "site": "dolomitiunesco.info（Dolomiti UNESCO Foundation）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Autonome Provinz Bozen — 南蒂罗尔自然公园",
+        "url": "https://www.provinz.bz.it/",
+        "site": "provinz.bz.it（南蒂罗尔省政府）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Club Alpino Italiano — 意大利登山俱乐部",
+        "url": "https://www.cai.it/",
+        "site": "cai.it（CAI）",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "官方旅游页（dreizinnen.com）确认了季节性运营（夏季 6–9 月为理想期）、冬季通往 Rifugio Auronzo 的收费公路关闭、旺季停车必须提前在线预约，以及从 Dobbiaco 乘 444 路巴士可直达；Rifugio Auronzo 官网给出山屋海拔 2,333 m、99 个床位，以及与 Cortina（18 km）、Auronzo（25 km）、Alta Pusteria（16 km）的距离。经典环线的里程（约 10 km）与累计爬升（约 400 m）在网上流传甚广，但官方页面只列出 7.8–17.9 km 的多条替代路线，没有给出环线本身数字，因此 distanceKm/totalAscentM/maxAltitudeM 一律留空，未做估算。",
+    "crowdLevel": "many",
+    "crowdNote": "7–8 月与 9 月晴天为绝对高峰，Auronzo 停车场清晨即满；清晨 7 点前或傍晚人流明显减少。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "distanceKm": "low",
+      "totalAscentM": "low",
+      "maxAltitudeM": "low",
+      "daysMin": "high",
+      "startPoint": "high"
+    },
+    "needsReview": true
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "id": "tatranska-magistrala",
+  "name": "高塔特拉山主线（Tatranská magistrála）",
+  "aliases": [
+    "Tatranská magistrála",
+    "Tatras Magistral",
+    "高塔特拉主线",
+    "Magistrála"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "斯洛伐克·普雷绍夫州（Prešov）",
+    "area": "Ždiar → Podbanské，沿高塔特拉山（Vysoké Tatry）山腰横切",
+    "startPoint": "Ždiar",
+    "endPoint": "Podbanské"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "高塔特拉山腰的红标长线，串起山屋与冰川谷"
+  },
+  "intensity": {
+    "distanceKm": 65.5,
+    "totalAscentM": 2342,
+    "totalDescentM": null,
+    "daysMin": 3,
+    "daysMax": 4,
+    "maxAltitudeM": null,
+    "difficulty": 4,
+    "difficultyRationale": "官方分四段给出 18.2 km/+1,054 m、8.5 km/+514 m、18.4 km/+674 m、20.4 km/+100 m（合计 65.5 km、+2,342 m、约 21 小时行走），其中 Ždiar–Zelené pleso 段翻越 Kopské sedlo，属长距离高海拔日；整体为红标山径，无技术攀爬，但天气与积雪会显著提高难度。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 18.2,
+      "ascentM": 1054,
+      "campName": "Chata pri Zelenom plese（Zelené pleso）",
+      "note": "官方第 1 段：Ždiar→Monkova dolina→Kopské sedlo→Chata pri Zelenom plese，18.2 km，+1,054 m，约 7 小时 45 分；Kopské sedlo 为全段最高点附近。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": 1751,
+      "distanceKm": 8.5,
+      "ascentM": 514,
+      "campName": "Zámkovského chata",
+      "note": "官方第 2 段：经 Skalnaté pleso（1,751 m）→ Hrebienok → Zámkovského chata，8.5 km，+514 m，约 2 小时 25 分。"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 18.4,
+      "ascentM": 674,
+      "campName": "Popradské pleso",
+      "note": "官方第 3 段：Zámkovského chata→ Skalnatá dolina → Velické pleso → Batizovské pleso → Popradské pleso，18.4 km，+674 m，约 6 小时 05 分。"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 20.4,
+      "ascentM": 100,
+      "campName": "Podbanské",
+      "note": "官方第 4 段：Popradské pleso→ Štrbské Pleso → Podbanské，20.4 km，+100 m，约 5 小时。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      5,
+      10
+    ],
+    "closedMonths": [],
+    "note": "官方推荐高海拔徒步 6–10 月；11 月 1 日至 5 月 31 日 TANAP 对高海拔步道/垭口实施季节性封闭（主线部分段落受此影响），山屋冬季仅少数开放。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": "红标步道无需许可，但必须遵守 TANAP 的访客规则与季节性封闭；山屋住宿需提前预订，部分山屋冬季关闭。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [],
+    "status": "open",
+    "statusNote": "2026-11-22 核查：主线的红标步道未见全线封闭公告；TANAP 对高海拔段落每年 11/1–5/31 季节性封闭，另有局部落石封闭（Hrebienok 附近一段曾绕行绿线）。",
+    "statusSourceUrl": "https://www.tatry.sk/infocentrum/tatransky-narodny-park-2/navstevny-poriadok/zimna-uzavera-chodnikov/",
+    "note": "本条目按 Ždiar→Podbanské 方向建档（官方四段的叙述方向）。起点/终点均为公路可达的村镇，中途可用齿轨铁路与缆车下撤。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "TANAP 冬季封闭令：高海拔步道、垭口与山峰每年 11 月 1 日–5 月 31 日关闭，主线上部分高段受此限制（通往高山山屋的步道通常例外）。",
+      "sourceUrl": "https://www.tatry.sk/infocentrum/tatransky-narodny-park-2/navstevny-poriadok/zimna-uzavera-chodnikov/",
+      "scope": "高海拔段落/垭口"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "夏季午后雷暴与山洪风险，暴露山脊段需清晨出发；山屋满员需提前预订。",
+      "sourceUrl": "https://regiontatry.sk/en/region-tatras-in-summer/high-altitude-hiking",
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Poprad（波普拉德）/ Starý Smokovec",
+    "nearestAirport": "Poprad-Tatry（TAT）；Košice（KSC）；Kraków（KRK）",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "起点 Ždiar 有巴士；终点 Podbanské 有巴士与停车场；中途 Štrbské Pleso、Starý Smokovec 为 TEŽ 齿轨铁路车站，可随时下撤或补给。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Ždiar",
+        "altitudeM": null,
+        "water": "村内有饮水点",
+        "condition": "起点村，民宿与餐馆集中",
+        "hasLodge": true
+      },
+      {
+        "day": 1,
+        "name": "Chata pri Zelenom plese（Zelené pleso）",
+        "altitudeM": null,
+        "water": "山屋有饮水",
+        "condition": "第 1 晚山屋，需预订",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Zámkovského chata",
+        "altitudeM": null,
+        "water": "山屋有饮水",
+        "condition": "第 2 晚山屋，位于 Velická dolina",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Popradské pleso",
+        "altitudeM": null,
+        "water": "山屋与湖边有饮水",
+        "condition": "第 3 晚山屋/湖边，交通便利",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Podbanské",
+        "altitudeM": null,
+        "water": "村内有饮水点",
+        "condition": "终点村，巴士可达",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Ždiar、Štrbské Pleso、Starý Smokovec、Podbanské 有商店与餐馆；山屋提供餐食但价格较高。",
+    "waterSources": "山屋与湖边有饮水；溪流需过滤，冬季取水困难。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Skalnaté pleso 有缆车下到 Tatranská Lomnica",
+      "Štrbské Pleso 有齿轨铁路与巴士",
+      "Starý Smokovec 为 TEŽ 枢纽，可随时下撤",
+      "Podbanské 有公路与巴士"
+    ],
+    "nearestHospital": "Poprad 有综合医院；高山救援由 HZS（山地救援队）负责。",
+    "rescueNote": "山区紧急电话 112，HZS 救援队覆盖高塔特拉；冬季封闭令期间进入封闭段属违规且危险。",
+    "satelliteRequired": false,
+    "signalCoverage": "村镇与主要山屋有信号；深谷与山脊断续。"
+  },
+  "experience": {
+    "highlights": [
+      "Kopské sedlo 山脊",
+      "Zelené pleso 冰川湖",
+      "Skalnaté pleso 与洛姆尼茨基峰视野",
+      "Velické pleso 与 Popradské pleso"
+    ],
+    "photographySpots": [
+      "Zelené pleso 湖畔",
+      "Skalnaté pleso",
+      "Popradské pleso"
+    ],
+    "gearEssential": [
+      "登山鞋",
+      "硬壳",
+      "保暖层",
+      "登山杖",
+      "头灯",
+      "现金"
+    ],
+    "suitableFor": [
+      "多日徒步者",
+      "想以山屋为基地的背包客",
+      "体力较好的单日分段者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Tatranská magistrála — Part One（官方）",
+        "url": "https://www.tatry.sk/en/tatranska-magistrala-part-one/",
+        "site": "tatry.sk（Visit Tatry，官方旅游组织）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Tatranská magistrála — Part Two（官方）",
+        "url": "https://www.tatry.sk/en/tatranska-magistrala-part-two/",
+        "site": "tatry.sk（Visit Tatry）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Tatranská magistrála — Part Three（官方）",
+        "url": "https://www.tatry.sk/en/tatranska-magistrala-part-three/",
+        "site": "tatry.sk（Visit Tatry）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Tatranská magistrála — Part Four（官方）",
+        "url": "https://www.tatry.sk/en/tatranska-magistrala-part-four/",
+        "site": "tatry.sk（Visit Tatry）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Zimná uzávera chodníkov — TANAP 冬季封闭令",
+        "url": "https://www.tatry.sk/infocentrum/tatransky-narodny-park-2/navstevny-poriadok/zimna-uzavera-chodnikov/",
+        "site": "tatry.sk（Správa TANAP）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Aktuálne obmedzenia na chodníkoch — 步道即时封闭",
+        "url": "https://www.tatry.sk/aktualne-obmedzenia-na-chodnikoch/",
+        "site": "tatry.sk（Správa TANAP）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "High-altitude hiking — Region Tatry 官方",
+        "url": "https://regiontatry.sk/en/region-tatras-in-summer/high-altitude-hiking",
+        "site": "regiontatry.sk（Region Tatry 旅游局）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Úsek Tatranskej magistrály pri Hrebienku uzavreli",
+        "url": "https://regiontatry.sk/usek-tatranskej-magistraly-pri-hrebienku-uzavreli",
+        "site": "regiontatry.sk（Region Tatry）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Horská záchranná služba — 斯洛伐克山地救援",
+        "url": "https://hzs.sk/",
+        "site": "hzs.sk（HZS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "官方（tatry.sk 的 Visit Tatry 四段连载）给出精确分段：Ždiar→Chata pri Zelenom plese 18.2 km/+1,054 m/7h45、→Zámkovského chata 8.5 km/+514 m/2h25（经 Skalnaté pleso 1,751 m）、→Popradské pleso 18.4 km/+674 m/6h05、→Podbanské 20.4 km/+100 m/5h；四段合计 65.5 km、+2,342 m、约 21 小时，因此 distanceKm 与 totalAscentM 取官方分段之和而非单页总数（官方未给全线合计）。官方未给全线最高点，maxAltitudeM 留空。TANAP 冬季封闭令（11/1–5/31）与 Hrebienok 段落石绕行分别来自 TANAP 与 Region Tatry 官方通告。",
+    "crowdLevel": "moderate",
+    "crowdNote": "Štrbské Pleso、Skalnaté pleso、Popradské pleso 等缆车/齿轨可达段游客多；Ždiar–Kopské sedlo 与 Podbanské 段明显清静。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "fieldConfidence": {
+      "distanceKm": "high",
+      "totalAscentM": "high",
+      "daysMin": "medium",
+      "daysMax": "medium",
+      "maxAltitudeM": "low",
+      "altitudeProfile": "high"
+    },
+    "needsReview": true
+  }
+}

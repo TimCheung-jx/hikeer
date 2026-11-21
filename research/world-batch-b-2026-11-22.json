@@ -1,0 +1,2249 @@
+{
+  "routes": [
+    {
+      "id": "via-alpina-red-1",
+      "name": "阿尔卑斯大道红线 1 号（Via Alpina Red Trail 1）",
+      "aliases": [
+        "Via Alpina",
+        "Via Alpina Red Trail",
+        "红线",
+        "Red Route"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "意大利/斯洛文尼亚/奥地利/德国/列支敦士登/瑞士/法国/摩纳哥（8 国）",
+        "area": "Trieste（意大利）→ Monaco（摩纳哥），沿阿尔卑斯主脊西行",
+        "startPoint": "Trieste（的里雅斯特，意大利）",
+        "endPoint": "Monaco（摩纳哥）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "从亚得里亚海走到摩纳哥，纵贯阿尔卑斯 8 国的超长线"
+      },
+      "intensity": {
+        "distanceKm": 2000,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 116,
+        "daysMax": 150,
+        "maxAltitudeM": 3000,
+        "difficulty": 5,
+        "difficultyRationale": "官方口径为 116 段、约 2000 km、穿越 8 国，最高点接近 3000 m；FAQ 明确全线无冰川横渡，但存在暴露路段，需要良好体能、辨路能力与山区天气判断。按每日一段计至少 116 天，加上休息与坏天气窗口通常需要 4–5 个月（daysMax=150 为据此推算，非官方数字）。",
+        "acclimatizationDays": null
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "closedMonths": [],
+        "note": "官网未给出统一季节窗口。高海拔垭口通常 6 月才稳定无雪、10 月后开始积雪，沿线山屋多在 6 月中–9 月底营业；这是按各段山屋季节与雪况给出的编辑判断，不是官方全线规定。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": "全线无统一徒步许可。需自行安排的是各国保护区规则（如斯洛文尼亚 Triglav 国家公园、法国 Mercantour 国家公园内的露营与无人机限制）与山屋床位预订；申根区内跨国无边境检查。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [],
+        "status": "open",
+        "statusNote": "2026-11-22 核查：via-alpina.org 未见全线封闭公告；官方说明自 2024 年起只维护红线主线，个别段落（滑坡、牧道改线）以官网当季公告为准。冬季高海拔段因积雪不可通行，属季节性问题而非封线。",
+        "statusSourceUrl": "https://www.via-alpina.org/via-alpina/",
+        "note": "2022 年 CIPRA 主导改线：R1–R57 至列支敦士登 Sücka 不变，之后接绿线到 Lenk，再回到红线至 Refuge de Nice，经 Grande Traverse du Mercantour 三段落至 R160/R161 抵摩纳哥。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 5,
+            "toDay": 31
+          },
+          "reason": "高海拔垭口积雪、多数山屋关闭；此窗口内不宜按完整主线通过，需逐段核查雪况与山屋营业时间。",
+          "sourceUrl": "https://www.via-alpina.org/faq/",
+          "scope": "全线高海拔段落"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "阿尔卑斯夏季午后雷暴频繁，暴露山脊段需早出发；同时为欧洲假期高峰，山屋床位紧张。",
+          "sourceUrl": null,
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Trieste（起点）/ Nice（终点侧，铁路与机场枢纽）",
+        "nearestAirport": "Trieste（TRS）；Nice（NCE）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "起点 Trieste 有铁路与机场，终点 Monaco 可由 Nice 乘区域火车抵达；中途可利用意大利、瑞士、法国的铁路与巴士频繁下撤或分段，适合分段完成。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": null,
+            "name": "Trieste（的里雅斯特）",
+            "altitudeM": null,
+            "water": "城市补给",
+            "condition": "官方起点，市区住宿",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Sücka（列支敦士登）",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方改线节点：R57 终点，转绿线",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Lenk（瑞士）",
+            "altitudeM": null,
+            "water": "村镇补给",
+            "condition": "官方改线节点：绿线终点，回到红线",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Refuge de Nice（Mercantour）",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方提到的重新汇入红线节点，山屋",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Monaco（摩纳哥）",
+            "altitudeM": null,
+            "water": "城市补给",
+            "condition": "官方终点，R160/R161 抵达",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "意/斯/奥/德/瑞/法沿线村镇密集，可每日或隔日补给；列支敦士登与瑞士段物价高、周日商店关门，需提前备粮。",
+        "waterSources": "村镇与山屋有饮水点；山脊段水源以溪流为主，需过滤，夏季部分水源干涸。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "意大利与斯洛文尼亚段：沿线村镇巴士/火车密集，可随时下撤",
+          "奥地利与德国段：山谷村镇有巴士，缆车可缩短行程",
+          "瑞士段：铁路网密，主要山谷均有车站",
+          "法国 Mercantour 段：山谷公路（如 Roya、Vésubie）可撤离，但部分支线巴士班次少"
+        ],
+        "nearestHospital": "沿线大城市（Trieste、Villach、Innsbruck、Chur、Nice）有综合医院；山区靠救援直升机。",
+        "rescueNote": "各国山地救援号码不同（意大利 118、奥地利 140、瑞士 1414/ReGA、法国 112），申根区内统一紧急号码 112；长线建议携带卫星通讯设备。",
+        "satelliteRequired": false,
+        "signalCoverage": "村镇与主要山谷有 4G；高海拔山脊段信号断续，部分段落无信号。"
+      },
+      "experience": {
+        "highlights": [
+          "朱利安阿尔卑斯与 Triglav 国家公园",
+          "奥地利与德国阿尔卑斯牧道",
+          "列支敦士登山脊",
+          "瑞士 Lenk 一带",
+          "法国 Mercantour 国家公园",
+          "地中海边的摩纳哥终点"
+        ],
+        "photographySpots": [
+          "Triglav 山脊",
+          "列支敦士登 Sücka 一带",
+          "Mercantour 的 Refuge de Nice 俯瞰",
+          "Monaco 海岸线"
+        ],
+        "gearEssential": [
+          "登山鞋",
+          "硬壳与保暖层",
+          "离线地图/GPS",
+          "登山杖",
+          "头灯",
+          "滤水器"
+        ],
+        "suitableFor": [
+          "有长距离多日经验者",
+          "可分段完成的背包客",
+          "能独立辨路的徒步者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Via Alpina — 官方线路总览",
+            "url": "https://www.via-alpina.org/via-alpina/",
+            "site": "via-alpina.org（Via Alpina 国际协会）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Via Alpina — FAQ",
+            "url": "https://www.via-alpina.org/faq/",
+            "site": "via-alpina.org（Via Alpina 国际协会）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Via Alpina — 官网首页",
+            "url": "https://www.via-alpina.org/",
+            "site": "via-alpina.org（Via Alpina 国际协会）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Slovenia — 官方旅游门户",
+            "url": "https://www.slovenia.info/",
+            "site": "slovenia.info（斯洛文尼亚旅游局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Visit Monaco — 官方旅游门户",
+            "url": "https://www.visitmonaco.com/",
+            "site": "visitmonaco.com（摩纳哥旅游局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Austria — 官方旅游门户",
+            "url": "https://www.austria.info/",
+            "site": "austria.info（奥地利旅游局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Italia.it — 意大利国家旅游门户",
+            "url": "https://www.italia.it/",
+            "site": "italia.it（意大利国家旅游局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Switzerland — 官方旅游门户",
+            "url": "https://www.myswitzerland.com/en/",
+            "site": "myswitzerland.com（瑞士国家旅游局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "官方（via-alpina.org）给出的核心数字是：约 2000 km、116 段、8 国、Trieste→Monaco、最高点接近 3000 m，并明确自 2024 年起只维护红线主线；2022 年 CIPRA 改线后，列支敦士登 Sücka 至瑞士 Lenk 段改走绿线。官方没有公布全线累计爬升和标准天数，因此 totalAscentM 与 daysMin/daysMax 只能按段数推算：116 段对应至少 116 天，含休息日按 150 天上限，已在 difficultyRationale 标注为推算值。FAQ 明确全线无冰川横渡、不需要攀岩装备（无雪时），但有暴露路段。",
+        "crowdLevel": "moderate",
+        "crowdNote": "分段热度差异极大：意/斯段与瑞士段夏季山屋常满，法国 Mercantour 段与奥地利段相对清静；7–8 月为欧洲假期高峰。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "distanceKm": "high",
+          "maxAltitudeM": "medium",
+          "daysMin": "medium",
+          "daysMax": "low",
+          "totalAscentM": "low",
+          "startPoint": "high",
+          "endPoint": "high"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "tre-cime-di-lavaredo",
+      "name": "多洛米蒂三峰山环线（Tre Cime di Lavaredo）",
+      "aliases": [
+        "Drei Zinnen",
+        "Tre Cime",
+        "三峰山",
+        "Giro delle Tre Cime"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "意大利·威尼托/上阿迪杰（Belluno 与 Bolzano 交界）",
+        "area": "Misurina–Rifugio Auronzo–Forcella Lavaredo–Rifugio Locatelli 环线",
+        "startPoint": "Rifugio Auronzo（Auronzo 山屋，2,333 m）",
+        "endPoint": "Rifugio Auronzo（环线回到起点）"
+      },
+      "trail": {
+        "type": "环线",
+        "summary": "多洛米蒂三峰环线，一日看尽北壁与 Locatelli 山屋"
+      },
+      "intensity": {
+        "distanceKm": null,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 1,
+        "daysMax": 1,
+        "maxAltitudeM": null,
+        "difficulty": 2,
+        "difficultyRationale": "从 Rifugio Auronzo（2,333 m）出发的经典环线以缓坡土石路为主，只有 Forcella Lavaredo 一段短爬升，属于有徒步经验者即可完成的一日线；官方旅游页未给出环线里程与累计爬升，故这些数字留空。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          6,
+          10
+        ],
+        "closedMonths": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "官方口径夏季 6–9 月步道无雪、适合环线；冬季通往 Rifugio Auronzo 的收费公路关闭，只能从 Misurina/Antorno 徒步或雪鞋进入。10 月后山屋陆续停业。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "停车预约",
+          "收费公路"
+        ],
+        "how": "自驾需经 Misurina–Rifugio Auronzo 收费公路，旺季停车位必须提前在 dreizinnen.com 在线预约；也可从 Dobbiaco 乘 444 路穿梭巴士直达 Auronzo 山屋，免去停车预约。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "Auronzo 收费公路停车预约",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "dreizinnen.com 在线预约系统",
+            "leadTime": "旺季建议提前数日",
+            "materials": [
+              "车牌号",
+              "预约确认单"
+            ],
+            "ageLimit": null,
+            "note": "官方明确旺季停车必须提前在线预约；费用与开放日期以预约页当季公布为准。",
+            "sourceUrl": "https://www.dreizinnen.com/en/region/highlights/three-peaks"
+          }
+        ],
+        "status": "managed",
+        "statusNote": "2026-11-22 核查：dreizinnen.com 说明收费公路与山屋为季节性运营（通常 6 月–10 月），旺季停车需预约；冬季公路关闭。未见步道封闭公告。",
+        "statusSourceUrl": "https://www.dreizinnen.com/en/region/highlights/three-peaks",
+        "note": "环线本身无门票；费用来自收费公路与停车预约，走 444 巴士则只需车票。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 5,
+            "toDay": 31
+          },
+          "reason": "冬季收费公路关闭、山屋停业，环线只能以雪鞋/滑雪方式进入，且需自行判断雪崩风险。",
+          "sourceUrl": "https://www.dreizinnen.com/en/region/highlights/three-peaks",
+          "scope": "Rifugio Auronzo 公路与山屋"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 15,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "暑期停车位与山屋极紧张，未预约车辆常被拦在 Misurina；建议改乘 444 巴士或清晨进入。",
+          "sourceUrl": "https://www.dreizinnen.com/en/region/highlights/three-peaks",
+          "scope": "Auronzo 停车场"
+        }
+      ],
+      "access": {
+        "nearestCity": "Cortina d'Ampezzo（18 km）/ Auronzo di Cadore（25 km）",
+        "nearestAirport": "Venice Marco Polo（VCE）/ Treviso（TSF）/ Innsbruck（INN）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "官方给出的距离：Rifugio Auronzo 距 Cortina d'Ampezzo 18 km、距 Auronzo di Cadore 25 km、距 Alta Pusteria 16 km；从 Dobbiaco 有 444 路穿梭巴士直达。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Rifugio Auronzo（2,333 m）",
+            "altitudeM": 2333,
+            "water": "山屋有饮水与餐食",
+            "condition": "收费公路终点、环线起点，99 个床位",
+            "hasLodge": true
+          },
+          {
+            "day": 1,
+            "name": "Forcella Lavaredo",
+            "altitudeM": null,
+            "water": null,
+            "condition": "环线最高处的垭口，短爬升",
+            "hasLodge": false
+          },
+          {
+            "day": 1,
+            "name": "Rifugio Locatelli（Drei Zinnen Hütte）",
+            "altitudeM": null,
+            "water": "山屋有饮水与餐食",
+            "condition": "环线西侧山屋，观三峰北壁最佳位置",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Auronzo 与 Locatelli 山屋提供餐食；Misurina 与 Cortina 有超市。环线本身无补给点。",
+        "waterSources": "山屋有饮水；步道沿线无可靠水源，夏季需自带 1–1.5 L。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "沿收费公路直接返回 Misurina（约 7 km 公路）",
+          "经 Rifugio Lavaredo 短线下到 Auronzo 停车场",
+          "从 Locatelli 经 Val Fiscalina 方向下撤至 Sesto（需接驳）"
+        ],
+        "nearestHospital": "Cortina d'Ampezzo 有医院；重症转 Belluno 或 Bolzano。",
+        "rescueNote": "山区救援由 CNSAS（国家山地救援）负责，紧急电话 112；夏季午后雷暴常见，山脊段需尽早通过。",
+        "satelliteRequired": false,
+        "signalCoverage": "Auronzo 与山屋附近有信号，环线背阴面断续。"
+      },
+      "experience": {
+        "highlights": [
+          "三峰北壁与 Cima Grande",
+          "Forcella Lavaredo 俯瞰",
+          "Rifugio Locatelli 的经典机位",
+          "Dolomiti UNESCO 地貌"
+        ],
+        "photographySpots": [
+          "Rifugio Locatelli 平台",
+          "Forcella Lavaredo",
+          "Auronzo 山屋前的三峰全景"
+        ],
+        "gearEssential": [
+          "登山鞋",
+          "硬壳",
+          "防晒",
+          "饮水",
+          "现金（山屋）"
+        ],
+        "suitableFor": [
+          "一日徒步者",
+          "摄影爱好者",
+          "家庭（体力较好者）"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Three Peaks — 3 Zinnen Dolomites 官方旅游页",
+            "url": "https://www.dreizinnen.com/en/region/highlights/three-peaks",
+            "site": "dreizinnen.com（3 Zinnen Dolomites 旅游局）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Drei Zinnen im Sommer — 官方季节说明",
+            "url": "https://www.dreizinnen.com/en/region/highlights/drei-zinnen-im-sommer",
+            "site": "dreizinnen.com（3 Zinnen Dolomites 旅游局）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Rifugio Auronzo — 山屋官网",
+            "url": "https://rifugioauronzo.it/",
+            "site": "rifugioauronzo.it（Auronzo 山屋）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Cortina d'Ampezzo — 官方旅游门户",
+            "url": "https://cortina.dolomiti.org/en/",
+            "site": "cortina.dolomiti.org（Cortina 旅游局）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Dolomiti.org — Cortina 官方旅游门户",
+            "url": "https://www.dolomiti.org/en/cortina-dampezzo/",
+            "site": "dolomiti.org",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Dolomiti UNESCO — 世界遗产官方站",
+            "url": "https://www.dolomitiunesco.info/",
+            "site": "dolomitiunesco.info（Dolomiti UNESCO Foundation）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Autonome Provinz Bozen — 南蒂罗尔自然公园",
+            "url": "https://www.provinz.bz.it/",
+            "site": "provinz.bz.it（南蒂罗尔省政府）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Club Alpino Italiano — 意大利登山俱乐部",
+            "url": "https://www.cai.it/",
+            "site": "cai.it（CAI）",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "官方旅游页（dreizinnen.com）确认了季节性运营（夏季 6–9 月为理想期）、冬季通往 Rifugio Auronzo 的收费公路关闭、旺季停车必须提前在线预约，以及从 Dobbiaco 乘 444 路巴士可直达；Rifugio Auronzo 官网给出山屋海拔 2,333 m、99 个床位，以及与 Cortina（18 km）、Auronzo（25 km）、Alta Pusteria（16 km）的距离。经典环线的里程（约 10 km）与累计爬升（约 400 m）在网上流传甚广，但官方页面只列出 7.8–17.9 km 的多条替代路线，没有给出环线本身数字，因此 distanceKm/totalAscentM/maxAltitudeM 一律留空，未做估算。",
+        "crowdLevel": "many",
+        "crowdNote": "7–8 月与 9 月晴天为绝对高峰，Auronzo 停车场清晨即满；清晨 7 点前或傍晚人流明显减少。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "distanceKm": "low",
+          "totalAscentM": "low",
+          "maxAltitudeM": "low",
+          "daysMin": "high",
+          "startPoint": "high"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "alta-via-2",
+      "name": "多洛米蒂 Alta Via 2（Dolomiten-Höhenweg Nr. 2）",
+      "aliases": [
+        "Alta Via 2",
+        "AV2",
+        "Dolomiten-Höhenweg 2",
+        "High Route 2"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "意大利·上阿迪杰/特伦蒂诺/威尼托（Bressanone–Feltre）",
+        "area": "Bressanone（Brixen）→ Feltre，纵穿多洛米蒂西部",
+        "startPoint": "Bressanone（Brixen，上阿迪杰）",
+        "endPoint": "Feltre（威尼托，Belluno 省）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "多洛米蒂「传说之路」，13 段从 Bressanone 到 Feltre"
+      },
+      "intensity": {
+        "distanceKm": 185,
+        "totalAscentM": 11000,
+        "totalDescentM": null,
+        "daysMin": 13,
+        "daysMax": 15,
+        "maxAltitudeM": null,
+        "difficulty": 5,
+        "difficultyRationale": "官方口径 13 段、185 km、累计爬升超过 11,000 m，最后 3 段（Passo Cereda–Passo Croce d'Aune）两段为 EE 级（需经验丰富的徒步者），含装备路段与长距离碎石坡；因此定为 5 级。官方未给出全线最高点，maxAltitudeM 留空。",
+        "acclimatizationDays": 1
+      },
+      "altitudeProfile": [
+        {
+          "day": 11,
+          "campAltM": 1718,
+          "maxAltM": 2067,
+          "distanceKm": null,
+          "ascentM": 1200,
+          "campName": "Rifugio Bruno Boz（1,718 m）",
+          "note": "官方公园段第 1 天：Passo Cereda（1,369 m）→ Passo Comedon（2,067 m）→ Bivacco Feltre/Walter Bodo（1,930 m）→ Rifugio Boz；EE 级，含装备路段，约 6.5–7 小时。"
+        },
+        {
+          "day": 12,
+          "campAltM": null,
+          "maxAltM": 2094,
+          "distanceKm": null,
+          "ascentM": 900,
+          "campName": "Rifugio Giorgio Dal Piaz",
+          "note": "官方公园段第 2 天：Boz → Passo Finestra → Monte Zoccarè Alto/Sasso Scarnia 山脊 → Passo Pietena（2,094 m）→ Vette Grandi → Dal Piaz；EE 级，约 7 小时。"
+        },
+        {
+          "day": 13,
+          "campAltM": 1011,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": 0,
+          "campName": "Passo Croce d'Aune（1,011 m）",
+          "note": "官方公园段第 3 天：Dal Piaz 沿军用公路下降约 980 m 至 Passo Croce d'Aune，再乘公共交通到 Feltre；E 级，约 2 小时。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          6
+        ],
+        "closedMonths": [],
+        "note": "官方推荐 6–9 月。6 月初高段可能残雪，9 月后山屋陆续关闭；冬季全线不具可行性。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": "无需徒步许可，但 13 天山屋床位必须提前预订（尤其 7–8 月）；部分段落为 EE 级，需Via ferrata 装备与经验。Dolomiti Bellunesi 国家公园段需遵守公园规定（禁止野营、无人机限制）。",
+        "guideRequired": "recommended",
+        "horseRequired": false,
+        "requirements": [],
+        "status": "open",
+        "statusNote": "2026-11-22 核查：Dolomiti Bellunesi 国家公园官网的 AV2 页面未发布封闭公告，并给出推荐季节 6–9 月；全线无统一许可制度。",
+        "statusSourceUrl": "https://www.dolomitipark.it/en/visiting-the-park/itineraries/on-foot/selected-itineraries/alta-via-n-2/",
+        "note": "官方页面只详细描述穿越公园的最后 3 段（第 11–13 段）；前 10 段的山屋与里程需按分段资料另行核对。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 10,
+            "fromDay": 15,
+            "toMonth": 6,
+            "toDay": 15
+          },
+          "reason": "高海拔段落积雪、山屋关闭；此窗口内不适合完整穿越，仅部分低段可走。",
+          "sourceUrl": "https://www.dolomitipark.it/en/visiting-the-park/itineraries/on-foot/selected-itineraries/alta-via-n-2/",
+          "scope": "全线高海拔段落"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "午后雷暴与山屋满员；暴露山脊段需清晨出发。",
+          "sourceUrl": null,
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Bressanone（起点）/ Feltre（终点）",
+        "nearestAirport": "Venice（VCE）/ Verona（VRN）/ Innsbruck（INN）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Bressanone 与 Feltre 均有火车站；终点 Passo Croce d'Aune 有公共交通到 Feltre（官方页面明确）。起点可搭缆车到 Plose 缩短第一段。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 11,
+            "name": "Passo Cereda（1,369 m）",
+            "altitudeM": 1369,
+            "water": "山口有水源",
+            "condition": "公园段起点，公路可达",
+            "hasLodge": true
+          },
+          {
+            "day": 11,
+            "name": "Bivacco Feltre / Walter Bodo（1,930 m）",
+            "altitudeM": 1930,
+            "water": null,
+            "condition": "无人值守备用棚屋（bivacco），仅紧急使用",
+            "hasLodge": true
+          },
+          {
+            "day": 11,
+            "name": "Rifugio Bruno Boz（1,718 m）",
+            "altitudeM": 1718,
+            "water": "山屋有饮水",
+            "condition": "公园段第 1 晚住宿，需预订",
+            "hasLodge": true
+          },
+          {
+            "day": 12,
+            "name": "Passo Pietena（2,094 m）",
+            "altitudeM": 2094,
+            "water": null,
+            "condition": "公园段最高点附近，暴露山脊",
+            "hasLodge": false
+          },
+          {
+            "day": 12,
+            "name": "Rifugio Giorgio Dal Piaz",
+            "altitudeM": null,
+            "water": "山屋有饮水",
+            "condition": "公园段第 2 晚住宿，需预订",
+            "hasLodge": true
+          },
+          {
+            "day": 13,
+            "name": "Passo Croce d'Aune（1,011 m）",
+            "altitudeM": 1011,
+            "water": "山口有水源",
+            "condition": "公园段终点，有公共交通到 Feltre",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Bressanone、Feltre 与沿途山口村镇有超市；山屋提供餐食但价格高，需按段备粮。",
+        "waterSources": "山屋有饮水；高段水源以融雪/溪流为主，需过滤，8 月部分水源干涸。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Passo Cereda 有公路，可直接下撤",
+          "Rifugio Boz 与 Dal Piaz 有山谷步道下撤至 Primiero / Feltre 方向",
+          "Passo Croce d'Aune 有公路与公交"
+        ],
+        "nearestHospital": "Feltre 与 Belluno 有医院；山区救援由 CNSAS 负责，紧急电话 112。",
+        "rescueNote": "EE 段含钢索/装备路段，雨后湿滑；建议携带头盔与 via ferrata 套件（视具体段而定）。",
+        "satelliteRequired": false,
+        "signalCoverage": "山口与山屋附近有信号，深谷断续。"
+      },
+      "experience": {
+        "highlights": [
+          "Vette Feltrine 山脊",
+          "Piazza del Diavolo 冰斗",
+          "Passo Pietena 全景",
+          "Dolomiti Bellunesi 国家公园"
+        ],
+        "photographySpots": [
+          "Passo Comedon",
+          "Piazza del Diavolo",
+          "Vette Grandi"
+        ],
+        "gearEssential": [
+          "登山鞋",
+          "头盔（EE 段）",
+          "硬壳",
+          "登山杖",
+          "头灯",
+          "现金"
+        ],
+        "suitableFor": [
+          "有多日高山经验者",
+          "能走 EE 级路段者",
+          "想走完整 Dolomiti 高线的徒步者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Alta Via No. 2 — Dolomiti Bellunesi 国家公园官方",
+            "url": "https://www.dolomitipark.it/en/visiting-the-park/itineraries/on-foot/selected-itineraries/alta-via-n-2/",
+            "site": "dolomitipark.it（Dolomiti Bellunesi 国家公园）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Parco Nazionale Dolomiti Bellunesi — 官网首页",
+            "url": "https://www.dolomitipark.it/en/",
+            "site": "dolomitipark.it（Dolomiti Bellunesi 国家公园）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Visit Trentino — 官方旅游门户",
+            "url": "https://www.visittrentino.info/",
+            "site": "visittrentino.info（特伦蒂诺旅游局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Italia.it — 意大利国家旅游门户",
+            "url": "https://www.italia.it/",
+            "site": "italia.it（意大利国家旅游局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Dolomiti UNESCO — 世界遗产官方站",
+            "url": "https://www.dolomitiunesco.info/",
+            "site": "dolomitiunesco.info（Dolomiti UNESCO Foundation）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Autonome Provinz Bozen — 南蒂罗尔省政府",
+            "url": "https://www.provinz.bz.it/",
+            "site": "provinz.bz.it（南蒂罗尔省政府）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Club Alpino Italiano — 意大利登山俱乐部",
+            "url": "https://www.cai.it/",
+            "site": "cai.it（CAI）",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Dolomiti.org — Cortina 官方旅游门户",
+            "url": "https://www.dolomiti.org/en/cortina-dampezzo/",
+            "site": "dolomiti.org",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "官方（Dolomiti Bellunesi 国家公园）给出的 AV2 口径为：Bressanone→Feltre、13 段、185 km、累计爬升超过 11,000 m、推荐 6–9 月；并详细描述穿越公园的最后 3 段（Passo Cereda 1,369 m → Passo Croce d'Aune 1,011 m），含 Passo Comedon 2,067 m、Bivacco Feltre 1,930 m、Passo Pietena 2,094 m 等节点与每日 EE/E 难度。官方没有给出全线最高点，且前 10 段没有逐日数据，因此 maxAltitudeM 留空、altitudeProfile 只填公园段第 11–13 天并注明来源段号。网络上常见的「最高点 2,994 m」等说法未获官方页面支持，不采用。",
+        "crowdLevel": "moderate",
+        "crowdNote": "7–8 月山屋需提前数月预订；公园段（Vette Feltrine）相对人少。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "distanceKm": "high",
+          "totalAscentM": "medium",
+          "maxAltitudeM": "low",
+          "daysMin": "high",
+          "daysMax": "medium",
+          "altitudeProfile": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "sentiero-degli-dei",
+      "name": "阿马尔菲众神之路（Sentiero degli Dei）",
+      "aliases": [
+        "Path of the Gods",
+        "Sentiero degli Dei",
+        "众神之路",
+        "CAI 327"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "意大利·坎帕尼亚（Salerno 省，Amalfi 海岸）",
+        "area": "Agerola（Bomerano）→ Positano（Nocelle），沿 Lattari 山崖",
+        "startPoint": "Bomerano（Agerola）",
+        "endPoint": "Nocelle（Positano 上村）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "悬崖海景步道，从 Agerola 高处走到 Positano 上方"
+      },
+      "intensity": {
+        "distanceKm": null,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 1,
+        "daysMax": 1,
+        "maxAltitudeM": null,
+        "difficulty": 2,
+        "difficultyRationale": "路线沿山腰横切，起伏不大，但暴露感强、部分路段碎石与台阶多，且夏季暴晒；适合一般体力的一日徒步。官方旅游门户只确认线路连接 Agerola 与 Positano，未给出官方里程、爬升与最高点，故这些数字留空。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          7,
+          8,
+          11
+        ],
+        "closedMonths": [],
+        "note": "春秋最舒适；7–8 月正午极热且无遮阴，建议清晨出发；冬季多雨，石阶湿滑。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": "无需许可，免费步道。部分段落穿过私人土地与村庄，需沿 CAI 327 红白标记行走，不得进入农田。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [],
+        "status": "open",
+        "statusNote": "2026-11-22 核查：意大利国家旅游局与 Amalfi 海岸官方旅游门户均未发布封闭公告；局部维护性封闭以 Agerola/Positano 市政通告为准。",
+        "statusSourceUrl": "https://www.italia.it/it/campania/costiera-amalfitana",
+        "note": "步道编号 CAI 327；Bomerano 与 Nocelle 均有巴士，可原路返回或下到 Positano。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "夏季高温暴晒、沿途无补水点，午后易中暑；建议 7 点前出发并带足水。",
+          "sourceUrl": null,
+          "scope": "全线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 2,
+            "toDay": 28
+          },
+          "reason": "冬季降雨使石阶湿滑，部分路段泥泞；暴雨后局部塌方需绕行。",
+          "sourceUrl": null,
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Naples（那不勒斯）/ Amalfi / Positano",
+        "nearestAirport": "Naples International（NAP）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": false,
+        "charterNeeded": false,
+        "note": "从那不勒斯乘 SITA 巴士到 Agerola（Bomerano）约 2 小时；终点 Nocelle 有巴士下到 Positano，或走 1,700 级台阶下到 Positano 港。自驾停车困难，建议公共交通。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Bomerano（Agerola）",
+            "altitudeM": null,
+            "water": "村内有饮水点",
+            "condition": "起点，巴士可达，有民宿与餐馆",
+            "hasLodge": true
+          },
+          {
+            "day": 1,
+            "name": "Colle Serra",
+            "altitudeM": null,
+            "water": null,
+            "condition": "中途高点，观景平台",
+            "hasLodge": false
+          },
+          {
+            "day": 1,
+            "name": "Nocelle",
+            "altitudeM": null,
+            "water": "村内有饮水点",
+            "condition": "终点村，巴士到 Positano",
+            "hasLodge": true
+          },
+          {
+            "day": 1,
+            "name": "Positano",
+            "altitudeM": null,
+            "water": "城镇补给",
+            "condition": "下撤/住宿点，渡轮与巴士枢纽",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Bomerano 有小超市与餐馆；Nocelle 有咖啡馆；Positano 补给齐全。步道中途无补给。",
+        "waterSources": "Bomerano、Nocelle 有饮水点；步道中途无可靠水源，夏季需自带 1.5–2 L。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Nocelle 有巴士下到 Positano",
+          "从 Colle Serra 可原路返回 Bomerano",
+          "Positano 有渡轮，可沿海路撤离"
+        ],
+        "nearestHospital": "Sorrento 与 Salerno 有医院；Positano 有基层医疗点。",
+        "rescueNote": "山区救援由 CNSAS Campania 与消防队负责，紧急电话 112；暴露路段无护栏，注意落石与强风。",
+        "satelliteRequired": false,
+        "signalCoverage": "大部分路段有手机信号；崖壁背阴处断续。"
+      },
+      "experience": {
+        "highlights": [
+          "Amalfi 海岸全景",
+          "Positano 彩色房屋",
+          "Lattari 山崖石灰岩地貌",
+          "沿途梯田与橄榄林"
+        ],
+        "photographySpots": [
+          "Colle Serra 观景台",
+          "Nocelle 上方俯瞰 Positano",
+          "Path of the Gods 标志牌"
+        ],
+        "gearEssential": [
+          "防滑徒步鞋",
+          "防晒",
+          "饮水",
+          "帽子",
+          "轻便雨具"
+        ],
+        "suitableFor": [
+          "一日徒步者",
+          "摄影爱好者",
+          "家庭（体力一般者需留足时间）"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Costiera Amalfitana — Italia.it 官方旅游页",
+            "url": "https://www.italia.it/it/campania/costiera-amalfitana",
+            "site": "italia.it（意大利国家旅游局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Italia.it — 意大利国家旅游门户",
+            "url": "https://www.italia.it/",
+            "site": "italia.it（意大利国家旅游局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Campania — Italia.it 官方旅游页",
+            "url": "https://www.italia.it/it/campania",
+            "site": "italia.it（意大利国家旅游局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Parco Regionale dei Monti Lattari — parks.it",
+            "url": "https://www.parks.it/parco.monti.lattari/",
+            "site": "parks.it（意大利保护区官方门户）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Costiera Amalfitana — 官方旅游门户",
+            "url": "https://www.costieraamalfitana.it/",
+            "site": "costieraamalfitana.it",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "CAI Campania — 意大利登山俱乐部坎帕尼亚分会",
+            "url": "https://www.caicampania.it/",
+            "site": "caicampania.it（CAI）",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Positano.com — 当地旅游指南",
+            "url": "https://www.positano.com/",
+            "site": "positano.com",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Sorrento.info — 当地旅游指南",
+            "url": "https://www.sorrento.info/",
+            "site": "sorrento.info",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "官方旅游门户（Italia.it 的 Costiera Amalfitana 页面）只确认「众神之路连接 Agerola 与 Positano」，没有给出里程、爬升或最高点；parks.it 的 Monti Lattari 公园页面也未列具体数字。网上常见的 7.8 km、+500 m、最高约 600 m 等数字来自商业攻略与轨迹网站，未获官方口径支持，因此 distanceKm/totalAscentM/maxAltitudeM 全部留空，避免估算。起点 Bomerano、终点 Nocelle 与 CAI 327 编号为通用口径。",
+        "crowdLevel": "many",
+        "crowdNote": "4–10 月晴天上午 9 点后旅行团密集，尤其 Bomerano 起点段；清晨与傍晚明显清静。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "low",
+        "fieldConfidence": {
+          "distanceKm": "low",
+          "totalAscentM": "low",
+          "maxAltitudeM": "low",
+          "startPoint": "high",
+          "endPoint": "high",
+          "season": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "via-dinarica",
+      "name": "迪纳拉古道（Via Dinarica）",
+      "aliases": [
+        "Via Dinarica",
+        "White Trail",
+        "迪纳拉古道白线",
+        "Dinaric Alps Trail"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "斯洛文尼亚/克罗地亚/波黑/黑山/阿尔巴尼亚/科索沃/塞尔维亚/北马其顿（8 国）",
+        "area": "西巴尔干迪纳拉山脉，白线主线由斯洛文尼亚 Postojna 一带纵贯至阿尔巴尼亚 Valbona",
+        "startPoint": "Postojna（斯洛文尼亚）",
+        "endPoint": "Valbona（阿尔巴尼亚）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "纵贯西巴尔干的 2000 公里长线，穿越 8 国迪纳拉山脉"
+      },
+      "intensity": {
+        "distanceKm": 2000,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 120,
+        "daysMax": 160,
+        "maxAltitudeM": null,
+        "difficulty": 5,
+        "difficultyRationale": "官方称全线「近 2000 km」「超过 120 段」，横跨 8 国、跨越迪纳拉山脉与 Sharr 山脉的高山与喀斯特地形，补给稀疏、部分段落需自行辨路；按每日一段计至少 120 天，含休息与天气窗口按 160 天上限（推算值）。",
+        "acclimatizationDays": null
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "closedMonths": [],
+        "note": "官方未给出统一季节；高段（Durmitor、Prokletije、Sharr）通常 6 月中–9 月底无雪，5 月与 10 月需按当年雪况判断，11–4 月多数高山段积雪且山屋关闭。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": "无统一许可。需逐国处理的是边境通行（8 国、含科索沃）、国家公园门票（如 Durmitor、Sutjeska、Paklenica 等）与部分山屋/民宿预订；申根区内的斯洛文尼亚与克罗地亚段无边境检查。",
+        "guideRequired": "recommended",
+        "horseRequired": false,
+        "requirements": [],
+        "status": "open",
+        "statusNote": "2026-11-22 核查：via-dinarica.org 未发布全线封闭公告；官网自述为「more than 120 stages」的跨国长线，未标全线封闭。局部段落（战争遗留雷区边界、国家公园施工）以各国公园与官网公告为准。",
+        "statusSourceUrl": "https://www.via-dinarica.org/",
+        "note": "白线（White Trail）为高山主线，另有绿线（森林）与蓝线（海岸）两个变体；本条目按官方描述的白线主线建档。官方未公布全线最高点，起点/终点取自常见白线口径，官网页未逐字确认，已在 fieldConfidence 标低。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 4,
+            "toDay": 30
+          },
+          "reason": "高山段积雪、山屋与民宿关闭，Durmitor/Prokletije 等高段在此窗口不具可行性。",
+          "sourceUrl": "https://www.via-dinarica.org/",
+          "scope": "高山段落"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "夏季高温与午后雷暴，巴尔干山区 7–8 月亦有山火风险；高段需清晨出发并关注火险公告。",
+          "sourceUrl": null,
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Sarajevo（波黑，线路中枢）/ Ljubljana（北端）/ Tirana（南端）",
+        "nearestAirport": "Sarajevo（SJJ）；Ljubljana（LJU）；Tirana（TIA）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "线路跨越 8 国，建议按国家分段完成：斯洛文尼亚/克罗地亚段可从 Ljubljana 或 Zagreb 进入，波黑段以 Sarajevo 为枢纽，黑山段到 Žabljak，阿尔巴尼亚段以 Shkodër/Tirana 为进出口。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": null,
+            "name": "Postojna（斯洛文尼亚）",
+            "altitudeM": null,
+            "water": "城镇补给",
+            "condition": "白线北端起点一带，喀斯特地貌",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Bihać（波黑）",
+            "altitudeM": null,
+            "water": "城镇补给",
+            "condition": "官方国家页列出的波黑节点城市，Una 河谷",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Mostar（波黑）",
+            "altitudeM": null,
+            "water": "城镇补给",
+            "condition": "官方列出的波黑节点，可休整/补给",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Sarajevo（波黑）",
+            "altitudeM": null,
+            "water": "城市补给",
+            "condition": "线路中枢，可换乘、补给与下撤",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Foča（波黑）",
+            "altitudeM": null,
+            "water": "城镇补给",
+            "condition": "官方列出的波黑节点，进入 Sutjeska/Prenj 高段的门户",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Žabljak（黑山，Durmitor）",
+            "altitudeM": null,
+            "water": "城镇补给",
+            "condition": "Durmitor 国家公园门户，山屋与民宿集中",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Valbona（阿尔巴尼亚）",
+            "altitudeM": null,
+            "water": "山谷补给",
+            "condition": "白线南端一带，Prokletije 山谷，有民宿",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "沿线城镇（Postojna、Bihać、Mostar、Sarajevo、Foča、Žabljak、Shkodër）可补给；高段之间常有 2–4 天无商店，需按段备粮。",
+        "waterSources": "喀斯特区地表水稀少，夏季很多泉眼干涸；高山段以溪流与融雪为主，需过滤。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "波黑段：Sarajevo–Mostar 公路与铁路沿线村镇密集，可随时下撤",
+          "黑山段：Žabljak 有巴士，Durmitor 环线公路可撤离",
+          "阿尔巴尼亚段：Valbona–Shkodër 有公路与渡船（Koman）",
+          "斯洛文尼亚/克罗地亚段：村镇巴士与铁路发达"
+        ],
+        "nearestHospital": "Sarajevo、Mostar、Podgorica、Shkodër 有综合医院；山区靠救援直升机。",
+        "rescueNote": "各国山地救援号码不同，统一可拨 112；波黑与阿尔巴尼亚部分高段无手机信号，且存在未清除雷区（须沿标记路径行走，不得偏离）。",
+        "satelliteRequired": true,
+        "signalCoverage": "城镇有 4G；Prenj、Durmitor、Prokletije 深谷与山脊多数无信号。"
+      },
+      "experience": {
+        "highlights": [
+          "Durmitor 国家公园",
+          "Prenj 与 Cvrsnica 高山",
+          "Sutjeska 河谷",
+          "Prokletije（诅咒山脉）",
+          "喀斯特与海岸支线"
+        ],
+        "photographySpots": [
+          "Durmitor 黑湖",
+          "Prenj 山脊",
+          "Mostar 老桥",
+          "Valbona 山谷"
+        ],
+        "gearEssential": [
+          "登山鞋",
+          "帐篷（部分段无山屋）",
+          "滤水器",
+          "离线地图/GPS",
+          "卫星通讯",
+          "现金（欧元/当地货币）"
+        ],
+        "suitableFor": [
+          "有长距离多日经验者",
+          "能独立辨路与自补给者",
+          "可分段完成的背包客"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Via Dinarica — 官网首页",
+            "url": "https://www.via-dinarica.org/",
+            "site": "via-dinarica.org（Via Dinarica Alliance）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "The Via Dinarica — 官方介绍",
+            "url": "https://www.via-dinarica.org/via-dinarica-alliance/the-via-dinarica/",
+            "site": "via-dinarica.org（Via Dinarica Alliance）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Via Dinarica — Countries",
+            "url": "https://www.via-dinarica.org/countries/",
+            "site": "via-dinarica.org（Via Dinarica Alliance）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Via Dinarica — 官方行程/商业段",
+            "url": "https://www.via-dinarica.org/tours/",
+            "site": "via-dinarica.org（Via Dinarica Alliance）",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Slovenia — 官方旅游门户",
+            "url": "https://www.slovenia.info/",
+            "site": "slovenia.info（斯洛文尼亚旅游局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Albania — 官方旅游门户",
+            "url": "https://www.albania.al/",
+            "site": "albania.al（阿尔巴尼亚国家旅游局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Montenegro — 官方旅游门户",
+            "url": "https://www.montenegro.travel/",
+            "site": "montenegro.travel（黑山国家旅游局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "National Geographic Traveler — Best of the World 2017",
+            "url": "https://www.nationalgeographic.com/travel/features/best-trips-2017/",
+            "site": "nationalgeographic.com",
+            "type": "攻略集合站",
+            "publishedAt": "2016-11-01",
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "官方口径：白线纵贯迪纳拉山脉与 Sharr 山脉，「nearly 2000km」「more than 120 stages」，覆盖斯洛文尼亚、克罗地亚、波黑、黑山、科索沃、塞尔维亚、阿尔巴尼亚、北马其顿 8 国，分白/绿/蓝三种变体；官网还列出 2014 Outside「Best New Trail」、2015 Paste、2017 National Geographic Traveler「Best of the World」等荣誉。官方没有公布全线累计爬升、最高点与标准天数，因此 totalAscentM/maxAltitudeM 留空；daysMin 由「超过 120 段」取 120，daysMax 160 为含休息的推算。起点 Postojna 与终点 Valbona 是白线最常见的口径，但官网未见逐字确认，标为低置信。",
+        "crowdLevel": "few",
+        "crowdNote": "整体人流稀少，波黑 Prenj、黑山 Durmitor、阿尔巴尼亚 Prokletije 高段常整天遇不到人；Sarajevo、Mostar、Žabljak 等节点城市游客较多。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "low",
+        "fieldConfidence": {
+          "distanceKm": "high",
+          "daysMin": "medium",
+          "daysMax": "low",
+          "maxAltitudeM": "low",
+          "totalAscentM": "low",
+          "startPoint": "low",
+          "endPoint": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "tatranska-magistrala",
+      "name": "高塔特拉山主线（Tatranská magistrála）",
+      "aliases": [
+        "Tatranská magistrála",
+        "Tatras Magistral",
+        "高塔特拉主线",
+        "Magistrála"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "斯洛伐克·普雷绍夫州（Prešov）",
+        "area": "Ždiar → Podbanské，沿高塔特拉山（Vysoké Tatry）山腰横切",
+        "startPoint": "Ždiar",
+        "endPoint": "Podbanské"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "高塔特拉山腰的红标长线，串起山屋与冰川谷"
+      },
+      "intensity": {
+        "distanceKm": 65.5,
+        "totalAscentM": 2342,
+        "totalDescentM": null,
+        "daysMin": 3,
+        "daysMax": 4,
+        "maxAltitudeM": null,
+        "difficulty": 4,
+        "difficultyRationale": "官方分四段给出 18.2 km/+1,054 m、8.5 km/+514 m、18.4 km/+674 m、20.4 km/+100 m（合计 65.5 km、+2,342 m、约 21 小时行走），其中 Ždiar–Zelené pleso 段翻越 Kopské sedlo，属长距离高海拔日；整体为红标山径，无技术攀爬，但天气与积雪会显著提高难度。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 18.2,
+          "ascentM": 1054,
+          "campName": "Chata pri Zelenom plese（Zelené pleso）",
+          "note": "官方第 1 段：Ždiar→Monkova dolina→Kopské sedlo→Chata pri Zelenom plese，18.2 km，+1,054 m，约 7 小时 45 分；Kopské sedlo 为全段最高点附近。"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": 1751,
+          "distanceKm": 8.5,
+          "ascentM": 514,
+          "campName": "Zámkovského chata",
+          "note": "官方第 2 段：经 Skalnaté pleso（1,751 m）→ Hrebienok → Zámkovského chata，8.5 km，+514 m，约 2 小时 25 分。"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 18.4,
+          "ascentM": 674,
+          "campName": "Popradské pleso",
+          "note": "官方第 3 段：Zámkovského chata→ Skalnatá dolina → Velické pleso → Batizovské pleso → Popradské pleso，18.4 km，+674 m，约 6 小时 05 分。"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 20.4,
+          "ascentM": 100,
+          "campName": "Podbanské",
+          "note": "官方第 4 段：Popradské pleso→ Štrbské Pleso → Podbanské，20.4 km，+100 m，约 5 小时。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "closedMonths": [],
+        "note": "官方推荐高海拔徒步 6–10 月；11 月 1 日至 5 月 31 日 TANAP 对高海拔步道/垭口实施季节性封闭（主线部分段落受此影响），山屋冬季仅少数开放。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": "红标步道无需许可，但必须遵守 TANAP 的访客规则与季节性封闭；山屋住宿需提前预订，部分山屋冬季关闭。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [],
+        "status": "open",
+        "statusNote": "2026-11-22 核查：主线的红标步道未见全线封闭公告；TANAP 对高海拔段落每年 11/1–5/31 季节性封闭，另有局部落石封闭（Hrebienok 附近一段曾绕行绿线）。",
+        "statusSourceUrl": "https://www.tatry.sk/infocentrum/tatransky-narodny-park-2/navstevny-poriadok/zimna-uzavera-chodnikov/",
+        "note": "本条目按 Ždiar→Podbanské 方向建档（官方四段的叙述方向）。起点/终点均为公路可达的村镇，中途可用齿轨铁路与缆车下撤。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 5,
+            "toDay": 31
+          },
+          "reason": "TANAP 冬季封闭令：高海拔步道、垭口与山峰每年 11 月 1 日–5 月 31 日关闭，主线上部分高段受此限制（通往高山山屋的步道通常例外）。",
+          "sourceUrl": "https://www.tatry.sk/infocentrum/tatransky-narodny-park-2/navstevny-poriadok/zimna-uzavera-chodnikov/",
+          "scope": "高海拔段落/垭口"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "夏季午后雷暴与山洪风险，暴露山脊段需清晨出发；山屋满员需提前预订。",
+          "sourceUrl": "https://regiontatry.sk/en/region-tatras-in-summer/high-altitude-hiking",
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Poprad（波普拉德）/ Starý Smokovec",
+        "nearestAirport": "Poprad-Tatry（TAT）；Košice（KSC）；Kraków（KRK）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "起点 Ždiar 有巴士；终点 Podbanské 有巴士与停车场；中途 Štrbské Pleso、Starý Smokovec 为 TEŽ 齿轨铁路车站，可随时下撤或补给。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Ždiar",
+            "altitudeM": null,
+            "water": "村内有饮水点",
+            "condition": "起点村，民宿与餐馆集中",
+            "hasLodge": true
+          },
+          {
+            "day": 1,
+            "name": "Chata pri Zelenom plese（Zelené pleso）",
+            "altitudeM": null,
+            "water": "山屋有饮水",
+            "condition": "第 1 晚山屋，需预订",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Zámkovského chata",
+            "altitudeM": null,
+            "water": "山屋有饮水",
+            "condition": "第 2 晚山屋，位于 Velická dolina",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Popradské pleso",
+            "altitudeM": null,
+            "water": "山屋与湖边有饮水",
+            "condition": "第 3 晚山屋/湖边，交通便利",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Podbanské",
+            "altitudeM": null,
+            "water": "村内有饮水点",
+            "condition": "终点村，巴士可达",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Ždiar、Štrbské Pleso、Starý Smokovec、Podbanské 有商店与餐馆；山屋提供餐食但价格较高。",
+        "waterSources": "山屋与湖边有饮水；溪流需过滤，冬季取水困难。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Skalnaté pleso 有缆车下到 Tatranská Lomnica",
+          "Štrbské Pleso 有齿轨铁路与巴士",
+          "Starý Smokovec 为 TEŽ 枢纽，可随时下撤",
+          "Podbanské 有公路与巴士"
+        ],
+        "nearestHospital": "Poprad 有综合医院；高山救援由 HZS（山地救援队）负责。",
+        "rescueNote": "山区紧急电话 112，HZS 救援队覆盖高塔特拉；冬季封闭令期间进入封闭段属违规且危险。",
+        "satelliteRequired": false,
+        "signalCoverage": "村镇与主要山屋有信号；深谷与山脊断续。"
+      },
+      "experience": {
+        "highlights": [
+          "Kopské sedlo 山脊",
+          "Zelené pleso 冰川湖",
+          "Skalnaté pleso 与洛姆尼茨基峰视野",
+          "Velické pleso 与 Popradské pleso"
+        ],
+        "photographySpots": [
+          "Zelené pleso 湖畔",
+          "Skalnaté pleso",
+          "Popradské pleso"
+        ],
+        "gearEssential": [
+          "登山鞋",
+          "硬壳",
+          "保暖层",
+          "登山杖",
+          "头灯",
+          "现金"
+        ],
+        "suitableFor": [
+          "多日徒步者",
+          "想以山屋为基地的背包客",
+          "体力较好的单日分段者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Tatranská magistrála — Part One（官方）",
+            "url": "https://www.tatry.sk/en/tatranska-magistrala-part-one/",
+            "site": "tatry.sk（Visit Tatry，官方旅游组织）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Tatranská magistrála — Part Two（官方）",
+            "url": "https://www.tatry.sk/en/tatranska-magistrala-part-two/",
+            "site": "tatry.sk（Visit Tatry）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Tatranská magistrála — Part Three（官方）",
+            "url": "https://www.tatry.sk/en/tatranska-magistrala-part-three/",
+            "site": "tatry.sk（Visit Tatry）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Tatranská magistrála — Part Four（官方）",
+            "url": "https://www.tatry.sk/en/tatranska-magistrala-part-four/",
+            "site": "tatry.sk（Visit Tatry）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Zimná uzávera chodníkov — TANAP 冬季封闭令",
+            "url": "https://www.tatry.sk/infocentrum/tatransky-narodny-park-2/navstevny-poriadok/zimna-uzavera-chodnikov/",
+            "site": "tatry.sk（Správa TANAP）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Aktuálne obmedzenia na chodníkoch — 步道即时封闭",
+            "url": "https://www.tatry.sk/aktualne-obmedzenia-na-chodnikoch/",
+            "site": "tatry.sk（Správa TANAP）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "High-altitude hiking — Region Tatry 官方",
+            "url": "https://regiontatry.sk/en/region-tatras-in-summer/high-altitude-hiking",
+            "site": "regiontatry.sk（Region Tatry 旅游局）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Úsek Tatranskej magistrály pri Hrebienku uzavreli",
+            "url": "https://regiontatry.sk/usek-tatranskej-magistraly-pri-hrebienku-uzavreli",
+            "site": "regiontatry.sk（Region Tatry）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Horská záchranná služba — 斯洛伐克山地救援",
+            "url": "https://hzs.sk/",
+            "site": "hzs.sk（HZS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "官方（tatry.sk 的 Visit Tatry 四段连载）给出精确分段：Ždiar→Chata pri Zelenom plese 18.2 km/+1,054 m/7h45、→Zámkovského chata 8.5 km/+514 m/2h25（经 Skalnaté pleso 1,751 m）、→Popradské pleso 18.4 km/+674 m/6h05、→Podbanské 20.4 km/+100 m/5h；四段合计 65.5 km、+2,342 m、约 21 小时，因此 distanceKm 与 totalAscentM 取官方分段之和而非单页总数（官方未给全线合计）。官方未给全线最高点，maxAltitudeM 留空。TANAP 冬季封闭令（11/1–5/31）与 Hrebienok 段落石绕行分别来自 TANAP 与 Region Tatry 官方通告。",
+        "crowdLevel": "moderate",
+        "crowdNote": "Štrbské Pleso、Skalnaté pleso、Popradské pleso 等缆车/齿轨可达段游客多；Ždiar–Kopské sedlo 与 Podbanské 段明显清静。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "fieldConfidence": {
+          "distanceKm": "high",
+          "totalAscentM": "high",
+          "daysMin": "medium",
+          "daysMax": "medium",
+          "maxAltitudeM": "low",
+          "altitudeProfile": "high"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "jotunheimen-traverse",
+      "name": "约通黑门穿越（Jotunheimen traverse）",
+      "aliases": [
+        "Jotunheimen",
+        "Historic Trail Jotunheimen",
+        "约通黑门历史路线",
+        "Gjendesheim–Fondsbu"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "挪威·内陆郡（Innlandet）",
+        "area": "Gjendesheim → Fondsbu（Eidsbugarden），经 Memurubu、Gjendebu、Torfinnsbu",
+        "startPoint": "Gjendesheim",
+        "endPoint": "Fondsbu（Eidsbugarden）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "挪威巨人之家四天山屋穿越，翻越 Besseggen 山脊"
+      },
+      "intensity": {
+        "distanceKm": 59,
+        "totalAscentM": 3209,
+        "totalDescentM": null,
+        "daysMin": 4,
+        "daysMax": 4,
+        "maxAltitudeM": null,
+        "difficulty": 4,
+        "difficultyRationale": "DNT 官方将其定为 Red/Challenging：59 km、4 天、累计爬升 3,209 m，第 1 天翻越 Besseggen 山脊（暴露、需手脚并用），第 2 天经 Bukkelægeret 铁链段；每日 10–22 km，需山屋住宿与渡船接驳安排。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 13,
+          "ascentM": 800,
+          "campName": "Memurubu",
+          "note": "Gjendesheim→Besseggen 山脊→Memurubu，官方 13 km、+800 m；Besseggen 段暴露，需手脚并用。"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 10,
+          "ascentM": null,
+          "campName": "Gjendebu",
+          "note": "Memurubu→Gjendebu，官方 10 km，经 Bukkelægeret 铁链与陡坡段。"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 15,
+          "ascentM": null,
+          "campName": "Torfinnsbu",
+          "note": "Gjendebu→Torfinnsbu，官方 15 km，沿 Gjende 湖西岸/山谷。"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 22,
+          "ascentM": null,
+          "campName": "Fondsbu（Eidsbugarden）",
+          "note": "Torfinnsbu→Fondsbu，官方 22 km，最长一天，终点有巴士/船。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8
+        ],
+        "okMonths": [
+          6,
+          9
+        ],
+        "closedMonths": [],
+        "note": "官方季节 6–10 月；DNT 山屋多在 6 月中–9 月底营业，Besseggen 渡船季通常 6 月初–9 月底。10 月后山屋关闭、积雪，需自备帐篷与雪具。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": "无需许可；必须提前预订 DNT 山屋床位（会员价），并预订 Gjende 湖渡船（Besseggen 段常以船接驳）。Jotunheimen 国家公园内遵守露营规则（距山屋/湖岸一定距离）。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [],
+        "status": "open",
+        "statusNote": "2026-11-22 核查：DNT 官方页面未发布封闭公告；线路为红标山径，季节 6–10 月，山屋关闭期仍可通行但需自给自足。",
+        "statusSourceUrl": "https://www.dnt.no/en/About-DNT/english/tour-suggestions/summer/historic-trail-jotunheimen/",
+        "note": "DNT 另有一条「MASSIV Jotunheimen」66.1 km/4 天（Sognefjellshytta→Slettningsbu，+2,796 m，7–9 月），与本条 59 km 历史路线不同，勿混淆。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 10,
+            "fromDay": 1,
+            "toMonth": 5,
+            "toDay": 31
+          },
+          "reason": "DNT 山屋关闭、高段积雪，Besseggen 山脊在湿滑/结冰时危险；此窗口需帐篷与冬季装备，不属常规徒步季。",
+          "sourceUrl": "https://www.dnt.no/en/About-DNT/english/tour-suggestions/summer/historic-trail-jotunheimen/",
+          "scope": "山屋与高段"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 15
+          },
+          "reason": "Besseggen 与山屋的绝对高峰，渡船与床位需提前数月预订；午后雷暴时山脊暴露。",
+          "sourceUrl": "https://www.dnt.no/hytter/betjente/gjendesheim/besseggen/",
+          "scope": "Besseggen 段"
+        }
+      ],
+      "access": {
+        "nearestCity": "Oslo（奥斯陆）/ Otta / Beitostølen",
+        "nearestAirport": "Oslo Gardermoen（OSL）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Oslo 乘巴士/火车到 Otta 或 Beitostølen，转巴士到 Gjendesheim；终点 Fondsbu 有巴士经 Tyin 回 Oslo/Årdal。Gjende 湖有渡船连接 Gjendesheim–Memurubu–Gjendebu。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Gjendesheim",
+            "altitudeM": null,
+            "water": "山屋有饮水",
+            "condition": "起点 DNT 山屋，餐食与床位",
+            "hasLodge": true
+          },
+          {
+            "day": 1,
+            "name": "Memurubu",
+            "altitudeM": null,
+            "water": "山屋有饮水",
+            "condition": "第 1 晚 DNT 山屋，湖岸",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Gjendebu",
+            "altitudeM": null,
+            "water": "山屋有饮水",
+            "condition": "第 2 晚 DNT 山屋，Gjende 湖西端",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Torfinnsbu",
+            "altitudeM": null,
+            "water": "山屋有饮水",
+            "condition": "第 3 晚 DNT 山屋，Bygdin 湖畔",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Fondsbu（Eidsbugarden）",
+            "altitudeM": null,
+            "water": "山屋有饮水",
+            "condition": "终点 DNT 山屋，有巴士",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Gjendesheim、Memurubu、Gjendebu、Torfinnsbu、Fondsbu 山屋提供餐食与少量补给；无商店，需自带行动粮。",
+        "waterSources": "山屋有饮水；溪流与湖泊水可直接饮用（挪威山区水质好），仍建议过滤。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Gjende 湖渡船可随时接驳回 Gjendesheim",
+          "Memurubu 有渡船码头",
+          "Gjendebu 有渡船与步道下撤",
+          "Fondsbu 有巴士"
+        ],
+        "nearestHospital": "Otta 与 Lillehammer 有医院；山区救援由挪威红十字会救援队与直升机负责。",
+        "rescueNote": "紧急电话 113（医疗）/112（警察）；Besseggen 山脊在雨天湿滑，每年有救援案例，不建议恐高者独行。",
+        "satelliteRequired": false,
+        "signalCoverage": "山屋与湖岸部分有信号，山脊与深谷无信号。"
+      },
+      "experience": {
+        "highlights": [
+          "Besseggen 山脊与 Gjende 湖",
+          "Bukkelægeret 铁链段",
+          "挪威最高峰群（Galdhøpiggen 2,469 m 在附近）",
+          "Jotunheimen 国家公园"
+        ],
+        "photographySpots": [
+          "Besseggen 山脊俯瞰 Gjende",
+          "Memurubu 湖岸",
+          "Bygdin 湖"
+        ],
+        "gearEssential": [
+          "登山鞋",
+          "硬壳",
+          "保暖层",
+          "登山杖",
+          "DNT 会员卡",
+          "现金/卡"
+        ],
+        "suitableFor": [
+          "有多日山屋经验者",
+          "能走暴露山脊者",
+          "想体验挪威山屋文化者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Jotunheimen — The Historical Hiking Route（DNT 官方）",
+            "url": "https://www.dnt.no/en/About-DNT/english/tour-suggestions/summer/historic-trail-jotunheimen/",
+            "site": "dnt.no（Den Norske Turistforening）",
+            "type": "景区/管理方",
+            "publishedAt": "2025-02-26",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Cabin-to-cabin in Jotunheimen（DNT 官方）",
+            "url": "https://www.dnt.no/en/Trips/Hiking-areas/Jotunheimen/Hiking-Routes-in-Jotunheimen/Cabin-to-cabin-in-Jotunheimen/",
+            "site": "dnt.no（Den Norske Turistforening）",
+            "type": "景区/管理方",
+            "publishedAt": "2025-02-26",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Besseggen — DNT 官方路线页",
+            "url": "https://www.dnt.no/hytter/betjente/gjendesheim/besseggen/",
+            "site": "dnt.no（Den Norske Turistforening）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "MASSIV Jotunheimen（DNT 官方，另一条线）",
+            "url": "https://www.dnt.no/en/About-DNT/english/tour-suggestions/summer/massiv-jotunheimen/",
+            "site": "dnt.no（Den Norske Turistforening）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Jotunheimen — 官方目的地站",
+            "url": "https://jotunheimen.com/",
+            "site": "jotunheimen.com（Jotunheimen Travel）",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Trekking in Jotunheimen — 商业行程",
+            "url": "https://jotunheimen.com/trekking/",
+            "site": "jotunheimen.com（Jotunheimen Travel）",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Miljødirektoratet — 挪威环境署（国家公园管理）",
+            "url": "https://www.miljodirektoratet.no/",
+            "site": "miljodirektoratet.no",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "UT.no — 挪威徒步路线库（Jotunheimen）",
+            "url": "https://ut.no/tur/1115804/",
+            "site": "ut.no（DNT/挪威广播公司）",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Norges nasjonalparker — 挪威国家公园官方",
+            "url": "https://www.norgesnasjonalparker.no/",
+            "site": "norgesnasjonalparker.no",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "DNT 官方「Historic Trail Jotunheimen」给出：59 km、4 天、累计爬升 3,209 m、季节 6–10 月、Red/Challenging，分段为 Gjendesheim→Memurubu 13 km（+800 m，Besseggen 山脊）、→Gjendebu 10 km（Bukkelægeret 铁链）、→Torfinnsbu 15 km、→Fondsbu 22 km，终点 Eidsbugarden 有巴士。DNT 的 Besseggen 单页另给约 14 km、约 1,100 m 爬升、6–8 小时，与 13 km/+800 m 的口径略有出入，本条目以历史路线页的分段数字为准。官方未公布全线最高点，maxAltitudeM 留空（Besseggen 1,743 m 一说未在官方页面确认）。jotunheimen.com 为商业运营方（Jotunheimen Travel），其 6–8 天套餐不计入官方数字。",
+        "crowdLevel": "many",
+        "crowdNote": "Besseggen 是挪威最热门的山脊徒步，7–8 月晴天单日数百人；Memurubu 山屋与渡船需提前数月预订。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "fieldConfidence": {
+          "distanceKm": "high",
+          "totalAscentM": "high",
+          "daysMin": "high",
+          "daysMax": "high",
+          "maxAltitudeM": "low",
+          "altitudeProfile": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "fimmvorduhals",
+      "name": "菲姆沃罗豪尔斯（Fimmvörðuháls）",
+      "aliases": [
+        "Fimmvörðuháls",
+        "Fimmvorduhals",
+        "Skógar–Þórsmörk",
+        "菲姆沃罗豪尔斯步道"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "冰岛·南部区（Suðurland）",
+        "area": "Skógar（Skógafoss）→ Fimmvörðuháls 垭口 → Þórsmörk",
+        "startPoint": "Skógar（Skógafoss 瀑布）",
+        "endPoint": "Þórsmörk"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "瀑布、火山岩与冰川之间的冰岛经典穿越"
+      },
+      "intensity": {
+        "distanceKm": 25,
+        "totalAscentM": 1000,
+        "totalDescentM": null,
+        "daysMin": 1,
+        "daysMax": 2,
+        "maxAltitudeM": null,
+        "difficulty": 3,
+        "difficultyRationale": "FÍ 官方给 25 km、累计爬升约 1,000 m、1–2 天；Skógar→Baldvinsskáli 12 km/4–5 h/+1,000 m，Baldvinsskáli→Þórsmörk 13 km/4–6 h。垭口一带为火山岩与雪原，天气突变快，且官方目前警示部分路段因冰川退缩已不可通行。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 12,
+          "ascentM": 1000,
+          "campName": "Baldvinsskáli",
+          "note": "Skógar（Skógafoss）→ 瀑布群 → Fimmvörðuháls 垭口 → Baldvinsskáli，官方 12 km、4–5 h、+1,000 m。"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 13,
+          "ascentM": null,
+          "campName": "Þórsmörk（Básar）",
+          "note": "Baldvinsskáli → Magni/Móði 火山口 → Þórsmörk，官方 13 km、4–6 h。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8
+        ],
+        "okMonths": [
+          6,
+          9
+        ],
+        "closedMonths": [],
+        "note": "FÍ 官方：最佳期为 7 月初–9 月初，与 Baldvinsskáli 山屋营业期一致；6 月与 9 月需按雪况与天气判断，冬季为技术性雪原穿越。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": "无需许可，免费步道；但 Baldvinsskáli 床位需通过 FÍ 预订，Þórsmörk 需安排巴士或继续走 Laugavegur。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [],
+        "status": "open",
+        "statusNote": "2026-11-22 核查：FÍ 官网发布警示——冰川退缩形成新的沟槽与裂隙，Baldvinsskáli–Fimmvörðuhálsskáli 之间部分路段「已不可通行」，FÍ、Útivist 与 Dagrenning 建议目前不要前往，正在勘定更安全的新线；该警示未构成正式封线，但实际风险极高。",
+        "statusSourceUrl": "https://www.fi.is/en/mountain-huts/all-mountain-huts/fimmvorduhals-baldvinsskali",
+        "note": "FÍ 官方同时说明山屋无自来水、需融雪/取溪水；2010 年 Eyjafjallajökull 喷发形成的 Magni/Móði 火山口在步道旁。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 6,
+            "toDay": 15
+          },
+          "reason": "冬季雪原与山屋关闭期，需冰爪/雪鞋与技术装备，常规徒步不可行。",
+          "sourceUrl": "https://www.fi.is/en/hiking-trails/thorsmork-and-fimmvorduhals",
+          "scope": "全线"
+        },
+        {
+          "level": "restricted",
+          "span": {
+            "type": "dates",
+            "from": "2026-11-22",
+            "to": null
+          },
+          "reason": "FÍ 官方警示：冰川退缩导致新裂隙与陡峭碎石坡，Baldvinsskáli 至 Fimmvörðuhálsskáli 段部分已不可通行，FÍ/Útivist/Dagrenning 建议暂缓前往，直至新线勘定完成。",
+          "sourceUrl": "https://www.fi.is/en/mountain-huts/all-mountain-huts/fimmvorduhals-baldvinsskali",
+          "scope": "Baldvinsskáli–Fimmvörðuhálsskáli 段"
+        }
+      ],
+      "access": {
+        "nearestCity": "Reykjavík（雷克雅未克）",
+        "nearestAirport": "Keflavík（KEF）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Skógar 位于 1 号环岛公路旁，有巴士停靠；Þórsmörk 夏季有高地巴士（从 Hvolsvöllur/Mýrdalur 出发），也可继续走 Laugavegur 到 Landmannalaugar。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Skógar（Skógafoss）",
+            "altitudeM": null,
+            "water": "村内有饮水与补给",
+            "condition": "起点，露营地与旅馆",
+            "hasLodge": true
+          },
+          {
+            "day": 1,
+            "name": "Baldvinsskáli",
+            "altitudeM": null,
+            "water": "山屋无自来水，需取溪水/融雪",
+            "condition": "FÍ 山屋，16 床，17,000 ISK，夏季有人值守",
+            "hasLodge": true
+          },
+          {
+            "day": 1,
+            "name": "Fimmvörðuhálsskáli",
+            "altitudeM": null,
+            "water": null,
+            "condition": "旧紧急山屋，条件简陋，仅应急",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Þórsmörk（Básar）",
+            "altitudeM": null,
+            "water": "营地有水源",
+            "condition": "终点，露营地/山屋，巴士可达",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Skógar 有小超市与餐馆；Þórsmörk 有营地小店。中途无补给，需自带全部食物。",
+        "waterSources": "Skógar 与 Þórsmörk 有水源；Baldvinsskáli 无自来水，需取溪水或融雪，建议过滤。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "沿原路返回 Skógar（约 12 km）",
+          "从 Baldvinsskáli 下撤至 Skógar 或继续至 Þórsmörk（两端均有巴士）",
+          "Þórsmörk 有高地巴士，可撤离"
+        ],
+        "nearestHospital": "Hvolsvöllur 有医疗点，重症转 Reykjavík；冰岛救援由 ICE-SAR 负责。",
+        "rescueNote": "紧急电话 112；天气窗口极短，风大、能见度低时极易迷路，建议携带 PLB/卫星通讯并告知行程。",
+        "satelliteRequired": true,
+        "signalCoverage": "Skógar 与 Þórsmörk 有信号；垭口一带基本无信号。"
+      },
+      "experience": {
+        "highlights": [
+          "Skógafoss 瀑布与瀑布群",
+          "Fimmvörðuháls 雪原垭口",
+          "2010 年 Magni/Móði 火山口",
+          "Þórsmörk 桦树林与冰川河谷"
+        ],
+        "photographySpots": [
+          "Skógafoss 瀑布",
+          "Fimmvörðuháls 垭口",
+          "Magni/Móði 火山口",
+          "Þórsmörk 俯瞰"
+        ],
+        "gearEssential": [
+          "防水登山鞋",
+          "硬壳",
+          "保暖层",
+          "手套/帽子",
+          "地图/GPS",
+          "卫星通讯"
+        ],
+        "suitableFor": [
+          "有冰岛高地经验者",
+          "能应对突变天气者",
+          "一日长距离徒步者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Fimmvörðuháls — FÍ 官方路线页",
+            "url": "https://www.fi.is/en/hiking-trails/trails/fimmvorduhals",
+            "site": "fi.is（Ferðafélag Íslands）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Fimmvörðuháls / Baldvinsskáli — FÍ 山屋页（含警示）",
+            "url": "https://www.fi.is/en/mountain-huts/all-mountain-huts/fimmvorduhals-baldvinsskali",
+            "site": "fi.is（Ferðafélag Íslands）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Þórsmörk and Fimmvörðuháls — FÍ 官方区域页",
+            "url": "https://www.fi.is/en/hiking-trails/thorsmork-and-fimmvorduhals",
+            "site": "fi.is（Ferðafélag Íslands）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "FÍ hiking trails — 官方步道总览",
+            "url": "https://www.fi.is/en/hiking-trails",
+            "site": "fi.is（Ferðafélag Íslands）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "SafeTravel — 冰岛官方旅行安全门户",
+            "url": "https://www.safetravel.is/",
+            "site": "safetravel.is（冰岛政府/ICE-SAR）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Umhverfisstofnun — 冰岛环境署",
+            "url": "https://www.ust.is/",
+            "site": "ust.is（冰岛环境署）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Visit Iceland — 官方旅游门户",
+            "url": "https://www.visiticeland.com/",
+            "site": "visiticeland.com（冰岛旅游局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Iceland Met Office — 冰岛气象局",
+            "url": "https://en.vedur.is/",
+            "site": "vedur.is（Icelandic Met Office）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "FÍ 官方给出：25 km、累计爬升约 1,000 m、1–2 天，Skógar→Baldvinsskáli 12 km/4–5 h/+1,000 m、→Þórsmörk 13 km/4–6 h，起点 Skógafoss，最佳期 7 月初–9 月初，山屋 16 床、17,000 ISK、无自来水。最关键的官方信息是警示：冰川退缩形成新沟槽/裂隙，Baldvinsskáli–Fimmvörðuhálsskáli 段「部分已不可通行」，FÍ/Útivist/Dagrenning 建议目前不要前往。因此 permit.status 仍为 open（无正式封线），但在 windows 中以 restricted 标出该段，并在 statusNote 引述警示。官方未给垭口海拔，maxAltitudeM 留空。",
+        "crowdLevel": "many",
+        "crowdNote": "7–8 月晴天为高峰，Skógafoss 到垭口前段人流密集；Baldvinsskáli 床位需早订。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "distanceKm": "high",
+          "totalAscentM": "high",
+          "maxAltitudeM": "low",
+          "permit.status": "medium",
+          "access": "medium"
+        },
+        "needsReview": true
+      }
+    }
+  ]
+}

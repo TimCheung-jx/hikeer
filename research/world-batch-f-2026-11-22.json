@@ -1,0 +1,2683 @@
+{
+  "routes": [
+    {
+      "id": "huayhuash-circuit",
+      "name": "瓦伊瓦什环线",
+      "aliases": [
+        "Huayhuash Circuit",
+        "Cordillera Huayhuash Trek",
+        "Huayhuash Trek"
+      ],
+      "location": {
+        "regionGroup": "南美",
+        "province": "秘鲁·安卡什/瓦努科/利马（Cordillera Huayhuash）",
+        "area": "Cordillera Huayhuash 社区地界（Chiquián—Llámac—Huayllapa—Cajatambo 一带）",
+        "startPoint": "Cuartelhuain（Quebrada Cuncush 牧场，约 4,170 m）",
+        "endPoint": "Llámac（约 3,300 m）"
+      },
+      "trail": {
+        "type": "环线",
+        "summary": "秘鲁安第斯 8–10 天全露营环线，翻 8 座 4,650–5,080 m 垭口。"
+      },
+      "intensity": {
+        "distanceKm": 120,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 8,
+        "daysMax": 10,
+        "maxAltitudeM": 5080,
+        "difficulty": 5,
+        "difficultyRationale": "日均徒步 5–8 小时、连续翻 8 座 4,650–5,080 m 垭口，最高营地 4,500 m；全程露营无补给点，高反与天气是主要难点。",
+        "acclimatizationDays": 3
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          4,
+          10
+        ],
+        "closedMonths": [],
+        "note": "5–9 月旱季最稳；10–4 月雨季，垭口积雪、河谷涨水，商业团与骡队减少。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "社区通行费",
+          "Huascarán 国家公园门票"
+        ],
+        "how": "无统一在线许可。进入各村地界在入口检查站缴社区费（Cuartelhuain 起分段收取），进入 Huascarán 国家公园范围另购 SERNANP 门票；商业团通常打包代缴。",
+        "requirements": [
+          {
+            "name": "社区通行费（各村分段）",
+            "mandatory": true,
+            "free": false,
+            "cost": "S/150–290/人（按 6–10 天行程，约 US$46–90；各村分段收取，价格逐年浮动）",
+            "where": "Huaraz/Chiquián 旅行社代缴，或各村入口检查站现金缴纳",
+            "leadTime": "出发前 1–3 天在 Huaraz 办理",
+            "materials": [
+              "护照",
+              "秘鲁索尔现金"
+            ],
+            "ageLimit": null,
+            "note": "InkaLand 列出 6 天 S/150、8 天 S/290、10 天 S/290 的参考价；官方无统一价目表。",
+            "sourceUrl": "https://www.inkalandtreks.com/community-fees-regulations/"
+          },
+          {
+            "name": "Huascarán 国家公园门票（SERNANP）",
+            "mandatory": false,
+            "free": false,
+            "cost": "S/30/人/天（外国成人，约 US$8）",
+            "where": "Huaraz SERNANP 办公室或公园入口",
+            "leadTime": "进入公园范围前购买",
+            "materials": [
+              "护照"
+            ],
+            "ageLimit": null,
+            "note": "环线主体多在社区地界，仅部分支线进入国家公园；是否查验取决于线路。",
+            "sourceUrl": "https://www.inkalandtreks.com/community-fees-regulations/"
+          },
+          {
+            "name": "向导与骡队（商业服务）",
+            "mandatory": false,
+            "free": false,
+            "cost": "全包团约 US$900–1,600/人（8–10 天，含骡队、厨师、营地）",
+            "where": "Huaraz 持牌旅行社",
+            "leadTime": "旺季提前 1–3 个月",
+            "materials": [
+              "护照",
+              "旅行保险（含 4,500 m 以上徒步）"
+            ],
+            "ageLimit": null,
+            "note": "法律不强制向导，但无骡队需自行背负 8–10 天补给；独行者多选商业团。",
+            "sourceUrl": "https://www.keadventure.com/holidays/peru-trekking-cordillera-huayhuash-circuit"
+          }
+        ],
+        "guideRequired": "recommended",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "未见封闭公告；社区费与公园门票全年收取，雨季路况差但不禁行。",
+        "statusSourceUrl": "https://www.peru.travel/attractions/cordillera-huayhuash",
+        "note": "秘鲁侧无统一许可系统，费用由各村社区分别收取；官方信息以 PROMPERÚ/SERNANP 为准，价格以现场为准。"
+      },
+      "windows": [
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 4,
+            "toDay": 30
+          },
+          "reason": "雨季：垭口积雪、河谷涨水，部分土路中断，商业团减少班次。",
+          "sourceUrl": "https://www.thinairtrips.com/huayhuash-trek-guide/",
+          "scope": "全线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 9,
+            "toDay": 15
+          },
+          "reason": "旱季旺季，Carhuacocha、Jahuacocha 营地与 Huaraz 骡队紧张，需提前预订。",
+          "sourceUrl": "https://www.keadventure.com/holidays/peru-trekking-cordillera-huayhuash-circuit",
+          "scope": "主要营地与 Huaraz 出发服务"
+        }
+      ],
+      "access": {
+        "nearestCity": "Huaraz",
+        "nearestAirport": "Aeropuerto Germán Arias Graziani（ATA，Anta/Huaraz）",
+        "driveHoursFromCity": 5,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Huaraz→Chiquián 约 2 h 柏油路，Chiquián→Cuartelhuain 约 3 h 土路（4×4 更稳）；返程 Llámac→Huaraz 约 4 h。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Cuartelhuain",
+            "altitudeM": 4170,
+            "water": "Quebrada Cuncush 溪流",
+            "condition": "牧场草地营地，无设施",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Laguna Mitacocha",
+            "altitudeM": 4247,
+            "water": "冰川湖",
+            "condition": "湖岸草地，风大",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Laguna Carhuacocha",
+            "altitudeM": 4200,
+            "water": "冰川湖与溪流",
+            "condition": "牧民草地，有简易厕所",
+            "hasLodge": false
+          },
+          {
+            "day": 4,
+            "name": "Campamento Trapecio",
+            "altitudeM": 4500,
+            "water": "融雪溪",
+            "condition": "高海拔碎石营地，夜间严寒",
+            "hasLodge": false
+          },
+          {
+            "day": 5,
+            "name": "Campamento Elephante",
+            "altitudeM": 4500,
+            "water": "溪流",
+            "condition": "冰川谷营地，无遮蔽",
+            "hasLodge": false
+          },
+          {
+            "day": 6,
+            "name": "Huayllapa",
+            "altitudeM": 3700,
+            "water": "村庄自来水与溪流",
+            "condition": "村内简易家庭旅馆与营地，可补给",
+            "hasLodge": true
+          },
+          {
+            "day": 7,
+            "name": "Campamento Whatia",
+            "altitudeM": 4285,
+            "water": "溪流",
+            "condition": "Punta Tarpush 下方营地",
+            "hasLodge": false
+          },
+          {
+            "day": 8,
+            "name": "Laguna Jahuacocha",
+            "altitudeM": 4050,
+            "water": "湖泊",
+            "condition": "最热门营地，牧民小屋与简易厕所",
+            "hasLodge": true
+          },
+          {
+            "day": 9,
+            "name": "Matachan",
+            "altitudeM": 4025,
+            "water": "溪流",
+            "condition": "近公路的收尾营地",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "Chiquián、Llámac、Huayllapa 有杂货店与面包房；商业团通常在 Huayllapa 补充蔬菜与燃料，其余路段无补给。",
+        "waterSources": "湖泊与溪流密集（Mitacocha、Carhuacocha、Jahuacocha、Viconga 温泉），需过滤或煮沸；旱季末段小支流可能干涸。",
+        "lightPackPossible": true,
+        "note": "全程露营，无山屋；骡队可驮运行李（每骡约 20–25 kg），轻装需商业团支持。"
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Jahuacocha→Llámac 出山（约 4–5 h 下坡）",
+          "Huayllapa→Cajatambo 公路（约 3 h）",
+          "Matachan→Llámac 公路（约 2 h）"
+        ],
+        "nearestHospital": "Huaraz：Hospital Regional Eleazar Guzmán Barrón",
+        "rescueNote": "无常态直升机救援；商业团配卫星电话与骡队下撤，最近医院在 Huaraz（车程 3–5 h）。",
+        "satelliteRequired": false,
+        "signalCoverage": "Llámac、Huayllapa 有 3G，垭口与营地基本无信号。",
+        "note": "主要风险为高原反应、失温与垭口碎石滑坠；午后天气突变常见，建议天亮前出发。"
+      },
+      "experience": {
+        "highlights": [
+          "Carhuacocha 日出与 Siula 三湖",
+          "Punta Trapecio（5,000 m）蓝色冰川湖群",
+          "Viconga 温泉",
+          "Jahuacocha 营地看 Jirishanca 与 Yerupajá"
+        ],
+        "photographySpots": [
+          "Carhuacocha 湖岸",
+          "Punta Trapecio",
+          "Jahuacocha 倒影",
+          "Huayllapa 山谷"
+        ],
+        "gearEssential": [
+          "四季帐与 –10 ℃ 睡袋",
+          "炉具与燃料",
+          "过滤器",
+          "登山杖",
+          "防晒与雪镜",
+          "现金（索尔）"
+        ],
+        "suitableFor": [
+          "有 4,000 m 以上多日徒步经验者",
+          "可接受 8–10 天无补给露营者",
+          "想避开珠峰式人群的高海拔徒步者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cordillera Huayhuash",
+            "url": "https://www.peru.travel/attractions/cordillera-huayhuash",
+            "site": "PROMPERÚ（秘鲁国家旅游推广局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Cordillera Huayhuash — Peru Travel",
+            "url": "https://www.peru.travel/en/attractions/cordillera-huayhuash",
+            "site": "PROMPERÚ",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Huascarán National Park",
+            "url": "https://www.peru.travel/en/attractions/huascaran-national-park",
+            "site": "PROMPERÚ",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Ministerio de Comercio Exterior y Turismo",
+            "url": "https://www.gob.pe/mincetur",
+            "site": "Gobierno del Perú",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Huayhuash Trek Guide",
+            "url": "https://www.thinairtrips.com/huayhuash-trek-guide/",
+            "site": "Thin Air Trips",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Trekking Cordillera Huayhuash Circuit",
+            "url": "https://www.keadventure.com/holidays/peru-trekking-cordillera-huayhuash-circuit",
+            "site": "KE Adventure Travel",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Huayhuash Community Fees & Regulations",
+            "url": "https://www.inkalandtreks.com/community-fees-regulations/",
+            "site": "InkaLand Treks",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "InkaLand Treks（路线与季节资料）",
+            "url": "https://www.inkalandtreks.com/",
+            "site": "InkaLand Treks",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "官方仅能确认 Huayhuash 位于 Huascarán 生物圈/国家公园南缘，无统一许可与价目；距离 115–120 km、8–10 天来自商业团与攻略站，社区费 S/150–290 为 2025–2026 商业报价，需现场复核。",
+        "crowdLevel": "few",
+        "crowdNote": "比印加古道清静，旱季 Carhuacocha、Jahuacocha 仍会有 10–20 支商业队。",
+        "fieldConfidence": {
+          "distanceKm": "medium",
+          "maxAltitudeM": "low",
+          "permitFees": "low",
+          "campAltitudes": "medium"
+        },
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "needsReview": true
+      }
+    },
+    {
+      "id": "ausangate-circuit",
+      "name": "奥桑加特环线",
+      "aliases": [
+        "Ausangate Circuit",
+        "Ausangate Trek",
+        "Apu Ausangate"
+      ],
+      "location": {
+        "regionGroup": "南美",
+        "province": "秘鲁·库斯科",
+        "area": "Cordillera Vilcanota（Tinki—Upis—Pacchanta 一带）",
+        "startPoint": "Tinki（Qoñamuro，约 3,800 m）",
+        "endPoint": "Pacchanta（约 4,200 m，温泉）"
+      },
+      "trail": {
+        "type": "环线",
+        "summary": "库斯科以南 5 天环线，翻 5,190 m Palomani 垭口，经彩虹山与温泉。"
+      },
+      "intensity": {
+        "distanceKm": 70,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 5,
+        "daysMax": 6,
+        "maxAltitudeM": 5190,
+        "difficulty": 4,
+        "difficultyRationale": "5 天约 70 km，最高 Palomani 垭口 5,190 m，营地全在 4,480–4,600 m；主要难点是连续高海拔与午后雷雨。",
+        "acclimatizationDays": 2
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 4500,
+          "maxAltM": 4500,
+          "distanceKm": 12,
+          "ascentM": null,
+          "campName": "Upis",
+          "note": "Tinki→Upis，约 6 h，营地有温泉"
+        },
+        {
+          "day": 2,
+          "campAltM": 4600,
+          "maxAltM": 4700,
+          "distanceKm": 16.5,
+          "ascentM": null,
+          "campName": "Pucacocha",
+          "note": "经 Arapa 垭口（4,800 m）到 Pucacocha，约 9 h"
+        },
+        {
+          "day": 3,
+          "campAltM": 4500,
+          "maxAltM": 5190,
+          "distanceKm": 11.7,
+          "ascentM": null,
+          "campName": "Phinaya",
+          "note": "经 Vinicunca 彩虹山（5,036 m）与 Palomani（5,190 m），约 6 h"
+        },
+        {
+          "day": 4,
+          "campAltM": 4480,
+          "maxAltM": 4900,
+          "distanceKm": 16.9,
+          "ascentM": null,
+          "campName": "Otorongo Cocha",
+          "note": "经 Ccampa 垭口（5,180 m），约 9 h"
+        },
+        {
+          "day": 5,
+          "campAltM": 4200,
+          "maxAltM": 4700,
+          "distanceKm": 11,
+          "ascentM": null,
+          "campName": "Pacchanta",
+          "note": "下至 Pacchanta 温泉，约 6 h"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          4,
+          10
+        ],
+        "closedMonths": [],
+        "note": "4–10 月旱季可行，5–9 月最稳；11–3 月雨季，彩虹山常云雾，垭口积雪。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "社区门票（分段）",
+          "彩虹山门票"
+        ],
+        "how": "无统一许可：Tinki 入口登记缴费、Upis 露营费、Pacchanta/七湖门票、Vinicunca 彩虹山门票分别收取，现金索尔。",
+        "requirements": [
+          {
+            "name": "Tinki 社区登记费",
+            "mandatory": true,
+            "free": false,
+            "cost": "S/10–15/人（约 US$3–4）",
+            "where": "Tinki 村入口检查站",
+            "leadTime": "进山当日",
+            "materials": [
+              "护照",
+              "索尔现金"
+            ],
+            "ageLimit": null,
+            "note": "2026 年社区价目，随村庄换届调整。",
+            "sourceUrl": "https://www.inkajungletour.com/en/ausangate-trek-permits-tickets-guide/"
+          },
+          {
+            "name": "Upis 露营费",
+            "mandatory": true,
+            "free": false,
+            "cost": "S/10–20/人/晚（约 US$3–5）",
+            "where": "Upis 营地",
+            "leadTime": "扎营时缴纳",
+            "materials": [
+              "索尔现金"
+            ],
+            "ageLimit": null,
+            "note": "含温泉池使用；无发票。",
+            "sourceUrl": "https://www.inkajungletour.com/en/ausangate-trek-permits-tickets-guide/"
+          },
+          {
+            "name": "Pacchanta / 七湖门票",
+            "mandatory": true,
+            "free": false,
+            "cost": "S/20–30/人（约 US$5–8）",
+            "where": "Pacchanta 村口售票点",
+            "leadTime": "出山或前往七湖时",
+            "materials": [
+              "索尔现金"
+            ],
+            "ageLimit": null,
+            "note": "环线终点 Pacchanta 属社区旅游项目，门票与温泉另计。",
+            "sourceUrl": "https://www.inkajungletour.com/en/ausangate-trek-permits-tickets-guide/"
+          },
+          {
+            "name": "Vinicunca 彩虹山门票",
+            "mandatory": true,
+            "free": false,
+            "cost": "S/25/人（约 US$7）",
+            "where": "Chillca 检查站（跨 Warmisaya 方向）",
+            "leadTime": "通过时缴纳",
+            "materials": [
+              "索尔现金"
+            ],
+            "ageLimit": null,
+            "note": "环线第 3 天经过彩虹山南侧，需购票；与一日游客流交汇。",
+            "sourceUrl": "https://www.inkajungletour.com/en/ausangate-trek-permits-tickets-guide/"
+          }
+        ],
+        "guideRequired": "recommended",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "无封闭公告；社区全年收费，雨季部分路段泥泞但可通行。",
+        "statusSourceUrl": "https://www.peru.travel/attractions/mount-ausangate",
+        "note": "社区收费分散且无官网价目，商业指南给出的 2026 价目仅供参考。"
+      },
+      "windows": [
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 12,
+            "fromDay": 1,
+            "toMonth": 3,
+            "toDay": 31
+          },
+          "reason": "雨季高峰：彩虹山与垭口常被云雾/积雪覆盖，河谷涨水，商业团减班。",
+          "sourceUrl": "https://www.southernperuexplorers.com/blog/ausangate-trek-map",
+          "scope": "全线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 9,
+            "toDay": 15
+          },
+          "reason": "旱季旺季，Vinicunca 彩虹山日均数千游客，Pacchanta 温泉与营地拥挤。",
+          "sourceUrl": "https://www.peru.travel/attractions/mount-ausangate",
+          "scope": "Vinicunca 与 Pacchanta"
+        }
+      ],
+      "access": {
+        "nearestCity": "Cusco",
+        "nearestAirport": "Aeropuerto Internacional Alejandro Velasco Astete（CUZ）",
+        "driveHoursFromCity": 4,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Cusco→Tinki 约 4 h（经 Urcos、Ocongate）；返程 Pacchanta→Cusco 约 4 h，可包车。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Upis",
+            "altitudeM": 4500,
+            "water": "溪流与温泉池",
+            "condition": "社区营地，有简易小屋与温泉",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Pucacocha",
+            "altitudeM": 4600,
+            "water": "冰川湖",
+            "condition": "湖岸草地，夜间严寒",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Phinaya",
+            "altitudeM": 4500,
+            "water": "村庄水源",
+            "condition": "村内平地营地，有小卖部",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Otorongo Cocha",
+            "altitudeM": 4480,
+            "water": "湖泊",
+            "condition": "湖岸营地，风大",
+            "hasLodge": false
+          },
+          {
+            "day": 5,
+            "name": "Pacchanta",
+            "altitudeM": 4200,
+            "water": "村庄自来水与温泉",
+            "condition": "社区旅馆与营地，有温泉池",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Tinki、Ocongate、Phinaya、Pacchanta 有小卖部；Upis 与 Pucacocha 之间有牧民点可买少量饮料。",
+        "waterSources": "Upis 温泉溪、Pucacocha 湖、Phinaya 村水、Otorongo 湖；高海拔段需融雪，建议全程过滤。",
+        "lightPackPossible": true,
+        "note": "可雇骡队驮行李（Tinki/Upis 安排）；无山屋系统，住宿以露营为主，Pacchanta/Upis 有社区旅馆。"
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Pacchanta→Tinke 公路（约 1.5 h 车程）",
+          "Phinaya→Sicuani 公路（约 2 h）",
+          "原路返回 Tinki（约 1 天）"
+        ],
+        "nearestHospital": "Cusco：Hospital Regional de Cusco",
+        "rescueNote": "无直升机常态救援；Phinaya/Pacchanta 可叫车下撤，最近医院在 Cusco（3–4 h）。",
+        "satelliteRequired": false,
+        "signalCoverage": "Phinaya、Pacchanta 有信号，Palomani 与 Ccampa 垭口无信号。",
+        "note": "最高点 5,190 m 且第 3 天即达，高反风险高；午后雷暴常见，建议 6 点前出发。"
+      },
+      "experience": {
+        "highlights": [
+          "Vinicunca 彩虹山",
+          "Ausangate 峰（6,384 m）南壁",
+          "Pacchanta 温泉",
+          "Upis 温泉与冰川湖"
+        ],
+        "photographySpots": [
+          "Vinicunca 观景台",
+          "Palomani 垭口经幡",
+          "Pucacocha 湖倒影",
+          "Pacchanta 星空"
+        ],
+        "gearEssential": [
+          "–10 ℃ 睡袋",
+          "防水鞋",
+          "过滤器",
+          "防晒",
+          "现金（索尔）",
+          "头灯"
+        ],
+        "suitableFor": [
+          "已适应 4,000 m 以上的徒步者",
+          "想 5 天看彩虹山与冰川湖的人",
+          "可接受社区营地与简易旅馆者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mount Ausangate",
+            "url": "https://www.peru.travel/attractions/mount-ausangate",
+            "site": "PROMPERÚ",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Mount Ausangate — Peru Travel",
+            "url": "https://www.peru.travel/en/attractions/mount-ausangate",
+            "site": "PROMPERÚ",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Ministerio de Comercio Exterior y Turismo",
+            "url": "https://www.gob.pe/mincetur",
+            "site": "Gobierno del Perú",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Ausangate Trek Map & Itinerary",
+            "url": "https://www.southernperuexplorers.com/blog/ausangate-trek-map",
+            "site": "Southern Peru Explorers",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Ausangate Trek Permits & Tickets Guide",
+            "url": "https://www.inkajungletour.com/en/ausangate-trek-permits-tickets-guide/",
+            "site": "Inka Jungle Tour",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Inka Jungle Tour（Ausangate 线路资料）",
+            "url": "https://www.inkajungletour.com/",
+            "site": "Inka Jungle Tour",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Cordillera Vilcanota 徒步资料",
+            "url": "https://www.peru.travel/en/attractions/cordillera-huayhuash",
+            "site": "PROMPERÚ",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "InkaLand Treks（社区费用背景）",
+            "url": "https://www.inkalandtreks.com/community-fees-regulations/",
+            "site": "InkaLand Treks",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "官方仅有 PROMPERÚ 介绍与 MINCETUR 门户，无许可/价目；70 km、5 天、Palomani 5,190 m 来自南美运营商地图页，社区票价来自 2026 年商业指南，需现场复核。",
+        "crowdLevel": "moderate",
+        "crowdNote": "彩虹山一日游极挤（每日数千人），但环线其余路段人少；旱季 Pacchanta 温泉周末本地人多。",
+        "fieldConfidence": {
+          "distanceKm": "medium",
+          "maxAltitudeM": "medium",
+          "permitFees": "low",
+          "campAltitudes": "medium"
+        },
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "needsReview": true
+      }
+    },
+    {
+      "id": "salkantay-trek",
+      "name": "萨尔坎泰徒步",
+      "aliases": [
+        "Salkantay Trek",
+        "Camino Salkantay",
+        "Salkantay Trek to Machu Picchu"
+      ],
+      "location": {
+        "regionGroup": "南美",
+        "province": "秘鲁·库斯科",
+        "area": "Vilcabamba 山脉—Machu Picchu 山麓（Mollepata—Soraypampa—Aguas Calientes）",
+        "startPoint": "Mollepata（约 2,900 m）/ Soraypampa（3,886 m）",
+        "endPoint": "Machu Picchu（约 2,430 m）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "库斯科 5 天穿越，翻 4,630 m Salkantay 垭口，终点马丘比丘。"
+      },
+      "intensity": {
+        "distanceKm": 74,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 4,
+        "daysMax": 5,
+        "maxAltitudeM": 4630,
+        "difficulty": 3,
+        "difficultyRationale": "5 天约 74 km，第 2 天翻 4,630 m 垭口后连降 1,600 m；日均 6–8 h，路径清晰，主要难点是高海拔与长下坡。",
+        "acclimatizationDays": 2
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 3886,
+          "maxAltM": 3886,
+          "distanceKm": 7,
+          "ascentM": null,
+          "campName": "Soraypampa",
+          "note": "Mollepata→Soraypampa，4–5 h"
+        },
+        {
+          "day": 2,
+          "campAltM": 3000,
+          "maxAltM": 4630,
+          "distanceKm": 16,
+          "ascentM": null,
+          "campName": "Challway",
+          "note": "翻 Salkantay 垭口（4,630 m），约 8 h"
+        },
+        {
+          "day": 3,
+          "campAltM": 2500,
+          "maxAltM": 3000,
+          "distanceKm": 15,
+          "ascentM": null,
+          "campName": "La Playa",
+          "note": "下行至咖啡种植带，约 6 h"
+        },
+        {
+          "day": 4,
+          "campAltM": 2040,
+          "maxAltM": 2500,
+          "distanceKm": 12,
+          "ascentM": null,
+          "campName": "Aguas Calientes",
+          "note": "经 Hidroeléctrica 沿铁路至 Aguas Calientes，约 6 h"
+        },
+        {
+          "day": 5,
+          "campAltM": 2430,
+          "maxAltM": 2430,
+          "distanceKm": 4,
+          "ascentM": null,
+          "campName": "Machu Picchu",
+          "note": "巴士或步行上马丘比丘，参观后火车返 Cusco"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "okMonths": [
+          4,
+          11
+        ],
+        "closedMonths": [],
+        "note": "全年可走（与 2 月闭园的印加古道不同）；4–11 月旱季最佳，12–3 月多雨、滑坡与蚂蟥多。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Machu Picchu 实名门票",
+          "火车票",
+          "Santuario Histórico 入场"
+        ],
+        "how": "徒步本身无许可配额；需在 tuboleto.cultura.pe 预订 Machu Picchu 指定日期/时段门票（实名护照），并订 Aguas Calientes 火车与巴士。",
+        "requirements": [
+          {
+            "name": "Machu Picchu 入场门票",
+            "mandatory": true,
+            "free": false,
+            "cost": "外籍成人 S/152（约 US$41）；学生 S/77；另计巴士往返 US$24",
+            "where": "tuboleto.cultura.pe 或 Aguas Calientes 售票处",
+            "leadTime": "旺季提前 1–2 个月，淡季 2–4 周",
+            "materials": [
+              "护照（实名）",
+              "信用卡"
+            ],
+            "ageLimit": null,
+            "note": "门票限定时段与单行线路（Circuitos），需与徒步结束日匹配；不退不改。",
+            "sourceUrl": "https://tuboleto.cultura.pe/"
+          },
+          {
+            "name": "Aguas Calientes 火车票",
+            "mandatory": true,
+            "free": false,
+            "cost": "单程 US$60–120（PeruRail / Inca Rail，视舱位）",
+            "where": "PeruRail、Inca Rail 官网",
+            "leadTime": "提前 2–4 周",
+            "materials": [
+              "护照"
+            ],
+            "ageLimit": null,
+            "note": "返程从 Aguas Calientes 或 Hidroeléctrica 上车；旺季常售罄。",
+            "sourceUrl": "https://www.peru.travel/en/attractions/machu-picchu"
+          },
+          {
+            "name": "向导/全包团（非强制）",
+            "mandatory": false,
+            "free": false,
+            "cost": "US$400–800/人（5 天，含营地、餐食、骡马）",
+            "where": "Cusco 旅行社",
+            "leadTime": "旺季提前 1–2 个月",
+            "materials": [
+              "护照",
+              "旅行保险"
+            ],
+            "ageLimit": null,
+            "note": "独立徒步可行，但营地多为私人土地，需付费或跟团。",
+            "sourceUrl": "https://www.10adventures.com/machu-picchu-salkantay-route/"
+          }
+        ],
+        "guideRequired": "recommended",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "徒步全年开放，无封闭公告；雨季有滑坡与临时封路，仅 Machu Picchu 门票限流。",
+        "statusSourceUrl": "https://tuboleto.cultura.pe/",
+        "note": "官方仅对马丘比丘入场限流，Salkantay 徒步线无许可配额，故许可压力小于印加古道。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 12,
+            "fromDay": 1,
+            "toMonth": 3,
+            "toDay": 31
+          },
+          "reason": "雨季：垭口降雪、河谷涨水与滑坡风险上升，部分路段需绕行。",
+          "sourceUrl": "https://www.10adventures.com/machu-picchu-salkantay-route/",
+          "scope": "全线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "旱季旺季：Machu Picchu 门票、火车与营地需提前 1–2 个月预订。",
+          "sourceUrl": "https://tuboleto.cultura.pe/",
+          "scope": "Machu Picchu 与 Aguas Calientes"
+        }
+      ],
+      "access": {
+        "nearestCity": "Cusco",
+        "nearestAirport": "Aeropuerto Internacional Alejandro Velasco Astete（CUZ）",
+        "driveHoursFromCity": 3,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Cusco→Mollepata 约 3 h（90 km）；返程 Aguas Calientes→Cusco 火车 3.5–4 h（或 Hidroeléctrica 转巴士）。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Soraypampa",
+            "altitudeM": 3886,
+            "water": "溪流与营地供水",
+            "condition": "草甸营地，有穹顶帐篷客栈与餐厅",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Challway",
+            "altitudeM": 3000,
+            "water": "溪流",
+            "condition": "农户营地，简易棚屋与厕所",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "La Playa",
+            "altitudeM": 2500,
+            "water": "溪流与客栈供水",
+            "condition": "河谷营地，有家庭旅馆、淋浴",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Aguas Calientes",
+            "altitudeM": 2040,
+            "water": "城镇自来水",
+            "condition": "旅馆镇，热水淋浴与餐馆",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Mollepata、Soraypampa、Challway、La Playa、Hidroeléctrica、Aguas Calientes 均有小卖部或餐馆；Hidroeléctrica 可买瓶装水与零食。",
+        "waterSources": "沿途溪流多（Soraypampa、Challway、La Playa），村庄有自来水；高海拔段建议过滤。",
+        "lightPackPossible": true,
+        "note": "商业团配骡马驮行李；独立徒步可在 Soraypampa/Challway/La Playa 住家庭旅馆，无需背帐篷。"
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Challway→Santa Teresa 公路（约 2 h 车程）",
+          "La Playa→Santa Teresa→Hidroeléctrica（公路）",
+          "Aguas Calientes 乘火车下撤 Cusco"
+        ],
+        "nearestHospital": "Cusco：Hospital Regional de Cusco",
+        "rescueNote": "Salkantay 垭口无手机信号，商业团配卫星电话；最近医院 Cusco（车程 3–4 h）。",
+        "satelliteRequired": false,
+        "signalCoverage": "Soraypampa 有微弱信号，垭口无；Challway 以下与 Aguas Calientes 有信号。",
+        "note": "第 2 天从 3,886 m 升至 4,630 m 再降到 3,000 m，高反与膝伤常见；雨季注意滑坡。"
+      },
+      "experience": {
+        "highlights": [
+          "Salkantay 峰（6,271 m）南壁",
+          "Humantay 冰川湖",
+          "咖啡与牛油果种植带",
+          "马丘比丘日出"
+        ],
+        "photographySpots": [
+          "Salkantay 垭口经幡",
+          "Humantay 湖",
+          "La Playa 河谷",
+          "Machu Picchu 太阳门"
+        ],
+        "gearEssential": [
+          "防水徒步鞋",
+          "雨衣",
+          "保暖层",
+          "过滤器",
+          "头灯",
+          "护照（门票实名）"
+        ],
+        "suitableFor": [
+          "订不到印加古道名额的徒步者",
+          "想 5 天从雪山走到雨林的人",
+          "可接受家庭旅馆与商业营地者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Machu Picchu 官方门票平台",
+            "url": "https://tuboleto.cultura.pe/",
+            "site": "Ministerio de Cultura del Perú",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Machu Picchu 官方网站",
+            "url": "https://www.machupicchu.gob.pe/",
+            "site": "Ministerio de Cultura del Perú",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Salkantay",
+            "url": "https://www.peru.travel/en/attractions/salkantay",
+            "site": "PROMPERÚ",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Machu Picchu",
+            "url": "https://www.peru.travel/en/attractions/machu-picchu",
+            "site": "PROMPERÚ",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Ministerio de Comercio Exterior y Turismo",
+            "url": "https://www.gob.pe/mincetur",
+            "site": "Gobierno del Perú",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Machu Picchu Salkantay Route",
+            "url": "https://www.10adventures.com/machu-picchu-salkantay-route/",
+            "site": "10Adventures",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Salkantay Trek",
+            "url": "https://www.peru-travels.com/adventure-trek-tours/salkantay-trek",
+            "site": "Peru Travels",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Salkantay Trek Permits & Tickets Guide",
+            "url": "https://www.inkajungletour.com/en/ausangate-trek-permits-tickets-guide/",
+            "site": "Inka Jungle Tour",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "官方可确认马丘比丘实名限流门票（S/152）与开放状态；74 km、5 天、4,630 m 垭口来自 10Adventures 与运营商，逐日里程为常见商业行程，独立走法可能不同。",
+        "crowdLevel": "many",
+        "crowdNote": "旺季每天数百人走 Salkantay，Soraypampa 与 Challway 营地集中；马丘比丘本身限流。",
+        "fieldConfidence": {
+          "distanceKm": "medium",
+          "maxAltitudeM": "high",
+          "permitFees": "medium",
+          "campAltitudes": "medium"
+        },
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "needsReview": true
+      }
+    },
+    {
+      "id": "aconcagua-base-camp",
+      "name": "阿空加瓜大本营",
+      "aliases": [
+        "Aconcagua Base Camp Trek",
+        "Plaza de Mulas Trek",
+        "Trekking Largo Horcones"
+      ],
+      "location": {
+        "regionGroup": "南美",
+        "province": "阿根廷·门多萨",
+        "area": "Parque Provincial Aconcagua（Horcones 谷）",
+        "startPoint": "Horcones 入口（约 2,950 m）",
+        "endPoint": "Plaza de Mulas（4,260 m），原路返回 Horcones"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "门多萨 3 天往返 49 km，从 Horcones 走到 4,260 m 大本营。"
+      },
+      "intensity": {
+        "distanceKm": 49,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 3,
+        "daysMax": 4,
+        "maxAltitudeM": 4260,
+        "difficulty": 2,
+        "difficultyRationale": "单程 24.5 km、爬升约 1,300 m，路径为宽阔碎石路；难点是 4,260 m 海拔与 Horcones 谷强风，而非技术地形。",
+        "acclimatizationDays": 1
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 3390,
+          "maxAltM": 3390,
+          "distanceKm": 7.5,
+          "ascentM": null,
+          "campName": "Confluencia",
+          "note": "Horcones→Confluencia，约 4 h"
+        },
+        {
+          "day": 2,
+          "campAltM": 4260,
+          "maxAltM": 4260,
+          "distanceKm": 17,
+          "ascentM": null,
+          "campName": "Plaza de Mulas",
+          "note": "Confluencia→Playa Ancha（9 km）→Plaza de Mulas（8 km），约 8 h"
+        },
+        {
+          "day": 3,
+          "campAltM": 2950,
+          "maxAltM": 4260,
+          "distanceKm": 24.5,
+          "ascentM": null,
+          "campName": "Horcones",
+          "note": "原路下撤，约 7–8 h"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          12,
+          1,
+          2
+        ],
+        "okMonths": [
+          11,
+          3
+        ],
+        "closedMonths": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "note": "公园 11/1–4/30 开放；12/1–2/15 为夏季运营高峰。5–10 月闭园，禁止入山。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Trekking Largo por Horcones 许可",
+          "救援/医疗后送保险"
+        ],
+        "how": "在门多萨办理（Aconpass 系统或授权服务商），Horcones/Vacas 入口不发售；许可具名、不可转让，须含 5,500 m 搜救保险。",
+        "requirements": [
+          {
+            "name": "Trekking Largo por Horcones 许可",
+            "mandatory": true,
+            "free": false,
+            "cost": "外国人 US$450；阿根廷人 ARS 130,000；门多萨居民 ARS 85,000（2026-27 季预售 9/14–9/30）",
+            "where": "门多萨旅游信息点（Rotonda Caballitos de Marly 附近）或授权服务商",
+            "leadTime": "预售 9 月中；常规季前 2–4 周",
+            "materials": [
+              "护照",
+              "行程与日期",
+              "保险证明",
+              "付款凭证"
+            ],
+            "ageLimit": null,
+            "note": "美元按 Banco Nación 前一日买入价折 ARS 支付；许可不退，未使用者可在后续季节用（需更新保险）。",
+            "sourceUrl": "https://www.elsol.com.ar/mendoza/aconcagua-habilito-la-venta-anticipada-de-permisos-precios-y-requisitos/"
+          },
+          {
+            "name": "救援与医疗后送保险",
+            "mandatory": true,
+            "free": false,
+            "cost": "US$50–150/人（覆盖至 5,500 m 的搜救与直升机后送）",
+            "where": "自行购买，办理许可时出示",
+            "leadTime": "出发前",
+            "materials": [
+              "保单（英文/西语）"
+            ],
+            "ageLimit": null,
+            "note": "公园明确要求覆盖高海拔搜救；无保险不予办理许可。",
+            "sourceUrl": "https://globalsummitguide.com/aconcagua-season-2026-2027-permits-costs/"
+          },
+          {
+            "name": "门多萨—Horcones 接驳",
+            "mandatory": false,
+            "free": false,
+            "cost": "包车 US$120–200/车（单程 3 h）或公共交通至 Puente del Inca 转乘",
+            "where": "门多萨旅行社/包车",
+            "leadTime": "提前 1–2 天",
+            "materials": [
+              "护照"
+            ],
+            "ageLimit": null,
+            "note": "入口无公共交通直达，清晨出发以赶在午后风起前到 Confluencia。",
+            "sourceUrl": "https://aconcaguaexpeditions.com/faqs/how-many-days-are-we-really-hiking-climbing"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "2026-27 季 11/1 开园，无封闭公告；5–10 月闭园。",
+        "statusSourceUrl": "https://www.argentina.travel/en/aconcagua",
+        "note": "许可类别中「trekking」不等于「summit ascent」；仅到大本营需 Trekking Largo，登顶需另类许可。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 5,
+            "fromDay": 1,
+            "toMonth": 10,
+            "toDay": 31
+          },
+          "reason": "冬季闭园：公园关闭，禁止入山与露营。",
+          "sourceUrl": "https://globalsummitguide.com/aconcagua-season-2026-2027-permits-costs/",
+          "scope": "全园"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 4,
+            "toDay": 30
+          },
+          "reason": "开园季但天气多变：Horcones 谷午后强风、冬季残余积雪，需按预报安排。",
+          "sourceUrl": "https://aconcaguaexpeditions.com/faqs/how-many-days-are-we-really-hiking-climbing",
+          "scope": "Confluencia 以上"
+        }
+      ],
+      "access": {
+        "nearestCity": "Mendoza",
+        "nearestAirport": "Aeropuerto Internacional El Plumerillo（MDZ）",
+        "driveHoursFromCity": 3,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "门多萨→Horcones 约 3 h（185 km，RP52）；入口停车场 2,950 m，需在此登记。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Confluencia",
+            "altitudeM": 3390,
+            "water": "Horcones 溪流（需处理）",
+            "condition": "公园营地：厕所、护林员站、小卖部；可租帐篷",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Plaza de Mulas",
+            "altitudeM": 4260,
+            "water": "营地供水点（需处理）",
+            "condition": "大本营：旅馆/餐厅、医疗站、直升机坪、装备租赁",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Confluencia 与 Plaza de Mulas 有小卖部/餐厅（价格高）；门多萨为最后平价补给点。",
+        "waterSources": "Horcones 溪流沿途可取（需过滤）；Confluencia、Plaza de Mulas 有供水点，冬季可能冻结。",
+        "lightPackPossible": true,
+        "note": "骡队可驮行李至 Plaza de Mulas（按 kg 计费）；轻装 3 天可行。"
+      },
+      "safety": {
+        "escapeRoutes": [
+          "原路返回 Horcones（24.5 km）",
+          "Plaza de Mulas 医疗站评估后直升机后撤（保险覆盖）"
+        ],
+        "nearestHospital": "Mendoza：Hospital Central",
+        "rescueNote": "Plaza de Mulas 有公园医疗站与直升机坪；后送需保险授权，最近医院门多萨（3 h 车程）。",
+        "satelliteRequired": false,
+        "signalCoverage": "Horcones 入口有信号，Confluencia 断续，Plaza de Mulas 无。",
+        "note": "主要风险为高反、脱水与 Horcones 谷强风；不要在大本营过夜后直接冲顶。"
+      },
+      "experience": {
+        "highlights": [
+          "Aconcagua 南壁（近 3,000 m 高差）",
+          "Plaza Francia 观南壁",
+          "Horcones 谷荒漠地貌",
+          "大本营登山者营地文化"
+        ],
+        "photographySpots": [
+          "Confluencia 看南壁",
+          "Plaza Francia",
+          "Plaza de Mulas 帐篷区",
+          "Horcones 入口路牌"
+        ],
+        "gearEssential": [
+          "防风外套",
+          "登山鞋",
+          "防晒（高原紫外线强）",
+          "2–3 L 水",
+          "睡袋（营地住宿需自带）"
+        ],
+        "suitableFor": [
+          "想近距离看 6,962 m 南壁的非登山者",
+          "有 3–4 天、能适应 4,260 m 的徒步者",
+          "作为登顶前适应行程"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Aconcagua — Argentina Travel",
+            "url": "https://www.argentina.travel/en/aconcagua",
+            "site": "Argentina.travel（国家旅游推广）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Aconcagua",
+            "url": "https://www.argentina.travel/es/aconcagua",
+            "site": "Argentina.travel",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Turismo — Argentina.gob.ar",
+            "url": "https://www.argentina.gob.ar/turismo",
+            "site": "Gobierno de la Nación Argentina",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Aconcagua habilitó la venta anticipada de permisos: precios y requisitos",
+            "url": "https://www.elsol.com.ar/mendoza/aconcagua-habilito-la-venta-anticipada-de-permisos-precios-y-requisitos/",
+            "site": "El Sol（门多萨）",
+            "type": "攻略集合站",
+            "publishedAt": "2026-09-01",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Aconcagua Permit 2026–27: Fees, Dates & What's Changed",
+            "url": "https://globalsummitguide.com/aconcagua-season-2026-2027-permits-costs/",
+            "site": "Global Summit Guide",
+            "type": "攻略集合站",
+            "publishedAt": "2026-11-12",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Aconcagua 2026-2027 season",
+            "url": "https://globalsummitguide.com/tag/2026-2027-season/",
+            "site": "Global Summit Guide",
+            "type": "攻略集合站",
+            "publishedAt": "2026-11-12",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "What days & distances do we hike?",
+            "url": "https://aconcaguaexpeditions.com/faqs/how-many-days-are-we-really-hiking-climbing",
+            "site": "Aconcagua Expeditions",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Aconcagua Expeditions",
+            "url": "https://www.aconcaguaexpeditions.com/",
+            "site": "Aconcagua Expeditions",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "官方（Argentina.travel）确认公园与季节，但具体票价只见于门多萨媒体转述的省公告与 GSG 复核；2026-27 预售已结束，常规季零售价未独立确认。",
+        "crowdLevel": "moderate",
+        "crowdNote": "12–1 月大本营拥挤（数百顶帐篷），11 月与 3 月较清静。",
+        "fieldConfidence": {
+          "distanceKm": "high",
+          "permitFees": "medium",
+          "season": "high",
+          "campAltitudes": "medium"
+        },
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "needsReview": true
+      }
+    },
+    {
+      "id": "three-capes-track",
+      "name": "三海角步道",
+      "aliases": [
+        "Three Capes Track",
+        "Three Capes Walk",
+        "Tasman Peninsula Three Capes"
+      ],
+      "location": {
+        "regionGroup": "大洋洲",
+        "province": "澳大利亚·塔斯马尼亚",
+        "area": "Tasman National Park（Tasman Peninsula，Port Arthur 附近）",
+        "startPoint": "Denmans Cove（Port Arthur 乘船抵达）",
+        "endPoint": "Fortescue Bay"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "塔斯曼半岛 4 天 48 km 单向线，宿三座山屋，看海崖。"
+      },
+      "intensity": {
+        "distanceKm": 48,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 4,
+        "daysMax": 4,
+        "maxAltitudeM": null,
+        "difficulty": 3,
+        "difficultyRationale": "4 天 48 km、日行 4–7 h，路径为修整过的碎石与木栈道；难点是每日 600 m 级起伏、负重 4 天食物与暴露海崖天气。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 4,
+          "ascentM": null,
+          "campName": "Surveyors Cove",
+          "note": "Denmans Cove→Surveyors，1.5–2 h"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 11,
+          "ascentM": null,
+          "campName": "Munro",
+          "note": "4–4.5 h，经 Crescent Bay 与 Mount Munro 山肩"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 19,
+          "ascentM": null,
+          "campName": "Retakunna",
+          "note": "约 6 h，含 Cape Pillar 与 The Blade，累计爬升约 650 m"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 14,
+          "ascentM": null,
+          "campName": "Fortescue Bay",
+          "note": "6–7 h，经 Cape Hauy 出山"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          9
+        ],
+        "closedMonths": [],
+        "note": "全年可订、全年开放；10–4 月最佳，6–8 月湿冷多雨但人少。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Three Capes Track 全程预订（含船、山屋、回程巴士、公园门票）"
+        ],
+        "how": "必须通过 Parks & Wildlife Service 官方渠道预订固定出发日，含 Port Arthur 船班、3 晚山屋与回程巴士；全程禁止自带帐篷露营。",
+        "requirements": [
+          {
+            "name": "Three Capes Track 全程预订",
+            "mandatory": true,
+            "free": false,
+            "cost": "成人 A$650；儿童/优惠 A$515（4 天 3 晚，含船、山屋、回程巴士与 Port Arthur 门票）",
+            "where": "parks.tas.gov.au 在线预订",
+            "leadTime": "旺季（12–2 月）提前 3–6 个月",
+            "materials": [
+              "姓名与人数",
+              "信用卡",
+              "紧急联系人"
+            ],
+            "ageLimit": "儿童须成人陪同",
+            "note": "每日最多 48 人出发，无候补名单；取消提前 14 天以上扣 25%，改期提前 3 天免费。",
+            "sourceUrl": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park/three-capes-track"
+          },
+          {
+            "name": "睡袋与炉具（山屋不提供）",
+            "mandatory": true,
+            "free": false,
+            "cost": "自备或 Port Arthur 租借（约 A$30–60）",
+            "where": "自备",
+            "leadTime": "出发前",
+            "materials": [
+              "睡袋",
+              "炉具与气罐",
+              "餐具"
+            ],
+            "ageLimit": null,
+            "note": "山屋有床垫与 USB 充电，无被褥、无燃气、无餐具。",
+            "sourceUrl": "https://www.permitsnag.com/australia/guides/three-capes-track-booking"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "全年开放、无封闭公告；只需预订出发日。",
+        "statusSourceUrl": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park/three-capes-track",
+        "note": "官方页为 SharePoint 动态渲染，价格与逐日里程经二手源复核；预订系统中的价格为准。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "冬季湿冷、日照短，海崖路段风大；出发日班次减少。",
+          "sourceUrl": "https://www.soledrift.com/blogs/travel-blog/three-capes-track",
+          "scope": "全线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 12,
+            "fromDay": 20,
+            "toMonth": 1,
+            "toDay": 31
+          },
+          "reason": "圣诞—新年旺季，48 人/日名额常提前数月售罄。",
+          "sourceUrl": "https://www.permitsnag.com/australia/guides/three-capes-track-booking",
+          "scope": "预订"
+        }
+      ],
+      "access": {
+        "nearestCity": "Hobart",
+        "nearestAirport": "Hobart International Airport（HBA）",
+        "driveHoursFromCity": 1.5,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Hobart→Port Arthur 约 1.5 h（100 km）；出发日上午到 Port Arthur 码头乘船至 Denmans Cove（≤75 min）。回程从 Fortescue Bay 乘巴士返 Port Arthur（末班 14:30/16:00）。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Surveyors Cove 山屋",
+            "altitudeM": null,
+            "water": "雨水罐（需处理）",
+            "condition": "官方山屋：床垫、厨房、USB 充电、厕所",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Munro 山屋",
+            "altitudeM": null,
+            "water": "雨水罐（需处理）",
+            "condition": "官方山屋：床垫、2 个户外淋浴、厨房",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Retakunna 山屋",
+            "altitudeM": null,
+            "water": "雨水罐（需处理）",
+            "condition": "官方山屋：床垫、厨房、厕所",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "无补给点：4 天食物须自带；Port Arthur 为最后商店，山屋无售卖。",
+        "waterSources": "山屋雨水罐（需过滤/煮沸），沿途无可靠溪流；建议每天 2 L。",
+        "lightPackPossible": false,
+        "note": "无行李转运，需背 4 天食物、睡袋与炉具；山屋床位为上下铺。"
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Cape Hauy 岔口→Fortescue Bay 公路（D4 前撤离）",
+          "Retakunna→Cape Pillar 岔路返回山屋",
+          "山屋应急无线电联系 Parks 护林员"
+        ],
+        "nearestHospital": "Hobart：Royal Hobart Hospital",
+        "rescueNote": "Parks 护林员驻山屋，紧急情况用山屋无线电；海崖段直升机或船后送，最近医院 Hobart（1.5–2 h）。",
+        "satelliteRequired": false,
+        "signalCoverage": "大部分路段无手机信号；Cape Hauy、Fortescue Bay 与 Port Arthur 断续有信号。",
+        "note": "主要风险为暴露海崖的强风、湿滑木栈道与失温；Cape Pillar/The Blade 段勿靠近无护栏崖边。"
+      },
+      "experience": {
+        "highlights": [
+          "Cape Pillar 300 m 海崖与 The Blade",
+          "Cape Hauy 柱状玄武岩",
+          "Tasman Island 灯塔视野",
+          "三座现代山屋建筑"
+        ],
+        "photographySpots": [
+          "The Blade",
+          "Cape Hauy 观景台",
+          "Cape Pillar 灯塔方向",
+          "Crescent Bay 沙滩"
+        ],
+        "gearEssential": [
+          "防风防水外套",
+          "保暖层",
+          "睡袋",
+          "炉具",
+          "2 L 水袋",
+          "头灯"
+        ],
+        "suitableFor": [
+          "想住山屋、不愿露营的 4 天徒步者",
+          "首次多日徒步但体力良好者",
+          "摄影爱好者（海崖地貌）"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Three Capes Track",
+            "url": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park/three-capes-track",
+            "site": "Parks & Wildlife Service Tasmania",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Tasman National Park",
+            "url": "https://parks.tas.gov.au/explore-our-parks/tasman-national-park",
+            "site": "Parks & Wildlife Service Tasmania",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Parks & Wildlife Service Tasmania",
+            "url": "https://parks.tas.gov.au/",
+            "site": "Parks & Wildlife Service Tasmania",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Three Capes Track booking guide",
+            "url": "https://www.permitsnag.com/australia/guides/three-capes-track-booking",
+            "site": "PermitSnag",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Three Capes Track: the complete guide",
+            "url": "https://www.soledrift.com/blogs/travel-blog/three-capes-track",
+            "site": "Soledrift",
+            "type": "个人游记",
+            "publishedAt": "2026-11-01",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Tasmanian Walking Company",
+            "url": "https://www.taswalkingco.com.au/",
+            "site": "Tasmanian Walking Company",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Discover Tasmania",
+            "url": "https://www.discovertasmania.com.au/",
+            "site": "Tourism Tasmania",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Port Arthur Historic Site",
+            "url": "https://www.portarthur.org.au/",
+            "site": "Port Arthur Historic Site Management Authority",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "官方确认 48 km、4 天 3 晚、每日 48 人上限与全年可订；价格 A$650 来自引述 Parks 的游记，官方价格页为 JS 壳未直接取得，需在预订系统复核。",
+        "crowdLevel": "moderate",
+        "crowdNote": "每日限 48 人，山屋不拥挤；12–2 月与周末名额最早售罄。",
+        "fieldConfidence": {
+          "distanceKm": "high",
+          "permitFees": "medium",
+          "maxAltitudeM": "low",
+          "campAltitudes": "low"
+        },
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "needsReview": true
+      }
+    },
+    {
+      "id": "abel-tasman-coast-track",
+      "name": "阿贝尔塔斯曼海岸步道",
+      "aliases": [
+        "Abel Tasman Coast Track",
+        "Abel Tasman Great Walk"
+      ],
+      "location": {
+        "regionGroup": "大洋洲",
+        "province": "新西兰·塔斯曼",
+        "area": "Abel Tasman National Park（Nelson Tasman）",
+        "startPoint": "Marahau",
+        "endPoint": "Wainui Bay"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "新西兰最阳光的海岸大步行道，60 km、3–5 天，需订山屋。"
+      },
+      "intensity": {
+        "distanceKm": 60,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 3,
+        "daysMax": 5,
+        "maxAltitudeM": null,
+        "difficulty": 2,
+        "difficultyRationale": "60 km 海岸线，日行 4–6 h，路径为修整步道与沙滩；难点是 Awaroa 潮汐窗口、负重与夏季高温，无技术地形。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 12.4,
+          "ascentM": null,
+          "campName": "Anchorage",
+          "note": "Marahau→Anchorage，约 4 h，经 Marahau 沙滩与 Anchorage 湾"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 11.5,
+          "ascentM": null,
+          "campName": "Bark Bay",
+          "note": "高潮线 11.5 km/4 h；低潮可经 Torrent Bay 河口走 8.4 km/3 h"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 13.5,
+          "ascentM": null,
+          "campName": "Awaroa",
+          "note": "Bark Bay→Awaroa，4.5 h，含 Falls River 吊桥"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 9.8,
+          "ascentM": null,
+          "campName": "Whariwharangi Bay",
+          "note": "Awaroa→Whariwharangi，3.25 h，需低潮过 Awaroa Inlet"
+        },
+        {
+          "day": 5,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 5.7,
+          "ascentM": null,
+          "campName": "Wainui Bay",
+          "note": "Whariwharangi→Wainui Bay 停车场，2 h"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "okMonths": [
+          4,
+          5,
+          9,
+          10
+        ],
+        "closedMonths": [],
+        "note": "全年开放；11–3 月最干最暖但住宿紧俏，6–8 月湿冷、费用低、人少。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Great Walk 山屋/营地预订"
+        ],
+        "how": "全年必须通过 DOC 预订系统预订 hut 或 campsite，禁止 freedom camping；不订住宿不得在步道过夜。",
+        "requirements": [
+          {
+            "name": "DOC 山屋/营地预订",
+            "mandatory": true,
+            "free": false,
+            "cost": "山屋国际成人 NZ$84/晚、儿童 NZ$42（10/1–4/30）；营地国际成人 NZ$31/晚；冬季山屋 NZ$33–42",
+            "where": "doc.govt.nz 在线预订",
+            "leadTime": "旺季（12–2 月）提前 1–3 个月",
+            "materials": [
+              "护照",
+              "信用卡"
+            ],
+            "ageLimit": "0–4 岁免费，儿童价 5–17 岁",
+            "note": "单点最多连订 2 晚（10/1–4/30 旺季）/5 晚（淡季）；Tōtaranui 全年限 1 晚。",
+            "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/fees-and-bookings/"
+          },
+          {
+            "name": "水 taxi / 接驳船（可选）",
+            "mandatory": false,
+            "free": false,
+            "cost": "NZ$40–80/人（Marahau/Kaiteriteri↔Tōtaranui，季节性）",
+            "where": "Marahau、Kaiteriteri 运营商",
+            "leadTime": "提前 1–2 周",
+            "materials": [
+              "预订确认"
+            ],
+            "ageLimit": null,
+            "note": "水 taxi 不到 Tōtaranui 以北；可跳段或缩短行程，需按潮汐与班次安排。",
+            "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "全年开放、无封闭公告；仅需预订住宿。",
+        "statusSourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/",
+        "note": "DOC 明确规定全年预订与禁 freedom camping；潮汐窗口是行程设计的硬约束。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 12,
+            "fromDay": 20,
+            "toMonth": 2,
+            "toDay": 10
+          },
+          "reason": "夏季旺季：山屋与营地常满，需提前数月预订。",
+          "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/fees-and-bookings/",
+          "scope": "住宿"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "冬季多雨、日照短，部分水 taxi 班次减少；步道仍开放。",
+          "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/",
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Nelson",
+        "nearestAirport": "Nelson Airport（NSN）",
+        "driveHoursFromCity": 1.2,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Nelson→Marahau 约 1 h 10 min（67 km 柏油路）；终点 Wainui Bay 需接驳或原路返回 Marahau（可乘水 taxi）。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Anchorage Hut",
+            "altitudeM": null,
+            "water": "雨水罐与溪流（需煮沸）",
+            "condition": "DOC Great Walk 山屋：床位、燃气灶台、洗手间",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Bark Bay Hut",
+            "altitudeM": null,
+            "water": "雨水罐（需煮沸）",
+            "condition": "DOC 山屋：床位、厨房、洗手间；旁有营地",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Awaroa Hut",
+            "altitudeM": null,
+            "water": "雨水罐（需煮沸）",
+            "condition": "DOC 山屋：床位、厨房；潮汐口就在附近",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Whariwharangi Bay Hut",
+            "altitudeM": null,
+            "water": "雨水罐（需煮沸）",
+            "condition": "历史农舍改建山屋：床位、厨房",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Marahau 与 Kaiteriteri 为最后超市；Anchorage、Bark Bay、Awaroa、Tōtaranui 有季节性小卖部/水 taxi 补给，Wainui Bay 无。",
+        "waterSources": "山屋与营地雨水罐；Falls River、Bark Bay 溪流可取，均需煮沸或过滤。",
+        "lightPackPossible": true,
+        "note": "水 taxi 可转运包袋（另收费）；山屋无燃气与照明，需自带炉具与头灯。"
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Anchorage→Marahau（潮汐步道，约 4 h）",
+          "Bark Bay→Torrent Bay 低潮线或 all-tide 绕行",
+          "Awaroa→Tōtaranui 水 taxi",
+          "Whariwharangi→Wainui Bay 公路"
+        ],
+        "nearestHospital": "Nelson：Nelson Hospital",
+        "rescueNote": "海岸警卫队与 DOC 护林员可响应；紧急情况用 PLB 或拨 111，水 taxi 可协助撤离。",
+        "satelliteRequired": false,
+        "signalCoverage": "Marahau、Anchorage、Bark Bay 有信号；Awaroa 以北断续，Whariwharangi 基本无。",
+        "note": "Awaroa Inlet 只能在白天、低潮前 1.5 h 至低潮后 2 h 通过，误潮需等 12 h；沙蝇与晒伤常见。"
+      },
+      "experience": {
+        "highlights": [
+          "Cleopatra's Pool 天然滑水岩",
+          "Falls River 47 m 吊桥",
+          "Tonga Island 海洋保护区与毛皮海狮",
+          "金色沙滩与花岗岩岬角"
+        ],
+        "photographySpots": [
+          "Anchorage 湾日出",
+          "Cleopatra's Pool",
+          "Falls River 吊桥",
+          "Awaroa 潮汐口"
+        ],
+        "gearEssential": [
+          "潮汐表",
+          "炉具",
+          "防水袋",
+          "凉鞋（涉水）",
+          "防晒",
+          "驱沙蝇剂"
+        ],
+        "suitableFor": [
+          "首次多日徒步者",
+          "家庭（可跳段）",
+          "想结合皮划艇/水 taxi 的休闲徒步者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Abel Tasman Coast Track",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/",
+            "site": "Department of Conservation",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Abel Tasman Coast Track fees and bookings",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/fees-and-bookings/",
+            "site": "Department of Conservation",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Abel Tasman National Park",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/",
+            "site": "Department of Conservation",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Great Walks",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/things-to-do/walking-and-tramping/great-walks/",
+            "site": "Department of Conservation",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Abel Tasman Coast Track: Great Walk groups guide",
+            "url": "https://www.explera.co.nz/blog/2026-10-27-abel-tasman-coast-track-great-walk-groups/",
+            "site": "Explera",
+            "type": "商业俱乐部",
+            "publishedAt": "2026-10-27",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Abel Tasman Coast Track",
+            "url": "https://www.newzealand.com/int/feature/abel-tasman-coast-track/",
+            "site": "Tourism New Zealand",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Abel Tasman Aqua Taxi",
+            "url": "https://www.abeltasman.co.nz/",
+            "site": "Abel Tasman Aqua Taxi",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Abel Tasman Coast Track tide times",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/tide-tables/",
+            "site": "Department of Conservation",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "DOC 官方确认 60 km、3–5 天、4 山屋 + 18 营地、全年预订与费用；逐日里程与潮汐窗口为官方原文；山屋海拔 DOC 未公布，留 null。",
+        "crowdLevel": "many",
+        "crowdNote": "新西兰最热门 Great Walk 之一，旺季每日数百人分散在 4 个山屋与营地。",
+        "fieldConfidence": {
+          "distanceKm": "high",
+          "permitFees": "high",
+          "season": "high",
+          "campAltitudes": "low"
+        },
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "needsReview": true
+      }
+    },
+    {
+      "id": "simien-mountains",
+      "name": "塞米恩山",
+      "aliases": [
+        "Simien Mountains",
+        "Simien Mountains National Park",
+        "Ras Dashen Trek"
+      ],
+      "location": {
+        "regionGroup": "非洲",
+        "province": "埃塞俄比亚·阿姆哈拉",
+        "area": "Simien Mountains National Park（Gondar 以北，Debark 入口）",
+        "startPoint": "Sankaber（3,250 m，Debark 登记后进入）",
+        "endPoint": "Chenek（约 3,600 m）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "埃塞俄比亚高原 4 天线，走崖缘看狮尾狒，必须配持枪 scout。"
+      },
+      "intensity": {
+        "distanceKm": null,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 4,
+        "daysMax": 5,
+        "maxAltitudeM": 3926,
+        "difficulty": 3,
+        "difficultyRationale": "日行 4–7 h、海拔 3,200–3,900 m，路径多为草坡与崖缘小径；难点是高海拔、无路标段与必须随行的 scout 行程协调。",
+        "acclimatizationDays": 1
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 3250,
+          "maxAltM": 3250,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Sankaber",
+          "note": "Debark 办证后乘车至 Sankaber，下午短走"
+        },
+        {
+          "day": 2,
+          "campAltM": 3600,
+          "maxAltM": 3600,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Geech",
+          "note": "Sankaber→Jinbar Falls→Geech，约 6 h"
+        },
+        {
+          "day": 3,
+          "campAltM": 3600,
+          "maxAltM": 3926,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Geech",
+          "note": "Geech→Imet Gogo（3,926 m）→Saha→回 Geech，约 6 h"
+        },
+        {
+          "day": 4,
+          "campAltM": 3600,
+          "maxAltM": 3600,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Chenek",
+          "note": "Geech→Chenek，午后乘车返 Gondar"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "okMonths": [
+          4,
+          5,
+          9
+        ],
+        "closedMonths": [
+          6,
+          7,
+          8
+        ],
+        "note": "旱季 10–3 月最佳；6–8 月暴雨、道路不可通行；4–5 月与 9 月为过渡季，午后阵雨多。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "国家公园门票",
+          "强制持证 scout",
+          "营地费"
+        ],
+        "how": "在 Debark 公园办公室办理门票与营地登记，同时必须雇佣持证 scout（部分行程含向导与骡队）；无 scout 不得入园。",
+        "requirements": [
+          {
+            "name": "国家公园门票",
+            "mandatory": true,
+            "free": false,
+            "cost": "外国成人 US$10/24 h；儿童 US$5–10；5 岁以下免费（不含 18% VAT）",
+            "where": "Debark 公园办公室",
+            "leadTime": "抵达当日办理",
+            "materials": [
+              "护照",
+              "现金（USD/ETB）"
+            ],
+            "ageLimit": "5 岁以下免费",
+            "note": "按 24 小时计费，多日行程需按天数累加；营地费另计。",
+            "sourceUrl": "https://www.safarifind.com/zh-Hans/blog/ethiopia-national-park-fees-availability-2026"
+          },
+          {
+            "name": "持证 scout（强制）",
+            "mandatory": true,
+            "free": false,
+            "cost": "US$60–100/天（含 scout 与向导，常与骡子打包）",
+            "where": "Debark 公园办公室统一指派",
+            "leadTime": "抵达当日",
+            "materials": [
+              "护照"
+            ],
+            "ageLimit": null,
+            "note": "EWCA 规定所有访客必须由持证 scout 陪同；scout 携带步枪防兽。",
+            "sourceUrl": "https://ewca.gov.et/simien-mountains-national-park/"
+          },
+          {
+            "name": "骡子与背夫（可选）",
+            "mandatory": false,
+            "free": false,
+            "cost": "骡子 US$15–30/天；背夫 US$20–40/天",
+            "where": "Debark 公园办公室或旅行社",
+            "leadTime": "抵达当日",
+            "materials": [
+              "现金"
+            ],
+            "ageLimit": null,
+            "note": "轻装可只雇 1 骡 1 夫；重装全程自负。",
+            "sourceUrl": "https://www.safarifind.com/zh-Hans/blog/ethiopia-national-park-fees-availability-2026"
+          }
+        ],
+        "guideRequired": "required",
+        "horseRequired": false,
+        "status": "managed",
+        "statusNote": "公园正常开放，但全员强制持证 scout 陪同；无封闭公告。",
+        "statusSourceUrl": "https://ewca.gov.et/simien-mountains-national-park/",
+        "note": "门票与 scout 费用只查到二手汇总（SafariFind 2026-07 核验），EWCA 官网未列票价。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "雨季：暴雨冲毁道路、能见度差，进入公园的公路常不可通行。",
+          "sourceUrl": "https://www.safarifind.com/zh-Hans/blog/ethiopia-national-park-fees-availability-2026",
+          "scope": "全园"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 4,
+            "fromDay": 1,
+            "toMonth": 5,
+            "toDay": 31
+          },
+          "reason": "过渡季午后雷雨，崖缘小径湿滑；需早出发。",
+          "sourceUrl": "https://www.enattours.com/tours/4-days-simien-mountains-trek",
+          "scope": "Geech—Chenek 崖缘"
+        }
+      ],
+      "access": {
+        "nearestCity": "Gondar",
+        "nearestAirport": "Gonder/Atse Tewodros Airport（GDQ）",
+        "driveHoursFromCity": 3,
+        "selfDriveOk": false,
+        "charterNeeded": true,
+        "note": "Gondar→Debark 约 2–3 h（100 km 山路），Debark 办证后继续乘车至 Sankaber（约 1 h）；无公共交通到登山口。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Sankaber 营地",
+            "altitudeM": 3250,
+            "water": "溪流（需处理）",
+            "condition": "草地营地、简易厕所、护林员站；无供电",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Geech 营地",
+            "altitudeM": 3600,
+            "water": "溪流（需处理）",
+            "condition": "草地营地、简易厕所；夜间近 0 °C",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Geech 营地（连住）",
+            "altitudeM": 3600,
+            "water": "溪流（需处理）",
+            "condition": "同上；轻装往返 Imet Gogo",
+            "hasLodge": false
+          },
+          {
+            "day": 4,
+            "name": "Chenek 营地",
+            "altitudeM": 3600,
+            "water": "溪流（需处理）",
+            "condition": "草地营地、厕所；车辆可抵达，常作最后一日",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "Debark 为最后补给镇（面包、水、气罐有限）；园内无商店，全程食物需自带。",
+        "waterSources": "Sankaber、Geech、Chenek 附近溪流，均需过滤或煮沸；旱季末水量小。",
+        "lightPackPossible": true,
+        "note": "骡队可驮装备与食物；营地无热水与供电，需自带帐篷、睡袋（-5 °C 级）与炉具。"
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Geech→Sankaber 原路返回（约 6 h）",
+          "Chenek→Debark 公路（车辆可直达）",
+          "Sankaber→Debark 公路（约 1 h 车程）"
+        ],
+        "nearestHospital": "Gondar：University of Gondar Comprehensive Specialized Hospital",
+        "rescueNote": "无直升机救援；最近医院 Gondar（3–4 h 车程）。scout 携步枪防狮尾狒/豹，但主要风险是高反与失温。",
+        "satelliteRequired": true,
+        "signalCoverage": "Sankaber 有微弱信号，Geech 以上基本无信号。",
+        "note": "高原反应（3,900 m）、夜间低温与崖缘坠落是主要风险；勿单独离开 scout。"
+      },
+      "experience": {
+        "highlights": [
+          "Imet Gogo 崖缘观景（3,926 m）",
+          "Jinbar Falls 瀑布",
+          "狮尾狒（gelada）大群",
+          "Ras Dashen（4,550 m）远眺"
+        ],
+        "photographySpots": [
+          "Imet Gogo 崖缘",
+          "Geech 营地日出",
+          "Jinbar Falls",
+          "Chenek 看 Ras Dashen"
+        ],
+        "gearEssential": [
+          "帐篷",
+          "-5 °C 睡袋",
+          "炉具",
+          "滤水器",
+          "保暖层",
+          "现金（USD/ETB）"
+        ],
+        "suitableFor": [
+          "想看高原特有灵长类与崖缘地貌者",
+          "能接受无救援直升机、条件简陋的徒步者",
+          "有 4–5 天且适应 3,900 m 者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Simien Mountains National Park",
+            "url": "https://ewca.gov.et/simien-mountains-national-park/",
+            "site": "Ethiopian Wildlife Conservation Authority",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "About EWCA",
+            "url": "https://ewca.gov.et/about-us/",
+            "site": "Ethiopian Wildlife Conservation Authority",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Ethiopian Wildlife Conservation Authority",
+            "url": "https://ewca.gov.et/",
+            "site": "Ethiopian Wildlife Conservation Authority",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Ethiopia national park fees & availability 2026",
+            "url": "https://www.safarifind.com/zh-Hans/blog/ethiopia-national-park-fees-availability-2026",
+            "site": "SafariFind",
+            "type": "攻略集合站",
+            "publishedAt": "2026-07-15",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "4 Days Simien Mountains Trek",
+            "url": "https://www.enattours.com/tours/4-days-simien-mountains-trek",
+            "site": "Enat Tours",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Visit Ethiopia",
+            "url": "https://www.visitethiopia.org/",
+            "site": "Ethiopian Tourism",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Ethiopia Government Portal",
+            "url": "https://www.ethiopia.gov.et/",
+            "site": "Government of Ethiopia",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Simien Mountains National Park — Wikivoyage",
+            "url": "https://en.wikivoyage.org/wiki/Simien_Mountains_National_Park",
+            "site": "Wikivoyage",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "EWCA 官方确认 Ras Dashen 4,550 m 与强制 scout 制度，但官网无票价与逐日里程；门票、向导与骡子价格来自 SafariFind（2026-07 核验），4 天行程来自 Enat Tours，距离官方未公布故留 null。",
+        "crowdLevel": "few",
+        "crowdNote": "游客很少，旺季每天数十人；Geech 与 Chenek 营地偶有团队集中。",
+        "fieldConfidence": {
+          "distanceKm": "low",
+          "permitFees": "medium",
+          "maxAltitudeM": "high",
+          "campAltitudes": "medium"
+        },
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "needsReview": true
+      }
+    },
+    {
+      "id": "lycian-way",
+      "name": "利西亚之路",
+      "aliases": [
+        "Lycian Way",
+        "Likya Yolu",
+        "Lycian Trail"
+      ],
+      "location": {
+        "regionGroup": "中东",
+        "province": "土耳其·安塔利亚/穆拉",
+        "area": "Teke 半岛 Lycian 海岸（Fethiye—Antalya）",
+        "startPoint": "Ölüdeniz（Fethiye）",
+        "endPoint": "Geyikbayırı（Konyaaltı, Antalya）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "土耳其首条长距步道，540 km 红白标记，约 29–30 天。"
+      },
+      "intensity": {
+        "distanceKm": 540,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 29,
+        "daysMax": 30,
+        "maxAltitudeM": 912,
+        "difficulty": 4,
+        "difficultyRationale": "540 km、近一个月，日行 18–22 km，连续爬升与碎石古道多；补给点分散、部分路段标记缺失，需自行导航与分段规划。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "okMonths": [
+          2,
+          6,
+          12
+        ],
+        "closedMonths": [],
+        "note": "春秋最佳；7–8 月酷热缺水，12–2 月多雨泥泞但可走；全线全年开放、无官方闭线。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": "无徒步许可与配额；露营受土耳其法规限制，多数徒步者住 pension/民宿；进入 Patara、Letoon 等遗址需另购门票。",
+        "requirements": [
+          {
+            "name": "徒步许可",
+            "mandatory": false,
+            "free": true,
+            "cost": "免费（无许可制度）",
+            "where": "无",
+            "leadTime": "无",
+            "materials": [],
+            "ageLimit": null,
+            "note": "全线无许可证；部分遗址与海滩收费。",
+            "sourceUrl": "https://kulturportali.gov.tr/portal/likya-yolu"
+          },
+          {
+            "name": "住宿与补给规划",
+            "mandatory": false,
+            "free": false,
+            "cost": "pension 每晚 TRY 800–1,800（约 US$20–45）",
+            "where": "沿线村庄（Faralya、Kabak、Alınca、Kalkan、Kaş 等）",
+            "leadTime": "旺季提前 1–2 周",
+            "materials": [
+              "护照",
+              "离线地图"
+            ],
+            "ageLimit": null,
+            "note": "西段住宿密集，东段 Göynük—Kemer 段补给稀疏，需提前确认。",
+            "sourceUrl": "https://likyayolu.ktb.gov.tr/"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "全线开放、无封闭公告；2026-11 有假标记误导事件，需以官方 GPX 为准。",
+        "statusSourceUrl": "https://kulturportali.gov.tr/portal/likya-yolu",
+        "note": "官方仅提供路线与 km 点，无许可与配额；住宿与补给需自行安排。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "盛夏酷热（常超 35 °C）、水源枯竭，不建议全程徒步。",
+          "sourceUrl": "https://kulturportali.gov.tr/portal/likya-yolu",
+          "scope": "全线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 12,
+            "fromDay": 1,
+            "toMonth": 2,
+            "toDay": 28
+          },
+          "reason": "冬季多雨、部分土路泥泞与溪流涨水，山区段能见度差。",
+          "sourceUrl": "https://likyayolu.ktb.gov.tr/",
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Fethiye（西端）/ Antalya（东端）",
+        "nearestAirport": "Dalaman（DLM）/ Antalya（AYT）",
+        "driveHoursFromCity": 1,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Dalaman→Ölüdeniz 约 1 h；Antalya→Geyikbayırı 约 30 min；两端可乘长途巴士衔接。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Faralya",
+            "altitudeM": 320,
+            "water": "村庄自来水与商店",
+            "condition": "pension/营地，有餐馆与淋浴",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Kabak",
+            "altitudeM": 236,
+            "water": "村庄水与商店",
+            "condition": "海边 bungalow 与营地",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Alınca",
+            "altitudeM": 739,
+            "water": "村庄泉眼",
+            "condition": "山村 pension，条件简单",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Yediburunlar",
+            "altitudeM": 634,
+            "water": "泉眼（季节性）",
+            "condition": "小村 pension/营地",
+            "hasLodge": true
+          },
+          {
+            "day": 5,
+            "name": "Bel",
+            "altitudeM": 658,
+            "water": "村庄供水",
+            "condition": "pension，视野好",
+            "hasLodge": true
+          },
+          {
+            "day": 6,
+            "name": "Patara",
+            "altitudeM": 7,
+            "water": "村庄与海滩设施",
+            "condition": "民宿与营地多，遗址门票另计",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Fethiye、Ölüdeniz、Faralya、Kabak、Kalkan、Kaş、Demre、Finike、Kemer 有超市与 ATM；东段 Göynük—Kemer 补给稀疏。",
+        "waterSources": "村庄泉眼与自来水为主，夏季多处干涸；每日需备 3 L 以上，泉眼水建议过滤。",
+        "lightPackPossible": true,
+        "note": "全线可住 pension，无需背帐篷；但住宿间距不均，部分 25–30 km 段需自带补给。"
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Faralya→Ölüdeniz 公路（约 30 min 车程）",
+          "Kabak→Faralya 公路",
+          "Kalkan→Kaş 沿海公路（D400）",
+          "任何村庄→D400 主干道搭车"
+        ],
+        "nearestHospital": "Fethiye：Devlet Hastanesi；Kaş：Kaş Devlet Hastanesi；Antalya：Şehir Hastanesi",
+        "rescueNote": "沿线村庄与公路密集，可搭车撤离；东段山区信号差，建议结伴并带 PLB。",
+        "satelliteRequired": false,
+        "signalCoverage": "西段村庄信号良好，山脊与东段峡谷断续无信号。",
+        "note": "2026-11 出现商贩涂假红白标记诱导徒步者的事件，务必用官方 GPX 与地图核对；夏季中暑与缺水是主要风险。"
+      },
+      "experience": {
+        "highlights": [
+          "Ölüdeniz 蓝色泻湖",
+          "Kabak 与 Butterfly Valley 海崖",
+          "Patara 古都与海滩",
+          "Kaş—Demre 利西亚岩墓"
+        ],
+        "photographySpots": [
+          "Ölüdeniz 观景台",
+          "Kabak 海湾",
+          "Patara 海滩",
+          "Simena/Kekova 城堡"
+        ],
+        "gearEssential": [
+          "离线 GPX 与充电宝",
+          "3 L 水具",
+          "防晒",
+          "登山鞋（碎石路）",
+          "现金（TRY）"
+        ],
+        "suitableFor": [
+          "有 3–4 周长距离徒步经验者",
+          "想结合古迹与海岸的徒步者",
+          "可分段走（西段 1 周最成熟）"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Likya Yolu",
+            "url": "https://kulturportali.gov.tr/portal/likya-yolu",
+            "site": "T.C. Kültür ve Turizm Bakanlığı",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Likya Yolu resmi güzergâh verisi",
+            "url": "https://likyayolu.ktb.gov.tr/",
+            "site": "T.C. Kültür ve Turizm Bakanlığı",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Go Türkiye",
+            "url": "https://www.goturkiye.com/",
+            "site": "T.C. Kültür ve Turizm Bakanlığı",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Lycian Way — Lycian Turkey",
+            "url": "https://www.lycianturkey.com/lycian-way.htm",
+            "site": "Lycian Turkey",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Lycian Way — Culturas",
+            "url": "https://www.culturas.com/lycian-way",
+            "site": "Culturas Travel",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Trekking in Turkey — Lycian Way",
+            "url": "https://www.trekkinginturkey.com/",
+            "site": "Trekking in Turkey",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Lycian Turkey",
+            "url": "https://www.lycianturkey.com/",
+            "site": "Lycian Turkey",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Türkiye Cumhuriyeti Kültür ve Turizm Bakanlığı",
+            "url": "https://www.ktb.gov.tr/",
+            "site": "T.C. Kültür ve Turizm Bakanlığı",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "官方站点给出 540 km、Ölüdeniz—Geyikbayırı 起终点与 43 个 km/elevation 点位（最高 912 m），可信度高；住宿价格与假标记事件来自二手报道，里程逐日为常见 29–30 天分段。",
+        "crowdLevel": "moderate",
+        "crowdNote": "西段（Faralya—Kabak—Patara）徒步者较多，中段 Kaş—Demre 与东段人少。",
+        "fieldConfidence": {
+          "distanceKm": "high",
+          "maxAltitudeM": "medium",
+          "permitFees": "low",
+          "campAltitudes": "high"
+        },
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "needsReview": true
+      }
+    }
+  ]
+}

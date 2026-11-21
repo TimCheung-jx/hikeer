@@ -1,0 +1,303 @@
+{
+  "id": "mount-whitney",
+  "name": "惠特尼峰",
+  "aliases": [
+    "Mount Whitney",
+    "Whitney Portal Trail",
+    "Mount Whitney Trail"
+  ],
+  "location": {
+    "regionGroup": "北美",
+    "province": "美国·加利福尼亚州",
+    "area": "惠特尼门户（Inyo 国家森林）→ Whitney Trail → 惠特尼峰（Inyo–Tulare 县界）",
+    "startPoint": "Whitney Portal Trailhead",
+    "endPoint": "Mount Whitney Summit"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "美国本土最高峰：惠特尼门户起 10.7 mi 单程、爬升 1,900 m 的经典往返线。"
+  },
+  "intensity": {
+    "distanceKm": 21.4,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 1,
+    "daysMax": 2,
+    "maxAltitudeM": 4421,
+    "difficulty": 4,
+    "difficultyRationale": "单程 10.7 mi（官方 17.1 km）从 2,550 m 升到 4,421 m，官方点名「一日往返极耗体力、需早出发」；高海拔缺氧叠加 1,900 m 爬升，多数人 10–16 小时。技术上无攀爬，但 Trail Crest 以上为裸岩台阶。",
+    "acclimatizationDays": 1
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 3658,
+      "maxAltM": 3658,
+      "distanceKm": 9.8,
+      "ascentM": null,
+      "campName": "Trail Camp",
+      "note": "官方里程约 6.1 mi（由 10.7 mi 单程拆分）；营地海拔取 NPS High Sierra Trail 页 12,000 ft / 3,658 m。多数人不在 Trail Camp 过夜，此行为两日方案。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": 4421,
+      "distanceKm": 11.6,
+      "ascentM": null,
+      "campName": "出山（Whitney Portal）",
+      "note": "Trail Camp→Trail Crest→峰顶→原路下撤；峰顶 14,505 ft / 4,421 m（NAVD88）。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      6,
+      10
+    ],
+    "closedMonths": [],
+    "note": "NPS：7 月中至 10 月初一般不需技术装备；春末初夏（5–7 月初）常用冰镐冰爪，冬季为雪地攀登。配额与许可全年有效，冬季进入同样需要许可。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Mt. Whitney Zone 许可",
+      "Inyo 国家森林荒野许可",
+      "Recreation.gov 抽签"
+    ],
+    "how": "东坡（Whitney Portal）出发向 Inyo National Forest 申请，走 Recreation.gov；西坡（巨杉国家公园一侧）向 SEKI 申请。进入 Mt. Whitney Zone 的日行者同样需要许可。行程止于 Whitney Portal 时，出口点必须写成「Mt Whitney (Trail Crest Exit)」。",
+    "guideRequired": "not_needed",
+    "horseRequired": null,
+    "requirements": [
+      {
+        "name": "Inyo 荒野许可 + Whitney Zone 配额",
+        "mandatory": true,
+        "free": false,
+        "cost": "$6 预订费 + Whitney Zone $15/人（其他区域 $5/人）；无老年/军警/儿童折扣",
+        "where": "Recreation.gov（Inyo National Forest Wilderness Permits）",
+        "leadTime": "60% 配额提前 6 个月放（如 7/4 行程→1/4 抢），剩余 40% 提前 2 周同星期几 7:00 PST 放票；抽签即在这两轮在线抢配额",
+        "materials": [
+          "Recreation.gov 账号",
+          "进出山日期与出口点",
+          "组内每人姓名"
+        ],
+        "ageLimit": null,
+        "note": "官方：许可必须在进山日 10:00 前打印，否则作废；持有人须为队长本人。",
+        "sourceUrl": "https://www.recreation.gov/permits/233262"
+      },
+      {
+        "name": "人类排泄物打包（wag bag）",
+        "mandatory": true,
+        "free": false,
+        "cost": null,
+        "where": "Mt. Whitney Zone 内",
+        "leadTime": null,
+        "materials": [
+          "WAG bag（可降解打包袋）"
+        ],
+        "ageLimit": null,
+        "note": "官方：Mt. Whitney 区要求把所有人类排泄物打包带出。",
+        "sourceUrl": "https://www.recreation.gov/permits/233262"
+      },
+      {
+        "name": "熊罐 / 防熊储粮",
+        "mandatory": true,
+        "free": false,
+        "cost": null,
+        "where": "Inyo 荒野过夜",
+        "leadTime": null,
+        "materials": [
+          "IGBC 认证熊罐"
+        ],
+        "ageLimit": null,
+        "note": "官方要求熊罐或按规定的吊食方式储存食物。",
+        "sourceUrl": "https://www.nps.gov/seki/planyourvisit/bears.htm"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，NPS 惠特尼页与 SEKI 当前状况页均无惠特尼步道封闭公告；冬季为雪地条件，公路（Whitney Portal Road）是否开放需另查 Inyo。",
+    "statusSourceUrl": "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+    "note": "配额竞争极激烈：夏季周末的 60% 提前 6 个月配额常在开放后数分钟清零。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 10,
+        "fromDay": 1,
+        "toMonth": 7,
+        "toDay": 15
+      },
+      "reason": "NPS 称 7 月中至 10 月初一般不需技术装备，反推其余时间 Trail Crest 以上常有积雪冰面，需冰镐冰爪与雪地经验；冬季为雪地攀登。",
+      "sourceUrl": "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+      "scope": "Trail Crest 以上至峰顶"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 9,
+        "toDay": 30
+      },
+      "reason": "夏季午后雷暴：峰顶与 99 Switchbacks 段无遮蔽，官方提醒雷暴时不要停留在裸露山脊。",
+      "sourceUrl": "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+      "scope": "Trail Crest 至峰顶"
+    }
+  ],
+  "access": {
+    "nearestCity": "Lone Pine, CA",
+    "nearestAirport": "Fresno Yosemite International Airport (FAT) / 拉斯维加斯 Harry Reid (LAS)",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Whitney Portal Road 从 Lone Pine 上山约 13 mi；官方未给车程小时数，也未说明该路冬季是否除雪。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Outpost Camp",
+        "altitudeM": null,
+        "water": "Lone Pine Creek 溪水，需处理",
+        "condition": "林间平台营地，官方未给海拔",
+        "hasLodge": false
+      },
+      {
+        "day": 1,
+        "name": "Trail Camp",
+        "altitudeM": 3658,
+        "water": "Consultation Lake（需处理），官方标注为高营地",
+        "condition": "12,000 ft / 3,658 m，裸岩避风差，常见强风",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "Whitney Portal 有商店与营地（车辆可达），是全线唯一补给点；山上无补给。",
+    "waterSources": "Lone Pine Creek 沿线（Outpost Camp、Trail Camp 附近 Consultation Lake）；Trail Crest 以上无水源，需自带。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "原路下撤至 Whitney Portal（Trail Crest 以上无替代路线）",
+      "Outpost Camp 经 Lone Pine Lake 步道下撤"
+    ],
+    "nearestHospital": "Southern Inyo Hospital, Lone Pine, CA",
+    "rescueNote": "Inyo 县搜救队负责；高海拔肺水肿/脑水肿是主要风险，官方强调早出发、午后雷暴前下撤。手机信号在 Trail Crest 以上零星。",
+    "satelliteRequired": true,
+    "signalCoverage": "Whitney Portal 有信号，Trail Camp 以上基本无信号"
+  },
+  "experience": {
+    "highlights": [
+      "美国本土最高点 4,421 m",
+      "99 Switchbacks 与 Trail Crest 的东侧崖壁视野",
+      "Consultation Lake 的清晨倒影",
+      "从 2,550 m 到 4,421 m 的单日垂直跨越"
+    ],
+    "photographySpots": [
+      "Trail Crest 东望 Owens Valley",
+      "峰顶南望 Mount Muir 与 Keeler Needle",
+      "Consultation Lake 日出",
+      "Outpost Camp 上方瀑布段"
+    ],
+    "gearEssential": [
+      "1–2 日水量（3–4 L）",
+      "头灯",
+      "防风保暖层",
+      "登山杖",
+      "WAG bag（强制）",
+      "冰镐冰爪（6 月前/10 月后）"
+    ],
+    "suitableFor": [
+      "有高海拔徒步经验者",
+      "能连续上升 1,900 m 的耐力型徒步者",
+      "愿意为许可提前 6 个月规划的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Mount Whitney - Sequoia & Kings Canyon National Parks",
+        "url": "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+        "site": "美国国家公园管理局（NPS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Wilderness Permits - Sequoia & Kings Canyon National Parks",
+        "url": "https://www.nps.gov/seki/planyourvisit/wilderness_permits.htm",
+        "site": "美国国家公园管理局（NPS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Wilderness - Sequoia & Kings Canyon National Parks",
+        "url": "https://www.nps.gov/seki/planyourvisit/wilderness.htm",
+        "site": "美国国家公园管理局（NPS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Inyo National Forest Wilderness Permits",
+        "url": "https://www.recreation.gov/permits/233262",
+        "site": "Recreation.gov",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Bears and Food Storage - Sequoia & Kings Canyon National Parks",
+        "url": "https://www.nps.gov/seki/planyourvisit/bears.htm",
+        "site": "美国国家公园管理局（NPS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Current Conditions - Sequoia & Kings Canyon National Parks",
+        "url": "https://www.nps.gov/seki/planyourvisit/conditions.htm",
+        "site": "美国国家公园管理局（NPS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Mount Whitney Portal Message Board（惠特尼行程与路况讨论区）",
+        "url": "https://www.mountwhitneyforum.com/ubbthreads.php?ubb=postlist&Board=1",
+        "site": "Mount Whitney Forum",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Mount Whitney: A Day Hike Worth Every Step",
+        "url": "https://www.trailblazingminds.com/mount-whitney/",
+        "site": "Trailblazing Minds",
+        "type": "个人游记",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "距离取 NPS 官方 10.7 mi 单程（官方同时写 17.1 km；按 10.7 mi 换算应为 17.2 km），本条目取往返 21.4 km。峰顶 4,421 m 与步道口 2,550 m 均为官方值，但**累计爬升官方未给**，故 totalAscentM 为 null（起终点净高差 1,871 m，实际累计更高）。两日行程的 Trail Camp 海拔取自 NPS HST 页；Outpost Camp 海拔官方未给。配额季具体起止日未在官方页抓取到，故未写年度窗口。",
+    "crowdLevel": "packed",
+    "crowdNote": "夏季配额日每天数百人上山，99 Switchbacks 与峰顶排队；冬季几乎无人。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.distanceKm": "high",
+      "intensity.maxAltitudeM": "high",
+      "intensity.totalAscentM": "low",
+      "permit.requirements": "high",
+      "altitudeProfile": "medium",
+      "season.bestMonths": "medium"
+    },
+    "needsReview": true
+  }
+}

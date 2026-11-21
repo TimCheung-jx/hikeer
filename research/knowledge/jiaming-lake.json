@@ -1,0 +1,327 @@
+{
+  "id": "jiaming-lake",
+  "name": "嘉明湖（向陽山・三叉山）",
+  "aliases": [
+    "嘉明湖國家步道",
+    "Jiaming Lake",
+    "天使的眼淚"
+  ],
+  "location": {
+    "regionGroup": "台湾",
+    "province": "臺東縣",
+    "area": "海端鄉・向陽國家森林遊樂區",
+    "startPoint": "向陽國家森林遊樂區登山口（Xiangyang Trailhead）",
+    "endPoint": "向陽國家森林遊樂區登山口（Xiangyang Trailhead）"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "南橫向陽進出，經向陽山3,603m與三叉山，住宿山屋的3天2夜"
+  },
+  "intensity": {
+    "distanceKm": null,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 3,
+    "daysMax": 3,
+    "maxAltitudeM": 3603,
+    "difficulty": 3,
+    "difficultyRationale": "官方建議3天2夜。向陽山3,603m、三叉山3,496m、嘉明湖3,310m。步道全長官方未公布，距離留空。",
+    "acclimatizationDays": 1
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "向陽山屋",
+      "note": "向陽國家森林遊樂區→向陽山屋"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": 3603,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "嘉明湖山屋",
+      "note": "向陽山屋→向陽山3,603m→三叉山3,496m→嘉明湖3,310m→嘉明湖山屋"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": null,
+      "note": "嘉明湖山屋→向陽國家森林遊樂區"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "okMonths": [
+      5,
+      6
+    ],
+    "closedMonths": [],
+    "note": "7〜9月為颱風與午後雷雨季；冬季山區可能結冰但步道仍開放。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "山屋/營地住宿抽籤",
+      "入山證（警政署）",
+      "單日往返核准證（單日往返者）"
+    ],
+    "how": "住宿向陽山屋、嘉明湖山屋或嘉明湖營地，須在住宿前30日至前4日於嘉明湖國家步道官網申請，每日15:00電腦抽籤、16:00公告，中籤繳款後於住宿前3天公布床位核准證。另須向警政署申請入山證。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "山屋/營地住宿抽籤",
+        "mandatory": true,
+        "free": false,
+        "cost": "依山屋收費標準（官網公告）",
+        "where": "嘉明湖國家步道官網 住宿申請",
+        "leadTime": "住宿前30日〜前4日",
+        "materials": [
+          "隊員名冊",
+          "行程"
+        ],
+        "ageLimit": null,
+        "note": "中籤後除領隊外禁止換人；違規入住或挾帶者全隊停權一年。",
+        "sourceUrl": "https://jmlnt.forest.gov.tw/room/"
+      },
+      {
+        "name": "入山證（警政署）",
+        "mandatory": true,
+        "free": true,
+        "cost": "免費",
+        "where": "內政部警政署 入山案件申辦系統",
+        "leadTime": null,
+        "materials": [
+          "身分證字號",
+          "行程"
+        ],
+        "ageLimit": null,
+        "note": "有住宿者需同時出示住宿核准證。",
+        "sourceUrl": "https://nsp.moi.gov.tw/"
+      },
+      {
+        "name": "單日往返核准證",
+        "mandatory": false,
+        "free": null,
+        "cost": null,
+        "where": "嘉明湖國家步道官網",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "僅單日往返者需申請（2021-05-01起開放現場申請）。",
+        "sourceUrl": "https://taitung.forest.gov.tw/0000086/0067567"
+      }
+    ],
+    "status": "open",
+    "statusNote": "2026-11時點未見封閉公告；颱風警報期間或降雨達豪雨標準（24小時200mm／3小時100mm）暫停開放。",
+    "statusSourceUrl": "https://jmlnt.forest.gov.tw/room/",
+    "note": "步道內禁止引火（森林法第34條，罰12萬〜60萬元）。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 9,
+        "toDay": 30
+      },
+      "reason": "颱風季；颱風警報期間與豪雨達標時步道封閉。",
+      "sourceUrl": "https://jmlnt.forest.gov.tw/room/",
+      "scope": "全線"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 12,
+        "fromDay": 1,
+        "toMonth": 2,
+        "toDay": 28
+      },
+      "reason": "冬季高山結冰、低溫，需保暖與雪地裝備。",
+      "sourceUrl": null,
+      "scope": "向陽山〜嘉明湖一帶"
+    }
+  ],
+  "access": {
+    "nearestCity": "臺東市",
+    "nearestAirport": "臺東機場",
+    "driveHoursFromCity": 3,
+    "selfDriveOk": true,
+    "charterNeeded": true,
+    "note": "南橫公路台20線154.5K向陽國家森林遊樂區，無大眾運輸，須自駕或租車。西段（梅山—天池—向陽）週二、四不開放，須14:00前完成通行，洽甲仙工務段07-6751014；東段洽關山工務段089-811024。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "向陽山屋",
+        "altitudeM": null,
+        "water": null,
+        "condition": "床位型山屋，需抽籤。",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "嘉明湖山屋",
+        "altitudeM": null,
+        "water": null,
+        "condition": "床位型山屋，需抽籤。",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "嘉明湖營地",
+        "altitudeM": 3310,
+        "water": null,
+        "condition": "6個營位，需抽籤。",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "無。向陽國家森林遊樂區為最後補給點。",
+    "waterSources": "山屋有集水設施（官方未載明水質），建議攜帶濾水器。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "原路折返向陽山屋",
+      "三叉路口→向陽山屋",
+      "嘉明湖山屋→向陽山屋"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "南橫公路易因落石中斷；入山前確認道路通行狀況。",
+    "satelliteRequired": null,
+    "signalCoverage": "向陽山屋一帶訊號不穩（未驗證）。"
+  },
+  "experience": {
+    "highlights": [
+      "嘉明湖「天使的眼淚」",
+      "向陽大崩壁（落差800m）",
+      "向陽山3,603m",
+      "三叉山3,496m"
+    ],
+    "photographySpots": [
+      "嘉明湖湖畔",
+      "向陽山三角點",
+      "向陽大崩壁",
+      "三叉山草原"
+    ],
+    "gearEssential": [
+      "登山鞋",
+      "保暖層",
+      "雨具",
+      "頭燈",
+      "濾水器",
+      "行動電源"
+    ],
+    "suitableFor": [
+      "想完成百岳入門者",
+      "3天2夜高山湖泊行程"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "嘉明湖國家步道 步道介紹",
+        "url": "https://jmlnt.forest.gov.tw/travelInfo/index.php?parent_id=48",
+        "site": "林業及自然保育署臺東分署",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "官方建議行程（3天2夜）",
+        "url": "https://jmlnt.forest.gov.tw/travelInfo/index.php?parent_id=245",
+        "site": "林業及自然保育署臺東分署",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "住宿與抽籤說明",
+        "url": "https://jmlnt.forest.gov.tw/room/",
+        "site": "林業及自然保育署臺東分署",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "交通資訊",
+        "url": "https://jmlnt.forest.gov.tw/travelInfo/index.php?parent_id=53",
+        "site": "林業及自然保育署臺東分署",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "嘉明湖國家步道",
+        "url": "https://www.forest.gov.tw/0000345",
+        "site": "林業及自然保育署",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "單日往返開放公告（2021-05-01）",
+        "url": "https://taitung.forest.gov.tw/0000086/0067567",
+        "site": "林業及自然保育署臺東分署",
+        "type": "官方公告",
+        "publishedAt": "2021-05-01",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "嘉明湖國家步道官網",
+        "url": "https://jmlnt.forest.gov.tw/",
+        "site": "林業及自然保育署臺東分署",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "臺灣國家公園入園申請服務網",
+        "url": "https://hike.taiwan.gov.tw/",
+        "site": "內政部國家公園署",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "入山案件申辦系統",
+        "url": "https://nsp.moi.gov.tw/",
+        "site": "內政部警政署",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "步道全長官方頁面未公布，故distanceKm留null（坊間常寫13km單程，未經官方證實）。嘉明湖海拔官方頁面誤植為「3310/11公尺」，採3,310m。向陽山屋、嘉明湖山屋的床位數與海拔未取得。",
+    "crowdLevel": "many",
+    "crowdNote": "假日抽籤競爭激烈；頁面顯示2026-11-26起開放至2027-01-21的住宿申請。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "logistics.camps": "low",
+      "safety.signalCoverage": "low"
+    },
+    "needsReview": true
+  }
+}

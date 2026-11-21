@@ -1,0 +1,251 @@
+{
+  "id": "hadrians-wall-path",
+  "name": "哈德良长城步道",
+  "aliases": [
+    "Hadrian's Wall Path",
+    "Hadrian's Wall Path National Trail",
+    "HW Path"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "英国·英格兰（泰恩-威尔/诺森伯兰/坎布里亚）",
+    "area": "Wallsend → Bowness-on-Solway（罗马长城沿线）",
+    "startPoint": "Wallsend（纽卡斯尔，Segedunum 罗马堡）",
+    "endPoint": "Bowness-on-Solway（坎布里亚，索尔韦湾）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "沿着罗马帝国最北边界，从纽卡斯尔走到索尔韦湾"
+  },
+  "intensity": {
+    "distanceKm": 135,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 6,
+    "daysMax": 7,
+    "maxAltitudeM": 345,
+    "difficulty": 2,
+    "difficultyRationale": "官方口径 84 英里（135 km）、有经验者 6-7 天，最高点 Windshield Crags 345 m；路线平缓但连续，中段（Chollerford–Birdoswald）为起伏最多的 23 英里。无技术难度。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      9
+    ],
+    "okMonths": [
+      4,
+      7,
+      8,
+      10
+    ],
+    "closedMonths": [],
+    "note": "官方标注全年开放，推荐复活节至 10 月；7-8 月最挤，路面泥泞。Dykesfield–Drumburgh 与 Port Carlisle–Bowness-on-Solway 两段受潮汐影响，涨潮时需绕行公路。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": null,
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "Trail Passport 印章（可选）",
+        "mandatory": false,
+        "free": true,
+        "cost": null,
+        "where": "沿线 7 处盖章点（复活节至 10 月开放）",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "官方纪念性印章，非准入要求；可在 National Trails 页面下载护照模板。",
+        "sourceUrl": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/hadrians-wall-path-national-trail"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，GOV.UK 国家步道页面标注全年开放，仅提示两段潮汐淹没风险；未见封闭公告。",
+    "statusSourceUrl": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/hadrians-wall-path-national-trail",
+    "note": "无需许可；潮汐段需查当日潮汐表，涨潮前后数小时不可通行。"
+  },
+  "windows": [],
+  "access": {
+    "nearestCity": "Newcastle upon Tyne（纽卡斯尔，起点）/ Carlisle（卡莱尔，终点侧）",
+    "nearestAirport": "Newcastle（NCL）",
+    "driveHoursFromCity": 0.25,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "起点 Wallsend 有 Tyne and Wear Metro（Wallsend 站）；终点 Bowness-on-Solway 需从 Carlisle 乘 93 路巴士（班次少）。中段 Haltwhistle、Hexham 有火车站。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Heddon-on-the-Wall",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（15 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 2,
+        "name": "Chollerford",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（15.5 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 3,
+        "name": "Steel Rigg",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（12 mi，长城最美段）",
+        "hasLodge": null
+      },
+      {
+        "day": 4,
+        "name": "Walton",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（16.25 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 5,
+        "name": "Carlisle",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（11 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 6,
+        "name": "Bowness-on-Solway",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（14.75 mi，潮汐段）",
+        "hasLodge": null
+      }
+    ],
+    "resupplyPoints": "Newcastle、Hexham、Haltwhistle、Carlisle 有超市与药房；中段村镇（Chollerford、Steel Rigg、Once Brewed）仅有小商店与酒吧，需在 Hexham/Carlisle 备粮。",
+    "waterSources": "村镇与酒吧可补水；长城山脊段水源少，夏季需自带 1-2 L。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Wallsend–Newcastle 段有 Metro 与公交",
+      "Hexham、Haltwhistle、Carlisle 有火车站，中段可经 AD122 巴士撤离",
+      "潮汐段涨潮时可沿 B5307 公路绕行"
+    ],
+    "nearestHospital": "Newcastle（Royal Victoria Infirmary）、Carlisle（Cumberland Infirmary）为主要医院。",
+    "rescueNote": "紧急电话 999；路线接近公路与村镇，救援响应快。主要风险是潮汐淹没、泥泞滑倒与长城石阶磨损。",
+    "satelliteRequired": false,
+    "signalCoverage": "大部分路段有 4G，个别长城谷地较弱。"
+  },
+  "experience": {
+    "highlights": [
+      "Housesteads 与 Chesters 罗马堡",
+      "Steel Rigg 至 Once Brewed 的长城墙体与崖壁",
+      "Northumberland 国家公园的荒原",
+      "索尔韦湾潮汐湿地"
+    ],
+    "photographySpots": [
+      "Sycamore Gap（如恢复）",
+      "Housesteads Roman Fort",
+      "Steel Rigg 长城曲线",
+      "Bowness-on-Solway 日落"
+    ],
+    "gearEssential": [
+      "防水鞋",
+      "硬壳",
+      "登山杖",
+      "潮汐表",
+      "离线地图"
+    ],
+    "suitableFor": [
+      "首次多日徒步者",
+      "历史爱好者",
+      "带孩子的家庭（分段）"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Hadrian's Wall Path National Trail — GOV.UK（Defra/Natural England）",
+        "url": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/hadrians-wall-path-national-trail",
+        "site": "gov.uk（英国政府）",
+        "type": "官方公告",
+        "publishedAt": "2026-06-24",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Hadrian's Wall Path — National Trails",
+        "url": "https://www.nationaltrail.co.uk/en_GB/trails/hadrians-wall-path/",
+        "site": "nationaltrail.co.uk（英格兰国家步道官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Hadrian's Wall Path — Trail Information & Map",
+        "url": "https://www.nationaltrail.co.uk/en_GB/trails/hadrians-wall-path/trail-information/",
+        "site": "nationaltrail.co.uk（英格兰国家步道官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Hadrian's Wall — English Heritage",
+        "url": "https://www.english-heritage.org.uk/visit/places/hadrians-wall/",
+        "site": "english-heritage.org.uk（英格兰遗产委员会官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Northumberland National Park — 步道",
+        "url": "https://www.northumberlandnationalpark.org.uk/",
+        "site": "northumberlandnationalpark.org.uk（诺森伯兰国家公园官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Visit Hadrian's Wall",
+        "url": "https://www.visithadrianswall.co.uk/",
+        "site": "visithadrianswall.co.uk（官方旅游推广机构）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Hadrian's Wall Path — LDWA Long Distance Paths",
+        "url": "https://www.ldwa.org.uk/",
+        "site": "ldwa.org.uk（英国长距离徒步者协会）",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Hadrian's Wall Path — Komoot",
+        "url": "https://www.komoot.com/",
+        "site": "komoot.com",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "135 km、6-7 天、最高点 345 m 均取自 GOV.UK 国家步道页面（2026-06-24），官方还给出 6 个分段的英里/公里数，camps 即按此分段（6 天版）。潮汐淹没段（Dykesfield–Drumburgh、Port Carlisle–Bowness-on-Solway）官方明确列出，但未给固定日期区间，因此没有写进 windows，只在 season.note 与 permit.note 说明。Trail Passport 7 处印章为复活节至 10 月开放。累计爬升官方未公布，留 null。",
+    "crowdLevel": "many",
+    "crowdNote": "英国最热门的国家步道之一，7-8 月与周末长城段人流密集，B&B 需提前数月订。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "logistics.camps": "medium"
+    },
+    "needsReview": true
+  }
+}

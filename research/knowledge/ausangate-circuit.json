@@ -1,0 +1,368 @@
+{
+  "id": "ausangate-circuit",
+  "name": "奥桑加特环线",
+  "aliases": [
+    "Ausangate Circuit",
+    "Ausangate Trek",
+    "Apu Ausangate"
+  ],
+  "location": {
+    "regionGroup": "南美",
+    "province": "秘鲁·库斯科",
+    "area": "Cordillera Vilcanota（Tinki—Upis—Pacchanta 一带）",
+    "startPoint": "Tinki（Qoñamuro，约 3,800 m）",
+    "endPoint": "Pacchanta（约 4,200 m，温泉）"
+  },
+  "trail": {
+    "type": "环线",
+    "summary": "库斯科以南 5 天环线，翻 5,190 m Palomani 垭口，经彩虹山与温泉。"
+  },
+  "intensity": {
+    "distanceKm": 70,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 5,
+    "daysMax": 6,
+    "maxAltitudeM": 5190,
+    "difficulty": 4,
+    "difficultyRationale": "5 天约 70 km，最高 Palomani 垭口 5,190 m，营地全在 4,480–4,600 m；主要难点是连续高海拔与午后雷雨。",
+    "acclimatizationDays": 2
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 4500,
+      "maxAltM": 4500,
+      "distanceKm": 12,
+      "ascentM": null,
+      "campName": "Upis",
+      "note": "Tinki→Upis，约 6 h，营地有温泉"
+    },
+    {
+      "day": 2,
+      "campAltM": 4600,
+      "maxAltM": 4700,
+      "distanceKm": 16.5,
+      "ascentM": null,
+      "campName": "Pucacocha",
+      "note": "经 Arapa 垭口（4,800 m）到 Pucacocha，约 9 h"
+    },
+    {
+      "day": 3,
+      "campAltM": 4500,
+      "maxAltM": 5190,
+      "distanceKm": 11.7,
+      "ascentM": null,
+      "campName": "Phinaya",
+      "note": "经 Vinicunca 彩虹山（5,036 m）与 Palomani（5,190 m），约 6 h"
+    },
+    {
+      "day": 4,
+      "campAltM": 4480,
+      "maxAltM": 4900,
+      "distanceKm": 16.9,
+      "ascentM": null,
+      "campName": "Otorongo Cocha",
+      "note": "经 Ccampa 垭口（5,180 m），约 9 h"
+    },
+    {
+      "day": 5,
+      "campAltM": 4200,
+      "maxAltM": 4700,
+      "distanceKm": 11,
+      "ascentM": null,
+      "campName": "Pacchanta",
+      "note": "下至 Pacchanta 温泉，约 6 h"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      4,
+      10
+    ],
+    "closedMonths": [],
+    "note": "4–10 月旱季可行，5–9 月最稳；11–3 月雨季，彩虹山常云雾，垭口积雪。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "社区门票（分段）",
+      "彩虹山门票"
+    ],
+    "how": "无统一许可：Tinki 入口登记缴费、Upis 露营费、Pacchanta/七湖门票、Vinicunca 彩虹山门票分别收取，现金索尔。",
+    "requirements": [
+      {
+        "name": "Tinki 社区登记费",
+        "mandatory": true,
+        "free": false,
+        "cost": "S/10–15/人（约 US$3–4）",
+        "where": "Tinki 村入口检查站",
+        "leadTime": "进山当日",
+        "materials": [
+          "护照",
+          "索尔现金"
+        ],
+        "ageLimit": null,
+        "note": "2026 年社区价目，随村庄换届调整。",
+        "sourceUrl": "https://www.inkajungletour.com/en/ausangate-trek-permits-tickets-guide/"
+      },
+      {
+        "name": "Upis 露营费",
+        "mandatory": true,
+        "free": false,
+        "cost": "S/10–20/人/晚（约 US$3–5）",
+        "where": "Upis 营地",
+        "leadTime": "扎营时缴纳",
+        "materials": [
+          "索尔现金"
+        ],
+        "ageLimit": null,
+        "note": "含温泉池使用；无发票。",
+        "sourceUrl": "https://www.inkajungletour.com/en/ausangate-trek-permits-tickets-guide/"
+      },
+      {
+        "name": "Pacchanta / 七湖门票",
+        "mandatory": true,
+        "free": false,
+        "cost": "S/20–30/人（约 US$5–8）",
+        "where": "Pacchanta 村口售票点",
+        "leadTime": "出山或前往七湖时",
+        "materials": [
+          "索尔现金"
+        ],
+        "ageLimit": null,
+        "note": "环线终点 Pacchanta 属社区旅游项目，门票与温泉另计。",
+        "sourceUrl": "https://www.inkajungletour.com/en/ausangate-trek-permits-tickets-guide/"
+      },
+      {
+        "name": "Vinicunca 彩虹山门票",
+        "mandatory": true,
+        "free": false,
+        "cost": "S/25/人（约 US$7）",
+        "where": "Chillca 检查站（跨 Warmisaya 方向）",
+        "leadTime": "通过时缴纳",
+        "materials": [
+          "索尔现金"
+        ],
+        "ageLimit": null,
+        "note": "环线第 3 天经过彩虹山南侧，需购票；与一日游客流交汇。",
+        "sourceUrl": "https://www.inkajungletour.com/en/ausangate-trek-permits-tickets-guide/"
+      }
+    ],
+    "guideRequired": "recommended",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "无封闭公告；社区全年收费，雨季部分路段泥泞但可通行。",
+    "statusSourceUrl": "https://www.peru.travel/attractions/mount-ausangate",
+    "note": "社区收费分散且无官网价目，商业指南给出的 2026 价目仅供参考。"
+  },
+  "windows": [
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 12,
+        "fromDay": 1,
+        "toMonth": 3,
+        "toDay": 31
+      },
+      "reason": "雨季高峰：彩虹山与垭口常被云雾/积雪覆盖，河谷涨水，商业团减班。",
+      "sourceUrl": "https://www.southernperuexplorers.com/blog/ausangate-trek-map",
+      "scope": "全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 9,
+        "toDay": 15
+      },
+      "reason": "旱季旺季，Vinicunca 彩虹山日均数千游客，Pacchanta 温泉与营地拥挤。",
+      "sourceUrl": "https://www.peru.travel/attractions/mount-ausangate",
+      "scope": "Vinicunca 与 Pacchanta"
+    }
+  ],
+  "access": {
+    "nearestCity": "Cusco",
+    "nearestAirport": "Aeropuerto Internacional Alejandro Velasco Astete（CUZ）",
+    "driveHoursFromCity": 4,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Cusco→Tinki 约 4 h（经 Urcos、Ocongate）；返程 Pacchanta→Cusco 约 4 h，可包车。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Upis",
+        "altitudeM": 4500,
+        "water": "溪流与温泉池",
+        "condition": "社区营地，有简易小屋与温泉",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Pucacocha",
+        "altitudeM": 4600,
+        "water": "冰川湖",
+        "condition": "湖岸草地，夜间严寒",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Phinaya",
+        "altitudeM": 4500,
+        "water": "村庄水源",
+        "condition": "村内平地营地，有小卖部",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Otorongo Cocha",
+        "altitudeM": 4480,
+        "water": "湖泊",
+        "condition": "湖岸营地，风大",
+        "hasLodge": false
+      },
+      {
+        "day": 5,
+        "name": "Pacchanta",
+        "altitudeM": 4200,
+        "water": "村庄自来水与温泉",
+        "condition": "社区旅馆与营地，有温泉池",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Tinki、Ocongate、Phinaya、Pacchanta 有小卖部；Upis 与 Pucacocha 之间有牧民点可买少量饮料。",
+    "waterSources": "Upis 温泉溪、Pucacocha 湖、Phinaya 村水、Otorongo 湖；高海拔段需融雪，建议全程过滤。",
+    "lightPackPossible": true,
+    "note": "可雇骡队驮行李（Tinki/Upis 安排）；无山屋系统，住宿以露营为主，Pacchanta/Upis 有社区旅馆。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Pacchanta→Tinke 公路（约 1.5 h 车程）",
+      "Phinaya→Sicuani 公路（约 2 h）",
+      "原路返回 Tinki（约 1 天）"
+    ],
+    "nearestHospital": "Cusco：Hospital Regional de Cusco",
+    "rescueNote": "无直升机常态救援；Phinaya/Pacchanta 可叫车下撤，最近医院在 Cusco（3–4 h）。 最高点 5,190 m 且第 3 天即达，高反风险高；午后雷暴常见，建议 6 点前出发。",
+    "satelliteRequired": false,
+    "signalCoverage": "Phinaya、Pacchanta 有信号，Palomani 与 Ccampa 垭口无信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Vinicunca 彩虹山",
+      "Ausangate 峰（6,384 m）南壁",
+      "Pacchanta 温泉",
+      "Upis 温泉与冰川湖"
+    ],
+    "photographySpots": [
+      "Vinicunca 观景台",
+      "Palomani 垭口经幡",
+      "Pucacocha 湖倒影",
+      "Pacchanta 星空"
+    ],
+    "gearEssential": [
+      "–10 ℃ 睡袋",
+      "防水鞋",
+      "过滤器",
+      "防晒",
+      "现金（索尔）",
+      "头灯"
+    ],
+    "suitableFor": [
+      "已适应 4,000 m 以上的徒步者",
+      "想 5 天看彩虹山与冰川湖的人",
+      "可接受社区营地与简易旅馆者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Mount Ausangate",
+        "url": "https://www.peru.travel/attractions/mount-ausangate",
+        "site": "PROMPERÚ",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Mount Ausangate — Peru Travel",
+        "url": "https://www.peru.travel/en/attractions/mount-ausangate",
+        "site": "PROMPERÚ",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Ministerio de Comercio Exterior y Turismo",
+        "url": "https://www.gob.pe/mincetur",
+        "site": "Gobierno del Perú",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Ausangate Trek Map & Itinerary",
+        "url": "https://www.southernperuexplorers.com/blog/ausangate-trek-map",
+        "site": "Southern Peru Explorers",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Ausangate Trek Permits & Tickets Guide",
+        "url": "https://www.inkajungletour.com/en/ausangate-trek-permits-tickets-guide/",
+        "site": "Inka Jungle Tour",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Inka Jungle Tour（Ausangate 线路资料）",
+        "url": "https://www.inkajungletour.com/",
+        "site": "Inka Jungle Tour",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Cordillera Vilcanota 徒步资料",
+        "url": "https://www.peru.travel/en/attractions/cordillera-huayhuash",
+        "site": "PROMPERÚ",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "InkaLand Treks（社区费用背景）",
+        "url": "https://www.inkalandtreks.com/community-fees-regulations/",
+        "site": "InkaLand Treks",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "官方仅有 PROMPERÚ 介绍与 MINCETUR 门户，无许可/价目；70 km、5 天、Palomani 5,190 m 来自南美运营商地图页，社区票价来自 2026 年商业指南，需现场复核。",
+    "crowdLevel": "moderate",
+    "crowdNote": "彩虹山一日游极挤（每日数千人），但环线其余路段人少；旱季 Pacchanta 温泉周末本地人多。",
+    "fieldConfidence": {
+      "distanceKm": "medium",
+      "maxAltitudeM": "medium",
+      "permitFees": "low",
+      "campAltitudes": "medium"
+    },
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "needsReview": true
+  }
+}

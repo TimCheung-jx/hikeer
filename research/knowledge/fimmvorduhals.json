@@ -1,0 +1,268 @@
+{
+  "id": "fimmvorduhals",
+  "name": "菲姆沃罗豪尔斯（Fimmvörðuháls）",
+  "aliases": [
+    "Fimmvörðuháls",
+    "Fimmvorduhals",
+    "Skógar–Þórsmörk",
+    "菲姆沃罗豪尔斯步道"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "冰岛·南部区（Suðurland）",
+    "area": "Skógar（Skógafoss）→ Fimmvörðuháls 垭口 → Þórsmörk",
+    "startPoint": "Skógar（Skógafoss 瀑布）",
+    "endPoint": "Þórsmörk"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "瀑布、火山岩与冰川之间的冰岛经典穿越"
+  },
+  "intensity": {
+    "distanceKm": 25,
+    "totalAscentM": 1000,
+    "totalDescentM": null,
+    "daysMin": 1,
+    "daysMax": 2,
+    "maxAltitudeM": null,
+    "difficulty": 3,
+    "difficultyRationale": "FÍ 官方给 25 km、累计爬升约 1,000 m、1–2 天；Skógar→Baldvinsskáli 12 km/4–5 h/+1,000 m，Baldvinsskáli→Þórsmörk 13 km/4–6 h。垭口一带为火山岩与雪原，天气突变快，且官方目前警示部分路段因冰川退缩已不可通行。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 12,
+      "ascentM": 1000,
+      "campName": "Baldvinsskáli",
+      "note": "Skógar（Skógafoss）→ 瀑布群 → Fimmvörðuháls 垭口 → Baldvinsskáli，官方 12 km、4–5 h、+1,000 m。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 13,
+      "ascentM": null,
+      "campName": "Þórsmörk（Básar）",
+      "note": "Baldvinsskáli → Magni/Móði 火山口 → Þórsmörk，官方 13 km、4–6 h。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8
+    ],
+    "okMonths": [
+      6,
+      9
+    ],
+    "closedMonths": [],
+    "note": "FÍ 官方：最佳期为 7 月初–9 月初，与 Baldvinsskáli 山屋营业期一致；6 月与 9 月需按雪况与天气判断，冬季为技术性雪原穿越。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": "无需许可，免费步道；但 Baldvinsskáli 床位需通过 FÍ 预订，Þórsmörk 需安排巴士或继续走 Laugavegur。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [],
+    "status": "open",
+    "statusNote": "2026-11-22 核查：FÍ 官网发布警示——冰川退缩形成新的沟槽与裂隙，Baldvinsskáli–Fimmvörðuhálsskáli 之间部分路段「已不可通行」，FÍ、Útivist 与 Dagrenning 建议目前不要前往，正在勘定更安全的新线；该警示未构成正式封线，但实际风险极高。",
+    "statusSourceUrl": "https://www.fi.is/en/mountain-huts/all-mountain-huts/fimmvorduhals-baldvinsskali",
+    "note": "FÍ 官方同时说明山屋无自来水、需融雪/取溪水；2010 年 Eyjafjallajökull 喷发形成的 Magni/Móði 火山口在步道旁。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 6,
+        "toDay": 15
+      },
+      "reason": "冬季雪原与山屋关闭期，需冰爪/雪鞋与技术装备，常规徒步不可行。",
+      "sourceUrl": "https://www.fi.is/en/hiking-trails/thorsmork-and-fimmvorduhals",
+      "scope": "全线"
+    },
+    {
+      "level": "restricted",
+      "span": {
+        "type": "dates",
+        "from": "2026-11-22",
+        "to": null
+      },
+      "reason": "FÍ 官方警示：冰川退缩导致新裂隙与陡峭碎石坡，Baldvinsskáli 至 Fimmvörðuhálsskáli 段部分已不可通行，FÍ/Útivist/Dagrenning 建议暂缓前往，直至新线勘定完成。",
+      "sourceUrl": "https://www.fi.is/en/mountain-huts/all-mountain-huts/fimmvorduhals-baldvinsskali",
+      "scope": "Baldvinsskáli–Fimmvörðuhálsskáli 段"
+    }
+  ],
+  "access": {
+    "nearestCity": "Reykjavík（雷克雅未克）",
+    "nearestAirport": "Keflavík（KEF）",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Skógar 位于 1 号环岛公路旁，有巴士停靠；Þórsmörk 夏季有高地巴士（从 Hvolsvöllur/Mýrdalur 出发），也可继续走 Laugavegur 到 Landmannalaugar。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Skógar（Skógafoss）",
+        "altitudeM": null,
+        "water": "村内有饮水与补给",
+        "condition": "起点，露营地与旅馆",
+        "hasLodge": true
+      },
+      {
+        "day": 1,
+        "name": "Baldvinsskáli",
+        "altitudeM": null,
+        "water": "山屋无自来水，需取溪水/融雪",
+        "condition": "FÍ 山屋，16 床，17,000 ISK，夏季有人值守",
+        "hasLodge": true
+      },
+      {
+        "day": 1,
+        "name": "Fimmvörðuhálsskáli",
+        "altitudeM": null,
+        "water": null,
+        "condition": "旧紧急山屋，条件简陋，仅应急",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Þórsmörk（Básar）",
+        "altitudeM": null,
+        "water": "营地有水源",
+        "condition": "终点，露营地/山屋，巴士可达",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Skógar 有小超市与餐馆；Þórsmörk 有营地小店。中途无补给，需自带全部食物。",
+    "waterSources": "Skógar 与 Þórsmörk 有水源；Baldvinsskáli 无自来水，需取溪水或融雪，建议过滤。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "沿原路返回 Skógar（约 12 km）",
+      "从 Baldvinsskáli 下撤至 Skógar 或继续至 Þórsmörk（两端均有巴士）",
+      "Þórsmörk 有高地巴士，可撤离"
+    ],
+    "nearestHospital": "Hvolsvöllur 有医疗点，重症转 Reykjavík；冰岛救援由 ICE-SAR 负责。",
+    "rescueNote": "紧急电话 112；天气窗口极短，风大、能见度低时极易迷路，建议携带 PLB/卫星通讯并告知行程。",
+    "satelliteRequired": true,
+    "signalCoverage": "Skógar 与 Þórsmörk 有信号；垭口一带基本无信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Skógafoss 瀑布与瀑布群",
+      "Fimmvörðuháls 雪原垭口",
+      "2010 年 Magni/Móði 火山口",
+      "Þórsmörk 桦树林与冰川河谷"
+    ],
+    "photographySpots": [
+      "Skógafoss 瀑布",
+      "Fimmvörðuháls 垭口",
+      "Magni/Móði 火山口",
+      "Þórsmörk 俯瞰"
+    ],
+    "gearEssential": [
+      "防水登山鞋",
+      "硬壳",
+      "保暖层",
+      "手套/帽子",
+      "地图/GPS",
+      "卫星通讯"
+    ],
+    "suitableFor": [
+      "有冰岛高地经验者",
+      "能应对突变天气者",
+      "一日长距离徒步者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Fimmvörðuháls — FÍ 官方路线页",
+        "url": "https://www.fi.is/en/hiking-trails/trails/fimmvorduhals",
+        "site": "fi.is（Ferðafélag Íslands）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Fimmvörðuháls / Baldvinsskáli — FÍ 山屋页（含警示）",
+        "url": "https://www.fi.is/en/mountain-huts/all-mountain-huts/fimmvorduhals-baldvinsskali",
+        "site": "fi.is（Ferðafélag Íslands）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Þórsmörk and Fimmvörðuháls — FÍ 官方区域页",
+        "url": "https://www.fi.is/en/hiking-trails/thorsmork-and-fimmvorduhals",
+        "site": "fi.is（Ferðafélag Íslands）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "FÍ hiking trails — 官方步道总览",
+        "url": "https://www.fi.is/en/hiking-trails",
+        "site": "fi.is（Ferðafélag Íslands）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "SafeTravel — 冰岛官方旅行安全门户",
+        "url": "https://www.safetravel.is/",
+        "site": "safetravel.is（冰岛政府/ICE-SAR）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Umhverfisstofnun — 冰岛环境署",
+        "url": "https://www.ust.is/",
+        "site": "ust.is（冰岛环境署）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Visit Iceland — 官方旅游门户",
+        "url": "https://www.visiticeland.com/",
+        "site": "visiticeland.com（冰岛旅游局）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Iceland Met Office — 冰岛气象局",
+        "url": "https://en.vedur.is/",
+        "site": "vedur.is（Icelandic Met Office）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "FÍ 官方给出：25 km、累计爬升约 1,000 m、1–2 天，Skógar→Baldvinsskáli 12 km/4–5 h/+1,000 m、→Þórsmörk 13 km/4–6 h，起点 Skógafoss，最佳期 7 月初–9 月初，山屋 16 床、17,000 ISK、无自来水。最关键的官方信息是警示：冰川退缩形成新沟槽/裂隙，Baldvinsskáli–Fimmvörðuhálsskáli 段「部分已不可通行」，FÍ/Útivist/Dagrenning 建议目前不要前往。因此 permit.status 仍为 open（无正式封线），但在 windows 中以 restricted 标出该段，并在 statusNote 引述警示。官方未给垭口海拔，maxAltitudeM 留空。",
+    "crowdLevel": "many",
+    "crowdNote": "7–8 月晴天为高峰，Skógafoss 到垭口前段人流密集；Baldvinsskáli 床位需早订。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "distanceKm": "high",
+      "totalAscentM": "high",
+      "maxAltitudeM": "low",
+      "permit.status": "medium",
+      "access": "medium"
+    },
+    "needsReview": true
+  }
+}

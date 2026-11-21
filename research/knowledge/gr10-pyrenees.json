@@ -1,0 +1,239 @@
+{
+  "id": "gr10-pyrenees",
+  "name": "GR10 比利牛斯横贯（法国段）",
+  "aliases": [
+    "GR® 10",
+    "Sentier de Grande Randonnée 10",
+    "Grande Traversée des Pyrénées"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "法国·新阿基坦大区—奥克西塔尼大区",
+    "area": "比利牛斯山·Hendaye → Banyuls-sur-Mer",
+    "startPoint": "Hendaye（法国西南巴斯克海岸）",
+    "endPoint": "Banyuls-sur-Mer（地中海沿岸）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "从大西洋走到地中海，纵贯法国比利牛斯山的长距离步道"
+  },
+  "intensity": {
+    "distanceKm": 900,
+    "totalAscentM": 55071,
+    "totalDescentM": null,
+    "daysMin": 45,
+    "daysMax": 60,
+    "maxAltitudeM": null,
+    "difficulty": 4,
+    "difficultyRationale": "全程约 900 km、累计爬升 5 万米以上，需连续翻越 2,000 m 级垭口；路线成熟但补给点稀疏，雪季需冰雪装备。无技术攀爬。",
+    "acclimatizationDays": null
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      6,
+      7,
+      9
+    ],
+    "okMonths": [
+      5,
+      8,
+      10
+    ],
+    "closedMonths": [],
+    "note": "官方无封山制度；7-8 月最稳，6 月与 10 月初高海拔垭口仍可能残雪；11 月至次年 4 月部分垭口积雪山脊段需冬季装备，不作封闭处理。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": null,
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "比利牛斯国家公园核心区露营限制",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": "Parc national des Pyrénées 核心区（zone cœur）",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "核心区内禁止搭帐篷、禁止车营（含停车场），仅在特许情形下有例外；步道穿过的核心区段必须住山屋或走到核心区外。",
+        "sourceUrl": "https://pyrenees-parcnational.fr/fr/le-parc-national-des-pyrenees/la-reglementation/campement-et-bivouac"
+      },
+      {
+        "name": "国家公园核心区禁止携犬",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": "Parc national des Pyrénées 核心区（zone cœur）",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "官网原文：Dans le cœur du Parc national des Pyrénées, les chiens sont interdits même tenus en laisse.（核心区内犬只即使牵绳也禁止）",
+        "sourceUrl": "https://pyrenees-parcnational.fr/fr/le-parc-national-des-pyrenees/la-reglementation/animaux-domestiques"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，Parc national des Pyrénées 规章页未见 GR10 全线封闭或禁行公告；核心区露营与携犬限制为长期规定，非临时封闭。",
+    "statusSourceUrl": "https://pyrenees-parcnational.fr/fr/le-parc-national-des-pyrenees/la-reglementation/campement-et-bivouac",
+    "note": "全线无需通行证；需注意的是国家公园核心区规则与山屋（refuge）夏季床位紧张，非许可制。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "高海拔垭口积雪结冰，部分山脊段需冰爪/冰镐与冬季导航能力；非官方封闭，但按夏季计划走会严重低估难度。",
+      "sourceUrl": null,
+      "scope": "海拔 2,000 m 以上路段"
+    }
+  ],
+  "access": {
+    "nearestCity": "Bayonne（巴约讷）",
+    "nearestAirport": "Biarritz Pays Basque（BIQ）",
+    "driveHoursFromCity": 0.5,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "起点 Hendaye 有 TER 铁路连接 Bayonne/Bordeaux；终点 Banyuls-sur-Mer 有 TER 连接 Perpignan，两端均可公共交通抵达，适合单向穿越。"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": "沿线主要补给镇：Saint-Jean-Pied-de-Port、Oloron-Sainte-Marie、Argelès-Gazost、Cauterets、Luz-Saint-Sauveur、Bagnères-de-Luchon、Saint-Lary-Soulan、Foix、Ax-les-Thermes、Mérens-les-Vals、Vernet-les-Bains；山谷小镇有超市与药房，山屋段补给有限。",
+    "waterSources": "山屋与山谷村镇有饮用水点；山脊段水源稀少，需按日携带并在出发前向山屋确认。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Hendaye–Saint-Jean-Pied-de-Port 段可经 D918 公路与村镇下撤",
+      "Cauterets、Luz-Saint-Sauveur、Saint-Lary-Soulan 等山谷镇有公路与救援通道",
+      "Bagnères-de-Luchon 为中部主要下撤与补给节点",
+      "东段可经 Ax-les-Thermes、Vernet-les-Bains 铁路站撤离"
+    ],
+    "nearestHospital": "沿线有 Cauterets、Bagnères-de-Luchon、Foix 等地方医院；重伤需转 Toulouse 或 Pau 的省级医院。",
+    "rescueNote": "法国山地救援由 PGHM/CRS 承担，电话 112；山屋可协助报警。独行者在无信号段建议携带卫星通讯设备。",
+    "satelliteRequired": false,
+    "signalCoverage": "村镇与山谷有 4G；山脊与深谷段常无信号，覆盖不稳定。"
+  },
+  "experience": {
+    "highlights": [
+      "从比斯开湾到大西洋—地中海分水岭的完整横贯",
+      "Cirque de Gavarnie 与 Vignemale 山群",
+      "巴斯克、贝阿恩、加斯科涅与加泰罗尼亚四种山地文化过渡"
+    ],
+    "photographySpots": [
+      "Pic du Midi d'Ossau 倒影",
+      "Gavarnie 冰斗与瀑布",
+      "Hatterrall 式山脊全景（比利牛斯中段山脊线）"
+    ],
+    "gearEssential": [
+      "登山杖",
+      "防水硬壳",
+      "保暖中层",
+      "头灯",
+      "地图与指北针/GPS",
+      "夏季也需轻冰爪备用"
+    ],
+    "suitableFor": [
+      "长距离纵走老手",
+      "有独立导航能力的背包客",
+      "分段完成的休假型徒步者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Campement et bivouac — Parc national des Pyrénées",
+        "url": "https://pyrenees-parcnational.fr/fr/le-parc-national-des-pyrenees/la-reglementation/campement-et-bivouac",
+        "site": "pyrenees-parcnational.fr（法国比利牛斯国家公园官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Animaux domestiques — Parc national des Pyrénées",
+        "url": "https://pyrenees-parcnational.fr/fr/le-parc-national-des-pyrenees/la-reglementation/animaux-domestiques",
+        "site": "pyrenees-parcnational.fr（法国比利牛斯国家公园官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Feu — Parc national des Pyrénées",
+        "url": "https://pyrenees-parcnational.fr/fr/le-parc-national-des-pyrenees/la-reglementation/feu",
+        "site": "pyrenees-parcnational.fr（法国比利牛斯国家公园官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "GR® 10 — FFRandonnée",
+        "url": "https://www.ffrandonnee.fr/randonner/gr/gr-10",
+        "site": "ffrandonnee.fr（法国徒步联合会官方）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "GR10 比利牛斯穿越 — Pyrénées 31",
+        "url": "https://www.pyrenees31.com/",
+        "site": "pyrenees31.com（上加龙省旅游机构）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "GR10 — GR-Infos",
+        "url": "https://www.gr-infos.com/gr10.htm",
+        "site": "gr-infos.com（法国 GR 步道资料站）",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "GR10 徒步记录 — i-Trekkings",
+        "url": "https://www.i-trekkings.net/",
+        "site": "i-trekkings.net（个人徒步博客）",
+        "type": "个人游记",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "GR10 轨迹与路段 — Komoot",
+        "url": "https://www.komoot.com/",
+        "site": "komoot.com",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "GR10 轨迹与路段 — Wikiloc",
+        "url": "https://www.wikiloc.com/",
+        "site": "wikiloc.com",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "里程 900 km、累计爬升 55,071 m 来自 GR-Infos 的汇总页，非官方公布；同一页面给出的最高点（2,732 m）与正文提到的 Fourcat 山屋（2,445 m）互相矛盾，因此最高海拔与累计下降留 null。FFRandonnée 官方 GR10 页面在本次抓取中返回 403（CloudFront 拦截），只能作为机构级来源标注，未能读取正文。逐日营地与每日海拔分解尚未核到，camps 与 altitudeProfile 留空，待后续采集。",
+    "crowdLevel": "moderate",
+    "crowdNote": "法国本土最热门的长距离步道之一，7-8 月山屋与热门冰斗段人流明显；5-6 月与 9 月相对清静。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "low",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.totalAscentM": "low",
+      "intensity.daysMin": "low",
+      "intensity.daysMax": "low",
+      "logistics.camps": "low",
+      "season.bestMonths": "medium"
+    },
+    "needsReview": true
+  }
+}

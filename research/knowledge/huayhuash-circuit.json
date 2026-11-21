@@ -1,0 +1,341 @@
+{
+  "id": "huayhuash-circuit",
+  "name": "瓦伊瓦什环线",
+  "aliases": [
+    "Huayhuash Circuit",
+    "Cordillera Huayhuash Trek",
+    "Huayhuash Trek"
+  ],
+  "location": {
+    "regionGroup": "南美",
+    "province": "秘鲁·安卡什/瓦努科/利马（Cordillera Huayhuash）",
+    "area": "Cordillera Huayhuash 社区地界（Chiquián—Llámac—Huayllapa—Cajatambo 一带）",
+    "startPoint": "Cuartelhuain（Quebrada Cuncush 牧场，约 4,170 m）",
+    "endPoint": "Llámac（约 3,300 m）"
+  },
+  "trail": {
+    "type": "环线",
+    "summary": "秘鲁安第斯 8–10 天全露营环线，翻 8 座 4,650–5,080 m 垭口。"
+  },
+  "intensity": {
+    "distanceKm": 120,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 8,
+    "daysMax": 10,
+    "maxAltitudeM": 5080,
+    "difficulty": 5,
+    "difficultyRationale": "日均徒步 5–8 小时、连续翻 8 座 4,650–5,080 m 垭口，最高营地 4,500 m；全程露营无补给点，高反与天气是主要难点。",
+    "acclimatizationDays": 3
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      4,
+      10
+    ],
+    "closedMonths": [],
+    "note": "5–9 月旱季最稳；10–4 月雨季，垭口积雪、河谷涨水，商业团与骡队减少。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "社区通行费",
+      "Huascarán 国家公园门票"
+    ],
+    "how": "无统一在线许可。进入各村地界在入口检查站缴社区费（Cuartelhuain 起分段收取），进入 Huascarán 国家公园范围另购 SERNANP 门票；商业团通常打包代缴。",
+    "requirements": [
+      {
+        "name": "社区通行费（各村分段）",
+        "mandatory": true,
+        "free": false,
+        "cost": "S/150–290/人（按 6–10 天行程，约 US$46–90；各村分段收取，价格逐年浮动）",
+        "where": "Huaraz/Chiquián 旅行社代缴，或各村入口检查站现金缴纳",
+        "leadTime": "出发前 1–3 天在 Huaraz 办理",
+        "materials": [
+          "护照",
+          "秘鲁索尔现金"
+        ],
+        "ageLimit": null,
+        "note": "InkaLand 列出 6 天 S/150、8 天 S/290、10 天 S/290 的参考价；官方无统一价目表。",
+        "sourceUrl": "https://www.inkalandtreks.com/community-fees-regulations/"
+      },
+      {
+        "name": "Huascarán 国家公园门票（SERNANP）",
+        "mandatory": false,
+        "free": false,
+        "cost": "S/30/人/天（外国成人，约 US$8）",
+        "where": "Huaraz SERNANP 办公室或公园入口",
+        "leadTime": "进入公园范围前购买",
+        "materials": [
+          "护照"
+        ],
+        "ageLimit": null,
+        "note": "环线主体多在社区地界，仅部分支线进入国家公园；是否查验取决于线路。",
+        "sourceUrl": "https://www.inkalandtreks.com/community-fees-regulations/"
+      },
+      {
+        "name": "向导与骡队（商业服务）",
+        "mandatory": false,
+        "free": false,
+        "cost": "全包团约 US$900–1,600/人（8–10 天，含骡队、厨师、营地）",
+        "where": "Huaraz 持牌旅行社",
+        "leadTime": "旺季提前 1–3 个月",
+        "materials": [
+          "护照",
+          "旅行保险（含 4,500 m 以上徒步）"
+        ],
+        "ageLimit": null,
+        "note": "法律不强制向导，但无骡队需自行背负 8–10 天补给；独行者多选商业团。",
+        "sourceUrl": "https://www.keadventure.com/holidays/peru-trekking-cordillera-huayhuash-circuit"
+      }
+    ],
+    "guideRequired": "recommended",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "未见封闭公告；社区费与公园门票全年收取，雨季路况差但不禁行。",
+    "statusSourceUrl": "https://www.peru.travel/attractions/cordillera-huayhuash",
+    "note": "秘鲁侧无统一许可系统，费用由各村社区分别收取；官方信息以 PROMPERÚ/SERNANP 为准，价格以现场为准。"
+  },
+  "windows": [
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 4,
+        "toDay": 30
+      },
+      "reason": "雨季：垭口积雪、河谷涨水，部分土路中断，商业团减少班次。",
+      "sourceUrl": "https://www.thinairtrips.com/huayhuash-trek-guide/",
+      "scope": "全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 9,
+        "toDay": 15
+      },
+      "reason": "旱季旺季，Carhuacocha、Jahuacocha 营地与 Huaraz 骡队紧张，需提前预订。",
+      "sourceUrl": "https://www.keadventure.com/holidays/peru-trekking-cordillera-huayhuash-circuit",
+      "scope": "主要营地与 Huaraz 出发服务"
+    }
+  ],
+  "access": {
+    "nearestCity": "Huaraz",
+    "nearestAirport": "Aeropuerto Germán Arias Graziani（ATA，Anta/Huaraz）",
+    "driveHoursFromCity": 5,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Huaraz→Chiquián 约 2 h 柏油路，Chiquián→Cuartelhuain 约 3 h 土路（4×4 更稳）；返程 Llámac→Huaraz 约 4 h。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Cuartelhuain",
+        "altitudeM": 4170,
+        "water": "Quebrada Cuncush 溪流",
+        "condition": "牧场草地营地，无设施",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Laguna Mitacocha",
+        "altitudeM": 4247,
+        "water": "冰川湖",
+        "condition": "湖岸草地，风大",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Laguna Carhuacocha",
+        "altitudeM": 4200,
+        "water": "冰川湖与溪流",
+        "condition": "牧民草地，有简易厕所",
+        "hasLodge": false
+      },
+      {
+        "day": 4,
+        "name": "Campamento Trapecio",
+        "altitudeM": 4500,
+        "water": "融雪溪",
+        "condition": "高海拔碎石营地，夜间严寒",
+        "hasLodge": false
+      },
+      {
+        "day": 5,
+        "name": "Campamento Elephante",
+        "altitudeM": 4500,
+        "water": "溪流",
+        "condition": "冰川谷营地，无遮蔽",
+        "hasLodge": false
+      },
+      {
+        "day": 6,
+        "name": "Huayllapa",
+        "altitudeM": 3700,
+        "water": "村庄自来水与溪流",
+        "condition": "村内简易家庭旅馆与营地，可补给",
+        "hasLodge": true
+      },
+      {
+        "day": 7,
+        "name": "Campamento Whatia",
+        "altitudeM": 4285,
+        "water": "溪流",
+        "condition": "Punta Tarpush 下方营地",
+        "hasLodge": false
+      },
+      {
+        "day": 8,
+        "name": "Laguna Jahuacocha",
+        "altitudeM": 4050,
+        "water": "湖泊",
+        "condition": "最热门营地，牧民小屋与简易厕所",
+        "hasLodge": true
+      },
+      {
+        "day": 9,
+        "name": "Matachan",
+        "altitudeM": 4025,
+        "water": "溪流",
+        "condition": "近公路的收尾营地",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "Chiquián、Llámac、Huayllapa 有杂货店与面包房；商业团通常在 Huayllapa 补充蔬菜与燃料，其余路段无补给。",
+    "waterSources": "湖泊与溪流密集（Mitacocha、Carhuacocha、Jahuacocha、Viconga 温泉），需过滤或煮沸；旱季末段小支流可能干涸。",
+    "lightPackPossible": true,
+    "note": "全程露营，无山屋；骡队可驮运行李（每骡约 20–25 kg），轻装需商业团支持。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Jahuacocha→Llámac 出山（约 4–5 h 下坡）",
+      "Huayllapa→Cajatambo 公路（约 3 h）",
+      "Matachan→Llámac 公路（约 2 h）"
+    ],
+    "nearestHospital": "Huaraz：Hospital Regional Eleazar Guzmán Barrón",
+    "rescueNote": "无常态直升机救援；商业团配卫星电话与骡队下撤，最近医院在 Huaraz（车程 3–5 h）。 主要风险为高原反应、失温与垭口碎石滑坠；午后天气突变常见，建议天亮前出发。",
+    "satelliteRequired": false,
+    "signalCoverage": "Llámac、Huayllapa 有 3G，垭口与营地基本无信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Carhuacocha 日出与 Siula 三湖",
+      "Punta Trapecio（5,000 m）蓝色冰川湖群",
+      "Viconga 温泉",
+      "Jahuacocha 营地看 Jirishanca 与 Yerupajá"
+    ],
+    "photographySpots": [
+      "Carhuacocha 湖岸",
+      "Punta Trapecio",
+      "Jahuacocha 倒影",
+      "Huayllapa 山谷"
+    ],
+    "gearEssential": [
+      "四季帐与 –10 ℃ 睡袋",
+      "炉具与燃料",
+      "过滤器",
+      "登山杖",
+      "防晒与雪镜",
+      "现金（索尔）"
+    ],
+    "suitableFor": [
+      "有 4,000 m 以上多日徒步经验者",
+      "可接受 8–10 天无补给露营者",
+      "想避开珠峰式人群的高海拔徒步者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Cordillera Huayhuash",
+        "url": "https://www.peru.travel/attractions/cordillera-huayhuash",
+        "site": "PROMPERÚ（秘鲁国家旅游推广局）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Cordillera Huayhuash — Peru Travel",
+        "url": "https://www.peru.travel/en/attractions/cordillera-huayhuash",
+        "site": "PROMPERÚ",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Huascarán National Park",
+        "url": "https://www.peru.travel/en/attractions/huascaran-national-park",
+        "site": "PROMPERÚ",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Ministerio de Comercio Exterior y Turismo",
+        "url": "https://www.gob.pe/mincetur",
+        "site": "Gobierno del Perú",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Huayhuash Trek Guide",
+        "url": "https://www.thinairtrips.com/huayhuash-trek-guide/",
+        "site": "Thin Air Trips",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Trekking Cordillera Huayhuash Circuit",
+        "url": "https://www.keadventure.com/holidays/peru-trekking-cordillera-huayhuash-circuit",
+        "site": "KE Adventure Travel",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Huayhuash Community Fees & Regulations",
+        "url": "https://www.inkalandtreks.com/community-fees-regulations/",
+        "site": "InkaLand Treks",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "InkaLand Treks（路线与季节资料）",
+        "url": "https://www.inkalandtreks.com/",
+        "site": "InkaLand Treks",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "官方仅能确认 Huayhuash 位于 Huascarán 生物圈/国家公园南缘，无统一许可与价目；距离 115–120 km、8–10 天来自商业团与攻略站，社区费 S/150–290 为 2025–2026 商业报价，需现场复核。",
+    "crowdLevel": "few",
+    "crowdNote": "比印加古道清静，旱季 Carhuacocha、Jahuacocha 仍会有 10–20 支商业队。",
+    "fieldConfidence": {
+      "distanceKm": "medium",
+      "maxAltitudeM": "low",
+      "permitFees": "low",
+      "campAltitudes": "medium"
+    },
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "needsReview": true
+  }
+}

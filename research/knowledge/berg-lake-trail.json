@@ -1,0 +1,350 @@
+{
+  "id": "berg-lake-trail",
+  "name": "加拿大 伯格湖步道",
+  "aliases": [
+    "Berg Lake Trail",
+    "Mount Robson Berg Lake",
+    "Berg Lake"
+  ],
+  "location": {
+    "regionGroup": "北美",
+    "province": "加拿大·不列颠哥伦比亚省",
+    "area": "Mount Robson 省立公园：Robson River 步道口 → Kinney Lake → Berg Lake → Robson Pass",
+    "startPoint": "Berg Lake Trailhead（Mount Robson Park）",
+    "endPoint": "Robson Pass / Berg Lake"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "罗布森山（3,954 m）北壁下的 23 km 步道，7 个营地串起湖泊与冰川。"
+  },
+  "intensity": {
+    "distanceKm": 46,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 2,
+    "daysMax": 4,
+    "maxAltitudeM": 1649,
+    "difficulty": 3,
+    "difficultyRationale": "单程 23 km、7 个营地可分段，路面为成熟步道；但爬升集中在 Whitehorn 至 Emperor Falls 段，负重 2–4 天仍有强度。官方未给累计爬升。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 11,
+      "ascentM": null,
+      "campName": "Whitehorn",
+      "note": "官方营地里程 11 km；步道口 853 m / 2,800 ft。"
+    },
+    {
+      "day": 2,
+      "campAltM": 1649,
+      "maxAltM": null,
+      "distanceKm": 10,
+      "ascentM": null,
+      "campName": "Berg Lake",
+      "note": "Whitehorn 11 km→Berg Lake 21 km；官方图上 Berg Lake 1,649 m / 约 5,410 ft。"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 2,
+      "ascentM": null,
+      "campName": "Rearguard / Robson Pass",
+      "note": "Berg Lake 21 km→Rearguard 22 km→Robson Pass 23 km；可当日往返或加住一晚。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      6,
+      10
+    ],
+    "closedMonths": [],
+    "note": "2026 季需预订期为 5/27–9/29；季外部分营地先到先得。官方称步道全年开放（冬季可用），但冬季为雪地行进。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "BC Parks 营地预订（旺季）",
+      "免费日行（无需许可）"
+    ],
+    "how": "旺季（5/27–9/29）过夜必须在 BC Parks 预订系统订营地，全季营地一次性在开售日 07:00 PT 放出（2026 季为 2025-12-02）；出发前须到 Welcome Centre 登记全队并领取覆膜许可，挂在帐篷上。日间徒步不需许可。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "BC Parks 营地预订（旺季）",
+        "mandatory": true,
+        "free": false,
+        "cost": null,
+        "where": "camping.bcparks.ca 或电话 1-800-689-9025",
+        "leadTime": "2026 季开售 2025-12-02 07:00 PT，全季一次性放出；最晚可订到到达日 15:00 PT",
+        "materials": [
+          "BC Parks 账号",
+          "营地与日期",
+          "组内人数"
+        ],
+        "ageLimit": null,
+        "note": "tent pad 3 m×3 m、最多 6 人；一次最多订 2 个 pad、全队上限 12 人（至少 1 人满 16 岁）。费用官方页未抓到，故 cost 为 null。",
+        "sourceUrl": "https://bcparks.ca/reservations/backcountry-camping/reservations/"
+      },
+      {
+        "name": "Welcome Centre 登记",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": "Berg Lake Trail Welcome Centre",
+        "leadTime": "出发前（当日）",
+        "materials": [
+          "预订确认",
+          "全队信息"
+        ],
+        "ageLimit": null,
+        "note": "官方：出发前必须到 Welcome Centre 登记全队、领覆膜许可并看步道视频；许可须挂在帐篷上。",
+        "sourceUrl": "https://bcparks.ca/reservations/backcountry-camping/reservations/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "BC Parks 称步道在极端天气关闭后已「completely repaired」并分阶段重开，2026 季正常开放并开放预订；官方仍提示出发前查 advisories。",
+    "statusSourceUrl": "https://bcparks.ca/mount-robson-park/berg-lake-trail/",
+    "note": "全年有永久 boil-water advisory 与永久禁火令；狗只允许日行、不得过夜。"
+  },
+  "windows": [
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 5,
+        "fromDay": 27,
+        "toMonth": 9,
+        "toDay": 29
+      },
+      "reason": "需预订期：所有过夜营地必须提前在 BC Parks 预订，季外部分营地改为先到先得。",
+      "sourceUrl": "https://archive.news.gov.bc.ca/releases/news_releases_2024-2028/2025ENV0037-001143.htm",
+      "scope": "7 个营地"
+    },
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 5,
+        "fromDay": 1,
+        "toMonth": 7,
+        "toDay": 1
+      },
+      "reason": "Snowbird Pass 年度关闭（5/1–7/1），保护驯鹿产仔；该段同时禁止狗进入。",
+      "sourceUrl": "https://bcparks.ca/mount-robson-park/berg-lake-trail/",
+      "scope": "Snowbird Pass 支线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 10,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "冬季条件：步道虽全年开放，但 10 月至次年 5 月为雪地行进，营地无维护，须自备冬季装备。",
+      "sourceUrl": "https://bcparks.ca/mount-robson-park/",
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Valemount, BC / Jasper, AB",
+    "nearestAirport": "Edmonton International Airport (YEG) / Prince George Airport (YXS)",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "步道口在 Mount Robson 公园的 Robson River 一带，紧邻 Yellowhead Highway 16；官方未给车程小时数。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Kinney Lake",
+        "altitudeM": null,
+        "water": "湖水/溪水，需煮沸（永久 advisory）",
+        "condition": "7 km 处、18 个 tent pads；前 7 km 允许骑车",
+        "hasLodge": false
+      },
+      {
+        "day": 1,
+        "name": "Whitehorn",
+        "altitudeM": null,
+        "water": "溪水，需煮沸",
+        "condition": "11 km、22 个 tent pads；有运营站",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Emperor Falls",
+        "altitudeM": null,
+        "water": "溪水，需煮沸",
+        "condition": "16 km、9 个 tent pads",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Marmot",
+        "altitudeM": null,
+        "water": "溪水，需煮沸",
+        "condition": "19 km、7 个 tent pads",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Berg Lake",
+        "altitudeM": 1649,
+        "water": "湖水，需煮沸",
+        "condition": "21 km、26 个 tent pads；官方图注 1,649 m",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Rearguard",
+        "altitudeM": null,
+        "water": "湖水，需煮沸",
+        "condition": "22 km、6 个 tent pads",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Robson Pass",
+        "altitudeM": null,
+        "water": "溪水，需煮沸",
+        "condition": "23 km、15 个 tent pads；有护林站，紧邻 Jasper 边界",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "无补给点；Mount Robson 公园入口有游客中心，Valemount 与 Jasper 是最近市镇。",
+    "waterSources": "Kinney Lake、Robson River、Emperor Falls 溪流、Berg Lake、Rearson/Robson Pass 溪流；官方为全线设永久 boil-water advisory。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "原路返回步道口（7 个营地均可分段下撤）",
+      "Robson Pass 经 Jasper 侧步道下撤（Adolphus Lake 方向）"
+    ],
+    "nearestHospital": "McBride and District Hospital, McBride, BC / Jasper 健康中心",
+    "rescueNote": "BC Parks 与 Mount Robson 公园运营方负责；步道大部分无手机信号，雪崩季（冬春）需 avalanche 装备与训练。",
+    "satelliteRequired": true,
+    "signalCoverage": "除步道口与 Kinney Lake 局部外基本无信号"
+  },
+  "experience": {
+    "highlights": [
+      "罗布森山北壁（公园最高点）与 Berg Glacier 的崩冰",
+      "Kinney Lake 的 turquoise 湖水",
+      "Emperor Falls 的瀑布群",
+      "Berg Lake 清晨的冰山倒影"
+    ],
+    "photographySpots": [
+      "Kinney Lake 观景点",
+      "Whitehorn 望罗布森山",
+      "Emperor Falls",
+      "Berg Lake 湖畔望 Berg Glacier"
+    ],
+    "gearEssential": [
+      "净水器（永久 boil-water）",
+      "防熊喷雾",
+      "防风防雨外层",
+      "露营炉（永久禁火）",
+      "2–4 天食物"
+    ],
+    "suitableFor": [
+      "有 2–3 天负重徒步经验者",
+      "想看罗布森山北壁与冰川湖的人",
+      "能接受多雨天气的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Berg Lake Trail - Mount Robson Park",
+        "url": "https://bcparks.ca/mount-robson-park/berg-lake-trail/",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Mount Robson Park - BC Parks",
+        "url": "https://bcparks.ca/mount-robson-park/",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry camping reservations - BC Parks",
+        "url": "https://bcparks.ca/reservations/backcountry-camping/reservations/",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Reservations open for two popular BC Parks backcountry adventures",
+        "url": "https://archive.news.gov.bc.ca/releases/news_releases_2024-2028/2025ENV0037-001143.htm",
+        "site": "BC 省政府新闻稿",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Berg Lake Trail map (PDF)",
+        "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/berg_lake_trail_map_fce7c2b377.pdf",
+        "site": "BC Parks",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "BC Parks Reservations",
+        "url": "https://camping.bcparks.ca/",
+        "site": "BC Parks",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry camping - BC Parks",
+        "url": "https://bcparks.ca/reservations/backcountry-camping/",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry camping - Jasper National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "距离取官方 23 km 单程（BC Parks 与省府新闻稿一致），本条目按往返 46 km 记。营地里程与 tent pad 数取官方地图 PDF（Kinney 7/18、Whitehorn 11/22、Emperor Falls 16/9、Marmot 19/7、Berg Lake 21/26、Rearguard 22/6、Robson Pass 23/15）。海拔只有步道口 853 m 与 Berg Lake 1,649 m 有官方值，其余营地与累计爬升为 null。**营地费用未取到**（BC Parks 费用页为 JS 渲染，抓不到正文），故 cost 写 null；未做任何估算。",
+    "crowdLevel": "many",
+    "crowdNote": "2026 季全季营地一次性在 2025-12-02 开售，热门周末很快售罄；Kinney Lake 日行段夏季人流大。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.distanceKm": "high",
+      "logistics.camps": "high",
+      "permit.requirements": "high",
+      "intensity.totalAscentM": "low",
+      "intensity.maxAltitudeM": "medium",
+      "permit.requirements.cost": "low"
+    },
+    "needsReview": true
+  }
+}

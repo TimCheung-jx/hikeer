@@ -1,0 +1,483 @@
+{
+  "id": "k2-base-camp",
+  "name": "K2 大本营 K2 Base Camp",
+  "aliases": [
+    "K2 Base Camp Trek",
+    "K2 BC Trek",
+    "Concordia Trek",
+    "K2 大本营徒步",
+    "Baltoro Glacier Trek"
+  ],
+  "location": {
+    "regionGroup": "南亚",
+    "province": "吉尔吉特-巴尔蒂斯坦 Gilgit-Baltistan",
+    "area": "Shigar 区 · CKNP 核心区（Askole–Baltoro 冰川–Concordia–K2 BC）",
+    "startPoint": "Askole",
+    "endPoint": "Askole"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "沿巴尔托洛冰川上溯到 Concordia，在 8,000 米群峰环抱中往返 K2 大本营"
+  },
+  "intensity": {
+    "distanceKm": 160,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 12,
+    "daysMax": 16,
+    "maxAltitudeM": 5150,
+    "difficulty": 5,
+    "difficultyRationale": "徒步 12-16 天、往返约 160 公里，从 Askole（3,000 m）一路抬到 K2 大本营（5,150 m），连续六晚在 3,900-4,600 m 的冰川营地过夜。路线不需要绳索技术，但每天 6-8 小时在冰碛、冰面与碎石上走，负重由背夫承担、个人仍需背 10-15 kg 日包。Core Zone 禁止独行、必须持证向导，任何伤病都意味着 4 天以上的撤离路程。",
+    "acclimatizationDays": 2
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 2228,
+      "maxAltM": 2228,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Skardu",
+      "note": "办许可、雇背夫与向导；伊斯兰堡飞 Skardu 约 75 分钟，公路 18-22 小时"
+    },
+    {
+      "day": 2,
+      "campAltM": 3000,
+      "maxAltM": 3000,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Askole",
+      "note": "吉普 6-10 小时，公路在此结束"
+    },
+    {
+      "day": 3,
+      "campAltM": 3150,
+      "maxAltM": 3150,
+      "distanceKm": 17,
+      "ascentM": 250,
+      "campName": "Jhola",
+      "note": "沿 Braldu 河谷，6-7 小时"
+    },
+    {
+      "day": 4,
+      "campAltM": 3350,
+      "maxAltM": 3350,
+      "distanceKm": 12,
+      "ascentM": 300,
+      "campName": "Paiyu",
+      "note": "Baltoro 冰川末端前最后一个有植被的营地"
+    },
+    {
+      "day": 5,
+      "campAltM": 3350,
+      "maxAltM": 3500,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Paiyu（适应日）",
+      "note": "休整一天，为冰川段铺垫"
+    },
+    {
+      "day": 6,
+      "campAltM": 3930,
+      "maxAltM": 3930,
+      "distanceKm": 15,
+      "ascentM": 600,
+      "campName": "Khoburtse",
+      "note": "上冰川侧碛，路径碎石松动"
+    },
+    {
+      "day": 7,
+      "campAltM": 4100,
+      "maxAltM": 4130,
+      "distanceKm": 12,
+      "ascentM": 250,
+      "campName": "Urdukas",
+      "note": "冰川旁草坡营地，看 Cathedral 群峰"
+    },
+    {
+      "day": 8,
+      "campAltM": 4380,
+      "maxAltM": 4380,
+      "distanceKm": 14,
+      "ascentM": 300,
+      "campName": "Goro II",
+      "note": "全程在冰面上走，午后强风"
+    },
+    {
+      "day": 9,
+      "campAltM": 4600,
+      "maxAltM": 4600,
+      "distanceKm": 12,
+      "ascentM": 250,
+      "campName": "Concordia",
+      "note": "Baltoro 与 Godwin-Austen 冰川交汇处，K2、Broad Peak、Gasherbrum 环绕"
+    },
+    {
+      "day": 10,
+      "campAltM": 5150,
+      "maxAltM": 5150,
+      "distanceKm": 16,
+      "ascentM": 550,
+      "campName": "K2 Base Camp",
+      "note": "轻装往返，单程 3-4 小时，到 Gilkey Memorial"
+    },
+    {
+      "day": 11,
+      "campAltM": 4600,
+      "maxAltM": 5150,
+      "distanceKm": 16,
+      "ascentM": 200,
+      "campName": "Concordia",
+      "note": "回撤"
+    },
+    {
+      "day": 12,
+      "campAltM": 4100,
+      "maxAltM": 4600,
+      "distanceKm": 26,
+      "ascentM": 150,
+      "campName": "Urdukas",
+      "note": "长日回撤"
+    },
+    {
+      "day": 13,
+      "campAltM": 3350,
+      "maxAltM": 4100,
+      "distanceKm": 24,
+      "ascentM": 100,
+      "campName": "Paiyu",
+      "note": ""
+    },
+    {
+      "day": 14,
+      "campAltM": 3000,
+      "maxAltM": 3350,
+      "distanceKm": 29,
+      "ascentM": 100,
+      "campName": "Askole",
+      "note": "出山，次日吉普回 Skardu"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8
+    ],
+    "okMonths": [
+      6,
+      9
+    ],
+    "closedMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+    ],
+    "note": "窗口只有 6 月底到 8 月初：Askole 的吉普路要在融雪后抢通，9 月起冰川营地开始封冻。7-8 月也是喀喇昆仑的季风边缘，午后云与短时降水多，但白天最长。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "限制区徒步许可（Restricted Area Trekking Permit）",
+      "CKNP 国家公园许可与园费",
+      "持证向导/注册背夫"
+    ],
+    "how": "限制区徒步许可由伊斯兰堡的旅游部（Ministry of Tourism）签发，多数国籍约 USD 50/人；进 CKNP 核心区还要在 Skardu 的 Sadpara Road 公园办公室或 Askole/Hushe 检查站办 CKNP 徒步许可并缴园费（外国徒步者约 PKR 2,000/次，巴基斯坦人半价）。Core Zone 禁止独行：至少 1 名注册背夫，3 人以上必须有注册向导。",
+    "guideRequired": "required",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "限制区徒步许可（Restricted Area Trekking Permit）",
+        "mandatory": true,
+        "free": false,
+        "cost": "约 USD 50/人（多数国籍；以旅游部当期费率为准）",
+        "where": "伊斯兰堡 Ministry of Tourism；一般由注册运营商代办",
+        "leadTime": "建议提前 2-4 周",
+        "materials": [
+          "护照复印件",
+          "签证复印件",
+          "行程与团队名单",
+          "向导/运营商资料"
+        ],
+        "ageLimit": null,
+        "note": "费率随国籍与政策调整，2026 年未见新的官方费率表。",
+        "sourceUrl": "https://www.passagetopakistan.pk/k2-base-camp-trek-a-complete-guide-for-international-trekkers/"
+      },
+      {
+        "name": "CKNP 国家公园许可与园费",
+        "mandatory": true,
+        "free": false,
+        "cost": "外国徒步者约 PKR 2,000/人/次；巴基斯坦人半价。许可本身免费",
+        "where": "Skardu 的 Sadpara Road 公园办公室，或 Askole／Hushe 检查站",
+        "leadTime": "现场办理，随团队行程",
+        "materials": [
+          "护照复印件",
+          "许可申请单",
+          "团队名单"
+        ],
+        "ageLimit": null,
+        "note": "cknp.org 是带联盟链接的商业站，费率数字需以公园办公室现场为准。",
+        "sourceUrl": "https://cknp.org/visiting-cknp-permits-season-logistics/"
+      },
+      {
+        "name": "持证向导与注册背夫",
+        "mandatory": true,
+        "free": false,
+        "cost": "含在团队报价内（16 天团常见 USD 2,500-4,500/人）",
+        "where": "Skardu 的注册运营商",
+        "leadTime": "随许可一并安排",
+        "materials": [
+          "护照复印件",
+          "保险单（含直升机救援）"
+        ],
+        "ageLimit": null,
+        "note": "Core Zone 明令禁止独行；Gondogoro La 等技术垭口还需 Alpine Club of Pakistan 认证向导。",
+        "sourceUrl": "https://cknp.org/visiting-cknp-permits-season-logistics/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，巴基斯坦旅游部与 Gilgit-Baltistan 官方页面无针对 CKNP 核心区或 K2 大本营线的封闭公告；10 月至次年 5 月的不可进入属季节条件，不是行政封闭。",
+    "statusSourceUrl": "https://tourism.gov.pk/",
+    "note": "许可与园费之外，救援成本必须单列：直升机约 USD 6,000-10,000/飞行小时且须先付款。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "冰川融水最强，冰面裂缝与融水沟增多；午后云雨影响 Skardu 航班与直升机救援",
+      "sourceUrl": "https://cknp.org/visiting-cknp-permits-season-logistics/",
+      "scope": "Baltoro 冰川段与 Skardu 航班"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 10,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "Askole 吉普路封闭、营地封冻，全线停运",
+      "sourceUrl": "https://www.elhamasia.com/trips/k2-base-camp-trek",
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Skardu",
+    "nearestAirport": "Skardu（KDU）；国际段经伊斯兰堡（ISB）",
+    "driveHoursFromCity": 8,
+    "selfDriveOk": false,
+    "charterNeeded": true,
+    "note": "伊斯兰堡—Skardu 航班约 75 分钟但常因天气取消，应留 2 天缓冲；改走公路 18-22 小时（经 Chilas）。Skardu—Askole 只能包吉普，6-10 小时，路况随融雪与塌方变化。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Skardu",
+        "altitudeM": 2228,
+        "water": "城镇自来水",
+        "condition": "办许可与雇团队的后方基地，有客栈、医院与机场",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Askole",
+        "altitudeM": 3000,
+        "water": "Braldu 河与村内水渠",
+        "condition": "公路尽头村庄，有简易客栈与检查站",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Jhola",
+        "altitudeM": 3150,
+        "water": "Braldu 河，含泥沙需过滤",
+        "condition": "河滩营地，有柳树遮蔽",
+        "hasLodge": false
+      },
+      {
+        "day": 4,
+        "name": "Paiyu",
+        "altitudeM": 3350,
+        "water": "冰川融水溪流",
+        "condition": "冰川前最后一个有草的营地，风大",
+        "hasLodge": false
+      },
+      {
+        "day": 6,
+        "name": "Khoburtse",
+        "altitudeM": 3930,
+        "water": "融水溪，需处理",
+        "condition": "侧碛上的碎石营地，不平整",
+        "hasLodge": false
+      },
+      {
+        "day": 7,
+        "name": "Urdukas",
+        "altitudeM": 4100,
+        "water": "冰川融水",
+        "condition": "冰川旁草坡，是全线最舒服的高营",
+        "hasLodge": false
+      },
+      {
+        "day": 8,
+        "name": "Goro II",
+        "altitudeM": 4380,
+        "water": "冰面融水，必须处理",
+        "condition": "冰面上的营地，夜间极冷、午后强风",
+        "hasLodge": false
+      },
+      {
+        "day": 9,
+        "name": "Concordia",
+        "altitudeM": 4600,
+        "water": "冰川融水",
+        "condition": "两条冰川交汇的碎石平地，K2 与 Broad Peak 正对",
+        "hasLodge": false
+      },
+      {
+        "day": 10,
+        "name": "K2 Base Camp",
+        "altitudeM": 5150,
+        "water": "冰川融水，需煮沸",
+        "condition": "冰碛上的临时营地，只住一晚，风极大",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "Skardu 是唯一补给点（气罐、干粮、药品、租装备），Askole 可补面粉与鸡蛋；Jhola 以上无任何补给，全部靠背夫驮运。",
+    "waterSources": "Braldu 河、Baltoro 冰川融水；全线必须过滤或煮沸，冰川融水含细沙，需先沉淀。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Concordia 沿 Baltoro 原路下撤 Urdukas–Paiyu–Askole（4-5 天）",
+      "Gondogoro La 版本遇封路时改回 Baltoro 原路",
+      "Paiyu 或 Askole 有村庄与吉普，可回 Skardu",
+      "Skardu 有机场，可安排直升机或固定翼撤离"
+    ],
+    "nearestHospital": "Skardu 的 DHQ Hospital；重伤转伊斯兰堡",
+    "rescueNote": "过 Paju 后离公路至少 4 天，直升机从 Skardu 调机，费用约 USD 6,000-10,000/飞行小时且须先付款；保险必须明确覆盖 5,000 米以上徒步与直升机救援。",
+    "satelliteRequired": true,
+    "signalCoverage": "Askole 之后完全无手机信号；Skardu 以 Zong 覆盖最好。"
+  },
+  "experience": {
+    "highlights": [
+      "Concordia 的 8,000 米群峰全景：K2、Broad Peak、Gasherbrum I/II",
+      "K2 大本营与 Gilkey Memorial",
+      "Baltoro 冰川上的冰塔与冰面行走",
+      "Urdukas 看 Cathedral 峰群日落"
+    ],
+    "photographySpots": [
+      "Concordia 看 K2 的日照金山",
+      "K2 BC 的 Gilkey Memorial",
+      "Urdukas 的 Cathedral 群峰",
+      "Goro II 的冰面与裂缝"
+    ],
+    "gearEssential": [
+      "-20℃ 睡袋",
+      "冰爪（Gondogoro 版必需）",
+      "高帮防水靴",
+      "登山杖",
+      "雪镜",
+      "防晒",
+      "净水器"
+    ],
+    "suitableFor": [
+      "有 2 周以上高原徒步经验的人",
+      "想看喀喇昆仑 8,000 米群峰",
+      "能接受简陋营地与长距离撤离"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Pakistan Tourism Development — Official Tourism Portal",
+        "url": "https://tourism.gov.pk/",
+        "site": "Government of Pakistan, Ministry of Tourism",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Government of Gilgit-Baltistan",
+        "url": "https://gilgitbaltistan.gov.pk/",
+        "site": "Government of Gilgit-Baltistan",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Visit Gilgit-Baltistan — Tourism Department",
+        "url": "http://visitgilgitbaltistan.gov.pk/",
+        "site": "Tourism Department, Government of Gilgit-Baltistan",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Visiting CKNP — Permits, Season & Logistics",
+        "url": "https://cknp.org/visiting-cknp-permits-season-logistics/",
+        "site": "CKNP.org",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "About CKNP",
+        "url": "https://cknp.org/about/",
+        "site": "CKNP.org",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "K2 Base Camp Trek — A Complete Guide for International Trekkers",
+        "url": "https://www.passagetopakistan.pk/k2-base-camp-trek-a-complete-guide-for-international-trekkers/",
+        "site": "Passage to Pakistan",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "K2 Base Camp Trek — 21-Day Itinerary",
+        "url": "https://www.elhamasia.com/trips/k2-base-camp-trek",
+        "site": "Elham Asia",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "K2 & Gondogoro La Trek — 23-Day Itinerary",
+        "url": "https://www.elhamasia.com/trips/k2-gondogoro-la-trek",
+        "site": "Elham Asia",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "cknp.org 自称「我们在 Skardu Sadpara Road 的办公室」，但页脚有 Operators / List Your Operator / Affiliate Disclosure，是带销售联盟的商业站，只能按商业俱乐部计，不作官方。真正的官方来源（旅游部、GB 政府、GB 旅游局）只给区域与产品层面的表述，没有 K2 线的许可费率表，因此园费与 USD 50 的限制区许可费都来自商业站，可信度打折。里程 160 km 只有一家给往返口径，其余只给天数；天数为徒步 12-16 天（不含伊斯兰堡进出）。K2 BC 5,150 m 与 Concordia 4,600 m 三家一致。Gondogoro La 版（5,585 m、23 天）在 note 中提及但不计入本条的强度字段。",
+    "crowdLevel": "few",
+    "crowdNote": "旺季整个 Baltoro 走廊每天约 100-200 名徒步者，Concordia 营地可同时有 5-10 支队伍；比 EBC 少一个数量级。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.daysMin": "medium",
+      "permit.requirements": "low",
+      "permit.status": "low",
+      "logistics.camps": "medium"
+    },
+    "needsReview": true
+  }
+}

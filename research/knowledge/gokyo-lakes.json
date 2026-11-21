@@ -1,0 +1,424 @@
+{
+  "id": "gokyo-lakes",
+  "name": "高乔湖 Gokyo Lakes",
+  "aliases": [
+    "Gokyo Lakes Trek",
+    "Gokyo Ri Trek",
+    "Gokyo Valley Trek",
+    "高乔湖徒步",
+    "郭克尤湖"
+  ],
+  "location": {
+    "regionGroup": "南亚",
+    "province": "科西省 Koshi Province",
+    "area": "Solukhumbu 区 · Sagarmatha 国家公园（Lukla–Namche–Gokyo）",
+    "startPoint": "Lukla",
+    "endPoint": "Lukla"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "从 Lukla 溯 Dudh Koshi 上行，翻 Mong La 进六湖之地，登 Gokyo Ri 看四座 8,000 米"
+  },
+  "intensity": {
+    "distanceKm": 92,
+    "totalAscentM": 4800,
+    "totalDescentM": 4800,
+    "daysMin": 11,
+    "daysMax": 14,
+    "maxAltitudeM": 5357,
+    "difficulty": 3,
+    "difficultyRationale": "11-14 天、92-100 km 往返，日均 5-7 小时；累计爬升约 4,800 米。难点集中在 Namche 以上：Dole（4,110 m）、Machhermo（4,470 m）、Gokyo（4,790 m）连续三天在高海拔过夜，Gokyo Ri 单日再爬 570 米到 5,357 米。路线本身是成熟的茶馆线，无技术地形，但海拔与往返重复路段让体能消耗大于里程数字。",
+    "acclimatizationDays": 2
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 2610,
+      "maxAltM": 2840,
+      "distanceKm": 8,
+      "ascentM": 300,
+      "campName": "Phakding",
+      "note": "Lukla（2,840 m）下降至河谷"
+    },
+    {
+      "day": 2,
+      "campAltM": 3440,
+      "maxAltM": 3440,
+      "distanceKm": 11,
+      "ascentM": 830,
+      "campName": "Namche Bazaar",
+      "note": "经 Monjo（2,835 m）查 SNP 许可，过 Hillary 桥"
+    },
+    {
+      "day": 3,
+      "campAltM": 3440,
+      "maxAltM": 3880,
+      "distanceKm": 5,
+      "ascentM": 440,
+      "campName": "Namche Bazaar（适应日）",
+      "note": "上到 Everest View Hotel（3,880 m）再回撤"
+    },
+    {
+      "day": 4,
+      "campAltM": 4110,
+      "maxAltM": 4110,
+      "distanceKm": 12,
+      "ascentM": 670,
+      "campName": "Dole",
+      "note": "翻 Mong La（约 3,975 m）后沿侧谷上行"
+    },
+    {
+      "day": 5,
+      "campAltM": 4470,
+      "maxAltM": 4470,
+      "distanceKm": 7,
+      "ascentM": 360,
+      "campName": "Machhermo",
+      "note": "短日，为高海拔过夜铺垫"
+    },
+    {
+      "day": 6,
+      "campAltM": 4790,
+      "maxAltM": 4790,
+      "distanceKm": 9,
+      "ascentM": 320,
+      "campName": "Gokyo",
+      "note": "沿 Ngozumpa 冰川侧碛上行，抵达 Dudh Pokhari 湖畔"
+    },
+    {
+      "day": 7,
+      "campAltM": 4790,
+      "maxAltM": 5357,
+      "distanceKm": 8,
+      "ascentM": 570,
+      "campName": "Gokyo",
+      "note": "登 Gokyo Ri，2.5-4 小时上、2 小时下；本线最高点"
+    },
+    {
+      "day": 8,
+      "campAltM": 4110,
+      "maxAltM": 4790,
+      "distanceKm": 16,
+      "ascentM": 150,
+      "campName": "Dole",
+      "note": "开始长下撤"
+    },
+    {
+      "day": 9,
+      "campAltM": 3440,
+      "maxAltM": 4110,
+      "distanceKm": 12,
+      "ascentM": 200,
+      "campName": "Namche Bazaar",
+      "note": "回到主谷"
+    },
+    {
+      "day": 10,
+      "campAltM": 2840,
+      "maxAltM": 3440,
+      "distanceKm": 19,
+      "ascentM": 150,
+      "campName": "Lukla",
+      "note": "长下撤日，6-7 小时"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "okMonths": [
+      2,
+      9,
+      12
+    ],
+    "closedMonths": [],
+    "note": "春秋两季能见度最好；冬季（12-2 月）Gokyo 茶馆大量歇业、Dudh Pokhari 结冰，仍可走但补给与住宿受限。7-8 月季风期云雨多、航班取消率高。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Sagarmatha 国家公园门票",
+      "TIMS 卡",
+      "Khumbu Pasanglhamu 乡镇旅游费"
+    ],
+    "how": "在 Lukla 落地后先买 Khumbu 乡镇旅游费，再于 Monjo/Jorsale 的 SNP 入口查验国家公园门票，Monjo 另设 TIMS 检查站进出均查。SNP 门票可在加德满都 NTB 或 Monjo 入口购买；TIMS 由注册旅行社线上签发；乡镇费在 Lukla、Jorsalle 或 Lukla 直升机坪缴纳。",
+    "guideRequired": "required",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "Sagarmatha 国家公园门票",
+        "mandatory": true,
+        "free": false,
+        "cost": "外国人 NPR 3,000/人；SAARC 国民 NPR 1,500；尼泊尔人 NPR 100；10 岁以下免费",
+        "where": "加德满都 Tourist Service Center（Bhrikutimandap）或 Monjo/Jorsale 公园入口",
+        "leadTime": "现场办理",
+        "materials": [
+          "护照原件",
+          "护照复印件",
+          "证件照"
+        ],
+        "ageLimit": "10 岁以下免费",
+        "note": "Jorsale 检查站会核对门票与护照。",
+        "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees"
+      },
+      {
+        "name": "TIMS 卡",
+        "mandatory": true,
+        "free": false,
+        "cost": "非 SAARC 国民 NPR 2,000/人；SAARC 国民 NPR 1,000/人",
+        "where": "注册旅行社线上签发；Monjo 设检查站",
+        "leadTime": "1 个工作日",
+        "materials": [
+          "护照原件",
+          "证件照",
+          "行程单"
+        ],
+        "ageLimit": null,
+        "note": "NTB 受管路线清单的 Everest Region 条目明确含 Gokyo Trek 与 Gokyo Renjo La。",
+        "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card"
+      },
+      {
+        "name": "Khumbu Pasanglhamu 乡镇旅游费",
+        "mandatory": true,
+        "free": false,
+        "cost": "非 SAARC 国民 NPR 3,000/人；SAARC 与中国国民 NPR 2,000/人",
+        "where": "Lukla、Jorsalle 检查点、Lukla 直升机坪",
+        "leadTime": "现场办理，出示护照与机票",
+        "materials": [
+          "护照原件",
+          "Lukla 航班登机牌或收据"
+        ],
+        "ageLimit": null,
+        "note": "乡镇自收费用，与国家公园门票、TIMS 相互独立，三项都要查。2025-05-26 Kantipur 报道的收费标准，2026 年未见调整公告。",
+        "sourceUrl": "https://ekantipur.com/koshi-pradesh/2025/05/26/khumbu-pasanglhamu-rural-municipality-collected-150-million-revenue-as-tourism-fee-47-26.html"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，NTB 旅行公告页无 Khumbu/Sagarmatha 区域的封闭或限量通告；2026-10-29 的强降雨预警已过期。Lukla 航班受天气影响是常态，但属运营问题不是准入限制。",
+    "statusSourceUrl": "https://ntb.gov.np/en/travel-updates1",
+    "note": "三条费用合计约 NPR 8,000/外国人。所有许可与 TIMS 都支持在加德满都一次办完，避免在 Monjo 排队。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 15,
+        "toMonth": 9,
+        "toDay": 15
+      },
+      "reason": "季风期云雨多，Lukla 航班取消率高，高海拔路段湿滑且视野差",
+      "sourceUrl": "https://briefnepal.com/travel/trek/gokyo-lakes/map",
+      "scope": "全线，Lukla 航班尤其敏感"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 12,
+        "fromDay": 1,
+        "toMonth": 2,
+        "toDay": 28
+      },
+      "reason": "冬季 Gokyo 一带茶馆大量歇业、Dudh Pokhari 结冰，住宿与补给无法保证",
+      "sourceUrl": "https://briefnepal.com/travel/trek/gokyo-lakes/map",
+      "scope": "Dole 以上至 Gokyo"
+    }
+  ],
+  "access": {
+    "nearestCity": "加德满都 Kathmandu",
+    "nearestAirport": "Lukla 的 Tenzing-Hillary 机场（LUA），或加德满都（KTM）转机",
+    "driveHoursFromCity": null,
+    "selfDriveOk": false,
+    "charterNeeded": true,
+    "note": "加德满都—Lukla 只能飞（约 35 分钟，Ramechhap 季转场时需 4-5 小时车程再飞），航班极易因云取消，行程应留 1-2 天缓冲。无公路直达 Lukla。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Phakding",
+        "altitudeM": 2610,
+        "water": "客栈供水与溪流",
+        "condition": "河谷茶馆村，床位充足",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Namche Bazaar",
+        "altitudeM": 3440,
+        "water": "镇内自来水，需过滤",
+        "condition": "本线最大集镇，ATM、药店、装备店齐全，适应日驻地",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Dole",
+        "altitudeM": 4110,
+        "water": "溪流，必须过滤",
+        "condition": "侧谷茶馆群，风大、夜间冷",
+        "hasLodge": true
+      },
+      {
+        "day": 5,
+        "name": "Machhermo",
+        "altitudeM": 4470,
+        "water": "溪流与客栈水桶",
+        "condition": "茶馆 4-5 家，有高山病医疗点（HRA）",
+        "hasLodge": true
+      },
+      {
+        "day": 6,
+        "name": "Gokyo",
+        "altitudeM": 4790,
+        "water": "湖岸溪流，必须处理",
+        "condition": "湖畔茶馆 6-8 家，旺季床位紧张，夜温可至 -10℃",
+        "hasLodge": true
+      },
+      {
+        "day": 9,
+        "name": "Namche Bazaar",
+        "altitudeM": 3440,
+        "water": "镇内自来水",
+        "condition": "下撤休整点",
+        "hasLodge": true
+      },
+      {
+        "day": 10,
+        "name": "Lukla",
+        "altitudeM": 2840,
+        "water": "客栈自来水",
+        "condition": "机场小镇，航班候补与改签在此处理",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Namche Bazaar 是唯一像样的补给点（气罐、干粮、药品、装备），Phakding、Dole、Machhermo、Gokyo 只有茶馆小卖部，价格随海拔翻倍。建议在 Namche 备足 6 天粮。",
+    "waterSources": "沿线溪流与客栈水桶；4,000 米以上建议全部过滤或煮沸，Gokyo 湖为 Ramsar 湿地，禁止在湖边洗涤。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Gokyo 原路下撤至 Dole–Namche（3,440 m），落差 1,350 m",
+      "Machhermo 有 HRA 高山病医疗点，可初步处置后下撤",
+      "Namche 以下沿主谷回 Lukla，沿途茶馆密集",
+      "Gokyo 有直升机停机点，可呼叫加德满都救援"
+    ],
+    "nearestHospital": "Namche Bazaar 有卫生所与 HRA 诊所；重症需转加德满都",
+    "rescueNote": "直升机救援多从 Lukla 或加德满都调机，Gokyo 起降受云层限制；保险须覆盖 5,000 米以上与直升机。",
+    "satelliteRequired": false,
+    "signalCoverage": "Namche 有 Everest Link 付费 WiFi 与 Ncell 信号，Dole 以上基本无手机信号，Gokyo 茶馆有付费 WiFi（不稳定）。"
+  },
+  "experience": {
+    "highlights": [
+      "Gokyo Ri 5,357 m 看珠峰、洛子、马卡鲁、卓奥友四座 8,000 米",
+      "六座冰川湖：Longpongo、Taboche Tsho、Dudh Pokhari、Thonak Tsho、Ngozumpa Tsho、Gyazumba",
+      "Ngozumpa 冰川（喜马拉雅最长冰川）侧碛景观",
+      "比 EBC 主线安静，茶馆更少、星空更好"
+    ],
+    "photographySpots": [
+      "Gokyo Ri 日出时的珠峰与 Ngozumpa 冰川",
+      "Dudh Pokhari 湖畔经幡与倒影",
+      "Mong La 观景台的 Ama Dablam",
+      "Machhermo 河谷的冰碛湖"
+    ],
+    "gearEssential": [
+      "-15℃ 睡袋（茶馆被子薄）",
+      "登山杖",
+      "防晒（雪面反射强）",
+      "净水器",
+      "头灯",
+      "保暖中层"
+    ],
+    "suitableFor": [
+      "走过 3-4 天高原线的人",
+      "想避开 EBC 人流又看 8,000 米群峰",
+      "10-14 天假期"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Nepal Tourism Board — Park Entry Fees",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees",
+        "site": "Nepal Tourism Board",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Nepal Tourism Board — TIMS Card",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card",
+        "site": "Nepal Tourism Board",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Nepal Tourism Board — Gokyo",
+        "url": "https://ntb.gov.np/en/gokyo",
+        "site": "Nepal Tourism Board",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Department of National Parks and Wildlife Conservation",
+        "url": "https://dnpwc.gov.np/",
+        "site": "DNPWC",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Nepal Tourism Board — Travel Updates",
+        "url": "https://ntb.gov.np/en/travel-updates1",
+        "site": "Nepal Tourism Board",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Gokyo Lakes Trek — Map, Itinerary & Cost",
+        "url": "https://briefnepal.com/travel/trek/gokyo-lakes/map",
+        "site": "Brief Nepal",
+        "type": "攻略集合站",
+        "publishedAt": "2026-10-29",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "TAAN — TIMS Overview",
+        "url": "https://www.taan.org.np/page/tims-overview",
+        "site": "Trekking Agencies' Association of Nepal",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Khumbu Pasanglhamu rural municipality collected 150 million revenue as tourism fee",
+        "url": "https://ekantipur.com/koshi-pradesh/2025/05/26/khumbu-pasanglhamu-rural-municipality-collected-150-million-revenue-as-tourism-fee-47-26.html",
+        "site": "Kantipur / ekantipur.com",
+        "type": "攻略集合站",
+        "publishedAt": "2025-05-26",
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "许可三项（SNP 3,000、TIMS 2,000、Khumbu 乡镇费 3,000/2,000）都有官方或一手报道支撑，可信度高。里程与天数只有一个攻略站口径（92-100 km、11-14 天），取区间下限 92 km；该页正文写 11-13 天而页头写 12-14 天，故天数记为 11-14。Gokyo Ri 高度 5,357 m 与 NTB 官方页一致。乡镇费在 Kantipur 同一篇报道内前后不一致（外国人 2,000 vs 3,000），采用后段更具体的表述。",
+    "crowdLevel": "many",
+    "crowdNote": "10-11 月 Namche 与 Gokyo 茶馆入住率七到九成，Gokyo 床位最紧张；比 EBC 主线少约三成人流。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "medium",
+      "intensity.totalAscentM": "low",
+      "intensity.daysMin": "low",
+      "logistics.camps": "medium",
+      "permit.requirements": "high"
+    },
+    "needsReview": true
+  }
+}

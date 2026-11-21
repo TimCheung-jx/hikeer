@@ -1,0 +1,3353 @@
+{
+  "routes": [
+    {
+      "id": "langtang-valley",
+      "name": "朗塘谷 Langtang Valley",
+      "aliases": [
+        "Langtang Trek",
+        "Langtang Valley Trek",
+        "朗塘谷徒步",
+        "Langtang National Park Trek"
+      ],
+      "location": {
+        "regionGroup": "南亚",
+        "province": "巴格马蒂省 Bagmati Province",
+        "area": "Rasuwa 区 · Langtang 国家公园（Dhunche–Syabrubesi–Kyanjin Gompa）",
+        "startPoint": "Syabrubesi",
+        "endPoint": "Syabrubesi"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "加德满都北上 8 小时车程，Langtang 谷地往返，Kyanjin Ri 俯瞰 7,000 米级群峰"
+      },
+      "intensity": {
+        "distanceKm": 77,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 8,
+        "daysMax": 12,
+        "maxAltitudeM": 4773,
+        "difficulty": 3,
+        "difficultyRationale": "8 天版本含 2 个车日，实际徒步 5-6 天，日均 5-7 小时、爬升 500-800 米。最高住宿点 Kyanjin Gompa 3,865 米，行程把适应日放在 Kyanjin，单日最大爬升出现在 Kyanjin Ri 侧线（约 900 米）。难点不在技术地形，而在 3,000 米以上连续过夜与谷底湿滑石阶。",
+        "acclimatizationDays": 1
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 1503,
+          "maxAltM": 1503,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Syabrubesi",
+          "note": "加德满都—Syabrubesi 约 130 km 盘山路，7-9 小时"
+        },
+        {
+          "day": 2,
+          "campAltM": 2470,
+          "maxAltM": 2470,
+          "distanceKm": 11,
+          "ascentM": 967,
+          "campName": "Lama Hotel",
+          "note": "经 Rimche（2,400 m），5 小时"
+        },
+        {
+          "day": 3,
+          "campAltM": 3430,
+          "maxAltM": 3430,
+          "distanceKm": 15,
+          "ascentM": 960,
+          "campName": "Langtang Village",
+          "note": "经 Ghoda Tabela（3,030 m）军检查站登记，6 小时"
+        },
+        {
+          "day": 4,
+          "campAltM": 3865,
+          "maxAltM": 3865,
+          "distanceKm": 7,
+          "ascentM": 435,
+          "campName": "Kyanjin Gompa",
+          "note": "2-3 小时短日，为次日观景蓄力；页面另处写 3,830 m"
+        },
+        {
+          "day": 5,
+          "campAltM": 3865,
+          "maxAltM": 4773,
+          "distanceKm": 10,
+          "ascentM": 908,
+          "campName": "Kyanjin Gompa",
+          "note": "适应日：Kyanjin Ri 4,773 m 或 Tserko Ri 侧线，4 小时"
+        },
+        {
+          "day": 6,
+          "campAltM": 2470,
+          "maxAltM": 3865,
+          "distanceKm": 21.5,
+          "ascentM": 200,
+          "campName": "Lama Hotel",
+          "note": "长下撤日，6-7 小时"
+        },
+        {
+          "day": 7,
+          "campAltM": 1503,
+          "maxAltM": 2470,
+          "distanceKm": 11,
+          "ascentM": 100,
+          "campName": "Syabrubesi",
+          "note": "回到公路起点"
+        },
+        {
+          "day": 8,
+          "campAltM": 1350,
+          "maxAltM": 1503,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "加德满都",
+          "note": "7-9 小时车程返城"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          10,
+          11,
+          3,
+          4,
+          5
+        ],
+        "okMonths": [
+          9,
+          12,
+          1,
+          2,
+          6
+        ],
+        "closedMonths": [],
+        "note": "NTB 官方口径：最佳为 10-11 月与 3-5 月（高海拔处偏冷），6-9 月为季风期，12-2 月为雪季。季风期并非禁止进入，但滑坡、塌方与蚂蟥风险显著上升；1-2 月 Kyanjin 以上常积雪，茶馆部分歇业。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Langtang 国家公园门票",
+          "TIMS 卡"
+        ],
+        "how": "两步：①在加德满都 Tourist Service Center（Bhrikutimandap）或 Dhunche/Syabrubesi 入口买 Langtang 国家公园门票；②通过注册旅行社办 Revised TIMS 卡（2023-03-31 起新版，必须由持证向导与注册旅行社签发，线上付费）。两项都要查护照原件与照片。",
+        "guideRequired": "required",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "Langtang 国家公园门票",
+            "mandatory": true,
+            "free": false,
+            "cost": "外国人 NPR 3,000/人；SAARC 国民 NPR 1,500；尼泊尔人 NPR 100；10 岁以下免费",
+            "where": "加德满都 Tourist Service Center（Bhrikutimandap）或 Dhunche、Syabrubesi 公园入口",
+            "leadTime": "现场办理，立等可取",
+            "materials": [
+              "护照原件",
+              "护照复印件",
+              "证件照"
+            ],
+            "ageLimit": "10 岁以下免费",
+            "note": "NTB 公园费页与 NTB Langtang 页对尼泊尔人票价口径不一致（100 vs 25），以公园费页为准。",
+            "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees"
+          },
+          {
+            "name": "TIMS 卡（Trekkers' Information Management System）",
+            "mandatory": true,
+            "free": false,
+            "cost": "非 SAARC 国民 NPR 2,000/人；SAARC 国民 NPR 1,000/人",
+            "where": "由注册徒步旅行社在 TIMS 系统线上签发；NTB 服务中心亦可办理",
+            "leadTime": "通常 1 个工作日，需先确定向导与行程",
+            "materials": [
+              "护照原件",
+              "护照复印件",
+              "证件照",
+              "旅行社行程单",
+              "保险单（部分旅行社要求）"
+            ],
+            "ageLimit": null,
+            "note": "Revised TIMS 自 2023-03-31 生效。NTB 受管路线清单明确列出 Langtang Trek，因此无 TIMS 无法通过 Dhunche 检查站。",
+            "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，NTB 旅行公告页没有针对 Langtang/Rasuwa 的封闭或限制通告；最近一条是 2026-10-29 的强降雨预警（气旋 Arnab），已过期。2026-11 为官方最佳季，道路与茶馆正常运营。",
+        "statusSourceUrl": "https://ntb.gov.np/en/travel-updates1",
+        "note": "朗塘不属于限制区（restricted area），不需要特别许可，但 TIMS 与门票缺一不可；Dhunche、Ghoda Tabela 设有军/警检查站会查证件。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 15,
+            "toMonth": 9,
+            "toDay": 15
+          },
+          "reason": "季风期强降雨，Rasuwa 公路与谷内步道多处滑坡、塌方，NTB 把 6-9 月列为 monsoon 季",
+          "sourceUrl": "https://ntb.gov.np/en/langtang",
+          "scope": "加德满都—Syabrubesi 公路及谷内步道全线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 12,
+            "fromDay": 15,
+            "toMonth": 2,
+            "toDay": 28
+          },
+          "reason": "Kyanjin 以上积雪，茶馆部分歇业，NTB 将 12-2 月标注为雪季",
+          "sourceUrl": "https://ntb.gov.np/en/langtang",
+          "scope": "Langtang Village 以上至高海拔侧线"
+        }
+      ],
+      "access": {
+        "nearestCity": "加德满都 Kathmandu",
+        "nearestAirport": "特里布万国际机场（KTM）",
+        "driveHoursFromCity": 8,
+        "selfDriveOk": false,
+        "charterNeeded": true,
+        "note": "加德满都—Syabrubesi 约 130 km，吉普/巴士 7-9 小时，路况差且雨季常断；多数队伍包吉普。也可先到 Dhunche（NTB 公园总部，距加德满都公路 117 km）住一晚再进谷。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Syabrubesi",
+            "altitudeM": 1503,
+            "water": "客栈自来水，建议过滤",
+            "condition": "公路尽头村镇，茶馆与商店密集，海拔最低",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Lama Hotel",
+            "altitudeM": 2470,
+            "water": "溪水与客栈供水",
+            "condition": "林间茶馆群，床位有限，旺季需早到",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Langtang Village",
+            "altitudeM": 3430,
+            "water": "村内水龙头，需过滤",
+            "condition": "2015 年地震后重建村落，茶馆较新但夜间冷",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Kyanjin Gompa",
+            "altitudeM": 3865,
+            "water": "冰川融水溪流，必须过滤",
+            "condition": "谷底尽头寺院村，茶馆 6-8 家，风口夜间体感低",
+            "hasLodge": true
+          },
+          {
+            "day": 5,
+            "name": "Kyanjin Gompa（适应日）",
+            "altitudeM": 3865,
+            "water": "同上",
+            "condition": "同日往返 Kyanjin Ri / Tserko Ri，不留宿变更",
+            "hasLodge": true
+          },
+          {
+            "day": 6,
+            "name": "Lama Hotel",
+            "altitudeM": 2470,
+            "water": "溪水与客栈供水",
+            "condition": "下撤长日，回到林带后明显转暖",
+            "hasLodge": true
+          },
+          {
+            "day": 7,
+            "name": "Syabrubesi",
+            "altitudeM": 1503,
+            "water": "客栈自来水",
+            "condition": "回到公路，可洗热水澡",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Syabrubesi（最全，可买气罐与干粮）、Rimche、Lama Hotel、Ghoda Tabela、Langtang Village、Kyanjin Gompa 均有茶馆与简易小卖部；Kyanjin 以上无补给。",
+        "waterSources": "全线沿 Langtang Khola 与支流取水，村落有水龙头；3,000 米以上建议全部过滤或煮沸，牧场下游不宜直饮。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "全程原路返回：Kyanjin Gompa → Langtang Village → Lama Hotel → Syabrubesi",
+          "高海拔不适可就近下撤至 Lama Hotel（2,470 m）或 Syabrubesi（1,503 m），落差 1,400-2,400 m",
+          "Syabrubesi 有公路，可随时搭吉普/巴士回加德满都"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "谷内无直升机常驻点，重伤需先下撤到 Syabrubesi 或 Dhunche 再转加德满都；救援直升机须从加德满都调机，天气窗口常受限。旅行保险需覆盖 4,000 米以上直升机救援。",
+        "satelliteRequired": false,
+        "signalCoverage": "Syabrubesi、Lama Hotel、Langtang Village 有 Ncell/NTC 弱信号，Kyanjin Gompa 以上基本无信号。"
+      },
+      "experience": {
+        "highlights": [
+          "Kyanjin Ri（4,773 m）360° 看 Langtang Lirung 与喜马拉雅中段群峰",
+          "Kyanjin Gompa 藏传寺院与牦牛奶酪作坊",
+          "2015 年地震后重建的 Langtang Village，是理解尼泊尔山地社区的一课",
+          "谷地海拔从 1,500 米到 3,900 米，垂直植被带完整"
+        ],
+        "photographySpots": [
+          "Kyanjin Ri 日出（Langtang Lirung 日照金山）",
+          "Langtang Village 经幡与梯田",
+          "Rimche 竹林与吊桥",
+          "Ghoda Tabela 废弃军营与河谷"
+        ],
+        "gearEssential": [
+          "-10℃ 睡袋（茶馆被子不足）",
+          "登山杖",
+          "防水徒步鞋",
+          "净水器/滤水片",
+          "头灯",
+          "保暖中层与硬壳"
+        ],
+        "suitableFor": [
+          "有 3-4 天徒步经验的高原新手",
+          "想避开 EBC 人流的摄影者",
+          "8-12 天假期的上班族"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Nepal Tourism Board — Park Entry Fees",
+            "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees",
+            "site": "Nepal Tourism Board",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Nepal Tourism Board — TIMS Card",
+            "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card",
+            "site": "Nepal Tourism Board",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Nepal Tourism Board — Langtang",
+            "url": "https://ntb.gov.np/en/langtang",
+            "site": "Nepal Tourism Board",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Nepal Tourism Board — Trekking Permit",
+            "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/trekking-permit",
+            "site": "Nepal Tourism Board",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Department of National Parks and Wildlife Conservation",
+            "url": "https://dnpwc.gov.np/",
+            "site": "DNPWC",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Nepal Tourism Board — Travel Updates",
+            "url": "https://ntb.gov.np/en/travel-updates1",
+            "site": "Nepal Tourism Board",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "TAAN — TIMS Overview",
+            "url": "https://www.taan.org.np/page/tims-overview",
+            "site": "Trekking Agencies' Association of Nepal",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Langtang Trek 8 Days — Itinerary & Cost",
+            "url": "https://goodkarmatrekking.com/packages/langtang-trek-8-days/",
+            "site": "Good Karma Trekking",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "里程与逐日海拔只有一个商业行程页可核（77 km / 47.8 miles、Kyanjin Ri 4,773 m），其余来源只覆盖许可与季节，因此里程置信度中等。该页把 Tserko Ri 写成 5,450 m，与通行数据（约 4,984 m）相差近 500 m，属明显错误，未采用。NTB Langtang 页的尼泊尔人票价（25）与公园费页（100）冲突，采用公园费页。",
+        "crowdLevel": "moderate",
+        "crowdNote": "10-11 月与 3-5 月茶馆入住率约六到八成，Kyanjin Gompa 床位最紧张；比 EBC 安静，但已不是冷门线。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.totalAscentM": "low",
+          "intensity.totalDescentM": "low",
+          "permit.requirements": "medium",
+          "safety.nearestHospital": "low",
+          "logistics.camps": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "manaslu-circuit",
+      "name": "马纳斯鲁环线 Manaslu Circuit",
+      "aliases": [
+        "Manaslu Circuit Trek",
+        "Manaslu Larke Pass Trek",
+        "马纳斯鲁大环线",
+        "曼纳斯鲁环线"
+      ],
+      "location": {
+        "regionGroup": "南亚",
+        "province": "巴格马蒂省 Bagmati / 甘达基省 Gandaki",
+        "area": "Gorkha 与 Manang 交界 · Manaslu 保护区（Soti Khola–Larkya La–Tilije）",
+        "startPoint": "Soti Khola",
+        "endPoint": "Tilije"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "绕世界第八高峰一圈，翻 5,106 米 Larkya La，从亚热带河谷走到藏式高原村"
+      },
+      "intensity": {
+        "distanceKm": 177,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 12,
+        "daysMax": 16,
+        "maxAltitudeM": 5106,
+        "difficulty": 4,
+        "difficultyRationale": "11-13 个徒步日、日均 5-8 小时，累计爬升近 9,000 米；从 900 米的 Machhakhola 一路升到 5,106 米垭口，落差 4,200 米，只有 1 个正式适应日（Samagaon）。翻垭口当天 8-9 小时且清晨出发，暴露感强但无技术攀爬。真正的难点是海拔与连续长日，不是地形。",
+        "acclimatizationDays": 1
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 1350,
+          "maxAltM": 1350,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "加德满都",
+          "note": "集合、办许可"
+        },
+        {
+          "day": 2,
+          "campAltM": 1350,
+          "maxAltM": 1350,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "加德满都",
+          "note": "许可与装备准备日"
+        },
+        {
+          "day": 3,
+          "campAltM": 900,
+          "maxAltM": 1050,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Machhakhola",
+          "note": "160 km 车程 9-10 小时，经 Dhading Besi（1,050 m）与 Arughat"
+        },
+        {
+          "day": 4,
+          "campAltM": 1410,
+          "maxAltM": 1410,
+          "distanceKm": null,
+          "ascentM": 510,
+          "campName": "Jagat",
+          "note": "沿 Budhi Gandaki 上行，检查站查限制区许可"
+        },
+        {
+          "day": 5,
+          "campAltM": 1804,
+          "maxAltM": 1804,
+          "distanceKm": null,
+          "ascentM": 394,
+          "campName": "Deng",
+          "note": "峡谷段，吊桥多"
+        },
+        {
+          "day": 6,
+          "campAltM": 2630,
+          "maxAltM": 2630,
+          "distanceKm": null,
+          "ascentM": 826,
+          "campName": "Namrung",
+          "note": "经 Rana（1,910 m）、Ghap、Prok，进入藏式村落带"
+        },
+        {
+          "day": 7,
+          "campAltM": 3530,
+          "maxAltM": 3530,
+          "distanceKm": null,
+          "ascentM": 900,
+          "campName": "Samagaon",
+          "note": "经 Lihi、Sho、Lho、Shyala，马纳斯鲁正面首次完整出现"
+        },
+        {
+          "day": 8,
+          "campAltM": 3530,
+          "maxAltM": 3900,
+          "distanceKm": null,
+          "ascentM": 370,
+          "campName": "Samagaon（适应日）",
+          "note": "侧访 Pungyen Gompa，下午回撤过夜"
+        },
+        {
+          "day": 9,
+          "campAltM": 3860,
+          "maxAltM": 3860,
+          "distanceKm": null,
+          "ascentM": 330,
+          "campName": "Samdo",
+          "note": "短日，靠近西藏边境"
+        },
+        {
+          "day": 10,
+          "campAltM": 4460,
+          "maxAltM": 4460,
+          "distanceKm": null,
+          "ascentM": 600,
+          "campName": "Dharamsala / Larkya BC",
+          "note": "石屋营地（约 4,450 m），床位紧张，凌晨出发"
+        },
+        {
+          "day": 11,
+          "campAltM": 3720,
+          "maxAltM": 5106,
+          "distanceKm": null,
+          "ascentM": 646,
+          "campName": "Bimthang",
+          "note": "翻 Larkya La 5,106 m 后长下撤，8-9 小时"
+        },
+        {
+          "day": 12,
+          "campAltM": 2300,
+          "maxAltM": 3720,
+          "distanceKm": null,
+          "ascentM": 100,
+          "campName": "Tilije",
+          "note": "经 Karche（2,785 m）、Gho（2,580 m），接公路"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "okMonths": [
+          2,
+          6,
+          12
+        ],
+        "closedMonths": [],
+        "note": "春秋两季（3-5 月、9-11 月）视野与路况最好，9-11 月也是限制区许可最贵的时段。7-8 月季风降雨集中、塌方多；12-2 月 Larkya La 积雪，商业队伍基本停发。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Manaslu 保护区门票（MCAP）",
+          "Manaslu 限制区许可（RAP）",
+          "TIMS 卡"
+        ],
+        "how": "限制区许可（RAP）由加德满都 Kalikasthan 的移民局（Department of Immigration）签发，按周计费、按季节分档；MCAP 门票在 NTB 或 entry point 买；TIMS 通过注册旅行社线上办。三者通常由旅行社打包代办，需要护照原件、照片与行程单。",
+        "guideRequired": "required",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "Manaslu 限制区许可（Restricted Area Permit）",
+            "mandatory": true,
+            "free": false,
+            "cost": "9-11 月 USD 100/人/周，超 1 周 USD 15/人/天；12-8 月 USD 75/人/周，超 1 周 USD 10/人/天",
+            "where": "加德满都 Kalikasthan，Department of Immigration",
+            "leadTime": "建议提前 3-5 个工作日；需先由注册旅行社提交行程",
+            "materials": [
+              "护照原件",
+              "护照复印件",
+              "证件照",
+              "旅行社行程单",
+              "TIMS 卡"
+            ],
+            "ageLimit": null,
+            "note": "Gorkha Manaslu Area（Chumnubri RM ward 1-4）适用。Tsum Valley 另计（9-11 月 USD 40/周，12-8 月 USD 30/周），本路线不进 Tsum。",
+            "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/trekking-permit"
+          },
+          {
+            "name": "Manaslu 保护区门票（MCAP）",
+            "mandatory": true,
+            "free": false,
+            "cost": "外国人 NPR 3,000/人；SAARC 国民 NPR 1,000；尼泊尔人 NPR 100",
+            "where": "加德满都 Tourist Service Center（Bhrikutimandap）或 Machhakhola/Jagat 入口",
+            "leadTime": "现场办理",
+            "materials": [
+              "护照原件",
+              "护照复印件"
+            ],
+            "ageLimit": null,
+            "note": "MCAP 由 NTNC 与 DNPWC 共同管理，票价与 Langtang/Annapurna 同档。",
+            "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees"
+          },
+          {
+            "name": "TIMS 卡",
+            "mandatory": true,
+            "free": false,
+            "cost": "非 SAARC 国民 NPR 2,000/人；SAARC 国民 NPR 1,000/人",
+            "where": "注册旅行社线上签发",
+            "leadTime": "1 个工作日",
+            "materials": [
+              "护照原件",
+              "证件照",
+              "行程单"
+            ],
+            "ageLimit": null,
+            "note": "NTB 受管路线清单明确列出 Manaslu Circuit Trek。",
+            "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，NTB 旅行公告页无 Manaslu 区域的封闭通告；限制区许可正常签发（9-11 月为 USD 100/周档）。注意 NTB 的 Manaslu 介绍页当前返回 Content Not Found，官方信息只能靠许可与公园费页。",
+        "statusSourceUrl": "https://ntb.gov.np/en/travel-updates1",
+        "note": "限制区不允许独立徒步：必须持证向导 + 注册旅行社，且通常要求 2 人以上成组（本项未在官方页面核实，办理时以旅行社口径为准）。Jagat、Samagaon 等处设检查站逐段查验。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 15,
+            "toMonth": 9,
+            "toDay": 15
+          },
+          "reason": "季风期降雨集中，Budhi Gandaki 峡谷段塌方与落石风险上升，Larkya La 两侧湿滑",
+          "sourceUrl": "https://www.himalayanglacier.com/manaslu-circuit-trek/",
+          "scope": "Machhakhola–Deng 峡谷段与 Larkya La 两侧"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 12,
+            "fromDay": 1,
+            "toMonth": 3,
+            "toDay": 15
+          },
+          "reason": "Larkya La（5,106 m）冬季积雪，垭口常不可通行，Dharamsala 营地关闭",
+          "sourceUrl": "https://www.himalayanglacier.com/manaslu-circuit-trek/",
+          "scope": "Samdo 以上至 Bimthang"
+        }
+      ],
+      "access": {
+        "nearestCity": "加德满都 Kathmandu",
+        "nearestAirport": "特里布万国际机场（KTM）",
+        "driveHoursFromCity": 9.5,
+        "selfDriveOk": false,
+        "charterNeeded": true,
+        "note": "加德满都—Machhakhola 约 160 km，吉普 9-10 小时，经 Dhading Besi 与 Arughat；雨季常因塌方中断。出山从 Tilije/Dharapani 包吉普回加德满都，约 8-9 小时。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 3,
+            "name": "Machhakhola",
+            "altitudeM": 900,
+            "water": "河谷溪水，需过滤",
+            "condition": "公路尽头小村，茶馆简陋但可洗澡",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Jagat",
+            "altitudeM": 1410,
+            "water": "村内水龙头",
+            "condition": "检查站所在村，茶馆较多，有太阳能热水",
+            "hasLodge": true
+          },
+          {
+            "day": 5,
+            "name": "Deng",
+            "altitudeM": 1804,
+            "water": "山泉与溪流",
+            "condition": "峡谷窄处的小茶馆群，床位少",
+            "hasLodge": true
+          },
+          {
+            "day": 6,
+            "name": "Namrung",
+            "altitudeM": 2630,
+            "water": "村内水龙头，需过滤",
+            "condition": "藏式村落，茶馆 5-6 家，夜间转冷",
+            "hasLodge": true
+          },
+          {
+            "day": 7,
+            "name": "Samagaon",
+            "altitudeM": 3530,
+            "water": "村内水龙头与溪流",
+            "condition": "本线最大村落，茶馆多、有诊所与卫星电话，适应日驻地",
+            "hasLodge": true
+          },
+          {
+            "day": 9,
+            "name": "Samdo",
+            "altitudeM": 3860,
+            "water": "溪流，必须过滤",
+            "condition": "近边境的夏季村，茶馆 3-4 家，风大",
+            "hasLodge": true
+          },
+          {
+            "day": 10,
+            "name": "Dharamsala / Larkya BC",
+            "altitudeM": 4460,
+            "water": "融雪水，必须处理",
+            "condition": "石砌简易客栈（约 4,450 m），通铺、无供暖，凌晨 3-4 点出发",
+            "hasLodge": true
+          },
+          {
+            "day": 11,
+            "name": "Bimthang",
+            "altitudeM": 3720,
+            "water": "溪流与茶馆供水",
+            "condition": "草甸营地+茶馆，翻垭口后第一晚，风大",
+            "hasLodge": true
+          },
+          {
+            "day": 12,
+            "name": "Tilije",
+            "altitudeM": 2300,
+            "water": "村内水龙头",
+            "condition": "公路边村落，茶馆条件明显改善",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Machhakhola、Jagat、Deng、Namrung、Samagaon、Samdo 有茶馆与小卖部；Samagaon 之后只有 Dharamsala 一处简易补给，Bimthang 以下恢复。建议在 Jagat 或 Namrung 备足 5 天干粮与气罐。",
+        "waterSources": "全线沿 Budhi Gandaki 及其支流取水，村落有水龙头；2,500 米以上建议全部过滤，Samdo 以上融雪水含泥沙需沉淀。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Samagaon 之前可原路下撤至 Jagat/Machhakhola，再搭吉普回加德满都",
+          "Samdo 或 Dharamsala 遇高原反应，可下撤回 Samagaon（3,530 m）",
+          "翻过 Larkya La 后只能继续下撤至 Bimthang–Tilije，无横向撤出路线",
+          "Samagaon 有简易诊所与卫星电话，可呼叫直升机"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "Dharamsala 至 Bimthang 段无直升机降落点，救援需从 Samagaon 或 Bimthang 草甸吊运；加德满都调机约 2-4 小时，云层常阻挡。保险须覆盖 5,000 米以上直升机救援。",
+        "satelliteRequired": true,
+        "signalCoverage": "Jagat 以下有 Ncell 弱信号，Namrung 以上基本无信号，Samagaon 有卫星电话（收费）。"
+      },
+      "experience": {
+        "highlights": [
+          "马纳斯鲁（8,163 m）东北壁与 Pungyen Gompa 冰川观景",
+          "Larkya La 5,106 m 垭口，回望马纳斯鲁与 Himlung Himal",
+          "从 900 米亚热带峡谷到 3,800 米藏式村落的海拔与人文跨度",
+          "Bimthang 草甸与牦牛牧场"
+        ],
+        "photographySpots": [
+          "Shyala 村口的马纳斯鲁倒影",
+          "Samagaon 经幡与 Pungyen Gompa",
+          "Larkya La 垭口经幡与冰川",
+          "Bimthang 草甸晨雾"
+        ],
+        "gearEssential": [
+          "-15℃ 睡袋",
+          "冰爪（垭口清晨硬雪）",
+          "登山杖",
+          "硬壳与保暖中层",
+          "净水器",
+          "头灯"
+        ],
+        "suitableFor": [
+          "有 5 天以上高海拔徒步经验者",
+          "想走 EBC 之外的 8,000 米级环线",
+          "能接受 12-16 天长线的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Nepal Tourism Board — Trekking Permit (Restricted Areas)",
+            "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/trekking-permit",
+            "site": "Nepal Tourism Board",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Nepal Tourism Board — Park Entry Fees",
+            "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees",
+            "site": "Nepal Tourism Board",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Nepal Tourism Board — TIMS Card",
+            "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card",
+            "site": "Nepal Tourism Board",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Department of National Parks and Wildlife Conservation",
+            "url": "https://dnpwc.gov.np/",
+            "site": "DNPWC",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "National Trust for Nature Conservation — Manaslu Conservation Area",
+            "url": "https://ntnc.org.np/",
+            "site": "NTNC",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Nepal Tourism Board — Travel Updates",
+            "url": "https://ntb.gov.np/en/travel-updates1",
+            "site": "Nepal Tourism Board",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Manaslu Circuit Trek — 14 Days Itinerary",
+            "url": "https://www.himalayanglacier.com/manaslu-circuit-trek/",
+            "site": "Himalayan Glacier",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "TAAN — TIMS Overview",
+            "url": "https://www.taan.org.np/page/tims-overview",
+            "site": "Trekking Agencies' Association of Nepal",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "限制区许可费率（分季节、按周计）与三项证件的办理路径来自 NTB 官方页，可信度高。里程口径有冲突：同一商业行程页既写约 177 km，又在参数表写 Total Travel Distance 160 km，本库取 177 km 并标为中等置信。Larkya La 高度亦不一致（FAQ 5,106 m vs 行程页 5,160 m），采用 FAQ 的 5,106 m。NTB 的 Manaslu 目的地页已 404，缺少官方对路线本身的描述。",
+        "crowdLevel": "few",
+        "crowdNote": "限制区许可与强制向导压低了人流，秋季旺季 Samagaon 茶馆入住约五成，比 Annapurna 环线安静一个量级。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "medium",
+          "intensity.totalAscentM": "low",
+          "intensity.totalDescentM": "low",
+          "intensity.maxAltitudeM": "medium",
+          "permit.requirements": "high",
+          "logistics.camps": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "gokyo-lakes",
+      "name": "高乔湖 Gokyo Lakes",
+      "aliases": [
+        "Gokyo Lakes Trek",
+        "Gokyo Ri Trek",
+        "Gokyo Valley Trek",
+        "高乔湖徒步",
+        "郭克尤湖"
+      ],
+      "location": {
+        "regionGroup": "南亚",
+        "province": "科西省 Koshi Province",
+        "area": "Solukhumbu 区 · Sagarmatha 国家公园（Lukla–Namche–Gokyo）",
+        "startPoint": "Lukla",
+        "endPoint": "Lukla"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "从 Lukla 溯 Dudh Koshi 上行，翻 Mong La 进六湖之地，登 Gokyo Ri 看四座 8,000 米"
+      },
+      "intensity": {
+        "distanceKm": 92,
+        "totalAscentM": 4800,
+        "totalDescentM": 4800,
+        "daysMin": 11,
+        "daysMax": 14,
+        "maxAltitudeM": 5357,
+        "difficulty": 3,
+        "difficultyRationale": "11-14 天、92-100 km 往返，日均 5-7 小时；累计爬升约 4,800 米。难点集中在 Namche 以上：Dole（4,110 m）、Machhermo（4,470 m）、Gokyo（4,790 m）连续三天在高海拔过夜，Gokyo Ri 单日再爬 570 米到 5,357 米。路线本身是成熟的茶馆线，无技术地形，但海拔与往返重复路段让体能消耗大于里程数字。",
+        "acclimatizationDays": 2
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 2610,
+          "maxAltM": 2840,
+          "distanceKm": 8,
+          "ascentM": 300,
+          "campName": "Phakding",
+          "note": "Lukla（2,840 m）下降至河谷"
+        },
+        {
+          "day": 2,
+          "campAltM": 3440,
+          "maxAltM": 3440,
+          "distanceKm": 11,
+          "ascentM": 830,
+          "campName": "Namche Bazaar",
+          "note": "经 Monjo（2,835 m）查 SNP 许可，过 Hillary 桥"
+        },
+        {
+          "day": 3,
+          "campAltM": 3440,
+          "maxAltM": 3880,
+          "distanceKm": 5,
+          "ascentM": 440,
+          "campName": "Namche Bazaar（适应日）",
+          "note": "上到 Everest View Hotel（3,880 m）再回撤"
+        },
+        {
+          "day": 4,
+          "campAltM": 4110,
+          "maxAltM": 4110,
+          "distanceKm": 12,
+          "ascentM": 670,
+          "campName": "Dole",
+          "note": "翻 Mong La（约 3,975 m）后沿侧谷上行"
+        },
+        {
+          "day": 5,
+          "campAltM": 4470,
+          "maxAltM": 4470,
+          "distanceKm": 7,
+          "ascentM": 360,
+          "campName": "Machhermo",
+          "note": "短日，为高海拔过夜铺垫"
+        },
+        {
+          "day": 6,
+          "campAltM": 4790,
+          "maxAltM": 4790,
+          "distanceKm": 9,
+          "ascentM": 320,
+          "campName": "Gokyo",
+          "note": "沿 Ngozumpa 冰川侧碛上行，抵达 Dudh Pokhari 湖畔"
+        },
+        {
+          "day": 7,
+          "campAltM": 4790,
+          "maxAltM": 5357,
+          "distanceKm": 8,
+          "ascentM": 570,
+          "campName": "Gokyo",
+          "note": "登 Gokyo Ri，2.5-4 小时上、2 小时下；本线最高点"
+        },
+        {
+          "day": 8,
+          "campAltM": 4110,
+          "maxAltM": 4790,
+          "distanceKm": 16,
+          "ascentM": 150,
+          "campName": "Dole",
+          "note": "开始长下撤"
+        },
+        {
+          "day": 9,
+          "campAltM": 3440,
+          "maxAltM": 4110,
+          "distanceKm": 12,
+          "ascentM": 200,
+          "campName": "Namche Bazaar",
+          "note": "回到主谷"
+        },
+        {
+          "day": 10,
+          "campAltM": 2840,
+          "maxAltM": 3440,
+          "distanceKm": 19,
+          "ascentM": 150,
+          "campName": "Lukla",
+          "note": "长下撤日，6-7 小时"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          2,
+          9,
+          12
+        ],
+        "closedMonths": [],
+        "note": "春秋两季能见度最好；冬季（12-2 月）Gokyo 茶馆大量歇业、Dudh Pokhari 结冰，仍可走但补给与住宿受限。7-8 月季风期云雨多、航班取消率高。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Sagarmatha 国家公园门票",
+          "TIMS 卡",
+          "Khumbu Pasanglhamu 乡镇旅游费"
+        ],
+        "how": "在 Lukla 落地后先买 Khumbu 乡镇旅游费，再于 Monjo/Jorsale 的 SNP 入口查验国家公园门票，Monjo 另设 TIMS 检查站进出均查。SNP 门票可在加德满都 NTB 或 Monjo 入口购买；TIMS 由注册旅行社线上签发；乡镇费在 Lukla、Jorsalle 或 Lukla 直升机坪缴纳。",
+        "guideRequired": "required",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "Sagarmatha 国家公园门票",
+            "mandatory": true,
+            "free": false,
+            "cost": "外国人 NPR 3,000/人；SAARC 国民 NPR 1,500；尼泊尔人 NPR 100；10 岁以下免费",
+            "where": "加德满都 Tourist Service Center（Bhrikutimandap）或 Monjo/Jorsale 公园入口",
+            "leadTime": "现场办理",
+            "materials": [
+              "护照原件",
+              "护照复印件",
+              "证件照"
+            ],
+            "ageLimit": "10 岁以下免费",
+            "note": "Jorsale 检查站会核对门票与护照。",
+            "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees"
+          },
+          {
+            "name": "TIMS 卡",
+            "mandatory": true,
+            "free": false,
+            "cost": "非 SAARC 国民 NPR 2,000/人；SAARC 国民 NPR 1,000/人",
+            "where": "注册旅行社线上签发；Monjo 设检查站",
+            "leadTime": "1 个工作日",
+            "materials": [
+              "护照原件",
+              "证件照",
+              "行程单"
+            ],
+            "ageLimit": null,
+            "note": "NTB 受管路线清单的 Everest Region 条目明确含 Gokyo Trek 与 Gokyo Renjo La。",
+            "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card"
+          },
+          {
+            "name": "Khumbu Pasanglhamu 乡镇旅游费",
+            "mandatory": true,
+            "free": false,
+            "cost": "非 SAARC 国民 NPR 3,000/人；SAARC 与中国国民 NPR 2,000/人",
+            "where": "Lukla、Jorsalle 检查点、Lukla 直升机坪",
+            "leadTime": "现场办理，出示护照与机票",
+            "materials": [
+              "护照原件",
+              "Lukla 航班登机牌或收据"
+            ],
+            "ageLimit": null,
+            "note": "乡镇自收费用，与国家公园门票、TIMS 相互独立，三项都要查。2025-05-26 Kantipur 报道的收费标准，2026 年未见调整公告。",
+            "sourceUrl": "https://ekantipur.com/koshi-pradesh/2025/05/26/khumbu-pasanglhamu-rural-municipality-collected-150-million-revenue-as-tourism-fee-47-26.html"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，NTB 旅行公告页无 Khumbu/Sagarmatha 区域的封闭或限量通告；2026-10-29 的强降雨预警已过期。Lukla 航班受天气影响是常态，但属运营问题不是准入限制。",
+        "statusSourceUrl": "https://ntb.gov.np/en/travel-updates1",
+        "note": "三条费用合计约 NPR 8,000/外国人。所有许可与 TIMS 都支持在加德满都一次办完，避免在 Monjo 排队。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 15,
+            "toMonth": 9,
+            "toDay": 15
+          },
+          "reason": "季风期云雨多，Lukla 航班取消率高，高海拔路段湿滑且视野差",
+          "sourceUrl": "https://briefnepal.com/travel/trek/gokyo-lakes/map",
+          "scope": "全线，Lukla 航班尤其敏感"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 12,
+            "fromDay": 1,
+            "toMonth": 2,
+            "toDay": 28
+          },
+          "reason": "冬季 Gokyo 一带茶馆大量歇业、Dudh Pokhari 结冰，住宿与补给无法保证",
+          "sourceUrl": "https://briefnepal.com/travel/trek/gokyo-lakes/map",
+          "scope": "Dole 以上至 Gokyo"
+        }
+      ],
+      "access": {
+        "nearestCity": "加德满都 Kathmandu",
+        "nearestAirport": "Lukla 的 Tenzing-Hillary 机场（LUA），或加德满都（KTM）转机",
+        "driveHoursFromCity": null,
+        "selfDriveOk": false,
+        "charterNeeded": true,
+        "note": "加德满都—Lukla 只能飞（约 35 分钟，Ramechhap 季转场时需 4-5 小时车程再飞），航班极易因云取消，行程应留 1-2 天缓冲。无公路直达 Lukla。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Phakding",
+            "altitudeM": 2610,
+            "water": "客栈供水与溪流",
+            "condition": "河谷茶馆村，床位充足",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Namche Bazaar",
+            "altitudeM": 3440,
+            "water": "镇内自来水，需过滤",
+            "condition": "本线最大集镇，ATM、药店、装备店齐全，适应日驻地",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Dole",
+            "altitudeM": 4110,
+            "water": "溪流，必须过滤",
+            "condition": "侧谷茶馆群，风大、夜间冷",
+            "hasLodge": true
+          },
+          {
+            "day": 5,
+            "name": "Machhermo",
+            "altitudeM": 4470,
+            "water": "溪流与客栈水桶",
+            "condition": "茶馆 4-5 家，有高山病医疗点（HRA）",
+            "hasLodge": true
+          },
+          {
+            "day": 6,
+            "name": "Gokyo",
+            "altitudeM": 4790,
+            "water": "湖岸溪流，必须处理",
+            "condition": "湖畔茶馆 6-8 家，旺季床位紧张，夜温可至 -10℃",
+            "hasLodge": true
+          },
+          {
+            "day": 9,
+            "name": "Namche Bazaar",
+            "altitudeM": 3440,
+            "water": "镇内自来水",
+            "condition": "下撤休整点",
+            "hasLodge": true
+          },
+          {
+            "day": 10,
+            "name": "Lukla",
+            "altitudeM": 2840,
+            "water": "客栈自来水",
+            "condition": "机场小镇，航班候补与改签在此处理",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Namche Bazaar 是唯一像样的补给点（气罐、干粮、药品、装备），Phakding、Dole、Machhermo、Gokyo 只有茶馆小卖部，价格随海拔翻倍。建议在 Namche 备足 6 天粮。",
+        "waterSources": "沿线溪流与客栈水桶；4,000 米以上建议全部过滤或煮沸，Gokyo 湖为 Ramsar 湿地，禁止在湖边洗涤。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Gokyo 原路下撤至 Dole–Namche（3,440 m），落差 1,350 m",
+          "Machhermo 有 HRA 高山病医疗点，可初步处置后下撤",
+          "Namche 以下沿主谷回 Lukla，沿途茶馆密集",
+          "Gokyo 有直升机停机点，可呼叫加德满都救援"
+        ],
+        "nearestHospital": "Namche Bazaar 有卫生所与 HRA 诊所；重症需转加德满都",
+        "rescueNote": "直升机救援多从 Lukla 或加德满都调机，Gokyo 起降受云层限制；保险须覆盖 5,000 米以上与直升机。",
+        "satelliteRequired": false,
+        "signalCoverage": "Namche 有 Everest Link 付费 WiFi 与 Ncell 信号，Dole 以上基本无手机信号，Gokyo 茶馆有付费 WiFi（不稳定）。"
+      },
+      "experience": {
+        "highlights": [
+          "Gokyo Ri 5,357 m 看珠峰、洛子、马卡鲁、卓奥友四座 8,000 米",
+          "六座冰川湖：Longpongo、Taboche Tsho、Dudh Pokhari、Thonak Tsho、Ngozumpa Tsho、Gyazumba",
+          "Ngozumpa 冰川（喜马拉雅最长冰川）侧碛景观",
+          "比 EBC 主线安静，茶馆更少、星空更好"
+        ],
+        "photographySpots": [
+          "Gokyo Ri 日出时的珠峰与 Ngozumpa 冰川",
+          "Dudh Pokhari 湖畔经幡与倒影",
+          "Mong La 观景台的 Ama Dablam",
+          "Machhermo 河谷的冰碛湖"
+        ],
+        "gearEssential": [
+          "-15℃ 睡袋（茶馆被子薄）",
+          "登山杖",
+          "防晒（雪面反射强）",
+          "净水器",
+          "头灯",
+          "保暖中层"
+        ],
+        "suitableFor": [
+          "走过 3-4 天高原线的人",
+          "想避开 EBC 人流又看 8,000 米群峰",
+          "10-14 天假期"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Nepal Tourism Board — Park Entry Fees",
+            "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees",
+            "site": "Nepal Tourism Board",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Nepal Tourism Board — TIMS Card",
+            "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card",
+            "site": "Nepal Tourism Board",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Nepal Tourism Board — Gokyo",
+            "url": "https://ntb.gov.np/en/gokyo",
+            "site": "Nepal Tourism Board",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Department of National Parks and Wildlife Conservation",
+            "url": "https://dnpwc.gov.np/",
+            "site": "DNPWC",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Nepal Tourism Board — Travel Updates",
+            "url": "https://ntb.gov.np/en/travel-updates1",
+            "site": "Nepal Tourism Board",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Gokyo Lakes Trek — Map, Itinerary & Cost",
+            "url": "https://briefnepal.com/travel/trek/gokyo-lakes/map",
+            "site": "Brief Nepal",
+            "type": "攻略集合站",
+            "publishedAt": "2026-10-29",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "TAAN — TIMS Overview",
+            "url": "https://www.taan.org.np/page/tims-overview",
+            "site": "Trekking Agencies' Association of Nepal",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Khumbu Pasanglhamu rural municipality collected 150 million revenue as tourism fee",
+            "url": "https://ekantipur.com/koshi-pradesh/2025/05/26/khumbu-pasanglhamu-rural-municipality-collected-150-million-revenue-as-tourism-fee-47-26.html",
+            "site": "Kantipur / ekantipur.com",
+            "type": "攻略集合站",
+            "publishedAt": "2025-05-26",
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "许可三项（SNP 3,000、TIMS 2,000、Khumbu 乡镇费 3,000/2,000）都有官方或一手报道支撑，可信度高。里程与天数只有一个攻略站口径（92-100 km、11-14 天），取区间下限 92 km；该页正文写 11-13 天而页头写 12-14 天，故天数记为 11-14。Gokyo Ri 高度 5,357 m 与 NTB 官方页一致。乡镇费在 Kantipur 同一篇报道内前后不一致（外国人 2,000 vs 3,000），采用后段更具体的表述。",
+        "crowdLevel": "many",
+        "crowdNote": "10-11 月 Namche 与 Gokyo 茶馆入住率七到九成，Gokyo 床位最紧张；比 EBC 主线少约三成人流。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "medium",
+          "intensity.totalAscentM": "low",
+          "intensity.daysMin": "low",
+          "logistics.camps": "medium",
+          "permit.requirements": "high"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "markha-valley",
+      "name": "马克哈谷 Markha Valley",
+      "aliases": [
+        "Markha Valley Trek",
+        "Ganda La Markha Trek",
+        "马克哈山谷徒步",
+        "Markha Trek"
+      ],
+      "location": {
+        "regionGroup": "南亚",
+        "province": "拉达克 Ladakh（联邦直辖区）",
+        "area": "Leh 区 · Hemis 国家公园（Rumbak–Skiu–Markha–Nimaling–Shang Sumdo）",
+        "startPoint": "Rumbak",
+        "endPoint": "Shang Sumdo"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "拉达克最经典河谷线，两道 4,900 与 5,200 米垭口，穿行 Hemis 雪豹保护区"
+      },
+      "intensity": {
+        "distanceKm": null,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 6,
+        "daysMax": 8,
+        "maxAltitudeM": 5200,
+        "difficulty": 3,
+        "difficultyRationale": "6-8 个徒步日，每日 12-18 公里、4-8 小时，翻 Ganda La（约 4,900 m）与 Kongmaru La（约 5,200 m）两道垭口。无技术攀爬，但两处垭口下撤都是陡而松的碎石坡，Kongmaru La 日可达 7-10 小时。真正门槛是海拔：Leh 已在 3,500 m，徒步段全程 3,400-5,200 m，且 7-8 月要反复涉过 Markha 河。",
+        "acclimatizationDays": 3
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 3500,
+          "maxAltM": 3600,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Leh",
+          "note": "抵达日全休；Leh 机场约 3,250 m"
+        },
+        {
+          "day": 2,
+          "campAltM": 3500,
+          "maxAltM": 3600,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Leh",
+          "note": "适应日，可去 Shey（约 3,500 m）与 Thiksey（约 3,600 m）"
+        },
+        {
+          "day": 3,
+          "campAltM": 4000,
+          "maxAltM": 4000,
+          "distanceKm": null,
+          "ascentM": 500,
+          "campName": "Rumbak",
+          "note": "车至 Zingchen 公路尽头（约 3,400 m），步行 3-4 小时进沟"
+        },
+        {
+          "day": 4,
+          "campAltM": 4150,
+          "maxAltM": 4150,
+          "distanceKm": null,
+          "ascentM": 150,
+          "campName": "Yurutse",
+          "note": "短日，单户人家，营地扎在屋下"
+        },
+        {
+          "day": 5,
+          "campAltM": 3400,
+          "maxAltM": 4900,
+          "distanceKm": null,
+          "ascentM": 750,
+          "campName": "Skiu",
+          "note": "翻 Ganda La（约 4,900 m）后长下撤到 Shingo 谷"
+        },
+        {
+          "day": 6,
+          "campAltM": 3700,
+          "maxAltM": 3700,
+          "distanceKm": null,
+          "ascentM": 300,
+          "campName": "Markha",
+          "note": "沿 Markha 河，多处涉水或走便桥"
+        },
+        {
+          "day": 7,
+          "campAltM": 3900,
+          "maxAltM": 3900,
+          "distanceKm": null,
+          "ascentM": 200,
+          "campName": "Hangkar",
+          "note": "村落 homestay，可看 Kang Yatse"
+        },
+        {
+          "day": 8,
+          "campAltM": 4700,
+          "maxAltM": 4700,
+          "distanceKm": null,
+          "ascentM": 800,
+          "campName": "Nimaling",
+          "note": "夏季牧场，全线最高的营地，夜温可至 -10℃"
+        },
+        {
+          "day": 9,
+          "campAltM": 3700,
+          "maxAltM": 5200,
+          "distanceKm": null,
+          "ascentM": 500,
+          "campName": "Shang Sumdo",
+          "note": "翻 Kongmaru La（约 5,200 m）后长下撤，7-10 小时"
+        },
+        {
+          "day": 10,
+          "campAltM": 3500,
+          "maxAltM": 3700,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Leh",
+          "note": "车经 Hemis 寺回 Leh"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          6,
+          9
+        ],
+        "okMonths": [
+          7,
+          8
+        ],
+        "closedMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11,
+          12
+        ],
+        "note": "本地运营商把运营窗口定在 6 月中至 9 月底：10 月到次年 6 月中垭口积雪、村落 homestay 关门。7-8 月最稳但冰川融水让 Markha 河涉水齐膝且极冷；9 月光线最好、河水回落、村里正收青稞。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Hemis 国家公园入园许可",
+          "营地与住宿登记",
+          "Inner Line Permit（部分行程包含）"
+        ],
+        "how": "Hemis 国家公园对外国游客要入园许可，由旅行社在 Leh 的野生动物部门（Wildlife Department）代办，同时办 camping 与 stay registration；需提前至少两周提交护照与印度签证复印件。Leh 本身不需要任何许可。拉达克部分区域（如 Nubra、Pangong）另需 Inner Line Permit，纯 Markha 线通常不含。",
+        "guideRequired": "recommended",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "Hemis 国家公园入园许可",
+            "mandatory": true,
+            "free": null,
+            "cost": null,
+            "where": "Leh 野生动物部门（Wildlife Department），通常由注册旅行社代办",
+            "leadTime": "提前至少 2 周提交材料",
+            "materials": [
+              "护照复印件",
+              "印度签证复印件",
+              "证件照",
+              "行程单"
+            ],
+            "ageLimit": null,
+            "note": "费用金额未查到官方口径，故不填。园方与检查站规则逐季可能变化。",
+            "sourceUrl": "https://www.bizarexpedition.com/package/ladakh-ganda-la-markha-valley-trek-tour-package"
+          },
+          {
+            "name": "营地与住宿登记（camping / stay registration）",
+            "mandatory": true,
+            "free": null,
+            "cost": null,
+            "where": "Leh 野生动物部门，与入园许可一并办理",
+            "leadTime": "与入园许可同期",
+            "materials": [
+              "护照复印件",
+              "行程单",
+              "营地清单"
+            ],
+            "ageLimit": null,
+            "note": "Nimaling、Thachungtse、Shang Sumdo 为露营，Skiu、Markha、Rumbak 宿村民家。",
+            "sourceUrl": "https://www.bizarexpedition.com/package/ladakh-ganda-la-markha-valley-trek-tour-package"
+          },
+          {
+            "name": "Leh 绿色费（Green Fee，仅印度国内游客）",
+            "mandatory": false,
+            "free": false,
+            "cost": null,
+            "where": "Leh 区政府征收点",
+            "leadTime": "抵达后办理",
+            "materials": [
+              "身份证明"
+            ],
+            "ageLimit": null,
+            "note": "leh.nic.in 公告称对国内游客继续征收，但页面未给金额；外国游客不适用。",
+            "sourceUrl": "https://leh.nic.in/green-fee-shall-continue-to-remain-in-effect-for-domestic-tourists-visiting-leh/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，Leh 区政府与 India Tourism 页面均无针对 Markha 谷/Hemis 国家公园的封闭公告；季节性的不可进入来自积雪与 homestay 停业，不是行政封闭。",
+        "statusSourceUrl": "https://leh.nic.in/tourism/tourist-info/",
+        "note": "许可本身不难，难在时间：材料要提前两周交，且必须由本地旅行社递到野生动物部门。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "冰川融水让 Skiu 至 Hankar 之间多次过河齐膝且冰冷，雨后水位上涨，是否可过由向导当日判断",
+          "sourceUrl": "https://www.bizarexpedition.com/package/ladakh-ganda-la-markha-valley-trek-tour-package",
+          "scope": "Skiu–Markha–Hangkar 河谷段"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 10,
+            "fromDay": 1,
+            "toMonth": 6,
+            "toDay": 14
+          },
+          "reason": "Ganda La 与 Kongmaru La 积雪封闭，村落 homestay 冬季停业，本地运营商此窗口不排团",
+          "sourceUrl": "https://viakashmir.in/markha-valley-trek",
+          "scope": "全线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 1,
+            "fromDay": 1,
+            "toMonth": 12,
+            "toDay": 31
+          },
+          "reason": "Leh 区政府要求所有抵 Leh 游客先完成至少 48 小时适应，才可前往更高海拔区域",
+          "sourceUrl": "https://leh.nic.in/48-hours-acclimatization-for-tourists-arriving-in-leh/",
+          "scope": "抵达 Leh 后的前 48 小时"
+        }
+      ],
+      "access": {
+        "nearestCity": "Leh",
+        "nearestAirport": "Kushok Bakula Rimpochee Airport（Leh，IXL）",
+        "driveHoursFromCity": 1.5,
+        "selfDriveOk": false,
+        "charterNeeded": true,
+        "note": "Leh 到 Zingchen 公路尽头约 30 公里、1-1.5 小时，需包车；之后车辆无法通行，只能步行进沟。德里—Leh 航班全部在上午，天气取消率高，行程应留 1 天缓冲。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Leh",
+            "altitudeM": 3500,
+            "water": "酒店自来水",
+            "condition": "城镇，客栈与装备店齐全，适应日驻地",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Rumbak",
+            "altitudeM": 4000,
+            "water": "村内溪流，需过滤",
+            "condition": "约三十户人家，仅部分接待客人，房间简陋",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Yurutse",
+            "altitudeM": 4150,
+            "water": "溪流",
+            "condition": "单户人家，营地扎在屋下，无客栈",
+            "hasLodge": false
+          },
+          {
+            "day": 5,
+            "name": "Skiu",
+            "altitudeM": 3400,
+            "water": "Markha 河与支流",
+            "condition": "村落 homestay，公用厕所",
+            "hasLodge": true
+          },
+          {
+            "day": 6,
+            "name": "Markha",
+            "altitudeM": 3700,
+            "water": "村内水渠与河流",
+            "condition": "本段最大村落，homestay 与学校",
+            "hasLodge": true
+          },
+          {
+            "day": 7,
+            "name": "Hangkar",
+            "altitudeM": 3900,
+            "water": "溪流",
+            "condition": "小村 homestay，可看 Kang Yatse",
+            "hasLodge": true
+          },
+          {
+            "day": 8,
+            "name": "Thachungtse",
+            "altitudeM": 4300,
+            "water": "溪流，需处理",
+            "condition": "纯营地，风大",
+            "hasLodge": false
+          },
+          {
+            "day": 9,
+            "name": "Nimaling",
+            "altitudeM": 4700,
+            "water": "牧场的溪流与融雪",
+            "condition": "夏季牧场营地，夜温可至 -10℃，无任何建筑",
+            "hasLodge": false
+          },
+          {
+            "day": 9,
+            "name": "Shang Sumdo",
+            "altitudeM": 3700,
+            "water": "溪流",
+            "condition": "公路边营地，可接车",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "Leh 是唯一补给点（气罐、干粮、药品、租装备），Markha 村有小卖部可补饼干与面条，Skiu 与 Hangkar 只有村民自售的少量食物。全线无 ATM。",
+        "waterSources": "Markha 河及其支流、村落水渠、Nimaling 牧场融雪；全部需过滤或煮沸，牧场以下有牲畜。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Nimaling 天气恶化时原路退回 Hankar–Markha 河谷",
+          "Kongmaru La 不可过时从 Nimaling 下撤至 Hangkar，再沿河谷出 Skiu",
+          "Shang Sumdo 有公路，可叫车回 Leh（约 2 小时）",
+          "Rumbak 可当日退回 Zingchen 公路尽头"
+        ],
+        "nearestHospital": "SNM Hospital, Leh（拉达克最大医院）；沿线无医疗点",
+        "rescueNote": "撤离可能意味着骑马或步行数小时到公路再转车；保险必须覆盖高海拔徒步与直升机/马匹撤离。",
+        "satelliteRequired": true,
+        "signalCoverage": "Chilling/Zingchen 之后全程无手机信号；Leh 有 4G，但只在拉达克以外办理的 postpaid SIM 可用。"
+      },
+      "experience": {
+        "highlights": [
+          "Ganda La 与 Kongmaru La 两道近 5,000 米垭口",
+          "Skiu、Markha、Hangkar 的藏式村落与青稞田",
+          "Nimaling 牧场看 Kang Yatse（6,400 m）",
+          "Hemis 国家公园的雪豹栖息地与岩羊群",
+          "回程顺访 Hemis 寺与 Shey、Thiksey"
+        ],
+        "photographySpots": [
+          "Nimaling 清晨的 Kang Yatse 与牦牛群",
+          "Markha 村的白塔与青稞田",
+          "Kongmaru La 垭口回望 Nimaling",
+          "Rumbak 沟谷的岩羊与雪豹追踪点"
+        ],
+        "gearEssential": [
+          "高帮徒步鞋（碎石坡）",
+          "登山杖",
+          "涉水凉鞋或防水袜",
+          "-10℃ 睡袋",
+          "防晒",
+          "净水药片"
+        ],
+        "suitableFor": [
+          "有 4,000 米以上徒步经验的人",
+          "想看拉达克村落文化而非纯雪山",
+          "6-9 月有 8-10 天假"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "48 hours acclimatization for tourists arriving in Leh",
+            "url": "https://leh.nic.in/48-hours-acclimatization-for-tourists-arriving-in-leh/",
+            "site": "District Leh, Government of Ladakh",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Green fee shall continue to remain in effect for domestic tourists visiting Leh",
+            "url": "https://leh.nic.in/green-fee-shall-continue-to-remain-in-effect-for-domestic-tourists-visiting-leh/",
+            "site": "District Leh, Government of Ladakh",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Tourist Information — District Leh",
+            "url": "https://leh.nic.in/tourism/tourist-info/",
+            "site": "District Leh, Government of Ladakh",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Tourist Places — District Leh",
+            "url": "https://leh.nic.in/tourist-places/",
+            "site": "District Leh, Government of Ladakh",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Tourist Packages — District Leh",
+            "url": "https://leh.nic.in/tourism/tourist-packages/",
+            "site": "District Leh, Government of Ladakh",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Hemis National Park — Incredible India",
+            "url": "https://www.incredibleindia.gov.in/en/ladakh/leh/hemis-national-park",
+            "site": "Ministry of Tourism, Government of India",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Markha Valley Trek — 14-Day Ladakh Trek from Delhi",
+            "url": "https://www.bizarexpedition.com/package/ladakh-ganda-la-markha-valley-trek-tour-package",
+            "site": "Bizar Expeditions",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Markha Valley Trek — Route, Season & Permits",
+            "url": "https://viakashmir.in/markha-valley-trek",
+            "site": "Via Kashmir",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "官方侧只有 Leh 区政府的适应与绿色费公告、以及 India Tourism 的 Hemis 国家公园页；Hemis 入园许可的费用金额在任何可访问官方页面上都查不到，因此 cost 与 free 都留 null 而不是照抄商业行程的打包价。逐日营地海拔来自一家拉达克地接社的 14 天行程（Rumbak ~4,000、Yurutse ~4,150、Skiu 3,400、Markha ~3,700、Hangkar ~3,900、Thachungtse ~4,300、Nimaling ~4,700、Shang Sumdo ~3,700），与另一家行程页一致。全程里程没有来源给出，各家只写每日 12-18 km，因此 distanceKm 记 null 而非把日里程相乘。Kongmaru La 高度来源间有 5,150-5,260 m 的出入，取行程页的约 5,200 m 并在 note 标出区间。",
+        "crowdLevel": "few",
+        "crowdNote": "比 Ladakh 的 Nubra/Pangong 自驾线安静得多，旺季每天在 Nimaling 过夜的队伍约 5-10 支；村落 homestay 床位有限。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "low",
+          "intensity.daysMin": "medium",
+          "intensity.maxAltitudeM": "medium",
+          "permit.requirements": "low",
+          "logistics.camps": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "goechala",
+      "name": "果伊查拉 Goechala",
+      "aliases": [
+        "Goecha La Trek",
+        "Goechala Trek",
+        "Dzongri Goechala Trek",
+        "戈查拉",
+        "锡金果伊查拉"
+      ],
+      "location": {
+        "regionGroup": "南亚",
+        "province": "锡金邦 Sikkim",
+        "area": "西锡金 · Khangchendzonga 国家公园（Yuksom–Dzongri–Goecha La）",
+        "startPoint": "Yuksom",
+        "endPoint": "Yuksom"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "锡金最经典的观山线，从 Yuksom 上 Dzongri，直抵干城章嘉脚下的 Goecha La 观景点"
+      },
+      "intensity": {
+        "distanceKm": 90,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 9,
+        "daysMax": 11,
+        "maxAltitudeM": 4600,
+        "difficulty": 4,
+        "difficultyRationale": "9-11 天、约 90 公里往返，从 Yuksom（1,780 m）一路抬到 4,600 m 的观景点，Dzongri 之后连续四个晚上在 3,900-4,200 m 过夜。单日爬升常在 800-1,000 m，最后一天凌晨 2-3 点出发、往返 12 小时。没有技术攀爬，但海拔、低温与雾雪让完成率明显低于里程给人的印象。",
+        "acclimatizationDays": 1
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 1780,
+          "maxAltM": 1780,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Yuksom",
+          "note": "从 NJP/Bagdogra 车行约 145 公里、7 小时"
+        },
+        {
+          "day": 2,
+          "campAltM": 2235,
+          "maxAltM": 2350,
+          "distanceKm": 8,
+          "ascentM": 500,
+          "campName": "Sachen",
+          "note": "经 Tshoka 方向的林道，7 小时"
+        },
+        {
+          "day": 3,
+          "campAltM": 3647,
+          "maxAltM": 3647,
+          "distanceKm": 8,
+          "ascentM": 950,
+          "campName": "Tsoka",
+          "note": "本段最大爬升日，进入国家公园核心区"
+        },
+        {
+          "day": 4,
+          "campAltM": 3985,
+          "maxAltM": 4100,
+          "distanceKm": 9,
+          "ascentM": 600,
+          "campName": "Dzongri",
+          "note": "经 Phedang（约 3,700 m）"
+        },
+        {
+          "day": 5,
+          "campAltM": 3958,
+          "maxAltM": 4150,
+          "distanceKm": 8,
+          "ascentM": 400,
+          "campName": "Thansing",
+          "note": "清晨登 Dzongri Top 看日照金山，再侧切到 Thansing"
+        },
+        {
+          "day": 6,
+          "campAltM": 4159,
+          "maxAltM": 4159,
+          "distanceKm": 6,
+          "ascentM": 250,
+          "campName": "Lamuney",
+          "note": "短日拉高营地，为次日冲顶铺垫"
+        },
+        {
+          "day": 7,
+          "campAltM": 3713,
+          "maxAltM": 4600,
+          "distanceKm": 12,
+          "ascentM": 450,
+          "campName": "Kokchurang",
+          "note": "凌晨出发经 Samiti Lake 到观景点，往返 12 小时"
+        },
+        {
+          "day": 8,
+          "campAltM": 3647,
+          "maxAltM": 3713,
+          "distanceKm": 14,
+          "ascentM": 200,
+          "campName": "Tsoka",
+          "note": "下撤日"
+        },
+        {
+          "day": 9,
+          "campAltM": 1780,
+          "maxAltM": 3647,
+          "distanceKm": 16,
+          "ascentM": 150,
+          "campName": "Yuksom",
+          "note": "长下撤，9 小时"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          3,
+          9
+        ],
+        "closedMonths": [
+          1,
+          2,
+          6,
+          7,
+          8,
+          12
+        ],
+        "note": "最佳窗口是 4-5 月与 9 月下旬-11 月：天空通透、杜鹃或秋色最好。6-8 月季风带来雨雾与低海拔水蛭，观景点大概率白墙；12-2 月大雪，垭口与营地常不可达，多数队伍停运。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Khangchendzonga 国家公园入园费",
+          "森林检查站登记",
+          "Sikkim Restricted Area Permit（外国游客）",
+          "徒步许可（外国游客）"
+        ],
+        "how": "所有人出发前都要在 Yuksom 的森林检查站登记，交照片与带照片的身份证件原件，并缴 Khangchendzonga 国家公园门票；外国游客另需 Sikkim Restricted Area Permit 与徒步许可，只能通过注册的锡金旅行社办理，通常 2-3 天出证。实际操作中几乎所有队伍都走注册 agency（配向导、厨师、背夫或牦牛）。",
+        "guideRequired": "required",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "Khangchendzonga 国家公园门票",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "Yuksom 森林检查站",
+            "leadTime": "出发前现场办理",
+            "materials": [
+              "带照片的身份证件原件",
+              "护照尺寸照片"
+            ],
+            "ageLimit": null,
+            "note": "所有可访问来源都只写「需缴国家公园门票」，未给金额，故不填。",
+            "sourceUrl": "https://breeziah.com/destinations/sikkim/goechala-trek"
+          },
+          {
+            "name": "森林检查站登记",
+            "mandatory": true,
+            "free": true,
+            "cost": "免费（登记本身不收费）",
+            "where": "Yuksom 森林检查站",
+            "leadTime": "出发当日，需本人到场",
+            "materials": [
+              "护照原件",
+              "照片",
+              "行程与团队名单"
+            ],
+            "ageLimit": null,
+            "note": "登记与门票是两道手续，登记不收费但缺一不可；回程也要销号。",
+            "sourceUrl": "https://breeziah.com/destinations/sikkim/goechala-trek"
+          },
+          {
+            "name": "Sikkim Restricted Area Permit（外国游客）",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "由注册锡金旅行社代办（一般经 Gangtok 或 Bagdogra 入境时办理）",
+            "leadTime": "2-3 天",
+            "materials": [
+              "护照原件",
+              "印度签证",
+              "证件照",
+              "旅行社行程单"
+            ],
+            "ageLimit": null,
+            "note": "锡金属限制区，外国游客进州即需此证；费用未查到官方口径。",
+            "sourceUrl": "https://breeziah.com/destinations/sikkim/goechala-trek"
+          },
+          {
+            "name": "徒步许可（trekking permit，外国游客）",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "注册锡金旅行社代办",
+            "leadTime": "2-3 天",
+            "materials": [
+              "护照复印件",
+              "签证复印件",
+              "行程单",
+              "向导/背夫名单"
+            ],
+            "ageLimit": null,
+            "note": "需与注册 agency 绑定，自助徒步事实上不可行。",
+            "sourceUrl": "https://nakshiq.com/en/treks/goechala-trek"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，锡金州政府旅游部门与 India Tourism 页面无针对 Goechala/Khangchendzonga 国家公园的封闭公告；冬季与季风的不可进入属自然条件限制。",
+        "statusSourceUrl": "https://www.sikkim.gov.in/departments/tourism-civil-aviation-department",
+        "note": "许可的所有费用金额在可访问的官方页面上都缺失，全部记 null；实际报价通常打包在团费里。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 9,
+            "toDay": 30
+          },
+          "reason": "季风期连日雨雾，观景点常被云封；低海拔路段有水蛭，路径泥泞湿滑",
+          "sourceUrl": "https://nakshiq.com/en/treks/goechala-trek",
+          "scope": "Sachen 以下的低海拔林段与 Lamuney 以上的观景点"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 12,
+            "fromDay": 1,
+            "toMonth": 3,
+            "toDay": 31
+          },
+          "reason": "大雪封山，Dzongri 以上营地常不可达，多数运营商停运",
+          "sourceUrl": "https://breeziah.com/destinations/sikkim/goechala-trek",
+          "scope": "Dzongri 以上至 Goecha La"
+        },
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 1,
+            "fromDay": 1,
+            "toMonth": 12,
+            "toDay": 31
+          },
+          "reason": "Goecha La 垭口本体通常不对徒步者开放，常规行程只到 View Point 1（约 4,600 m）",
+          "sourceUrl": "https://breeziah.com/destinations/sikkim/goechala-trek",
+          "scope": "Goecha La 垭口"
+        }
+      ],
+      "access": {
+        "nearestCity": "Siliguri / New Jalpaiguri（NJP）",
+        "nearestAirport": "Bagdogra（IXB）",
+        "driveHoursFromCity": 7,
+        "selfDriveOk": false,
+        "charterNeeded": true,
+        "note": "Bagdogra 或 NJP 到 Yuksom 约 145 公里、6-7 小时山路（经 Pelling 约 4-5 小时），路况受季风塌方影响；外国游客还需先在入境点办锡金限制区许可。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Yuksom",
+            "altitudeM": 1780,
+            "water": "镇上自来水",
+            "condition": "徒步起点小镇，客栈与许可办理点，海拔低、湿热",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Sachen",
+            "altitudeM": 2235,
+            "water": "溪流，需过滤",
+            "condition": "林间营地/简易客栈，水蛭多（季风期）",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Tsoka",
+            "altitudeM": 3647,
+            "water": "村内溪流",
+            "condition": "进入国家公园核心区，有茶馆与检查点，夜冷",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Dzongri",
+            "altitudeM": 3985,
+            "water": "溪流",
+            "condition": "高海拔营地/茶馆，风大，是全线最重要的适应点",
+            "hasLodge": true
+          },
+          {
+            "day": 5,
+            "name": "Thansing",
+            "altitudeM": 3958,
+            "water": "溪流",
+            "condition": "牧场营地，视野开阔，夜温可至 -5℃",
+            "hasLodge": true
+          },
+          {
+            "day": 6,
+            "name": "Lamuney",
+            "altitudeM": 4159,
+            "water": "Samiti Lake 下游溪流，需处理",
+            "condition": "冲顶前哨营地，纯帐篷，凌晨出发",
+            "hasLodge": false
+          },
+          {
+            "day": 7,
+            "name": "Kokchurang",
+            "altitudeM": 3713,
+            "water": "溪流",
+            "condition": "下撤营地，有简易棚屋",
+            "hasLodge": true
+          },
+          {
+            "day": 8,
+            "name": "Tsoka",
+            "altitudeM": 3647,
+            "water": "村内溪流",
+            "condition": "回程休整",
+            "hasLodge": true
+          },
+          {
+            "day": 9,
+            "name": "Yuksom",
+            "altitudeM": 1780,
+            "water": "镇上自来水",
+            "condition": "出山，客栈可洗澡",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Yuksom 是唯一可靠补给点（气罐、干粮、租装备）；Sachen、Tsoka、Dzongri 只有茶馆小卖部，Lamuney 与 Kokchurang 无补给。",
+        "waterSources": "沿线溪流与 Samiti Lake 下游；4,000 米以上全部需过滤或煮沸，湖泊本身为圣湖，禁止洗涤。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Dzongri 原路下撤至 Tsoka–Sachen–Yuksom（2 天）",
+          "Lamuney 放弃冲顶，退回 Kokchurang–Tsoka",
+          "Thansing 侧切回 Dzongri 主路",
+          "Yuksom 有公路，可当日撤回 Pelling 或 Gangtok"
+        ],
+        "nearestHospital": "Yuksom 初级卫生中心（PHC）；重伤需转 Gangtok 的 STNM 医院",
+        "rescueNote": "国家公园内无直升机起降点，救援靠人力担架与马匹下撤到 Yuksom，通常需 1 天以上；保险须含 4,500 米以上徒步与搜救。",
+        "satelliteRequired": false,
+        "signalCoverage": "Yuksom 之后基本无手机信号（10 天行程约 8 天无网），Dzongri 偶有微弱信号。"
+      },
+      "experience": {
+        "highlights": [
+          "Dzongri Top 看干城章嘉日照金山",
+          "Samiti Lake 的冰川湖与倒影",
+          "Goecha La 观景点正对干城章嘉南壁与 Pandim",
+          "Tsoka 与 Dzongri 之间的高山杜鹃林（4-5 月）"
+        ],
+        "photographySpots": [
+          "Dzongri Top 日出（约 4,150 m）",
+          "Samiti Lake 清晨无风时的倒影",
+          "观景点看 Kanchenjunga 与 Kabru 群峰",
+          "Thansing 牧场的星空"
+        ],
+        "gearEssential": [
+          "-10℃ 睡袋",
+          "防水登山鞋与绑腿（水蛭/泥）",
+          "登山杖",
+          "头灯（凌晨冲顶）",
+          "防风硬壳",
+          "净水器"
+        ],
+        "suitableFor": [
+          "能连续走 8-10 天的人",
+          "想看 8,000 米级雪山但不想上技术路线",
+          "4-5 月或 10-11 月有假"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Tourism & Civil Aviation Department — Government of Sikkim",
+            "url": "https://www.sikkim.gov.in/departments/tourism-civil-aviation-department",
+            "site": "Government of Sikkim",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Government of Sikkim — Official Portal",
+            "url": "https://www.sikkim.gov.in/",
+            "site": "Government of Sikkim",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Sikkim — Incredible India",
+            "url": "https://www.incredibleindia.gov.in/en/sikkim",
+            "site": "Ministry of Tourism, Government of India",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Gangtok — Incredible India",
+            "url": "https://www.incredibleindia.gov.in/en/sikkim/gangtok",
+            "site": "Ministry of Tourism, Government of India",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Goechala Trek — Itinerary, Altitude & Cost",
+            "url": "https://www.himalayanhikers.in/goechala-trek/",
+            "site": "Himalayan Hikers",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Goechala Trek — 10-Day Hard Trek, Max 4,940 m",
+            "url": "https://nakshiq.com/en/treks/goechala-trek",
+            "site": "Naksh IQ",
+            "type": "攻略集合站",
+            "publishedAt": "2026-11-01",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Goechala Trek: Route, Itinerary, Best Time and Permits",
+            "url": "https://breeziah.com/destinations/sikkim/goechala-trek",
+            "site": "Breeziah Travel",
+            "type": "攻略集合站",
+            "publishedAt": "2026-11-10",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Yuksom Dzongri Goechala Trek Guide",
+            "url": "https://ontravel.in/yuksom-dzongri-goechala-trek-guide",
+            "site": "OnTravel",
+            "type": "个人游记",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "里程有两个口径：约 90 km（两家）与 80 km（一家商业行程），取较一致与较保守的 90 km。天数 9-11 天，与 10 天主流行程吻合。最高点存在三层口径：多数队伍实际抵达的观景点 4,600-4,650 m、个别行程写的 4,619 m、以及 Goecha La 垭口本体约 4,940 m；本库取观景点约 4,600 m，并在 windows 里标注垭口本身通常不对徒步者开放。许可费用在所有可访问来源里都没有金额，全部记 null。",
+        "crowdLevel": "moderate",
+        "crowdNote": "4-5 月与 10-11 月 Dzongri 营地每天数十人，Tsoka 与 Yuksom 的客栈旺季需预订；比印度主流商业线（如 Hampta）人少但不算清静。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "medium",
+          "intensity.maxAltitudeM": "medium",
+          "permit.requirements": "low",
+          "permit.status": "medium",
+          "logistics.camps": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "hampta-pass",
+      "name": "哈姆普塔垭口 Hampta Pass",
+      "aliases": [
+        "Hampta Pass Trek",
+        "Hamta Pass",
+        "哈姆塔垭口",
+        "Hampta Pass Crossover"
+      ],
+      "location": {
+        "regionGroup": "南亚",
+        "province": "喜马偕尔邦 Himachal Pradesh",
+        "area": "Kullu 谷 Manali 侧 · Jobra–Chika–Balu ka Ghera–Hampta Pass–Chatru",
+        "startPoint": "Jobra",
+        "endPoint": "Chatru"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "马纳利出发的 4-5 天穿越，从 Kullu 的绿谷翻 4,300 米垭口落进 Lahaul 荒谷"
+      },
+      "intensity": {
+        "distanceKm": 26,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 4,
+        "daysMax": 5,
+        "maxAltitudeM": 4310,
+        "difficulty": 2,
+        "difficultyRationale": "4-5 天、约 26 公里，日均 4-7 小时，从 Jobra 的 2,900 米级营地抬到 4,270-4,310 米的垭口，落差不大。真正的消耗在第三天：翻垭口那天要走 8-10 小时，碎石坡加雪面，下降段很陡。整体是印度商业线里最温和的高原入门线，但 Balu ka Ghera 夜间低温与季风初期的降雨仍需认真装备。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 3078,
+          "maxAltM": 3078,
+          "distanceKm": 3,
+          "ascentM": 200,
+          "campName": "Chika",
+          "note": "Manali 车行 22 公里到 Jobra，步行 1-2 小时进草甸"
+        },
+        {
+          "day": 2,
+          "campAltM": 3783,
+          "maxAltM": 3783,
+          "distanceKm": 7,
+          "ascentM": 700,
+          "campName": "Balu ka Ghera",
+          "note": "沿 Rani 河上行，营地是河滩草地"
+        },
+        {
+          "day": 3,
+          "campAltM": 3735,
+          "maxAltM": 4310,
+          "distanceKm": 8,
+          "ascentM": 600,
+          "campName": "Shea Goru",
+          "note": "翻 Hampta Pass（4,270-4,310 m），6-7 小时，雪季需冰爪"
+        },
+        {
+          "day": 4,
+          "campAltM": 3350,
+          "maxAltM": 4300,
+          "distanceKm": 8,
+          "ascentM": 100,
+          "campName": "Chatru",
+          "note": "下到 Chandra 河谷公路，可加去 Chandratal（约 4,300 m）"
+        },
+        {
+          "day": 5,
+          "campAltM": null,
+          "maxAltM": 4114,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Manali",
+          "note": "经 Atal Tunnel（4,114 m）车回 Manali，156 公里、5-6 小时"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "closedMonths": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "note": "运营窗口大致 6 月中到 10 月初：7-9 月草甸最绿、垭口无雪；10 月天晴但夜冷、初雪可能封垭口。11 月到次年 4 月垭口积雪、Jobra 以上公路常封闭。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "森林/旅游部门检查站登记",
+          "营地许可",
+          "外国人许可（另收费）"
+        ],
+        "how": "徒步起点 Jobra 附近的 Jobri nullah 检查站要登记并按人缴一笔小额费用；2025 年起 Manali 森林管理方还要求办露营许可，营地必须离溪流 25 米以上。外国游客另有一档许可费。",
+        "guideRequired": "recommended",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "森林/旅游部门检查站登记费",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "Jobra 附近的 Jobri nullah 检查站",
+            "leadTime": "出发当日现场办理",
+            "materials": [
+              "身份证件",
+              "团队名单"
+            ],
+            "ageLimit": null,
+            "note": "来源只写「按人收取小额费用」，未给金额，故不填。",
+            "sourceUrl": "https://trekverse.in/blog/hampta-pass-trek-guide"
+          },
+          {
+            "name": "露营许可（2025 年起）",
+            "mandatory": true,
+            "free": null,
+            "cost": null,
+            "where": "Manali 森林管理方",
+            "leadTime": "随行程由运营方办理",
+            "materials": [
+              "营地清单",
+              "团队名单"
+            ],
+            "ageLimit": null,
+            "note": "营地须离溪流至少 25 米；费用未查到。",
+            "sourceUrl": "https://trekverse.in/blog/hampta-pass-trek-guide"
+          },
+          {
+            "name": "外国人许可费",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "Jobra 检查站",
+            "leadTime": "现场办理",
+            "materials": [
+              "护照",
+              "签证"
+            ],
+            "ageLimit": null,
+            "note": "来源只说外国游客另收许可费，未给金额。",
+            "sourceUrl": "https://trekverse.in/blog/hampta-pass-trek-guide"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，没有可访问的喜马偕尔邦官方页面发布 Hampta Pass 的封闭通告（邦旅游局与森林部门站点在本环境不可达，未能交叉核对）。11 月至次年 4 月的不可进入由积雪与公路封闭造成。",
+        "statusSourceUrl": "https://www.himalayanhikers.in/hampta-pass-trek/",
+        "note": "所有许可金额都查不到官方口径，全部 null。喜马偕尔邦政府站点（himachaltourism.gov.in、hpforest.nic.in）在本次调研中不可访问，是这条路线最大的证据缺口。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "季风降雨集中，Rani 河水位上涨、路径泥泞，Jobra 公路段有塌方与封路风险",
+          "sourceUrl": "https://www.himalayanhikers.in/hampta-pass-trek/",
+          "scope": "Jobra 至 Balu ka Ghera 河谷段"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 4,
+            "toDay": 30
+          },
+          "reason": "垭口积雪、Jobra 以上林道封闭，商业队停运",
+          "sourceUrl": "https://trekverse.in/blog/hampta-pass-trek-guide",
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Manali",
+        "nearestAirport": "Bhuntar（KUU，Kullu 机场）；国际段一般走 Chandigarh 或 Delhi",
+        "driveHoursFromCity": 1,
+        "selfDriveOk": false,
+        "charterNeeded": true,
+        "note": "Manali 到 Jobra 约 22 公里、1 小时，需包吉普或出租；出路 Chatru 在 Chandra 河谷，经 Atal Tunnel（4,114 m）回 Manali 约 156 公里、5-6 小时。德里到 Manali 夜巴 12-14 小时。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Chika",
+            "altitudeM": 3078,
+            "water": "Rani 河支流，需过滤",
+            "condition": "草甸营地，牧草与灌木，夜间凉",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Balu ka Ghera",
+            "altitudeM": 3783,
+            "water": "Rani 河上游，冰冷，需过滤",
+            "condition": "河滩草地营地，夜间可至 0℃ 以下，无遮蔽",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Shea Goru",
+            "altitudeM": 3735,
+            "water": "融雪溪流",
+            "condition": "Lahaul 侧营地，风大、地表多碎石",
+            "hasLodge": false
+          },
+          {
+            "day": 4,
+            "name": "Chatru",
+            "altitudeM": 3350,
+            "water": "Chandra 河，泥沙多，需沉淀过滤",
+            "condition": "公路边小店与茶馆，可搭车",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Manali 是唯一补给点；Jobra 与 Chatru 只有小卖部（饼干、茶、方便面），Chika 以上无补给。",
+        "waterSources": "Rani 河及其支流、Shea Goru 的融雪溪、Chandra 河；上游可取但全线建议过滤，Chatru 的 Chandra 河水含大量冰川泥沙。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Balu ka Ghera 放弃翻垭口，原路退回 Chika–Jobra（1 天）",
+          "Shea Goru 直接下到 Chatru 公路（3-4 小时），可搭车",
+          "Chatru 有公路，经 Atal Tunnel 回 Manali",
+          "垭口雪崩风险高时改走 Jobra 原路"
+        ],
+        "nearestHospital": "Manali 镇内医院；重伤转 Kullu 或 Chandigarh",
+        "rescueNote": "垭口两侧无直升机起降条件，救援靠背夫与马匹下撤到 Jobra 或 Chatru 公路；保险需含 4,000 米以上徒步。",
+        "satelliteRequired": false,
+        "signalCoverage": "Jobra 以上基本无信号，垭口与 Shea Goru 无覆盖；Chatru 有微弱信号。"
+      },
+      "experience": {
+        "highlights": [
+          "一天之内从 Kullu 的森林草甸走进 Lahaul 的裸岩荒漠",
+          "Hampta Pass 垭口两侧的强烈地貌对比",
+          "Chandratal 月牙湖（行程常加一天）",
+          "经 Atal Tunnel 穿越 Rohtang 山体回 Manali"
+        ],
+        "photographySpots": [
+          "垭口回望 Kullu 侧的绿色河谷",
+          "Balu ka Ghera 的河滩与雪峰",
+          "Chandratal 湖岸",
+          "Shea Goru 的 Lahaul 荒漠谷"
+        ],
+        "gearEssential": [
+          "防水登山鞋",
+          "登山杖",
+          "0℃ 睡袋",
+          "防风硬壳",
+          "保暖中层",
+          "防晒"
+        ],
+        "suitableFor": [
+          "第一次走高海拔线的人",
+          "只有 5-6 天假",
+          "想体验地貌切换而非技术攀登"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Atal Bihari Vajpayee Institute of Mountaineering and Allied Sports, Manali",
+            "url": "https://abvimas.org/",
+            "site": "ABVIMAS（Government of Himachal Pradesh）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Himachal Pradesh — Incredible India",
+            "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh",
+            "site": "Ministry of Tourism, Government of India",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Manali — Incredible India",
+            "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/manali",
+            "site": "Ministry of Tourism, Government of India",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Kullu — Incredible India",
+            "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/kullu",
+            "site": "Ministry of Tourism, Government of India",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Rohtang Pass — Incredible India",
+            "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/manali/rohtang-pass",
+            "site": "Ministry of Tourism, Government of India",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Hampta Pass Trek — Itinerary, Altitude & Cost",
+            "url": "https://www.himalayanhikers.in/hampta-pass-trek/",
+            "site": "Himalayan Hikers",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Hampta Pass Trek Guide 2026: From Kullu's Green to Lahaul",
+            "url": "https://trekverse.in/blog/hampta-pass-trek-guide",
+            "site": "Trekverse",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Hampta Pass Trek 2026 — Manali Treks",
+            "url": "https://www.travelhimalayas.in/trekking/manali-treks/hampta-pass-trek.html",
+            "site": "Travel Himalayas",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "这条线的官方证据最薄：喜马偕尔邦旅游局（himachaltourism.gov.in）、邦森林部门（hpforest.nic.in）与 HPTDC 站点在本环境全部不可达，能用的官方来源只有马纳利的国家登山学院与 India Tourism 的邦/市/县页面，而它们都不描述 Hampta Pass 本身，也不给许可金额。里程有两种口径 23 km 与 26 km（同一家行程页前后不一致），取 26 km。垭口高度 4,270 m（两家）与 4,310 m（一家）并存，取 4,310 m 作为最高点并在 note 说明差异。营地海拔 Chika 3,078（或 3,100）、Balu ka Ghera 3,783（或 3,600）、Shea Goru 3,735，来源间有 100-200 米出入。",
+        "crowdLevel": "many",
+        "crowdNote": "印度最热门的 5 天商业线之一，6-9 月 Jobra 与 Chika 每天数百人，营地要抢位置；10 月明显清静。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "low",
+        "fieldConfidence": {
+          "intensity.distanceKm": "low",
+          "intensity.maxAltitudeM": "medium",
+          "permit.requirements": "low",
+          "permit.status": "low",
+          "logistics.camps": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "k2-base-camp",
+      "name": "K2 大本营 K2 Base Camp",
+      "aliases": [
+        "K2 Base Camp Trek",
+        "K2 BC Trek",
+        "Concordia Trek",
+        "K2 大本营徒步",
+        "Baltoro Glacier Trek"
+      ],
+      "location": {
+        "regionGroup": "南亚",
+        "province": "吉尔吉特-巴尔蒂斯坦 Gilgit-Baltistan",
+        "area": "Shigar 区 · CKNP 核心区（Askole–Baltoro 冰川–Concordia–K2 BC）",
+        "startPoint": "Askole",
+        "endPoint": "Askole"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "沿巴尔托洛冰川上溯到 Concordia，在 8,000 米群峰环抱中往返 K2 大本营"
+      },
+      "intensity": {
+        "distanceKm": 160,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 12,
+        "daysMax": 16,
+        "maxAltitudeM": 5150,
+        "difficulty": 5,
+        "difficultyRationale": "徒步 12-16 天、往返约 160 公里，从 Askole（3,000 m）一路抬到 K2 大本营（5,150 m），连续六晚在 3,900-4,600 m 的冰川营地过夜。路线不需要绳索技术，但每天 6-8 小时在冰碛、冰面与碎石上走，负重由背夫承担、个人仍需背 10-15 kg 日包。Core Zone 禁止独行、必须持证向导，任何伤病都意味着 4 天以上的撤离路程。",
+        "acclimatizationDays": 2
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 2228,
+          "maxAltM": 2228,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Skardu",
+          "note": "办许可、雇背夫与向导；伊斯兰堡飞 Skardu 约 75 分钟，公路 18-22 小时"
+        },
+        {
+          "day": 2,
+          "campAltM": 3000,
+          "maxAltM": 3000,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Askole",
+          "note": "吉普 6-10 小时，公路在此结束"
+        },
+        {
+          "day": 3,
+          "campAltM": 3150,
+          "maxAltM": 3150,
+          "distanceKm": 17,
+          "ascentM": 250,
+          "campName": "Jhola",
+          "note": "沿 Braldu 河谷，6-7 小时"
+        },
+        {
+          "day": 4,
+          "campAltM": 3350,
+          "maxAltM": 3350,
+          "distanceKm": 12,
+          "ascentM": 300,
+          "campName": "Paiyu",
+          "note": "Baltoro 冰川末端前最后一个有植被的营地"
+        },
+        {
+          "day": 5,
+          "campAltM": 3350,
+          "maxAltM": 3500,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Paiyu（适应日）",
+          "note": "休整一天，为冰川段铺垫"
+        },
+        {
+          "day": 6,
+          "campAltM": 3930,
+          "maxAltM": 3930,
+          "distanceKm": 15,
+          "ascentM": 600,
+          "campName": "Khoburtse",
+          "note": "上冰川侧碛，路径碎石松动"
+        },
+        {
+          "day": 7,
+          "campAltM": 4100,
+          "maxAltM": 4130,
+          "distanceKm": 12,
+          "ascentM": 250,
+          "campName": "Urdukas",
+          "note": "冰川旁草坡营地，看 Cathedral 群峰"
+        },
+        {
+          "day": 8,
+          "campAltM": 4380,
+          "maxAltM": 4380,
+          "distanceKm": 14,
+          "ascentM": 300,
+          "campName": "Goro II",
+          "note": "全程在冰面上走，午后强风"
+        },
+        {
+          "day": 9,
+          "campAltM": 4600,
+          "maxAltM": 4600,
+          "distanceKm": 12,
+          "ascentM": 250,
+          "campName": "Concordia",
+          "note": "Baltoro 与 Godwin-Austen 冰川交汇处，K2、Broad Peak、Gasherbrum 环绕"
+        },
+        {
+          "day": 10,
+          "campAltM": 5150,
+          "maxAltM": 5150,
+          "distanceKm": 16,
+          "ascentM": 550,
+          "campName": "K2 Base Camp",
+          "note": "轻装往返，单程 3-4 小时，到 Gilkey Memorial"
+        },
+        {
+          "day": 11,
+          "campAltM": 4600,
+          "maxAltM": 5150,
+          "distanceKm": 16,
+          "ascentM": 200,
+          "campName": "Concordia",
+          "note": "回撤"
+        },
+        {
+          "day": 12,
+          "campAltM": 4100,
+          "maxAltM": 4600,
+          "distanceKm": 26,
+          "ascentM": 150,
+          "campName": "Urdukas",
+          "note": "长日回撤"
+        },
+        {
+          "day": 13,
+          "campAltM": 3350,
+          "maxAltM": 4100,
+          "distanceKm": 24,
+          "ascentM": 100,
+          "campName": "Paiyu",
+          "note": ""
+        },
+        {
+          "day": 14,
+          "campAltM": 3000,
+          "maxAltM": 3350,
+          "distanceKm": 29,
+          "ascentM": 100,
+          "campName": "Askole",
+          "note": "出山，次日吉普回 Skardu"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8
+        ],
+        "okMonths": [
+          6,
+          9
+        ],
+        "closedMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11,
+          12
+        ],
+        "note": "窗口只有 6 月底到 8 月初：Askole 的吉普路要在融雪后抢通，9 月起冰川营地开始封冻。7-8 月也是喀喇昆仑的季风边缘，午后云与短时降水多，但白天最长。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "限制区徒步许可（Restricted Area Trekking Permit）",
+          "CKNP 国家公园许可与园费",
+          "持证向导/注册背夫"
+        ],
+        "how": "限制区徒步许可由伊斯兰堡的旅游部（Ministry of Tourism）签发，多数国籍约 USD 50/人；进 CKNP 核心区还要在 Skardu 的 Sadpara Road 公园办公室或 Askole/Hushe 检查站办 CKNP 徒步许可并缴园费（外国徒步者约 PKR 2,000/次，巴基斯坦人半价）。Core Zone 禁止独行：至少 1 名注册背夫，3 人以上必须有注册向导。",
+        "guideRequired": "required",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "限制区徒步许可（Restricted Area Trekking Permit）",
+            "mandatory": true,
+            "free": false,
+            "cost": "约 USD 50/人（多数国籍；以旅游部当期费率为准）",
+            "where": "伊斯兰堡 Ministry of Tourism；一般由注册运营商代办",
+            "leadTime": "建议提前 2-4 周",
+            "materials": [
+              "护照复印件",
+              "签证复印件",
+              "行程与团队名单",
+              "向导/运营商资料"
+            ],
+            "ageLimit": null,
+            "note": "费率随国籍与政策调整，2026 年未见新的官方费率表。",
+            "sourceUrl": "https://www.passagetopakistan.pk/k2-base-camp-trek-a-complete-guide-for-international-trekkers/"
+          },
+          {
+            "name": "CKNP 国家公园许可与园费",
+            "mandatory": true,
+            "free": false,
+            "cost": "外国徒步者约 PKR 2,000/人/次；巴基斯坦人半价。许可本身免费",
+            "where": "Skardu 的 Sadpara Road 公园办公室，或 Askole／Hushe 检查站",
+            "leadTime": "现场办理，随团队行程",
+            "materials": [
+              "护照复印件",
+              "许可申请单",
+              "团队名单"
+            ],
+            "ageLimit": null,
+            "note": "cknp.org 是带联盟链接的商业站，费率数字需以公园办公室现场为准。",
+            "sourceUrl": "https://cknp.org/visiting-cknp-permits-season-logistics/"
+          },
+          {
+            "name": "持证向导与注册背夫",
+            "mandatory": true,
+            "free": false,
+            "cost": "含在团队报价内（16 天团常见 USD 2,500-4,500/人）",
+            "where": "Skardu 的注册运营商",
+            "leadTime": "随许可一并安排",
+            "materials": [
+              "护照复印件",
+              "保险单（含直升机救援）"
+            ],
+            "ageLimit": null,
+            "note": "Core Zone 明令禁止独行；Gondogoro La 等技术垭口还需 Alpine Club of Pakistan 认证向导。",
+            "sourceUrl": "https://cknp.org/visiting-cknp-permits-season-logistics/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，巴基斯坦旅游部与 Gilgit-Baltistan 官方页面无针对 CKNP 核心区或 K2 大本营线的封闭公告；10 月至次年 5 月的不可进入属季节条件，不是行政封闭。",
+        "statusSourceUrl": "https://tourism.gov.pk/",
+        "note": "许可与园费之外，救援成本必须单列：直升机约 USD 6,000-10,000/飞行小时且须先付款。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "冰川融水最强，冰面裂缝与融水沟增多；午后云雨影响 Skardu 航班与直升机救援",
+          "sourceUrl": "https://cknp.org/visiting-cknp-permits-season-logistics/",
+          "scope": "Baltoro 冰川段与 Skardu 航班"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 10,
+            "fromDay": 1,
+            "toMonth": 5,
+            "toDay": 31
+          },
+          "reason": "Askole 吉普路封闭、营地封冻，全线停运",
+          "sourceUrl": "https://www.elhamasia.com/trips/k2-base-camp-trek",
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Skardu",
+        "nearestAirport": "Skardu（KDU）；国际段经伊斯兰堡（ISB）",
+        "driveHoursFromCity": 8,
+        "selfDriveOk": false,
+        "charterNeeded": true,
+        "note": "伊斯兰堡—Skardu 航班约 75 分钟但常因天气取消，应留 2 天缓冲；改走公路 18-22 小时（经 Chilas）。Skardu—Askole 只能包吉普，6-10 小时，路况随融雪与塌方变化。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Skardu",
+            "altitudeM": 2228,
+            "water": "城镇自来水",
+            "condition": "办许可与雇团队的后方基地，有客栈、医院与机场",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Askole",
+            "altitudeM": 3000,
+            "water": "Braldu 河与村内水渠",
+            "condition": "公路尽头村庄，有简易客栈与检查站",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Jhola",
+            "altitudeM": 3150,
+            "water": "Braldu 河，含泥沙需过滤",
+            "condition": "河滩营地，有柳树遮蔽",
+            "hasLodge": false
+          },
+          {
+            "day": 4,
+            "name": "Paiyu",
+            "altitudeM": 3350,
+            "water": "冰川融水溪流",
+            "condition": "冰川前最后一个有草的营地，风大",
+            "hasLodge": false
+          },
+          {
+            "day": 6,
+            "name": "Khoburtse",
+            "altitudeM": 3930,
+            "water": "融水溪，需处理",
+            "condition": "侧碛上的碎石营地，不平整",
+            "hasLodge": false
+          },
+          {
+            "day": 7,
+            "name": "Urdukas",
+            "altitudeM": 4100,
+            "water": "冰川融水",
+            "condition": "冰川旁草坡，是全线最舒服的高营",
+            "hasLodge": false
+          },
+          {
+            "day": 8,
+            "name": "Goro II",
+            "altitudeM": 4380,
+            "water": "冰面融水，必须处理",
+            "condition": "冰面上的营地，夜间极冷、午后强风",
+            "hasLodge": false
+          },
+          {
+            "day": 9,
+            "name": "Concordia",
+            "altitudeM": 4600,
+            "water": "冰川融水",
+            "condition": "两条冰川交汇的碎石平地，K2 与 Broad Peak 正对",
+            "hasLodge": false
+          },
+          {
+            "day": 10,
+            "name": "K2 Base Camp",
+            "altitudeM": 5150,
+            "water": "冰川融水，需煮沸",
+            "condition": "冰碛上的临时营地，只住一晚，风极大",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "Skardu 是唯一补给点（气罐、干粮、药品、租装备），Askole 可补面粉与鸡蛋；Jhola 以上无任何补给，全部靠背夫驮运。",
+        "waterSources": "Braldu 河、Baltoro 冰川融水；全线必须过滤或煮沸，冰川融水含细沙，需先沉淀。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Concordia 沿 Baltoro 原路下撤 Urdukas–Paiyu–Askole（4-5 天）",
+          "Gondogoro La 版本遇封路时改回 Baltoro 原路",
+          "Paiyu 或 Askole 有村庄与吉普，可回 Skardu",
+          "Skardu 有机场，可安排直升机或固定翼撤离"
+        ],
+        "nearestHospital": "Skardu 的 DHQ Hospital；重伤转伊斯兰堡",
+        "rescueNote": "过 Paju 后离公路至少 4 天，直升机从 Skardu 调机，费用约 USD 6,000-10,000/飞行小时且须先付款；保险必须明确覆盖 5,000 米以上徒步与直升机救援。",
+        "satelliteRequired": true,
+        "signalCoverage": "Askole 之后完全无手机信号；Skardu 以 Zong 覆盖最好。"
+      },
+      "experience": {
+        "highlights": [
+          "Concordia 的 8,000 米群峰全景：K2、Broad Peak、Gasherbrum I/II",
+          "K2 大本营与 Gilkey Memorial",
+          "Baltoro 冰川上的冰塔与冰面行走",
+          "Urdukas 看 Cathedral 峰群日落"
+        ],
+        "photographySpots": [
+          "Concordia 看 K2 的日照金山",
+          "K2 BC 的 Gilkey Memorial",
+          "Urdukas 的 Cathedral 群峰",
+          "Goro II 的冰面与裂缝"
+        ],
+        "gearEssential": [
+          "-20℃ 睡袋",
+          "冰爪（Gondogoro 版必需）",
+          "高帮防水靴",
+          "登山杖",
+          "雪镜",
+          "防晒",
+          "净水器"
+        ],
+        "suitableFor": [
+          "有 2 周以上高原徒步经验的人",
+          "想看喀喇昆仑 8,000 米群峰",
+          "能接受简陋营地与长距离撤离"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Pakistan Tourism Development — Official Tourism Portal",
+            "url": "https://tourism.gov.pk/",
+            "site": "Government of Pakistan, Ministry of Tourism",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Government of Gilgit-Baltistan",
+            "url": "https://gilgitbaltistan.gov.pk/",
+            "site": "Government of Gilgit-Baltistan",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Visit Gilgit-Baltistan — Tourism Department",
+            "url": "http://visitgilgitbaltistan.gov.pk/",
+            "site": "Tourism Department, Government of Gilgit-Baltistan",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Visiting CKNP — Permits, Season & Logistics",
+            "url": "https://cknp.org/visiting-cknp-permits-season-logistics/",
+            "site": "CKNP.org",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "About CKNP",
+            "url": "https://cknp.org/about/",
+            "site": "CKNP.org",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "K2 Base Camp Trek — A Complete Guide for International Trekkers",
+            "url": "https://www.passagetopakistan.pk/k2-base-camp-trek-a-complete-guide-for-international-trekkers/",
+            "site": "Passage to Pakistan",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "K2 Base Camp Trek — 21-Day Itinerary",
+            "url": "https://www.elhamasia.com/trips/k2-base-camp-trek",
+            "site": "Elham Asia",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "K2 & Gondogoro La Trek — 23-Day Itinerary",
+            "url": "https://www.elhamasia.com/trips/k2-gondogoro-la-trek",
+            "site": "Elham Asia",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "cknp.org 自称「我们在 Skardu Sadpara Road 的办公室」，但页脚有 Operators / List Your Operator / Affiliate Disclosure，是带销售联盟的商业站，只能按商业俱乐部计，不作官方。真正的官方来源（旅游部、GB 政府、GB 旅游局）只给区域与产品层面的表述，没有 K2 线的许可费率表，因此园费与 USD 50 的限制区许可费都来自商业站，可信度打折。里程 160 km 只有一家给往返口径，其余只给天数；天数为徒步 12-16 天（不含伊斯兰堡进出）。K2 BC 5,150 m 与 Concordia 4,600 m 三家一致。Gondogoro La 版（5,585 m、23 天）在 note 中提及但不计入本条的强度字段。",
+        "crowdLevel": "few",
+        "crowdNote": "旺季整个 Baltoro 走廊每天约 100-200 名徒步者，Concordia 营地可同时有 5-10 支队伍；比 EBC 少一个数量级。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "low",
+          "intensity.daysMin": "medium",
+          "permit.requirements": "low",
+          "permit.status": "low",
+          "logistics.camps": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "ala-kul",
+      "name": "阿拉库尔湖 Ala-Kul",
+      "aliases": [
+        "Ala-Kul Trek",
+        "Alakul Lake Trek",
+        "Ala Kol",
+        "阿拉库尔湖徒步",
+        "Ala-Kul Lake"
+      ],
+      "location": {
+        "regionGroup": "其他",
+        "province": "伊塞克湖州 Issyk-Kul",
+        "area": "Karakol 谷 · Karakol 国家公园（Karakol–Sirota–Ala-Kul–Altyn-Arashan–Ak-Suu）",
+        "startPoint": "Karakol",
+        "endPoint": "Ak-Suu"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "吉尔吉斯最热门的 3 天环线：从 Karakol 谷翻 3,900 米垭口，经翡翠湖下到温泉谷"
+      },
+      "intensity": {
+        "distanceKm": 50,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 3,
+        "daysMax": 4,
+        "maxAltitudeM": 3900,
+        "difficulty": 3,
+        "difficultyRationale": "3 天、45-55 公里。第一天 12-15 公里、爬升约 900 米到 2,900 米的 Sirota 营地；第二天翻 3,860-3,900 米的 Ala-Kul 垭口，单日 14-16 公里、8-10 小时，下降 1,400 米到 Altyn-Arashan；第三天 18 公里出 Ak-Suu。垭口有碎石与残雪，7 月初仍建议带微钉，无技术攀爬但单日强度接近中等偏上。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 2900,
+          "maxAltM": 2900,
+          "distanceKm": 15,
+          "ascentM": 900,
+          "campName": "Sirota",
+          "note": "从 Karakol 谷国家公园大门（约 2,000 m）步行 12-15 公里、5-6 小时"
+        },
+        {
+          "day": 2,
+          "campAltM": 2500,
+          "maxAltM": 3900,
+          "distanceKm": 15,
+          "ascentM": 1000,
+          "campName": "Altyn-Arashan",
+          "note": "翻 Ala-Kul 垭口，经 Ala-Kul 湖（3,532-3,560 m），8-10 小时"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": 2500,
+          "distanceKm": 18,
+          "ascentM": 100,
+          "campName": "Ak-Suu",
+          "note": "沿谷下到 Ak-Suu 村，搭 marshrutka 回 Karakol"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8
+        ],
+        "okMonths": [
+          6,
+          9
+        ],
+        "closedMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11,
+          12
+        ],
+        "note": "窗口大致 7 月到 9 月中：7 月垭口仍有残雪、湖边有浮冰，8 月最稳；10 月到次年 5 月湖面封冻、垭口积雪，Altyn-Arashan 的毡房营地也大多歇业。6 月能走但雪况不稳。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Karakol 国家公园门票"
+        ],
+        "how": "在 Karakol 谷的国家公园入口买门票即可，无需其他许可；沿线可自由露营。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "Karakol 国家公园门票",
+            "mandatory": true,
+            "free": false,
+            "cost": "250 KGS/人（2023 年口径）；另有来源写约 500 KGS（约 6 美元），以入口现价为准",
+            "where": "Karakol 谷国家公园入口售票处",
+            "leadTime": "现场购买",
+            "materials": [
+              "现金（索姆）"
+            ],
+            "ageLimit": null,
+            "note": "两家写 250 som、一家写约 500 KGS，价差可能是 2023 年与 2026 年的调整，未查到官方费率表。",
+            "sourceUrl": "https://caravanistan.com/kyrgyzstan/things-to-do/trekking/karakol/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，吉尔吉斯旅游发展部站点无针对 Karakol 国家公园或 Ala-Kul 线的封闭公告；10 月至次年 5 月的不可进入属自然条件。",
+        "statusSourceUrl": "https://tourism.gov.kg/?lang=en",
+        "note": "全线唯一的行政手续就是公园门票，这是中亚路线里最省事的一条。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 10,
+            "fromDay": 1,
+            "toMonth": 5,
+            "toDay": 31
+          },
+          "reason": "湖面封冻、垭口积雪，Altyn-Arashan 的毡房营地多数停业",
+          "sourceUrl": "https://kyrgyzguides.com/treks/ala-kul/",
+          "scope": "全线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 6,
+            "toDay": 30
+          },
+          "reason": "垭口仍有残雪与硬冰，需微钉或冰爪；湖水冰冷不可涉",
+          "sourceUrl": "https://kyrgyzstanguides.com/ala-kul-lake-trek-guide/",
+          "scope": "Ala-Kul 垭口"
+        }
+      ],
+      "access": {
+        "nearestCity": "Karakol",
+        "nearestAirport": "Karakol（IKG，季节性）或比什凯克 Manas（FRU）",
+        "driveHoursFromCity": 0.5,
+        "selfDriveOk": false,
+        "charterNeeded": true,
+        "note": "Karakol 市区打车到谷口约 30 分钟、600-800 KGS。比什凯克到 Karakol 的 marshrutka 6-7 小时、500-600 KGS；出山在 Ak-Suu 村可搭 marshrutka 回 Karakol。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Sirota",
+            "altitudeM": 2900,
+            "water": "溪流，可直接取用但建议过滤",
+            "condition": "河谷草地营地，有牧民的毡房营地可借宿",
+            "hasLodge": true
+          },
+          {
+            "day": 1,
+            "name": "Ala-Kul 湖畔",
+            "altitudeM": 3532,
+            "water": "湖水与融雪",
+            "condition": "可选的高营，风大、夜温可至 0℃ 以下",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Altyn-Arashan",
+            "altitudeM": 2500,
+            "water": "温泉溪流",
+            "condition": "温泉谷，毡房客栈与帐篷营地，可泡温泉",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Ak-Suu",
+            "altitudeM": null,
+            "water": "村内自来水",
+            "condition": "公路边的村子，有 marshrutka 与杂货店",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Karakol 是唯一补给点（气罐、干粮、租装备）；Sirota 与 Altyn-Arashan 的毡房营地可买羊肉、面包与马奶，但价格高、供应不稳定。",
+        "waterSources": "Karakol 谷溪流、Ala-Kul 湖与融雪、Altyn-Arashan 温泉溪；上游水质好，牧场以下建议过滤。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Sirota 原路下撤回 Karakol 谷口（1 天）",
+          "翻过垭口后从 Altyn-Arashan 走公路下山，可叫车",
+          "Ala-Kul 湖畔遇恶劣天气可退回 Sirota",
+          "Ak-Suu 村有 marshrutka，可当日回 Karakol"
+        ],
+        "nearestHospital": "Karakol 州立医院（Karakol 市区）；Altyn-Arashan 无医疗点",
+        "rescueNote": "垭口无直升机起降条件，救援靠马匹或人力下撤到 Altyn-Arashan 公路；保险需含 3,500 米以上徒步。",
+        "satelliteRequired": false,
+        "signalCoverage": "Karakol 谷内基本无信号，垭口偶有微弱覆盖；Altyn-Arashan 有微弱信号，Ak-Suu 正常。"
+      },
+      "experience": {
+        "highlights": [
+          "Ala-Kul 湖的翡翠绿湖水与冰川背景",
+          "3,900 米垭口看 Karakol 群峰（Peak Karakol 5,281 m）",
+          "Altyn-Arashan 的温泉与毡房",
+          "3 天完成的完整穿越，交通衔接极方便"
+        ],
+        "photographySpots": [
+          "Ala-Kul 湖畔清晨无风时的倒影",
+          "垭口俯瞰湖面与冰川",
+          "Sirota 河谷的日落",
+          "Altyn-Arashan 温泉溪谷"
+        ],
+        "gearEssential": [
+          "防水登山鞋",
+          "登山杖",
+          "0℃ 睡袋",
+          "微钉或冰爪（6-7 月）",
+          "防风硬壳",
+          "现金（索姆）"
+        ],
+        "suitableFor": [
+          "周末 3-4 天的短假",
+          "第一次走中亚高山线",
+          "想轻装 + 毡房住宿的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Kyrgyzstan Tourism Development Ministry — Official Site",
+            "url": "https://tourism.gov.kg/?lang=en",
+            "site": "Министерство туризма КР",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Government of the Kyrgyz Republic — Portal",
+            "url": "https://gov.kg/en",
+            "site": "Government of the Kyrgyz Republic",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Kyrgyzstan — Tourism Ministry Country Page",
+            "url": "https://tourism.gov.kg/en/kyrgyzstan/",
+            "site": "Министерство туризма КР",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Kyrgyzstan — Ministry Site (Russian)",
+            "url": "https://tourism.gov.kg/kyrgyzstan/",
+            "site": "Министерство туризма КР",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Hiking the Ala-Kul Trek in Kyrgyzstan",
+            "url": "https://againstthecompass.com/en/ala-kul-trek/",
+            "site": "Against the Compass",
+            "type": "个人游记",
+            "publishedAt": "2023-07-01",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Ala-Kul Trek — Kyrgyz Guides",
+            "url": "https://kyrgyzguides.com/treks/ala-kul/",
+            "site": "Kyrgyz Guides",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Ala-Kul Lake Trek Guide",
+            "url": "https://kyrgyzstanguides.com/ala-kul-lake-trek-guide/",
+            "site": "Kyrgyzstan Guides",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Trekking around Karakol — Caravanistan",
+            "url": "https://caravanistan.com/kyrgyzstan/things-to-do/trekking/karakol/",
+            "site": "Caravanistan",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "官方侧只有旅游部与国家门户，两个站点都没有 Ala-Kul 的路线页或费率表，因此许可金额只能引旅行指南。门票存在 250 KGS（2023 年游记、Caravanistan）与约 500 KGS（2026 年指南）两个口径，票价可能已上调，未查到官方公告。里程 45-55 km，取中值附近的 50 km 并在 note 说明区间；天数 3 天为主流，4 天适合加湖边营地。湖面高度 3,532 m（商业行程）与 3,560 m（两家指南）并存，垭口 3,860 m 与 3,900 m 并存，本库取 3,900 m 为最高点。",
+        "crowdLevel": "moderate",
+        "crowdNote": "7-8 月周末垭口与湖边每天数十人，Sirota 营地会同时有几支队伍；比吉尔吉斯其他线热闹，但远不到尼泊尔主线的人流。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "medium",
+          "intensity.maxAltitudeM": "medium",
+          "permit.requirements": "low",
+          "logistics.camps": "medium"
+        },
+        "needsReview": true
+      }
+    }
+  ]
+}

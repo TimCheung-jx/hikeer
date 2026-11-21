@@ -1,0 +1,219 @@
+{
+  "id": "tateyama-kurobe",
+  "name": "立山三山（雄山・大汝山・富士ノ折立）",
+  "aliases": [
+    "Tateyama Sanzan",
+    "立山縦走",
+    "雄山",
+    "立山黒部アルペンルート"
+  ],
+  "location": {
+    "regionGroup": "日本",
+    "province": "富山県",
+    "area": "中新川郡立山町・室堂",
+    "startPoint": "室堂ターミナル（Murodo Terminal）",
+    "endPoint": "室堂ターミナル（Murodo Terminal）"
+  },
+  "trail": {
+    "type": "环线",
+    "summary": "室堂2,450mから雄山・大汝山・富士ノ折立を巡り雷鳥沢へ下る日帰り周回"
+  },
+  "intensity": {
+    "distanceKm": null,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 1,
+    "daysMax": 1,
+    "maxAltitudeM": 3015,
+    "difficulty": 2,
+    "difficultyRationale": "最高点3,015mだが起点が室堂2,450m。雄山までは公式3時間40分（登り2時間）。一ノ越まで石畳、その先は岩場で落石注意。無雪期は初心者でも歩ける。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      6,
+      10
+    ],
+    "closedMonths": [],
+    "note": "公式のベストシーズンは7月中旬〜9月中旬（無雪期）。6月と10月は残雪・降雪で装備次第。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": null,
+    "guideRequired": null,
+    "horseRequired": false,
+    "requirements": [],
+    "status": "open",
+    "statusNote": "冬季はアルペンルート自体が運休し室堂へ入れない。2026-11時点で登山道の閉鎖公告は確認できず。",
+    "statusSourceUrl": null,
+    "note": "雄山山頂の雄山神社峰本社では参拝の作法がある（公式案内に記載）。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 6,
+        "toDay": 30
+      },
+      "reason": "積雪期。室堂〜一ノ越は雪に埋まり、アイゼン・ピッケルと冬季登山の経験が必要。アルペンルートも冬季運休。",
+      "sourceUrl": "https://www.alpen-route.com/enjoy_navi/walking_and_climbing/climbing_course.html",
+      "scope": "室堂〜雄山の登山道"
+    }
+  ],
+  "access": {
+    "nearestCity": "富山市",
+    "nearestAirport": "富山空港",
+    "driveHoursFromCity": 1,
+    "selfDriveOk": false,
+    "charterNeeded": false,
+    "note": "マイカーは立山駅まで。立山駅からケーブルカー・高原バスを乗り継いで室堂ターミナル（2,450m）へ。アルペンルートは全線37.2km、最大高低差1,975m。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "雷鳥沢ヒュッテ",
+        "altitudeM": null,
+        "water": null,
+        "condition": "室堂から雷鳥沢へ下った地点。宿泊して翌日下山する周回例がある（YAMAP記録）。",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "雷鳥沢キャンプ場",
+        "altitudeM": null,
+        "water": null,
+        "condition": "雷鳥沢の指定野営地。水場・料金は未確認。",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "室堂ターミナル周辺に宿泊・売店施設がある（公式案内）。山中に補給はない。",
+    "waterSources": "室堂・雷鳥沢の水場は公式記載を確認できず。水は持参。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "一ノ越から室堂へ引き返す",
+      "雷鳥沢から室堂へ戻る",
+      "大汝山から真砂岳経由で雷鳥沢へ下る"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "岩場で落石注意。雷鳥沢周辺は強風。",
+    "satelliteRequired": null,
+    "signalCoverage": "室堂周辺は圏内、稜線は不安定（未検証）。"
+  },
+  "experience": {
+    "highlights": [
+      "立山信仰の中心・雄山神社峰本社",
+      "大汝山3,015mからの劔岳・立山連峰展望",
+      "富士ノ折立の岩稜",
+      "雷鳥沢の紅葉"
+    ],
+    "photographySpots": [
+      "雄山山頂",
+      "大汝山",
+      "雷鳥沢から見上げる立山三山"
+    ],
+    "gearEssential": [
+      "登山靴",
+      "雨具",
+      "ヘルメット（岩場用・任意）",
+      "行動食",
+      "水"
+    ],
+    "suitableFor": [
+      "1日で3,000m峰を歩きたい人",
+      "北アルプスの入門縦走"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "立山登拝道コース",
+        "url": "https://www.alpen-route.com/enjoy_navi/walking_and_climbing/climbing_course.html",
+        "site": "立山黒部アルペンルート",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "アルペンルート概要",
+        "url": "https://www.alpen-route.com/about/",
+        "site": "立山黒部アルペンルート",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "立山黒部アルペンルート",
+        "url": "https://www.alpen-route.com/",
+        "site": "立山黒部アルペンルート",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "立山町",
+        "url": "https://www.town.tateyama.toyama.jp/",
+        "site": "立山町",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "中部山岳国立公園",
+        "url": "https://www.env.go.jp/park/chubu/",
+        "site": "環境省",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "立山登拝道コース（JAPAN 47 GO）",
+        "url": "https://www.japan47go.travel/ja/detail/cc4d8cd6-a184-44c0-9864-4bca9fecb947",
+        "site": "日本観光振興協会",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "立山三山（富士ノ折立・大汝山・雄山）縦走",
+        "url": "https://yamap.com/activities/33991037",
+        "site": "YAMAP",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "立山三山縦走の記録",
+        "url": "https://www.yamakei-online.com/cl_record/detail.php?id=9988",
+        "site": "山と溪谷オンライン",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "距離・累積標高は公式に公表がなくnull。所要3時間40分は室堂〜雄山の公式値で、三山周回全体の時間ではない。周回形状（雷鳥沢経由）はYAMAPの活動記録に基づく。",
+    "crowdLevel": "many",
+    "crowdNote": "7〜9月の週末は室堂・雄山が混雑。紅葉期の10月上旬も多い。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.totalAscentM": "low",
+      "permit.guideRequired": "low",
+      "logistics.camps": "low"
+    },
+    "needsReview": true
+  }
+}

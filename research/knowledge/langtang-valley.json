@@ -1,0 +1,392 @@
+{
+  "id": "langtang-valley",
+  "name": "朗塘谷 Langtang Valley",
+  "aliases": [
+    "Langtang Trek",
+    "Langtang Valley Trek",
+    "朗塘谷徒步",
+    "Langtang National Park Trek"
+  ],
+  "location": {
+    "regionGroup": "南亚",
+    "province": "巴格马蒂省 Bagmati Province",
+    "area": "Rasuwa 区 · Langtang 国家公园（Dhunche–Syabrubesi–Kyanjin Gompa）",
+    "startPoint": "Syabrubesi",
+    "endPoint": "Syabrubesi"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "加德满都北上 8 小时车程，Langtang 谷地往返，Kyanjin Ri 俯瞰 7,000 米级群峰"
+  },
+  "intensity": {
+    "distanceKm": 77,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 8,
+    "daysMax": 12,
+    "maxAltitudeM": 4773,
+    "difficulty": 3,
+    "difficultyRationale": "8 天版本含 2 个车日，实际徒步 5-6 天，日均 5-7 小时、爬升 500-800 米。最高住宿点 Kyanjin Gompa 3,865 米，行程把适应日放在 Kyanjin，单日最大爬升出现在 Kyanjin Ri 侧线（约 900 米）。难点不在技术地形，而在 3,000 米以上连续过夜与谷底湿滑石阶。",
+    "acclimatizationDays": 1
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 1503,
+      "maxAltM": 1503,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Syabrubesi",
+      "note": "加德满都—Syabrubesi 约 130 km 盘山路，7-9 小时"
+    },
+    {
+      "day": 2,
+      "campAltM": 2470,
+      "maxAltM": 2470,
+      "distanceKm": 11,
+      "ascentM": 967,
+      "campName": "Lama Hotel",
+      "note": "经 Rimche（2,400 m），5 小时"
+    },
+    {
+      "day": 3,
+      "campAltM": 3430,
+      "maxAltM": 3430,
+      "distanceKm": 15,
+      "ascentM": 960,
+      "campName": "Langtang Village",
+      "note": "经 Ghoda Tabela（3,030 m）军检查站登记，6 小时"
+    },
+    {
+      "day": 4,
+      "campAltM": 3865,
+      "maxAltM": 3865,
+      "distanceKm": 7,
+      "ascentM": 435,
+      "campName": "Kyanjin Gompa",
+      "note": "2-3 小时短日，为次日观景蓄力；页面另处写 3,830 m"
+    },
+    {
+      "day": 5,
+      "campAltM": 3865,
+      "maxAltM": 4773,
+      "distanceKm": 10,
+      "ascentM": 908,
+      "campName": "Kyanjin Gompa",
+      "note": "适应日：Kyanjin Ri 4,773 m 或 Tserko Ri 侧线，4 小时"
+    },
+    {
+      "day": 6,
+      "campAltM": 2470,
+      "maxAltM": 3865,
+      "distanceKm": 21.5,
+      "ascentM": 200,
+      "campName": "Lama Hotel",
+      "note": "长下撤日，6-7 小时"
+    },
+    {
+      "day": 7,
+      "campAltM": 1503,
+      "maxAltM": 2470,
+      "distanceKm": 11,
+      "ascentM": 100,
+      "campName": "Syabrubesi",
+      "note": "回到公路起点"
+    },
+    {
+      "day": 8,
+      "campAltM": 1350,
+      "maxAltM": 1503,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "加德满都",
+      "note": "7-9 小时车程返城"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      10,
+      11,
+      3,
+      4,
+      5
+    ],
+    "okMonths": [
+      9,
+      12,
+      1,
+      2,
+      6
+    ],
+    "closedMonths": [],
+    "note": "NTB 官方口径：最佳为 10-11 月与 3-5 月（高海拔处偏冷），6-9 月为季风期，12-2 月为雪季。季风期并非禁止进入，但滑坡、塌方与蚂蟥风险显著上升；1-2 月 Kyanjin 以上常积雪，茶馆部分歇业。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Langtang 国家公园门票",
+      "TIMS 卡"
+    ],
+    "how": "两步：①在加德满都 Tourist Service Center（Bhrikutimandap）或 Dhunche/Syabrubesi 入口买 Langtang 国家公园门票；②通过注册旅行社办 Revised TIMS 卡（2023-03-31 起新版，必须由持证向导与注册旅行社签发，线上付费）。两项都要查护照原件与照片。",
+    "guideRequired": "required",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "Langtang 国家公园门票",
+        "mandatory": true,
+        "free": false,
+        "cost": "外国人 NPR 3,000/人；SAARC 国民 NPR 1,500；尼泊尔人 NPR 100；10 岁以下免费",
+        "where": "加德满都 Tourist Service Center（Bhrikutimandap）或 Dhunche、Syabrubesi 公园入口",
+        "leadTime": "现场办理，立等可取",
+        "materials": [
+          "护照原件",
+          "护照复印件",
+          "证件照"
+        ],
+        "ageLimit": "10 岁以下免费",
+        "note": "NTB 公园费页与 NTB Langtang 页对尼泊尔人票价口径不一致（100 vs 25），以公园费页为准。",
+        "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees"
+      },
+      {
+        "name": "TIMS 卡（Trekkers' Information Management System）",
+        "mandatory": true,
+        "free": false,
+        "cost": "非 SAARC 国民 NPR 2,000/人；SAARC 国民 NPR 1,000/人",
+        "where": "由注册徒步旅行社在 TIMS 系统线上签发；NTB 服务中心亦可办理",
+        "leadTime": "通常 1 个工作日，需先确定向导与行程",
+        "materials": [
+          "护照原件",
+          "护照复印件",
+          "证件照",
+          "旅行社行程单",
+          "保险单（部分旅行社要求）"
+        ],
+        "ageLimit": null,
+        "note": "Revised TIMS 自 2023-03-31 生效。NTB 受管路线清单明确列出 Langtang Trek，因此无 TIMS 无法通过 Dhunche 检查站。",
+        "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，NTB 旅行公告页没有针对 Langtang/Rasuwa 的封闭或限制通告；最近一条是 2026-10-29 的强降雨预警（气旋 Arnab），已过期。2026-11 为官方最佳季，道路与茶馆正常运营。",
+    "statusSourceUrl": "https://ntb.gov.np/en/travel-updates1",
+    "note": "朗塘不属于限制区（restricted area），不需要特别许可，但 TIMS 与门票缺一不可；Dhunche、Ghoda Tabela 设有军/警检查站会查证件。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 15,
+        "toMonth": 9,
+        "toDay": 15
+      },
+      "reason": "季风期强降雨，Rasuwa 公路与谷内步道多处滑坡、塌方，NTB 把 6-9 月列为 monsoon 季",
+      "sourceUrl": "https://ntb.gov.np/en/langtang",
+      "scope": "加德满都—Syabrubesi 公路及谷内步道全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 12,
+        "fromDay": 15,
+        "toMonth": 2,
+        "toDay": 28
+      },
+      "reason": "Kyanjin 以上积雪，茶馆部分歇业，NTB 将 12-2 月标注为雪季",
+      "sourceUrl": "https://ntb.gov.np/en/langtang",
+      "scope": "Langtang Village 以上至高海拔侧线"
+    }
+  ],
+  "access": {
+    "nearestCity": "加德满都 Kathmandu",
+    "nearestAirport": "特里布万国际机场（KTM）",
+    "driveHoursFromCity": 8,
+    "selfDriveOk": false,
+    "charterNeeded": true,
+    "note": "加德满都—Syabrubesi 约 130 km，吉普/巴士 7-9 小时，路况差且雨季常断；多数队伍包吉普。也可先到 Dhunche（NTB 公园总部，距加德满都公路 117 km）住一晚再进谷。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Syabrubesi",
+        "altitudeM": 1503,
+        "water": "客栈自来水，建议过滤",
+        "condition": "公路尽头村镇，茶馆与商店密集，海拔最低",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Lama Hotel",
+        "altitudeM": 2470,
+        "water": "溪水与客栈供水",
+        "condition": "林间茶馆群，床位有限，旺季需早到",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Langtang Village",
+        "altitudeM": 3430,
+        "water": "村内水龙头，需过滤",
+        "condition": "2015 年地震后重建村落，茶馆较新但夜间冷",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Kyanjin Gompa",
+        "altitudeM": 3865,
+        "water": "冰川融水溪流，必须过滤",
+        "condition": "谷底尽头寺院村，茶馆 6-8 家，风口夜间体感低",
+        "hasLodge": true
+      },
+      {
+        "day": 5,
+        "name": "Kyanjin Gompa（适应日）",
+        "altitudeM": 3865,
+        "water": "同上",
+        "condition": "同日往返 Kyanjin Ri / Tserko Ri，不留宿变更",
+        "hasLodge": true
+      },
+      {
+        "day": 6,
+        "name": "Lama Hotel",
+        "altitudeM": 2470,
+        "water": "溪水与客栈供水",
+        "condition": "下撤长日，回到林带后明显转暖",
+        "hasLodge": true
+      },
+      {
+        "day": 7,
+        "name": "Syabrubesi",
+        "altitudeM": 1503,
+        "water": "客栈自来水",
+        "condition": "回到公路，可洗热水澡",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Syabrubesi（最全，可买气罐与干粮）、Rimche、Lama Hotel、Ghoda Tabela、Langtang Village、Kyanjin Gompa 均有茶馆与简易小卖部；Kyanjin 以上无补给。",
+    "waterSources": "全线沿 Langtang Khola 与支流取水，村落有水龙头；3,000 米以上建议全部过滤或煮沸，牧场下游不宜直饮。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "全程原路返回：Kyanjin Gompa → Langtang Village → Lama Hotel → Syabrubesi",
+      "高海拔不适可就近下撤至 Lama Hotel（2,470 m）或 Syabrubesi（1,503 m），落差 1,400-2,400 m",
+      "Syabrubesi 有公路，可随时搭吉普/巴士回加德满都"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "谷内无直升机常驻点，重伤需先下撤到 Syabrubesi 或 Dhunche 再转加德满都；救援直升机须从加德满都调机，天气窗口常受限。旅行保险需覆盖 4,000 米以上直升机救援。",
+    "satelliteRequired": false,
+    "signalCoverage": "Syabrubesi、Lama Hotel、Langtang Village 有 Ncell/NTC 弱信号，Kyanjin Gompa 以上基本无信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Kyanjin Ri（4,773 m）360° 看 Langtang Lirung 与喜马拉雅中段群峰",
+      "Kyanjin Gompa 藏传寺院与牦牛奶酪作坊",
+      "2015 年地震后重建的 Langtang Village，是理解尼泊尔山地社区的一课",
+      "谷地海拔从 1,500 米到 3,900 米，垂直植被带完整"
+    ],
+    "photographySpots": [
+      "Kyanjin Ri 日出（Langtang Lirung 日照金山）",
+      "Langtang Village 经幡与梯田",
+      "Rimche 竹林与吊桥",
+      "Ghoda Tabela 废弃军营与河谷"
+    ],
+    "gearEssential": [
+      "-10℃ 睡袋（茶馆被子不足）",
+      "登山杖",
+      "防水徒步鞋",
+      "净水器/滤水片",
+      "头灯",
+      "保暖中层与硬壳"
+    ],
+    "suitableFor": [
+      "有 3-4 天徒步经验的高原新手",
+      "想避开 EBC 人流的摄影者",
+      "8-12 天假期的上班族"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Nepal Tourism Board — Park Entry Fees",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees",
+        "site": "Nepal Tourism Board",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Nepal Tourism Board — TIMS Card",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card",
+        "site": "Nepal Tourism Board",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Nepal Tourism Board — Langtang",
+        "url": "https://ntb.gov.np/en/langtang",
+        "site": "Nepal Tourism Board",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Nepal Tourism Board — Trekking Permit",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/trekking-permit",
+        "site": "Nepal Tourism Board",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Department of National Parks and Wildlife Conservation",
+        "url": "https://dnpwc.gov.np/",
+        "site": "DNPWC",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Nepal Tourism Board — Travel Updates",
+        "url": "https://ntb.gov.np/en/travel-updates1",
+        "site": "Nepal Tourism Board",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "TAAN — TIMS Overview",
+        "url": "https://www.taan.org.np/page/tims-overview",
+        "site": "Trekking Agencies' Association of Nepal",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Langtang Trek 8 Days — Itinerary & Cost",
+        "url": "https://goodkarmatrekking.com/packages/langtang-trek-8-days/",
+        "site": "Good Karma Trekking",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "里程与逐日海拔只有一个商业行程页可核（77 km / 47.8 miles、Kyanjin Ri 4,773 m），其余来源只覆盖许可与季节，因此里程置信度中等。该页把 Tserko Ri 写成 5,450 m，与通行数据（约 4,984 m）相差近 500 m，属明显错误，未采用。NTB Langtang 页的尼泊尔人票价（25）与公园费页（100）冲突，采用公园费页。",
+    "crowdLevel": "moderate",
+    "crowdNote": "10-11 月与 3-5 月茶馆入住率约六到八成，Kyanjin Gompa 床位最紧张；比 EBC 安静，但已不是冷门线。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low",
+      "permit.requirements": "medium",
+      "safety.nearestHospital": "low",
+      "logistics.camps": "medium"
+    },
+    "needsReview": true
+  }
+}

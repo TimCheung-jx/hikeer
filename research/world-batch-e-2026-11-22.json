@@ -1,0 +1,2616 @@
+{
+  "routes": [
+    {
+      "id": "high-sierra-trail",
+      "name": "高山塞拉步道",
+      "aliases": [
+        "High Sierra Trail",
+        "HST",
+        "Trans-Sierra Trail"
+      ],
+      "location": {
+        "regionGroup": "北美",
+        "province": "美国·加利福尼亚州",
+        "area": "巨杉国家公园（Crescent Meadow）→ 大西部分水岭 → 惠特尼峰 → 惠特尼门户（Inyo 国家森林）",
+        "startPoint": "Crescent Meadow Trailhead（Sequoia National Park）",
+        "endPoint": "Whitney Portal（Inyo National Forest）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "横穿塞拉山脉 115.5 km，从巨杉林经 Kaweah Gap 走到惠特尼峰与惠特尼门户。"
+      },
+      "intensity": {
+        "distanceKm": 115.5,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 6,
+        "daysMax": 8,
+        "maxAltitudeM": 4421,
+        "difficulty": 5,
+        "difficultyRationale": "官方 72.2 mi / 115.5 km 单程，须翻 Kaweah Gap（3,261 m）并在 Guitar Lake 之后登顶 4,421 m 的惠特尼峰再下 1,900 m 出山；NPS 自己的 6 天日程里最后一天为 19.1 mi / 30.6 km（登顶+出山）。Guitar Lake 至 Trail Camp 之间无可靠水源，需背水；Whitney Hut 在雷暴时不能避雷。",
+        "acclimatizationDays": 2
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 18.3,
+          "ascentM": null,
+          "campName": "Bearpaw Meadow",
+          "note": "官方里程 11.4 mi；营地有需预订的 tent hotel，海拔官网未给。"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": 3261,
+          "distanceKm": 17.9,
+          "ascentM": null,
+          "campName": "Big Arroyo Junction",
+          "note": "官方里程 11.1 mi；当日翻越 Kaweah Gap（10,700 ft / 3,261 m）。"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 12.9,
+          "ascentM": null,
+          "campName": "Moraine Lake",
+          "note": "官方里程 8.0 mi（累计 30.5 mi）；替代方案为再走 4 mi 到 Upper Funston Meadow。"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 22.0,
+          "ascentM": null,
+          "campName": "Junction Meadow",
+          "note": "官方里程 13.7 mi（累计 44.2 mi）；途中经 Kern Hot Spring（46°C 水泥浴缸）。"
+        },
+        {
+          "day": 5,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 14.3,
+          "ascentM": null,
+          "campName": "Crabtree Ranger Station",
+          "note": "官方里程 8.9 mi（累计 53.1 mi）；再往前 3.5 mi 为 Guitar Lake（峰前最后有水营地）。"
+        },
+        {
+          "day": 6,
+          "campAltM": null,
+          "maxAltM": 4421,
+          "distanceKm": 30.7,
+          "ascentM": null,
+          "campName": "Whitney Portal（出山）",
+          "note": "官方里程 19.1 mi（累计 72.2 mi）：Guitar Lake→惠特尼峰→Trail Camp→Outpost Camp→Whitney Portal。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          6,
+          10
+        ],
+        "closedMonths": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "官方配额季为 2026-05-22 至 2026-09-26；配额季之外（9/27–5/20）许可免费自助签发。冬季 Kaweah Gap 与惠特尼峰一带为雪线以上，NPS 未给冬季线路说明。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Wilderness Permit（HST 专属）",
+          "Recreation.gov 预订"
+        ],
+        "how": "在 Recreation.gov 预订 Sequoia & Kings Canyon 荒野许可，行程须标注为 High Sierra Trail；配额季内需到公园 Wilderness Office 现场领取纸质许可。NPS 明确：Alta Trail 的许可不适用于 Seven Mile Hill 至 Kaweah Gap 段。",
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "requirements": [
+          {
+            "name": "HST 荒野许可（Wilderness Permit）",
+            "mandatory": true,
+            "free": false,
+            "cost": "配额季 $15/行程 + $5/人；非配额季免费自助签发",
+            "where": "Recreation.gov 预订，随后到 Sequoia & Kings Canyon 的 Wilderness Office 领取",
+            "leadTime": "可提前 6 个月预订，每日 7:00 PST 放票；配额季 2026-05-22 至 2026-09-26",
+            "materials": [
+              "Recreation.gov 账号",
+              "行程与出入口点",
+              "身份证件"
+            ],
+            "ageLimit": null,
+            "note": "官方原文：Alta Trail 许可不适用于 Seven Mile Hill–Kaweah Gap 段，必须持 HST 许可。",
+            "sourceUrl": "https://www.nps.gov/seki/planyourvisit/wilderness_permits.htm"
+          },
+          {
+            "name": "熊罐 / 防熊储粮",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "全线路营地",
+            "leadTime": null,
+            "materials": [
+              "防熊食物储存容器（或按公园规定吊食）"
+            ],
+            "ageLimit": null,
+            "note": "NPS 熊与食物储存页为强制规定；熊罐可在园内租借，官方未公布租金，故 cost 为 null。官方另提醒土拨鼠会抢食与啃咬装备。",
+            "sourceUrl": "https://www.nps.gov/seki/planyourvisit/bears.htm"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，NPS 当前状况页与 HST 专页均未列全线封闭公告；但配额季已于 9/26 结束，10 月起进入雪季。",
+        "statusSourceUrl": "https://www.nps.gov/seki/planyourvisit/conditions.htm",
+        "note": "许可为配额制而非抽签：先到先得，热门日期在开放预订后数分钟内被抢完。"
+      },
+      "windows": [
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 5,
+            "fromDay": 22,
+            "toMonth": 9,
+            "toDay": 26
+          },
+          "reason": "配额季：须持 HST 荒野许可并按日固定营地，费用 $15/行程 + $5/人；季外许可免费自助签发。",
+          "sourceUrl": "https://www.nps.gov/seki/planyourvisit/wilderness_permits.htm",
+          "scope": "全线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 10,
+            "fromDay": 1,
+            "toMonth": 6,
+            "toDay": 30
+          },
+          "reason": "Kaweah Gap 与惠特尼峰段在 10 月至次年 6 月通常有积雪与冰面，需冰镐冰爪与雪地行进经验；NPS 惠特尼页称 7 月中至 10 月初一般不需技术装备。",
+          "sourceUrl": "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+          "scope": "Kaweah Gap 以上及惠特尼峰段"
+        }
+      ],
+      "access": {
+        "nearestCity": "Visalia / Three Rivers, CA（西端）；Lone Pine, CA（东端）",
+        "nearestAirport": "Fresno Yosemite International Airport (FAT)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": true,
+        "note": "两端相距约 4–5 小时车程，几乎所有人需要接驳：西端经 CA-198 到 Giant Forest 转 Crescent Meadow 路，东端为 Whitney Portal 路。官方未给车程小时数。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Bearpaw Meadow",
+            "altitudeM": null,
+            "water": "营地附近溪水，需处理",
+            "condition": "有需预订的 tent hotel；官方里程 11.4 mi",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Big Arroyo Junction",
+            "altitudeM": null,
+            "water": "Big Arroyo 溪水",
+            "condition": "林间营地，过 Kaweah Gap 后的第一处主要营地",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Moraine Lake",
+            "altitudeM": null,
+            "water": "湖/溪水，需过滤",
+            "condition": "官方里程 30.5 mi；替代营地为 Upper Funston Meadow（34.5 mi）",
+            "hasLodge": false
+          },
+          {
+            "day": 4,
+            "name": "Junction Meadow",
+            "altitudeM": null,
+            "water": "Kern River 水",
+            "condition": "官方里程 44.2 mi；附近有 Kern Hot Spring",
+            "hasLodge": false
+          },
+          {
+            "day": 5,
+            "name": "Crabtree Ranger Station",
+            "altitudeM": null,
+            "water": "Crabtree 溪水",
+            "condition": "官方里程 53.1 mi；再 3.5 mi 到 Guitar Lake（峰前最后有水营地）",
+            "hasLodge": false
+          },
+          {
+            "day": 6,
+            "name": "Trail Camp / Outpost Camp（出山当日经过）",
+            "altitudeM": 3658,
+            "water": "无可靠水源（Guitar Lake 至 Trail Camp 之间）",
+            "condition": "Trail Camp 官方海拔 12,000 ft / 3,658 m；当日走完 19.1 mi 出山",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "全线无补给点；Bearpaw Meadow 的 tent hotel 只提供住宿（需预订），不卖食物。多数队伍把食物一次背完，或在 Whitney Portal 结束。",
+        "waterSources": "Bearpaw Meadow、Big Hamilton Lake、Big Arroyo、Moraine Lake、Kern Hot Spring、Junction Meadow、Wallace Creek、Crabtree、Guitar Lake；官方明确 Guitar Lake 至 Trail Camp 之间无可靠水源。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "原路返回 Bearpaw Meadow，经 Kaweah Gap 退回 Crescent Meadow",
+          "Crabtree Meadow 经 Rock Creek 下撤至 Horseshoe Meadows（Inyo 国家森林侧公路）",
+          "登顶后经 Trail Crest 下撤至 Whitney Portal"
+        ],
+        "nearestHospital": "Kaweah Health Medical Center, Visalia, CA",
+        "rescueNote": "大部分路段无手机信号，救援依赖公园护林员与县搜救队，响应以天计；Whitney Hut 在雷暴时不能提供避雷保护，官方点名提醒。",
+        "satelliteRequired": true,
+        "signalCoverage": "除 Kaweah Gap、Crabtree、惠特尼峰顶等零星高点外基本无信号"
+      },
+      "experience": {
+        "highlights": [
+          "Kaweah Gap 与 Nine Lakes Basin 的大西部分水岭视野",
+          "Big Hamilton Lake 的花岗岩壁与瀑布",
+          "Kern Hot Spring 的 46°C 天然热水浴缸",
+          "惠特尼峰顶 4,421 m 的 360° 塞拉全景"
+        ],
+        "photographySpots": [
+          "Big Hamilton Lake 湖畔倒影",
+          "Kaweah Gap 北望 Nine Lakes Basin",
+          "Kern Canyon 的深切河谷",
+          "Guitar Lake 与惠特尼峰侧影"
+        ],
+        "gearEssential": [
+          "熊罐（强制）",
+          "净水器/滤水器",
+          "4–6 天食物",
+          "冰镐冰爪（6 月与 10 月）",
+          "防风防雨外层"
+        ],
+        "suitableFor": [
+          "有 5 天以上负重徒步经验者",
+          "能接受无补给、无信号的连续行程者",
+          "想用一条线走完巨杉林与惠特尼峰的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "High Sierra Trail - Sequoia & Kings Canyon National Parks",
+            "url": "https://www.nps.gov/seki/planyourvisit/high-sierra-trail.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Wilderness Permits - Sequoia & Kings Canyon National Parks",
+            "url": "https://www.nps.gov/seki/planyourvisit/wilderness_permits.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Wilderness - Sequoia & Kings Canyon National Parks",
+            "url": "https://www.nps.gov/seki/planyourvisit/wilderness.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Sequoia & Kings Canyon National Parks Wilderness Permits",
+            "url": "https://www.recreation.gov/permits/445857",
+            "site": "Recreation.gov",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Bears and Food Storage - Sequoia & Kings Canyon National Parks",
+            "url": "https://www.nps.gov/seki/planyourvisit/bears.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Current Conditions - Sequoia & Kings Canyon National Parks",
+            "url": "https://www.nps.gov/seki/planyourvisit/conditions.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "TR: High Sierra Trail 8/30-9/5 (with photos)",
+            "url": "https://www.mountwhitneyforum.com/ubbthreads.php?Number=96355&ubb=showflat",
+            "site": "Mt. Whitney Portal Message Board",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "High Sierra Trail Itinerary: 14 Stops, 72 Miles",
+            "url": "https://permitsnag.com/permits/california/sequoia-kings-canyon/high-sierra-trail/itinerary",
+            "site": "PermitSnag",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "High Sierra Trail: A Photographer's Guide to Crescent Meadow and Mount Whitney",
+            "url": "https://danilzanozin.com/blog/high-sierra-trail-photography",
+            "site": "Danil Zanozin Photography",
+            "type": "个人游记",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "距离与逐站里程全部取 NPS High Sierra Trail 页的英里数换算（72.2 mi / 115.5 km），官方 6 天日程与本条目 altitudeProfile 的节点一致（Day3 取 Moraine Lake，官方另给 Upper Funston Meadow 方案）。累计爬升与各营地海拔官方未公布，均为 null；营地海拔只在 Trail Camp 有官方值 12,000 ft / 3,658 m。海拔剖面中的日里程由官方累计里程相减得到，属派生值。",
+        "crowdLevel": "many",
+        "crowdNote": "配额季热门日期开放预订后很快售罄，Bearpaw 与 Guitar Lake 一带 7–8 月最挤；9 月下旬明显转清静。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.distanceKm": "high",
+          "intensity.daysMin": "high",
+          "intensity.totalAscentM": "low",
+          "permit.status": "high",
+          "permit.requirements": "high",
+          "season.bestMonths": "medium",
+          "altitudeProfile": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "mount-whitney",
+      "name": "惠特尼峰",
+      "aliases": [
+        "Mount Whitney",
+        "Whitney Portal Trail",
+        "Mount Whitney Trail"
+      ],
+      "location": {
+        "regionGroup": "北美",
+        "province": "美国·加利福尼亚州",
+        "area": "惠特尼门户（Inyo 国家森林）→ Whitney Trail → 惠特尼峰（Inyo–Tulare 县界）",
+        "startPoint": "Whitney Portal Trailhead",
+        "endPoint": "Mount Whitney Summit"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "美国本土最高峰：惠特尼门户起 10.7 mi 单程、爬升 1,900 m 的经典往返线。"
+      },
+      "intensity": {
+        "distanceKm": 21.4,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 1,
+        "daysMax": 2,
+        "maxAltitudeM": 4421,
+        "difficulty": 4,
+        "difficultyRationale": "单程 10.7 mi（官方 17.1 km）从 2,550 m 升到 4,421 m，官方点名「一日往返极耗体力、需早出发」；高海拔缺氧叠加 1,900 m 爬升，多数人 10–16 小时。技术上无攀爬，但 Trail Crest 以上为裸岩台阶。",
+        "acclimatizationDays": 1
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 3658,
+          "maxAltM": 3658,
+          "distanceKm": 9.8,
+          "ascentM": null,
+          "campName": "Trail Camp",
+          "note": "官方里程约 6.1 mi（由 10.7 mi 单程拆分）；营地海拔取 NPS High Sierra Trail 页 12,000 ft / 3,658 m。多数人不在 Trail Camp 过夜，此行为两日方案。"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": 4421,
+          "distanceKm": 11.6,
+          "ascentM": null,
+          "campName": "出山（Whitney Portal）",
+          "note": "Trail Camp→Trail Crest→峰顶→原路下撤；峰顶 14,505 ft / 4,421 m（NAVD88）。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          6,
+          10
+        ],
+        "closedMonths": [],
+        "note": "NPS：7 月中至 10 月初一般不需技术装备；春末初夏（5–7 月初）常用冰镐冰爪，冬季为雪地攀登。配额与许可全年有效，冬季进入同样需要许可。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Mt. Whitney Zone 许可",
+          "Inyo 国家森林荒野许可",
+          "Recreation.gov 抽签"
+        ],
+        "how": "东坡（Whitney Portal）出发向 Inyo National Forest 申请，走 Recreation.gov；西坡（巨杉国家公园一侧）向 SEKI 申请。进入 Mt. Whitney Zone 的日行者同样需要许可。行程止于 Whitney Portal 时，出口点必须写成「Mt Whitney (Trail Crest Exit)」。",
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "requirements": [
+          {
+            "name": "Inyo 荒野许可 + Whitney Zone 配额",
+            "mandatory": true,
+            "free": false,
+            "cost": "$6 预订费 + Whitney Zone $15/人（其他区域 $5/人）；无老年/军警/儿童折扣",
+            "where": "Recreation.gov（Inyo National Forest Wilderness Permits）",
+            "leadTime": "60% 配额提前 6 个月放（如 7/4 行程→1/4 抢），剩余 40% 提前 2 周同星期几 7:00 PST 放票；抽签即在这两轮在线抢配额",
+            "materials": [
+              "Recreation.gov 账号",
+              "进出山日期与出口点",
+              "组内每人姓名"
+            ],
+            "ageLimit": null,
+            "note": "官方：许可必须在进山日 10:00 前打印，否则作废；持有人须为队长本人。",
+            "sourceUrl": "https://www.recreation.gov/permits/233262"
+          },
+          {
+            "name": "人类排泄物打包（wag bag）",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "Mt. Whitney Zone 内",
+            "leadTime": null,
+            "materials": [
+              "WAG bag（可降解打包袋）"
+            ],
+            "ageLimit": null,
+            "note": "官方：Mt. Whitney 区要求把所有人类排泄物打包带出。",
+            "sourceUrl": "https://www.recreation.gov/permits/233262"
+          },
+          {
+            "name": "熊罐 / 防熊储粮",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "Inyo 荒野过夜",
+            "leadTime": null,
+            "materials": [
+              "IGBC 认证熊罐"
+            ],
+            "ageLimit": null,
+            "note": "官方要求熊罐或按规定的吊食方式储存食物。",
+            "sourceUrl": "https://www.nps.gov/seki/planyourvisit/bears.htm"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，NPS 惠特尼页与 SEKI 当前状况页均无惠特尼步道封闭公告；冬季为雪地条件，公路（Whitney Portal Road）是否开放需另查 Inyo。",
+        "statusSourceUrl": "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+        "note": "配额竞争极激烈：夏季周末的 60% 提前 6 个月配额常在开放后数分钟清零。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 10,
+            "fromDay": 1,
+            "toMonth": 7,
+            "toDay": 15
+          },
+          "reason": "NPS 称 7 月中至 10 月初一般不需技术装备，反推其余时间 Trail Crest 以上常有积雪冰面，需冰镐冰爪与雪地经验；冬季为雪地攀登。",
+          "sourceUrl": "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+          "scope": "Trail Crest 以上至峰顶"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 9,
+            "toDay": 30
+          },
+          "reason": "夏季午后雷暴：峰顶与 99 Switchbacks 段无遮蔽，官方提醒雷暴时不要停留在裸露山脊。",
+          "sourceUrl": "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+          "scope": "Trail Crest 至峰顶"
+        }
+      ],
+      "access": {
+        "nearestCity": "Lone Pine, CA",
+        "nearestAirport": "Fresno Yosemite International Airport (FAT) / 拉斯维加斯 Harry Reid (LAS)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Whitney Portal Road 从 Lone Pine 上山约 13 mi；官方未给车程小时数，也未说明该路冬季是否除雪。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Outpost Camp",
+            "altitudeM": null,
+            "water": "Lone Pine Creek 溪水，需处理",
+            "condition": "林间平台营地，官方未给海拔",
+            "hasLodge": false
+          },
+          {
+            "day": 1,
+            "name": "Trail Camp",
+            "altitudeM": 3658,
+            "water": "Consultation Lake（需处理），官方标注为高营地",
+            "condition": "12,000 ft / 3,658 m，裸岩避风差，常见强风",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "Whitney Portal 有商店与营地（车辆可达），是全线唯一补给点；山上无补给。",
+        "waterSources": "Lone Pine Creek 沿线（Outpost Camp、Trail Camp 附近 Consultation Lake）；Trail Crest 以上无水源，需自带。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "原路下撤至 Whitney Portal（Trail Crest 以上无替代路线）",
+          "Outpost Camp 经 Lone Pine Lake 步道下撤"
+        ],
+        "nearestHospital": "Southern Inyo Hospital, Lone Pine, CA",
+        "rescueNote": "Inyo 县搜救队负责；高海拔肺水肿/脑水肿是主要风险，官方强调早出发、午后雷暴前下撤。手机信号在 Trail Crest 以上零星。",
+        "satelliteRequired": true,
+        "signalCoverage": "Whitney Portal 有信号，Trail Camp 以上基本无信号"
+      },
+      "experience": {
+        "highlights": [
+          "美国本土最高点 4,421 m",
+          "99 Switchbacks 与 Trail Crest 的东侧崖壁视野",
+          "Consultation Lake 的清晨倒影",
+          "从 2,550 m 到 4,421 m 的单日垂直跨越"
+        ],
+        "photographySpots": [
+          "Trail Crest 东望 Owens Valley",
+          "峰顶南望 Mount Muir 与 Keeler Needle",
+          "Consultation Lake 日出",
+          "Outpost Camp 上方瀑布段"
+        ],
+        "gearEssential": [
+          "1–2 日水量（3–4 L）",
+          "头灯",
+          "防风保暖层",
+          "登山杖",
+          "WAG bag（强制）",
+          "冰镐冰爪（6 月前/10 月后）"
+        ],
+        "suitableFor": [
+          "有高海拔徒步经验者",
+          "能连续上升 1,900 m 的耐力型徒步者",
+          "愿意为许可提前 6 个月规划的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mount Whitney - Sequoia & Kings Canyon National Parks",
+            "url": "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Wilderness Permits - Sequoia & Kings Canyon National Parks",
+            "url": "https://www.nps.gov/seki/planyourvisit/wilderness_permits.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Wilderness - Sequoia & Kings Canyon National Parks",
+            "url": "https://www.nps.gov/seki/planyourvisit/wilderness.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Inyo National Forest Wilderness Permits",
+            "url": "https://www.recreation.gov/permits/233262",
+            "site": "Recreation.gov",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Bears and Food Storage - Sequoia & Kings Canyon National Parks",
+            "url": "https://www.nps.gov/seki/planyourvisit/bears.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Current Conditions - Sequoia & Kings Canyon National Parks",
+            "url": "https://www.nps.gov/seki/planyourvisit/conditions.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Mount Whitney Portal Message Board（惠特尼行程与路况讨论区）",
+            "url": "https://www.mountwhitneyforum.com/ubbthreads.php?ubb=postlist&Board=1",
+            "site": "Mount Whitney Forum",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Mount Whitney: A Day Hike Worth Every Step",
+            "url": "https://www.trailblazingminds.com/mount-whitney/",
+            "site": "Trailblazing Minds",
+            "type": "个人游记",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "距离取 NPS 官方 10.7 mi 单程（官方同时写 17.1 km；按 10.7 mi 换算应为 17.2 km），本条目取往返 21.4 km。峰顶 4,421 m 与步道口 2,550 m 均为官方值，但**累计爬升官方未给**，故 totalAscentM 为 null（起终点净高差 1,871 m，实际累计更高）。两日行程的 Trail Camp 海拔取自 NPS HST 页；Outpost Camp 海拔官方未给。配额季具体起止日未在官方页抓取到，故未写年度窗口。",
+        "crowdLevel": "packed",
+        "crowdNote": "夏季配额日每天数百人上山，99 Switchbacks 与峰顶排队；冬季几乎无人。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.distanceKm": "high",
+          "intensity.maxAltitudeM": "high",
+          "intensity.totalAscentM": "low",
+          "permit.requirements": "high",
+          "altitudeProfile": "medium",
+          "season.bestMonths": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "grand-canyon-rim-to-rim",
+      "name": "大峡谷南北缘穿越",
+      "aliases": [
+        "Grand Canyon Rim-to-Rim",
+        "R2R",
+        "Rim to Rim"
+      ],
+      "location": {
+        "regionGroup": "北美",
+        "province": "美国·亚利桑那州",
+        "area": "大峡谷国家公园：北缘 North Kaibab Trailhead → 科罗拉多河 → 南缘 Bright Angel Trailhead",
+        "startPoint": "North Kaibab Trailhead（North Rim）",
+        "endPoint": "Bright Angel Trailhead（Grand Canyon Village, South Rim）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "北缘下到科罗拉多河再上南缘，约 37.5 km、下降 1,800 m 后回升 1,400 m。"
+      },
+      "intensity": {
+        "distanceKm": 37.5,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 1,
+        "daysMax": 2,
+        "maxAltitudeM": null,
+        "difficulty": 5,
+        "difficultyRationale": "官方给 North Kaibab 到科罗拉多河往返 28 mi / 45 km、下降近 6,000 ft / 1,800 m；Bright Angel 从河边到南缘 9.3 mi。先长下坡再长上坡，反向爬升集中在暴晒段，夏季内峡谷常超 40°C，官方明确不建议一日往返。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 22.5,
+          "ascentM": null,
+          "campName": "Phantom Ranch / Bright Angel Campground（当前关闭）",
+          "note": "North Kaibab 单程到河边 14 mi（官方 28 mi 往返折半）；下降近 1,800 m。营地目前因暴洪关闭。"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 15.0,
+          "ascentM": null,
+          "campName": "South Rim（Bright Angel Trailhead）",
+          "note": "Bright Angel 9.3 mi 上升至南缘；Havasupai Gardens 有全年水点。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          4,
+          5,
+          9,
+          10
+        ],
+        "okMonths": [
+          3,
+          11
+        ],
+        "closedMonths": [],
+        "note": "官方口径：内峡谷夏季极端高温，North Kaibab 一日往返被明确劝阻；北缘设施与公路有季节性关闭。2026 年北缘还受 Dragon Bravo 火灾影响（North Kaibab 步道口与多条北缘步道标注 2026 年关闭）。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Backcountry Permit（过夜）",
+          "Recreation.gov 早期进入抽签"
+        ],
+        "how": "过夜必须持 Backcountry Information Center 签发的许可，全部改到 Recreation.gov（许可编号 4675337）：先参加 early access lottery（申请窗口在目标月前 4 个月的 1 日截止，如 1/1 截止申请 5 月行程），中签者获得登录时段选行程，未中签者在下月 1 日开放抢余位。一日穿越不需许可。",
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "requirements": [
+          {
+            "name": "Backcountry Permit",
+            "mandatory": null,
+            "free": false,
+            "cost": "$10/许可或抽签申请（不退）+ 谷底区 $15/人/夜（谷上区 $4/人/夜）",
+            "where": "Recreation.gov（Grand Canyon National Park Backcountry Permits）",
+            "leadTime": "抽签：目标月前 4 个月 1 日截止（1/1 申 5 月），为期两周；未中签者次月 1 日抢余位",
+            "materials": [
+              "Recreation.gov 账号",
+              "行程与营地夜数",
+              "组内人数"
+            ],
+            "ageLimit": null,
+            "note": "仅过夜宿营时需要；单日 R2R 不需荒野许可（仍建议在 Backcountry Information Center 登记行程）。许可须打印随身携带并挂在背包/帐篷上，仅对队长、行程、人数与日期有效。",
+            "sourceUrl": "https://www.recreation.gov/permits/4675337"
+          },
+          {
+            "name": "Phantom Ranch 住宿（可选）",
+            "mandatory": false,
+            "free": false,
+            "cost": null,
+            "where": "Grand Canyon National Park Lodges（Xanterra）",
+            "leadTime": "需提前很久参加 Phantom Ranch 住宿抽签",
+            "materials": [],
+            "ageLimit": null,
+            "note": "官方：Phantom Ranch 的宿舍/木屋由 Xanterra 单独抽签，不属 Backcountry Information Center 管辖；目前该处因暴洪关闭。",
+            "sourceUrl": "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm"
+          }
+        ],
+        "status": "temp_closed",
+        "statusNote": "2026-08-29 特大暴洪冲毁 Bright Angel Canyon 后，North Kaibab Trail 全线（含 Cottonwood Campground）、Phantom Ranch 全域（Bright Angel Campground、Canteen、cabins）、Black Bridge 与 Silver Bridge 关闭，官方称无预计重开时间；Bright Angel Trail 仅通到 River Resthouse。",
+        "statusSourceUrl": "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
+        "note": "即使重开，R2R 也只在北缘公路开放期可行；2026 年北缘另受 Dragon Bravo 火灾影响。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "dates",
+            "from": "2026-08-29",
+            "to": null
+          },
+          "reason": "2026-08-29 特大暴洪冲毁 Bright Angel Canyon：North Kaibab Trail（North Kaibab TH→Phantom Ranch，含 Cottonwood Campground）、Phantom Ranch、Black Bridge、Silver Bridge 全部关闭，官方明确「no estimated reopening」。",
+          "sourceUrl": "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
+          "scope": "北缘至 Phantom Ranch 段、过河桥梁"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 5,
+            "fromDay": 15,
+            "toMonth": 9,
+            "toDay": 30
+          },
+          "reason": "内峡谷夏季极端高温：官方反复警告不要尝试一日内下到河边再上来，North Kaibab 超过 Roaring Springs 的一日往返被明确劝阻。",
+          "sourceUrl": "https://www.nps.gov/grca/planyourvisit/day-hiking.htm",
+          "scope": "全线，尤其 Phantom Ranch 至南缘上升段"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "dates",
+            "from": "2026-01-01",
+            "to": null
+          },
+          "reason": "Dragon Bravo 火灾影响：北缘 Bright Angel Point Trail、Ken Patrick Trail（西段）、Uncle Jim Trail、Widforss Trail 均标注「CLOSED in 2026」，北缘步道网络大面积不可用。",
+          "sourceUrl": "https://www.nps.gov/grca/planyourvisit/day-hiking.htm",
+          "scope": "北缘步道与设施"
+        }
+      ],
+      "access": {
+        "nearestCity": "Flagstaff, AZ（南缘）；Kanab, UT / Jacob Lake, AZ（北缘）",
+        "nearestAirport": "Flagstaff Pulliam Airport (FLG) / 拉斯维加斯 Harry Reid (LAS)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": true,
+        "note": "南北缘相距约 340 km 车程（4–5 小时），单程穿越几乎必须安排 Trans-Canyon Shuttle 或两车接驳；官方未给车程小时数。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Cottonwood Campground",
+            "altitudeM": null,
+            "water": "季节性水点（当前 OFF）",
+            "condition": "当前因暴洪关闭",
+            "hasLodge": false
+          },
+          {
+            "day": 1,
+            "name": "Bright Angel Campground / Phantom Ranch",
+            "altitudeM": null,
+            "water": "Phantom Ranch 水点（当前关闭）",
+            "condition": "当前全域关闭：营地、Canteen、cabins 均不可用",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "南缘 Grand Canyon Village 有商店与餐厅；Phantom Ranch 的 Canteen（零食/饮料）目前关闭；谷底无补给。",
+        "waterSources": "官方水点状态：内峡谷几乎全部 OFF（North Rim、North Kaibab TH、Supai Tunnel、Manzanita、Cottonwood、Phantom Ranch、Bright Angel CG、Havasupai Gardens、3-Mile/Mile-and-a-Half Resthouse），仅两处步道口有储水罐；走前必须查水点表。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "North Kaibab 原路返回北缘（当前该段关闭）",
+          "Bright Angel Trail 原路返回南缘（当前仅通到 River Resthouse）",
+          "South Kaibab → Tonto Trail → Bright Angel（当前 Black Bridge 关闭，不可过河）"
+        ],
+        "nearestHospital": "Flagstaff Medical Center, Flagstaff, AZ",
+        "rescueNote": "救援由公园搜救队执行，谷底撤离以直升机为主，响应可达数小时；内峡谷几乎无手机信号，官方建议带卫星通讯器。",
+        "satelliteRequired": true,
+        "signalCoverage": "除南缘、北缘边缘外基本无信号"
+      },
+      "experience": {
+        "highlights": [
+          "从北缘森林一路下到科罗拉多河的植被垂直带",
+          "Roaring Springs 与 Bright Angel Canyon 的红色崖壁",
+          "Phantom Ranch 的谷底绿洲",
+          "南缘上升段回望内峡谷的层层岩层"
+        ],
+        "photographySpots": [
+          "Coconino Overlook 俯瞰 Bright Angel Canyon",
+          "Roaring Springs 瀑布",
+          "Silver Bridge / Black Bridge 望河",
+          "Bright Angel Trail 的 Ooh Aah Point 与 Havasupai Gardens"
+        ],
+        "gearEssential": [
+          "3–4 L 水与电解质",
+          "头灯",
+          "遮阳帽与防晒",
+          "卫星通讯器",
+          "轻量保暖层（北缘清晨近 0°C）"
+        ],
+        "suitableFor": [
+          "有长距离下降与上升经验的徒步者",
+          "能接受极端温差与暴晒的人",
+          "愿意为过夜许可提前 4 个月抽签的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Key Hiking Messages - Critical Updates and Closures",
+            "url": "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Backcountry Permit - Grand Canyon National Park",
+            "url": "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Day Hiking - Grand Canyon National Park",
+            "url": "https://www.nps.gov/grca/planyourvisit/day-hiking.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Hiking FAQ - Grand Canyon National Park",
+            "url": "https://www.nps.gov/grca/planyourvisit/hiking-faq.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Safe Drinking Water - Grand Canyon National Park",
+            "url": "https://www.nps.gov/grca/planyourvisit/safe-water.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Backcountry Hiking - Grand Canyon National Park",
+            "url": "https://www.nps.gov/grca/planyourvisit/backcountry.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Grand Canyon National Park Backcountry Permits",
+            "url": "https://www.recreation.gov/permits/4675337",
+            "site": "Recreation.gov",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Hiking Rim to Rim Across the Grand Canyon",
+            "url": "https://experiencelife.lifetime.life/article/hiking-rim-to-rim-across-the-grand-canyon/",
+            "site": "Experience Life",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "距离由官方数字相加：North Kaibab 至科罗拉多河单程 14 mi（官方 28 mi / 45 km 往返折半）+ Bright Angel 9.3 mi = 23.3 mi ≈ 37.5 km，属派生值。**南北缘绝对海拔未取到**：nps.gov/grca 的 North Rim、South Rim、trail 专页大量 404，官方 day-hiking/hiking-faq 只给相对高差（下降近 1,800 m、Roaring Springs 在缘下 930 m），故 maxAltitudeM 与累计爬升为 null。当前状态为 temp_closed：2026-08-29 暴洪后 North Kaibab 全线与 Phantom Ranch 关闭且无重开时间。",
+        "crowdLevel": "many",
+        "crowdNote": "春秋季 R2R 是热门目标，Phantom Ranch 与 Bright Angel CG 许可极难抽；冬季北缘公路关闭后基本无人。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "fieldConfidence": {
+          "permit.status": "high",
+          "windows": "high",
+          "intensity.distanceKm": "medium",
+          "intensity.maxAltitudeM": "low",
+          "logistics.waterSources": "high",
+          "altitudeProfile": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "half-dome",
+      "name": "优胜美地 半圆顶",
+      "aliases": [
+        "Half Dome",
+        "Half Dome Cables",
+        "Happy Isles → Half Dome"
+      ],
+      "location": {
+        "regionGroup": "北美",
+        "province": "美国·加利福尼亚州",
+        "area": "优胜美地国家公园：Happy Isles Trailhead → Vernal/Nevada Fall → Sub Dome → Half Dome",
+        "startPoint": "Happy Isles Trailhead（Yosemite Valley）",
+        "endPoint": "Half Dome Summit"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "优胜美地谷底到半圆顶 14–16 mi 往返，最后 400 ft 抓钢缆上岩壁。"
+      },
+      "intensity": {
+        "distanceKm": 22.5,
+        "totalAscentM": 1463,
+        "totalDescentM": 1463,
+        "daysMin": 1,
+        "daysMax": 2,
+        "maxAltitudeM": 2682,
+        "difficulty": 4,
+        "difficultyRationale": "官方 14–16 mi 往返、累计爬升 4,800 ft / 1,463 m，多数人 10–12 小时；最后 400 ft 为钢缆段，湿滑是致死首因，雷暴时禁止登顶。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 1850,
+          "maxAltM": 2682,
+          "distanceKm": 11.3,
+          "ascentM": 1463,
+          "campName": "Little Yosemite Valley（过夜方案）",
+          "note": "LYV 海拔官方未给，此为近似营地海拔，需以营地页为准；当日经 Vernal Fall、Nevada Fall 上升。"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": 2682,
+          "distanceKm": 11.3,
+          "ascentM": null,
+          "campName": "出山（Happy Isles）",
+          "note": "LYV→Sub Dome→钢缆→峰顶（官方称 8,800 ft）→原路下撤。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "closedMonths": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "钢缆通常在阵亡将士纪念日（5 月最后一个周一）前的周五装上、10 月第二个周一后一天拆下，日期随条件变；缆拆后仍需许可但技术上为裸露岩壁攀爬。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Half Dome 日行许可",
+          "荒野许可（过夜）"
+        ],
+        "how": "钢缆架起期间每天都要许可（含日行）。每日上限 300 人（约 225 日行 + 75 背包），在 Sub Dome 基部检查。两条路：①预售抽签 3/1–3/31（东部时间），4 月中出结果；②每日抽签提前 2 天申请（00:00–16:00 PT），当晚通知。背包客（含 LYV 过夜）随荒野许可一并申请。",
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "requirements": [
+          {
+            "name": "Half Dome 日行许可（抽签）",
+            "mandatory": true,
+            "free": false,
+            "cost": "$10/申请（不退）+ $10/人（获许可后收，行前一天 23:59 PT 前取消可退）",
+            "where": "Recreation.gov / Yosemite 官网抽签系统",
+            "leadTime": "预售抽签 3/1–3/31（ET），4 月中出结果；每日抽签提前 2 天（00:00–16:00 PT），当晚通知",
+            "materials": [
+              "Recreation.gov 账号",
+              "出行日期",
+              "组内每人姓名（最多 6 人）"
+            ],
+            "ageLimit": null,
+            "note": "许可人/替代人须到场并带 photo ID 与确认邮件；许可不可转让。",
+            "sourceUrl": "https://www.nps.gov/yose/planyourvisit/hdpermits.htm"
+          },
+          {
+            "name": "荒野许可（过夜方案）",
+            "mandatory": false,
+            "free": false,
+            "cost": null,
+            "where": "Yosemite 荒野中心 / Recreation.gov",
+            "leadTime": "按荒野许可规则提前预订",
+            "materials": [
+              "熊罐"
+            ],
+            "ageLimit": null,
+            "note": "仅过夜时需要：在 Little Yosemite Valley 过夜须持荒野许可，Half Dome 附加在 Wilderness Permit 上申请。",
+            "sourceUrl": "https://www.nps.gov/yose/planyourvisit/wildpermits.htm"
+          }
+        ],
+        "status": "seasonal_closed",
+        "statusNote": "NPS 当前状况页：Half Dome 钢缆本季已拆下（cables are down for the season），缆段不可攀；Four Mile Trail 因 Union Point 附近危险关闭，Glacier Point Road 季节性关闭。",
+        "statusSourceUrl": "https://www.nps.gov/yose/planyourvisit/conditions.htm",
+        "note": "缆拆后仍要许可，但实际攀爬为裸露花岗岩，需绳索与攀岩经验，不属于徒步范畴。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 10,
+            "fromDay": 15,
+            "toMonth": 5,
+            "toDay": 22
+          },
+          "reason": "钢缆拆除期：官方规则为「阵亡将士纪念日前的周五装上、10 月第二个周一后一天拆下」，非固定日期；此处按该规则给出近似区间，缆拆后无保护攀爬不属于徒步。",
+          "sourceUrl": "https://www.nps.gov/yose/planyourvisit/halfdome.htm",
+          "scope": "最后 400 ft 钢缆段"
+        },
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 5,
+            "fromDay": 22,
+            "toMonth": 10,
+            "toDay": 15
+          },
+          "reason": "钢缆架起期间每天都要 Half Dome 许可，日限 300 人，在 Sub Dome 基部查验。",
+          "sourceUrl": "https://www.nps.gov/yose/planyourvisit/hdpermits.htm",
+          "scope": "全线（登顶段）"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 9,
+            "toDay": 15
+          },
+          "reason": "夏季午后雷暴：官方明确雷暴时不要登顶，钢缆与裸露岩壁无避雷处；湿滑是致死首因。",
+          "sourceUrl": "https://www.nps.gov/yose/planyourvisit/halfdome.htm",
+          "scope": "Sub Dome 与钢缆段"
+        }
+      ],
+      "access": {
+        "nearestCity": "Yosemite Valley, CA",
+        "nearestAirport": "Fresno Yosemite International Airport (FAT)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Happy Isles 步道口在 Valley 东端，旺季须坐园内 shuttle；私家车停在 Curry Village 一带。官方未给车程小时数。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Little Yosemite Valley",
+            "altitudeM": null,
+            "water": "Merced River 水，需处理",
+            "condition": "背包客营地，须荒野许可；有熊箱",
+            "hasLodge": false
+          },
+          {
+            "day": 1,
+            "name": "Half Dome 峰顶（不住宿）",
+            "altitudeM": 2682,
+            "water": "无",
+            "condition": "顶部为裸露花岗岩平台，官方称 8,800 ft",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "Yosemite Valley 内有商店与餐厅；LYV 无补给。",
+        "waterSources": "Vernal Fall 顶、Nevada Fall 顶、LYV 的 Merced River、Little Yosemite Valley 之后至 Sub Dome 之间水源有限，官方建议带足水。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Nevada Fall 顶经 John Muir Trail 下撤至 Valley（避开 Vernal Fall 湿滑石阶）",
+          "Little Yosemite Valley 经 Mist Trail 原路下撤",
+          "Sub Dome 前止步（无需登顶即可下撤）"
+        ],
+        "nearestHospital": "Yosemite Valley Clinic / 出谷至 Mercy Medical Center Merced",
+        "rescueNote": "园方搜救队常年在 Valley 驻守；钢缆段事故多为湿滑坠落，官方建议 15:30 未登顶即折返。",
+        "satelliteRequired": false,
+        "signalCoverage": "Valley 内部分有信号，LYV 以上基本无"
+      },
+      "experience": {
+        "highlights": [
+          "Vernal Fall 与 Nevada Fall 的瀑布阶梯",
+          "Sub Dome 之上的 400 ft 钢缆段",
+          "峰顶俯瞰优胜美地谷与 Half Dome 北壁",
+          "LYV 的星空与 Merced 河"
+        ],
+        "photographySpots": [
+          "Clark Point 望 Vernal Fall",
+          "Nevada Fall 顶",
+          "Sub Dome 望 Half Dome 北壁",
+          "Glacier Point 远眺半圆顶（非本线）"
+        ],
+        "gearEssential": [
+          "防滑手套（钢缆段）",
+          "3 L 水",
+          "头灯",
+          "防雨外层",
+          "登山杖"
+        ],
+        "suitableFor": [
+          "有单日 1,400 m 爬升经验者",
+          "不恐高、能接受钢缆段暴露感的人",
+          "愿意参加抽签并严格按日期出行的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Half Dome - Yosemite National Park",
+            "url": "https://www.nps.gov/yose/planyourvisit/halfdome.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Half Dome Permits - Yosemite National Park",
+            "url": "https://www.nps.gov/yose/planyourvisit/hdpermits.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Current Conditions - Yosemite National Park",
+            "url": "https://www.nps.gov/yose/planyourvisit/conditions.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Wilderness Permits - Yosemite National Park",
+            "url": "https://www.nps.gov/yose/planyourvisit/wildpermits.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Half Dome and Little Yosemite Valley - Yosemite National Park",
+            "url": "https://www.nps.gov/yose/planyourvisit/lyv.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Hiking - Yosemite National Park",
+            "url": "https://www.nps.gov/yose/planyourvisit/hiking.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Half Dome | Yosemite Hikes",
+            "url": "https://www.yosemitehikes.com/yosemite-valley/half-dome/half-dome.htm",
+            "site": "Yosemite Hikes",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "5 Things I Wish I Knew Before Hiking Half Dome",
+            "url": "https://www.backpacker.com/trips/trips-by-national-park/yosemite-national-park/5-things-i-wish-i-knew-before-hiking-half-dome/",
+            "site": "Backpacker",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "距离官方给 14–16 mi 往返（22.5–25.7 km），本条目取 14 mi 下限 22.5 km；累计爬升 4,800 ft / 1,463 m 为官方值。峰顶高度官方页写「8,800 feet above sea level」而非精确值，本条目按该值换算 2,682 m（常见精确值 8,839 ft 未出现在官方页）。LYV 营地海拔官方页未给，altitudeProfile 中 1,850 m 为近似值，已在 note 标注，可信度 low。钢缆上下日期为规则推导的近似区间。",
+        "crowdLevel": "packed",
+        "crowdNote": "夏季每日 300 人上限，Sub Dome 基部排队；钢缆段常出现上下行对冲。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.distanceKm": "high",
+          "intensity.totalAscentM": "high",
+          "intensity.maxAltitudeM": "medium",
+          "permit.requirements": "high",
+          "permit.status": "high",
+          "altitudeProfile": "low",
+          "windows": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "zion-narrows",
+      "name": "锡安 窄道",
+      "aliases": [
+        "Zion Narrows",
+        "The Narrows",
+        "Top-Down Narrows"
+      ],
+      "location": {
+        "regionGroup": "北美",
+        "province": "美国·犹他州",
+        "area": "锡安国家公园：Chamberlain's Ranch → 维尔京河峡谷 → Temple of Sinawava",
+        "startPoint": "Chamberlain's Ranch（Zion Narrows 上端）",
+        "endPoint": "Temple of Sinawava（Zion Canyon Shuttle Stop 9）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "从上端下穿维尔京河峡谷 16 mi，八成路程在河里涉水或游泳。"
+      },
+      "intensity": {
+        "distanceKm": 25.7,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 1,
+        "daysMax": 2,
+        "maxAltitudeM": null,
+        "difficulty": 4,
+        "difficultyRationale": "官方 top-down 16 mi，峡谷深达 1,000 ft、最窄 30 ft，且不少于 80% 路程在河中涉水或游泳；水流与山洪是主要风险，官方在流量 >120 CFS 时直接关闭 top-down 并不发许可。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 12.9,
+          "ascentM": null,
+          "campName": "Narrows 指定营地（全峡谷 12 个）",
+          "note": "营地大致位于峡谷中点；官方未给营地海拔与逐段里程。"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 12.8,
+          "ascentM": null,
+          "campName": "出山（Temple of Sinawava）",
+          "note": "里程为 16 mi 折半的示意拆分，非官方逐段数据。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "closedMonths": [],
+        "note": "春季融雪（4、5 月，可能更晚）常因高流量关闭；7–9 月为季风期，山洪风险最高。官方没有年度封谷期，state 完全取决于当日流量与预警。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Wilderness Permit（top-down 单日）",
+          "Overnight Narrows Permit（过夜）"
+        ],
+        "how": "top-down 单日走 Canyoneering 许可：可在 Recreation.gov 提前预订（至少提前 1 天），或参加每日抽签（提前 2 天，00:00–15:00 MT 申请，约 16:00 MT 出结果；每人限 1 个申请、最多选 4 条峡谷）。过夜走 Overnight Narrows 许可（至少提前 1 天）。所有许可须到 Zion Canyon Visitor Center 的 Wilderness Desk 现场领取，预留 ≥20 分钟，并带车辆 make/model/车牌。",
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "requirements": [
+          {
+            "name": "Canyoneering 许可（单日 top-down）",
+            "mandatory": true,
+            "free": false,
+            "cost": "$6 预订/抽签费 + $10/人",
+            "where": "Recreation.gov 或 Zion Canyon Visitor Center Wilderness Desk",
+            "leadTime": "提前预订至少 1 天；每日抽签提前 2 天（00:00–15:00 MT），约 16:00 MT 通知",
+            "materials": [
+              "Recreation.gov 账号",
+              "车辆 make/model/车牌",
+              "photo ID"
+            ],
+            "ageLimit": null,
+            "note": "余位在前一天现场先到先得；许可不可转让，须本人领取。",
+            "sourceUrl": "https://www.nps.gov/zion/planyourvisit/narrowspermits.htm"
+          },
+          {
+            "name": "Overnight Narrows 许可（过夜）",
+            "mandatory": false,
+            "free": false,
+            "cost": "$20/许可 + $7/人/晚",
+            "where": "Recreation.gov 或 Wilderness Desk",
+            "leadTime": "至少提前 1 天",
+            "materials": [
+              "Recreation.gov 账号",
+              "营地选择（全峡谷 12 个营地）",
+              "车辆信息"
+            ],
+            "ageLimit": null,
+            "note": "仅过夜时需要：过夜仅限指定营地；只允许 Chamberlain's Ranch→Temple of Sinawava 单向，禁止上溯到营地。",
+            "sourceUrl": "https://www.nps.gov/zion/planyourvisit/narrowspermits.htm"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，NPS 当前状况页未列 Narrows 全线封闭，但明确流量 >150 CFS 或 NWS 发布山洪预警时关闭（Narrows 专页写 >120 CFS 停发 top-down 许可，两处口径不一致）。",
+        "statusSourceUrl": "https://www.nps.gov/zion/planyourvisit/conditions.htm",
+        "note": "状态是「当日流量驱动」的，出发当天必须查 USGS 流量与 NWS 预警；两处 CFS 阈值不一致已在 reviewSummary 标注。"
+      },
+      "windows": [
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 3,
+            "fromDay": 15,
+            "toMonth": 6,
+            "toDay": 15
+          },
+          "reason": "春季融雪期流量高，top-down 常因 >120 CFS 停发许可并关闭；具体关闭日随当年积雪量变化。",
+          "sourceUrl": "https://www.nps.gov/zion/planyourvisit/virgin-river-narrows-information.htm",
+          "scope": "Chamberlain's Ranch 至 Temple of Sinawava 全线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 9,
+            "toDay": 30
+          },
+          "reason": "季风期山洪：NWS 发布山洪预警期间关闭，预警解除后至少再闭 2 小时；峡谷内无高地可撤。",
+          "sourceUrl": "https://www.nps.gov/zion/planyourvisit/virgin-river-narrows-information.htm",
+          "scope": "全线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 1,
+            "fromDay": 1,
+            "toMonth": 12,
+            "toDay": 31
+          },
+          "reason": "水质：官方禁止头部浸入河水、禁饮原水（蓝藻毒素），只能用饮用水源或处理过的泉水。",
+          "sourceUrl": "https://www.nps.gov/zion/planyourvisit/conditions.htm",
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Springdale, UT",
+        "nearestAirport": "St. George Regional Airport (SGU) / 拉斯维加斯 Harry Reid (LAS)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": true,
+        "note": "上端 Chamberlain's Ranch 无公共交通，须自驾或包车（车程约 1 小时，官方未给小时数）；下端 Temple of Sinawava 只能坐园内 shuttle。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Narrows 指定营地（12 个，位于峡谷中点一带）",
+            "altitudeM": null,
+            "water": "河水不可直饮（蓝藻毒素），需过滤+化学处理或自带",
+            "condition": "仅限指定营地，须 Overnight 许可；无任何设施",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "Springdale 有补给；峡谷内无补给，全部食物须背负。",
+        "waterSources": "维尔京河河水（官方禁饮原水，因蓝藻毒素）；神秘泉（Mystery Spring）等泉水需处理后饮用。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "未过营地前原路返回 Chamberlain's Ranch（上溯，须许可允许）",
+          "Orderville Canyon 汇流处（非正式攀爬路线，不推荐）",
+          "抵达 Temple of Sinawava 出口（唯一正式出口）"
+        ],
+        "nearestHospital": "Zion Canyon Medical Clinic / St. George Regional Hospital",
+        "rescueNote": "峡谷内无手机信号，救援须从两端进入，响应以小时计；山洪预警期间禁止进入，官方要求出发前查 NWS 与 USGS 流量。",
+        "satelliteRequired": true,
+        "signalCoverage": "峡谷内基本无信号"
+      },
+      "experience": {
+        "highlights": [
+          "Wall Street 段 30 ft 宽的峡壁",
+          "Orderville Canyon 汇流口的侧谷景观",
+          "Big Spring 的岩壁涌泉",
+          "整日涉水的沉浸式峡谷穿越"
+        ],
+        "photographySpots": [
+          "Wall Street 仰拍峡壁",
+          "Mystery Falls 附近",
+          "Big Spring",
+          "Temple of Sinawava 出口回望"
+        ],
+        "gearEssential": [
+          "溯溪鞋或防水靴",
+          "登山杖",
+          "防水袋（全员装备）",
+          "保暖层（水温常年 10°C 上下）",
+          "头灯"
+        ],
+        "suitableFor": [
+          "能连续涉水 8–10 小时的徒步者",
+          "会游泳、不惧深水段的人",
+          "能灵活调整日期以避开高流量与山洪的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Virgin River Narrows Information - Zion National Park",
+            "url": "https://www.nps.gov/zion/planyourvisit/virgin-river-narrows-information.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Narrows Permits - Zion National Park",
+            "url": "https://www.nps.gov/zion/planyourvisit/narrowspermits.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Current Conditions - Zion National Park",
+            "url": "https://www.nps.gov/zion/planyourvisit/conditions.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "USGS 09405500 Virgin River near Springdale, UT",
+            "url": "https://waterdata.usgs.gov/monitoring-location/USGS-09405500/",
+            "site": "美国地质调查局（USGS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Flash Flood Watches and Warnings - NWS Salt Lake City",
+            "url": "https://www.weather.gov/slc/flashflood",
+            "site": "美国国家气象局（NWS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Zion National Park Overnight Narrows Permits",
+            "url": "https://www.recreation.gov/permits/4675339",
+            "site": "Recreation.gov",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Zion Canyon Shuttle System - Zion National Park",
+            "url": "https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm",
+            "site": "美国国家公园管理局（NPS）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Hiking Zion's Narrows Top-Down Trail in 100 Photos",
+            "url": "https://www.natureimpactsus.com/new-blog/2025/9/15/hiking-zions-narrows-top-down-in-100-photos",
+            "site": "Nature Impacts Us",
+            "type": "个人游记",
+            "publishedAt": "2025-09-15",
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "距离取官方 top-down 16 mi（25.7 km）。**CFS 阈值两处官方口径不一致**：Narrows 专页写 >120 CFS 时 top-down 全线关闭且不发许可，当前状况页写 >150 CFS 或 NWS 山洪预警时关闭；本条目 windows 采用专页的 120 CFS 口径并在 permit.note 标注差异。峡谷入口与营地的绝对海拔官方未给，maxAltitudeM 与全部营地海拔为 null；altitudeProfile 的两日里程是按 16 mi 折半的示意拆分，非官方逐段数据。",
+        "crowdLevel": "packed",
+        "crowdNote": "夏季单日 top-down 许可每天数百人竞争，Wall Street 段常排队；过夜营地 12 个，需提前抢。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.distanceKm": "high",
+          "permit.requirements": "high",
+          "permit.status": "high",
+          "windows": "high",
+          "intensity.maxAltitudeM": "low",
+          "altitudeProfile": "low",
+          "logistics.camps": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "mount-assiniboine",
+      "name": "加拿大 阿西尼博因山",
+      "aliases": [
+        "Mount Assiniboine",
+        "Assiniboine Provincial Park",
+        "Nub Peak",
+        "Magog Lake"
+      ],
+      "location": {
+        "regionGroup": "北美",
+        "province": "加拿大·不列颠哥伦比亚省 / 阿尔伯塔省",
+        "area": "Mount Assiniboine 省立公园：Sunshine Village（Banff）→ Citadel Pass → Magog Lake → Wonder Pass → Mount Shark",
+        "startPoint": "Sunshine Village Ski Area（Banff National Park）",
+        "endPoint": "Mount Shark / Spray Reservoir Trailhead"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "加拿大落基「北美马特洪峰」：经 Citadel Pass 进、Wonder Pass 出的 53.5 km 穿越。"
+      },
+      "intensity": {
+        "distanceKm": 53.5,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 4,
+        "daysMax": 5,
+        "maxAltitudeM": 2408,
+        "difficulty": 4,
+        "difficultyRationale": "官方给 Sunshine Village→Magog 27 km / 约 8 h、爬升 488 m、最高 2,408 m；Wonder Pass 线到 Mount Shark 为 22 km + 4.5 km、爬升 700 m、最高 2,378 m。两天各 8 小时以上负重行进，无公路、无补给，天气窗口短。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": 2408,
+          "distanceKm": 21.4,
+          "ascentM": 488,
+          "campName": "Og Lake",
+          "note": "Sunshine Village→Magog 官方 27 km，减去 Lodge→Og Lake 5.6 km 得 21.4 km（派生值）；当日经 Citadel Pass，最高 2,408 m。"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 5.6,
+          "ascentM": null,
+          "campName": "Magog Lake",
+          "note": "官方 Lodge→Og Lake 5.6 km；下午可轻装登 Nub Peak 或走到 Assiniboine Lodge。"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": 2378,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Magog Lake（第二晚）",
+          "note": "留一天给 Nub Peak、Gog Lake、Wonder Pass 观景点等日行支线；官方未给这些支线里程（Lodge→Wonder Pass 观景点 5.6 km）。"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": 2378,
+          "distanceKm": 26.5,
+          "ascentM": 700,
+          "campName": "出山（Mount Shark）",
+          "note": "Magog→Wonder Pass→Mount Shark：官方 4.5 km 到 Wonder Pass 线 + 22 km 到 Mount Shark，爬升 700 m、最高 2,378 m。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          6,
+          10
+        ],
+        "closedMonths": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "无公路进入，冬季只能滑雪进或乘直升机；Magog 营地全年须预订，旺季（夏）建议提前 4 个月。官方未给封山日期，但 11 月–5 月为雪季。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "BC Parks 营地预订",
+          "Banff 国家公园荒野许可（如在 Banff 侧过夜）"
+        ],
+        "how": "BC 侧营地（Magog、Og Lake、Porcupine）在 BC Parks 预订系统订位，可提前 4 个月、07:00 PT 开订，最晚到达日 17:00 PT；Magog 全年须预订。Naiset Huts/Hind Hut 只能经 Assiniboine Lodge 电话预订（403-678-2883）。若在 Banff 侧（Bryant Creek、Marvel Lake）过夜，另需 Banff 荒野许可。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "BC Parks 营地预订（Magog / Og Lake / Porcupine）",
+            "mandatory": true,
+            "free": false,
+            "cost": "$10/人/夜",
+            "where": "BC Parks 预订系统 camping.bcparks.ca 或电话 1-800-689-9025",
+            "leadTime": "可提前 4 个月，07:00 PT 开订（例：7/25 入住→4/25 订）；Magog 全年须预订",
+            "materials": [
+              "BC Parks 账号",
+              "入住日期与营位",
+              "组内人数"
+            ],
+            "ageLimit": null,
+            "note": "Magog 40 营位、Og Lake 10、Porcupine 10；单园每年最多 14 夜；到达日 17:00 PT 前须抵达。",
+            "sourceUrl": "https://bcparks.ca/reservations/backcountry-camping/reservations/"
+          },
+          {
+            "name": "Banff 国家公园荒野许可（Banff 侧过夜）",
+            "mandatory": false,
+            "free": false,
+            "cost": "$15/人/夜",
+            "where": "Parks Canada 预订系统 / Banff 与 Lake Louise 游客中心 / 电话 403-762-1556",
+            "leadTime": "按 Parks Canada 预订窗口",
+            "materials": [
+              "国家公园门票",
+              "行程与营地",
+              "熊罐（随机露营）"
+            ],
+            "ageLimit": null,
+            "note": "仅当在 Banff 侧过夜时需要（本线营地均在 BC 侧，通常不需）：4/1–11/15 随机露营强制 IGBC 认证熊罐；指定营地有熊柜/吊杆；每营地最多连住 3 晚。",
+            "sourceUrl": "https://parks.canada.ca/pn-np/ab/banff/activ/arrierepays-backcountry"
+          },
+          {
+            "name": "直升机进出（可选）",
+            "mandatory": false,
+            "free": false,
+            "cost": null,
+            "where": "Mount Assiniboine Lodge 直升机服务",
+            "leadTime": "每周三、五、日飞行，旺季长周末可能调整",
+            "materials": [
+              "有效营地预订（飞入核心区的前提）"
+            ],
+            "ageLimit": null,
+            "note": "官方：飞入核心区必须有有效营地预订；预订经 Assiniboine Lodge。",
+            "sourceUrl": "https://bcparks.ca/mount-assiniboine-park/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，BC Parks 公园页与徒步页未列全园封闭；营地按季开放并须预订。冬季进入为滑雪或直升机。",
+        "statusSourceUrl": "https://bcparks.ca/mount-assiniboine-park/",
+        "note": "公园内无公路，进出只有步道与直升机两条路；旺季营地与 Naiset Huts 都很紧张。"
+      },
+      "windows": [
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 15,
+            "toMonth": 9,
+            "toDay": 30
+          },
+          "reason": "旺季营地必须提前预订（Magog 全年须预订），可提前 4 个月、07:00 PT 开订；无预订不得在核心区扎营。",
+          "sourceUrl": "https://bcparks.ca/reservations/backcountry-camping/reservations/",
+          "scope": "Magog / Og Lake / Porcupine 营地"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 5,
+            "toDay": 31
+          },
+          "reason": "雪季：步道被雪覆盖，常规徒步不可行，只能滑雪进入或乘直升机；Naiset Huts 冬季按整栋预订（$150–240/晚）。",
+          "sourceUrl": "https://bcparks.ca/mount-assiniboine-park/",
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Banff, AB / Canmore, AB",
+        "nearestAirport": "Calgary International Airport (YYC)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": true,
+        "note": "西端 Sunshine Village 距 Banff 约 20 分钟（官方：Sunshine 通道在 Trans-Canada 以西 10 km，私家车只到 Bourgeau 停车场，再走 6 km 到村）；东端 Mount Shark 在 Smith Dorrien 公路旁。两端相距远，需接驳。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Og Lake",
+            "altitudeM": null,
+            "water": "取 Og 湖水，须过滤/煮沸",
+            "condition": "10 营位、1 旱厕、金属熊箱+吊食、无自来水龙头、中央炊事区",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Magog Lake",
+            "altitudeM": null,
+            "water": "3 个水龙头（煮沸后饮用）",
+            "condition": "40 营位、4 旱厕、熊箱+吊食、2023 年新建半封闭炊事棚、禁火",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Magog Lake（第二晚）",
+            "altitudeM": null,
+            "water": "同上",
+            "condition": "同上；可改住 Naiset Huts（由 Assiniboine Lodge 运营，冬季 $30/人/夜）",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "出山（Mount Shark）",
+            "altitudeM": null,
+            "water": "沿途溪水，需处理",
+            "condition": "当日 26.5 km 翻 Wonder Pass 出山",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "无任何补给点；Assiniboine Lodge 只提供住宿与餐饮（住客），不对外补给。食物须一次背足 4–5 天。",
+        "waterSources": "Og Lake、Magog Lake（水龙头需煮沸）、Wonder Pass 沿线溪流；官方对 Magog 与 Og Lake 均标注 boil water。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "经 Assiniboine Pass 下撤至 Mount Shark / Spray Reservoir（21 km + 4 km）",
+          "经 Wonder Pass 下撤至 Mount Shark（22 km + 4.5 km）",
+          "乘直升机撤离（Assiniboine Lodge 每周三、五、日航班）"
+        ],
+        "nearestHospital": "Banff Mineral Springs Hospital, Banff, AB",
+        "rescueNote": "园内无公路，救援依赖直升机或步道进入，响应以小时到天计；无手机信号。",
+        "satelliteRequired": true,
+        "signalCoverage": "全程基本无信号，Lodge 附近偶有"
+      },
+      "experience": {
+        "highlights": [
+          "Assiniboine 峰（3,618 m）的「北美马特洪峰」金字塔造型",
+          "Magog Lake 与 Sunburst Lake 的倒影",
+          "Nub Peak 360° 视野",
+          "Citadel Pass 的高山草甸"
+        ],
+        "photographySpots": [
+          "Nub Peak 望 Assiniboine 与 Magog Lake",
+          "Sunburst Lake 日出",
+          "Wonder Pass 观景点",
+          "Citadel Pass 草甸"
+        ],
+        "gearEssential": [
+          "熊罐或按营地规定的储粮方式",
+          "4–5 天食物",
+          "净水器",
+          "防风防雨外层",
+          "登山杖"
+        ],
+        "suitableFor": [
+          "有 4 天以上负重徒步经验者",
+          "想看不列颠哥伦比亚省落基山标志性山峰的人",
+          "能接受无信号、无补给的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mount Assiniboine Park - BC Parks",
+            "url": "https://bcparks.ca/mount-assiniboine-park/",
+            "site": "BC Parks",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Mount Assiniboine Park: Hiking - BC Parks",
+            "url": "https://bcparks.ca/mount-assiniboine-park/hiking/",
+            "site": "BC Parks",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Backcountry camping reservations - BC Parks",
+            "url": "https://bcparks.ca/reservations/backcountry-camping/reservations/",
+            "site": "BC Parks",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Mount Assiniboine Provincial Park: Campgrounds, Huts & Shelters",
+            "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/mount_assiniboine_campground_report_e6a84762a3.pdf",
+            "site": "BC Parks",
+            "type": "官方公告",
+            "publishedAt": "2024-02-14",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Backcountry camping - Banff National Park",
+            "url": "https://parks.canada.ca/pn-np/ab/banff/activ/arrierepays-backcountry",
+            "site": "Parks Canada",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Fees - Banff National Park",
+            "url": "https://parks.canada.ca/pn-np/ab/banff/visit/tarifs-fees",
+            "site": "Parks Canada",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Assiniboine Lodge",
+            "url": "https://assiniboinelodge.com/",
+            "site": "Assiniboine Lodge",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "PNOA's Epic Mount Assiniboine Backpacking Adventure (September 9–14, 2025)",
+            "url": "https://pnoa.ca/pnoas-epic-mount-assiniboine-backpacking-adventure-september-9-14-2025/",
+            "site": "PNOA",
+            "type": "个人游记",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "里程为官方分段值相加：Sunshine Village→Magog 27 km + Magog→Wonder Pass 线 4.5 km + Wonder Pass 线→Mount Shark 22 km = 53.5 km（派生值，官方未给整条穿越的总里程）。最高点取 Sunshine 线官方 max 2,408 m（Wonder Pass 线为 2,378 m）。营地海拔官方未给（仅有营地设施表），故 camps[].altitudeM 全部为 null；第 1 天里程 21.4 km 为 27−5.6 的派生值。Assiniboine 峰 3,618 m 是官方公园页数值，但不在本线路上（需另攀或日行至山脚）。",
+        "crowdLevel": "many",
+        "crowdNote": "Magog Lake 是最热门营地，夏季周末与长周末提前 4 个月即被订满；Naiset Huts 与 Lodge 需更早。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.distanceKm": "medium",
+          "intensity.maxAltitudeM": "high",
+          "permit.requirements": "high",
+          "logistics.camps": "high",
+          "altitudeProfile": "medium",
+          "season.bestMonths": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "berg-lake-trail",
+      "name": "加拿大 伯格湖步道",
+      "aliases": [
+        "Berg Lake Trail",
+        "Mount Robson Berg Lake",
+        "Berg Lake"
+      ],
+      "location": {
+        "regionGroup": "北美",
+        "province": "加拿大·不列颠哥伦比亚省",
+        "area": "Mount Robson 省立公园：Robson River 步道口 → Kinney Lake → Berg Lake → Robson Pass",
+        "startPoint": "Berg Lake Trailhead（Mount Robson Park）",
+        "endPoint": "Robson Pass / Berg Lake"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "罗布森山（3,954 m）北壁下的 23 km 步道，7 个营地串起湖泊与冰川。"
+      },
+      "intensity": {
+        "distanceKm": 46.0,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 2,
+        "daysMax": 4,
+        "maxAltitudeM": 1649,
+        "difficulty": 3,
+        "difficultyRationale": "单程 23 km、7 个营地可分段，路面为成熟步道；但爬升集中在 Whitehorn 至 Emperor Falls 段，负重 2–4 天仍有强度。官方未给累计爬升。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 11.0,
+          "ascentM": null,
+          "campName": "Whitehorn",
+          "note": "官方营地里程 11 km；步道口 853 m / 2,800 ft。"
+        },
+        {
+          "day": 2,
+          "campAltM": 1649,
+          "maxAltM": null,
+          "distanceKm": 10.0,
+          "ascentM": null,
+          "campName": "Berg Lake",
+          "note": "Whitehorn 11 km→Berg Lake 21 km；官方图上 Berg Lake 1,649 m / 约 5,410 ft。"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 2.0,
+          "ascentM": null,
+          "campName": "Rearguard / Robson Pass",
+          "note": "Berg Lake 21 km→Rearguard 22 km→Robson Pass 23 km；可当日往返或加住一晚。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          6,
+          10
+        ],
+        "closedMonths": [],
+        "note": "2026 季需预订期为 5/27–9/29；季外部分营地先到先得。官方称步道全年开放（冬季可用），但冬季为雪地行进。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "BC Parks 营地预订（旺季）",
+          "免费日行（无需许可）"
+        ],
+        "how": "旺季（5/27–9/29）过夜必须在 BC Parks 预订系统订营地，全季营地一次性在开售日 07:00 PT 放出（2026 季为 2025-12-02）；出发前须到 Welcome Centre 登记全队并领取覆膜许可，挂在帐篷上。日间徒步不需许可。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "BC Parks 营地预订（旺季）",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "camping.bcparks.ca 或电话 1-800-689-9025",
+            "leadTime": "2026 季开售 2025-12-02 07:00 PT，全季一次性放出；最晚可订到到达日 15:00 PT",
+            "materials": [
+              "BC Parks 账号",
+              "营地与日期",
+              "组内人数"
+            ],
+            "ageLimit": null,
+            "note": "tent pad 3 m×3 m、最多 6 人；一次最多订 2 个 pad、全队上限 12 人（至少 1 人满 16 岁）。费用官方页未抓到，故 cost 为 null。",
+            "sourceUrl": "https://bcparks.ca/reservations/backcountry-camping/reservations/"
+          },
+          {
+            "name": "Welcome Centre 登记",
+            "mandatory": true,
+            "free": true,
+            "cost": null,
+            "where": "Berg Lake Trail Welcome Centre",
+            "leadTime": "出发前（当日）",
+            "materials": [
+              "预订确认",
+              "全队信息"
+            ],
+            "ageLimit": null,
+            "note": "官方：出发前必须到 Welcome Centre 登记全队、领覆膜许可并看步道视频；许可须挂在帐篷上。",
+            "sourceUrl": "https://bcparks.ca/reservations/backcountry-camping/reservations/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "BC Parks 称步道在极端天气关闭后已「completely repaired」并分阶段重开，2026 季正常开放并开放预订；官方仍提示出发前查 advisories。",
+        "statusSourceUrl": "https://bcparks.ca/mount-robson-park/berg-lake-trail/",
+        "note": "全年有永久 boil-water advisory 与永久禁火令；狗只允许日行、不得过夜。"
+      },
+      "windows": [
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 5,
+            "fromDay": 27,
+            "toMonth": 9,
+            "toDay": 29
+          },
+          "reason": "需预订期：所有过夜营地必须提前在 BC Parks 预订，季外部分营地改为先到先得。",
+          "sourceUrl": "https://archive.news.gov.bc.ca/releases/news_releases_2024-2028/2025ENV0037-001143.htm",
+          "scope": "7 个营地"
+        },
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 5,
+            "fromDay": 1,
+            "toMonth": 7,
+            "toDay": 1
+          },
+          "reason": "Snowbird Pass 年度关闭（5/1–7/1），保护驯鹿产仔；该段同时禁止狗进入。",
+          "sourceUrl": "https://bcparks.ca/mount-robson-park/berg-lake-trail/",
+          "scope": "Snowbird Pass 支线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 10,
+            "fromDay": 1,
+            "toMonth": 5,
+            "toDay": 31
+          },
+          "reason": "冬季条件：步道虽全年开放，但 10 月至次年 5 月为雪地行进，营地无维护，须自备冬季装备。",
+          "sourceUrl": "https://bcparks.ca/mount-robson-park/",
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Valemount, BC / Jasper, AB",
+        "nearestAirport": "Edmonton International Airport (YEG) / Prince George Airport (YXS)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "步道口在 Mount Robson 公园的 Robson River 一带，紧邻 Yellowhead Highway 16；官方未给车程小时数。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Kinney Lake",
+            "altitudeM": null,
+            "water": "湖水/溪水，需煮沸（永久 advisory）",
+            "condition": "7 km 处、18 个 tent pads；前 7 km 允许骑车",
+            "hasLodge": false
+          },
+          {
+            "day": 1,
+            "name": "Whitehorn",
+            "altitudeM": null,
+            "water": "溪水，需煮沸",
+            "condition": "11 km、22 个 tent pads；有运营站",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Emperor Falls",
+            "altitudeM": null,
+            "water": "溪水，需煮沸",
+            "condition": "16 km、9 个 tent pads",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Marmot",
+            "altitudeM": null,
+            "water": "溪水，需煮沸",
+            "condition": "19 km、7 个 tent pads",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Berg Lake",
+            "altitudeM": 1649,
+            "water": "湖水，需煮沸",
+            "condition": "21 km、26 个 tent pads；官方图注 1,649 m",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Rearguard",
+            "altitudeM": null,
+            "water": "湖水，需煮沸",
+            "condition": "22 km、6 个 tent pads",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Robson Pass",
+            "altitudeM": null,
+            "water": "溪水，需煮沸",
+            "condition": "23 km、15 个 tent pads；有护林站，紧邻 Jasper 边界",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "无补给点；Mount Robson 公园入口有游客中心，Valemount 与 Jasper 是最近市镇。",
+        "waterSources": "Kinney Lake、Robson River、Emperor Falls 溪流、Berg Lake、Rearson/Robson Pass 溪流；官方为全线设永久 boil-water advisory。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "原路返回步道口（7 个营地均可分段下撤）",
+          "Robson Pass 经 Jasper 侧步道下撤（Adolphus Lake 方向）"
+        ],
+        "nearestHospital": "McBride and District Hospital, McBride, BC / Jasper 健康中心",
+        "rescueNote": "BC Parks 与 Mount Robson 公园运营方负责；步道大部分无手机信号，雪崩季（冬春）需 avalanche 装备与训练。",
+        "satelliteRequired": true,
+        "signalCoverage": "除步道口与 Kinney Lake 局部外基本无信号"
+      },
+      "experience": {
+        "highlights": [
+          "罗布森山北壁（公园最高点）与 Berg Glacier 的崩冰",
+          "Kinney Lake 的 turquoise 湖水",
+          "Emperor Falls 的瀑布群",
+          "Berg Lake 清晨的冰山倒影"
+        ],
+        "photographySpots": [
+          "Kinney Lake 观景点",
+          "Whitehorn 望罗布森山",
+          "Emperor Falls",
+          "Berg Lake 湖畔望 Berg Glacier"
+        ],
+        "gearEssential": [
+          "净水器（永久 boil-water）",
+          "防熊喷雾",
+          "防风防雨外层",
+          "露营炉（永久禁火）",
+          "2–4 天食物"
+        ],
+        "suitableFor": [
+          "有 2–3 天负重徒步经验者",
+          "想看罗布森山北壁与冰川湖的人",
+          "能接受多雨天气的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Berg Lake Trail - Mount Robson Park",
+            "url": "https://bcparks.ca/mount-robson-park/berg-lake-trail/",
+            "site": "BC Parks",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Mount Robson Park - BC Parks",
+            "url": "https://bcparks.ca/mount-robson-park/",
+            "site": "BC Parks",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Backcountry camping reservations - BC Parks",
+            "url": "https://bcparks.ca/reservations/backcountry-camping/reservations/",
+            "site": "BC Parks",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Reservations open for two popular BC Parks backcountry adventures",
+            "url": "https://archive.news.gov.bc.ca/releases/news_releases_2024-2028/2025ENV0037-001143.htm",
+            "site": "BC 省政府新闻稿",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Berg Lake Trail map (PDF)",
+            "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/berg_lake_trail_map_fce7c2b377.pdf",
+            "site": "BC Parks",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "BC Parks Reservations",
+            "url": "https://camping.bcparks.ca/",
+            "site": "BC Parks",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Backcountry camping - BC Parks",
+            "url": "https://bcparks.ca/reservations/backcountry-camping/",
+            "site": "BC Parks",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Backcountry camping - Jasper National Park",
+            "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry",
+            "site": "Parks Canada",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "距离取官方 23 km 单程（BC Parks 与省府新闻稿一致），本条目按往返 46 km 记。营地里程与 tent pad 数取官方地图 PDF（Kinney 7/18、Whitehorn 11/22、Emperor Falls 16/9、Marmot 19/7、Berg Lake 21/26、Rearguard 22/6、Robson Pass 23/15）。海拔只有步道口 853 m 与 Berg Lake 1,649 m 有官方值，其余营地与累计爬升为 null。**营地费用未取到**（BC Parks 费用页为 JS 渲染，抓不到正文），故 cost 写 null；未做任何估算。",
+        "crowdLevel": "many",
+        "crowdNote": "2026 季全季营地一次性在 2025-12-02 开售，热门周末很快售罄；Kinney Lake 日行段夏季人流大。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.distanceKm": "high",
+          "logistics.camps": "high",
+          "permit.requirements": "high",
+          "intensity.totalAscentM": "low",
+          "intensity.maxAltitudeM": "medium",
+          "permit.requirements.cost": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "tonquin-valley",
+      "name": "加拿大 汤昆谷",
+      "aliases": [
+        "Tonquin Valley",
+        "Tonquin Valley Trail",
+        "Amethyst Lake",
+        "Maccarib Pass"
+      ],
+      "location": {
+        "regionGroup": "北美",
+        "province": "加拿大·阿尔伯塔省",
+        "area": "Jasper 国家公园：Portal Creek → Maccarib Pass → Amethyst Lake → Astoria River →（原 Astoria 步道口，现封闭）",
+        "startPoint": "Portal Creek Trailhead（Marmot Road）",
+        "endPoint": "Astoria Trailhead（Edith Cavell Road）"
+      },
+      "trail": {
+        "type": "多点进出",
+        "summary": "Jasper 马蹄形山谷线 43.1 km，Amethyst Lake 与 Ramparts 岩壁是主角。"
+      },
+      "intensity": {
+        "distanceKm": 43.1,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 2,
+        "daysMax": 3,
+        "maxAltitudeM": 2205,
+        "difficulty": 3,
+        "difficultyRationale": "官方 43.1 km 单程、2–3 天；Maccarib Pass 2,205 m 是最高点。谷内以泥泞与蚊虫出名，无技术难度但负重与天气要求高。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 2012,
+          "maxAltM": null,
+          "distanceKm": 19.6,
+          "ascentM": null,
+          "campName": "Maccarib",
+          "note": "官方：Portal Creek 步道口 1,480 m→Maccarib 营地 19.6 km、2,012 m。"
+        },
+        {
+          "day": 2,
+          "campAltM": 1985,
+          "maxAltM": 2205,
+          "distanceKm": 3.4,
+          "ascentM": null,
+          "campName": "Amethyst",
+          "note": "Maccarib→Maccarib Pass（2,205 m，上升 7.1 km 的后段）→下降 3.8 km→Portal 营地 1,979 m→Amethyst 另 3.4 km；官方给 Maccarib→Amethyst 3.4 km。"
+        },
+        {
+          "day": 3,
+          "campAltM": 1690,
+          "maxAltM": 2080,
+          "distanceKm": 20.1,
+          "ascentM": null,
+          "campName": "出山（Astoria 方向，当前封闭）/ 返回 Portal",
+          "note": "Amethyst 20.1 km→Astoria 营地 1,690 m（官方里程）；因 Edith Cavell Road 封闭，实际须原路返回 Portal Creek。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          8,
+          9
+        ],
+        "okMonths": [
+          7
+        ],
+        "closedMonths": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "官方：11/1–5/15 全面禁入（驯鹿冬季栖息地）；官方称晚夏与秋季最佳，谷内以泥泞与蚊虫著称。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Backcountry Camping Permit",
+          "国家公园门票"
+        ],
+        "how": "在 Parks Canada 预订系统（reservations.pc.gc.ca）或电话 1-877-737-3783 预订指定营地，须持国家公园露营许可与门票；营地按夜计费。2027 季 backcountry 预订于 2027-01-27 08:00 ABT 开放（2026 季已结束）。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "Backcountry Camping Permit",
+            "mandatory": true,
+            "free": false,
+            "cost": "$15/人/夜",
+            "where": "Parks Canada 预订系统 / Jasper 游客中心",
+            "leadTime": "2027 季预订 2027-01-27 08:00 ABT 开放；2026 季已结束",
+            "materials": [
+              "Parks Canada 账号",
+              "营地与日期",
+              "国家公园门票"
+            ],
+            "ageLimit": null,
+            "note": "仅限指定营地；须持许可与门票。官方营地共 7 个（Astoria 4、Switchback 8、Clitheroe 8、Surprise Point 4、Amethyst 8、Maccarib 8、Portal 4 营位）。",
+            "sourceUrl": "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry"
+          }
+        ],
+        "status": "seasonal_closed",
+        "statusNote": "驯鹿保护季：11/1–5/15（含）Tonquin 驯鹿区全面禁入，官方明确 closed 的范围含 Cavell Road、Tonquin Valley、Astoria-Portal Creek Trail (105)、Whistlers Creek 与 Whistlers Trail (5)；5/16 重开。",
+        "statusSourceUrl": "https://parks.canada.ca/pn-np/ab/jasper/nature/conservation/retablissement-caribou-recovery/mesuresap-bcactions",
+        "note": "另有一条长期封闭：Edith Cavell Road 因 2024 年山火损毁「closed until further notice」，Astoria 步道口不可达，只能从 Portal Creek 进出。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 5,
+            "toDay": 15
+          },
+          "reason": "驯鹿保护季：Tonquin 驯鹿群冬季栖息地全面禁入，官方列明关闭 Cavell Road、Tonquin Valley、Astoria-Portal Creek Trail (105)、Whistlers Creek 与 Whistlers Trail (5)；5/16 重开。",
+          "sourceUrl": "https://parks.canada.ca/pn-np/ab/jasper/nature/conservation/retablissement-caribou-recovery/mesuresap-bcactions",
+          "scope": "Tonquin 驯鹿区全域"
+        },
+        {
+          "level": "blocked",
+          "span": {
+            "type": "dates",
+            "from": "2024-07-25",
+            "to": null
+          },
+          "reason": "Edith Cavell Road 因 2024 年山火损毁，官方 2025 版步道指南与地图标注「closed until further notice」，Astoria 步道口不可达，须改用 Portal Creek 步道口。起算日按 2024 年 7 月 Jasper 大火记，官方未给具体封路日期。",
+          "sourceUrl": "https://pcweb2.azureedge.net/-/media/pn-np/ab/jasper/WET4/pdf/activ/guides-maps/backcountry-guide/tonquin/Tonquin-backcountry-guide-EN_2025.pdf",
+          "scope": "Astoria 步道口与 Cavell Road"
+        }
+      ],
+      "access": {
+        "nearestCity": "Jasper, AB",
+        "nearestAirport": "Edmonton International Airport (YEG)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": true,
+        "note": "Portal Creek 步道口在 Marmot Road（距 Jasper 约 16 km）；因 Astoria 端封闭，原本的「一头进一头出」需改为原路往返或安排接驳。官方未给车程小时数。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Portal",
+            "altitudeM": 1979,
+            "water": "溪水，需过滤",
+            "condition": "4 营位、桶式旱厕、食物柜；Portal Creek 步道口 8.7 km",
+            "hasLodge": false
+          },
+          {
+            "day": 1,
+            "name": "Maccarib",
+            "altitudeM": 2012,
+            "water": "溪水，需过滤",
+            "condition": "8 营位、桶式旱厕、食物柜；树线视野",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Amethyst",
+            "altitudeM": 1985,
+            "water": "Amethyst Lake 水，需过滤",
+            "condition": "8 营位、桶式旱厕、食物柜；谷内最居中、最热门",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Surprise Point",
+            "altitudeM": 1978,
+            "water": "湖水，需过滤",
+            "condition": "4 营位、桶式旱厕、食物柜；Ramparts 山脚",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Clitheroe",
+            "altitudeM": 2080,
+            "water": "溪水，需过滤",
+            "condition": "8 营位、桶式旱厕、食物柜；可作 Eremite Valley 基地",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Switchback",
+            "altitudeM": 2067,
+            "water": "溪水，需过滤",
+            "condition": "8 营位、王座式旱厕、食物柜",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Astoria",
+            "altitudeM": 1690,
+            "water": "Astoria River 水，需过滤",
+            "condition": "4 营位、王座式旱厕、食物柜；当前因 Cavell Road 封闭不可达",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Wates-Gibson Hut（ACC）",
+            "altitudeM": null,
+            "water": "需处理",
+            "condition": "Alpine Club of Canada 小屋，Amethyst 南侧 8.3 km；另行向 ACC 预订",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "无补给点；Jasper 镇是最近补给地。",
+        "waterSources": "Portal Creek、Maccarib Creek、Amethyst Lake、Astoria River 沿线；全部需过滤或煮沸。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "原路返回 Portal Creek 步道口（当前唯一可行出口）",
+          "经 Chrome Lake / Eremite Valley 支线回 Amethyst（环路，维护较差）",
+          "Astoria 方向下撤（当前因 Cavell Road 封闭不可用）"
+        ],
+        "nearestHospital": "Jasper 健康中心（Seton-Jasper Healthcare Centre）",
+        "rescueNote": "Parks Canada 负责搜救；谷内无手机信号，灰熊与黑熊活动频繁，须结组、带防熊喷雾、食物存柜。",
+        "satelliteRequired": true,
+        "signalCoverage": "除 Portal 步道口外基本无信号"
+      },
+      "experience": {
+        "highlights": [
+          "Amethyst Lake 与 Ramparts 岩壁的倒影",
+          "Maccarib Pass 的高山草甸",
+          "Wates-Gibson Hut 的 ACC 小屋文化",
+          "Eremite Valley 与 Moat Lake 的日行支线"
+        ],
+        "photographySpots": [
+          "Amethyst Lake 湖畔",
+          "Maccarib Pass 望 Tonquin Valley",
+          "Surprise Point 望 Ramparts",
+          "Chrome Lake"
+        ],
+        "gearEssential": [
+          "防熊喷雾",
+          "防水靴（谷内极泥泞）",
+          "蚊虫防护（7 月）",
+          "净水器",
+          "防风防雨外层"
+        ],
+        "suitableFor": [
+          "有 2–3 天负重经验者",
+          "能接受泥泞与蚊虫的人",
+          "想在落基山看湖与岩壁的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Tonquin Valley Trail - Jasper National Park",
+            "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/sugg-sentiers_trip-ideas/Tonquin",
+            "site": "Parks Canada",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Tonquin Valley Backcountry Guide (PDF, 2025)",
+            "url": "https://pcweb2.azureedge.net/-/media/pn-np/ab/jasper/WET4/pdf/activ/guides-maps/backcountry-guide/tonquin/Tonquin-backcountry-guide-EN_2025.pdf",
+            "site": "Parks Canada",
+            "type": "官方公告",
+            "publishedAt": "2025-01-01",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Seasonal closures for caribou conservation - Jasper National Park",
+            "url": "https://parks.canada.ca/pn-np/ab/jasper/nature/conservation/retablissement-caribou-recovery/mesuresap-bcactions",
+            "site": "Parks Canada",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Backcountry camping - Jasper National Park",
+            "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry",
+            "site": "Parks Canada",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Fees - Jasper National Park",
+            "url": "https://parks.canada.ca/pn-np/ab/jasper/visit/tarifs-fees",
+            "site": "Parks Canada",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Trail conditions - Jasper National Park",
+            "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/experience/sentiers-trails/etat-sentiers-trail-conditions",
+            "site": "Parks Canada",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Backcountry camping reservations - Jasper National Park",
+            "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/reservations",
+            "site": "Parks Canada",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Tonquin Valley Backpacking From The Wates Gibson Hut",
+            "url": "https://www.jasper.travel/experiences/tonquin-valley-wates-gibson-hut",
+            "site": "Tourism Jasper",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "距离、逐营地里程与营地海拔全部取 Parks Canada 官方 Tonquin 页与 2025 版官方指南（43.1 km、Maccarib Pass 2,205 m、7 个营地与其 UTM 坐标）。当前状态取驯鹿保护页：11/1–5/15 全域禁入，故 2026-11-22 记 seasonal_closed。**Astoria 端长期封闭**：Edith Cavell Road 因 2024 年山火「until further notice」关闭，官方指南明确「Astoria trailhead is not accessible. Use Portal Creek trailhead.」；该窗口的起算日 2024-07-25 是按下令时间记的近似值，官方未给具体日期。Edith Cavell Road 通常开放期为 6 月底–10/15（官方页），但 2026 季受火灾影响未恢复。",
+        "crowdLevel": "many",
+        "crowdNote": "Amethyst 是谷内最热门营地，夏季周末与长周末需开售即订；Portal 端进出使前 8.7 km 人流更集中。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.distanceKm": "high",
+          "intensity.maxAltitudeM": "high",
+          "logistics.camps": "high",
+          "permit.status": "high",
+          "windows": "medium",
+          "altitudeProfile": "medium"
+        },
+        "needsReview": true
+      }
+    }
+  ]
+}

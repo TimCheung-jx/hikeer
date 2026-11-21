@@ -1,0 +1,2422 @@
+{
+  "routes": [
+    {
+      "id": "gr10-pyrenees",
+      "name": "GR10 比利牛斯横贯（法国段）",
+      "aliases": [
+        "GR® 10",
+        "Sentier de Grande Randonnée 10",
+        "Grande Traversée des Pyrénées"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "法国·新阿基坦大区—奥克西塔尼大区",
+        "area": "比利牛斯山·Hendaye → Banyuls-sur-Mer",
+        "startPoint": "Hendaye（法国西南巴斯克海岸）",
+        "endPoint": "Banyuls-sur-Mer（地中海沿岸）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "从大西洋走到地中海，纵贯法国比利牛斯山的长距离步道"
+      },
+      "intensity": {
+        "distanceKm": 900,
+        "totalAscentM": 55071,
+        "totalDescentM": null,
+        "daysMin": 45,
+        "daysMax": 60,
+        "maxAltitudeM": null,
+        "difficulty": 4,
+        "difficultyRationale": "全程约 900 km、累计爬升 5 万米以上，需连续翻越 2,000 m 级垭口；路线成熟但补给点稀疏，雪季需冰雪装备。无技术攀爬。",
+        "acclimatizationDays": null
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          6,
+          7,
+          9
+        ],
+        "okMonths": [
+          5,
+          8,
+          10
+        ],
+        "closedMonths": [],
+        "note": "官方无封山制度；7-8 月最稳，6 月与 10 月初高海拔垭口仍可能残雪；11 月至次年 4 月部分垭口积雪山脊段需冬季装备，不作封闭处理。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": null,
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "比利牛斯国家公园核心区露营限制",
+            "mandatory": true,
+            "free": true,
+            "cost": null,
+            "where": "Parc national des Pyrénées 核心区（zone cœur）",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "核心区内禁止搭帐篷、禁止车营（含停车场），仅在特许情形下有例外；步道穿过的核心区段必须住山屋或走到核心区外。",
+            "sourceUrl": "https://pyrenees-parcnational.fr/fr/le-parc-national-des-pyrenees/la-reglementation/campement-et-bivouac"
+          },
+          {
+            "name": "国家公园核心区禁止携犬",
+            "mandatory": true,
+            "free": true,
+            "cost": null,
+            "where": "Parc national des Pyrénées 核心区（zone cœur）",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "官网原文：Dans le cœur du Parc national des Pyrénées, les chiens sont interdits même tenus en laisse.（核心区内犬只即使牵绳也禁止）",
+            "sourceUrl": "https://pyrenees-parcnational.fr/fr/le-parc-national-des-pyrenees/la-reglementation/animaux-domestiques"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，Parc national des Pyrénées 规章页未见 GR10 全线封闭或禁行公告；核心区露营与携犬限制为长期规定，非临时封闭。",
+        "statusSourceUrl": "https://pyrenees-parcnational.fr/fr/le-parc-national-des-pyrenees/la-reglementation/campement-et-bivouac",
+        "note": "全线无需通行证；需注意的是国家公园核心区规则与山屋（refuge）夏季床位紧张，非许可制。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 5,
+            "toDay": 31
+          },
+          "reason": "高海拔垭口积雪结冰，部分山脊段需冰爪/冰镐与冬季导航能力；非官方封闭，但按夏季计划走会严重低估难度。",
+          "sourceUrl": null,
+          "scope": "海拔 2,000 m 以上路段"
+        }
+      ],
+      "access": {
+        "nearestCity": "Bayonne（巴约讷）",
+        "nearestAirport": "Biarritz Pays Basque（BIQ）",
+        "driveHoursFromCity": 0.5,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "起点 Hendaye 有 TER 铁路连接 Bayonne/Bordeaux；终点 Banyuls-sur-Mer 有 TER 连接 Perpignan，两端均可公共交通抵达，适合单向穿越。"
+      },
+      "logistics": {
+        "camps": [],
+        "resupplyPoints": "沿线主要补给镇：Saint-Jean-Pied-de-Port、Oloron-Sainte-Marie、Argelès-Gazost、Cauterets、Luz-Saint-Sauveur、Bagnères-de-Luchon、Saint-Lary-Soulan、Foix、Ax-les-Thermes、Mérens-les-Vals、Vernet-les-Bains；山谷小镇有超市与药房，山屋段补给有限。",
+        "waterSources": "山屋与山谷村镇有饮用水点；山脊段水源稀少，需按日携带并在出发前向山屋确认。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Hendaye–Saint-Jean-Pied-de-Port 段可经 D918 公路与村镇下撤",
+          "Cauterets、Luz-Saint-Sauveur、Saint-Lary-Soulan 等山谷镇有公路与救援通道",
+          "Bagnères-de-Luchon 为中部主要下撤与补给节点",
+          "东段可经 Ax-les-Thermes、Vernet-les-Bains 铁路站撤离"
+        ],
+        "nearestHospital": "沿线有 Cauterets、Bagnères-de-Luchon、Foix 等地方医院；重伤需转 Toulouse 或 Pau 的省级医院。",
+        "rescueNote": "法国山地救援由 PGHM/CRS 承担，电话 112；山屋可协助报警。独行者在无信号段建议携带卫星通讯设备。",
+        "satelliteRequired": false,
+        "signalCoverage": "村镇与山谷有 4G；山脊与深谷段常无信号，覆盖不稳定。"
+      },
+      "experience": {
+        "highlights": [
+          "从比斯开湾到大西洋—地中海分水岭的完整横贯",
+          "Cirque de Gavarnie 与 Vignemale 山群",
+          "巴斯克、贝阿恩、加斯科涅与加泰罗尼亚四种山地文化过渡"
+        ],
+        "photographySpots": [
+          "Pic du Midi d'Ossau 倒影",
+          "Gavarnie 冰斗与瀑布",
+          "Hatterrall 式山脊全景（比利牛斯中段山脊线）"
+        ],
+        "gearEssential": [
+          "登山杖",
+          "防水硬壳",
+          "保暖中层",
+          "头灯",
+          "地图与指北针/GPS",
+          "夏季也需轻冰爪备用"
+        ],
+        "suitableFor": [
+          "长距离纵走老手",
+          "有独立导航能力的背包客",
+          "分段完成的休假型徒步者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Campement et bivouac — Parc national des Pyrénées",
+            "url": "https://pyrenees-parcnational.fr/fr/le-parc-national-des-pyrenees/la-reglementation/campement-et-bivouac",
+            "site": "pyrenees-parcnational.fr（法国比利牛斯国家公园官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Animaux domestiques — Parc national des Pyrénées",
+            "url": "https://pyrenees-parcnational.fr/fr/le-parc-national-des-pyrenees/la-reglementation/animaux-domestiques",
+            "site": "pyrenees-parcnational.fr（法国比利牛斯国家公园官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Feu — Parc national des Pyrénées",
+            "url": "https://pyrenees-parcnational.fr/fr/le-parc-national-des-pyrenees/la-reglementation/feu",
+            "site": "pyrenees-parcnational.fr（法国比利牛斯国家公园官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "GR® 10 — FFRandonnée",
+            "url": "https://www.ffrandonnee.fr/randonner/gr/gr-10",
+            "site": "ffrandonnee.fr（法国徒步联合会官方）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "GR10 比利牛斯穿越 — Pyrénées 31",
+            "url": "https://www.pyrenees31.com/",
+            "site": "pyrenees31.com（上加龙省旅游机构）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "GR10 — GR-Infos",
+            "url": "https://www.gr-infos.com/gr10.htm",
+            "site": "gr-infos.com（法国 GR 步道资料站）",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "GR10 徒步记录 — i-Trekkings",
+            "url": "https://www.i-trekkings.net/",
+            "site": "i-trekkings.net（个人徒步博客）",
+            "type": "个人游记",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "GR10 轨迹与路段 — Komoot",
+            "url": "https://www.komoot.com/",
+            "site": "komoot.com",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "GR10 轨迹与路段 — Wikiloc",
+            "url": "https://www.wikiloc.com/",
+            "site": "wikiloc.com",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "里程 900 km、累计爬升 55,071 m 来自 GR-Infos 的汇总页，非官方公布；同一页面给出的最高点（2,732 m）与正文提到的 Fourcat 山屋（2,445 m）互相矛盾，因此最高海拔与累计下降留 null。FFRandonnée 官方 GR10 页面在本次抓取中返回 403（CloudFront 拦截），只能作为机构级来源标注，未能读取正文。逐日营地与每日海拔分解尚未核到，camps 与 altitudeProfile 留空，待后续采集。",
+        "crowdLevel": "moderate",
+        "crowdNote": "法国本土最热门的长距离步道之一，7-8 月山屋与热门冰斗段人流明显；5-6 月与 9 月相对清静。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "low",
+        "fieldConfidence": {
+          "intensity.distanceKm": "low",
+          "intensity.totalAscentM": "low",
+          "intensity.daysMin": "low",
+          "intensity.daysMax": "low",
+          "logistics.camps": "low",
+          "season.bestMonths": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "gr11-pyrenees",
+      "name": "GR11 比利牛斯横贯（西班牙段）",
+      "aliases": [
+        "GR® 11",
+        "Senda Pirenaica",
+        "Transpirenaica"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "西班牙·巴斯克—纳瓦拉—阿拉贡—加泰罗尼亚",
+        "area": "比利牛斯山南坡·Cabo Higuer → Cap de Creus",
+        "startPoint": "Cabo Higuer（Hondarribia 附近，比斯开湾）",
+        "endPoint": "Cap de Creus（加泰罗尼亚地中海海角）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "西班牙侧的比利牛斯纵走，从比斯开湾一路到地中海"
+      },
+      "intensity": {
+        "distanceKm": 824.4,
+        "totalAscentM": 40300,
+        "totalDescentM": null,
+        "daysMin": 42,
+        "daysMax": 50,
+        "maxAltitudeM": null,
+        "difficulty": 4,
+        "difficultyRationale": "官方阶段表 46 段合计 824.4 km、累计爬升约 40,300 m，平均每段爬升近 900 m；南坡日照强、水源少，Ordesa 与 Aigüestortes 段为高海拔岩石地形，无技术攀爬但需良好体能与导航。",
+        "acclimatizationDays": null
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          6,
+          7,
+          9
+        ],
+        "okMonths": [
+          5,
+          8,
+          10
+        ],
+        "closedMonths": [],
+        "note": "无官方封山；7-8 月最稳但午后雷暴频繁，6 月与 10 月初高段残雪。冬季高海拔段积雪，山口公路可能封闭。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": null,
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "Ordesa y Monte Perdido 国家公园露营禁令",
+            "mandatory": true,
+            "free": true,
+            "cost": null,
+            "where": "Ordesa y Monte Perdido 国家公园（阿拉贡）",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "国家公园范围内禁止野外露营，GR11 穿园段必须住山屋或园外；具体许可与例外以公园管理处公告为准。",
+            "sourceUrl": "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/ordesa.html"
+          },
+          {
+            "name": "山屋（refugio）床位预订",
+            "mandatory": false,
+            "free": false,
+            "cost": null,
+            "where": "各段山屋，分属加泰罗尼亚 FEEC、阿拉贡与纳瓦拉山地俱乐部及地方机构",
+            "leadTime": "旺季建议提前数周",
+            "materials": [],
+            "ageLimit": null,
+            "note": "全线没有统一预订系统，不同山屋由不同联合会/俱乐部/地方政府分别管理，需逐家预订。",
+            "sourceUrl": "https://hiking-tours.com/blog/gr11-trail"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，未见西班牙侧 GR11 全线封闭公告；Ordesa 与 Aigüestortes 国家公园内的露营禁令为长期规定。",
+        "statusSourceUrl": "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/ordesa.html",
+        "note": "无需通行证；限制主要来自国家公园露营禁令与山屋床位。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 5,
+            "toDay": 31
+          },
+          "reason": "高海拔段积雪，部分垭口与碎石坡需冰爪与冬季导航；非官方封闭，但按夏季计划走会低估风险。",
+          "sourceUrl": null,
+          "scope": "海拔 2,000 m 以上路段"
+        }
+      ],
+      "access": {
+        "nearestCity": "San Sebastián（起点侧）/ Girona（终点侧）",
+        "nearestAirport": "San Sebastián（EAS）或 Bilbao（BIO）；终点侧 Girona（GRO）",
+        "driveHoursFromCity": 0.5,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "起点 Hondarribia 有公交连接 San Sebastián 与 Irún；终点 Cap de Creus 需从 Cadaqués/Roses 打车或包车进入，公共交通班次少。"
+      },
+      "logistics": {
+        "camps": [],
+        "resupplyPoints": "沿线补给点：Irún、Pamplona、Jaca、Torla-Ordesa、Bielsa、Benasque、Vielha、Espot、La Seu d'Urgell、Andorra la Vella、Puigcerdà、Ribes de Freser、Camprodon、Roses；山区村镇超市规模小，长段需一次背 3-4 天粮。",
+        "waterSources": "山屋与村镇有饮用水；南坡山脊与石灰岩高原段水源稀少且季节性干涸，需向山屋确认当日水源。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "西段可经 Irún、Pamplona、Jaca 公路下撤",
+          "Ordesa 与 Benasque（Esera 谷）为主要中部撤离通道",
+          "Vielha 与 Val d'Aran 公路（N-230）横切路线",
+          "东段可经 La Seu d'Urgell、Ribes de Freser、Camprodon 下撤"
+        ],
+        "nearestHospital": "Jaca、Benasque、Vielha、La Seu d'Urgell 有地方医院；重伤转 Pamplona、Zaragoza 或 Girona。",
+        "rescueNote": "西班牙山地救援由 Guardia Civil GREIM 负责，电话 112；无信号段建议卫星通讯。",
+        "satelliteRequired": false,
+        "signalCoverage": "村镇有 4G，山脊与深谷多为盲区。"
+      },
+      "experience": {
+        "highlights": [
+          "Ordesa 峡谷与 Monte Perdido 的石灰岩高壁",
+          "Aigüestortes i Estany de Sant Maurici 的湖群",
+          "从大西洋气候到地中海气候的植被剧变"
+        ],
+        "photographySpots": [
+          "Ordesa 峡谷的 Circo de Soaso",
+          "Aigüestortes 的 Estany de Sant Maurici",
+          "Cap de Creus 的海蚀地貌"
+        ],
+        "gearEssential": [
+          "登山杖",
+          "防晒装备",
+          "3-4 天份水袋",
+          "硬壳与保暖层",
+          "离线地图/GPS"
+        ],
+        "suitableFor": [
+          "长距离纵走老手",
+          "能独立导航的背包客",
+          "分段完成的休假型徒步者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Parque Nacional de Ordesa y Monte Perdido — MITECO",
+            "url": "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/ordesa.html",
+            "site": "miteco.gob.es（西班牙生态转型部）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Senderos — FEDME",
+            "url": "https://www.fedme.es/",
+            "site": "fedme.es（西班牙登山联合会）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "GR® 11.10 — FEEC",
+            "url": "https://senders.feec.cat/senders-catalunya/senders/gr-11/",
+            "site": "senders.feec.cat（加泰罗尼亚登山联合会）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "GR11 Trail: Hiking the Full Length of the Spanish Pyrenees — Hiking Tours",
+            "url": "https://hiking-tours.com/blog/gr11-trail",
+            "site": "hiking-tours.com（商业徒步运营商）",
+            "type": "商业俱乐部",
+            "publishedAt": "2026-09-21",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Travesía Pirenaica — etapas del GR11",
+            "url": "https://www.travesiapirenaica.com/",
+            "site": "travesiapirenaica.com（GR11 阶段表发布方）",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "GR11 轨迹与路段 — Komoot",
+            "url": "https://www.komoot.com/",
+            "site": "komoot.com",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "GR11 轨迹与路段 — Wikiloc",
+            "url": "https://www.wikiloc.com/",
+            "site": "wikiloc.com",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "GR11 路段与避难所信息 — Camptocamp",
+            "url": "https://www.camptocamp.org/",
+            "site": "camptocamp.org（山地路线数据库）",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "824.4 km 与 40,300 m 爬升来自 Hiking Tours 对 Travesía Pirenaica 46 段阶段表的汇总（商业来源），Cicerone 的 850 km 与 Editorial Alpina 的 43 段划分与之不一致，因此 confidence 记 low。西班牙官方没有单一 GR11 总里程页面：MITECO 只给国家公园规则，FEEC 的 GR11 页面实际解析到 GR11.10 变线段且里程字段为空。最高海拔未核到官方数字，留 null。逐日营地与海拔分解待采集。",
+        "crowdLevel": "few",
+        "crowdNote": "比法国侧 GR10 冷清得多，Ordesa 与 Aigüestortes 段夏季有日归游客，长段常整日遇不到人。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "low",
+        "fieldConfidence": {
+          "intensity.distanceKm": "low",
+          "intensity.totalAscentM": "low",
+          "intensity.daysMin": "low",
+          "intensity.daysMax": "low",
+          "logistics.camps": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "camino-del-norte",
+      "name": "北方朝圣之路",
+      "aliases": [
+        "Camino del Norte",
+        "Camino de la Costa",
+        "北海岸朝圣之路"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "西班牙·巴斯克—坎塔布里亚—阿斯图里亚斯—加利西亚",
+        "area": "西班牙北海岸·Irún → Santiago de Compostela",
+        "startPoint": "Irún（巴斯克，法国边境）",
+        "endPoint": "Santiago de Compostela（加利西亚）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "沿西班牙北海岸的朝圣路，从 Irún 走到圣地亚哥"
+      },
+      "intensity": {
+        "distanceKm": 820.9,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 34,
+        "daysMax": 40,
+        "maxAltitudeM": null,
+        "difficulty": 3,
+        "difficultyRationale": "按 Gronze 分段逐段相加约 821 km（Irún→Arzúa 782.2 km + 并入法国之路后 38.7 km）；日爬升多为 200-500 m，路基以柏油、土路与海岸台阶为主。难在连续性与天气，不在技术难度。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          9
+        ],
+        "okMonths": [
+          4,
+          7,
+          8,
+          10
+        ],
+        "closedMonths": [],
+        "note": "全年可行，无封路制度；坎塔布里亚海岸秋冬多雨多风，7-8 月为欧洲假期人流高峰，床位紧张。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": null,
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "朝圣者凭证（Credencial）",
+            "mandatory": false,
+            "free": false,
+            "cost": "约 2 欧元（各教区/朝圣旅馆售价不一）",
+            "where": "出发地教堂、教区、朝圣者旅馆或朝圣之友协会",
+            "leadTime": "出发前办理即可",
+            "materials": [
+              "护照或身份证件"
+            ],
+            "ageLimit": null,
+            "note": "住公立朝圣旅馆（albergue）与终点领取 Compostela 证书需要；徒步/骑行最后 100 km 以上并盖满印章才可领证书。",
+            "sourceUrl": "https://oficinadelperegrino.com/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，未见 Xunta 或朝圣者办公室发布全线封闭或限流公告；冬季部分公立旅馆轮休属常态，非封闭。",
+        "statusSourceUrl": "https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-del-norte",
+        "note": "无需许可与通行证；实际约束是床位（旺季公立 albergue 先到先得）与部分路段潮汐/渡口。"
+      },
+      "windows": [],
+      "access": {
+        "nearestCity": "San Sebastián（起点侧）/ Santiago de Compostela（终点侧）",
+        "nearestAirport": "Biarritz（BIQ）或 San Sebastián（EAS）；终点 Santiago（SCQ）",
+        "driveHoursFromCity": 0.5,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Irún 有 Renfe Cercanías 与法国 TER 衔接；全线沿途城镇密集，可随时用 FEVE/ALSA 大巴下撤或跳段，适合分段走。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "San Sebastián",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 2,
+            "name": "Zarautz",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 3,
+            "name": "Deba",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 4,
+            "name": "Markina-Xemein",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 5,
+            "name": "Gernika",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 6,
+            "name": "Lezama",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 7,
+            "name": "Bilbao",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 8,
+            "name": "Portugalete",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 9,
+            "name": "Castro Urdiales",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 10,
+            "name": "Laredo",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 11,
+            "name": "Güemes",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 12,
+            "name": "Santander",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 13,
+            "name": "Santillana del Mar",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 14,
+            "name": "Comillas",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 15,
+            "name": "Colombres",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 16,
+            "name": "Llanes",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 17,
+            "name": "Ribadesella",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 18,
+            "name": "Colunga",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 19,
+            "name": "Villaviciosa",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 20,
+            "name": "Gijón",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 21,
+            "name": "Avilés",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 22,
+            "name": "Muros de Nalón",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 23,
+            "name": "Soto de Luiña",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 24,
+            "name": "Cadavedo",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 25,
+            "name": "Luarca",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 26,
+            "name": "La Caridad",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 27,
+            "name": "Ribadeo",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 28,
+            "name": "Gondán",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 29,
+            "name": "Mondoñedo",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 30,
+            "name": "Abadín",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 31,
+            "name": "Vilalba",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 32,
+            "name": "Baamonde",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 33,
+            "name": "Sobrado",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 34,
+            "name": "Arzúa",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 35,
+            "name": "O Pedrouzo",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 36,
+            "name": "Santiago de Compostela",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          }
+        ],
+        "resupplyPoints": "每个阶段终点都是村镇，有超市、药房与 ATM；Bilbao、Santander、Gijón、Avilés 为大补给城市。食品与饮水可每日补给。",
+        "waterSources": "村镇有公共饮水点（fuente），沿途教堂与酒吧可补水；夏季部分长段（如 Portugalete–Castro Urdiales）需自带 2 L。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "全线基本沿 N-634/A-8 走廊，任一村镇可乘 FEVE 窄轨或 ALSA 大巴撤离",
+          "Bilbao、Santander、Gijón 有大型医院",
+          "海岸段涨潮时部分沙滩与岩石路段不可通行，需按潮汐表绕行公路"
+        ],
+        "nearestHospital": "Bilbao（Hospital de Cruces）、Santander（Marqués de Valdecilla）、Gijón（Cabueñes）为沿线主要医院。",
+        "rescueNote": "紧急电话 112；海岸段与城镇密集，救援响应快。夏季中暑与过度疲劳是主要风险。",
+        "satelliteRequired": false,
+        "signalCoverage": "全线 4G 覆盖良好，仅个别海岸峡谷弱信号。"
+      },
+      "experience": {
+        "highlights": [
+          "坎塔布里亚海岸的悬崖、沙滩与渔村",
+          "Bilbao 古根海姆美术馆与 Gernika",
+          "Altamira 洞穴周边与阿斯图里亚斯山地牧道"
+        ],
+        "photographySpots": [
+          "San Juan de Gaztelugatxe 石阶",
+          "Güemes 海岸",
+          "Ribadeo 的 Playa de las Catedrales（需预约）"
+        ],
+        "gearEssential": [
+          "防水鞋",
+          "雨衣",
+          "登山杖",
+          "睡袋内胆",
+          "头灯"
+        ],
+        "suitableFor": [
+          "首次长距离徒步者",
+          "朝圣者",
+          "想轻装住旅馆的休假徒步者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Camino del Norte — Xunta de Galicia",
+            "url": "https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-del-norte",
+            "site": "caminodesantiago.gal（加利西亚自治区政府官方）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Las rutas del Camino de Santiago — Xunta de Galicia",
+            "url": "https://www.caminodesantiago.gal/es/planifica/las-rutas",
+            "site": "caminodesantiago.gal（加利西亚自治区政府官方）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Oficina del Peregrino — Catedral de Santiago",
+            "url": "https://oficinadelperegrino.com/",
+            "site": "oficinadelperegrino.com（圣地亚哥朝圣者办公室官方）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Etapas del Camino del Norte — Gronze",
+            "url": "https://www.gronze.com/camino-norte/etapas",
+            "site": "gronze.com（朝圣路数据库）",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Etapas del Camino Francés — Gronze",
+            "url": "https://www.gronze.com/camino-frances/etapas",
+            "site": "gronze.com（朝圣路数据库）",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Camino del Norte 轨迹 — Komoot",
+            "url": "https://www.komoot.com/",
+            "site": "komoot.com",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Camino del Norte 轨迹 — Wikiloc",
+            "url": "https://www.wikiloc.com/",
+            "site": "wikiloc.com",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Camino del Norte 路段资料 — Eroski Consumer",
+            "url": "https://caminodesantiago.consumer.es/",
+            "site": "caminodesantiago.consumer.es（朝圣路攻略站）",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "总里程并非官方数字：Gronze 的分段表逐段相加为 782.2 km（Irún→Arzúa），并入法国之路后 Arzúa→Santiago 为 38.7 km，合计 820.9 km；Xunta 只公布加利西亚境内段。累计爬升与最高海拔没有可靠来源，留 null（全程最高点约在 Basque 丘陵段，未核到官方数值）。逐日海拔分解待采集，camps 采用 Gronze 阶段终点，仅作地图点位，非官方营地。",
+        "crowdLevel": "many",
+        "crowdNote": "夏季（7-8 月）与圣年人流量大，公立 albergue 常在午后满员；春秋相对舒适。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "medium",
+          "intensity.totalAscentM": "low",
+          "intensity.maxAltitudeM": "low",
+          "logistics.camps": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "camino-primitivo",
+      "name": "原始朝圣之路",
+      "aliases": [
+        "Camino Primitivo",
+        "Camino de Oviedo",
+        "原始之路"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "西班牙·阿斯图里亚斯—加利西亚",
+        "area": "Oviedo → Melide → Santiago de Compostela",
+        "startPoint": "Oviedo（阿斯图里亚斯首府）",
+        "endPoint": "Santiago de Compostela（加利西亚）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "从 Oviedo 出发的最古老朝圣路，翻越山口后汇入法国之路"
+      },
+      "intensity": {
+        "distanceKm": null,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 12,
+        "daysMax": 15,
+        "maxAltitudeM": null,
+        "difficulty": 3,
+        "difficultyRationale": "Gronze 分段表 Oviedo→Melide 合计 253.2 km，之后并入法国之路经 Arzúa、O Pedrouzo 到圣地亚哥；全程日爬升常达 400-700 m，Hospitales 段（Borres–Berducedo）为裸露山口，风雨天难度显著上升。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          9
+        ],
+        "okMonths": [
+          4,
+          7,
+          8,
+          10
+        ],
+        "closedMonths": [],
+        "note": "全年可行；12-2 月 Hospitales 高段可能积雪结冰，风雨季（11-3 月）能见度差。7-8 月床位紧张。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": null,
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "朝圣者凭证（Credencial）",
+            "mandatory": false,
+            "free": false,
+            "cost": "约 2 欧元",
+            "where": "Oviedo 大教堂、教区或朝圣者旅馆",
+            "leadTime": "出发前办理",
+            "materials": [
+              "护照或身份证件"
+            ],
+            "ageLimit": null,
+            "note": "住公立 albergue 与终点领取 Compostela 需要；需在最后 100 km 徒步并集章。",
+            "sourceUrl": "https://oficinadelperegrino.com/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，未见 Xunta 或朝圣者办公室发布全线封闭公告；冬季个别公立旅馆轮休。",
+        "statusSourceUrl": "https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-primitivo",
+        "note": "无需许可；Hospitales 段在恶劣天气下应由当地 albergue 或 Guardia Civil 确认是否可通行。"
+      },
+      "windows": [],
+      "access": {
+        "nearestCity": "Oviedo（起点）/ Santiago de Compostela（终点）",
+        "nearestAirport": "Asturias（OVD）；终点 Santiago（SCQ）",
+        "driveHoursFromCity": 0.3,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Oviedo 有 Renfe 与 ALSA 长途车；Lugo 之后与法国之路汇合，公共交通密集，便于分段。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Grado",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 2,
+            "name": "Salas",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 3,
+            "name": "Tineo",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 4,
+            "name": "Borres",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 5,
+            "name": "Berducedo",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 6,
+            "name": "Grandas de Salime",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 7,
+            "name": "A Fonsagrada",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 8,
+            "name": "O Cádavo",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 9,
+            "name": "Lugo",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 10,
+            "name": "A Ponte Ferreira",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 11,
+            "name": "Melide",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 12,
+            "name": "Arzúa",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 13,
+            "name": "O Pedrouzo",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          },
+          {
+            "day": 14,
+            "name": "Santiago de Compostela",
+            "altitudeM": null,
+            "water": null,
+            "condition": null,
+            "hasLodge": null
+          }
+        ],
+        "resupplyPoints": "Grado、Salas、Tineo、Grandas de Salime、A Fonsagrada、Lugo、Melide 有超市与药房；Tineo–Grandas 段补给点稀疏，需背 2 天粮。",
+        "waterSources": "村镇有公共饮水点；Hospitales 段与 Berducedo 前后水源少，夏季需自带 2 L 以上。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Grado、Salas、Tineo 有 AS-15/AS-219 公路，可随时下撤",
+          "Grandas de Salime 与 A Fonsagrada 有长途车站",
+          "Lugo 之后并入法国之路，村镇密集易撤离"
+        ],
+        "nearestHospital": "Oviedo（HUCA）、Lugo（HULA）为主要医院；中途 Grandas de Salime 有基层诊所。",
+        "rescueNote": "紧急电话 112；Hospitales 段无信号，出发前告知住宿方行程。",
+        "satelliteRequired": false,
+        "signalCoverage": "村镇有 4G；Hospitales 山口段信号弱或无。"
+      },
+      "experience": {
+        "highlights": [
+          "Hospitales 山口的罗马古道与荒原",
+          "Grandas de Salime 的水库与民族志博物馆",
+          "Lugo 的罗马城墙（世界遗产）"
+        ],
+        "photographySpots": [
+          "Hospitales 山口晨雾",
+          "Grandas de Salime 水库",
+          "Lugo 城墙夜景"
+        ],
+        "gearEssential": [
+          "防水鞋",
+          "雨衣",
+          "登山杖",
+          "保暖层",
+          "头灯"
+        ],
+        "suitableFor": [
+          "想避开人流的朝圣者",
+          "有 2 周假期的徒步者",
+          "喜欢山地段的背包客"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Camino Primitivo — Xunta de Galicia",
+            "url": "https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-primitivo",
+            "site": "caminodesantiago.gal（加利西亚自治区政府官方）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Etapa Alto do Acevo–Paradavella — Xunta de Galicia",
+            "url": "https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-primitivo/etapa-alto-do-acevo-paradavella?vid=V1",
+            "site": "caminodesantiago.gal（加利西亚自治区政府官方）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Las rutas del Camino de Santiago — Xunta de Galicia",
+            "url": "https://www.caminodesantiago.gal/es/planifica/las-rutas",
+            "site": "caminodesantiago.gal（加利西亚自治区政府官方）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Oficina del Peregrino — Catedral de Santiago",
+            "url": "https://oficinadelperegrino.com/",
+            "site": "oficinadelperegrino.com（圣地亚哥朝圣者办公室官方）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Etapas del Camino Primitivo — Gronze",
+            "url": "https://www.gronze.com/camino-primitivo/etapas",
+            "site": "gronze.com（朝圣路数据库）",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Etapas del Camino Francés — Gronze",
+            "url": "https://www.gronze.com/camino-frances/etapas",
+            "site": "gronze.com（朝圣路数据库）",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Camino Primitivo 轨迹 — Komoot",
+            "url": "https://www.komoot.com/",
+            "site": "komoot.com",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Camino Primitivo 轨迹 — Wikiloc",
+            "url": "https://www.wikiloc.com/",
+            "site": "wikiloc.com",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "总里程留 null：Gronze 只给到 Melide 的分段（253.2 km），Melide 之后与法国之路重合，官方与数据库都没有公布这条重合段的单独里程，硬加一个总数就是估算。Xunta 官方只覆盖加利西亚境内（Alto do Acevo→Santiago），其阶段页给出单段里程（如 Alto do Acevo–Paradavella 24.6 km）但不给全线总长。最高海拔与累计爬升未核到，留 null。camps 用 Gronze 阶段终点作地图点位。",
+        "crowdLevel": "moderate",
+        "crowdNote": "比法国之路清静，但 7-8 月与圣年明显增多，Melide 汇合后立刻变拥挤。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "low",
+          "intensity.daysMin": "medium",
+          "intensity.daysMax": "medium",
+          "logistics.camps": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "south-west-coast-path",
+      "name": "西南海岸步道",
+      "aliases": [
+        "South West Coast Path",
+        "SWCP",
+        "South West Coast Path National Trail"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "英国·英格兰西南（萨默塞特/德文/康沃尔/多塞特）",
+        "area": "Minehead → South Haven Point（Poole Harbour 入口）",
+        "startPoint": "Minehead（萨默塞特）",
+        "endPoint": "South Haven Point（多塞特，Poole Harbour 入口）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "沿英格兰西南海岸线，从萨默塞特走到多塞特的千公里国家步道"
+      },
+      "intensity": {
+        "distanceKm": 1014,
+        "totalAscentM": 35000,
+        "totalDescentM": 35000,
+        "daysMin": 30,
+        "daysMax": 56,
+        "maxAltitudeM": null,
+        "difficulty": 3,
+        "difficultyRationale": "官方给出 630 英里（1,014 km）与「超过 115,000 英尺（35,000 m）的上升和下降」，相当于每公里都在反复上下海岸台地；难度不在技术地形，而在连续数周的累积爬升与天气暴露。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          9
+        ],
+        "okMonths": [
+          4,
+          7,
+          8,
+          10
+        ],
+        "closedMonths": [],
+        "note": "官方明确「全年开放」。7-8 月为英国假期高峰，热门段（St Ives、Lizard、Jurassic Coast）住宿紧张；冬季风暴会冲毁部分崖边路段并临时改线。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": null,
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "河口渡轮（estuary ferries）",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "Padstow、Hayle、St Ives、Fowey、Dart、Salcombe/Kingsbridge 等河口",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "官方说明步道需乘多趟渡轮跨越河口，无桥可绕（部分可绕行但大幅增加里程）；渡轮受潮汐、季节与天气影响，出发前需查当日班次。",
+            "sourceUrl": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/south-west-coast-path-national-trail"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，GOV.UK 国家步道页面标注全年开放，未见全线封闭公告；局部崖边塌方改线以 National Trails 与地方议会通告为准。",
+        "statusSourceUrl": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/south-west-coast-path-national-trail",
+        "note": "无需许可或通行证；实际约束是渡轮班次、潮汐与旺季住宿。"
+      },
+      "windows": [],
+      "access": {
+        "nearestCity": "Exeter（埃克塞特）",
+        "nearestAirport": "Exeter（EXT）或 Bristol（BRS）",
+        "driveHoursFromCity": 1.0,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Minehead 有 First Bus 28 路连接 Taunton（含火车站）；终点 South Haven Point 需从 Poole 乘渡轮/巴士接驳。沿线城镇密集，可分段乘火车（Exeter、Plymouth、Penzance、Truro）。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 7,
+            "name": "Westward Ho!（比迪福德附近）",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（第 1 段 87 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 14,
+            "name": "Padstow",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（第 2 段 78 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 20,
+            "name": "St Ives",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（第 3 段 66 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 26,
+            "name": "The Lizard",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（第 4 段 69 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 32,
+            "name": "Par",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（第 5 段 72 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 39,
+            "name": "Torcross",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（第 6 段 94 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 45,
+            "name": "Seaton",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（第 7 段 72 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 52,
+            "name": "South Haven Point",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（第 8 段 92 mi）",
+            "hasLodge": null
+          }
+        ],
+        "resupplyPoints": "几乎每天经过村镇：Minehead、Ilfracombe、Bideford、Padstow、Newquay、St Ives、Penzance、Falmouth、Plymouth、Dartmouth、Exmouth、Weymouth、Swanage、Poole；超市与药房密集，无需背多日粮。",
+        "waterSources": "村镇有公共饮水点与咖啡馆；崖顶段补给点间距可达 10-15 km，夏季需自带 1-2 L。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "全线紧邻 A39/A30/A38 走廊，任一村镇可乘公交或火车撤离",
+          "Plymouth、Penzance、Truro、Exeter 有大型医院",
+          "涨潮与风暴期间崖边小径可能封闭，按地方议会改线绕行公路"
+        ],
+        "nearestHospital": "Plymouth（Derriford）、Truro（Royal Cornwall）、Exeter（RD&E）为主要医院。",
+        "rescueNote": "海岸救援由 HM Coastguard 负责，紧急电话 999/112；崖边坠落与涨潮困人是主要事故类型，独行者应告知行程。",
+        "satelliteRequired": false,
+        "signalCoverage": "村镇覆盖良好；个别深峡与崖下段无信号。"
+      },
+      "experience": {
+        "highlights": [
+          "侏罗纪海岸（Jurassic Coast）世界遗产段",
+          "康沃尔花岗岩悬崖与渔村",
+          "Exmoor 与北德文海岸的崖顶荒原"
+        ],
+        "photographySpots": [
+          "Durdle Door 海拱",
+          "Land's End 与 Longships 灯塔",
+          "St Ives 海湾",
+          "Lizard Point 最南端"
+        ],
+        "gearEssential": [
+          "防水鞋（防滑底）",
+          "硬壳与雨裤",
+          "登山杖",
+          "防晒",
+          "潮汐表/离线地图"
+        ],
+        "suitableFor": [
+          "长距离徒步者",
+          "分段完成的休假型徒步者",
+          "喜欢海岸线风景的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "South West Coast Path National Trail — GOV.UK（Defra/Natural England）",
+            "url": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/south-west-coast-path-national-trail",
+            "site": "gov.uk（英国政府）",
+            "type": "官方公告",
+            "publishedAt": "2026-06-24",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "South West Coast Path — National Trails",
+            "url": "https://www.nationaltrail.co.uk/en_GB/trails/south-west-coast-path/",
+            "site": "nationaltrail.co.uk（英格兰国家步道官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "South West Coast Path — Trail Information & Map",
+            "url": "https://www.nationaltrail.co.uk/en_GB/trails/south-west-coast-path/trail-information/",
+            "site": "nationaltrail.co.uk（英格兰国家步道官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "South West Coast Path Association",
+            "url": "https://www.southwestcoastpath.org.uk/",
+            "site": "southwestcoastpath.org.uk（步道官方协会）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Exmoor National Park — 步道与海岸段",
+            "url": "https://www.exmoor-nationalpark.gov.uk/",
+            "site": "exmoor-nationalpark.gov.uk（埃克斯穆尔国家公园官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "South West Coast Path — LDWA Long Distance Paths",
+            "url": "https://www.ldwa.org.uk/",
+            "site": "ldwa.org.uk（英国长距离徒步者协会）",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "South West Coast Path — Ordnance Survey 地图",
+            "url": "https://www.ordnancesurvey.co.uk/",
+            "site": "ordnancesurvey.co.uk（英国国家测绘局）",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "South West Coast Path — Komoot",
+            "url": "https://www.komoot.com/",
+            "site": "komoot.com",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "距离、爬升与天数均取自 GOV.UK 国家步道页面（2026-06-24 发布）：630 英里/1,014 km、>115,000 英尺/35,000 m 的上升与下降、官方称「约 30 至 56 天」并给出 52 天分段行程（本条目 camps 的天数即按该分段的 7/7/6/6/6/7/6/7 天累加）。最高海拔官方未公布（全线沿海，最高点仅在崖顶），留 null。渡轮为强制约束，官方明确列出。southwestcoastpath.org.uk 在本次抓取中被 Cloudflare 拦截（403），仅作机构级来源。逐日海拔分解未采集。",
+        "crowdLevel": "moderate",
+        "crowdNote": "热门段（St Ives、Lizard、Durdle Door）7-8 月人流密集；西段 Exmoor 与北德文相对清静。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.maxAltitudeM": "low",
+          "logistics.camps": "medium",
+          "season.bestMonths": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "pennine-way",
+      "name": "奔宁之路",
+      "aliases": [
+        "Pennine Way",
+        "PW",
+        "Pennine Way National Trail"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "英国·英格兰（德比郡/西约克郡/北约克郡/坎布里亚/诺森伯兰）",
+        "area": "Edale → Kirk Yetholm（苏格兰边境）",
+        "startPoint": "Edale（德比郡，峰区国家公园）",
+        "endPoint": "Kirk Yetholm（苏格兰边境，罗克斯堡郡）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "纵贯英格兰北部的山脊长路，从峰区一路走到苏格兰边境"
+      },
+      "intensity": {
+        "distanceKm": 431,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 16,
+        "daysMax": 19,
+        "maxAltitudeM": null,
+        "difficulty": 4,
+        "difficultyRationale": "官方口径 268 英里（431 km）、16-19 天，且指出 Dufton–Alston 段单日爬升超过 3,000 英尺（1,000 m）为全线最难段；大量泥炭沼泽与裸露山脊，天气恶劣时导航难度高。官方未公布全线累计爬升与最高海拔。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          9
+        ],
+        "okMonths": [
+          4,
+          7,
+          8,
+          10
+        ],
+        "closedMonths": [],
+        "note": "官方标注全年开放；冬季高地积雪、泥炭地极度泥泞，且白昼短。多数人由南向北走（官方亦以 Edale→Kirk Yetholm 描述）。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": null,
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，GOV.UK 国家步道页面标注全年开放，未见全线封闭公告；局部改线（侵蚀、军事用地演习）以 National Trails 通告为准。",
+        "statusSourceUrl": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/pennine-way-national-trail",
+        "note": "无需许可；Dutton–Alston 段仅 Greg's Hut 一处山屋（bothy）可避风，需按此规划日程。"
+      },
+      "windows": [],
+      "access": {
+        "nearestCity": "Manchester（曼彻斯特，起点侧）/ Edinburgh（爱丁堡，终点侧）",
+        "nearestAirport": "Manchester（MAN）；终点侧 Edinburgh（EDI）或 Newcastle（NCL）",
+        "driveHoursFromCity": 0.75,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Edale 有火车（Manchester–Sheffield 线，Hope Valley 站换乘）；Kirk Yetholm 无铁路，需从 Kelso 或 Berwick-upon-Tweed 乘巴士/出租车。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Crowden",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（16 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 2,
+            "name": "Standedge",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（11 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 3,
+            "name": "Calder Valley（Hebden Bridge）",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（11 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 4,
+            "name": "Ickornshaw",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（16 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 5,
+            "name": "Malham",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（17 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 6,
+            "name": "Horton in Ribblesdale",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（14.5 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 7,
+            "name": "Hawes",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（14 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 8,
+            "name": "Tan Hill",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（16.5 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 9,
+            "name": "Middleton-in-Teesdale",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（17 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 10,
+            "name": "Dufton",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（21 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 11,
+            "name": "Alston",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（20 mi，全线最难段）",
+            "hasLodge": null
+          },
+          {
+            "day": 12,
+            "name": "Greenhead",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（16.5 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 13,
+            "name": "Bellingham",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（22 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 14,
+            "name": "Byrness",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（15 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 15,
+            "name": "Windy Gyle",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（14 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 16,
+            "name": "Kirk Yetholm",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（13 mi）",
+            "hasLodge": null
+          }
+        ],
+        "resupplyPoints": "Edale、Glossop、Hebden Bridge、Hawes、Middleton-in-Teesdale、Alston、Bellingham、Kirk Yetholm 有超市；Dufton–Alston 与 Byrness–Kirk Yetholm 两段补给点极少，需背 1-2 天粮。",
+        "waterSources": "村镇有饮水点；山脊段水源不可靠（泥炭水需过滤），多数人按日携带或从溪流过滤。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Edale–Hawes 段村镇密集，可乘公交/火车撤离",
+          "Dufton 与 Alston 有公路（A686）与巴士",
+          "Greenhead 有 Hadrian's Wall 沿线巴士与铁路（Haltwhistle）",
+          "Bellingham 与 Byrness 可经 A68 撤离"
+        ],
+        "nearestHospital": "Sheffield、Leeds、Newcastle upon Tyne 为主要医院；中途 Alston 有基层诊所，Haltwhistle 有社区医院。",
+        "rescueNote": "山区救援由当地山地救援队（Mountain Rescue England and Wales）承担，紧急电话 999；Cross Fell 段天气突变快，冬季需冬季装备。",
+        "satelliteRequired": false,
+        "signalCoverage": "村镇有 4G；Cross Fell、Cheviot 段信号弱或无。"
+      },
+      "experience": {
+        "highlights": [
+          "峰区 Kinder Scout 高原",
+          "约克郡谷地 Malham Cove 与 limestone pavement",
+          "Cross Fell 与 North Pennines 荒原",
+          "Hadrian's Wall 段（与长城步道重合 8 英里）"
+        ],
+        "photographySpots": [
+          "Malham Cove",
+          "High Force 瀑布",
+          "Hadrian's Wall 与 Sycamore Gap 一带",
+          "Cheviot 山脊"
+        ],
+        "gearEssential": [
+          "防水鞋（防泥）",
+          "硬壳",
+          "登山杖",
+          "离线地图/GPS",
+          "头灯",
+          "冬季冰爪"
+        ],
+        "suitableFor": [
+          "有长距离经验者",
+          "能独立导航的背包客",
+          "想一次走完英格兰北部的徒步者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Pennine Way National Trail — GOV.UK（Defra/Natural England）",
+            "url": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/pennine-way-national-trail",
+            "site": "gov.uk（英国政府）",
+            "type": "官方公告",
+            "publishedAt": "2026-06-24",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Pennine Way — National Trails",
+            "url": "https://www.nationaltrail.co.uk/en_GB/trails/pennine-way/",
+            "site": "nationaltrail.co.uk（英格兰国家步道官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Pennine Way — Trail Information & Map",
+            "url": "https://www.nationaltrail.co.uk/en_GB/trails/pennine-way/trail-information/",
+            "site": "nationaltrail.co.uk（英格兰国家步道官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Yorkshire Dales National Park — 步道",
+            "url": "https://www.yorkshiredales.org.uk/",
+            "site": "yorkshiredales.org.uk（约克郡谷地国家公园官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Peak District National Park — 步道",
+            "url": "https://www.peakdistrict.gov.uk/",
+            "site": "peakdistrict.gov.uk（峰区国家公园官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "North Pennines National Landscape",
+            "url": "https://www.northpennines.org.uk/",
+            "site": "northpennines.org.uk（北奔宁国家景观官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Pennine Way — LDWA Long Distance Paths",
+            "url": "https://www.ldwa.org.uk/",
+            "site": "ldwa.org.uk（英国长距离徒步者协会）",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Pennine Way — Komoot",
+            "url": "https://www.komoot.com/",
+            "site": "komoot.com",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "431 km 与 16-19 天取自 GOV.UK 国家步道页面（2026-06-24）；官方未公布累计爬升与最高海拔，只给「Dufton–Alston 段单日爬升超过 3,000 英尺」这一条，因此 totalAscentM/maxAltitudeM 留 null。camps 为官方 16 个分段的终点，天数即分段序号，用于生成地图点位，不代表唯一合法过夜点（多数段内还有农庄/B&B）。GOV.UK 明确 Greg's Hut 是 Dufton–Garrigill 段唯一避难点。",
+        "crowdLevel": "moderate",
+        "crowdNote": "夏季（5-9 月）与周末人流较多，Dufton 与 Malham 段最明显；冬季几乎无人。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.totalAscentM": "low",
+          "intensity.maxAltitudeM": "low",
+          "logistics.camps": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "offas-dyke-path",
+      "name": "奥法堤岸步道",
+      "aliases": [
+        "Offa's Dyke Path",
+        "Llwybr Clawdd Offa",
+        "Offa's Dyke Path National Trail"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "英国·威尔士—英格兰边境（蒙茅斯郡/波伊斯/什罗普郡/登比郡）",
+        "area": "Sedbury Cliffs → Prestatyn（威尔士—英格兰边境）",
+        "startPoint": "Sedbury Cliffs（Chepstow 附近，蒙茅斯郡）",
+        "endPoint": "Prestatyn（登比郡，北威尔士海岸）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "沿威尔士与英格兰边境的奥法堤岸，从塞文河走到北威尔士海岸"
+      },
+      "intensity": {
+        "distanceKm": 285,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 12,
+        "daysMax": 16,
+        "maxAltitudeM": 700,
+        "difficulty": 3,
+        "difficultyRationale": "官方口径 177 英里（285 km）、「约两周」，最高点 Hatterrall Ridge 约 2,300 英尺（700 m）；Knighton–Brompton Crossroads 段以连续急转爬升著称，其余为农田、林地与堤岸。无技术难度。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          9
+        ],
+        "okMonths": [
+          4,
+          7,
+          8,
+          10
+        ],
+        "closedMonths": [],
+        "note": "官方标注全年开放；冬季农田段泥泞、Severn 河漫滩段易积水改线，白昼短需缩短日程。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": null,
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，GOV.UK 国家步道页面标注全年开放，仅提示可能有小型改线与积水；未见封闭公告。",
+        "statusSourceUrl": "https://www.gov.uk/government/publications/visit-a-national-trail-in-wales/offas-dyke-path-national-trail",
+        "note": "无需许可；Chirk 附近有经 Pontcysyllte 渡槽的替代路线（官方页面列出），两条均需按路标走。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 10,
+            "fromDay": 1,
+            "toMonth": 3,
+            "toDay": 31
+          },
+          "reason": "Buttington Bridge–Llanymynech 段沿 Severn 河漫滩，秋冬季积水与泥泞常导致临时改线，需按官方绕行指示走。",
+          "sourceUrl": "https://www.gov.uk/government/publications/visit-a-national-trail-in-wales/offas-dyke-path-national-trail",
+          "scope": "Buttington Bridge–Llanymynech 段"
+        }
+      ],
+      "access": {
+        "nearestCity": "Bristol（布里斯托，起点侧）/ Chester（切斯特，终点侧）",
+        "nearestAirport": "Bristol（BRS）；终点侧 Liverpool（LPL）或 Manchester（MAN）",
+        "driveHoursFromCity": 0.5,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Chepstow 有火车（Cardiff–Gloucester 线）；Prestatyn 有北威尔士海岸铁路，两端公共交通便利。中途 Knighton、Welshpool、Chirk 有火车站。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Monmouth",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（17.5 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 2,
+            "name": "Pandy",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（16.75 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 3,
+            "name": "Hay-on-Wye",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（17.5 mi，Hatterrall Ridge 最高段）",
+            "hasLodge": null
+          },
+          {
+            "day": 4,
+            "name": "Kington",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（14.75 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 5,
+            "name": "Knighton",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（13.5 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 6,
+            "name": "Brompton Crossroads",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（15 mi，连续急转爬升）",
+            "hasLodge": null
+          },
+          {
+            "day": 7,
+            "name": "Buttington Bridge",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（12.3 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 8,
+            "name": "Llanymynech",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（10.5 mi，漫滩易积水）",
+            "hasLodge": null
+          },
+          {
+            "day": 9,
+            "name": "Chirk Mill",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（14 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 10,
+            "name": "Llandegla",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（15.5 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 11,
+            "name": "Bodfari",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（17.5 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 12,
+            "name": "Prestatyn",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（12 mi）",
+            "hasLodge": null
+          }
+        ],
+        "resupplyPoints": "Monmouth、Hay-on-Wye、Kington、Knighton、Welshpool、Chirk、Ruthin、Prestatyn 有超市与药房；Knighton–Chirk 段村镇间距较大，需背 1 天粮。",
+        "waterSources": "村镇有饮水点；Hatterrall Ridge 与 Clwydian Range 山脊段水源少，需自带。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Chepstow、Monmouth、Abergavenny 有铁路/巴士",
+          "Hay-on-Wye、Kington、Knighton 有巴士连接 Hereford 与 Shrewsbury",
+          "Welshpool、Chirk 有火车站（Cambrian 线与 Shrewsbury–Chester 线）",
+          "Prestatyn 有北威尔士海岸铁路"
+        ],
+        "nearestHospital": "Abergavenny（Nevill Hall）、Hereford、Wrexham（Maelor）为主要医院。",
+        "rescueNote": "紧急电话 999；路线整体接近村镇，救援响应快，主要风险是农田牲畜、泥泞滑倒与漫滩涨水。",
+        "satelliteRequired": false,
+        "signalCoverage": "大部分路段有信号，Hatterrall Ridge 与 Clwydian 山脊段较弱。"
+      },
+      "experience": {
+        "highlights": [
+          "Hatterrall Ridge 山脊线（全线最高段）",
+          "Hay-on-Wye 书镇",
+          "Pontcysyllte 渡槽与 Llangollen 运河（世界遗产）",
+          "Clwydian Range 与 Offa's Dyke 土堤遗存"
+        ],
+        "photographySpots": [
+          "Hatterrall Ridge 全景",
+          "Hay-on-Wye 城堡",
+          "Pontcysyllte Aqueduct",
+          "Prestatyn 海岸终点"
+        ],
+        "gearEssential": [
+          "防水鞋",
+          "硬壳",
+          "登山杖",
+          "离线地图",
+          "农田段防泥套裤"
+        ],
+        "suitableFor": [
+          "两周假期的徒步者",
+          "首次长距离穿越者",
+          "对边境史与文学地景感兴趣的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Offa's Dyke Path National Trail — GOV.UK（Defra/Natural England/NRW）",
+            "url": "https://www.gov.uk/government/publications/visit-a-national-trail-in-wales/offas-dyke-path-national-trail",
+            "site": "gov.uk（英国政府）",
+            "type": "官方公告",
+            "publishedAt": "2026-06-24",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Offa's Dyke Path — National Trails",
+            "url": "https://www.nationaltrail.co.uk/en_GB/trails/offas-dyke-path/",
+            "site": "nationaltrail.co.uk（英格兰国家步道官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Offa's Dyke Path — Trail Information & Map",
+            "url": "https://www.nationaltrail.co.uk/en_GB/trails/offas-dyke-path/trail-information/",
+            "site": "nationaltrail.co.uk（英格兰国家步道官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Natural Resources Wales — 国家步道",
+            "url": "https://naturalresources.wales/",
+            "site": "naturalresources.wales（威尔士自然资源部）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Visit Wales — Offa's Dyke Path",
+            "url": "https://www.visitwales.com/",
+            "site": "visitwales.com（威尔士旅游局官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Offa's Dyke Path — LDWA Long Distance Paths",
+            "url": "https://www.ldwa.org.uk/",
+            "site": "ldwa.org.uk（英国长距离徒步者协会）",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Offa's Dyke Path — Komoot",
+            "url": "https://www.komoot.com/",
+            "site": "komoot.com",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Offa's Dyke Path — Wikiloc",
+            "url": "https://www.wikiloc.com/",
+            "site": "wikiloc.com",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "285 km、约两周、最高点 700 m（Hatterrall Ridge）均取自 GOV.UK 国家步道页面（2026-06-24，Natural England 与 Natural Resources Wales 联合发布），官方还给出 12 个分段的英里/公里数，camps 即按此分段。累计爬升官方未公布，留 null。官方列出 Chirk 附近的 Pontcysyllte 渡槽替代路线。「秋冬季漫滩积水」这条时间窗是对官方「flood-prone」提示的季节化表达，具体封路以现场通告为准。",
+        "crowdLevel": "few",
+        "crowdNote": "整体清静，Hay-on-Wye 与 Llangollen 段夏季游客较多；冬季几乎无人。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.totalAscentM": "low",
+          "windows.0.span": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "hadrians-wall-path",
+      "name": "哈德良长城步道",
+      "aliases": [
+        "Hadrian's Wall Path",
+        "Hadrian's Wall Path National Trail",
+        "HW Path"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "英国·英格兰（泰恩-威尔/诺森伯兰/坎布里亚）",
+        "area": "Wallsend → Bowness-on-Solway（罗马长城沿线）",
+        "startPoint": "Wallsend（纽卡斯尔，Segedunum 罗马堡）",
+        "endPoint": "Bowness-on-Solway（坎布里亚，索尔韦湾）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "沿着罗马帝国最北边界，从纽卡斯尔走到索尔韦湾"
+      },
+      "intensity": {
+        "distanceKm": 135,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 6,
+        "daysMax": 7,
+        "maxAltitudeM": 345,
+        "difficulty": 2,
+        "difficultyRationale": "官方口径 84 英里（135 km）、有经验者 6-7 天，最高点 Windshield Crags 345 m；路线平缓但连续，中段（Chollerford–Birdoswald）为起伏最多的 23 英里。无技术难度。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          9
+        ],
+        "okMonths": [
+          4,
+          7,
+          8,
+          10
+        ],
+        "closedMonths": [],
+        "note": "官方标注全年开放，推荐复活节至 10 月；7-8 月最挤，路面泥泞。Dykesfield–Drumburgh 与 Port Carlisle–Bowness-on-Solway 两段受潮汐影响，涨潮时需绕行公路。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": null,
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "Trail Passport 印章（可选）",
+            "mandatory": false,
+            "free": true,
+            "cost": null,
+            "where": "沿线 7 处盖章点（复活节至 10 月开放）",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "官方纪念性印章，非准入要求；可在 National Trails 页面下载护照模板。",
+            "sourceUrl": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/hadrians-wall-path-national-trail"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-22，GOV.UK 国家步道页面标注全年开放，仅提示两段潮汐淹没风险；未见封闭公告。",
+        "statusSourceUrl": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/hadrians-wall-path-national-trail",
+        "note": "无需许可；潮汐段需查当日潮汐表，涨潮前后数小时不可通行。"
+      },
+      "windows": [],
+      "access": {
+        "nearestCity": "Newcastle upon Tyne（纽卡斯尔，起点）/ Carlisle（卡莱尔，终点侧）",
+        "nearestAirport": "Newcastle（NCL）",
+        "driveHoursFromCity": 0.25,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "起点 Wallsend 有 Tyne and Wear Metro（Wallsend 站）；终点 Bowness-on-Solway 需从 Carlisle 乘 93 路巴士（班次少）。中段 Haltwhistle、Hexham 有火车站。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Heddon-on-the-Wall",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（15 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 2,
+            "name": "Chollerford",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（15.5 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 3,
+            "name": "Steel Rigg",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（12 mi，长城最美段）",
+            "hasLodge": null
+          },
+          {
+            "day": 4,
+            "name": "Walton",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（16.25 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 5,
+            "name": "Carlisle",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（11 mi）",
+            "hasLodge": null
+          },
+          {
+            "day": 6,
+            "name": "Bowness-on-Solway",
+            "altitudeM": null,
+            "water": null,
+            "condition": "官方分段终点（14.75 mi，潮汐段）",
+            "hasLodge": null
+          }
+        ],
+        "resupplyPoints": "Newcastle、Hexham、Haltwhistle、Carlisle 有超市与药房；中段村镇（Chollerford、Steel Rigg、Once Brewed）仅有小商店与酒吧，需在 Hexham/Carlisle 备粮。",
+        "waterSources": "村镇与酒吧可补水；长城山脊段水源少，夏季需自带 1-2 L。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Wallsend–Newcastle 段有 Metro 与公交",
+          "Hexham、Haltwhistle、Carlisle 有火车站，中段可经 AD122 巴士撤离",
+          "潮汐段涨潮时可沿 B5307 公路绕行"
+        ],
+        "nearestHospital": "Newcastle（Royal Victoria Infirmary）、Carlisle（Cumberland Infirmary）为主要医院。",
+        "rescueNote": "紧急电话 999；路线接近公路与村镇，救援响应快。主要风险是潮汐淹没、泥泞滑倒与长城石阶磨损。",
+        "satelliteRequired": false,
+        "signalCoverage": "大部分路段有 4G，个别长城谷地较弱。"
+      },
+      "experience": {
+        "highlights": [
+          "Housesteads 与 Chesters 罗马堡",
+          "Steel Rigg 至 Once Brewed 的长城墙体与崖壁",
+          "Northumberland 国家公园的荒原",
+          "索尔韦湾潮汐湿地"
+        ],
+        "photographySpots": [
+          "Sycamore Gap（如恢复）",
+          "Housesteads Roman Fort",
+          "Steel Rigg 长城曲线",
+          "Bowness-on-Solway 日落"
+        ],
+        "gearEssential": [
+          "防水鞋",
+          "硬壳",
+          "登山杖",
+          "潮汐表",
+          "离线地图"
+        ],
+        "suitableFor": [
+          "首次多日徒步者",
+          "历史爱好者",
+          "带孩子的家庭（分段）"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Hadrian's Wall Path National Trail — GOV.UK（Defra/Natural England）",
+            "url": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/hadrians-wall-path-national-trail",
+            "site": "gov.uk（英国政府）",
+            "type": "官方公告",
+            "publishedAt": "2026-06-24",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Hadrian's Wall Path — National Trails",
+            "url": "https://www.nationaltrail.co.uk/en_GB/trails/hadrians-wall-path/",
+            "site": "nationaltrail.co.uk（英格兰国家步道官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Hadrian's Wall Path — Trail Information & Map",
+            "url": "https://www.nationaltrail.co.uk/en_GB/trails/hadrians-wall-path/trail-information/",
+            "site": "nationaltrail.co.uk（英格兰国家步道官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Hadrian's Wall — English Heritage",
+            "url": "https://www.english-heritage.org.uk/visit/places/hadrians-wall/",
+            "site": "english-heritage.org.uk（英格兰遗产委员会官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Northumberland National Park — 步道",
+            "url": "https://www.northumberlandnationalpark.org.uk/",
+            "site": "northumberlandnationalpark.org.uk（诺森伯兰国家公园官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Visit Hadrian's Wall",
+            "url": "https://www.visithadrianswall.co.uk/",
+            "site": "visithadrianswall.co.uk（官方旅游推广机构）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Hadrian's Wall Path — LDWA Long Distance Paths",
+            "url": "https://www.ldwa.org.uk/",
+            "site": "ldwa.org.uk（英国长距离徒步者协会）",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Hadrian's Wall Path — Komoot",
+            "url": "https://www.komoot.com/",
+            "site": "komoot.com",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "135 km、6-7 天、最高点 345 m 均取自 GOV.UK 国家步道页面（2026-06-24），官方还给出 6 个分段的英里/公里数，camps 即按此分段（6 天版）。潮汐淹没段（Dykesfield–Drumburgh、Port Carlisle–Bowness-on-Solway）官方明确列出，但未给固定日期区间，因此没有写进 windows，只在 season.note 与 permit.note 说明。Trail Passport 7 处印章为复活节至 10 月开放。累计爬升官方未公布，留 null。",
+        "crowdLevel": "many",
+        "crowdNote": "英国最热门的国家步道之一，7-8 月与周末长城段人流密集，B&B 需提前数月订。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.totalAscentM": "low",
+          "logistics.camps": "medium"
+        },
+        "needsReview": true
+      }
+    }
+  ]
+}

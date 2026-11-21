@@ -1,0 +1,304 @@
+{
+  "id": "xueshan-main-east",
+  "name": "雪山主東峰",
+  "aliases": [
+    "雪山主峰",
+    "Snow Mountain Main Peak",
+    "雪山東峰",
+    "雪山主東線"
+  ],
+  "location": {
+    "regionGroup": "台湾",
+    "province": "苗栗縣／臺中市",
+    "area": "雪霸國家公園・武陵遊憩區",
+    "startPoint": "雪山登山口（Xueshan Trailhead, Wuling）",
+    "endPoint": "雪山登山口（Xueshan Trailhead, Wuling）"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "武陵登山口2,140mから七卡・三六九山莊を経て雪山主峰3,886mへ"
+  },
+  "intensity": {
+    "distanceKm": 21.8,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 2,
+    "daysMax": 2,
+    "maxAltitudeM": 3886,
+    "difficulty": 3,
+    "difficultyRationale": "官方單程10.9公里、登山口2,140m至主峰3,886m（高度差1,746m）。第二天由三六九山莊輕裝往返主峰，圈谷碎石坡與冬季結冰是主要難點。",
+    "acclimatizationDays": 1
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": 3201,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "三六九山莊",
+      "note": "登山口→七卡山莊→雪山東峰3,201m→三六九山莊"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": 3886,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": null,
+      "note": "三六九山莊→雪山主峰→折返登山口"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "okMonths": [
+      7,
+      8,
+      12
+    ],
+    "closedMonths": [],
+    "note": "1〜3月為雪季，需雪訓與雪地裝備；7〜8月午後雷陣雨頻繁。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "雪霸國家公園入園證",
+      "入山證（警政署）",
+      "山屋床位抽籤"
+    ],
+    "how": "入園證在臺灣國家公園入園申請服務網線上申請，需填行程、隊員與留守人；入山證向警政署入山案件申辦系統申請。七卡、三六九山莊床位於入園申請時一併抽籤。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "雪霸國家公園入園證",
+        "mandatory": true,
+        "free": true,
+        "cost": "免費",
+        "where": "臺灣國家公園入園申請服務網",
+        "leadTime": null,
+        "materials": [
+          "隊員名冊",
+          "行程計畫",
+          "留守人聯絡方式"
+        ],
+        "ageLimit": null,
+        "note": "雪霸國家公園轄區，入園需隨身攜帶核准證。",
+        "sourceUrl": "https://hike.taiwan.gov.tw/apply_1.aspx"
+      },
+      {
+        "name": "入山證（警政署）",
+        "mandatory": true,
+        "free": true,
+        "cost": "免費",
+        "where": "內政部警政署 入山案件申辦系統",
+        "leadTime": null,
+        "materials": [
+          "身分證字號",
+          "行程"
+        ],
+        "ageLimit": null,
+        "note": "與入園證分開申請，兩者都要帶。",
+        "sourceUrl": "https://nsp.moi.gov.tw/"
+      },
+      {
+        "name": "七卡・三六九山莊床位抽籤",
+        "mandatory": true,
+        "free": false,
+        "cost": "依山屋收費標準（官網公告）",
+        "where": "入園申請時一併申請",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "床位有限，假日競爭激烈。",
+        "sourceUrl": "https://hike.taiwan.gov.tw/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "2026-11時點未見雪霸國家公園封山公告；入園證與山屋仍須申請。",
+    "statusSourceUrl": "https://hike.taiwan.gov.tw/",
+    "note": "雪季（1〜3月）另有雪地裝備與經驗要求，出發前須查雪霸國家公園公告。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 1,
+        "fromDay": 1,
+        "toMonth": 3,
+        "toDay": 31
+      },
+      "reason": "雪季：圈谷與主峰步道結冰積雪，需雪地裝備與經驗，國家公園另有雪季管制。",
+      "sourceUrl": null,
+      "scope": "主峰至圈谷一帶"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 9,
+        "toDay": 30
+      },
+      "reason": "颱風季與午後雷陣雨，步道可能臨時封閉。",
+      "sourceUrl": null,
+      "scope": "全線"
+    }
+  ],
+  "access": {
+    "nearestCity": "臺中市",
+    "nearestAirport": "臺灣桃園國際機場",
+    "driveHoursFromCity": 4,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "臺中→國道→武陵農場約4小時；武陵農場到雪山登山口有接駁（管制時段）。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "七卡山莊",
+        "altitudeM": null,
+        "water": null,
+        "condition": "床位型山屋，需抽籤。",
+        "hasLodge": true
+      },
+      {
+        "day": 1,
+        "name": "三六九山莊",
+        "altitudeM": null,
+        "water": null,
+        "condition": "床位型山屋，需抽籤；第二天輕裝往返主峰的基地。",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "無。武陵農場遊客中心為最後補給點。",
+    "waterSources": "山莊有水源，惟水質與供水狀況未經官方確認，建議過濾或煮沸。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "原路折返三六九山莊",
+      "雪山東峰→七卡山莊→登山口",
+      "圈谷→黑森林→三六九山莊"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "圈谷碎石坡冬季結冰滑落風險高；午後雷雨避免停留稜線。",
+    "satelliteRequired": null,
+    "signalCoverage": "登山口至東峰間部分有訊號，圈谷一帶不穩（未驗證）。"
+  },
+  "experience": {
+    "highlights": [
+      "雪山主峰3,886m，台灣第二高峰",
+      "雪山圈谷冰斗地形",
+      "黑森林冷杉純林",
+      "雪山東峰展望"
+    ],
+    "photographySpots": [
+      "雪山東峰",
+      "黑森林",
+      "圈谷",
+      "主峰三角點"
+    ],
+    "gearEssential": [
+      "登山鞋",
+      "保暖層",
+      "雨具",
+      "頭燈",
+      "離線地圖"
+    ],
+    "suitableFor": [
+      "有百岳經驗者",
+      "2天1夜高山行程"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "雪山主東線步道（國家公園署）",
+        "url": "https://www.nps.gov.tw/filesys/dl/type1/50/2079_f8b830ae7a8a00c65d662e28b90028b2.pdf",
+        "site": "內政部國家公園署",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "內政部國家公園署",
+        "url": "https://www.nps.gov.tw/",
+        "site": "內政部國家公園署",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "雪霸國家公園",
+        "url": "https://www.sp.gov.tw/",
+        "site": "雪霸國家公園管理處",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "臺灣國家公園入園申請服務網",
+        "url": "https://hike.taiwan.gov.tw/",
+        "site": "內政部國家公園署",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "入園申請",
+        "url": "https://hike.taiwan.gov.tw/apply_1.aspx",
+        "site": "內政部國家公園署",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "入山案件申辦系統",
+        "url": "https://nsp.moi.gov.tw/",
+        "site": "內政部警政署",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "武陵農場",
+        "url": "https://www.wuling-farm.com.tw/",
+        "site": "武陵農場",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "雪山主東峰行程",
+        "url": "https://www.walkerland.com.tw/article/view/358752",
+        "site": "WalkerLand",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "距離21.8km＝官方單程10.9km×2（原路往返），官方未直接給往返里程與累積爬升，故爬升null。東峰3,201m、山莊床位數、入園證作業細節未取得官方頁面（雪霸官網當日無法連線），以申請系統頁面為據。",
+    "crowdLevel": "many",
+    "crowdNote": "假日與雪季前後三六九山莊抽籤競爭激烈。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "intensity.distanceKm": "medium",
+      "access.driveHoursFromCity": "low",
+      "permit.requirements": "low"
+    },
+    "needsReview": true
+  }
+}

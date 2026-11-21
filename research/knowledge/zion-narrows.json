@@ -1,0 +1,297 @@
+{
+  "id": "zion-narrows",
+  "name": "锡安 窄道",
+  "aliases": [
+    "Zion Narrows",
+    "The Narrows",
+    "Top-Down Narrows"
+  ],
+  "location": {
+    "regionGroup": "北美",
+    "province": "美国·犹他州",
+    "area": "锡安国家公园：Chamberlain's Ranch → 维尔京河峡谷 → Temple of Sinawava",
+    "startPoint": "Chamberlain's Ranch（Zion Narrows 上端）",
+    "endPoint": "Temple of Sinawava（Zion Canyon Shuttle Stop 9）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "从上端下穿维尔京河峡谷 16 mi，八成路程在河里涉水或游泳。"
+  },
+  "intensity": {
+    "distanceKm": 25.7,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 1,
+    "daysMax": 2,
+    "maxAltitudeM": null,
+    "difficulty": 4,
+    "difficultyRationale": "官方 top-down 16 mi，峡谷深达 1,000 ft、最窄 30 ft，且不少于 80% 路程在河中涉水或游泳；水流与山洪是主要风险，官方在流量 >120 CFS 时直接关闭 top-down 并不发许可。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 12.9,
+      "ascentM": null,
+      "campName": "Narrows 指定营地（全峡谷 12 个）",
+      "note": "营地大致位于峡谷中点；官方未给营地海拔与逐段里程。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 12.8,
+      "ascentM": null,
+      "campName": "出山（Temple of Sinawava）",
+      "note": "里程为 16 mi 折半的示意拆分，非官方逐段数据。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      5,
+      10
+    ],
+    "closedMonths": [],
+    "note": "春季融雪（4、5 月，可能更晚）常因高流量关闭；7–9 月为季风期，山洪风险最高。官方没有年度封谷期，state 完全取决于当日流量与预警。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Wilderness Permit（top-down 单日）",
+      "Overnight Narrows Permit（过夜）"
+    ],
+    "how": "top-down 单日走 Canyoneering 许可：可在 Recreation.gov 提前预订（至少提前 1 天），或参加每日抽签（提前 2 天，00:00–15:00 MT 申请，约 16:00 MT 出结果；每人限 1 个申请、最多选 4 条峡谷）。过夜走 Overnight Narrows 许可（至少提前 1 天）。所有许可须到 Zion Canyon Visitor Center 的 Wilderness Desk 现场领取，预留 ≥20 分钟，并带车辆 make/model/车牌。",
+    "guideRequired": "not_needed",
+    "horseRequired": null,
+    "requirements": [
+      {
+        "name": "Canyoneering 许可（单日 top-down）",
+        "mandatory": true,
+        "free": false,
+        "cost": "$6 预订/抽签费 + $10/人",
+        "where": "Recreation.gov 或 Zion Canyon Visitor Center Wilderness Desk",
+        "leadTime": "提前预订至少 1 天；每日抽签提前 2 天（00:00–15:00 MT），约 16:00 MT 通知",
+        "materials": [
+          "Recreation.gov 账号",
+          "车辆 make/model/车牌",
+          "photo ID"
+        ],
+        "ageLimit": null,
+        "note": "余位在前一天现场先到先得；许可不可转让，须本人领取。",
+        "sourceUrl": "https://www.nps.gov/zion/planyourvisit/narrowspermits.htm"
+      },
+      {
+        "name": "Overnight Narrows 许可（过夜）",
+        "mandatory": false,
+        "free": false,
+        "cost": "$20/许可 + $7/人/晚",
+        "where": "Recreation.gov 或 Wilderness Desk",
+        "leadTime": "至少提前 1 天",
+        "materials": [
+          "Recreation.gov 账号",
+          "营地选择（全峡谷 12 个营地）",
+          "车辆信息"
+        ],
+        "ageLimit": null,
+        "note": "仅过夜时需要：过夜仅限指定营地；只允许 Chamberlain's Ranch→Temple of Sinawava 单向，禁止上溯到营地。",
+        "sourceUrl": "https://www.nps.gov/zion/planyourvisit/narrowspermits.htm"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，NPS 当前状况页未列 Narrows 全线封闭，但明确流量 >150 CFS 或 NWS 发布山洪预警时关闭（Narrows 专页写 >120 CFS 停发 top-down 许可，两处口径不一致）。",
+    "statusSourceUrl": "https://www.nps.gov/zion/planyourvisit/conditions.htm",
+    "note": "状态是「当日流量驱动」的，出发当天必须查 USGS 流量与 NWS 预警；两处 CFS 阈值不一致已在 reviewSummary 标注。"
+  },
+  "windows": [
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 3,
+        "fromDay": 15,
+        "toMonth": 6,
+        "toDay": 15
+      },
+      "reason": "春季融雪期流量高，top-down 常因 >120 CFS 停发许可并关闭；具体关闭日随当年积雪量变化。",
+      "sourceUrl": "https://www.nps.gov/zion/planyourvisit/virgin-river-narrows-information.htm",
+      "scope": "Chamberlain's Ranch 至 Temple of Sinawava 全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 9,
+        "toDay": 30
+      },
+      "reason": "季风期山洪：NWS 发布山洪预警期间关闭，预警解除后至少再闭 2 小时；峡谷内无高地可撤。",
+      "sourceUrl": "https://www.nps.gov/zion/planyourvisit/virgin-river-narrows-information.htm",
+      "scope": "全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 1,
+        "fromDay": 1,
+        "toMonth": 12,
+        "toDay": 31
+      },
+      "reason": "水质：官方禁止头部浸入河水、禁饮原水（蓝藻毒素），只能用饮用水源或处理过的泉水。",
+      "sourceUrl": "https://www.nps.gov/zion/planyourvisit/conditions.htm",
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Springdale, UT",
+    "nearestAirport": "St. George Regional Airport (SGU) / 拉斯维加斯 Harry Reid (LAS)",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": true,
+    "note": "上端 Chamberlain's Ranch 无公共交通，须自驾或包车（车程约 1 小时，官方未给小时数）；下端 Temple of Sinawava 只能坐园内 shuttle。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Narrows 指定营地（12 个，位于峡谷中点一带）",
+        "altitudeM": null,
+        "water": "河水不可直饮（蓝藻毒素），需过滤+化学处理或自带",
+        "condition": "仅限指定营地，须 Overnight 许可；无任何设施",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "Springdale 有补给；峡谷内无补给，全部食物须背负。",
+    "waterSources": "维尔京河河水（官方禁饮原水，因蓝藻毒素）；神秘泉（Mystery Spring）等泉水需处理后饮用。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "未过营地前原路返回 Chamberlain's Ranch（上溯，须许可允许）",
+      "Orderville Canyon 汇流处（非正式攀爬路线，不推荐）",
+      "抵达 Temple of Sinawava 出口（唯一正式出口）"
+    ],
+    "nearestHospital": "Zion Canyon Medical Clinic / St. George Regional Hospital",
+    "rescueNote": "峡谷内无手机信号，救援须从两端进入，响应以小时计；山洪预警期间禁止进入，官方要求出发前查 NWS 与 USGS 流量。",
+    "satelliteRequired": true,
+    "signalCoverage": "峡谷内基本无信号"
+  },
+  "experience": {
+    "highlights": [
+      "Wall Street 段 30 ft 宽的峡壁",
+      "Orderville Canyon 汇流口的侧谷景观",
+      "Big Spring 的岩壁涌泉",
+      "整日涉水的沉浸式峡谷穿越"
+    ],
+    "photographySpots": [
+      "Wall Street 仰拍峡壁",
+      "Mystery Falls 附近",
+      "Big Spring",
+      "Temple of Sinawava 出口回望"
+    ],
+    "gearEssential": [
+      "溯溪鞋或防水靴",
+      "登山杖",
+      "防水袋（全员装备）",
+      "保暖层（水温常年 10°C 上下）",
+      "头灯"
+    ],
+    "suitableFor": [
+      "能连续涉水 8–10 小时的徒步者",
+      "会游泳、不惧深水段的人",
+      "能灵活调整日期以避开高流量与山洪的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Virgin River Narrows Information - Zion National Park",
+        "url": "https://www.nps.gov/zion/planyourvisit/virgin-river-narrows-information.htm",
+        "site": "美国国家公园管理局（NPS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Narrows Permits - Zion National Park",
+        "url": "https://www.nps.gov/zion/planyourvisit/narrowspermits.htm",
+        "site": "美国国家公园管理局（NPS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Current Conditions - Zion National Park",
+        "url": "https://www.nps.gov/zion/planyourvisit/conditions.htm",
+        "site": "美国国家公园管理局（NPS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "USGS 09405500 Virgin River near Springdale, UT",
+        "url": "https://waterdata.usgs.gov/monitoring-location/USGS-09405500/",
+        "site": "美国地质调查局（USGS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Flash Flood Watches and Warnings - NWS Salt Lake City",
+        "url": "https://www.weather.gov/slc/flashflood",
+        "site": "美国国家气象局（NWS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Zion National Park Overnight Narrows Permits",
+        "url": "https://www.recreation.gov/permits/4675339",
+        "site": "Recreation.gov",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Zion Canyon Shuttle System - Zion National Park",
+        "url": "https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm",
+        "site": "美国国家公园管理局（NPS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Hiking Zion's Narrows Top-Down Trail in 100 Photos",
+        "url": "https://www.natureimpactsus.com/new-blog/2025/9/15/hiking-zions-narrows-top-down-in-100-photos",
+        "site": "Nature Impacts Us",
+        "type": "个人游记",
+        "publishedAt": "2025-09-15",
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "距离取官方 top-down 16 mi（25.7 km）。**CFS 阈值两处官方口径不一致**：Narrows 专页写 >120 CFS 时 top-down 全线关闭且不发许可，当前状况页写 >150 CFS 或 NWS 山洪预警时关闭；本条目 windows 采用专页的 120 CFS 口径并在 permit.note 标注差异。峡谷入口与营地的绝对海拔官方未给，maxAltitudeM 与全部营地海拔为 null；altitudeProfile 的两日里程是按 16 mi 折半的示意拆分，非官方逐段数据。",
+    "crowdLevel": "packed",
+    "crowdNote": "夏季单日 top-down 许可每天数百人竞争，Wall Street 段常排队；过夜营地 12 个，需提前抢。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.distanceKm": "high",
+      "permit.requirements": "high",
+      "permit.status": "high",
+      "windows": "high",
+      "intensity.maxAltitudeM": "low",
+      "altitudeProfile": "low",
+      "logistics.camps": "low"
+    },
+    "needsReview": true
+  }
+}

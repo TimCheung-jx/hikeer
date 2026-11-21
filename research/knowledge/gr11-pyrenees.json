@@ -1,0 +1,229 @@
+{
+  "id": "gr11-pyrenees",
+  "name": "GR11 比利牛斯横贯（西班牙段）",
+  "aliases": [
+    "GR® 11",
+    "Senda Pirenaica",
+    "Transpirenaica"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "西班牙·巴斯克—纳瓦拉—阿拉贡—加泰罗尼亚",
+    "area": "比利牛斯山南坡·Cabo Higuer → Cap de Creus",
+    "startPoint": "Cabo Higuer（Hondarribia 附近，比斯开湾）",
+    "endPoint": "Cap de Creus（加泰罗尼亚地中海海角）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "西班牙侧的比利牛斯纵走，从比斯开湾一路到地中海"
+  },
+  "intensity": {
+    "distanceKm": 824.4,
+    "totalAscentM": 40300,
+    "totalDescentM": null,
+    "daysMin": 42,
+    "daysMax": 50,
+    "maxAltitudeM": null,
+    "difficulty": 4,
+    "difficultyRationale": "官方阶段表 46 段合计 824.4 km、累计爬升约 40,300 m，平均每段爬升近 900 m；南坡日照强、水源少，Ordesa 与 Aigüestortes 段为高海拔岩石地形，无技术攀爬但需良好体能与导航。",
+    "acclimatizationDays": null
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      6,
+      7,
+      9
+    ],
+    "okMonths": [
+      5,
+      8,
+      10
+    ],
+    "closedMonths": [],
+    "note": "无官方封山；7-8 月最稳但午后雷暴频繁，6 月与 10 月初高段残雪。冬季高海拔段积雪，山口公路可能封闭。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": null,
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "Ordesa y Monte Perdido 国家公园露营禁令",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": "Ordesa y Monte Perdido 国家公园（阿拉贡）",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "国家公园范围内禁止野外露营，GR11 穿园段必须住山屋或园外；具体许可与例外以公园管理处公告为准。",
+        "sourceUrl": "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/ordesa.html"
+      },
+      {
+        "name": "山屋（refugio）床位预订",
+        "mandatory": false,
+        "free": false,
+        "cost": null,
+        "where": "各段山屋，分属加泰罗尼亚 FEEC、阿拉贡与纳瓦拉山地俱乐部及地方机构",
+        "leadTime": "旺季建议提前数周",
+        "materials": [],
+        "ageLimit": null,
+        "note": "全线没有统一预订系统，不同山屋由不同联合会/俱乐部/地方政府分别管理，需逐家预订。",
+        "sourceUrl": "https://hiking-tours.com/blog/gr11-trail"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，未见西班牙侧 GR11 全线封闭公告；Ordesa 与 Aigüestortes 国家公园内的露营禁令为长期规定。",
+    "statusSourceUrl": "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/ordesa.html",
+    "note": "无需通行证；限制主要来自国家公园露营禁令与山屋床位。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "高海拔段积雪，部分垭口与碎石坡需冰爪与冬季导航；非官方封闭，但按夏季计划走会低估风险。",
+      "sourceUrl": null,
+      "scope": "海拔 2,000 m 以上路段"
+    }
+  ],
+  "access": {
+    "nearestCity": "San Sebastián（起点侧）/ Girona（终点侧）",
+    "nearestAirport": "San Sebastián（EAS）或 Bilbao（BIO）；终点侧 Girona（GRO）",
+    "driveHoursFromCity": 0.5,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "起点 Hondarribia 有公交连接 San Sebastián 与 Irún；终点 Cap de Creus 需从 Cadaqués/Roses 打车或包车进入，公共交通班次少。"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": "沿线补给点：Irún、Pamplona、Jaca、Torla-Ordesa、Bielsa、Benasque、Vielha、Espot、La Seu d'Urgell、Andorra la Vella、Puigcerdà、Ribes de Freser、Camprodon、Roses；山区村镇超市规模小，长段需一次背 3-4 天粮。",
+    "waterSources": "山屋与村镇有饮用水；南坡山脊与石灰岩高原段水源稀少且季节性干涸，需向山屋确认当日水源。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "西段可经 Irún、Pamplona、Jaca 公路下撤",
+      "Ordesa 与 Benasque（Esera 谷）为主要中部撤离通道",
+      "Vielha 与 Val d'Aran 公路（N-230）横切路线",
+      "东段可经 La Seu d'Urgell、Ribes de Freser、Camprodon 下撤"
+    ],
+    "nearestHospital": "Jaca、Benasque、Vielha、La Seu d'Urgell 有地方医院；重伤转 Pamplona、Zaragoza 或 Girona。",
+    "rescueNote": "西班牙山地救援由 Guardia Civil GREIM 负责，电话 112；无信号段建议卫星通讯。",
+    "satelliteRequired": false,
+    "signalCoverage": "村镇有 4G，山脊与深谷多为盲区。"
+  },
+  "experience": {
+    "highlights": [
+      "Ordesa 峡谷与 Monte Perdido 的石灰岩高壁",
+      "Aigüestortes i Estany de Sant Maurici 的湖群",
+      "从大西洋气候到地中海气候的植被剧变"
+    ],
+    "photographySpots": [
+      "Ordesa 峡谷的 Circo de Soaso",
+      "Aigüestortes 的 Estany de Sant Maurici",
+      "Cap de Creus 的海蚀地貌"
+    ],
+    "gearEssential": [
+      "登山杖",
+      "防晒装备",
+      "3-4 天份水袋",
+      "硬壳与保暖层",
+      "离线地图/GPS"
+    ],
+    "suitableFor": [
+      "长距离纵走老手",
+      "能独立导航的背包客",
+      "分段完成的休假型徒步者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Parque Nacional de Ordesa y Monte Perdido — MITECO",
+        "url": "https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/ordesa.html",
+        "site": "miteco.gob.es（西班牙生态转型部）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Senderos — FEDME",
+        "url": "https://www.fedme.es/",
+        "site": "fedme.es（西班牙登山联合会）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "GR® 11.10 — FEEC",
+        "url": "https://senders.feec.cat/senders-catalunya/senders/gr-11/",
+        "site": "senders.feec.cat（加泰罗尼亚登山联合会）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "GR11 Trail: Hiking the Full Length of the Spanish Pyrenees — Hiking Tours",
+        "url": "https://hiking-tours.com/blog/gr11-trail",
+        "site": "hiking-tours.com（商业徒步运营商）",
+        "type": "商业俱乐部",
+        "publishedAt": "2026-09-21",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Travesía Pirenaica — etapas del GR11",
+        "url": "https://www.travesiapirenaica.com/",
+        "site": "travesiapirenaica.com（GR11 阶段表发布方）",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "GR11 轨迹与路段 — Komoot",
+        "url": "https://www.komoot.com/",
+        "site": "komoot.com",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "GR11 轨迹与路段 — Wikiloc",
+        "url": "https://www.wikiloc.com/",
+        "site": "wikiloc.com",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "GR11 路段与避难所信息 — Camptocamp",
+        "url": "https://www.camptocamp.org/",
+        "site": "camptocamp.org（山地路线数据库）",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "824.4 km 与 40,300 m 爬升来自 Hiking Tours 对 Travesía Pirenaica 46 段阶段表的汇总（商业来源），Cicerone 的 850 km 与 Editorial Alpina 的 43 段划分与之不一致，因此 confidence 记 low。西班牙官方没有单一 GR11 总里程页面：MITECO 只给国家公园规则，FEEC 的 GR11 页面实际解析到 GR11.10 变线段且里程字段为空。最高海拔未核到官方数字，留 null。逐日营地与海拔分解待采集。",
+    "crowdLevel": "few",
+    "crowdNote": "比法国侧 GR10 冷清得多，Ordesa 与 Aigüestortes 段夏季有日归游客，长段常整日遇不到人。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "low",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.totalAscentM": "low",
+      "intensity.daysMin": "low",
+      "intensity.daysMax": "low",
+      "logistics.camps": "low"
+    },
+    "needsReview": true
+  }
+}

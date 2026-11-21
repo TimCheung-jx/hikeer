@@ -1,0 +1,303 @@
+{
+  "id": "yakushima-arakawa",
+  "name": "屋久島 荒川登山道（縄文杉）",
+  "aliases": [
+    "縄文杉コース",
+    "Jomon Sugi Course",
+    "Arakawa Trail",
+    "屋久岛 绳文杉"
+  ],
+  "location": {
+    "regionGroup": "日本",
+    "province": "鹿児島県",
+    "area": "熊毛郡屋久島町・荒川登山口",
+    "startPoint": "荒川登山口（Arakawa Trailhead）",
+    "endPoint": "荒川登山口（Arakawa Trailhead）"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "トロッコ道8.5kmと登山道2.5kmを往復、屋久杉の巨木を巡る22km"
+  },
+  "intensity": {
+    "distanceKm": 22,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 1,
+    "daysMax": 1,
+    "maxAltitudeM": 1280,
+    "difficulty": 3,
+    "difficultyRationale": "標高差610m・往復約22km、標準9〜10時間。長時間歩行の体力が要るが技術的難所はない。積雪期は公式が「登山不向き」とする。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "okMonths": [
+      3,
+      12
+    ],
+    "closedMonths": [],
+    "note": "荒川登山バスは3〜11月運行。12〜2月はバスもマイカー規制もなく、荒川登山口まで自力で入る（駐車約20台）。"
+  },
+  "permit": {
+    "required": false,
+    "types": [
+      "環境保全協力金",
+      "荒川登山バス券"
+    ],
+    "how": "予約不要。屋久杉自然館前で荒川登山バス券を買うとき、環境保全協力金を合わせて納める。高塚小屋・新高塚小屋に泊まる場合は利用予定日の事前申告（試行・任意）をオンラインフォームで出す。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "環境保全協力金",
+        "mandatory": true,
+        "free": false,
+        "cost": "日帰り1,000円／山中泊2,000円（中学生以上）",
+        "where": "荒川登山バス券の購入時に併せて納入（屋久杉自然館前）",
+        "leadTime": "不要（バス券購入時）",
+        "materials": [],
+        "ageLimit": "中学生以上が対象（小学生はバス運賃のみ）",
+        "note": "協力金はバス券とセットで徴収される。",
+        "sourceUrl": "http://yakushima-tozan.com/kyouryokukin/"
+      },
+      {
+        "name": "荒川登山バス券",
+        "mandatory": true,
+        "free": false,
+        "cost": "中学生以上 片道2,000円（バス1,000＋協力金1,000）／往復3,000円、小学生 片道500円／往復1,000円",
+        "where": "屋久杉自然館前バス停（当日購入・予約不可）",
+        "leadTime": "不要（先着）",
+        "materials": [],
+        "ageLimit": null,
+        "note": "3〜11月運行。行き 5:00/5:20/5:40/14:00、帰り 6:20〜17:45（6月は一部運休）。",
+        "sourceUrl": "http://yakushima-tozan.com/bus/"
+      },
+      {
+        "name": "高塚小屋・新高塚小屋の事前申告（試行）",
+        "mandatory": false,
+        "free": true,
+        "cost": null,
+        "where": "屋久島山岳部保全利用協議会のGoogleフォーム",
+        "leadTime": "利用予定日を記入",
+        "materials": [
+          "氏名",
+          "連絡先",
+          "利用日",
+          "人数"
+        ],
+        "ageLimit": null,
+        "note": "予約ではなく混雑可視化のための試行制度。未申告でも利用できる。環境省屋久島自然保護官事務所 0997-46-2992。",
+        "sourceUrl": "http://yakushima-tozan.com/page-1683/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "2026-10-16 15:45更新：荒川登山口〜縄文杉〜高塚小屋は入山可（2026-09-17〜）。町道荒川線は2026-09-16 17:00に規制解除。小杉谷バイオトイレは使用不可。",
+    "statusSourceUrl": "http://yakushima-tozan.com/page-2157/",
+    "note": "縄文杉ルートに登山届の提出義務は確認できず、協力金とバス券が実質的な手続き。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 3,
+        "fromDay": 1,
+        "toMonth": 11,
+        "toDay": 30
+      },
+      "reason": "マイカー規制（年275日）：荒川三叉路ゲートから先はマイカー・レンタカー・二輪・自転車とも通行不可。",
+      "sourceUrl": "http://yakushima-tozan.com/bus/",
+      "scope": "町道荒川線（荒川三叉路〜荒川登山口）。バス・タクシー・許可車両は除く"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 12,
+        "fromDay": 1,
+        "toMonth": 2,
+        "toDay": 28
+      },
+      "reason": "冬季は積雪・凍結で登山道が危険。公式は「積雪時は登山不向き」と明記し、バスも運休する。",
+      "sourceUrl": "https://yakukan.jp/feature/jomonsugi-course.html",
+      "scope": "縄文杉ルート全体"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 9,
+        "toDay": 30
+      },
+      "reason": "台風・大雨で町道荒川線が通行止めになる。2026年9月にも規制され、9月16日に解除された。",
+      "sourceUrl": "https://www.town.yakushima.kagoshima.jp/kurashi_tetsuzuki/doro_kotsu/2836.html",
+      "scope": "町道荒川線"
+    }
+  ],
+  "access": {
+    "nearestCity": "屋久島町（宮之浦）",
+    "nearestAirport": "屋久島空港",
+    "driveHoursFromCity": 0.6,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "空港・宮之浦港から屋久杉自然館前まで車で約30〜40分。3〜11月は自然館前駐車場（約160台）に停め、バスで荒川登山口へ約40分。12〜2月は規制がなく荒川登山口まで直接乗り入れ可（約20台）。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "高塚小屋",
+        "altitudeM": null,
+        "water": null,
+        "condition": "定員17人＋テント4張。事前申告（試行）制で予約不可、先着。",
+        "hasLodge": true
+      },
+      {
+        "day": 1,
+        "name": "新高塚小屋",
+        "altitudeM": null,
+        "water": null,
+        "condition": "定員40人＋テント6張。事前申告（試行）制で予約不可、先着。",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "なし。食料・水は麓で全量持参。",
+    "waterSources": "登山口・山中に給水施設があるとの公式記載は確認できず。水は持参前提。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "トロッコ道を荒川登山口まで引き返す（全区間で最も確実）",
+      "大株歩道入口からトロッコ道へ戻る"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "携帯電話は圏外区間が多い。単独行を避け、ヘッドランプと雨具を必ず携行。積雪期は入山しない。",
+    "satelliteRequired": null,
+    "signalCoverage": "登山道の大半で圏外との報告があるが未検証。"
+  },
+  "experience": {
+    "highlights": [
+      "樹齢数千年とされる縄文杉",
+      "トロッコ道の廃線跡と屋久杉の巨木群",
+      "世界自然遺産の原生林",
+      "ウィルソン株の中から見上げる空"
+    ],
+    "photographySpots": [
+      "縄文杉の展望デッキ",
+      "ウィルソン株",
+      "大王杉",
+      "三代杉"
+    ],
+    "gearEssential": [
+      "登山靴",
+      "雨具",
+      "ヘッドランプ",
+      "携帯トイレ",
+      "行動食",
+      "水1.5L以上"
+    ],
+    "suitableFor": [
+      "日帰り長時間歩行に慣れた人",
+      "世界遺産の森を歩きたい人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "縄文杉コース（屋久島観光協会）",
+        "url": "https://yakukan.jp/feature/jomonsugi-course.html",
+        "site": "屋久島観光協会",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "入山情報（2026-10-16）",
+        "url": "https://yakukan.jp/topics/19316.html",
+        "site": "屋久島観光協会",
+        "type": "景区/管理方",
+        "publishedAt": "2026-10-16",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "荒川登山バス・マイカー規制",
+        "url": "http://yakushima-tozan.com/bus/",
+        "site": "屋久島山岳部保全利用協議会",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "環境保全協力金",
+        "url": "http://yakushima-tozan.com/kyouryokukin/",
+        "site": "屋久島山岳部保全利用協議会",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "高塚小屋・新高塚小屋の事前申告",
+        "url": "http://yakushima-tozan.com/page-1683/",
+        "site": "屋久島山岳部保全利用協議会",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "縄文杉ルート通行状況（2026-10-16更新）",
+        "url": "http://yakushima-tozan.com/page-2157/",
+        "site": "屋久島山岳部保全利用協議会",
+        "type": "景区/管理方",
+        "publishedAt": "2026-10-16",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "町管理道路の交通規制などのお知らせ",
+        "url": "https://www.town.yakushima.kagoshima.jp/kurashi_tetsuzuki/doro_kotsu/2836.html",
+        "site": "屋久島町",
+        "type": "官方公告",
+        "publishedAt": "2026-10-07",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "屋久島国立公園",
+        "url": "https://www.env.go.jp/park/yakushima/",
+        "site": "環境省",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "縄文杉ツアーレビュー",
+        "url": "https://www.veltra.com/jp/japan/yakushima/ctg/7196:Jomonsugi/reviews/page:4/",
+        "site": "ベルトラ",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "距離22km・標高差610m・9〜10時間は観光協会の表記。縄文杉の標高は観光協会1,280mと協議会1,300mで食い違うため観光協会値を採用。荒川登山口・高塚小屋の標高は公式記載がなくnull。バス運賃・協力金は協議会ページの2026年時点の額。",
+    "crowdLevel": "many",
+    "crowdNote": "春〜秋の週末と連休は早朝便が埋まる。紅葉期（10月下旬〜11月上旬）とGWが最混雑。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.maxAltitudeM": "medium",
+      "logistics.waterSources": "low",
+      "safety.signalCoverage": "low"
+    },
+    "needsReview": true
+  }
+}

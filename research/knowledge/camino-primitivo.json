@@ -1,0 +1,317 @@
+{
+  "id": "camino-primitivo",
+  "name": "原始朝圣之路",
+  "aliases": [
+    "Camino Primitivo",
+    "Camino de Oviedo",
+    "原始之路"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "西班牙·阿斯图里亚斯—加利西亚",
+    "area": "Oviedo → Melide → Santiago de Compostela",
+    "startPoint": "Oviedo（阿斯图里亚斯首府）",
+    "endPoint": "Santiago de Compostela（加利西亚）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "从 Oviedo 出发的最古老朝圣路，翻越山口后汇入法国之路"
+  },
+  "intensity": {
+    "distanceKm": null,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 12,
+    "daysMax": 15,
+    "maxAltitudeM": null,
+    "difficulty": 3,
+    "difficultyRationale": "Gronze 分段表 Oviedo→Melide 合计 253.2 km，之后并入法国之路经 Arzúa、O Pedrouzo 到圣地亚哥；全程日爬升常达 400-700 m，Hospitales 段（Borres–Berducedo）为裸露山口，风雨天难度显著上升。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      9
+    ],
+    "okMonths": [
+      4,
+      7,
+      8,
+      10
+    ],
+    "closedMonths": [],
+    "note": "全年可行；12-2 月 Hospitales 高段可能积雪结冰，风雨季（11-3 月）能见度差。7-8 月床位紧张。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": null,
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "朝圣者凭证（Credencial）",
+        "mandatory": false,
+        "free": false,
+        "cost": "约 2 欧元",
+        "where": "Oviedo 大教堂、教区或朝圣者旅馆",
+        "leadTime": "出发前办理",
+        "materials": [
+          "护照或身份证件"
+        ],
+        "ageLimit": null,
+        "note": "住公立 albergue 与终点领取 Compostela 需要；需在最后 100 km 徒步并集章。",
+        "sourceUrl": "https://oficinadelperegrino.com/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，未见 Xunta 或朝圣者办公室发布全线封闭公告；冬季个别公立旅馆轮休。",
+    "statusSourceUrl": "https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-primitivo",
+    "note": "无需许可；Hospitales 段在恶劣天气下应由当地 albergue 或 Guardia Civil 确认是否可通行。"
+  },
+  "windows": [],
+  "access": {
+    "nearestCity": "Oviedo（起点）/ Santiago de Compostela（终点）",
+    "nearestAirport": "Asturias（OVD）；终点 Santiago（SCQ）",
+    "driveHoursFromCity": 0.3,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Oviedo 有 Renfe 与 ALSA 长途车；Lugo 之后与法国之路汇合，公共交通密集，便于分段。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Grado",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 2,
+        "name": "Salas",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 3,
+        "name": "Tineo",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 4,
+        "name": "Borres",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 5,
+        "name": "Berducedo",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 6,
+        "name": "Grandas de Salime",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 7,
+        "name": "A Fonsagrada",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 8,
+        "name": "O Cádavo",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 9,
+        "name": "Lugo",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 10,
+        "name": "A Ponte Ferreira",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 11,
+        "name": "Melide",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 12,
+        "name": "Arzúa",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 13,
+        "name": "O Pedrouzo",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      },
+      {
+        "day": 14,
+        "name": "Santiago de Compostela",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": null
+      }
+    ],
+    "resupplyPoints": "Grado、Salas、Tineo、Grandas de Salime、A Fonsagrada、Lugo、Melide 有超市与药房；Tineo–Grandas 段补给点稀疏，需背 2 天粮。",
+    "waterSources": "村镇有公共饮水点；Hospitales 段与 Berducedo 前后水源少，夏季需自带 2 L 以上。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Grado、Salas、Tineo 有 AS-15/AS-219 公路，可随时下撤",
+      "Grandas de Salime 与 A Fonsagrada 有长途车站",
+      "Lugo 之后并入法国之路，村镇密集易撤离"
+    ],
+    "nearestHospital": "Oviedo（HUCA）、Lugo（HULA）为主要医院；中途 Grandas de Salime 有基层诊所。",
+    "rescueNote": "紧急电话 112；Hospitales 段无信号，出发前告知住宿方行程。",
+    "satelliteRequired": false,
+    "signalCoverage": "村镇有 4G；Hospitales 山口段信号弱或无。"
+  },
+  "experience": {
+    "highlights": [
+      "Hospitales 山口的罗马古道与荒原",
+      "Grandas de Salime 的水库与民族志博物馆",
+      "Lugo 的罗马城墙（世界遗产）"
+    ],
+    "photographySpots": [
+      "Hospitales 山口晨雾",
+      "Grandas de Salime 水库",
+      "Lugo 城墙夜景"
+    ],
+    "gearEssential": [
+      "防水鞋",
+      "雨衣",
+      "登山杖",
+      "保暖层",
+      "头灯"
+    ],
+    "suitableFor": [
+      "想避开人流的朝圣者",
+      "有 2 周假期的徒步者",
+      "喜欢山地段的背包客"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Camino Primitivo — Xunta de Galicia",
+        "url": "https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-primitivo",
+        "site": "caminodesantiago.gal（加利西亚自治区政府官方）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Etapa Alto do Acevo–Paradavella — Xunta de Galicia",
+        "url": "https://www.caminodesantiago.gal/es/planifica/las-rutas/camino-primitivo/etapa-alto-do-acevo-paradavella?vid=V1",
+        "site": "caminodesantiago.gal（加利西亚自治区政府官方）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Las rutas del Camino de Santiago — Xunta de Galicia",
+        "url": "https://www.caminodesantiago.gal/es/planifica/las-rutas",
+        "site": "caminodesantiago.gal（加利西亚自治区政府官方）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Oficina del Peregrino — Catedral de Santiago",
+        "url": "https://oficinadelperegrino.com/",
+        "site": "oficinadelperegrino.com（圣地亚哥朝圣者办公室官方）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Etapas del Camino Primitivo — Gronze",
+        "url": "https://www.gronze.com/camino-primitivo/etapas",
+        "site": "gronze.com（朝圣路数据库）",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Etapas del Camino Francés — Gronze",
+        "url": "https://www.gronze.com/camino-frances/etapas",
+        "site": "gronze.com（朝圣路数据库）",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Camino Primitivo 轨迹 — Komoot",
+        "url": "https://www.komoot.com/",
+        "site": "komoot.com",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Camino Primitivo 轨迹 — Wikiloc",
+        "url": "https://www.wikiloc.com/",
+        "site": "wikiloc.com",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "总里程留 null：Gronze 只给到 Melide 的分段（253.2 km），Melide 之后与法国之路重合，官方与数据库都没有公布这条重合段的单独里程，硬加一个总数就是估算。Xunta 官方只覆盖加利西亚境内（Alto do Acevo→Santiago），其阶段页给出单段里程（如 Alto do Acevo–Paradavella 24.6 km）但不给全线总长。最高海拔与累计爬升未核到，留 null。camps 用 Gronze 阶段终点作地图点位。",
+    "crowdLevel": "moderate",
+    "crowdNote": "比法国之路清静，但 7-8 月与圣年明显增多，Melide 汇合后立刻变拥挤。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.daysMin": "medium",
+      "intensity.daysMax": "medium",
+      "logistics.camps": "medium"
+    },
+    "needsReview": true
+  }
+}

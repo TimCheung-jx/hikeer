@@ -1,0 +1,301 @@
+{
+  "id": "offas-dyke-path",
+  "name": "奥法堤岸步道",
+  "aliases": [
+    "Offa's Dyke Path",
+    "Llwybr Clawdd Offa",
+    "Offa's Dyke Path National Trail"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "英国·威尔士—英格兰边境（蒙茅斯郡/波伊斯/什罗普郡/登比郡）",
+    "area": "Sedbury Cliffs → Prestatyn（威尔士—英格兰边境）",
+    "startPoint": "Sedbury Cliffs（Chepstow 附近，蒙茅斯郡）",
+    "endPoint": "Prestatyn（登比郡，北威尔士海岸）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "沿威尔士与英格兰边境的奥法堤岸，从塞文河走到北威尔士海岸"
+  },
+  "intensity": {
+    "distanceKm": 285,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 12,
+    "daysMax": 16,
+    "maxAltitudeM": 700,
+    "difficulty": 3,
+    "difficultyRationale": "官方口径 177 英里（285 km）、「约两周」，最高点 Hatterrall Ridge 约 2,300 英尺（700 m）；Knighton–Brompton Crossroads 段以连续急转爬升著称，其余为农田、林地与堤岸。无技术难度。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      9
+    ],
+    "okMonths": [
+      4,
+      7,
+      8,
+      10
+    ],
+    "closedMonths": [],
+    "note": "官方标注全年开放；冬季农田段泥泞、Severn 河漫滩段易积水改线，白昼短需缩短日程。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": null,
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，GOV.UK 国家步道页面标注全年开放，仅提示可能有小型改线与积水；未见封闭公告。",
+    "statusSourceUrl": "https://www.gov.uk/government/publications/visit-a-national-trail-in-wales/offas-dyke-path-national-trail",
+    "note": "无需许可；Chirk 附近有经 Pontcysyllte 渡槽的替代路线（官方页面列出），两条均需按路标走。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 10,
+        "fromDay": 1,
+        "toMonth": 3,
+        "toDay": 31
+      },
+      "reason": "Buttington Bridge–Llanymynech 段沿 Severn 河漫滩，秋冬季积水与泥泞常导致临时改线，需按官方绕行指示走。",
+      "sourceUrl": "https://www.gov.uk/government/publications/visit-a-national-trail-in-wales/offas-dyke-path-national-trail",
+      "scope": "Buttington Bridge–Llanymynech 段"
+    }
+  ],
+  "access": {
+    "nearestCity": "Bristol（布里斯托，起点侧）/ Chester（切斯特，终点侧）",
+    "nearestAirport": "Bristol（BRS）；终点侧 Liverpool（LPL）或 Manchester（MAN）",
+    "driveHoursFromCity": 0.5,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Chepstow 有火车（Cardiff–Gloucester 线）；Prestatyn 有北威尔士海岸铁路，两端公共交通便利。中途 Knighton、Welshpool、Chirk 有火车站。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Monmouth",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（17.5 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 2,
+        "name": "Pandy",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（16.75 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 3,
+        "name": "Hay-on-Wye",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（17.5 mi，Hatterrall Ridge 最高段）",
+        "hasLodge": null
+      },
+      {
+        "day": 4,
+        "name": "Kington",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（14.75 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 5,
+        "name": "Knighton",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（13.5 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 6,
+        "name": "Brompton Crossroads",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（15 mi，连续急转爬升）",
+        "hasLodge": null
+      },
+      {
+        "day": 7,
+        "name": "Buttington Bridge",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（12.3 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 8,
+        "name": "Llanymynech",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（10.5 mi，漫滩易积水）",
+        "hasLodge": null
+      },
+      {
+        "day": 9,
+        "name": "Chirk Mill",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（14 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 10,
+        "name": "Llandegla",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（15.5 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 11,
+        "name": "Bodfari",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（17.5 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 12,
+        "name": "Prestatyn",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（12 mi）",
+        "hasLodge": null
+      }
+    ],
+    "resupplyPoints": "Monmouth、Hay-on-Wye、Kington、Knighton、Welshpool、Chirk、Ruthin、Prestatyn 有超市与药房；Knighton–Chirk 段村镇间距较大，需背 1 天粮。",
+    "waterSources": "村镇有饮水点；Hatterrall Ridge 与 Clwydian Range 山脊段水源少，需自带。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Chepstow、Monmouth、Abergavenny 有铁路/巴士",
+      "Hay-on-Wye、Kington、Knighton 有巴士连接 Hereford 与 Shrewsbury",
+      "Welshpool、Chirk 有火车站（Cambrian 线与 Shrewsbury–Chester 线）",
+      "Prestatyn 有北威尔士海岸铁路"
+    ],
+    "nearestHospital": "Abergavenny（Nevill Hall）、Hereford、Wrexham（Maelor）为主要医院。",
+    "rescueNote": "紧急电话 999；路线整体接近村镇，救援响应快，主要风险是农田牲畜、泥泞滑倒与漫滩涨水。",
+    "satelliteRequired": false,
+    "signalCoverage": "大部分路段有信号，Hatterrall Ridge 与 Clwydian 山脊段较弱。"
+  },
+  "experience": {
+    "highlights": [
+      "Hatterrall Ridge 山脊线（全线最高段）",
+      "Hay-on-Wye 书镇",
+      "Pontcysyllte 渡槽与 Llangollen 运河（世界遗产）",
+      "Clwydian Range 与 Offa's Dyke 土堤遗存"
+    ],
+    "photographySpots": [
+      "Hatterrall Ridge 全景",
+      "Hay-on-Wye 城堡",
+      "Pontcysyllte Aqueduct",
+      "Prestatyn 海岸终点"
+    ],
+    "gearEssential": [
+      "防水鞋",
+      "硬壳",
+      "登山杖",
+      "离线地图",
+      "农田段防泥套裤"
+    ],
+    "suitableFor": [
+      "两周假期的徒步者",
+      "首次长距离穿越者",
+      "对边境史与文学地景感兴趣的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Offa's Dyke Path National Trail — GOV.UK（Defra/Natural England/NRW）",
+        "url": "https://www.gov.uk/government/publications/visit-a-national-trail-in-wales/offas-dyke-path-national-trail",
+        "site": "gov.uk（英国政府）",
+        "type": "官方公告",
+        "publishedAt": "2026-06-24",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Offa's Dyke Path — National Trails",
+        "url": "https://www.nationaltrail.co.uk/en_GB/trails/offas-dyke-path/",
+        "site": "nationaltrail.co.uk（英格兰国家步道官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Offa's Dyke Path — Trail Information & Map",
+        "url": "https://www.nationaltrail.co.uk/en_GB/trails/offas-dyke-path/trail-information/",
+        "site": "nationaltrail.co.uk（英格兰国家步道官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Natural Resources Wales — 国家步道",
+        "url": "https://naturalresources.wales/",
+        "site": "naturalresources.wales（威尔士自然资源部）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Visit Wales — Offa's Dyke Path",
+        "url": "https://www.visitwales.com/",
+        "site": "visitwales.com（威尔士旅游局官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Offa's Dyke Path — LDWA Long Distance Paths",
+        "url": "https://www.ldwa.org.uk/",
+        "site": "ldwa.org.uk（英国长距离徒步者协会）",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Offa's Dyke Path — Komoot",
+        "url": "https://www.komoot.com/",
+        "site": "komoot.com",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Offa's Dyke Path — Wikiloc",
+        "url": "https://www.wikiloc.com/",
+        "site": "wikiloc.com",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "285 km、约两周、最高点 700 m（Hatterrall Ridge）均取自 GOV.UK 国家步道页面（2026-06-24，Natural England 与 Natural Resources Wales 联合发布），官方还给出 12 个分段的英里/公里数，camps 即按此分段。累计爬升官方未公布，留 null。官方列出 Chirk 附近的 Pontcysyllte 渡槽替代路线。「秋冬季漫滩积水」这条时间窗是对官方「flood-prone」提示的季节化表达，具体封路以现场通告为准。",
+    "crowdLevel": "few",
+    "crowdNote": "整体清静，Hay-on-Wye 与 Llangollen 段夏季游客较多；冬季几乎无人。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "windows.0.span": "low"
+    },
+    "needsReview": true
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "id": "tonquin-valley",
+  "name": "加拿大 汤昆谷",
+  "aliases": [
+    "Tonquin Valley",
+    "Tonquin Valley Trail",
+    "Amethyst Lake",
+    "Maccarib Pass"
+  ],
+  "location": {
+    "regionGroup": "北美",
+    "province": "加拿大·阿尔伯塔省",
+    "area": "Jasper 国家公园：Portal Creek → Maccarib Pass → Amethyst Lake → Astoria River →（原 Astoria 步道口，现封闭）",
+    "startPoint": "Portal Creek Trailhead（Marmot Road）",
+    "endPoint": "Astoria Trailhead（Edith Cavell Road）"
+  },
+  "trail": {
+    "type": "多点进出",
+    "summary": "Jasper 马蹄形山谷线 43.1 km，Amethyst Lake 与 Ramparts 岩壁是主角。"
+  },
+  "intensity": {
+    "distanceKm": 43.1,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 2,
+    "daysMax": 3,
+    "maxAltitudeM": 2205,
+    "difficulty": 3,
+    "difficultyRationale": "官方 43.1 km 单程、2–3 天；Maccarib Pass 2,205 m 是最高点。谷内以泥泞与蚊虫出名，无技术难度但负重与天气要求高。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 2012,
+      "maxAltM": null,
+      "distanceKm": 19.6,
+      "ascentM": null,
+      "campName": "Maccarib",
+      "note": "官方：Portal Creek 步道口 1,480 m→Maccarib 营地 19.6 km、2,012 m。"
+    },
+    {
+      "day": 2,
+      "campAltM": 1985,
+      "maxAltM": 2205,
+      "distanceKm": 3.4,
+      "ascentM": null,
+      "campName": "Amethyst",
+      "note": "Maccarib→Maccarib Pass（2,205 m，上升 7.1 km 的后段）→下降 3.8 km→Portal 营地 1,979 m→Amethyst 另 3.4 km；官方给 Maccarib→Amethyst 3.4 km。"
+    },
+    {
+      "day": 3,
+      "campAltM": 1690,
+      "maxAltM": 2080,
+      "distanceKm": 20.1,
+      "ascentM": null,
+      "campName": "出山（Astoria 方向，当前封闭）/ 返回 Portal",
+      "note": "Amethyst 20.1 km→Astoria 营地 1,690 m（官方里程）；因 Edith Cavell Road 封闭，实际须原路返回 Portal Creek。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      8,
+      9
+    ],
+    "okMonths": [
+      7
+    ],
+    "closedMonths": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "note": "官方：11/1–5/15 全面禁入（驯鹿冬季栖息地）；官方称晚夏与秋季最佳，谷内以泥泞与蚊虫著称。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Backcountry Camping Permit",
+      "国家公园门票"
+    ],
+    "how": "在 Parks Canada 预订系统（reservations.pc.gc.ca）或电话 1-877-737-3783 预订指定营地，须持国家公园露营许可与门票；营地按夜计费。2027 季 backcountry 预订于 2027-01-27 08:00 ABT 开放（2026 季已结束）。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "Backcountry Camping Permit",
+        "mandatory": true,
+        "free": false,
+        "cost": "$15/人/夜",
+        "where": "Parks Canada 预订系统 / Jasper 游客中心",
+        "leadTime": "2027 季预订 2027-01-27 08:00 ABT 开放；2026 季已结束",
+        "materials": [
+          "Parks Canada 账号",
+          "营地与日期",
+          "国家公园门票"
+        ],
+        "ageLimit": null,
+        "note": "仅限指定营地；须持许可与门票。官方营地共 7 个（Astoria 4、Switchback 8、Clitheroe 8、Surprise Point 4、Amethyst 8、Maccarib 8、Portal 4 营位）。",
+        "sourceUrl": "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry"
+      }
+    ],
+    "status": "seasonal_closed",
+    "statusNote": "驯鹿保护季：11/1–5/15（含）Tonquin 驯鹿区全面禁入，官方明确 closed 的范围含 Cavell Road、Tonquin Valley、Astoria-Portal Creek Trail (105)、Whistlers Creek 与 Whistlers Trail (5)；5/16 重开。",
+    "statusSourceUrl": "https://parks.canada.ca/pn-np/ab/jasper/nature/conservation/retablissement-caribou-recovery/mesuresap-bcactions",
+    "note": "另有一条长期封闭：Edith Cavell Road 因 2024 年山火损毁「closed until further notice」，Astoria 步道口不可达，只能从 Portal Creek 进出。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 15
+      },
+      "reason": "驯鹿保护季：Tonquin 驯鹿群冬季栖息地全面禁入，官方列明关闭 Cavell Road、Tonquin Valley、Astoria-Portal Creek Trail (105)、Whistlers Creek 与 Whistlers Trail (5)；5/16 重开。",
+      "sourceUrl": "https://parks.canada.ca/pn-np/ab/jasper/nature/conservation/retablissement-caribou-recovery/mesuresap-bcactions",
+      "scope": "Tonquin 驯鹿区全域"
+    },
+    {
+      "level": "blocked",
+      "span": {
+        "type": "dates",
+        "from": "2024-07-25",
+        "to": null
+      },
+      "reason": "Edith Cavell Road 因 2024 年山火损毁，官方 2025 版步道指南与地图标注「closed until further notice」，Astoria 步道口不可达，须改用 Portal Creek 步道口。起算日按 2024 年 7 月 Jasper 大火记，官方未给具体封路日期。",
+      "sourceUrl": "https://pcweb2.azureedge.net/-/media/pn-np/ab/jasper/WET4/pdf/activ/guides-maps/backcountry-guide/tonquin/Tonquin-backcountry-guide-EN_2025.pdf",
+      "scope": "Astoria 步道口与 Cavell Road"
+    }
+  ],
+  "access": {
+    "nearestCity": "Jasper, AB",
+    "nearestAirport": "Edmonton International Airport (YEG)",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": true,
+    "note": "Portal Creek 步道口在 Marmot Road（距 Jasper 约 16 km）；因 Astoria 端封闭，原本的「一头进一头出」需改为原路往返或安排接驳。官方未给车程小时数。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Portal",
+        "altitudeM": 1979,
+        "water": "溪水，需过滤",
+        "condition": "4 营位、桶式旱厕、食物柜；Portal Creek 步道口 8.7 km",
+        "hasLodge": false
+      },
+      {
+        "day": 1,
+        "name": "Maccarib",
+        "altitudeM": 2012,
+        "water": "溪水，需过滤",
+        "condition": "8 营位、桶式旱厕、食物柜；树线视野",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Amethyst",
+        "altitudeM": 1985,
+        "water": "Amethyst Lake 水，需过滤",
+        "condition": "8 营位、桶式旱厕、食物柜；谷内最居中、最热门",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Surprise Point",
+        "altitudeM": 1978,
+        "water": "湖水，需过滤",
+        "condition": "4 营位、桶式旱厕、食物柜；Ramparts 山脚",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Clitheroe",
+        "altitudeM": 2080,
+        "water": "溪水，需过滤",
+        "condition": "8 营位、桶式旱厕、食物柜；可作 Eremite Valley 基地",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Switchback",
+        "altitudeM": 2067,
+        "water": "溪水，需过滤",
+        "condition": "8 营位、王座式旱厕、食物柜",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Astoria",
+        "altitudeM": 1690,
+        "water": "Astoria River 水，需过滤",
+        "condition": "4 营位、王座式旱厕、食物柜；当前因 Cavell Road 封闭不可达",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Wates-Gibson Hut（ACC）",
+        "altitudeM": null,
+        "water": "需处理",
+        "condition": "Alpine Club of Canada 小屋，Amethyst 南侧 8.3 km；另行向 ACC 预订",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "无补给点；Jasper 镇是最近补给地。",
+    "waterSources": "Portal Creek、Maccarib Creek、Amethyst Lake、Astoria River 沿线；全部需过滤或煮沸。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "原路返回 Portal Creek 步道口（当前唯一可行出口）",
+      "经 Chrome Lake / Eremite Valley 支线回 Amethyst（环路，维护较差）",
+      "Astoria 方向下撤（当前因 Cavell Road 封闭不可用）"
+    ],
+    "nearestHospital": "Jasper 健康中心（Seton-Jasper Healthcare Centre）",
+    "rescueNote": "Parks Canada 负责搜救；谷内无手机信号，灰熊与黑熊活动频繁，须结组、带防熊喷雾、食物存柜。",
+    "satelliteRequired": true,
+    "signalCoverage": "除 Portal 步道口外基本无信号"
+  },
+  "experience": {
+    "highlights": [
+      "Amethyst Lake 与 Ramparts 岩壁的倒影",
+      "Maccarib Pass 的高山草甸",
+      "Wates-Gibson Hut 的 ACC 小屋文化",
+      "Eremite Valley 与 Moat Lake 的日行支线"
+    ],
+    "photographySpots": [
+      "Amethyst Lake 湖畔",
+      "Maccarib Pass 望 Tonquin Valley",
+      "Surprise Point 望 Ramparts",
+      "Chrome Lake"
+    ],
+    "gearEssential": [
+      "防熊喷雾",
+      "防水靴（谷内极泥泞）",
+      "蚊虫防护（7 月）",
+      "净水器",
+      "防风防雨外层"
+    ],
+    "suitableFor": [
+      "有 2–3 天负重经验者",
+      "能接受泥泞与蚊虫的人",
+      "想在落基山看湖与岩壁的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Tonquin Valley Trail - Jasper National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/sugg-sentiers_trip-ideas/Tonquin",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Tonquin Valley Backcountry Guide (PDF, 2025)",
+        "url": "https://pcweb2.azureedge.net/-/media/pn-np/ab/jasper/WET4/pdf/activ/guides-maps/backcountry-guide/tonquin/Tonquin-backcountry-guide-EN_2025.pdf",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": "2025-01-01",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Seasonal closures for caribou conservation - Jasper National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/jasper/nature/conservation/retablissement-caribou-recovery/mesuresap-bcactions",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry camping - Jasper National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Fees - Jasper National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/jasper/visit/tarifs-fees",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Trail conditions - Jasper National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/experience/sentiers-trails/etat-sentiers-trail-conditions",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry camping reservations - Jasper National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/reservations",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Tonquin Valley Backpacking From The Wates Gibson Hut",
+        "url": "https://www.jasper.travel/experiences/tonquin-valley-wates-gibson-hut",
+        "site": "Tourism Jasper",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "距离、逐营地里程与营地海拔全部取 Parks Canada 官方 Tonquin 页与 2025 版官方指南（43.1 km、Maccarib Pass 2,205 m、7 个营地与其 UTM 坐标）。当前状态取驯鹿保护页：11/1–5/15 全域禁入，故 2026-11-22 记 seasonal_closed。**Astoria 端长期封闭**：Edith Cavell Road 因 2024 年山火「until further notice」关闭，官方指南明确「Astoria trailhead is not accessible. Use Portal Creek trailhead.」；该窗口的起算日 2024-07-25 是按下令时间记的近似值，官方未给具体日期。Edith Cavell Road 通常开放期为 6 月底–10/15（官方页），但 2026 季受火灾影响未恢复。",
+    "crowdLevel": "many",
+    "crowdNote": "Amethyst 是谷内最热门营地，夏季周末与长周末需开售即订；Portal 端进出使前 8.7 km 人流更集中。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.distanceKm": "high",
+      "intensity.maxAltitudeM": "high",
+      "logistics.camps": "high",
+      "permit.status": "high",
+      "windows": "medium",
+      "altitudeProfile": "medium"
+    },
+    "needsReview": true
+  }
+}

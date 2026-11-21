@@ -1,0 +1,306 @@
+{
+  "id": "ala-kul",
+  "name": "阿拉库尔湖 Ala-Kul",
+  "aliases": [
+    "Ala-Kul Trek",
+    "Alakul Lake Trek",
+    "Ala Kol",
+    "阿拉库尔湖徒步",
+    "Ala-Kul Lake"
+  ],
+  "location": {
+    "regionGroup": "其他",
+    "province": "伊塞克湖州 Issyk-Kul",
+    "area": "Karakol 谷 · Karakol 国家公园（Karakol–Sirota–Ala-Kul–Altyn-Arashan–Ak-Suu）",
+    "startPoint": "Karakol",
+    "endPoint": "Ak-Suu"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "吉尔吉斯最热门的 3 天环线：从 Karakol 谷翻 3,900 米垭口，经翡翠湖下到温泉谷"
+  },
+  "intensity": {
+    "distanceKm": 50,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 3,
+    "daysMax": 4,
+    "maxAltitudeM": 3900,
+    "difficulty": 3,
+    "difficultyRationale": "3 天、45-55 公里。第一天 12-15 公里、爬升约 900 米到 2,900 米的 Sirota 营地；第二天翻 3,860-3,900 米的 Ala-Kul 垭口，单日 14-16 公里、8-10 小时，下降 1,400 米到 Altyn-Arashan；第三天 18 公里出 Ak-Suu。垭口有碎石与残雪，7 月初仍建议带微钉，无技术攀爬但单日强度接近中等偏上。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 2900,
+      "maxAltM": 2900,
+      "distanceKm": 15,
+      "ascentM": 900,
+      "campName": "Sirota",
+      "note": "从 Karakol 谷国家公园大门（约 2,000 m）步行 12-15 公里、5-6 小时"
+    },
+    {
+      "day": 2,
+      "campAltM": 2500,
+      "maxAltM": 3900,
+      "distanceKm": 15,
+      "ascentM": 1000,
+      "campName": "Altyn-Arashan",
+      "note": "翻 Ala-Kul 垭口，经 Ala-Kul 湖（3,532-3,560 m），8-10 小时"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": 2500,
+      "distanceKm": 18,
+      "ascentM": 100,
+      "campName": "Ak-Suu",
+      "note": "沿谷下到 Ak-Suu 村，搭 marshrutka 回 Karakol"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8
+    ],
+    "okMonths": [
+      6,
+      9
+    ],
+    "closedMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+    ],
+    "note": "窗口大致 7 月到 9 月中：7 月垭口仍有残雪、湖边有浮冰，8 月最稳；10 月到次年 5 月湖面封冻、垭口积雪，Altyn-Arashan 的毡房营地也大多歇业。6 月能走但雪况不稳。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Karakol 国家公园门票"
+    ],
+    "how": "在 Karakol 谷的国家公园入口买门票即可，无需其他许可；沿线可自由露营。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "Karakol 国家公园门票",
+        "mandatory": true,
+        "free": false,
+        "cost": "250 KGS/人（2023 年口径）；另有来源写约 500 KGS（约 6 美元），以入口现价为准",
+        "where": "Karakol 谷国家公园入口售票处",
+        "leadTime": "现场购买",
+        "materials": [
+          "现金（索姆）"
+        ],
+        "ageLimit": null,
+        "note": "两家写 250 som、一家写约 500 KGS，价差可能是 2023 年与 2026 年的调整，未查到官方费率表。",
+        "sourceUrl": "https://caravanistan.com/kyrgyzstan/things-to-do/trekking/karakol/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，吉尔吉斯旅游发展部站点无针对 Karakol 国家公园或 Ala-Kul 线的封闭公告；10 月至次年 5 月的不可进入属自然条件。",
+    "statusSourceUrl": "https://tourism.gov.kg/?lang=en",
+    "note": "全线唯一的行政手续就是公园门票，这是中亚路线里最省事的一条。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 10,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "湖面封冻、垭口积雪，Altyn-Arashan 的毡房营地多数停业",
+      "sourceUrl": "https://kyrgyzguides.com/treks/ala-kul/",
+      "scope": "全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 6,
+        "toDay": 30
+      },
+      "reason": "垭口仍有残雪与硬冰，需微钉或冰爪；湖水冰冷不可涉",
+      "sourceUrl": "https://kyrgyzstanguides.com/ala-kul-lake-trek-guide/",
+      "scope": "Ala-Kul 垭口"
+    }
+  ],
+  "access": {
+    "nearestCity": "Karakol",
+    "nearestAirport": "Karakol（IKG，季节性）或比什凯克 Manas（FRU）",
+    "driveHoursFromCity": 0.5,
+    "selfDriveOk": false,
+    "charterNeeded": true,
+    "note": "Karakol 市区打车到谷口约 30 分钟、600-800 KGS。比什凯克到 Karakol 的 marshrutka 6-7 小时、500-600 KGS；出山在 Ak-Suu 村可搭 marshrutka 回 Karakol。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Sirota",
+        "altitudeM": 2900,
+        "water": "溪流，可直接取用但建议过滤",
+        "condition": "河谷草地营地，有牧民的毡房营地可借宿",
+        "hasLodge": true
+      },
+      {
+        "day": 1,
+        "name": "Ala-Kul 湖畔",
+        "altitudeM": 3532,
+        "water": "湖水与融雪",
+        "condition": "可选的高营，风大、夜温可至 0℃ 以下",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Altyn-Arashan",
+        "altitudeM": 2500,
+        "water": "温泉溪流",
+        "condition": "温泉谷，毡房客栈与帐篷营地，可泡温泉",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Ak-Suu",
+        "altitudeM": null,
+        "water": "村内自来水",
+        "condition": "公路边的村子，有 marshrutka 与杂货店",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Karakol 是唯一补给点（气罐、干粮、租装备）；Sirota 与 Altyn-Arashan 的毡房营地可买羊肉、面包与马奶，但价格高、供应不稳定。",
+    "waterSources": "Karakol 谷溪流、Ala-Kul 湖与融雪、Altyn-Arashan 温泉溪；上游水质好，牧场以下建议过滤。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Sirota 原路下撤回 Karakol 谷口（1 天）",
+      "翻过垭口后从 Altyn-Arashan 走公路下山，可叫车",
+      "Ala-Kul 湖畔遇恶劣天气可退回 Sirota",
+      "Ak-Suu 村有 marshrutka，可当日回 Karakol"
+    ],
+    "nearestHospital": "Karakol 州立医院（Karakol 市区）；Altyn-Arashan 无医疗点",
+    "rescueNote": "垭口无直升机起降条件，救援靠马匹或人力下撤到 Altyn-Arashan 公路；保险需含 3,500 米以上徒步。",
+    "satelliteRequired": false,
+    "signalCoverage": "Karakol 谷内基本无信号，垭口偶有微弱覆盖；Altyn-Arashan 有微弱信号，Ak-Suu 正常。"
+  },
+  "experience": {
+    "highlights": [
+      "Ala-Kul 湖的翡翠绿湖水与冰川背景",
+      "3,900 米垭口看 Karakol 群峰（Peak Karakol 5,281 m）",
+      "Altyn-Arashan 的温泉与毡房",
+      "3 天完成的完整穿越，交通衔接极方便"
+    ],
+    "photographySpots": [
+      "Ala-Kul 湖畔清晨无风时的倒影",
+      "垭口俯瞰湖面与冰川",
+      "Sirota 河谷的日落",
+      "Altyn-Arashan 温泉溪谷"
+    ],
+    "gearEssential": [
+      "防水登山鞋",
+      "登山杖",
+      "0℃ 睡袋",
+      "微钉或冰爪（6-7 月）",
+      "防风硬壳",
+      "现金（索姆）"
+    ],
+    "suitableFor": [
+      "周末 3-4 天的短假",
+      "第一次走中亚高山线",
+      "想轻装 + 毡房住宿的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Kyrgyzstan Tourism Development Ministry — Official Site",
+        "url": "https://tourism.gov.kg/?lang=en",
+        "site": "Министерство туризма КР",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Government of the Kyrgyz Republic — Portal",
+        "url": "https://gov.kg/en",
+        "site": "Government of the Kyrgyz Republic",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Kyrgyzstan — Tourism Ministry Country Page",
+        "url": "https://tourism.gov.kg/en/kyrgyzstan/",
+        "site": "Министерство туризма КР",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Kyrgyzstan — Ministry Site (Russian)",
+        "url": "https://tourism.gov.kg/kyrgyzstan/",
+        "site": "Министерство туризма КР",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Hiking the Ala-Kul Trek in Kyrgyzstan",
+        "url": "https://againstthecompass.com/en/ala-kul-trek/",
+        "site": "Against the Compass",
+        "type": "个人游记",
+        "publishedAt": "2023-07-01",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Ala-Kul Trek — Kyrgyz Guides",
+        "url": "https://kyrgyzguides.com/treks/ala-kul/",
+        "site": "Kyrgyz Guides",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Ala-Kul Lake Trek Guide",
+        "url": "https://kyrgyzstanguides.com/ala-kul-lake-trek-guide/",
+        "site": "Kyrgyzstan Guides",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Trekking around Karakol — Caravanistan",
+        "url": "https://caravanistan.com/kyrgyzstan/things-to-do/trekking/karakol/",
+        "site": "Caravanistan",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "官方侧只有旅游部与国家门户，两个站点都没有 Ala-Kul 的路线页或费率表，因此许可金额只能引旅行指南。门票存在 250 KGS（2023 年游记、Caravanistan）与约 500 KGS（2026 年指南）两个口径，票价可能已上调，未查到官方公告。里程 45-55 km，取中值附近的 50 km 并在 note 说明区间；天数 3 天为主流，4 天适合加湖边营地。湖面高度 3,532 m（商业行程）与 3,560 m（两家指南）并存，垭口 3,860 m 与 3,900 m 并存，本库取 3,900 m 为最高点。",
+    "crowdLevel": "moderate",
+    "crowdNote": "7-8 月周末垭口与湖边每天数十人，Sirota 营地会同时有几支队伍；比吉尔吉斯其他线热闹，但远不到尼泊尔主线的人流。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "medium",
+      "intensity.maxAltitudeM": "medium",
+      "permit.requirements": "low",
+      "logistics.camps": "medium"
+    },
+    "needsReview": true
+  }
+}

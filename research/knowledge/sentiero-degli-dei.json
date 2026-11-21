@@ -1,0 +1,255 @@
+{
+  "id": "sentiero-degli-dei",
+  "name": "阿马尔菲众神之路（Sentiero degli Dei）",
+  "aliases": [
+    "Path of the Gods",
+    "Sentiero degli Dei",
+    "众神之路",
+    "CAI 327"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "意大利·坎帕尼亚（Salerno 省，Amalfi 海岸）",
+    "area": "Agerola（Bomerano）→ Positano（Nocelle），沿 Lattari 山崖",
+    "startPoint": "Bomerano（Agerola）",
+    "endPoint": "Nocelle（Positano 上村）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "悬崖海景步道，从 Agerola 高处走到 Positano 上方"
+  },
+  "intensity": {
+    "distanceKm": null,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 1,
+    "daysMax": 1,
+    "maxAltitudeM": null,
+    "difficulty": 2,
+    "difficultyRationale": "路线沿山腰横切，起伏不大，但暴露感强、部分路段碎石与台阶多，且夏季暴晒；适合一般体力的一日徒步。官方旅游门户只确认线路连接 Agerola 与 Positano，未给出官方里程、爬升与最高点，故这些数字留空。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "okMonths": [
+      3,
+      7,
+      8,
+      11
+    ],
+    "closedMonths": [],
+    "note": "春秋最舒适；7–8 月正午极热且无遮阴，建议清晨出发；冬季多雨，石阶湿滑。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": "无需许可，免费步道。部分段落穿过私人土地与村庄，需沿 CAI 327 红白标记行走，不得进入农田。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [],
+    "status": "open",
+    "statusNote": "2026-11-22 核查：意大利国家旅游局与 Amalfi 海岸官方旅游门户均未发布封闭公告；局部维护性封闭以 Agerola/Positano 市政通告为准。",
+    "statusSourceUrl": "https://www.italia.it/it/campania/costiera-amalfitana",
+    "note": "步道编号 CAI 327；Bomerano 与 Nocelle 均有巴士，可原路返回或下到 Positano。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "夏季高温暴晒、沿途无补水点，午后易中暑；建议 7 点前出发并带足水。",
+      "sourceUrl": null,
+      "scope": "全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 2,
+        "toDay": 28
+      },
+      "reason": "冬季降雨使石阶湿滑，部分路段泥泞；暴雨后局部塌方需绕行。",
+      "sourceUrl": null,
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Naples（那不勒斯）/ Amalfi / Positano",
+    "nearestAirport": "Naples International（NAP）",
+    "driveHoursFromCity": null,
+    "selfDriveOk": false,
+    "charterNeeded": false,
+    "note": "从那不勒斯乘 SITA 巴士到 Agerola（Bomerano）约 2 小时；终点 Nocelle 有巴士下到 Positano，或走 1,700 级台阶下到 Positano 港。自驾停车困难，建议公共交通。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Bomerano（Agerola）",
+        "altitudeM": null,
+        "water": "村内有饮水点",
+        "condition": "起点，巴士可达，有民宿与餐馆",
+        "hasLodge": true
+      },
+      {
+        "day": 1,
+        "name": "Colle Serra",
+        "altitudeM": null,
+        "water": null,
+        "condition": "中途高点，观景平台",
+        "hasLodge": false
+      },
+      {
+        "day": 1,
+        "name": "Nocelle",
+        "altitudeM": null,
+        "water": "村内有饮水点",
+        "condition": "终点村，巴士到 Positano",
+        "hasLodge": true
+      },
+      {
+        "day": 1,
+        "name": "Positano",
+        "altitudeM": null,
+        "water": "城镇补给",
+        "condition": "下撤/住宿点，渡轮与巴士枢纽",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Bomerano 有小超市与餐馆；Nocelle 有咖啡馆；Positano 补给齐全。步道中途无补给。",
+    "waterSources": "Bomerano、Nocelle 有饮水点；步道中途无可靠水源，夏季需自带 1.5–2 L。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Nocelle 有巴士下到 Positano",
+      "从 Colle Serra 可原路返回 Bomerano",
+      "Positano 有渡轮，可沿海路撤离"
+    ],
+    "nearestHospital": "Sorrento 与 Salerno 有医院；Positano 有基层医疗点。",
+    "rescueNote": "山区救援由 CNSAS Campania 与消防队负责，紧急电话 112；暴露路段无护栏，注意落石与强风。",
+    "satelliteRequired": false,
+    "signalCoverage": "大部分路段有手机信号；崖壁背阴处断续。"
+  },
+  "experience": {
+    "highlights": [
+      "Amalfi 海岸全景",
+      "Positano 彩色房屋",
+      "Lattari 山崖石灰岩地貌",
+      "沿途梯田与橄榄林"
+    ],
+    "photographySpots": [
+      "Colle Serra 观景台",
+      "Nocelle 上方俯瞰 Positano",
+      "Path of the Gods 标志牌"
+    ],
+    "gearEssential": [
+      "防滑徒步鞋",
+      "防晒",
+      "饮水",
+      "帽子",
+      "轻便雨具"
+    ],
+    "suitableFor": [
+      "一日徒步者",
+      "摄影爱好者",
+      "家庭（体力一般者需留足时间）"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Costiera Amalfitana — Italia.it 官方旅游页",
+        "url": "https://www.italia.it/it/campania/costiera-amalfitana",
+        "site": "italia.it（意大利国家旅游局）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Italia.it — 意大利国家旅游门户",
+        "url": "https://www.italia.it/",
+        "site": "italia.it（意大利国家旅游局）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Campania — Italia.it 官方旅游页",
+        "url": "https://www.italia.it/it/campania",
+        "site": "italia.it（意大利国家旅游局）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Parco Regionale dei Monti Lattari — parks.it",
+        "url": "https://www.parks.it/parco.monti.lattari/",
+        "site": "parks.it（意大利保护区官方门户）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Costiera Amalfitana — 官方旅游门户",
+        "url": "https://www.costieraamalfitana.it/",
+        "site": "costieraamalfitana.it",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "CAI Campania — 意大利登山俱乐部坎帕尼亚分会",
+        "url": "https://www.caicampania.it/",
+        "site": "caicampania.it（CAI）",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Positano.com — 当地旅游指南",
+        "url": "https://www.positano.com/",
+        "site": "positano.com",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Sorrento.info — 当地旅游指南",
+        "url": "https://www.sorrento.info/",
+        "site": "sorrento.info",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "官方旅游门户（Italia.it 的 Costiera Amalfitana 页面）只确认「众神之路连接 Agerola 与 Positano」，没有给出里程、爬升或最高点；parks.it 的 Monti Lattari 公园页面也未列具体数字。网上常见的 7.8 km、+500 m、最高约 600 m 等数字来自商业攻略与轨迹网站，未获官方口径支持，因此 distanceKm/totalAscentM/maxAltitudeM 全部留空，避免估算。起点 Bomerano、终点 Nocelle 与 CAI 327 编号为通用口径。",
+    "crowdLevel": "many",
+    "crowdNote": "4–10 月晴天上午 9 点后旅行团密集，尤其 Bomerano 起点段；清晨与傍晚明显清静。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "low",
+    "fieldConfidence": {
+      "distanceKm": "low",
+      "totalAscentM": "low",
+      "maxAltitudeM": "low",
+      "startPoint": "high",
+      "endPoint": "high",
+      "season": "medium"
+    },
+    "needsReview": true
+  }
+}

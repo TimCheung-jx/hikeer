@@ -1,0 +1,349 @@
+{
+  "id": "salkantay-trek",
+  "name": "萨尔坎泰徒步",
+  "aliases": [
+    "Salkantay Trek",
+    "Camino Salkantay",
+    "Salkantay Trek to Machu Picchu"
+  ],
+  "location": {
+    "regionGroup": "南美",
+    "province": "秘鲁·库斯科",
+    "area": "Vilcabamba 山脉—Machu Picchu 山麓（Mollepata—Soraypampa—Aguas Calientes）",
+    "startPoint": "Mollepata（约 2,900 m）/ Soraypampa（3,886 m）",
+    "endPoint": "Machu Picchu（约 2,430 m）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "库斯科 5 天穿越，翻 4,630 m Salkantay 垭口，终点马丘比丘。"
+  },
+  "intensity": {
+    "distanceKm": 74,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 4,
+    "daysMax": 5,
+    "maxAltitudeM": 4630,
+    "difficulty": 3,
+    "difficultyRationale": "5 天约 74 km，第 2 天翻 4,630 m 垭口后连降 1,600 m；日均 6–8 h，路径清晰，主要难点是高海拔与长下坡。",
+    "acclimatizationDays": 2
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 3886,
+      "maxAltM": 3886,
+      "distanceKm": 7,
+      "ascentM": null,
+      "campName": "Soraypampa",
+      "note": "Mollepata→Soraypampa，4–5 h"
+    },
+    {
+      "day": 2,
+      "campAltM": 3000,
+      "maxAltM": 4630,
+      "distanceKm": 16,
+      "ascentM": null,
+      "campName": "Challway",
+      "note": "翻 Salkantay 垭口（4,630 m），约 8 h"
+    },
+    {
+      "day": 3,
+      "campAltM": 2500,
+      "maxAltM": 3000,
+      "distanceKm": 15,
+      "ascentM": null,
+      "campName": "La Playa",
+      "note": "下行至咖啡种植带，约 6 h"
+    },
+    {
+      "day": 4,
+      "campAltM": 2040,
+      "maxAltM": 2500,
+      "distanceKm": 12,
+      "ascentM": null,
+      "campName": "Aguas Calientes",
+      "note": "经 Hidroeléctrica 沿铁路至 Aguas Calientes，约 6 h"
+    },
+    {
+      "day": 5,
+      "campAltM": 2430,
+      "maxAltM": 2430,
+      "distanceKm": 4,
+      "ascentM": null,
+      "campName": "Machu Picchu",
+      "note": "巴士或步行上马丘比丘，参观后火车返 Cusco"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "okMonths": [
+      4,
+      11
+    ],
+    "closedMonths": [],
+    "note": "全年可走（与 2 月闭园的印加古道不同）；4–11 月旱季最佳，12–3 月多雨、滑坡与蚂蟥多。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Machu Picchu 实名门票",
+      "火车票",
+      "Santuario Histórico 入场"
+    ],
+    "how": "徒步本身无许可配额；需在 tuboleto.cultura.pe 预订 Machu Picchu 指定日期/时段门票（实名护照），并订 Aguas Calientes 火车与巴士。",
+    "requirements": [
+      {
+        "name": "Machu Picchu 入场门票",
+        "mandatory": true,
+        "free": false,
+        "cost": "外籍成人 S/152（约 US$41）；学生 S/77；另计巴士往返 US$24",
+        "where": "tuboleto.cultura.pe 或 Aguas Calientes 售票处",
+        "leadTime": "旺季提前 1–2 个月，淡季 2–4 周",
+        "materials": [
+          "护照（实名）",
+          "信用卡"
+        ],
+        "ageLimit": null,
+        "note": "门票限定时段与单行线路（Circuitos），需与徒步结束日匹配；不退不改。",
+        "sourceUrl": "https://tuboleto.cultura.pe/"
+      },
+      {
+        "name": "Aguas Calientes 火车票",
+        "mandatory": true,
+        "free": false,
+        "cost": "单程 US$60–120（PeruRail / Inca Rail，视舱位）",
+        "where": "PeruRail、Inca Rail 官网",
+        "leadTime": "提前 2–4 周",
+        "materials": [
+          "护照"
+        ],
+        "ageLimit": null,
+        "note": "返程从 Aguas Calientes 或 Hidroeléctrica 上车；旺季常售罄。",
+        "sourceUrl": "https://www.peru.travel/en/attractions/machu-picchu"
+      },
+      {
+        "name": "向导/全包团（非强制）",
+        "mandatory": false,
+        "free": false,
+        "cost": "US$400–800/人（5 天，含营地、餐食、骡马）",
+        "where": "Cusco 旅行社",
+        "leadTime": "旺季提前 1–2 个月",
+        "materials": [
+          "护照",
+          "旅行保险"
+        ],
+        "ageLimit": null,
+        "note": "独立徒步可行，但营地多为私人土地，需付费或跟团。",
+        "sourceUrl": "https://www.10adventures.com/machu-picchu-salkantay-route/"
+      }
+    ],
+    "guideRequired": "recommended",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "徒步全年开放，无封闭公告；雨季有滑坡与临时封路，仅 Machu Picchu 门票限流。",
+    "statusSourceUrl": "https://tuboleto.cultura.pe/",
+    "note": "官方仅对马丘比丘入场限流，Salkantay 徒步线无许可配额，故许可压力小于印加古道。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 12,
+        "fromDay": 1,
+        "toMonth": 3,
+        "toDay": 31
+      },
+      "reason": "雨季：垭口降雪、河谷涨水与滑坡风险上升，部分路段需绕行。",
+      "sourceUrl": "https://www.10adventures.com/machu-picchu-salkantay-route/",
+      "scope": "全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "旱季旺季：Machu Picchu 门票、火车与营地需提前 1–2 个月预订。",
+      "sourceUrl": "https://tuboleto.cultura.pe/",
+      "scope": "Machu Picchu 与 Aguas Calientes"
+    }
+  ],
+  "access": {
+    "nearestCity": "Cusco",
+    "nearestAirport": "Aeropuerto Internacional Alejandro Velasco Astete（CUZ）",
+    "driveHoursFromCity": 3,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Cusco→Mollepata 约 3 h（90 km）；返程 Aguas Calientes→Cusco 火车 3.5–4 h（或 Hidroeléctrica 转巴士）。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Soraypampa",
+        "altitudeM": 3886,
+        "water": "溪流与营地供水",
+        "condition": "草甸营地，有穹顶帐篷客栈与餐厅",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Challway",
+        "altitudeM": 3000,
+        "water": "溪流",
+        "condition": "农户营地，简易棚屋与厕所",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "La Playa",
+        "altitudeM": 2500,
+        "water": "溪流与客栈供水",
+        "condition": "河谷营地，有家庭旅馆、淋浴",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Aguas Calientes",
+        "altitudeM": 2040,
+        "water": "城镇自来水",
+        "condition": "旅馆镇，热水淋浴与餐馆",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Mollepata、Soraypampa、Challway、La Playa、Hidroeléctrica、Aguas Calientes 均有小卖部或餐馆；Hidroeléctrica 可买瓶装水与零食。",
+    "waterSources": "沿途溪流多（Soraypampa、Challway、La Playa），村庄有自来水；高海拔段建议过滤。",
+    "lightPackPossible": true,
+    "note": "商业团配骡马驮行李；独立徒步可在 Soraypampa/Challway/La Playa 住家庭旅馆，无需背帐篷。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Challway→Santa Teresa 公路（约 2 h 车程）",
+      "La Playa→Santa Teresa→Hidroeléctrica（公路）",
+      "Aguas Calientes 乘火车下撤 Cusco"
+    ],
+    "nearestHospital": "Cusco：Hospital Regional de Cusco",
+    "rescueNote": "Salkantay 垭口无手机信号，商业团配卫星电话；最近医院 Cusco（车程 3–4 h）。 第 2 天从 3,886 m 升至 4,630 m 再降到 3,000 m，高反与膝伤常见；雨季注意滑坡。",
+    "satelliteRequired": false,
+    "signalCoverage": "Soraypampa 有微弱信号，垭口无；Challway 以下与 Aguas Calientes 有信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Salkantay 峰（6,271 m）南壁",
+      "Humantay 冰川湖",
+      "咖啡与牛油果种植带",
+      "马丘比丘日出"
+    ],
+    "photographySpots": [
+      "Salkantay 垭口经幡",
+      "Humantay 湖",
+      "La Playa 河谷",
+      "Machu Picchu 太阳门"
+    ],
+    "gearEssential": [
+      "防水徒步鞋",
+      "雨衣",
+      "保暖层",
+      "过滤器",
+      "头灯",
+      "护照（门票实名）"
+    ],
+    "suitableFor": [
+      "订不到印加古道名额的徒步者",
+      "想 5 天从雪山走到雨林的人",
+      "可接受家庭旅馆与商业营地者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Machu Picchu 官方门票平台",
+        "url": "https://tuboleto.cultura.pe/",
+        "site": "Ministerio de Cultura del Perú",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Machu Picchu 官方网站",
+        "url": "https://www.machupicchu.gob.pe/",
+        "site": "Ministerio de Cultura del Perú",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Salkantay",
+        "url": "https://www.peru.travel/en/attractions/salkantay",
+        "site": "PROMPERÚ",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Machu Picchu",
+        "url": "https://www.peru.travel/en/attractions/machu-picchu",
+        "site": "PROMPERÚ",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Ministerio de Comercio Exterior y Turismo",
+        "url": "https://www.gob.pe/mincetur",
+        "site": "Gobierno del Perú",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Machu Picchu Salkantay Route",
+        "url": "https://www.10adventures.com/machu-picchu-salkantay-route/",
+        "site": "10Adventures",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Salkantay Trek",
+        "url": "https://www.peru-travels.com/adventure-trek-tours/salkantay-trek",
+        "site": "Peru Travels",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Salkantay Trek Permits & Tickets Guide",
+        "url": "https://www.inkajungletour.com/en/ausangate-trek-permits-tickets-guide/",
+        "site": "Inka Jungle Tour",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "官方可确认马丘比丘实名限流门票（S/152）与开放状态；74 km、5 天、4,630 m 垭口来自 10Adventures 与运营商，逐日里程为常见商业行程，独立走法可能不同。",
+    "crowdLevel": "many",
+    "crowdNote": "旺季每天数百人走 Salkantay，Soraypampa 与 Challway 营地集中；马丘比丘本身限流。",
+    "fieldConfidence": {
+      "distanceKm": "medium",
+      "maxAltitudeM": "high",
+      "permitFees": "medium",
+      "campAltitudes": "medium"
+    },
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "needsReview": true
+  }
+}

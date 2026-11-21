@@ -1,0 +1,333 @@
+{
+  "id": "abel-tasman-coast-track",
+  "name": "阿贝尔塔斯曼海岸步道",
+  "aliases": [
+    "Abel Tasman Coast Track",
+    "Abel Tasman Great Walk"
+  ],
+  "location": {
+    "regionGroup": "大洋洲",
+    "province": "新西兰·塔斯曼",
+    "area": "Abel Tasman National Park（Nelson Tasman）",
+    "startPoint": "Marahau",
+    "endPoint": "Wainui Bay"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "新西兰最阳光的海岸大步行道，60 km、3–5 天，需订山屋。"
+  },
+  "intensity": {
+    "distanceKm": 60,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 3,
+    "daysMax": 5,
+    "maxAltitudeM": null,
+    "difficulty": 2,
+    "difficultyRationale": "60 km 海岸线，日行 4–6 h，路径为修整步道与沙滩；难点是 Awaroa 潮汐窗口、负重与夏季高温，无技术地形。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 12.4,
+      "ascentM": null,
+      "campName": "Anchorage",
+      "note": "Marahau→Anchorage，约 4 h，经 Marahau 沙滩与 Anchorage 湾"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 11.5,
+      "ascentM": null,
+      "campName": "Bark Bay",
+      "note": "高潮线 11.5 km/4 h；低潮可经 Torrent Bay 河口走 8.4 km/3 h"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 13.5,
+      "ascentM": null,
+      "campName": "Awaroa",
+      "note": "Bark Bay→Awaroa，4.5 h，含 Falls River 吊桥"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 9.8,
+      "ascentM": null,
+      "campName": "Whariwharangi Bay",
+      "note": "Awaroa→Whariwharangi，3.25 h，需低潮过 Awaroa Inlet"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 5.7,
+      "ascentM": null,
+      "campName": "Wainui Bay",
+      "note": "Whariwharangi→Wainui Bay 停车场，2 h"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "okMonths": [
+      4,
+      5,
+      9,
+      10
+    ],
+    "closedMonths": [],
+    "note": "全年开放；11–3 月最干最暖但住宿紧俏，6–8 月湿冷、费用低、人少。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Great Walk 山屋/营地预订"
+    ],
+    "how": "全年必须通过 DOC 预订系统预订 hut 或 campsite，禁止 freedom camping；不订住宿不得在步道过夜。",
+    "requirements": [
+      {
+        "name": "DOC 山屋/营地预订",
+        "mandatory": true,
+        "free": false,
+        "cost": "山屋国际成人 NZ$84/晚、儿童 NZ$42（10/1–4/30）；营地国际成人 NZ$31/晚；冬季山屋 NZ$33–42",
+        "where": "doc.govt.nz 在线预订",
+        "leadTime": "旺季（12–2 月）提前 1–3 个月",
+        "materials": [
+          "护照",
+          "信用卡"
+        ],
+        "ageLimit": "0–4 岁免费，儿童价 5–17 岁",
+        "note": "单点最多连订 2 晚（10/1–4/30 旺季）/5 晚（淡季）；Tōtaranui 全年限 1 晚。",
+        "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/fees-and-bookings/"
+      },
+      {
+        "name": "水 taxi / 接驳船（可选）",
+        "mandatory": false,
+        "free": false,
+        "cost": "NZ$40–80/人（Marahau/Kaiteriteri↔Tōtaranui，季节性）",
+        "where": "Marahau、Kaiteriteri 运营商",
+        "leadTime": "提前 1–2 周",
+        "materials": [
+          "预订确认"
+        ],
+        "ageLimit": null,
+        "note": "水 taxi 不到 Tōtaranui 以北；可跳段或缩短行程，需按潮汐与班次安排。",
+        "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "全年开放、无封闭公告；仅需预订住宿。",
+    "statusSourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/",
+    "note": "DOC 明确规定全年预订与禁 freedom camping；潮汐窗口是行程设计的硬约束。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 12,
+        "fromDay": 20,
+        "toMonth": 2,
+        "toDay": 10
+      },
+      "reason": "夏季旺季：山屋与营地常满，需提前数月预订。",
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/fees-and-bookings/",
+      "scope": "住宿"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "冬季多雨、日照短，部分水 taxi 班次减少；步道仍开放。",
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/",
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Nelson",
+    "nearestAirport": "Nelson Airport（NSN）",
+    "driveHoursFromCity": 1.2,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Nelson→Marahau 约 1 h 10 min（67 km 柏油路）；终点 Wainui Bay 需接驳或原路返回 Marahau（可乘水 taxi）。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Anchorage Hut",
+        "altitudeM": null,
+        "water": "雨水罐与溪流（需煮沸）",
+        "condition": "DOC Great Walk 山屋：床位、燃气灶台、洗手间",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Bark Bay Hut",
+        "altitudeM": null,
+        "water": "雨水罐（需煮沸）",
+        "condition": "DOC 山屋：床位、厨房、洗手间；旁有营地",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Awaroa Hut",
+        "altitudeM": null,
+        "water": "雨水罐（需煮沸）",
+        "condition": "DOC 山屋：床位、厨房；潮汐口就在附近",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Whariwharangi Bay Hut",
+        "altitudeM": null,
+        "water": "雨水罐（需煮沸）",
+        "condition": "历史农舍改建山屋：床位、厨房",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Marahau 与 Kaiteriteri 为最后超市；Anchorage、Bark Bay、Awaroa、Tōtaranui 有季节性小卖部/水 taxi 补给，Wainui Bay 无。",
+    "waterSources": "山屋与营地雨水罐；Falls River、Bark Bay 溪流可取，均需煮沸或过滤。",
+    "lightPackPossible": true,
+    "note": "水 taxi 可转运包袋（另收费）；山屋无燃气与照明，需自带炉具与头灯。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Anchorage→Marahau（潮汐步道，约 4 h）",
+      "Bark Bay→Torrent Bay 低潮线或 all-tide 绕行",
+      "Awaroa→Tōtaranui 水 taxi",
+      "Whariwharangi→Wainui Bay 公路"
+    ],
+    "nearestHospital": "Nelson：Nelson Hospital",
+    "rescueNote": "海岸警卫队与 DOC 护林员可响应；紧急情况用 PLB 或拨 111，水 taxi 可协助撤离。 Awaroa Inlet 只能在白天、低潮前 1.5 h 至低潮后 2 h 通过，误潮需等 12 h；沙蝇与晒伤常见。",
+    "satelliteRequired": false,
+    "signalCoverage": "Marahau、Anchorage、Bark Bay 有信号；Awaroa 以北断续，Whariwharangi 基本无。"
+  },
+  "experience": {
+    "highlights": [
+      "Cleopatra's Pool 天然滑水岩",
+      "Falls River 47 m 吊桥",
+      "Tonga Island 海洋保护区与毛皮海狮",
+      "金色沙滩与花岗岩岬角"
+    ],
+    "photographySpots": [
+      "Anchorage 湾日出",
+      "Cleopatra's Pool",
+      "Falls River 吊桥",
+      "Awaroa 潮汐口"
+    ],
+    "gearEssential": [
+      "潮汐表",
+      "炉具",
+      "防水袋",
+      "凉鞋（涉水）",
+      "防晒",
+      "驱沙蝇剂"
+    ],
+    "suitableFor": [
+      "首次多日徒步者",
+      "家庭（可跳段）",
+      "想结合皮划艇/水 taxi 的休闲徒步者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Abel Tasman Coast Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/",
+        "site": "Department of Conservation",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Abel Tasman Coast Track fees and bookings",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/fees-and-bookings/",
+        "site": "Department of Conservation",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Abel Tasman National Park",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/",
+        "site": "Department of Conservation",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Great Walks",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/things-to-do/walking-and-tramping/great-walks/",
+        "site": "Department of Conservation",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Abel Tasman Coast Track: Great Walk groups guide",
+        "url": "https://www.explera.co.nz/blog/2026-10-27-abel-tasman-coast-track-great-walk-groups/",
+        "site": "Explera",
+        "type": "商业俱乐部",
+        "publishedAt": "2026-10-27",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Abel Tasman Coast Track",
+        "url": "https://www.newzealand.com/int/feature/abel-tasman-coast-track/",
+        "site": "Tourism New Zealand",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Abel Tasman Aqua Taxi",
+        "url": "https://www.abeltasman.co.nz/",
+        "site": "Abel Tasman Aqua Taxi",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Abel Tasman Coast Track tide times",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/nelson-tasman/places/abel-tasman-national-park/things-to-do/tracks/abel-tasman-coast-track/tide-tables/",
+        "site": "Department of Conservation",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "DOC 官方确认 60 km、3–5 天、4 山屋 + 18 营地、全年预订与费用；逐日里程与潮汐窗口为官方原文；山屋海拔 DOC 未公布，留 null。",
+    "crowdLevel": "many",
+    "crowdNote": "新西兰最热门 Great Walk 之一，旺季每日数百人分散在 4 个山屋与营地。",
+    "fieldConfidence": {
+      "distanceKm": "high",
+      "permitFees": "high",
+      "season": "high",
+      "campAltitudes": "low"
+    },
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "needsReview": true
+  }
+}

@@ -1,0 +1,2191 @@
+{
+  "routes": [
+    {
+      "id": "yakushima-arakawa",
+      "name": "屋久島 荒川登山道（縄文杉）",
+      "aliases": [
+        "縄文杉コース",
+        "Jomon Sugi Course",
+        "Arakawa Trail",
+        "屋久岛 绳文杉"
+      ],
+      "location": {
+        "regionGroup": "日本",
+        "province": "鹿児島県",
+        "area": "熊毛郡屋久島町・荒川登山口",
+        "startPoint": "荒川登山口（Arakawa Trailhead）",
+        "endPoint": "荒川登山口（Arakawa Trailhead）"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "トロッコ道8.5kmと登山道2.5kmを往復、屋久杉の巨木を巡る22km"
+      },
+      "intensity": {
+        "distanceKm": 22,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 1,
+        "daysMax": 1,
+        "maxAltitudeM": 1280,
+        "difficulty": 3,
+        "difficultyRationale": "標高差610m・往復約22km、標準9〜10時間。長時間歩行の体力が要るが技術的難所はない。積雪期は公式が「登山不向き」とする。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "okMonths": [
+          3,
+          12
+        ],
+        "closedMonths": [],
+        "note": "荒川登山バスは3〜11月運行。12〜2月はバスもマイカー規制もなく、荒川登山口まで自力で入る（駐車約20台）。"
+      },
+      "permit": {
+        "required": false,
+        "types": [
+          "環境保全協力金",
+          "荒川登山バス券"
+        ],
+        "how": "予約不要。屋久杉自然館前で荒川登山バス券を買うとき、環境保全協力金を合わせて納める。高塚小屋・新高塚小屋に泊まる場合は利用予定日の事前申告（試行・任意）をオンラインフォームで出す。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "環境保全協力金",
+            "mandatory": true,
+            "free": false,
+            "cost": "日帰り1,000円／山中泊2,000円（中学生以上）",
+            "where": "荒川登山バス券の購入時に併せて納入（屋久杉自然館前）",
+            "leadTime": "不要（バス券購入時）",
+            "materials": [],
+            "ageLimit": "中学生以上が対象（小学生はバス運賃のみ）",
+            "note": "協力金はバス券とセットで徴収される。",
+            "sourceUrl": "http://yakushima-tozan.com/kyouryokukin/"
+          },
+          {
+            "name": "荒川登山バス券",
+            "mandatory": true,
+            "free": false,
+            "cost": "中学生以上 片道2,000円（バス1,000＋協力金1,000）／往復3,000円、小学生 片道500円／往復1,000円",
+            "where": "屋久杉自然館前バス停（当日購入・予約不可）",
+            "leadTime": "不要（先着）",
+            "materials": [],
+            "ageLimit": null,
+            "note": "3〜11月運行。行き 5:00/5:20/5:40/14:00、帰り 6:20〜17:45（6月は一部運休）。",
+            "sourceUrl": "http://yakushima-tozan.com/bus/"
+          },
+          {
+            "name": "高塚小屋・新高塚小屋の事前申告（試行）",
+            "mandatory": false,
+            "free": true,
+            "cost": null,
+            "where": "屋久島山岳部保全利用協議会のGoogleフォーム",
+            "leadTime": "利用予定日を記入",
+            "materials": [
+              "氏名",
+              "連絡先",
+              "利用日",
+              "人数"
+            ],
+            "ageLimit": null,
+            "note": "予約ではなく混雑可視化のための試行制度。未申告でも利用できる。環境省屋久島自然保護官事務所 0997-46-2992。",
+            "sourceUrl": "http://yakushima-tozan.com/page-1683/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "2026-10-16 15:45更新：荒川登山口〜縄文杉〜高塚小屋は入山可（2026-09-17〜）。町道荒川線は2026-09-16 17:00に規制解除。小杉谷バイオトイレは使用不可。",
+        "statusSourceUrl": "http://yakushima-tozan.com/page-2157/",
+        "note": "縄文杉ルートに登山届の提出義務は確認できず、協力金とバス券が実質的な手続き。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 3,
+            "fromDay": 1,
+            "toMonth": 11,
+            "toDay": 30
+          },
+          "reason": "マイカー規制（年275日）：荒川三叉路ゲートから先はマイカー・レンタカー・二輪・自転車とも通行不可。",
+          "sourceUrl": "http://yakushima-tozan.com/bus/",
+          "scope": "町道荒川線（荒川三叉路〜荒川登山口）。バス・タクシー・許可車両は除く"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 12,
+            "fromDay": 1,
+            "toMonth": 2,
+            "toDay": 28
+          },
+          "reason": "冬季は積雪・凍結で登山道が危険。公式は「積雪時は登山不向き」と明記し、バスも運休する。",
+          "sourceUrl": "https://yakukan.jp/feature/jomonsugi-course.html",
+          "scope": "縄文杉ルート全体"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 9,
+            "toDay": 30
+          },
+          "reason": "台風・大雨で町道荒川線が通行止めになる。2026年9月にも規制され、9月16日に解除された。",
+          "sourceUrl": "https://www.town.yakushima.kagoshima.jp/kurashi_tetsuzuki/doro_kotsu/2836.html",
+          "scope": "町道荒川線"
+        }
+      ],
+      "access": {
+        "nearestCity": "屋久島町（宮之浦）",
+        "nearestAirport": "屋久島空港",
+        "driveHoursFromCity": 0.6,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "空港・宮之浦港から屋久杉自然館前まで車で約30〜40分。3〜11月は自然館前駐車場（約160台）に停め、バスで荒川登山口へ約40分。12〜2月は規制がなく荒川登山口まで直接乗り入れ可（約20台）。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "高塚小屋",
+            "altitudeM": null,
+            "water": null,
+            "condition": "定員17人＋テント4張。事前申告（試行）制で予約不可、先着。",
+            "hasLodge": true
+          },
+          {
+            "day": 1,
+            "name": "新高塚小屋",
+            "altitudeM": null,
+            "water": null,
+            "condition": "定員40人＋テント6張。事前申告（試行）制で予約不可、先着。",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "なし。食料・水は麓で全量持参。",
+        "waterSources": "登山口・山中に給水施設があるとの公式記載は確認できず。水は持参前提。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "トロッコ道を荒川登山口まで引き返す（全区間で最も確実）",
+          "大株歩道入口からトロッコ道へ戻る"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "携帯電話は圏外区間が多い。単独行を避け、ヘッドランプと雨具を必ず携行。積雪期は入山しない。",
+        "satelliteRequired": null,
+        "signalCoverage": "登山道の大半で圏外との報告があるが未検証。"
+      },
+      "experience": {
+        "highlights": [
+          "樹齢数千年とされる縄文杉",
+          "トロッコ道の廃線跡と屋久杉の巨木群",
+          "世界自然遺産の原生林",
+          "ウィルソン株の中から見上げる空"
+        ],
+        "photographySpots": [
+          "縄文杉の展望デッキ",
+          "ウィルソン株",
+          "大王杉",
+          "三代杉"
+        ],
+        "gearEssential": [
+          "登山靴",
+          "雨具",
+          "ヘッドランプ",
+          "携帯トイレ",
+          "行動食",
+          "水1.5L以上"
+        ],
+        "suitableFor": [
+          "日帰り長時間歩行に慣れた人",
+          "世界遺産の森を歩きたい人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "縄文杉コース（屋久島観光協会）",
+            "url": "https://yakukan.jp/feature/jomonsugi-course.html",
+            "site": "屋久島観光協会",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "入山情報（2026-10-16）",
+            "url": "https://yakukan.jp/topics/19316.html",
+            "site": "屋久島観光協会",
+            "type": "景区/管理方",
+            "publishedAt": "2026-10-16",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "荒川登山バス・マイカー規制",
+            "url": "http://yakushima-tozan.com/bus/",
+            "site": "屋久島山岳部保全利用協議会",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "環境保全協力金",
+            "url": "http://yakushima-tozan.com/kyouryokukin/",
+            "site": "屋久島山岳部保全利用協議会",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "高塚小屋・新高塚小屋の事前申告",
+            "url": "http://yakushima-tozan.com/page-1683/",
+            "site": "屋久島山岳部保全利用協議会",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "縄文杉ルート通行状況（2026-10-16更新）",
+            "url": "http://yakushima-tozan.com/page-2157/",
+            "site": "屋久島山岳部保全利用協議会",
+            "type": "景区/管理方",
+            "publishedAt": "2026-10-16",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "町管理道路の交通規制などのお知らせ",
+            "url": "https://www.town.yakushima.kagoshima.jp/kurashi_tetsuzuki/doro_kotsu/2836.html",
+            "site": "屋久島町",
+            "type": "官方公告",
+            "publishedAt": "2026-10-07",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "屋久島国立公園",
+            "url": "https://www.env.go.jp/park/yakushima/",
+            "site": "環境省",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "縄文杉ツアーレビュー",
+            "url": "https://www.veltra.com/jp/japan/yakushima/ctg/7196:Jomonsugi/reviews/page:4/",
+            "site": "ベルトラ",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "距離22km・標高差610m・9〜10時間は観光協会の表記。縄文杉の標高は観光協会1,280mと協議会1,300mで食い違うため観光協会値を採用。荒川登山口・高塚小屋の標高は公式記載がなくnull。バス運賃・協力金は協議会ページの2026年時点の額。",
+        "crowdLevel": "many",
+        "crowdNote": "春〜秋の週末と連休は早朝便が埋まる。紅葉期（10月下旬〜11月上旬）とGWが最混雑。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.maxAltitudeM": "medium",
+          "logistics.waterSources": "low",
+          "safety.signalCoverage": "low",
+          "access.driveHoursFromCity": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "daisetsuzan",
+      "name": "大雪山 旭岳—黒岳縦走",
+      "aliases": [
+        "Daisetsuzan Traverse",
+        "旭岳黒岳縦走",
+        "大雪山国立公園"
+      ],
+      "location": {
+        "regionGroup": "日本",
+        "province": "北海道",
+        "area": "上川郡東川町・旭岳／上川郡上川町・層雲峡",
+        "startPoint": "旭岳ロープウェイ姿見駅（Asahidake Ropeway Sugatami Station）",
+        "endPoint": "黒岳ロープウェイ山麓駅（Kurodake Ropeway Sanroku Station, Sounkyo）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "北海道最高峰2,291mからお鉢平を越え黒岳へ、紅葉の稜線を1泊2日"
+      },
+      "intensity": {
+        "distanceKm": 13.4,
+        "totalAscentM": 1292,
+        "totalDescentM": 1219,
+        "daysMin": 2,
+        "daysMax": 2,
+        "maxAltitudeM": 2291,
+        "difficulty": 3,
+        "difficultyRationale": "総距離13.4km・累積標高1,292m、標準コースタイム8時間16分（山と溪谷オンラインの記録）。稜線は強風とガスで視界を失いやすく、避難小屋泊の装備が要る。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": 2291,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "黒岳石室",
+          "note": "旭岳→間宮岳→お鉢平→黒岳石室"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": 1984,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": null,
+          "note": "黒岳石室→黒岳→黒岳ロープウェイ5合目"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          6,
+          10
+        ],
+        "closedMonths": [],
+        "note": "無雪期は6月下旬〜10月上旬。紅葉は9月中旬〜下旬。11月〜5月は積雪期で、ロープウェイも期中に整備運休する。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": null,
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "避難小屋の利用（予約不可）",
+            "mandatory": false,
+            "free": true,
+            "cost": null,
+            "where": "各避難小屋（現地）",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "黒岳石室・白雲岳避難小屋は夏期のみ管理人駐在。予約不可・先着で、混雑時は宿泊できない場合がある。",
+            "sourceUrl": "https://www.daisetsuzan.or.jp/info/hiking/shelter/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "2026-11時点で主要登山道の閉鎖公告は確認できず。ヒグマ出没注意が2026-07-07に発出されている。",
+        "statusSourceUrl": null,
+        "note": "避難小屋は予約不可・先着。白雲岳避難小屋と黒岳石室は夏期のみ管理人駐在。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 5,
+            "toDay": 31
+          },
+          "reason": "積雪期。稜線に雪渓が残り、アイゼン・ピッケルなしでは危険。",
+          "sourceUrl": "https://www.daisetsuzan.or.jp/info/hiking/mountain/",
+          "scope": "旭岳〜黒岳の稜線部"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 10,
+            "toDay": 31
+          },
+          "reason": "ヒグマ出没注意。2026-07-07に北海道が注意喚起を発出した。",
+          "sourceUrl": "https://hokkaido.env.go.jp/press_00160.html",
+          "scope": "大雪山系全域"
+        }
+      ],
+      "access": {
+        "nearestCity": "旭川市",
+        "nearestAirport": "旭川空港",
+        "driveHoursFromCity": 1.5,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "旭川から旭岳ロープウェイまで車で約1時間30分、層雲峡まで約1時間40分。旭岳ロープウェイは姿見駅1,600mまで、往復3,500円（6/1〜10/31）。黒岳ロープウェイは層雲峡駅670mから5合目1,300mまで約7分、リフトで1,520mへ。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "黒岳石室",
+            "altitudeM": null,
+            "water": null,
+            "condition": "夏期は管理人駐在、予約不可・先着。混雑時は宿泊できない場合がある（協議会）。",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "白雲岳避難小屋",
+            "altitudeM": null,
+            "water": null,
+            "condition": "夏期は管理人駐在。予約不可・先着。白雲岳経由の迂回時に利用。",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "裏旭キャンプ指定地",
+            "altitudeM": null,
+            "water": null,
+            "condition": "旭岳西側の指定野営地。水場は未確認。",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "なし。旭岳温泉・層雲峡で全量調達。",
+        "waterSources": "避難小屋に給水設備があるとの公式記載は確認できず。水は持参。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "黒岳石室から黒岳ロープウェイ5合目へ下る",
+          "旭岳側は姿見駅へ引き返す",
+          "白雲岳避難小屋経由で層雲峡へ"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "稜線は強風・濃霧で道を見失いやすい。夏でも防寒具必須。食料管理と熊鈴を。",
+        "satelliteRequired": null,
+        "signalCoverage": "稜線部は圏外が多い（未検証）。"
+      },
+      "experience": {
+        "highlights": [
+          "北海道最高峰 旭岳2,291m",
+          "お鉢平カルデラの火口壁",
+          "9月中旬のナナカマド紅葉",
+          "間宮岳・荒井岳の展望"
+        ],
+        "photographySpots": [
+          "旭岳山頂",
+          "お鉢平展望台",
+          "黒岳山頂"
+        ],
+        "gearEssential": [
+          "登山靴",
+          "防寒具",
+          "雨具",
+          "ヘッドランプ",
+          "携帯トイレ",
+          "熊鈴"
+        ],
+        "suitableFor": [
+          "1泊2日の縦走に慣れた人",
+          "紅葉期の北海道を歩きたい人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "旭岳ロープウェイ",
+            "url": "https://asahidake.hokkaido.jp/en/",
+            "site": "旭岳ロープウェイ",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "黒岳ロープウェイ",
+            "url": "https://www.rinyu.co.jp/kurodake/",
+            "site": "りんゆう観光",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "避難小屋",
+            "url": "https://www.daisetsuzan.or.jp/info/hiking/shelter/",
+            "site": "大雪山国立公園連絡協議会",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "山岳情報・グレード",
+            "url": "https://www.daisetsuzan.or.jp/info/hiking/mountain/",
+            "site": "大雪山国立公園連絡協議会",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "野営指定地",
+            "url": "https://www.daisetsuzan.or.jp/info/hiking/campgrounds/",
+            "site": "大雪山国立公園連絡協議会",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "大雪山国立公園",
+            "url": "https://www.env.go.jp/park/daisetsu/",
+            "site": "環境省",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "ヒグマ出没注意喚起（2026-07-07）",
+            "url": "https://hokkaido.env.go.jp/press_00160.html",
+            "site": "北海道環境生活部",
+            "type": "官方公告",
+            "publishedAt": "2026-07-07",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "旭岳〜黒岳 記録（2018-08-01）",
+            "url": "https://www.yamakei-online.com/cl_record/detail.php?id=135980",
+            "site": "山と溪谷オンライン",
+            "type": "攻略集合站",
+            "publishedAt": "2018-08-01",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "大雪山（旭岳・黒岳縦走）1泊2日",
+            "url": "https://yamap.com/activities/33331070",
+            "site": "YAMAP",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "大雪山 黒岳～白雲岳～旭岳",
+            "url": "http://yamareco.info/modules/yamareco/detail-8412548.html",
+            "site": "ヤマレコ",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "距離13.4km・累積標高1,292m/1,219m・標準8時間16分は山と溪谷オンラインの記録で、国立公園側はコース定数を公表していない。1泊2日はYAMAPの活動記録に合わせた。避難小屋の標高は公式記載がなくnull。",
+        "crowdLevel": "moderate",
+        "crowdNote": "7月下旬〜8月上旬は白雲岳避難小屋・黒岳石室が混雑し、宿泊できない日もある（協議会）。紅葉期の9月中旬も多い。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "medium",
+          "intensity.totalAscentM": "medium",
+          "logistics.camps": "medium",
+          "access.driveHoursFromCity": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "tateyama-kurobe",
+      "name": "立山三山（雄山・大汝山・富士ノ折立）",
+      "aliases": [
+        "Tateyama Sanzan",
+        "立山縦走",
+        "雄山",
+        "立山黒部アルペンルート"
+      ],
+      "location": {
+        "regionGroup": "日本",
+        "province": "富山県",
+        "area": "中新川郡立山町・室堂",
+        "startPoint": "室堂ターミナル（Murodo Terminal）",
+        "endPoint": "室堂ターミナル（Murodo Terminal）"
+      },
+      "trail": {
+        "type": "环线",
+        "summary": "室堂2,450mから雄山・大汝山・富士ノ折立を巡り雷鳥沢へ下る日帰り周回"
+      },
+      "intensity": {
+        "distanceKm": null,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 1,
+        "daysMax": 1,
+        "maxAltitudeM": 3015,
+        "difficulty": 2,
+        "difficultyRationale": "最高点3,015mだが起点が室堂2,450m。雄山までは公式3時間40分（登り2時間）。一ノ越まで石畳、その先は岩場で落石注意。無雪期は初心者でも歩ける。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          6,
+          10
+        ],
+        "closedMonths": [],
+        "note": "公式のベストシーズンは7月中旬〜9月中旬（無雪期）。6月と10月は残雪・降雪で装備次第。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": null,
+        "guideRequired": null,
+        "horseRequired": false,
+        "requirements": [],
+        "status": "open",
+        "statusNote": "冬季はアルペンルート自体が運休し室堂へ入れない。2026-11時点で登山道の閉鎖公告は確認できず。",
+        "statusSourceUrl": null,
+        "note": "雄山山頂の雄山神社峰本社では参拝の作法がある（公式案内に記載）。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 6,
+            "toDay": 30
+          },
+          "reason": "積雪期。室堂〜一ノ越は雪に埋まり、アイゼン・ピッケルと冬季登山の経験が必要。アルペンルートも冬季運休。",
+          "sourceUrl": "https://www.alpen-route.com/enjoy_navi/walking_and_climbing/climbing_course.html",
+          "scope": "室堂〜雄山の登山道"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 8,
+            "fromDay": 1,
+            "toMonth": 9,
+            "toDay": 30
+          },
+          "reason": "台風接近時はアルペンルートが運休し、室堂へ入れなくなることがある。",
+          "sourceUrl": null,
+          "scope": "立山駅〜室堂の交通"
+        }
+      ],
+      "access": {
+        "nearestCity": "富山市",
+        "nearestAirport": "富山空港",
+        "driveHoursFromCity": 1.0,
+        "selfDriveOk": false,
+        "charterNeeded": false,
+        "note": "マイカーは立山駅まで。立山駅からケーブルカー・高原バスを乗り継いで室堂ターミナル（2,450m）へ。アルペンルートは全線37.2km、最大高低差1,975m。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "雷鳥沢ヒュッテ",
+            "altitudeM": null,
+            "water": null,
+            "condition": "室堂から雷鳥沢へ下った地点。宿泊して翌日下山する周回例がある（YAMAP記録）。",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "雷鳥沢キャンプ場",
+            "altitudeM": null,
+            "water": null,
+            "condition": "雷鳥沢の指定野営地。水場・料金は未確認。",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "室堂ターミナル周辺に宿泊・売店施設がある（公式案内）。山中に補給はない。",
+        "waterSources": "室堂・雷鳥沢の水場は公式記載を確認できず。水は持参。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "一ノ越から室堂へ引き返す",
+          "雷鳥沢から室堂へ戻る",
+          "大汝山から真砂岳経由で雷鳥沢へ下る"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "岩場で落石注意。雷鳥沢周辺は強風。",
+        "satelliteRequired": null,
+        "signalCoverage": "室堂周辺は圏内、稜線は不安定（未検証）。"
+      },
+      "experience": {
+        "highlights": [
+          "立山信仰の中心・雄山神社峰本社",
+          "大汝山3,015mからの劔岳・立山連峰展望",
+          "富士ノ折立の岩稜",
+          "雷鳥沢の紅葉"
+        ],
+        "photographySpots": [
+          "雄山山頂",
+          "大汝山",
+          "雷鳥沢から見上げる立山三山"
+        ],
+        "gearEssential": [
+          "登山靴",
+          "雨具",
+          "ヘルメット（岩場用・任意）",
+          "行動食",
+          "水"
+        ],
+        "suitableFor": [
+          "1日で3,000m峰を歩きたい人",
+          "北アルプスの入門縦走"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "立山登拝道コース",
+            "url": "https://www.alpen-route.com/enjoy_navi/walking_and_climbing/climbing_course.html",
+            "site": "立山黒部アルペンルート",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "アルペンルート概要",
+            "url": "https://www.alpen-route.com/about/",
+            "site": "立山黒部アルペンルート",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "立山黒部アルペンルート",
+            "url": "https://www.alpen-route.com/",
+            "site": "立山黒部アルペンルート",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "立山町",
+            "url": "https://www.town.tateyama.toyama.jp/",
+            "site": "立山町",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "中部山岳国立公園",
+            "url": "https://www.env.go.jp/park/chubu/",
+            "site": "環境省",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "立山登拝道コース（JAPAN 47 GO）",
+            "url": "https://www.japan47go.travel/ja/detail/cc4d8cd6-a184-44c0-9864-4bca9fecb947",
+            "site": "日本観光振興協会",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "立山三山（富士ノ折立・大汝山・雄山）縦走",
+            "url": "https://yamap.com/activities/33991037",
+            "site": "YAMAP",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "立山三山縦走の記録",
+            "url": "https://www.yamakei-online.com/cl_record/detail.php?id=9988",
+            "site": "山と溪谷オンライン",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "距離・累積標高は公式に公表がなくnull。所要3時間40分は室堂〜雄山の公式値で、三山周回全体の時間ではない。周回形状（雷鳥沢経由）はYAMAPの活動記録に基づく。",
+        "crowdLevel": "many",
+        "crowdNote": "7〜9月の週末は室堂・雄山が混雑。紅葉期の10月上旬も多い。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "low",
+          "intensity.totalAscentM": "low",
+          "permit.guideRequired": "low",
+          "logistics.camps": "low",
+          "access.driveHoursFromCity": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "xueshan-main-east",
+      "name": "雪山主東峰",
+      "aliases": [
+        "雪山主峰",
+        "Snow Mountain Main Peak",
+        "雪山東峰",
+        "雪山主東線"
+      ],
+      "location": {
+        "regionGroup": "台湾",
+        "province": "苗栗縣／臺中市",
+        "area": "雪霸國家公園・武陵遊憩區",
+        "startPoint": "雪山登山口（Xueshan Trailhead, Wuling）",
+        "endPoint": "雪山登山口（Xueshan Trailhead, Wuling）"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "武陵登山口2,140mから七卡・三六九山莊を経て雪山主峰3,886mへ"
+      },
+      "intensity": {
+        "distanceKm": 21.8,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 2,
+        "daysMax": 2,
+        "maxAltitudeM": 3886,
+        "difficulty": 3,
+        "difficultyRationale": "官方單程10.9公里、登山口2,140m至主峰3,886m（高度差1,746m）。第二天由三六九山莊輕裝往返主峰，圈谷碎石坡與冬季結冰是主要難點。",
+        "acclimatizationDays": 1
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": 3201,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "三六九山莊",
+          "note": "登山口→七卡山莊→雪山東峰3,201m→三六九山莊"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": 3886,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": null,
+          "note": "三六九山莊→雪山主峰→折返登山口"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          4,
+          5,
+          6,
+          9,
+          10,
+          11
+        ],
+        "okMonths": [
+          7,
+          8,
+          12
+        ],
+        "closedMonths": [],
+        "note": "1〜3月為雪季，需雪訓與雪地裝備；7〜8月午後雷陣雨頻繁。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "雪霸國家公園入園證",
+          "入山證（警政署）",
+          "山屋床位抽籤"
+        ],
+        "how": "入園證在臺灣國家公園入園申請服務網線上申請，需填行程、隊員與留守人；入山證向警政署入山案件申辦系統申請。七卡、三六九山莊床位於入園申請時一併抽籤。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "雪霸國家公園入園證",
+            "mandatory": true,
+            "free": true,
+            "cost": "免費",
+            "where": "臺灣國家公園入園申請服務網",
+            "leadTime": null,
+            "materials": [
+              "隊員名冊",
+              "行程計畫",
+              "留守人聯絡方式"
+            ],
+            "ageLimit": null,
+            "note": "雪霸國家公園轄區，入園需隨身攜帶核准證。",
+            "sourceUrl": "https://hike.taiwan.gov.tw/apply_1.aspx"
+          },
+          {
+            "name": "入山證（警政署）",
+            "mandatory": true,
+            "free": true,
+            "cost": "免費",
+            "where": "內政部警政署 入山案件申辦系統",
+            "leadTime": null,
+            "materials": [
+              "身分證字號",
+              "行程"
+            ],
+            "ageLimit": null,
+            "note": "與入園證分開申請，兩者都要帶。",
+            "sourceUrl": "https://nsp.moi.gov.tw/"
+          },
+          {
+            "name": "七卡・三六九山莊床位抽籤",
+            "mandatory": true,
+            "free": false,
+            "cost": "依山屋收費標準（官網公告）",
+            "where": "入園申請時一併申請",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "床位有限，假日競爭激烈。",
+            "sourceUrl": "https://hike.taiwan.gov.tw/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "2026-11時點未見雪霸國家公園封山公告；入園證與山屋仍須申請。",
+        "statusSourceUrl": "https://hike.taiwan.gov.tw/",
+        "note": "雪季（1〜3月）另有雪地裝備與經驗要求，出發前須查雪霸國家公園公告。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 1,
+            "fromDay": 1,
+            "toMonth": 3,
+            "toDay": 31
+          },
+          "reason": "雪季：圈谷與主峰步道結冰積雪，需雪地裝備與經驗，國家公園另有雪季管制。",
+          "sourceUrl": null,
+          "scope": "主峰至圈谷一帶"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 9,
+            "toDay": 30
+          },
+          "reason": "颱風季與午後雷陣雨，步道可能臨時封閉。",
+          "sourceUrl": null,
+          "scope": "全線"
+        }
+      ],
+      "access": {
+        "nearestCity": "臺中市",
+        "nearestAirport": "臺灣桃園國際機場",
+        "driveHoursFromCity": 4.0,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "臺中→國道→武陵農場約4小時；武陵農場到雪山登山口有接駁（管制時段）。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "七卡山莊",
+            "altitudeM": null,
+            "water": null,
+            "condition": "床位型山屋，需抽籤。",
+            "hasLodge": true
+          },
+          {
+            "day": 1,
+            "name": "三六九山莊",
+            "altitudeM": null,
+            "water": null,
+            "condition": "床位型山屋，需抽籤；第二天輕裝往返主峰的基地。",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "無。武陵農場遊客中心為最後補給點。",
+        "waterSources": "山莊有水源，惟水質與供水狀況未經官方確認，建議過濾或煮沸。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "原路折返三六九山莊",
+          "雪山東峰→七卡山莊→登山口",
+          "圈谷→黑森林→三六九山莊"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "圈谷碎石坡冬季結冰滑落風險高；午後雷雨避免停留稜線。",
+        "satelliteRequired": null,
+        "signalCoverage": "登山口至東峰間部分有訊號，圈谷一帶不穩（未驗證）。"
+      },
+      "experience": {
+        "highlights": [
+          "雪山主峰3,886m，台灣第二高峰",
+          "雪山圈谷冰斗地形",
+          "黑森林冷杉純林",
+          "雪山東峰展望"
+        ],
+        "photographySpots": [
+          "雪山東峰",
+          "黑森林",
+          "圈谷",
+          "主峰三角點"
+        ],
+        "gearEssential": [
+          "登山鞋",
+          "保暖層",
+          "雨具",
+          "頭燈",
+          "離線地圖"
+        ],
+        "suitableFor": [
+          "有百岳經驗者",
+          "2天1夜高山行程"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "雪山主東線步道（國家公園署）",
+            "url": "https://www.nps.gov.tw/filesys/dl/type1/50/2079_f8b830ae7a8a00c65d662e28b90028b2.pdf",
+            "site": "內政部國家公園署",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "內政部國家公園署",
+            "url": "https://www.nps.gov.tw/",
+            "site": "內政部國家公園署",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "雪霸國家公園",
+            "url": "https://www.sp.gov.tw/",
+            "site": "雪霸國家公園管理處",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "臺灣國家公園入園申請服務網",
+            "url": "https://hike.taiwan.gov.tw/",
+            "site": "內政部國家公園署",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "入園申請",
+            "url": "https://hike.taiwan.gov.tw/apply_1.aspx",
+            "site": "內政部國家公園署",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "入山案件申辦系統",
+            "url": "https://nsp.moi.gov.tw/",
+            "site": "內政部警政署",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "武陵農場",
+            "url": "https://www.wuling-farm.com.tw/",
+            "site": "武陵農場",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "雪山主東峰行程",
+            "url": "https://www.walkerland.com.tw/article/view/358752",
+            "site": "WalkerLand",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "距離21.8km＝官方單程10.9km×2（原路往返），官方未直接給往返里程與累積爬升，故爬升null。東峰3,201m、山莊床位數、入園證作業細節未取得官方頁面（雪霸官網當日無法連線），以申請系統頁面為據。",
+        "crowdLevel": "many",
+        "crowdNote": "假日與雪季前後三六九山莊抽籤競爭激烈。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.totalAscentM": "low",
+          "intensity.distanceKm": "medium",
+          "access.driveHoursFromCity": "low",
+          "permit.requirements": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "jiaming-lake",
+      "name": "嘉明湖（向陽山・三叉山）",
+      "aliases": [
+        "嘉明湖國家步道",
+        "Jiaming Lake",
+        "天使的眼淚"
+      ],
+      "location": {
+        "regionGroup": "台湾",
+        "province": "臺東縣",
+        "area": "海端鄉・向陽國家森林遊樂區",
+        "startPoint": "向陽國家森林遊樂區登山口（Xiangyang Trailhead）",
+        "endPoint": "向陽國家森林遊樂區登山口（Xiangyang Trailhead）"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "南橫向陽進出，經向陽山3,603m與三叉山，住宿山屋的3天2夜"
+      },
+      "intensity": {
+        "distanceKm": null,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 3,
+        "daysMax": 3,
+        "maxAltitudeM": 3603,
+        "difficulty": 3,
+        "difficultyRationale": "官方建議3天2夜。向陽山3,603m、三叉山3,496m、嘉明湖3,310m。步道全長官方未公布，距離留空。",
+        "acclimatizationDays": 1
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "向陽山屋",
+          "note": "向陽國家森林遊樂區→向陽山屋"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": 3603,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "嘉明湖山屋",
+          "note": "向陽山屋→向陽山3,603m→三叉山3,496m→嘉明湖3,310m→嘉明湖山屋"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": null,
+          "note": "嘉明湖山屋→向陽國家森林遊樂區"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          6
+        ],
+        "closedMonths": [],
+        "note": "7〜9月為颱風與午後雷雨季；冬季山區可能結冰但步道仍開放。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "山屋/營地住宿抽籤",
+          "入山證（警政署）",
+          "單日往返核准證（單日往返者）"
+        ],
+        "how": "住宿向陽山屋、嘉明湖山屋或嘉明湖營地，須在住宿前30日至前4日於嘉明湖國家步道官網申請，每日15:00電腦抽籤、16:00公告，中籤繳款後於住宿前3天公布床位核准證。另須向警政署申請入山證。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "山屋/營地住宿抽籤",
+            "mandatory": true,
+            "free": false,
+            "cost": "依山屋收費標準（官網公告）",
+            "where": "嘉明湖國家步道官網 住宿申請",
+            "leadTime": "住宿前30日〜前4日",
+            "materials": [
+              "隊員名冊",
+              "行程"
+            ],
+            "ageLimit": null,
+            "note": "中籤後除領隊外禁止換人；違規入住或挾帶者全隊停權一年。",
+            "sourceUrl": "https://jmlnt.forest.gov.tw/room/"
+          },
+          {
+            "name": "入山證（警政署）",
+            "mandatory": true,
+            "free": true,
+            "cost": "免費",
+            "where": "內政部警政署 入山案件申辦系統",
+            "leadTime": null,
+            "materials": [
+              "身分證字號",
+              "行程"
+            ],
+            "ageLimit": null,
+            "note": "有住宿者需同時出示住宿核准證。",
+            "sourceUrl": "https://nsp.moi.gov.tw/"
+          },
+          {
+            "name": "單日往返核准證",
+            "mandatory": false,
+            "free": null,
+            "cost": null,
+            "where": "嘉明湖國家步道官網",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "僅單日往返者需申請。",
+            "sourceUrl": "https://jmlnt.forest.gov.tw/room/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "2026-11時點未見封閉公告；颱風警報期間或降雨達豪雨標準（24小時200mm／3小時100mm）暫停開放。",
+        "statusSourceUrl": "https://jmlnt.forest.gov.tw/room/",
+        "note": "步道內禁止引火（森林法第34條，罰12萬〜60萬元）。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 9,
+            "toDay": 30
+          },
+          "reason": "颱風季；颱風警報期間與豪雨達標時步道封閉。",
+          "sourceUrl": "https://jmlnt.forest.gov.tw/room/",
+          "scope": "全線"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 12,
+            "fromDay": 1,
+            "toMonth": 2,
+            "toDay": 28
+          },
+          "reason": "冬季高山結冰、低溫，需保暖與雪地裝備。",
+          "sourceUrl": null,
+          "scope": "向陽山〜嘉明湖一帶"
+        }
+      ],
+      "access": {
+        "nearestCity": "臺東市",
+        "nearestAirport": "臺東機場",
+        "driveHoursFromCity": 3.0,
+        "selfDriveOk": true,
+        "charterNeeded": true,
+        "note": "南橫公路台20線154.5K向陽國家森林遊樂區，無大眾運輸，須自駕或租車。西段（梅山—天池—向陽）週二、四不開放，須14:00前完成通行，洽甲仙工務段07-6751014；東段洽關山工務段089-811024。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "向陽山屋",
+            "altitudeM": null,
+            "water": null,
+            "condition": "床位型山屋，需抽籤。",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "嘉明湖山屋",
+            "altitudeM": null,
+            "water": null,
+            "condition": "床位型山屋，需抽籤。",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "嘉明湖營地",
+            "altitudeM": 3310,
+            "water": null,
+            "condition": "6個營位，需抽籤。",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "無。向陽國家森林遊樂區為最後補給點。",
+        "waterSources": "山屋有集水設施（官方未載明水質），建議攜帶濾水器。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "原路折返向陽山屋",
+          "三叉路口→向陽山屋",
+          "嘉明湖山屋→向陽山屋"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "南橫公路易因落石中斷；入山前確認道路通行狀況。",
+        "satelliteRequired": null,
+        "signalCoverage": "向陽山屋一帶訊號不穩（未驗證）。"
+      },
+      "experience": {
+        "highlights": [
+          "嘉明湖「天使的眼淚」",
+          "向陽大崩壁（落差800m）",
+          "向陽山3,603m",
+          "三叉山3,496m"
+        ],
+        "photographySpots": [
+          "嘉明湖湖畔",
+          "向陽山三角點",
+          "向陽大崩壁",
+          "三叉山草原"
+        ],
+        "gearEssential": [
+          "登山鞋",
+          "保暖層",
+          "雨具",
+          "頭燈",
+          "濾水器",
+          "行動電源"
+        ],
+        "suitableFor": [
+          "想完成百岳入門者",
+          "3天2夜高山湖泊行程"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "嘉明湖國家步道 步道介紹",
+            "url": "https://jmlnt.forest.gov.tw/travelInfo/index.php?parent_id=48",
+            "site": "林業及自然保育署臺東分署",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "官方建議行程（3天2夜）",
+            "url": "https://jmlnt.forest.gov.tw/travelInfo/index.php?parent_id=245",
+            "site": "林業及自然保育署臺東分署",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "住宿與抽籤說明",
+            "url": "https://jmlnt.forest.gov.tw/room/",
+            "site": "林業及自然保育署臺東分署",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "交通資訊",
+            "url": "https://jmlnt.forest.gov.tw/travelInfo/index.php?parent_id=53",
+            "site": "林業及自然保育署臺東分署",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "嘉明湖國家步道",
+            "url": "https://www.forest.gov.tw/0000345",
+            "site": "林業及自然保育署",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "林業及自然保育署臺東分署",
+            "url": "https://taitung.forest.gov.tw/",
+            "site": "林業及自然保育署臺東分署",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "嘉明湖國家步道官網",
+            "url": "https://jmlnt.forest.gov.tw/",
+            "site": "林業及自然保育署臺東分署",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "臺灣國家公園入園申請服務網",
+            "url": "https://hike.taiwan.gov.tw/",
+            "site": "內政部國家公園署",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "入山案件申辦系統",
+            "url": "https://nsp.moi.gov.tw/",
+            "site": "內政部警政署",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "步道全長官方頁面未公布，故distanceKm留null（坊間常寫13km單程，未經官方證實）。嘉明湖海拔官方頁面誤植為「3310/11公尺」，採3,310m。向陽山屋、嘉明湖山屋的床位數與海拔未取得。",
+        "crowdLevel": "many",
+        "crowdNote": "假日抽籤競爭激烈；頁面顯示2026-11-26起開放至2027-01-21的住宿申請。",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "low",
+          "logistics.camps": "low",
+          "safety.signalCoverage": "low",
+          "access.driveHoursFromCity": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "seoraksan-daecheongbong",
+      "name": "雪嶽山 大青峰（오색 코스）",
+      "aliases": [
+        "Seoraksan Daecheongbong",
+        "설악산 대청봉",
+        "雪岳山",
+        "Osaek Course"
+      ],
+      "location": {
+        "regionGroup": "韩国",
+        "province": "강원특별자치도",
+        "area": "양양군 서면 오색리／속초시",
+        "startPoint": "남설악탐방지원센터（오색탐방지원센터, Osaek）",
+        "endPoint": "남설악탐방지원센터（오색탐방지원센터, Osaek）"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "오색에서 남설악 최단 코스로 대청봉 1,708m를 오르는 편도 5km"
+      },
+      "intensity": {
+        "distanceKm": 10,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 1,
+        "daysMax": 1,
+        "maxAltitudeM": 1708,
+        "difficulty": 3,
+        "difficultyRationale": "공식 코스 안내는 편도 5.0km·4시간, 왕복 10km·8시간. 급경사가 이어져 초보자 단독 산행은 권장되지 않는다.",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          4,
+          7,
+          8,
+          11
+        ],
+        "closedMonths": [],
+        "note": "7〜8월 장마·무더위, 12〜2월 설경이지만 결빙. 단풍은 10월 초."
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": "당일 산행은 별도 신청 없이 탐방로 입구에서 출입 기록 후 입산. 대피소 숙박 시 국립공원 예약시스템에서 사전 예약.",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "대피소 숙박 예약",
+            "mandatory": false,
+            "free": false,
+            "cost": null,
+            "where": "국립공원 예약시스템(reservation.knps.or.kr)",
+            "leadTime": null,
+            "materials": [
+              "예약자 정보",
+              "연락처"
+            ],
+            "ageLimit": null,
+            "note": "희운각·양폭·수렴동 등 대피소는 예약제. 당일 산행에는 불필요.",
+            "sourceUrl": "https://reservation.knps.or.kr/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "2026-11 시점, KNPS 코스 안내에 대청봉 코스 통제 공지 없음. 겨울철 결빙 구간 통제는 당일 공지 확인 필요.",
+        "statusSourceUrl": "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V012",
+        "note": "대청봉은 한국에서 세 번째로 높은 봉우리(1,708m)."
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 12,
+            "fromDay": 1,
+            "toMonth": 2,
+            "toDay": 28
+          },
+          "reason": "겨울철 결빙·강풍으로 대청봉 구간 통행 제한이 잦다.",
+          "sourceUrl": null,
+          "scope": "대청봉 정상부"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "장마와 집중호우로 계곡·탐방로가 통제될 수 있다.",
+          "sourceUrl": null,
+          "scope": "오색 코스 전 구간"
+        }
+      ],
+      "access": {
+        "nearestCity": "속초시",
+        "nearestAirport": "양양국제공항",
+        "driveHoursFromCity": 0.5,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "속초에서 오색까지 차로 약 30분. 오색탐방지원센터 주차장에서 출발. 대중교통은 속초→오색 버스."
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": null,
+            "name": "희운각대피소",
+            "altitudeM": null,
+            "water": null,
+            "condition": "예약제 대피소. 소공원 코스에서 이용.",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "오색 매표소 주변 상가. 탐방로 내 매점 없음.",
+        "waterSources": "미확인. 식수는 출발 전 확보.",
+        "lightPackPossible": null
+      },
+      "safety": {
+        "escapeRoutes": [
+          "오색 코스로 되돌아 하산",
+          "한계령 방향 서북능선으로 우회 하산"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "대청봉 정상은 강풍이 잦고 겨울 결빙 시 낙상 위험. 단독 산행 자제.",
+        "satelliteRequired": null,
+        "signalCoverage": "정상부 일부 통신 가능(미확인)."
+      },
+      "experience": {
+        "highlights": [
+          "대청봉 1,708m, 한국 제3봉",
+          "설악산 암릉과 동해 조망",
+          "10월 초 단풍"
+        ],
+        "photographySpots": [
+          "대청봉 정상 조망",
+          "오색 계곡",
+          "중청봉"
+        ],
+        "gearEssential": [
+          "등산화",
+          "스틱",
+          "방풍·방한복",
+          "헤드랜턴",
+          "식수"
+        ],
+        "suitableFor": [
+          "당일 8시간 산행이 가능한 사람"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "오색 대청봉코스",
+            "url": "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V012",
+            "site": "국립공원공단",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "백담 대청봉코스",
+            "url": "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V013",
+            "site": "국립공원공단",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "한계령 대청봉코스",
+            "url": "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V014",
+            "site": "국립공원공단",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "소공원 대청봉코스",
+            "url": "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V015",
+            "site": "국립공원공단",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "공룡능선 코스",
+            "url": "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V016",
+            "site": "국립공원공단",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "설악산에 오르다（속초시 관광）",
+            "url": "https://www.sokcho.go.kr/ct/tour/recommend/theme/seoraksan",
+            "site": "속초시",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "국립공원공단 포털",
+            "url": "https://www.knps.or.kr/portal/main.do",
+            "site": "국립공원공단",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "국립공원 예약시스템",
+            "url": "https://reservation.knps.or.kr/",
+            "site": "국립공원공단",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "설악산 대청봉 코스 비교",
+            "url": "https://pwkor.com/guides/seoraksan-daecheongbong-trail-comparison/",
+            "site": "pwkor",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "편도 5.0km·4시간, 왕복 10km·8시간은 KNPS 코스 안내 공식 값. 대청봉 1,708m는 KNPS 페이지에는 '한국 제3봉'만 있고 미터 표기가 없어 속초시 관광 페이지를 근거로 삼았다. 대피소 예약 규정은 KNPS 예약시스템 확인 필요.",
+        "crowdLevel": "many",
+        "crowdNote": "주말·단풍철 오색 코스가 가장 붐빈다. 오전 일찍 출발 권장.",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "high",
+          "intensity.maxAltitudeM": "medium",
+          "permit.requirements": "low",
+          "access.driveHoursFromCity": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "hallasan-seongpanak",
+      "name": "漢拏山 城板岳（성판악）",
+      "aliases": [
+        "Hallasan Seongpanak",
+        "한라산 성판악",
+        "汉拿山",
+        "城板岳"
+      ],
+      "location": {
+        "regionGroup": "韩国",
+        "province": "제주특별자치도",
+        "area": "제주시 조천읍・성판악탐방로",
+        "startPoint": "성판악탐방지원센터（Seongpanak Trail Center）",
+        "endPoint": "성판악탐방지원센터（Seongpanak Trail Center）"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "성판악 9.6km 완만한 탐방로로 백록담까지, 왕복 19.2km 당일 코스"
+      },
+      "intensity": {
+        "distanceKm": 19.2,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 1,
+        "daysMax": 1,
+        "maxAltitudeM": 1947,
+        "difficulty": 3,
+        "difficultyRationale": "왕복 19.2km, 정상까지 4시간30분(공식). 경사는 완만하지만 거리가 길고 정상부는 바람이 강하다.",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": 1947,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": null,
+          "note": "성판악→속밭→사라오름입구→진달래밭→백록담"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          9,
+          10
+        ],
+        "okMonths": [
+          4,
+          7,
+          8,
+          11
+        ],
+        "closedMonths": [],
+        "note": "5〜6월 철쭉, 10월 단풍. 12〜2월 정상부 결빙·적설."
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "탐방예약（진달래밭〜백록담）"
+        ],
+        "how": "한라산 탐방예약시스템에서 진달래밭~백록담 구간을 예약한다. 예약은 전월 첫 업무일 09:00 오픈, 1인 4명까지·주 1회. 예약 시간에만 입산 가능. 성판악 7.3km 진달래밭까지는 예약 없이 통행할 수 있다.",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "탐방예약（진달래밭〜백록담）",
+            "mandatory": true,
+            "free": true,
+            "cost": "무료",
+            "where": "한라산 탐방예약시스템(jeju.go.kr/hallasan/reserve.htm)",
+            "leadTime": "전월 첫 업무일 09:00 오픈, 조기 마감",
+            "materials": [
+              "예약자 이름",
+              "연락처",
+              "동반인 정보"
+            ],
+            "ageLimit": null,
+            "note": "미입산 시 예약부도 페널티. 1인 최대 4명·주 1회.",
+            "sourceUrl": "https://jeju.go.kr/hallasan/reserve.htm"
+          }
+        ],
+        "status": "open",
+        "statusNote": "2025-04-24 공고로 예약 구간이 진달래밭~백록담(성판악)·삼각봉~백록담(관음사)로 축소됐다. 2026-11 시점 통제 공지 없음.",
+        "statusSourceUrl": "https://jeju.go.kr/hallasan/notice/notice.htm?_layout=playout&_view=print&act=view&page=4&seq=1506943",
+        "note": "입산 시간은 계절별로 다르다(하절기 05:00, 춘추절기 05:30, 동절기 06:00)."
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 12,
+            "fromDay": 1,
+            "toMonth": 2,
+            "toDay": 28
+          },
+          "reason": "정상부 결빙·적설로 백록담 접근이 통제될 수 있다. 동절기 입산시간은 06:00.",
+          "sourceUrl": "https://jeju.go.kr/hallasan/notice/news.htm?_layout=playout&_view=print&act=view&page=4&seq=1311270",
+          "scope": "진달래밭〜백록담"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 9,
+            "toDay": 30
+          },
+          "reason": "태풍·집중호우 시 탐방로가 통제된다.",
+          "sourceUrl": null,
+          "scope": "전 구간"
+        }
+      ],
+      "access": {
+        "nearestCity": "제주시",
+        "nearestAirport": "제주국제공항",
+        "driveHoursFromCity": 0.7,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "제주시에서 성판악탐방지원센터까지 차로 약 40분. 공항에서 렌터카 또는 버스로 성판악 입구까지."
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": null,
+            "name": "진달래밭대피소",
+            "altitudeM": null,
+            "water": null,
+            "condition": "대피소(비박 금지). 정상 2.3km 전 지점.",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "성판악 입구 매점. 탐방로 내 매점 없음.",
+        "waterSources": "미확인. 식수는 입구에서 준비.",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "성판악 코스로 되돌아 하산",
+          "관음사 코스로 하산(순환 가능)"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "정상부 강풍·결빙. 하산 시간(일몰)을 엄수.",
+        "satelliteRequired": null,
+        "signalCoverage": "정상부 통신 양호(미확인)."
+      },
+      "experience": {
+        "highlights": [
+          "백록담 화구호",
+          "사라오름",
+          "5〜6월 철쭉",
+          "제주 섬 전망"
+        ],
+        "photographySpots": [
+          "백록담",
+          "사라오름",
+          "진달래밭"
+        ],
+        "gearEssential": [
+          "등산화",
+          "방풍재킷",
+          "식수 2L",
+          "헤드랜턴"
+        ],
+        "suitableFor": [
+          "당일 19km 산행이 가능한 사람"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "탐방로 안내",
+            "url": "https://jeju.go.kr/hallasan/info/info/info.htm",
+            "site": "한라산국립공원관리소",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "성판악 탐방로 상세",
+            "url": "https://jeju.go.kr/hallasan/info/info/realtime/course07.htm",
+            "site": "한라산국립공원관리소",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "탐방예약 안내",
+            "url": "https://jeju.go.kr/hallasan/reserve.htm",
+            "site": "한라산국립공원관리소",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "입산시간 공고(2021-04-23)",
+            "url": "https://jeju.go.kr/hallasan/notice/news.htm?_layout=playout&_view=print&act=view&page=4&seq=1311270",
+            "site": "한라산국립공원관리소",
+            "type": "官方公告",
+            "publishedAt": "2021-04-23",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "탐방예약 구간 조정 공고(2025-04-24)",
+            "url": "https://jeju.go.kr/hallasan/notice/notice.htm?_layout=playout&_view=print&act=view&page=4&seq=1506943",
+            "site": "한라산국립공원관리소",
+            "type": "官方公告",
+            "publishedAt": "2025-04-24",
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "한라산국립공원",
+            "url": "https://jeju.go.kr/hallasan/main.htm",
+            "site": "한라산국립공원관리소",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "비짓제주(제주관광공사)",
+            "url": "https://www.visitjeju.net/zh",
+            "site": "제주관광공사",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "한라산 탐방 코스 안내",
+            "url": "https://www.knps.or.kr/front/portal/visit/visitCourseMain.do?parkId=120500&menuNo=7020104",
+            "site": "국립공원공단",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "왕복 19.2km·정상 4시간30분·입산시간은 제주도 한라산 공식 페이지 값. 백록담 표고 1,947m는 한라산 공식 페이지에서 확인하지 못해 낮은 신뢰도로 기재했다. 대피소 위치·급수 사항은 미확인.",
+        "crowdLevel": "many",
+        "crowdNote": "주말·철쭉철 예약이 조기 마감된다. 오전 출발 권장.",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.maxAltitudeM": "low",
+          "logistics.camps": "low",
+          "safety.signalCoverage": "low",
+          "location.startPoint": "medium",
+          "access.driveHoursFromCity": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "fansipan",
+      "name": "番西邦峰（Fansipan）",
+      "aliases": [
+        "Fansipan",
+        "Phan Xi Păng",
+        "印度支那屋脊",
+        "番西邦"
+      ],
+      "location": {
+        "regionGroup": "东南亚",
+        "province": "Lào Cai",
+        "area": "Sa Pa／Hoàng Liên National Park",
+        "startPoint": "Trạm Tôn 登山口（Fansipan Trailhead）",
+        "endPoint": "Trạm Tôn 登山口（Fansipan Trailhead）"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "Sa Pa からインドシナ最高峰3,143mへ、山頂はケーブルカーでも到達可能"
+      },
+      "intensity": {
+        "distanceKm": null,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 1,
+        "daysMax": 2,
+        "maxAltitudeM": 3143,
+        "difficulty": 3,
+        "difficultyRationale": "標高3,143m。ケーブルカー利用なら山頂まで約15分、徒歩は1〜2泊。公式に登山道の距離・累積標高の記載がないためnull。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          9,
+          10,
+          11,
+          3,
+          4
+        ],
+        "okMonths": [
+          5,
+          8,
+          12
+        ],
+        "closedMonths": [],
+        "note": "6〜8月は雨季で霧・大雨、12〜2月は寒波。9〜11月が乾季で最も展望が良いとされる（公式情報ではない）。"
+      },
+      "permit": {
+        "required": null,
+        "types": [],
+        "how": null,
+        "guideRequired": null,
+        "horseRequired": null,
+        "requirements": [],
+        "status": null,
+        "statusNote": "공식적인 등산 허가·통제 정보를 확인하지 못함. 케이블카 운영사(Sun World)와 베트남 관광청 페이지만 확인됨.",
+        "statusSourceUrl": null,
+        "note": "국립공원 입장료·가이드 의무 여부는 공식 확인이 필요하다."
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "우기. 폭우·안개로 시야 확보가 어렵고 산사태 위험이 있다.",
+          "sourceUrl": null,
+          "scope": "호앙리엔 산맥 일대"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 12,
+            "fromDay": 1,
+            "toMonth": 2,
+            "toDay": 28
+          },
+          "reason": "한파·결빙. 정상부 체감온도가 영하로 떨어진다.",
+          "sourceUrl": null,
+          "scope": "정상부"
+        }
+      ],
+      "access": {
+        "nearestCity": "Sa Pa",
+        "nearestAirport": "Noi Bai 국제공항（Hanoi）",
+        "driveHoursFromCity": 5.0,
+        "selfDriveOk": false,
+        "charterNeeded": true,
+        "note": "하노이에서 사파까지 차로 약 5시간. 사파 시내→케이블카역은 Muong Hoa 산악열차로 6분. 케이블카는 6,292.5m로 기네스 최장 3선식, 두 역 고저차 1,368.93m."
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Fansipan camp (2,800m 부근)",
+            "altitudeM": null,
+            "water": null,
+            "condition": "2일 코스 투어에서 2,800m 부근 야영. 운영사·가이드에 따라 다르다.",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "사파 시내. 산중 매점은 케이블카 상부역 상가.",
+        "waterSources": "미확인. 생수는 사파에서 준비.",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "케이블카로 하산(정상역→사파)",
+          "가이드와 함께 Trạm Tôn 방향으로 하산"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "정상부는 안개·강풍이 잦고 혼자 길을 잃는 사례가 있다. 가이드 동행 권장.",
+        "satelliteRequired": null,
+        "signalCoverage": "정상부 일부 통신 가능(미확인)."
+      },
+      "experience": {
+        "highlights": [
+          "인도차이나 최고봉 3,143m",
+          "케이블카와 12개 사찰·불상 단지",
+          "호앙리엔 산맥 조망"
+        ],
+        "photographySpots": [
+          "정상 표지석",
+          "Kim Son Bao Thang Tu",
+          "케이블카 상부역 전망대"
+        ],
+        "gearEssential": [
+          "등산화",
+          "방수재킷",
+          "방한복",
+          "식수",
+          "현금(입장료)"
+        ],
+        "suitableFor": [
+          "케이블카로 편하게 정상에 오르고 싶은 사람",
+          "1〜2일 트레킹"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Fansipan 소개",
+            "url": "https://sunworld.vn/ko/fansipan/so-gae",
+            "site": "Sun World",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Fansipan（Sun World）",
+            "url": "https://sunworld.vn/ko/fansipan",
+            "site": "Sun World",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Sapa 여행 안내",
+            "url": "https://vietnam.travel/places-to-go/northern-midlands-mountains/sapa",
+            "site": "Vietnam National Authority of Tourism",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Fansipan 등반기",
+            "url": "https://hanblog.tw/fansipan/",
+            "site": "HanBlog",
+            "type": "个人游记",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Fansipan 1일 트레킹 투어",
+            "url": "https://www.getyourguide.com/zh-cn/sa-pa-l1049/from-sa-pa-one-day-fansipan-mountain-trek-t444918",
+            "site": "GetYourGuide",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Sapa（Wikivoyage）",
+            "url": "https://en.wikivoyage.org/wiki/Sapa",
+            "site": "Wikivoyage",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "Sapa（Lonely Planet）",
+            "url": "https://www.lonelyplanet.com/vietnam/northern-vietnam/sapa",
+            "site": "Lonely Planet",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          },
+          {
+            "title": "베트남 관광청（Vietnam.travel）",
+            "url": "https://vietnam.travel/",
+            "site": "Vietnam National Authority of Tourism",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-22"
+          }
+        ],
+        "reviewSummary": "공식 소스는 케이블카 운영사(Sun World)와 베트남 관광청 페이지뿐이다. 도보 코스의 거리·누적 상승고도·입장료·가이드 의무는 확인하지 못해 모두 null. 2,800m 야영지는 투어 상품 설명에 근거한 것으로 신뢰도 low.",
+        "crowdLevel": "many",
+        "crowdNote": "케이블카는 주말·연휴에 대기가 길다. 도보 코스는 비교적 한산.",
+        "lastVerifiedAt": "2026-11-22",
+        "confidence": "low",
+        "fieldConfidence": {
+          "intensity.distanceKm": "low",
+          "intensity.totalAscentM": "low",
+          "logistics.camps": "low",
+          "permit.required": "low",
+          "permit.status": "low",
+          "location.startPoint": "low",
+          "access.driveHoursFromCity": "low"
+        },
+        "needsReview": true
+      }
+    }
+  ]
+}

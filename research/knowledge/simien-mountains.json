@@ -1,0 +1,344 @@
+{
+  "id": "simien-mountains",
+  "name": "塞米恩山",
+  "aliases": [
+    "Simien Mountains",
+    "Simien Mountains National Park",
+    "Ras Dashen Trek"
+  ],
+  "location": {
+    "regionGroup": "非洲",
+    "province": "埃塞俄比亚·阿姆哈拉",
+    "area": "Simien Mountains National Park（Gondar 以北，Debark 入口）",
+    "startPoint": "Sankaber（3,250 m，Debark 登记后进入）",
+    "endPoint": "Chenek（约 3,600 m）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "埃塞俄比亚高原 4 天线，走崖缘看狮尾狒，必须配持枪 scout。"
+  },
+  "intensity": {
+    "distanceKm": null,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 4,
+    "daysMax": 5,
+    "maxAltitudeM": 3926,
+    "difficulty": 3,
+    "difficultyRationale": "日行 4–7 h、海拔 3,200–3,900 m，路径多为草坡与崖缘小径；难点是高海拔、无路标段与必须随行的 scout 行程协调。",
+    "acclimatizationDays": 1
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 3250,
+      "maxAltM": 3250,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Sankaber",
+      "note": "Debark 办证后乘车至 Sankaber，下午短走"
+    },
+    {
+      "day": 2,
+      "campAltM": 3600,
+      "maxAltM": 3600,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Geech",
+      "note": "Sankaber→Jinbar Falls→Geech，约 6 h"
+    },
+    {
+      "day": 3,
+      "campAltM": 3600,
+      "maxAltM": 3926,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Geech",
+      "note": "Geech→Imet Gogo（3,926 m）→Saha→回 Geech，约 6 h"
+    },
+    {
+      "day": 4,
+      "campAltM": 3600,
+      "maxAltM": 3600,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Chenek",
+      "note": "Geech→Chenek，午后乘车返 Gondar"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "okMonths": [
+      4,
+      5,
+      9
+    ],
+    "closedMonths": [
+      6,
+      7,
+      8
+    ],
+    "note": "旱季 10–3 月最佳；6–8 月暴雨、道路不可通行；4–5 月与 9 月为过渡季，午后阵雨多。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "国家公园门票",
+      "强制持证 scout",
+      "营地费"
+    ],
+    "how": "在 Debark 公园办公室办理门票与营地登记，同时必须雇佣持证 scout（部分行程含向导与骡队）；无 scout 不得入园。",
+    "requirements": [
+      {
+        "name": "国家公园门票",
+        "mandatory": true,
+        "free": false,
+        "cost": "外国成人 US$10/24 h；儿童 US$5–10；5 岁以下免费（不含 18% VAT）",
+        "where": "Debark 公园办公室",
+        "leadTime": "抵达当日办理",
+        "materials": [
+          "护照",
+          "现金（USD/ETB）"
+        ],
+        "ageLimit": "5 岁以下免费",
+        "note": "按 24 小时计费，多日行程需按天数累加；营地费另计。",
+        "sourceUrl": "https://www.safarifind.com/zh-Hans/blog/ethiopia-national-park-fees-availability-2026"
+      },
+      {
+        "name": "持证 scout（强制）",
+        "mandatory": true,
+        "free": false,
+        "cost": "US$60–100/天（含 scout 与向导，常与骡子打包）",
+        "where": "Debark 公园办公室统一指派",
+        "leadTime": "抵达当日",
+        "materials": [
+          "护照"
+        ],
+        "ageLimit": null,
+        "note": "EWCA 规定所有访客必须由持证 scout 陪同；scout 携带步枪防兽。",
+        "sourceUrl": "https://ewca.gov.et/simien-mountains-national-park/"
+      },
+      {
+        "name": "骡子与背夫（可选）",
+        "mandatory": false,
+        "free": false,
+        "cost": "骡子 US$15–30/天；背夫 US$20–40/天",
+        "where": "Debark 公园办公室或旅行社",
+        "leadTime": "抵达当日",
+        "materials": [
+          "现金"
+        ],
+        "ageLimit": null,
+        "note": "轻装可只雇 1 骡 1 夫；重装全程自负。",
+        "sourceUrl": "https://www.safarifind.com/zh-Hans/blog/ethiopia-national-park-fees-availability-2026"
+      }
+    ],
+    "guideRequired": "required",
+    "horseRequired": false,
+    "status": "managed",
+    "statusNote": "公园正常开放，但全员强制持证 scout 陪同；无封闭公告。",
+    "statusSourceUrl": "https://ewca.gov.et/simien-mountains-national-park/",
+    "note": "门票与 scout 费用只查到二手汇总（SafariFind 2026-07 核验），EWCA 官网未列票价。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "雨季：暴雨冲毁道路、能见度差，进入公园的公路常不可通行。",
+      "sourceUrl": "https://www.safarifind.com/zh-Hans/blog/ethiopia-national-park-fees-availability-2026",
+      "scope": "全园"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 4,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "过渡季午后雷雨，崖缘小径湿滑；需早出发。",
+      "sourceUrl": "https://www.enattours.com/tours/4-days-simien-mountains-trek",
+      "scope": "Geech—Chenek 崖缘"
+    }
+  ],
+  "access": {
+    "nearestCity": "Gondar",
+    "nearestAirport": "Gonder/Atse Tewodros Airport（GDQ）",
+    "driveHoursFromCity": 3,
+    "selfDriveOk": false,
+    "charterNeeded": true,
+    "note": "Gondar→Debark 约 2–3 h（100 km 山路），Debark 办证后继续乘车至 Sankaber（约 1 h）；无公共交通到登山口。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Sankaber 营地",
+        "altitudeM": 3250,
+        "water": "溪流（需处理）",
+        "condition": "草地营地、简易厕所、护林员站；无供电",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Geech 营地",
+        "altitudeM": 3600,
+        "water": "溪流（需处理）",
+        "condition": "草地营地、简易厕所；夜间近 0 °C",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Geech 营地（连住）",
+        "altitudeM": 3600,
+        "water": "溪流（需处理）",
+        "condition": "同上；轻装往返 Imet Gogo",
+        "hasLodge": false
+      },
+      {
+        "day": 4,
+        "name": "Chenek 营地",
+        "altitudeM": 3600,
+        "water": "溪流（需处理）",
+        "condition": "草地营地、厕所；车辆可抵达，常作最后一日",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "Debark 为最后补给镇（面包、水、气罐有限）；园内无商店，全程食物需自带。",
+    "waterSources": "Sankaber、Geech、Chenek 附近溪流，均需过滤或煮沸；旱季末水量小。",
+    "lightPackPossible": true,
+    "note": "骡队可驮装备与食物；营地无热水与供电，需自带帐篷、睡袋（-5 °C 级）与炉具。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Geech→Sankaber 原路返回（约 6 h）",
+      "Chenek→Debark 公路（车辆可直达）",
+      "Sankaber→Debark 公路（约 1 h 车程）"
+    ],
+    "nearestHospital": "Gondar：University of Gondar Comprehensive Specialized Hospital",
+    "rescueNote": "无直升机救援；最近医院 Gondar（3–4 h 车程）。scout 携步枪防狮尾狒/豹，但主要风险是高反与失温。 高原反应（3,900 m）、夜间低温与崖缘坠落是主要风险；勿单独离开 scout。",
+    "satelliteRequired": true,
+    "signalCoverage": "Sankaber 有微弱信号，Geech 以上基本无信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Imet Gogo 崖缘观景（3,926 m）",
+      "Jinbar Falls 瀑布",
+      "狮尾狒（gelada）大群",
+      "Ras Dashen（4,550 m）远眺"
+    ],
+    "photographySpots": [
+      "Imet Gogo 崖缘",
+      "Geech 营地日出",
+      "Jinbar Falls",
+      "Chenek 看 Ras Dashen"
+    ],
+    "gearEssential": [
+      "帐篷",
+      "-5 °C 睡袋",
+      "炉具",
+      "滤水器",
+      "保暖层",
+      "现金（USD/ETB）"
+    ],
+    "suitableFor": [
+      "想看高原特有灵长类与崖缘地貌者",
+      "能接受无救援直升机、条件简陋的徒步者",
+      "有 4–5 天且适应 3,900 m 者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Simien Mountains National Park",
+        "url": "https://ewca.gov.et/simien-mountains-national-park/",
+        "site": "Ethiopian Wildlife Conservation Authority",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "About EWCA",
+        "url": "https://ewca.gov.et/about-us/",
+        "site": "Ethiopian Wildlife Conservation Authority",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Ethiopian Wildlife Conservation Authority",
+        "url": "https://ewca.gov.et/",
+        "site": "Ethiopian Wildlife Conservation Authority",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Ethiopia national park fees & availability 2026",
+        "url": "https://www.safarifind.com/zh-Hans/blog/ethiopia-national-park-fees-availability-2026",
+        "site": "SafariFind",
+        "type": "攻略集合站",
+        "publishedAt": "2026-07-15",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "4 Days Simien Mountains Trek",
+        "url": "https://www.enattours.com/tours/4-days-simien-mountains-trek",
+        "site": "Enat Tours",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Ethiopia Travel",
+        "url": "https://www.ethiopia.travel/",
+        "site": "Ethiopian Tourism",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Ethiopia Government Portal",
+        "url": "https://www.ethiopia.gov.et/",
+        "site": "Government of Ethiopia",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Simien Mountains — UNESCO World Heritage",
+        "url": "https://whc.unesco.org/en/list/9/",
+        "site": "UNESCO World Heritage Centre",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "EWCA 官方确认 Ras Dashen 4,550 m 与强制 scout 制度，但官网无票价与逐日里程；门票、向导与骡子价格来自 SafariFind（2026-07 核验），4 天行程来自 Enat Tours，距离官方未公布故留 null。",
+    "crowdLevel": "few",
+    "crowdNote": "游客很少，旺季每天数十人；Geech 与 Chenek 营地偶有团队集中。",
+    "fieldConfidence": {
+      "distanceKm": "low",
+      "permitFees": "medium",
+      "maxAltitudeM": "high",
+      "campAltitudes": "medium"
+    },
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "needsReview": true
+  }
+}

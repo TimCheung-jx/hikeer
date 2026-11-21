@@ -1,0 +1,458 @@
+{
+  "id": "markha-valley",
+  "name": "马克哈谷 Markha Valley",
+  "aliases": [
+    "Markha Valley Trek",
+    "Ganda La Markha Trek",
+    "马克哈山谷徒步",
+    "Markha Trek"
+  ],
+  "location": {
+    "regionGroup": "南亚",
+    "province": "拉达克 Ladakh（联邦直辖区）",
+    "area": "Leh 区 · Hemis 国家公园（Rumbak–Skiu–Markha–Nimaling–Shang Sumdo）",
+    "startPoint": "Rumbak",
+    "endPoint": "Shang Sumdo"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "拉达克最经典河谷线，两道 4,900 与 5,200 米垭口，穿行 Hemis 雪豹保护区"
+  },
+  "intensity": {
+    "distanceKm": null,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 6,
+    "daysMax": 8,
+    "maxAltitudeM": 5200,
+    "difficulty": 3,
+    "difficultyRationale": "6-8 个徒步日，每日 12-18 公里、4-8 小时，翻 Ganda La（约 4,900 m）与 Kongmaru La（约 5,200 m）两道垭口。无技术攀爬，但两处垭口下撤都是陡而松的碎石坡，Kongmaru La 日可达 7-10 小时。真正门槛是海拔：Leh 已在 3,500 m，徒步段全程 3,400-5,200 m，且 7-8 月要反复涉过 Markha 河。",
+    "acclimatizationDays": 3
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 3500,
+      "maxAltM": 3600,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Leh",
+      "note": "抵达日全休；Leh 机场约 3,250 m"
+    },
+    {
+      "day": 2,
+      "campAltM": 3500,
+      "maxAltM": 3600,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Leh",
+      "note": "适应日，可去 Shey（约 3,500 m）与 Thiksey（约 3,600 m）"
+    },
+    {
+      "day": 3,
+      "campAltM": 4000,
+      "maxAltM": 4000,
+      "distanceKm": null,
+      "ascentM": 500,
+      "campName": "Rumbak",
+      "note": "车至 Zingchen 公路尽头（约 3,400 m），步行 3-4 小时进沟"
+    },
+    {
+      "day": 4,
+      "campAltM": 4150,
+      "maxAltM": 4150,
+      "distanceKm": null,
+      "ascentM": 150,
+      "campName": "Yurutse",
+      "note": "短日，单户人家，营地扎在屋下"
+    },
+    {
+      "day": 5,
+      "campAltM": 3400,
+      "maxAltM": 4900,
+      "distanceKm": null,
+      "ascentM": 750,
+      "campName": "Skiu",
+      "note": "翻 Ganda La（约 4,900 m）后长下撤到 Shingo 谷"
+    },
+    {
+      "day": 6,
+      "campAltM": 3700,
+      "maxAltM": 3700,
+      "distanceKm": null,
+      "ascentM": 300,
+      "campName": "Markha",
+      "note": "沿 Markha 河，多处涉水或走便桥"
+    },
+    {
+      "day": 7,
+      "campAltM": 3900,
+      "maxAltM": 3900,
+      "distanceKm": null,
+      "ascentM": 200,
+      "campName": "Hangkar",
+      "note": "村落 homestay，可看 Kang Yatse"
+    },
+    {
+      "day": 8,
+      "campAltM": 4700,
+      "maxAltM": 4700,
+      "distanceKm": null,
+      "ascentM": 800,
+      "campName": "Nimaling",
+      "note": "夏季牧场，全线最高的营地，夜温可至 -10℃"
+    },
+    {
+      "day": 9,
+      "campAltM": 3700,
+      "maxAltM": 5200,
+      "distanceKm": null,
+      "ascentM": 500,
+      "campName": "Shang Sumdo",
+      "note": "翻 Kongmaru La（约 5,200 m）后长下撤，7-10 小时"
+    },
+    {
+      "day": 10,
+      "campAltM": 3500,
+      "maxAltM": 3700,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Leh",
+      "note": "车经 Hemis 寺回 Leh"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      6,
+      9
+    ],
+    "okMonths": [
+      7,
+      8
+    ],
+    "closedMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+    ],
+    "note": "本地运营商把运营窗口定在 6 月中至 9 月底：10 月到次年 6 月中垭口积雪、村落 homestay 关门。7-8 月最稳但冰川融水让 Markha 河涉水齐膝且极冷；9 月光线最好、河水回落、村里正收青稞。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Hemis 国家公园入园许可",
+      "营地与住宿登记",
+      "Inner Line Permit（部分行程包含）"
+    ],
+    "how": "Hemis 国家公园对外国游客要入园许可，由旅行社在 Leh 的野生动物部门（Wildlife Department）代办，同时办 camping 与 stay registration；需提前至少两周提交护照与印度签证复印件。Leh 本身不需要任何许可。拉达克部分区域（如 Nubra、Pangong）另需 Inner Line Permit，纯 Markha 线通常不含。",
+    "guideRequired": "recommended",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "Hemis 国家公园入园许可",
+        "mandatory": true,
+        "free": null,
+        "cost": null,
+        "where": "Leh 野生动物部门（Wildlife Department），通常由注册旅行社代办",
+        "leadTime": "提前至少 2 周提交材料",
+        "materials": [
+          "护照复印件",
+          "印度签证复印件",
+          "证件照",
+          "行程单"
+        ],
+        "ageLimit": null,
+        "note": "费用金额未查到官方口径，故不填。园方与检查站规则逐季可能变化。",
+        "sourceUrl": "https://www.bizarexpedition.com/package/ladakh-ganda-la-markha-valley-trek-tour-package"
+      },
+      {
+        "name": "营地与住宿登记（camping / stay registration）",
+        "mandatory": true,
+        "free": null,
+        "cost": null,
+        "where": "Leh 野生动物部门，与入园许可一并办理",
+        "leadTime": "与入园许可同期",
+        "materials": [
+          "护照复印件",
+          "行程单",
+          "营地清单"
+        ],
+        "ageLimit": null,
+        "note": "Nimaling、Thachungtse、Shang Sumdo 为露营，Skiu、Markha、Rumbak 宿村民家。",
+        "sourceUrl": "https://www.bizarexpedition.com/package/ladakh-ganda-la-markha-valley-trek-tour-package"
+      },
+      {
+        "name": "Leh 绿色费（Green Fee，仅印度国内游客）",
+        "mandatory": false,
+        "free": false,
+        "cost": null,
+        "where": "Leh 区政府征收点",
+        "leadTime": "抵达后办理",
+        "materials": [
+          "身份证明"
+        ],
+        "ageLimit": null,
+        "note": "leh.nic.in 公告称对国内游客继续征收，但页面未给金额；外国游客不适用。",
+        "sourceUrl": "https://leh.nic.in/green-fee-shall-continue-to-remain-in-effect-for-domestic-tourists-visiting-leh/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，Leh 区政府与 India Tourism 页面均无针对 Markha 谷/Hemis 国家公园的封闭公告；季节性的不可进入来自积雪与 homestay 停业，不是行政封闭。",
+    "statusSourceUrl": "https://leh.nic.in/tourism/tourist-info/",
+    "note": "许可本身不难，难在时间：材料要提前两周交，且必须由本地旅行社递到野生动物部门。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "冰川融水让 Skiu 至 Hankar 之间多次过河齐膝且冰冷，雨后水位上涨，是否可过由向导当日判断",
+      "sourceUrl": "https://www.bizarexpedition.com/package/ladakh-ganda-la-markha-valley-trek-tour-package",
+      "scope": "Skiu–Markha–Hangkar 河谷段"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 10,
+        "fromDay": 1,
+        "toMonth": 6,
+        "toDay": 14
+      },
+      "reason": "Ganda La 与 Kongmaru La 积雪封闭，村落 homestay 冬季停业，本地运营商此窗口不排团",
+      "sourceUrl": "https://viakashmir.in/markha-valley-trek",
+      "scope": "全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 1,
+        "fromDay": 1,
+        "toMonth": 12,
+        "toDay": 31
+      },
+      "reason": "Leh 区政府要求所有抵 Leh 游客先完成至少 48 小时适应，才可前往更高海拔区域",
+      "sourceUrl": "https://leh.nic.in/48-hours-acclimatization-for-tourists-arriving-in-leh/",
+      "scope": "抵达 Leh 后的前 48 小时"
+    }
+  ],
+  "access": {
+    "nearestCity": "Leh",
+    "nearestAirport": "Kushok Bakula Rimpochee Airport（Leh，IXL）",
+    "driveHoursFromCity": 1.5,
+    "selfDriveOk": false,
+    "charterNeeded": true,
+    "note": "Leh 到 Zingchen 公路尽头约 30 公里、1-1.5 小时，需包车；之后车辆无法通行，只能步行进沟。德里—Leh 航班全部在上午，天气取消率高，行程应留 1 天缓冲。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Leh",
+        "altitudeM": 3500,
+        "water": "酒店自来水",
+        "condition": "城镇，客栈与装备店齐全，适应日驻地",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Rumbak",
+        "altitudeM": 4000,
+        "water": "村内溪流，需过滤",
+        "condition": "约三十户人家，仅部分接待客人，房间简陋",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Yurutse",
+        "altitudeM": 4150,
+        "water": "溪流",
+        "condition": "单户人家，营地扎在屋下，无客栈",
+        "hasLodge": false
+      },
+      {
+        "day": 5,
+        "name": "Skiu",
+        "altitudeM": 3400,
+        "water": "Markha 河与支流",
+        "condition": "村落 homestay，公用厕所",
+        "hasLodge": true
+      },
+      {
+        "day": 6,
+        "name": "Markha",
+        "altitudeM": 3700,
+        "water": "村内水渠与河流",
+        "condition": "本段最大村落，homestay 与学校",
+        "hasLodge": true
+      },
+      {
+        "day": 7,
+        "name": "Hangkar",
+        "altitudeM": 3900,
+        "water": "溪流",
+        "condition": "小村 homestay，可看 Kang Yatse",
+        "hasLodge": true
+      },
+      {
+        "day": 8,
+        "name": "Thachungtse",
+        "altitudeM": 4300,
+        "water": "溪流，需处理",
+        "condition": "纯营地，风大",
+        "hasLodge": false
+      },
+      {
+        "day": 9,
+        "name": "Nimaling",
+        "altitudeM": 4700,
+        "water": "牧场的溪流与融雪",
+        "condition": "夏季牧场营地，夜温可至 -10℃，无任何建筑",
+        "hasLodge": false
+      },
+      {
+        "day": 9,
+        "name": "Shang Sumdo",
+        "altitudeM": 3700,
+        "water": "溪流",
+        "condition": "公路边营地，可接车",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "Leh 是唯一补给点（气罐、干粮、药品、租装备），Markha 村有小卖部可补饼干与面条，Skiu 与 Hangkar 只有村民自售的少量食物。全线无 ATM。",
+    "waterSources": "Markha 河及其支流、村落水渠、Nimaling 牧场融雪；全部需过滤或煮沸，牧场以下有牲畜。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Nimaling 天气恶化时原路退回 Hankar–Markha 河谷",
+      "Kongmaru La 不可过时从 Nimaling 下撤至 Hangkar，再沿河谷出 Skiu",
+      "Shang Sumdo 有公路，可叫车回 Leh（约 2 小时）",
+      "Rumbak 可当日退回 Zingchen 公路尽头"
+    ],
+    "nearestHospital": "SNM Hospital, Leh（拉达克最大医院）；沿线无医疗点",
+    "rescueNote": "撤离可能意味着骑马或步行数小时到公路再转车；保险必须覆盖高海拔徒步与直升机/马匹撤离。",
+    "satelliteRequired": true,
+    "signalCoverage": "Chilling/Zingchen 之后全程无手机信号；Leh 有 4G，但只在拉达克以外办理的 postpaid SIM 可用。"
+  },
+  "experience": {
+    "highlights": [
+      "Ganda La 与 Kongmaru La 两道近 5,000 米垭口",
+      "Skiu、Markha、Hangkar 的藏式村落与青稞田",
+      "Nimaling 牧场看 Kang Yatse（6,400 m）",
+      "Hemis 国家公园的雪豹栖息地与岩羊群",
+      "回程顺访 Hemis 寺与 Shey、Thiksey"
+    ],
+    "photographySpots": [
+      "Nimaling 清晨的 Kang Yatse 与牦牛群",
+      "Markha 村的白塔与青稞田",
+      "Kongmaru La 垭口回望 Nimaling",
+      "Rumbak 沟谷的岩羊与雪豹追踪点"
+    ],
+    "gearEssential": [
+      "高帮徒步鞋（碎石坡）",
+      "登山杖",
+      "涉水凉鞋或防水袜",
+      "-10℃ 睡袋",
+      "防晒",
+      "净水药片"
+    ],
+    "suitableFor": [
+      "有 4,000 米以上徒步经验的人",
+      "想看拉达克村落文化而非纯雪山",
+      "6-9 月有 8-10 天假"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "48 hours acclimatization for tourists arriving in Leh",
+        "url": "https://leh.nic.in/48-hours-acclimatization-for-tourists-arriving-in-leh/",
+        "site": "District Leh, Government of Ladakh",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Green fee shall continue to remain in effect for domestic tourists visiting Leh",
+        "url": "https://leh.nic.in/green-fee-shall-continue-to-remain-in-effect-for-domestic-tourists-visiting-leh/",
+        "site": "District Leh, Government of Ladakh",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Tourist Information — District Leh",
+        "url": "https://leh.nic.in/tourism/tourist-info/",
+        "site": "District Leh, Government of Ladakh",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Tourist Places — District Leh",
+        "url": "https://leh.nic.in/tourist-places/",
+        "site": "District Leh, Government of Ladakh",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Tourist Packages — District Leh",
+        "url": "https://leh.nic.in/tourism/tourist-packages/",
+        "site": "District Leh, Government of Ladakh",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Hemis National Park — Incredible India",
+        "url": "https://www.incredibleindia.gov.in/en/ladakh/leh/hemis-national-park",
+        "site": "Ministry of Tourism, Government of India",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Markha Valley Trek — 14-Day Ladakh Trek from Delhi",
+        "url": "https://www.bizarexpedition.com/package/ladakh-ganda-la-markha-valley-trek-tour-package",
+        "site": "Bizar Expeditions",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Markha Valley Trek — Route, Season & Permits",
+        "url": "https://viakashmir.in/markha-valley-trek",
+        "site": "Via Kashmir",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "官方侧只有 Leh 区政府的适应与绿色费公告、以及 India Tourism 的 Hemis 国家公园页；Hemis 入园许可的费用金额在任何可访问官方页面上都查不到，因此 cost 与 free 都留 null 而不是照抄商业行程的打包价。逐日营地海拔来自一家拉达克地接社的 14 天行程（Rumbak ~4,000、Yurutse ~4,150、Skiu 3,400、Markha ~3,700、Hangkar ~3,900、Thachungtse ~4,300、Nimaling ~4,700、Shang Sumdo ~3,700），与另一家行程页一致。全程里程没有来源给出，各家只写每日 12-18 km，因此 distanceKm 记 null 而非把日里程相乘。Kongmaru La 高度来源间有 5,150-5,260 m 的出入，取行程页的约 5,200 m 并在 note 标出区间。",
+    "crowdLevel": "few",
+    "crowdNote": "比 Ladakh 的 Nubra/Pangong 自驾线安静得多，旺季每天在 Nimaling 过夜的队伍约 5-10 支；村落 homestay 床位有限。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.daysMin": "medium",
+      "intensity.maxAltitudeM": "medium",
+      "permit.requirements": "low",
+      "logistics.camps": "medium"
+    },
+    "needsReview": true
+  }
+}

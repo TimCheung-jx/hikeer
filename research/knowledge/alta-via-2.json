@@ -1,0 +1,295 @@
+{
+  "id": "alta-via-2",
+  "name": "多洛米蒂 Alta Via 2（Dolomiten-Höhenweg Nr. 2）",
+  "aliases": [
+    "Alta Via 2",
+    "AV2",
+    "Dolomiten-Höhenweg 2",
+    "High Route 2"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "意大利·上阿迪杰/特伦蒂诺/威尼托（Bressanone–Feltre）",
+    "area": "Bressanone（Brixen）→ Feltre，纵穿多洛米蒂西部",
+    "startPoint": "Bressanone（Brixen，上阿迪杰）",
+    "endPoint": "Feltre（威尼托，Belluno 省）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "多洛米蒂「传说之路」，13 段从 Bressanone 到 Feltre"
+  },
+  "intensity": {
+    "distanceKm": 185,
+    "totalAscentM": 11000,
+    "totalDescentM": null,
+    "daysMin": 13,
+    "daysMax": 15,
+    "maxAltitudeM": null,
+    "difficulty": 5,
+    "difficultyRationale": "官方口径 13 段、185 km、累计爬升超过 11,000 m，最后 3 段（Passo Cereda–Passo Croce d'Aune）两段为 EE 级（需经验丰富的徒步者），含装备路段与长距离碎石坡；因此定为 5 级。官方未给出全线最高点，maxAltitudeM 留空。",
+    "acclimatizationDays": 1
+  },
+  "altitudeProfile": [
+    {
+      "day": 11,
+      "campAltM": 1718,
+      "maxAltM": 2067,
+      "distanceKm": null,
+      "ascentM": 1200,
+      "campName": "Rifugio Bruno Boz（1,718 m）",
+      "note": "官方公园段第 1 天：Passo Cereda（1,369 m）→ Passo Comedon（2,067 m）→ Bivacco Feltre/Walter Bodo（1,930 m）→ Rifugio Boz；EE 级，含装备路段，约 6.5–7 小时。"
+    },
+    {
+      "day": 12,
+      "campAltM": null,
+      "maxAltM": 2094,
+      "distanceKm": null,
+      "ascentM": 900,
+      "campName": "Rifugio Giorgio Dal Piaz",
+      "note": "官方公园段第 2 天：Boz → Passo Finestra → Monte Zoccarè Alto/Sasso Scarnia 山脊 → Passo Pietena（2,094 m）→ Vette Grandi → Dal Piaz；EE 级，约 7 小时。"
+    },
+    {
+      "day": 13,
+      "campAltM": 1011,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": 0,
+      "campName": "Passo Croce d'Aune（1,011 m）",
+      "note": "官方公园段第 3 天：Dal Piaz 沿军用公路下降约 980 m 至 Passo Croce d'Aune，再乘公共交通到 Feltre；E 级，约 2 小时。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      6
+    ],
+    "closedMonths": [],
+    "note": "官方推荐 6–9 月。6 月初高段可能残雪，9 月后山屋陆续关闭；冬季全线不具可行性。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": "无需徒步许可，但 13 天山屋床位必须提前预订（尤其 7–8 月）；部分段落为 EE 级，需Via ferrata 装备与经验。Dolomiti Bellunesi 国家公园段需遵守公园规定（禁止野营、无人机限制）。",
+    "guideRequired": "recommended",
+    "horseRequired": false,
+    "requirements": [],
+    "status": "open",
+    "statusNote": "2026-11-22 核查：Dolomiti Bellunesi 国家公园官网的 AV2 页面未发布封闭公告，并给出推荐季节 6–9 月；全线无统一许可制度。",
+    "statusSourceUrl": "https://www.dolomitipark.it/en/visiting-the-park/itineraries/on-foot/selected-itineraries/alta-via-n-2/",
+    "note": "官方页面只详细描述穿越公园的最后 3 段（第 11–13 段）；前 10 段的山屋与里程需按分段资料另行核对。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 10,
+        "fromDay": 15,
+        "toMonth": 6,
+        "toDay": 15
+      },
+      "reason": "高海拔段落积雪、山屋关闭；此窗口内不适合完整穿越，仅部分低段可走。",
+      "sourceUrl": "https://www.dolomitipark.it/en/visiting-the-park/itineraries/on-foot/selected-itineraries/alta-via-n-2/",
+      "scope": "全线高海拔段落"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "午后雷暴与山屋满员；暴露山脊段需清晨出发。",
+      "sourceUrl": null,
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Bressanone（起点）/ Feltre（终点）",
+    "nearestAirport": "Venice（VCE）/ Verona（VRN）/ Innsbruck（INN）",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Bressanone 与 Feltre 均有火车站；终点 Passo Croce d'Aune 有公共交通到 Feltre（官方页面明确）。起点可搭缆车到 Plose 缩短第一段。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 11,
+        "name": "Passo Cereda（1,369 m）",
+        "altitudeM": 1369,
+        "water": "山口有水源",
+        "condition": "公园段起点，公路可达",
+        "hasLodge": true
+      },
+      {
+        "day": 11,
+        "name": "Bivacco Feltre / Walter Bodo（1,930 m）",
+        "altitudeM": 1930,
+        "water": null,
+        "condition": "无人值守备用棚屋（bivacco），仅紧急使用",
+        "hasLodge": true
+      },
+      {
+        "day": 11,
+        "name": "Rifugio Bruno Boz（1,718 m）",
+        "altitudeM": 1718,
+        "water": "山屋有饮水",
+        "condition": "公园段第 1 晚住宿，需预订",
+        "hasLodge": true
+      },
+      {
+        "day": 12,
+        "name": "Passo Pietena（2,094 m）",
+        "altitudeM": 2094,
+        "water": null,
+        "condition": "公园段最高点附近，暴露山脊",
+        "hasLodge": false
+      },
+      {
+        "day": 12,
+        "name": "Rifugio Giorgio Dal Piaz",
+        "altitudeM": null,
+        "water": "山屋有饮水",
+        "condition": "公园段第 2 晚住宿，需预订",
+        "hasLodge": true
+      },
+      {
+        "day": 13,
+        "name": "Passo Croce d'Aune（1,011 m）",
+        "altitudeM": 1011,
+        "water": "山口有水源",
+        "condition": "公园段终点，有公共交通到 Feltre",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Bressanone、Feltre 与沿途山口村镇有超市；山屋提供餐食但价格高，需按段备粮。",
+    "waterSources": "山屋有饮水；高段水源以融雪/溪流为主，需过滤，8 月部分水源干涸。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Passo Cereda 有公路，可直接下撤",
+      "Rifugio Boz 与 Dal Piaz 有山谷步道下撤至 Primiero / Feltre 方向",
+      "Passo Croce d'Aune 有公路与公交"
+    ],
+    "nearestHospital": "Feltre 与 Belluno 有医院；山区救援由 CNSAS 负责，紧急电话 112。",
+    "rescueNote": "EE 段含钢索/装备路段，雨后湿滑；建议携带头盔与 via ferrata 套件（视具体段而定）。",
+    "satelliteRequired": false,
+    "signalCoverage": "山口与山屋附近有信号，深谷断续。"
+  },
+  "experience": {
+    "highlights": [
+      "Vette Feltrine 山脊",
+      "Piazza del Diavolo 冰斗",
+      "Passo Pietena 全景",
+      "Dolomiti Bellunesi 国家公园"
+    ],
+    "photographySpots": [
+      "Passo Comedon",
+      "Piazza del Diavolo",
+      "Vette Grandi"
+    ],
+    "gearEssential": [
+      "登山鞋",
+      "头盔（EE 段）",
+      "硬壳",
+      "登山杖",
+      "头灯",
+      "现金"
+    ],
+    "suitableFor": [
+      "有多日高山经验者",
+      "能走 EE 级路段者",
+      "想走完整 Dolomiti 高线的徒步者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Alta Via No. 2 — Dolomiti Bellunesi 国家公园官方",
+        "url": "https://www.dolomitipark.it/en/visiting-the-park/itineraries/on-foot/selected-itineraries/alta-via-n-2/",
+        "site": "dolomitipark.it（Dolomiti Bellunesi 国家公园）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Parco Nazionale Dolomiti Bellunesi — 官网首页",
+        "url": "https://www.dolomitipark.it/en/",
+        "site": "dolomitipark.it（Dolomiti Bellunesi 国家公园）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Visit Trentino — 官方旅游门户",
+        "url": "https://www.visittrentino.info/",
+        "site": "visittrentino.info（特伦蒂诺旅游局）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Italia.it — 意大利国家旅游门户",
+        "url": "https://www.italia.it/",
+        "site": "italia.it（意大利国家旅游局）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Dolomiti UNESCO — 世界遗产官方站",
+        "url": "https://www.dolomitiunesco.info/",
+        "site": "dolomitiunesco.info（Dolomiti UNESCO Foundation）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Autonome Provinz Bozen — 南蒂罗尔省政府",
+        "url": "https://www.provinz.bz.it/",
+        "site": "provinz.bz.it（南蒂罗尔省政府）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Club Alpino Italiano — 意大利登山俱乐部",
+        "url": "https://www.cai.it/",
+        "site": "cai.it（CAI）",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Dolomiti.org — Cortina 官方旅游门户",
+        "url": "https://www.dolomiti.org/en/cortina-dampezzo/",
+        "site": "dolomiti.org",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "官方（Dolomiti Bellunesi 国家公园）给出的 AV2 口径为：Bressanone→Feltre、13 段、185 km、累计爬升超过 11,000 m、推荐 6–9 月；并详细描述穿越公园的最后 3 段（Passo Cereda 1,369 m → Passo Croce d'Aune 1,011 m），含 Passo Comedon 2,067 m、Bivacco Feltre 1,930 m、Passo Pietena 2,094 m 等节点与每日 EE/E 难度。官方没有给出全线最高点，且前 10 段没有逐日数据，因此 maxAltitudeM 留空、altitudeProfile 只填公园段第 11–13 天并注明来源段号。网络上常见的「最高点 2,994 m」等说法未获官方页面支持，不采用。",
+    "crowdLevel": "moderate",
+    "crowdNote": "7–8 月山屋需提前数月预订；公园段（Vette Feltrine）相对人少。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "distanceKm": "high",
+      "totalAscentM": "medium",
+      "maxAltitudeM": "low",
+      "daysMin": "high",
+      "daysMax": "medium",
+      "altitudeProfile": "medium"
+    },
+    "needsReview": true
+  }
+}

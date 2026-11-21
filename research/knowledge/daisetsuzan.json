@@ -1,0 +1,274 @@
+{
+  "id": "daisetsuzan",
+  "name": "大雪山 旭岳—黒岳縦走",
+  "aliases": [
+    "Daisetsuzan Traverse",
+    "旭岳黒岳縦走",
+    "大雪山国立公園"
+  ],
+  "location": {
+    "regionGroup": "日本",
+    "province": "北海道",
+    "area": "上川郡東川町・旭岳／上川郡上川町・層雲峡",
+    "startPoint": "旭岳ロープウェイ姿見駅（Asahidake Ropeway Sugatami Station）",
+    "endPoint": "黒岳ロープウェイ山麓駅（Kurodake Ropeway Sanroku Station, Sounkyo）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "北海道最高峰2,291mからお鉢平を越え黒岳へ、紅葉の稜線を1泊2日"
+  },
+  "intensity": {
+    "distanceKm": 13.4,
+    "totalAscentM": 1292,
+    "totalDescentM": 1219,
+    "daysMin": 2,
+    "daysMax": 2,
+    "maxAltitudeM": 2291,
+    "difficulty": 3,
+    "difficultyRationale": "総距離13.4km・累積標高1,292m、標準コースタイム8時間16分（山と溪谷オンラインの記録）。稜線は強風とガスで視界を失いやすく、避難小屋泊の装備が要る。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": 2291,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "黒岳石室",
+      "note": "旭岳→間宮岳→お鉢平→黒岳石室"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": 1984,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": null,
+      "note": "黒岳石室→黒岳→黒岳ロープウェイ5合目"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      6,
+      10
+    ],
+    "closedMonths": [],
+    "note": "無雪期は6月下旬〜10月上旬。紅葉は9月中旬〜下旬。11月〜5月は積雪期で、ロープウェイも期中に整備運休する。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": null,
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [],
+    "status": "open",
+    "statusNote": "2026-11時点で主要登山道の閉鎖公告は確認できず。ヒグマ出没注意が2026-07-07に発出されている。",
+    "statusSourceUrl": null,
+    "note": "避難小屋は予約不可・先着。白雲岳避難小屋と黒岳石室は夏期のみ管理人駐在。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "積雪期。稜線に雪渓が残り、アイゼン・ピッケルなしでは危険。",
+      "sourceUrl": "https://www.daisetsuzan.or.jp/info/hiking/mountain/",
+      "scope": "旭岳〜黒岳の稜線部"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 10,
+        "toDay": 31
+      },
+      "reason": "ヒグマ出没注意。2026-07-07に北海道が注意喚起を発出した。",
+      "sourceUrl": "https://hokkaido.env.go.jp/press_00160.html",
+      "scope": "大雪山系全域"
+    }
+  ],
+  "access": {
+    "nearestCity": "旭川市",
+    "nearestAirport": "旭川空港",
+    "driveHoursFromCity": 1.5,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "旭川から旭岳ロープウェイまで車で約1時間30分、層雲峡まで約1時間40分。旭岳ロープウェイは姿見駅1,600mまで、往復3,500円（6/1〜10/31）。黒岳ロープウェイは層雲峡駅670mから5合目1,300mまで約7分、リフトで1,520mへ。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "黒岳石室",
+        "altitudeM": null,
+        "water": null,
+        "condition": "夏期は管理人駐在、予約不可・先着。混雑時は宿泊できない場合がある（協議会）。",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "白雲岳避難小屋",
+        "altitudeM": null,
+        "water": null,
+        "condition": "夏期は管理人駐在。予約不可・先着。白雲岳経由の迂回時に利用。",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "裏旭キャンプ指定地",
+        "altitudeM": null,
+        "water": null,
+        "condition": "旭岳西側の指定野営地。水場は未確認。",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "なし。旭岳温泉・層雲峡で全量調達。",
+    "waterSources": "避難小屋に給水設備があるとの公式記載は確認できず。水は持参。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "黒岳石室から黒岳ロープウェイ5合目へ下る",
+      "旭岳側は姿見駅へ引き返す",
+      "白雲岳避難小屋経由で層雲峡へ"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "稜線は強風・濃霧で道を見失いやすい。夏でも防寒具必須。食料管理と熊鈴を。",
+    "satelliteRequired": null,
+    "signalCoverage": "稜線部は圏外が多い（未検証）。"
+  },
+  "experience": {
+    "highlights": [
+      "北海道最高峰 旭岳2,291m",
+      "お鉢平カルデラの火口壁",
+      "9月中旬のナナカマド紅葉",
+      "間宮岳・荒井岳の展望"
+    ],
+    "photographySpots": [
+      "旭岳山頂",
+      "お鉢平展望台",
+      "黒岳山頂"
+    ],
+    "gearEssential": [
+      "登山靴",
+      "防寒具",
+      "雨具",
+      "ヘッドランプ",
+      "携帯トイレ",
+      "熊鈴"
+    ],
+    "suitableFor": [
+      "1泊2日の縦走に慣れた人",
+      "紅葉期の北海道を歩きたい人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "旭岳ロープウェイ",
+        "url": "https://asahidake.hokkaido.jp/en/",
+        "site": "旭岳ロープウェイ",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "黒岳ロープウェイ",
+        "url": "https://www.rinyu.co.jp/kurodake/",
+        "site": "りんゆう観光",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "避難小屋",
+        "url": "https://www.daisetsuzan.or.jp/info/hiking/shelter/",
+        "site": "大雪山国立公園連絡協議会",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "山岳情報・グレード",
+        "url": "https://www.daisetsuzan.or.jp/info/hiking/mountain/",
+        "site": "大雪山国立公園連絡協議会",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "野営指定地",
+        "url": "https://www.daisetsuzan.or.jp/info/hiking/campgrounds/",
+        "site": "大雪山国立公園連絡協議会",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "大雪山国立公園",
+        "url": "https://www.env.go.jp/park/daisetsu/",
+        "site": "環境省",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "ヒグマ出没注意喚起（2026-07-07）",
+        "url": "https://hokkaido.env.go.jp/press_00160.html",
+        "site": "北海道環境生活部",
+        "type": "官方公告",
+        "publishedAt": "2026-07-07",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "旭岳〜黒岳 記録（2018-08-01）",
+        "url": "https://www.yamakei-online.com/cl_record/detail.php?id=135980",
+        "site": "山と溪谷オンライン",
+        "type": "攻略集合站",
+        "publishedAt": "2018-08-01",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "大雪山（旭岳・黒岳縦走）1泊2日",
+        "url": "https://yamap.com/activities/33331070",
+        "site": "YAMAP",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "大雪山 黒岳～白雲岳～旭岳",
+        "url": "http://yamareco.info/modules/yamareco/detail-8412548.html",
+        "site": "ヤマレコ",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "距離13.4km・累積標高1,292m/1,219m・標準8時間16分は山と溪谷オンラインの記録で、国立公園側はコース定数を公表していない。1泊2日はYAMAPの活動記録に合わせた。避難小屋の標高は公式記載がなくnull。",
+    "crowdLevel": "moderate",
+    "crowdNote": "7月下旬〜8月上旬は白雲岳避難小屋・黒岳石室が混雑し、宿泊できない日もある（協議会）。紅葉期の9月中旬も多い。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "medium",
+      "intensity.totalAscentM": "medium",
+      "logistics.camps": "medium"
+    },
+    "needsReview": true
+  }
+}

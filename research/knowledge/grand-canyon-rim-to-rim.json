@@ -1,0 +1,296 @@
+{
+  "id": "grand-canyon-rim-to-rim",
+  "name": "大峡谷南北缘穿越",
+  "aliases": [
+    "Grand Canyon Rim-to-Rim",
+    "R2R",
+    "Rim to Rim"
+  ],
+  "location": {
+    "regionGroup": "北美",
+    "province": "美国·亚利桑那州",
+    "area": "大峡谷国家公园：北缘 North Kaibab Trailhead → 科罗拉多河 → 南缘 Bright Angel Trailhead",
+    "startPoint": "North Kaibab Trailhead（North Rim）",
+    "endPoint": "Bright Angel Trailhead（Grand Canyon Village, South Rim）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "北缘下到科罗拉多河再上南缘，约 37.5 km、下降 1,800 m 后回升 1,400 m。"
+  },
+  "intensity": {
+    "distanceKm": 37.5,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 1,
+    "daysMax": 2,
+    "maxAltitudeM": null,
+    "difficulty": 5,
+    "difficultyRationale": "官方给 North Kaibab 到科罗拉多河往返 28 mi / 45 km、下降近 6,000 ft / 1,800 m；Bright Angel 从河边到南缘 9.3 mi。先长下坡再长上坡，反向爬升集中在暴晒段，夏季内峡谷常超 40°C，官方明确不建议一日往返。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 22.5,
+      "ascentM": null,
+      "campName": "Phantom Ranch / Bright Angel Campground（当前关闭）",
+      "note": "North Kaibab 单程到河边 14 mi（官方 28 mi 往返折半）；下降近 1,800 m。营地目前因暴洪关闭。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 15,
+      "ascentM": null,
+      "campName": "South Rim（Bright Angel Trailhead）",
+      "note": "Bright Angel 9.3 mi 上升至南缘；Havasupai Gardens 有全年水点。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      4,
+      5,
+      9,
+      10
+    ],
+    "okMonths": [
+      3,
+      11
+    ],
+    "closedMonths": [],
+    "note": "官方口径：内峡谷夏季极端高温，North Kaibab 一日往返被明确劝阻；北缘设施与公路有季节性关闭。2026 年北缘还受 Dragon Bravo 火灾影响（North Kaibab 步道口与多条北缘步道标注 2026 年关闭）。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Backcountry Permit（过夜）",
+      "Recreation.gov 早期进入抽签"
+    ],
+    "how": "过夜必须持 Backcountry Information Center 签发的许可，全部改到 Recreation.gov（许可编号 4675337）：先参加 early access lottery（申请窗口在目标月前 4 个月的 1 日截止，如 1/1 截止申请 5 月行程），中签者获得登录时段选行程，未中签者在下月 1 日开放抢余位。一日穿越不需许可。",
+    "guideRequired": "not_needed",
+    "horseRequired": null,
+    "requirements": [
+      {
+        "name": "Backcountry Permit",
+        "mandatory": null,
+        "free": false,
+        "cost": "$10/许可或抽签申请（不退）+ 谷底区 $15/人/夜（谷上区 $4/人/夜）",
+        "where": "Recreation.gov（Grand Canyon National Park Backcountry Permits）",
+        "leadTime": "抽签：目标月前 4 个月 1 日截止（1/1 申 5 月），为期两周；未中签者次月 1 日抢余位",
+        "materials": [
+          "Recreation.gov 账号",
+          "行程与营地夜数",
+          "组内人数"
+        ],
+        "ageLimit": null,
+        "note": "仅过夜宿营时需要；单日 R2R 不需荒野许可（仍建议在 Backcountry Information Center 登记行程）。许可须打印随身携带并挂在背包/帐篷上，仅对队长、行程、人数与日期有效。",
+        "sourceUrl": "https://www.recreation.gov/permits/4675337"
+      },
+      {
+        "name": "Phantom Ranch 住宿（可选）",
+        "mandatory": false,
+        "free": false,
+        "cost": null,
+        "where": "Grand Canyon National Park Lodges（Xanterra）",
+        "leadTime": "需提前很久参加 Phantom Ranch 住宿抽签",
+        "materials": [],
+        "ageLimit": null,
+        "note": "官方：Phantom Ranch 的宿舍/木屋由 Xanterra 单独抽签，不属 Backcountry Information Center 管辖；目前该处因暴洪关闭。",
+        "sourceUrl": "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm"
+      }
+    ],
+    "status": "temp_closed",
+    "statusNote": "2026-08-29 特大暴洪冲毁 Bright Angel Canyon 后，North Kaibab Trail 全线（含 Cottonwood Campground）、Phantom Ranch 全域（Bright Angel Campground、Canteen、cabins）、Black Bridge 与 Silver Bridge 关闭，官方称无预计重开时间；Bright Angel Trail 仅通到 River Resthouse。",
+    "statusSourceUrl": "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
+    "note": "即使重开，R2R 也只在北缘公路开放期可行；2026 年北缘另受 Dragon Bravo 火灾影响。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "dates",
+        "from": "2026-08-29",
+        "to": null
+      },
+      "reason": "2026-08-29 特大暴洪冲毁 Bright Angel Canyon：North Kaibab Trail（North Kaibab TH→Phantom Ranch，含 Cottonwood Campground）、Phantom Ranch、Black Bridge、Silver Bridge 全部关闭，官方明确「no estimated reopening」。",
+      "sourceUrl": "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
+      "scope": "北缘至 Phantom Ranch 段、过河桥梁"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 5,
+        "fromDay": 15,
+        "toMonth": 9,
+        "toDay": 30
+      },
+      "reason": "内峡谷夏季极端高温：官方反复警告不要尝试一日内下到河边再上来，North Kaibab 超过 Roaring Springs 的一日往返被明确劝阻。",
+      "sourceUrl": "https://www.nps.gov/grca/planyourvisit/day-hiking.htm",
+      "scope": "全线，尤其 Phantom Ranch 至南缘上升段"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "dates",
+        "from": "2026-01-01",
+        "to": null
+      },
+      "reason": "Dragon Bravo 火灾影响：北缘 Bright Angel Point Trail、Ken Patrick Trail（西段）、Uncle Jim Trail、Widforss Trail 均标注「CLOSED in 2026」，北缘步道网络大面积不可用。",
+      "sourceUrl": "https://www.nps.gov/grca/planyourvisit/day-hiking.htm",
+      "scope": "北缘步道与设施"
+    }
+  ],
+  "access": {
+    "nearestCity": "Flagstaff, AZ（南缘）；Kanab, UT / Jacob Lake, AZ（北缘）",
+    "nearestAirport": "Flagstaff Pulliam Airport (FLG) / 拉斯维加斯 Harry Reid (LAS)",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": true,
+    "note": "南北缘相距约 340 km 车程（4–5 小时），单程穿越几乎必须安排 Trans-Canyon Shuttle 或两车接驳；官方未给车程小时数。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Cottonwood Campground",
+        "altitudeM": null,
+        "water": "季节性水点（当前 OFF）",
+        "condition": "当前因暴洪关闭",
+        "hasLodge": false
+      },
+      {
+        "day": 1,
+        "name": "Bright Angel Campground / Phantom Ranch",
+        "altitudeM": null,
+        "water": "Phantom Ranch 水点（当前关闭）",
+        "condition": "当前全域关闭：营地、Canteen、cabins 均不可用",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "南缘 Grand Canyon Village 有商店与餐厅；Phantom Ranch 的 Canteen（零食/饮料）目前关闭；谷底无补给。",
+    "waterSources": "官方水点状态：内峡谷几乎全部 OFF（North Rim、North Kaibab TH、Supai Tunnel、Manzanita、Cottonwood、Phantom Ranch、Bright Angel CG、Havasupai Gardens、3-Mile/Mile-and-a-Half Resthouse），仅两处步道口有储水罐；走前必须查水点表。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "North Kaibab 原路返回北缘（当前该段关闭）",
+      "Bright Angel Trail 原路返回南缘（当前仅通到 River Resthouse）",
+      "South Kaibab → Tonto Trail → Bright Angel（当前 Black Bridge 关闭，不可过河）"
+    ],
+    "nearestHospital": "Flagstaff Medical Center, Flagstaff, AZ",
+    "rescueNote": "救援由公园搜救队执行，谷底撤离以直升机为主，响应可达数小时；内峡谷几乎无手机信号，官方建议带卫星通讯器。",
+    "satelliteRequired": true,
+    "signalCoverage": "除南缘、北缘边缘外基本无信号"
+  },
+  "experience": {
+    "highlights": [
+      "从北缘森林一路下到科罗拉多河的植被垂直带",
+      "Roaring Springs 与 Bright Angel Canyon 的红色崖壁",
+      "Phantom Ranch 的谷底绿洲",
+      "南缘上升段回望内峡谷的层层岩层"
+    ],
+    "photographySpots": [
+      "Coconino Overlook 俯瞰 Bright Angel Canyon",
+      "Roaring Springs 瀑布",
+      "Silver Bridge / Black Bridge 望河",
+      "Bright Angel Trail 的 Ooh Aah Point 与 Havasupai Gardens"
+    ],
+    "gearEssential": [
+      "3–4 L 水与电解质",
+      "头灯",
+      "遮阳帽与防晒",
+      "卫星通讯器",
+      "轻量保暖层（北缘清晨近 0°C）"
+    ],
+    "suitableFor": [
+      "有长距离下降与上升经验的徒步者",
+      "能接受极端温差与暴晒的人",
+      "愿意为过夜许可提前 4 个月抽签的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Key Hiking Messages - Critical Updates and Closures",
+        "url": "https://www.nps.gov/grca/planyourvisit/key-messages.htm",
+        "site": "美国国家公园管理局（NPS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry Permit - Grand Canyon National Park",
+        "url": "https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm",
+        "site": "美国国家公园管理局（NPS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Day Hiking - Grand Canyon National Park",
+        "url": "https://www.nps.gov/grca/planyourvisit/day-hiking.htm",
+        "site": "美国国家公园管理局（NPS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Hiking FAQ - Grand Canyon National Park",
+        "url": "https://www.nps.gov/grca/planyourvisit/hiking-faq.htm",
+        "site": "美国国家公园管理局（NPS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Safe Drinking Water - Grand Canyon National Park",
+        "url": "https://www.nps.gov/grca/planyourvisit/safe-water.htm",
+        "site": "美国国家公园管理局（NPS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry Hiking - Grand Canyon National Park",
+        "url": "https://www.nps.gov/grca/planyourvisit/backcountry.htm",
+        "site": "美国国家公园管理局（NPS）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Grand Canyon National Park Backcountry Permits",
+        "url": "https://www.recreation.gov/permits/4675337",
+        "site": "Recreation.gov",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Hiking Rim to Rim Across the Grand Canyon",
+        "url": "https://experiencelife.lifetime.life/article/hiking-rim-to-rim-across-the-grand-canyon/",
+        "site": "Experience Life",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "距离由官方数字相加：North Kaibab 至科罗拉多河单程 14 mi（官方 28 mi / 45 km 往返折半）+ Bright Angel 9.3 mi = 23.3 mi ≈ 37.5 km，属派生值。**南北缘绝对海拔未取到**：nps.gov/grca 的 North Rim、South Rim、trail 专页大量 404，官方 day-hiking/hiking-faq 只给相对高差（下降近 1,800 m、Roaring Springs 在缘下 930 m），故 maxAltitudeM 与累计爬升为 null。当前状态为 temp_closed：2026-08-29 暴洪后 North Kaibab 全线与 Phantom Ranch 关闭且无重开时间。",
+    "crowdLevel": "many",
+    "crowdNote": "春秋季 R2R 是热门目标，Phantom Ranch 与 Bright Angel CG 许可极难抽；冬季北缘公路关闭后基本无人。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "fieldConfidence": {
+      "permit.status": "high",
+      "windows": "high",
+      "intensity.distanceKm": "medium",
+      "intensity.maxAltitudeM": "low",
+      "logistics.waterSources": "high",
+      "altitudeProfile": "low"
+    },
+    "needsReview": true
+  }
+}

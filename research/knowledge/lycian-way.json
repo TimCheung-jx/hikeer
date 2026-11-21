@@ -1,0 +1,299 @@
+{
+  "id": "lycian-way",
+  "name": "利西亚之路",
+  "aliases": [
+    "Lycian Way",
+    "Likya Yolu",
+    "Lycian Trail"
+  ],
+  "location": {
+    "regionGroup": "中东",
+    "province": "土耳其·安塔利亚/穆拉",
+    "area": "Teke 半岛 Lycian 海岸（Fethiye—Antalya）",
+    "startPoint": "Ölüdeniz（Fethiye）",
+    "endPoint": "Geyikbayırı（Konyaaltı, Antalya）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "土耳其首条长距步道，540 km 红白标记，约 29–30 天。"
+  },
+  "intensity": {
+    "distanceKm": 540,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 29,
+    "daysMax": 30,
+    "maxAltitudeM": 912,
+    "difficulty": 4,
+    "difficultyRationale": "540 km、近一个月，日行 18–22 km，连续爬升与碎石古道多；补给点分散、部分路段标记缺失，需自行导航与分段规划。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "okMonths": [
+      2,
+      6,
+      12
+    ],
+    "closedMonths": [],
+    "note": "春秋最佳；7–8 月酷热缺水，12–2 月多雨泥泞但可走；全线全年开放、无官方闭线。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": "无徒步许可与配额；露营受土耳其法规限制，多数徒步者住 pension/民宿；进入 Patara、Letoon 等遗址需另购门票。",
+    "requirements": [
+      {
+        "name": "徒步许可",
+        "mandatory": false,
+        "free": true,
+        "cost": "免费（无许可制度）",
+        "where": "无",
+        "leadTime": "无",
+        "materials": [],
+        "ageLimit": null,
+        "note": "全线无许可证；部分遗址与海滩收费。",
+        "sourceUrl": "https://kulturportali.gov.tr/portal/likya-yolu"
+      },
+      {
+        "name": "住宿与补给规划",
+        "mandatory": false,
+        "free": false,
+        "cost": "pension 每晚 TRY 800–1,800（约 US$20–45）",
+        "where": "沿线村庄（Faralya、Kabak、Alınca、Kalkan、Kaş 等）",
+        "leadTime": "旺季提前 1–2 周",
+        "materials": [
+          "护照",
+          "离线地图"
+        ],
+        "ageLimit": null,
+        "note": "西段住宿密集，东段 Göynük—Kemer 段补给稀疏，需提前确认。",
+        "sourceUrl": "https://likyayolu.ktb.gov.tr/"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "全线开放、无封闭公告；2026-11 有假标记误导事件，需以官方 GPX 为准。",
+    "statusSourceUrl": "https://kulturportali.gov.tr/portal/likya-yolu",
+    "note": "官方仅提供路线与 km 点，无许可与配额；住宿与补给需自行安排。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "盛夏酷热（常超 35 °C）、水源枯竭，不建议全程徒步。",
+      "sourceUrl": "https://kulturportali.gov.tr/portal/likya-yolu",
+      "scope": "全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 12,
+        "fromDay": 1,
+        "toMonth": 2,
+        "toDay": 28
+      },
+      "reason": "冬季多雨、部分土路泥泞与溪流涨水，山区段能见度差。",
+      "sourceUrl": "https://likyayolu.ktb.gov.tr/",
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Fethiye（西端）/ Antalya（东端）",
+    "nearestAirport": "Dalaman（DLM）/ Antalya（AYT）",
+    "driveHoursFromCity": 1,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Dalaman→Ölüdeniz 约 1 h；Antalya→Geyikbayırı 约 30 min；两端可乘长途巴士衔接。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Faralya",
+        "altitudeM": 320,
+        "water": "村庄自来水与商店",
+        "condition": "pension/营地，有餐馆与淋浴",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Kabak",
+        "altitudeM": 236,
+        "water": "村庄水与商店",
+        "condition": "海边 bungalow 与营地",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Alınca",
+        "altitudeM": 739,
+        "water": "村庄泉眼",
+        "condition": "山村 pension，条件简单",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Yediburunlar",
+        "altitudeM": 634,
+        "water": "泉眼（季节性）",
+        "condition": "小村 pension/营地",
+        "hasLodge": true
+      },
+      {
+        "day": 5,
+        "name": "Bel",
+        "altitudeM": 658,
+        "water": "村庄供水",
+        "condition": "pension，视野好",
+        "hasLodge": true
+      },
+      {
+        "day": 6,
+        "name": "Patara",
+        "altitudeM": 7,
+        "water": "村庄与海滩设施",
+        "condition": "民宿与营地多，遗址门票另计",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Fethiye、Ölüdeniz、Faralya、Kabak、Kalkan、Kaş、Demre、Finike、Kemer 有超市与 ATM；东段 Göynük—Kemer 补给稀疏。",
+    "waterSources": "村庄泉眼与自来水为主，夏季多处干涸；每日需备 3 L 以上，泉眼水建议过滤。",
+    "lightPackPossible": true,
+    "note": "全线可住 pension，无需背帐篷；但住宿间距不均，部分 25–30 km 段需自带补给。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Faralya→Ölüdeniz 公路（约 30 min 车程）",
+      "Kabak→Faralya 公路",
+      "Kalkan→Kaş 沿海公路（D400）",
+      "任何村庄→D400 主干道搭车"
+    ],
+    "nearestHospital": "Fethiye：Devlet Hastanesi；Kaş：Kaş Devlet Hastanesi；Antalya：Şehir Hastanesi",
+    "rescueNote": "沿线村庄与公路密集，可搭车撤离；东段山区信号差，建议结伴并带 PLB。 2026-11 出现商贩涂假红白标记诱导徒步者的事件，务必用官方 GPX 与地图核对；夏季中暑与缺水是主要风险。",
+    "satelliteRequired": false,
+    "signalCoverage": "西段村庄信号良好，山脊与东段峡谷断续无信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Ölüdeniz 蓝色泻湖",
+      "Kabak 与 Butterfly Valley 海崖",
+      "Patara 古都与海滩",
+      "Kaş—Demre 利西亚岩墓"
+    ],
+    "photographySpots": [
+      "Ölüdeniz 观景台",
+      "Kabak 海湾",
+      "Patara 海滩",
+      "Simena/Kekova 城堡"
+    ],
+    "gearEssential": [
+      "离线 GPX 与充电宝",
+      "3 L 水具",
+      "防晒",
+      "登山鞋（碎石路）",
+      "现金（TRY）"
+    ],
+    "suitableFor": [
+      "有 3–4 周长距离徒步经验者",
+      "想结合古迹与海岸的徒步者",
+      "可分段走（西段 1 周最成熟）"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Likya Yolu",
+        "url": "https://kulturportali.gov.tr/portal/likya-yolu",
+        "site": "T.C. Kültür ve Turizm Bakanlığı",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Likya Yolu resmi güzergâh verisi",
+        "url": "https://likyayolu.ktb.gov.tr/",
+        "site": "T.C. Kültür ve Turizm Bakanlığı",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Go Türkiye",
+        "url": "https://www.goturkiye.com/",
+        "site": "T.C. Kültür ve Turizm Bakanlığı",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Lycian Way",
+        "url": "https://www.lycianway.com/",
+        "site": "Lycian Way",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Lycian Way — Culturas",
+        "url": "https://www.culturas.com/lycian-way",
+        "site": "Culturas Travel",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Trekking in Turkey — Lycian Way",
+        "url": "https://www.trekkinginturkey.com/",
+        "site": "Trekking in Turkey",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Lycian Turkey",
+        "url": "https://www.lycianturkey.com/",
+        "site": "Lycian Turkey",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Türkiye Cumhuriyeti Kültür ve Turizm Bakanlığı",
+        "url": "https://www.ktb.gov.tr/",
+        "site": "T.C. Kültür ve Turizm Bakanlığı",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "官方站点给出 540 km、Ölüdeniz—Geyikbayırı 起终点与 43 个 km/elevation 点位（最高 912 m），可信度高；住宿价格与假标记事件来自二手报道，里程逐日为常见 29–30 天分段。",
+    "crowdLevel": "moderate",
+    "crowdNote": "西段（Faralya—Kabak—Patara）徒步者较多，中段 Kaş—Demre 与东段人少。",
+    "fieldConfidence": {
+      "distanceKm": "high",
+      "maxAltitudeM": "medium",
+      "permitFees": "low",
+      "campAltitudes": "high"
+    },
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "needsReview": true
+  }
+}

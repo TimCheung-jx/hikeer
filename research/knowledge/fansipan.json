@@ -1,0 +1,235 @@
+{
+  "id": "fansipan",
+  "name": "番西邦峰（Fansipan）",
+  "aliases": [
+    "Fansipan",
+    "Phan Xi Păng",
+    "印度支那屋脊",
+    "番西邦"
+  ],
+  "location": {
+    "regionGroup": "东南亚",
+    "province": "Lào Cai",
+    "area": "Sa Pa／Hoàng Liên National Park",
+    "startPoint": "Trạm Tôn 登山口（Fansipan Trailhead）",
+    "endPoint": "Trạm Tôn 登山口（Fansipan Trailhead）"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "Sa Pa からインドシナ最高峰3,143mへ、山頂はケーブルカーでも到達可能"
+  },
+  "intensity": {
+    "distanceKm": null,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 1,
+    "daysMax": 2,
+    "maxAltitudeM": 3143,
+    "difficulty": 3,
+    "difficultyRationale": "標高3,143m。ケーブルカー利用なら山頂まで約15分、徒歩は1〜2泊。公式に登山道の距離・累積標高の記載がないためnull。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      9,
+      10,
+      11,
+      3,
+      4
+    ],
+    "okMonths": [
+      5,
+      8,
+      12
+    ],
+    "closedMonths": [],
+    "note": "6〜8月は雨季で霧・大雨、12〜2月は寒波。9〜11月が乾季で最も展望が良いとされる（公式情報ではない）。"
+  },
+  "permit": {
+    "required": null,
+    "types": [],
+    "how": null,
+    "guideRequired": null,
+    "horseRequired": null,
+    "requirements": [],
+    "status": null,
+    "statusNote": "공식적인 등산 허가·통제 정보를 확인하지 못함. 케이블카 운영사(Sun World)와 베트남 관광청 페이지만 확인됨.",
+    "statusSourceUrl": null,
+    "note": "국립공원 입장료·가이드 의무 여부는 공식 확인이 필요하다."
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "우기. 폭우·안개로 시야 확보가 어렵고 산사태 위험이 있다.",
+      "sourceUrl": null,
+      "scope": "호앙리엔 산맥 일대"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 12,
+        "fromDay": 1,
+        "toMonth": 2,
+        "toDay": 28
+      },
+      "reason": "한파·결빙. 정상부 체감온도가 영하로 떨어진다.",
+      "sourceUrl": null,
+      "scope": "정상부"
+    }
+  ],
+  "access": {
+    "nearestCity": "Sa Pa",
+    "nearestAirport": "Noi Bai 국제공항（Hanoi）",
+    "driveHoursFromCity": 5,
+    "selfDriveOk": false,
+    "charterNeeded": true,
+    "note": "하노이에서 사파까지 차로 약 5시간. 사파 시내→케이블카역은 Muong Hoa 산악열차로 6분. 케이블카는 6,292.5m로 기네스 최장 3선식, 두 역 고저차 1,368.93m."
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Fansipan camp (2,800m 부근)",
+        "altitudeM": null,
+        "water": null,
+        "condition": "2일 코스 투어에서 2,800m 부근 야영. 운영사·가이드에 따라 다르다.",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "사파 시내. 산중 매점은 케이블카 상부역 상가.",
+    "waterSources": "미확인. 생수는 사파에서 준비.",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "케이블카로 하산(정상역→사파)",
+      "가이드와 함께 Trạm Tôn 방향으로 하산"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "정상부는 안개·강풍이 잦고 혼자 길을 잃는 사례가 있다. 가이드 동행 권장.",
+    "satelliteRequired": null,
+    "signalCoverage": "정상부 일부 통신 가능(미확인)."
+  },
+  "experience": {
+    "highlights": [
+      "인도차이나 최고봉 3,143m",
+      "케이블카와 12개 사찰·불상 단지",
+      "호앙리엔 산맥 조망"
+    ],
+    "photographySpots": [
+      "정상 표지석",
+      "Kim Son Bao Thang Tu",
+      "케이블카 상부역 전망대"
+    ],
+    "gearEssential": [
+      "등산화",
+      "방수재킷",
+      "방한복",
+      "식수",
+      "현금(입장료)"
+    ],
+    "suitableFor": [
+      "케이블카로 편하게 정상에 오르고 싶은 사람",
+      "1〜2일 트레킹"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Fansipan 소개",
+        "url": "https://sunworld.vn/ko/fansipan/so-gae",
+        "site": "Sun World",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Fansipan（Sun World）",
+        "url": "https://sunworld.vn/ko/fansipan",
+        "site": "Sun World",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Fansipan 케이블카 티켓",
+        "url": "https://sunworld.vn/ko/fansipan/ve",
+        "site": "Sun World",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Sapa 여행 안내",
+        "url": "https://vietnam.travel/places-to-go/northern-midlands-mountains/sapa",
+        "site": "Vietnam National Authority of Tourism",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Fansipan 등반기",
+        "url": "https://hanblog.tw/fansipan/",
+        "site": "HanBlog",
+        "type": "个人游记",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Fansipan 1일 트레킹 투어",
+        "url": "https://www.getyourguide.com/zh-cn/sa-pa-l1049/from-sa-pa-one-day-fansipan-mountain-trek-t444918",
+        "site": "GetYourGuide",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Sapa（Wikivoyage）",
+        "url": "https://en.wikivoyage.org/wiki/Sapa",
+        "site": "Wikivoyage",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Sapa（Lonely Planet）",
+        "url": "https://www.lonelyplanet.com/vietnam/northern-vietnam/sapa",
+        "site": "Lonely Planet",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "베트남 관광청（Vietnam.travel）",
+        "url": "https://vietnam.travel/",
+        "site": "Vietnam National Authority of Tourism",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "공식 소스는 케이블카 운영사(Sun World)와 베트남 관광청 페이지뿐이다. 도보 코스의 거리·누적 상승고도·입장료·가이드 의무는 확인하지 못해 모두 null. 2,800m 야영지는 투어 상품 설명에 근거한 것으로 신뢰도 low.",
+    "crowdLevel": "many",
+    "crowdNote": "케이블카는 주말·연휴에 대기가 길다. 도보 코스는 비교적 한산.",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "low",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.totalAscentM": "low",
+      "logistics.camps": "low",
+      "permit.required": "low",
+      "permit.status": "low",
+      "location.startPoint": "low"
+    },
+    "needsReview": true
+  }
+}

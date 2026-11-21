@@ -1,0 +1,318 @@
+{
+  "id": "aconcagua-base-camp",
+  "name": "阿空加瓜大本营",
+  "aliases": [
+    "Aconcagua Base Camp Trek",
+    "Plaza de Mulas Trek",
+    "Trekking Largo Horcones"
+  ],
+  "location": {
+    "regionGroup": "南美",
+    "province": "阿根廷·门多萨",
+    "area": "Parque Provincial Aconcagua（Horcones 谷）",
+    "startPoint": "Horcones 入口（约 2,950 m）",
+    "endPoint": "Plaza de Mulas（4,260 m），原路返回 Horcones"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "门多萨 3 天往返 49 km，从 Horcones 走到 4,260 m 大本营。"
+  },
+  "intensity": {
+    "distanceKm": 49,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 3,
+    "daysMax": 4,
+    "maxAltitudeM": 4260,
+    "difficulty": 2,
+    "difficultyRationale": "单程 24.5 km、爬升约 1,300 m，路径为宽阔碎石路；难点是 4,260 m 海拔与 Horcones 谷强风，而非技术地形。",
+    "acclimatizationDays": 1
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 3390,
+      "maxAltM": 3390,
+      "distanceKm": 7.5,
+      "ascentM": null,
+      "campName": "Confluencia",
+      "note": "Horcones→Confluencia，约 4 h"
+    },
+    {
+      "day": 2,
+      "campAltM": 4260,
+      "maxAltM": 4260,
+      "distanceKm": 17,
+      "ascentM": null,
+      "campName": "Plaza de Mulas",
+      "note": "Confluencia→Playa Ancha（9 km）→Plaza de Mulas（8 km），约 8 h"
+    },
+    {
+      "day": 3,
+      "campAltM": 2950,
+      "maxAltM": 4260,
+      "distanceKm": 24.5,
+      "ascentM": null,
+      "campName": "Horcones",
+      "note": "原路下撤，约 7–8 h"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      12,
+      1,
+      2
+    ],
+    "okMonths": [
+      11,
+      3
+    ],
+    "closedMonths": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "note": "公园 11/1–4/30 开放；12/1–2/15 为夏季运营高峰。5–10 月闭园，禁止入山。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Trekking Largo por Horcones 许可",
+      "救援/医疗后送保险"
+    ],
+    "how": "在门多萨办理（Aconpass 系统或授权服务商），Horcones/Vacas 入口不发售；许可具名、不可转让，须含 5,500 m 搜救保险。",
+    "requirements": [
+      {
+        "name": "Trekking Largo por Horcones 许可",
+        "mandatory": true,
+        "free": false,
+        "cost": "外国人 US$450；阿根廷人 ARS 130,000；门多萨居民 ARS 85,000（2026-27 季预售 9/14–9/30）",
+        "where": "门多萨旅游信息点（Rotonda Caballitos de Marly 附近）或授权服务商",
+        "leadTime": "预售 9 月中；常规季前 2–4 周",
+        "materials": [
+          "护照",
+          "行程与日期",
+          "保险证明",
+          "付款凭证"
+        ],
+        "ageLimit": null,
+        "note": "美元按 Banco Nación 前一日买入价折 ARS 支付；许可不退，未使用者可在后续季节用（需更新保险）。",
+        "sourceUrl": "https://www.elsol.com.ar/mendoza/aconcagua-habilito-la-venta-anticipada-de-permisos-precios-y-requisitos/"
+      },
+      {
+        "name": "救援与医疗后送保险",
+        "mandatory": true,
+        "free": false,
+        "cost": "US$50–150/人（覆盖至 5,500 m 的搜救与直升机后送）",
+        "where": "自行购买，办理许可时出示",
+        "leadTime": "出发前",
+        "materials": [
+          "保单（英文/西语）"
+        ],
+        "ageLimit": null,
+        "note": "公园明确要求覆盖高海拔搜救；无保险不予办理许可。",
+        "sourceUrl": "https://globalsummitguide.com/aconcagua-season-2026-2027-permits-costs/"
+      },
+      {
+        "name": "门多萨—Horcones 接驳",
+        "mandatory": false,
+        "free": false,
+        "cost": "包车 US$120–200/车（单程 3 h）或公共交通至 Puente del Inca 转乘",
+        "where": "门多萨旅行社/包车",
+        "leadTime": "提前 1–2 天",
+        "materials": [
+          "护照"
+        ],
+        "ageLimit": null,
+        "note": "入口无公共交通直达，清晨出发以赶在午后风起前到 Confluencia。",
+        "sourceUrl": "https://aconcaguaexpeditions.com/faqs/how-many-days-are-we-really-hiking-climbing"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "2026-27 季 11/1 开园，无封闭公告；5–10 月闭园。",
+    "statusSourceUrl": "https://www.argentina.travel/en/aconcagua",
+    "note": "许可类别中「trekking」不等于「summit ascent」；仅到大本营需 Trekking Largo，登顶需另类许可。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 5,
+        "fromDay": 1,
+        "toMonth": 10,
+        "toDay": 31
+      },
+      "reason": "冬季闭园：公园关闭，禁止入山与露营。",
+      "sourceUrl": "https://globalsummitguide.com/aconcagua-season-2026-2027-permits-costs/",
+      "scope": "全园"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 4,
+        "toDay": 30
+      },
+      "reason": "开园季但天气多变：Horcones 谷午后强风、冬季残余积雪，需按预报安排。",
+      "sourceUrl": "https://aconcaguaexpeditions.com/faqs/how-many-days-are-we-really-hiking-climbing",
+      "scope": "Confluencia 以上"
+    }
+  ],
+  "access": {
+    "nearestCity": "Mendoza",
+    "nearestAirport": "Aeropuerto Internacional El Plumerillo（MDZ）",
+    "driveHoursFromCity": 3,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "门多萨→Horcones 约 3 h（185 km，RP52）；入口停车场 2,950 m，需在此登记。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Confluencia",
+        "altitudeM": 3390,
+        "water": "Horcones 溪流（需处理）",
+        "condition": "公园营地：厕所、护林员站、小卖部；可租帐篷",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Plaza de Mulas",
+        "altitudeM": 4260,
+        "water": "营地供水点（需处理）",
+        "condition": "大本营：旅馆/餐厅、医疗站、直升机坪、装备租赁",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Confluencia 与 Plaza de Mulas 有小卖部/餐厅（价格高）；门多萨为最后平价补给点。",
+    "waterSources": "Horcones 溪流沿途可取（需过滤）；Confluencia、Plaza de Mulas 有供水点，冬季可能冻结。",
+    "lightPackPossible": true,
+    "note": "骡队可驮行李至 Plaza de Mulas（按 kg 计费）；轻装 3 天可行。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "原路返回 Horcones（24.5 km）",
+      "Plaza de Mulas 医疗站评估后直升机后撤（保险覆盖）"
+    ],
+    "nearestHospital": "Mendoza：Hospital Central",
+    "rescueNote": "Plaza de Mulas 有公园医疗站与直升机坪；后送需保险授权，最近医院门多萨（3 h 车程）。 主要风险为高反、脱水与 Horcones 谷强风；不要在大本营过夜后直接冲顶。",
+    "satelliteRequired": false,
+    "signalCoverage": "Horcones 入口有信号，Confluencia 断续，Plaza de Mulas 无。"
+  },
+  "experience": {
+    "highlights": [
+      "Aconcagua 南壁（近 3,000 m 高差）",
+      "Plaza Francia 观南壁",
+      "Horcones 谷荒漠地貌",
+      "大本营登山者营地文化"
+    ],
+    "photographySpots": [
+      "Confluencia 看南壁",
+      "Plaza Francia",
+      "Plaza de Mulas 帐篷区",
+      "Horcones 入口路牌"
+    ],
+    "gearEssential": [
+      "防风外套",
+      "登山鞋",
+      "防晒（高原紫外线强）",
+      "2–3 L 水",
+      "睡袋（营地住宿需自带）"
+    ],
+    "suitableFor": [
+      "想近距离看 6,962 m 南壁的非登山者",
+      "有 3–4 天、能适应 4,260 m 的徒步者",
+      "作为登顶前适应行程"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Aconcagua — Argentina Travel",
+        "url": "https://www.argentina.travel/en/aconcagua",
+        "site": "Argentina.travel（国家旅游推广）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Aconcagua",
+        "url": "https://www.argentina.travel/es/aconcagua",
+        "site": "Argentina.travel",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Turismo — Argentina.gob.ar",
+        "url": "https://www.argentina.gob.ar/turismo",
+        "site": "Gobierno de la Nación Argentina",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Aconcagua habilitó la venta anticipada de permisos: precios y requisitos",
+        "url": "https://www.elsol.com.ar/mendoza/aconcagua-habilito-la-venta-anticipada-de-permisos-precios-y-requisitos/",
+        "site": "El Sol（门多萨）",
+        "type": "攻略集合站",
+        "publishedAt": "2026-09-01",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Aconcagua Permit 2026–27: Fees, Dates & What's Changed",
+        "url": "https://globalsummitguide.com/aconcagua-season-2026-2027-permits-costs/",
+        "site": "Global Summit Guide",
+        "type": "攻略集合站",
+        "publishedAt": "2026-11-12",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Aconcagua 2026-2027 season",
+        "url": "https://globalsummitguide.com/tag/2026-2027-season/",
+        "site": "Global Summit Guide",
+        "type": "攻略集合站",
+        "publishedAt": "2026-11-12",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "What days & distances do we hike?",
+        "url": "https://aconcaguaexpeditions.com/faqs/how-many-days-are-we-really-hiking-climbing",
+        "site": "Aconcagua Expeditions",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Aconcagua Expeditions",
+        "url": "https://www.aconcaguaexpeditions.com/",
+        "site": "Aconcagua Expeditions",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "官方（Argentina.travel）确认公园与季节，但具体票价只见于门多萨媒体转述的省公告与 GSG 复核；2026-27 预售已结束，常规季零售价未独立确认。",
+    "crowdLevel": "moderate",
+    "crowdNote": "12–1 月大本营拥挤（数百顶帐篷），11 月与 3 月较清静。",
+    "fieldConfidence": {
+      "distanceKm": "high",
+      "permitFees": "medium",
+      "season": "high",
+      "campAltitudes": "medium"
+    },
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "needsReview": true
+  }
+}

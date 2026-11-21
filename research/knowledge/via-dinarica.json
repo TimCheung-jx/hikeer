@@ -1,0 +1,281 @@
+{
+  "id": "via-dinarica",
+  "name": "迪纳拉古道（Via Dinarica）",
+  "aliases": [
+    "Via Dinarica",
+    "White Trail",
+    "迪纳拉古道白线",
+    "Dinaric Alps Trail"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "斯洛文尼亚/克罗地亚/波黑/黑山/阿尔巴尼亚/科索沃/塞尔维亚/北马其顿（8 国）",
+    "area": "西巴尔干迪纳拉山脉，白线主线由斯洛文尼亚 Postojna 一带纵贯至阿尔巴尼亚 Valbona",
+    "startPoint": "Postojna（斯洛文尼亚）",
+    "endPoint": "Valbona（阿尔巴尼亚）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "纵贯西巴尔干的 2000 公里长线，穿越 8 国迪纳拉山脉"
+  },
+  "intensity": {
+    "distanceKm": 2000,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 120,
+    "daysMax": 160,
+    "maxAltitudeM": null,
+    "difficulty": 5,
+    "difficultyRationale": "官方称全线「近 2000 km」「超过 120 段」，横跨 8 国、跨越迪纳拉山脉与 Sharr 山脉的高山与喀斯特地形，补给稀疏、部分段落需自行辨路；按每日一段计至少 120 天，含休息与天气窗口按 160 天上限（推算值）。",
+    "acclimatizationDays": null
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      5,
+      10
+    ],
+    "closedMonths": [],
+    "note": "官方未给出统一季节；高段（Durmitor、Prokletije、Sharr）通常 6 月中–9 月底无雪，5 月与 10 月需按当年雪况判断，11–4 月多数高山段积雪且山屋关闭。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": "无统一许可。需逐国处理的是边境通行（8 国、含科索沃）、国家公园门票（如 Durmitor、Sutjeska、Paklenica 等）与部分山屋/民宿预订；申根区内的斯洛文尼亚与克罗地亚段无边境检查。",
+    "guideRequired": "recommended",
+    "horseRequired": false,
+    "requirements": [],
+    "status": "open",
+    "statusNote": "2026-11-22 核查：via-dinarica.org 未发布全线封闭公告；官网自述为「more than 120 stages」的跨国长线，未标全线封闭。局部段落（战争遗留雷区边界、国家公园施工）以各国公园与官网公告为准。",
+    "statusSourceUrl": "https://www.via-dinarica.org/",
+    "note": "白线（White Trail）为高山主线，另有绿线（森林）与蓝线（海岸）两个变体；本条目按官方描述的白线主线建档。官方未公布全线最高点，起点/终点取自常见白线口径，官网页未逐字确认，已在 fieldConfidence 标低。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 4,
+        "toDay": 30
+      },
+      "reason": "高山段积雪、山屋与民宿关闭，Durmitor/Prokletije 等高段在此窗口不具可行性。",
+      "sourceUrl": "https://www.via-dinarica.org/",
+      "scope": "高山段落"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "夏季高温与午后雷暴，巴尔干山区 7–8 月亦有山火风险；高段需清晨出发并关注火险公告。",
+      "sourceUrl": null,
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Sarajevo（波黑，线路中枢）/ Ljubljana（北端）/ Tirana（南端）",
+    "nearestAirport": "Sarajevo（SJJ）；Ljubljana（LJU）；Tirana（TIA）",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "线路跨越 8 国，建议按国家分段完成：斯洛文尼亚/克罗地亚段可从 Ljubljana 或 Zagreb 进入，波黑段以 Sarajevo 为枢纽，黑山段到 Žabljak，阿尔巴尼亚段以 Shkodër/Tirana 为进出口。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": null,
+        "name": "Postojna（斯洛文尼亚）",
+        "altitudeM": null,
+        "water": "城镇补给",
+        "condition": "白线北端起点一带，喀斯特地貌",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "Bihać（波黑）",
+        "altitudeM": null,
+        "water": "城镇补给",
+        "condition": "官方国家页列出的波黑节点城市，Una 河谷",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "Mostar（波黑）",
+        "altitudeM": null,
+        "water": "城镇补给",
+        "condition": "官方列出的波黑节点，可休整/补给",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "Sarajevo（波黑）",
+        "altitudeM": null,
+        "water": "城市补给",
+        "condition": "线路中枢，可换乘、补给与下撤",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "Foča（波黑）",
+        "altitudeM": null,
+        "water": "城镇补给",
+        "condition": "官方列出的波黑节点，进入 Sutjeska/Prenj 高段的门户",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "Žabljak（黑山，Durmitor）",
+        "altitudeM": null,
+        "water": "城镇补给",
+        "condition": "Durmitor 国家公园门户，山屋与民宿集中",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "Valbona（阿尔巴尼亚）",
+        "altitudeM": null,
+        "water": "山谷补给",
+        "condition": "白线南端一带，Prokletije 山谷，有民宿",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "沿线城镇（Postojna、Bihać、Mostar、Sarajevo、Foča、Žabljak、Shkodër）可补给；高段之间常有 2–4 天无商店，需按段备粮。",
+    "waterSources": "喀斯特区地表水稀少，夏季很多泉眼干涸；高山段以溪流与融雪为主，需过滤。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "波黑段：Sarajevo–Mostar 公路与铁路沿线村镇密集，可随时下撤",
+      "黑山段：Žabljak 有巴士，Durmitor 环线公路可撤离",
+      "阿尔巴尼亚段：Valbona–Shkodër 有公路与渡船（Koman）",
+      "斯洛文尼亚/克罗地亚段：村镇巴士与铁路发达"
+    ],
+    "nearestHospital": "Sarajevo、Mostar、Podgorica、Shkodër 有综合医院；山区靠救援直升机。",
+    "rescueNote": "各国山地救援号码不同，统一可拨 112；波黑与阿尔巴尼亚部分高段无手机信号，且存在未清除雷区（须沿标记路径行走，不得偏离）。",
+    "satelliteRequired": true,
+    "signalCoverage": "城镇有 4G；Prenj、Durmitor、Prokletije 深谷与山脊多数无信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Durmitor 国家公园",
+      "Prenj 与 Cvrsnica 高山",
+      "Sutjeska 河谷",
+      "Prokletije（诅咒山脉）",
+      "喀斯特与海岸支线"
+    ],
+    "photographySpots": [
+      "Durmitor 黑湖",
+      "Prenj 山脊",
+      "Mostar 老桥",
+      "Valbona 山谷"
+    ],
+    "gearEssential": [
+      "登山鞋",
+      "帐篷（部分段无山屋）",
+      "滤水器",
+      "离线地图/GPS",
+      "卫星通讯",
+      "现金（欧元/当地货币）"
+    ],
+    "suitableFor": [
+      "有长距离多日经验者",
+      "能独立辨路与自补给者",
+      "可分段完成的背包客"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Via Dinarica — 官网首页",
+        "url": "https://www.via-dinarica.org/",
+        "site": "via-dinarica.org（Via Dinarica Alliance）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "The Via Dinarica — 官方介绍",
+        "url": "https://www.via-dinarica.org/via-dinarica-alliance/the-via-dinarica/",
+        "site": "via-dinarica.org（Via Dinarica Alliance）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Via Dinarica — Countries",
+        "url": "https://www.via-dinarica.org/countries/",
+        "site": "via-dinarica.org（Via Dinarica Alliance）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Via Dinarica — 官方行程/商业段",
+        "url": "https://www.via-dinarica.org/tours/",
+        "site": "via-dinarica.org（Via Dinarica Alliance）",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Slovenia — 官方旅游门户",
+        "url": "https://www.slovenia.info/",
+        "site": "slovenia.info（斯洛文尼亚旅游局）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Albania — 官方旅游门户",
+        "url": "https://www.albania.al/",
+        "site": "albania.al（阿尔巴尼亚国家旅游局）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Montenegro — 官方旅游门户",
+        "url": "https://www.montenegro.travel/",
+        "site": "montenegro.travel（黑山国家旅游局）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "National Geographic Traveler — Best of the World 2017",
+        "url": "https://www.nationalgeographic.com/travel/features/best-trips-2017/",
+        "site": "nationalgeographic.com",
+        "type": "攻略集合站",
+        "publishedAt": "2016-11-01",
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "官方口径：白线纵贯迪纳拉山脉与 Sharr 山脉，「nearly 2000km」「more than 120 stages」，覆盖斯洛文尼亚、克罗地亚、波黑、黑山、科索沃、塞尔维亚、阿尔巴尼亚、北马其顿 8 国，分白/绿/蓝三种变体；官网还列出 2014 Outside「Best New Trail」、2015 Paste、2017 National Geographic Traveler「Best of the World」等荣誉。官方没有公布全线累计爬升、最高点与标准天数，因此 totalAscentM/maxAltitudeM 留空；daysMin 由「超过 120 段」取 120，daysMax 160 为含休息的推算。起点 Postojna 与终点 Valbona 是白线最常见的口径，但官网未见逐字确认，标为低置信。",
+    "crowdLevel": "few",
+    "crowdNote": "整体人流稀少，波黑 Prenj、黑山 Durmitor、阿尔巴尼亚 Prokletije 高段常整天遇不到人；Sarajevo、Mostar、Žabljak 等节点城市游客较多。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "low",
+    "fieldConfidence": {
+      "distanceKm": "high",
+      "daysMin": "medium",
+      "daysMax": "low",
+      "maxAltitudeM": "low",
+      "totalAscentM": "low",
+      "startPoint": "low",
+      "endPoint": "low"
+    },
+    "needsReview": true
+  }
+}

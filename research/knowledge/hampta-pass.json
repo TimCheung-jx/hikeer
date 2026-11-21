@@ -1,0 +1,357 @@
+{
+  "id": "hampta-pass",
+  "name": "哈姆普塔垭口 Hampta Pass",
+  "aliases": [
+    "Hampta Pass Trek",
+    "Hamta Pass",
+    "哈姆塔垭口",
+    "Hampta Pass Crossover"
+  ],
+  "location": {
+    "regionGroup": "南亚",
+    "province": "喜马偕尔邦 Himachal Pradesh",
+    "area": "Kullu 谷 Manali 侧 · Jobra–Chika–Balu ka Ghera–Hampta Pass–Chatru",
+    "startPoint": "Jobra",
+    "endPoint": "Chatru"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "马纳利出发的 4-5 天穿越，从 Kullu 的绿谷翻 4,300 米垭口落进 Lahaul 荒谷"
+  },
+  "intensity": {
+    "distanceKm": 26,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 4,
+    "daysMax": 5,
+    "maxAltitudeM": 4310,
+    "difficulty": 2,
+    "difficultyRationale": "4-5 天、约 26 公里，日均 4-7 小时，从 Jobra 的 2,900 米级营地抬到 4,270-4,310 米的垭口，落差不大。真正的消耗在第三天：翻垭口那天要走 8-10 小时，碎石坡加雪面，下降段很陡。整体是印度商业线里最温和的高原入门线，但 Balu ka Ghera 夜间低温与季风初期的降雨仍需认真装备。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 3078,
+      "maxAltM": 3078,
+      "distanceKm": 3,
+      "ascentM": 200,
+      "campName": "Chika",
+      "note": "Manali 车行 22 公里到 Jobra，步行 1-2 小时进草甸"
+    },
+    {
+      "day": 2,
+      "campAltM": 3783,
+      "maxAltM": 3783,
+      "distanceKm": 7,
+      "ascentM": 700,
+      "campName": "Balu ka Ghera",
+      "note": "沿 Rani 河上行，营地是河滩草地"
+    },
+    {
+      "day": 3,
+      "campAltM": 3735,
+      "maxAltM": 4310,
+      "distanceKm": 8,
+      "ascentM": 600,
+      "campName": "Shea Goru",
+      "note": "翻 Hampta Pass（4,270-4,310 m），6-7 小时，雪季需冰爪"
+    },
+    {
+      "day": 4,
+      "campAltM": 3350,
+      "maxAltM": 4300,
+      "distanceKm": 8,
+      "ascentM": 100,
+      "campName": "Chatru",
+      "note": "下到 Chandra 河谷公路，可加去 Chandratal（约 4,300 m）"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": 4114,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Manali",
+      "note": "经 Atal Tunnel（4,114 m）车回 Manali，156 公里、5-6 小时"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      5,
+      10
+    ],
+    "closedMonths": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      12
+    ],
+    "note": "运营窗口大致 6 月中到 10 月初：7-9 月草甸最绿、垭口无雪；10 月天晴但夜冷、初雪可能封垭口。11 月到次年 4 月垭口积雪、Jobra 以上公路常封闭。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "森林/旅游部门检查站登记",
+      "营地许可",
+      "外国人许可（另收费）"
+    ],
+    "how": "徒步起点 Jobra 附近的 Jobri nullah 检查站要登记并按人缴一笔小额费用；2025 年起 Manali 森林管理方还要求办露营许可，营地必须离溪流 25 米以上。外国游客另有一档许可费。",
+    "guideRequired": "recommended",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "森林/旅游部门检查站登记费",
+        "mandatory": true,
+        "free": false,
+        "cost": null,
+        "where": "Jobra 附近的 Jobri nullah 检查站",
+        "leadTime": "出发当日现场办理",
+        "materials": [
+          "身份证件",
+          "团队名单"
+        ],
+        "ageLimit": null,
+        "note": "来源只写「按人收取小额费用」，未给金额，故不填。",
+        "sourceUrl": "https://trekverse.in/blog/hampta-pass-trek-guide"
+      },
+      {
+        "name": "露营许可（2025 年起）",
+        "mandatory": true,
+        "free": null,
+        "cost": null,
+        "where": "Manali 森林管理方",
+        "leadTime": "随行程由运营方办理",
+        "materials": [
+          "营地清单",
+          "团队名单"
+        ],
+        "ageLimit": null,
+        "note": "营地须离溪流至少 25 米；费用未查到。",
+        "sourceUrl": "https://trekverse.in/blog/hampta-pass-trek-guide"
+      },
+      {
+        "name": "外国人许可费",
+        "mandatory": true,
+        "free": false,
+        "cost": null,
+        "where": "Jobra 检查站",
+        "leadTime": "现场办理",
+        "materials": [
+          "护照",
+          "签证"
+        ],
+        "ageLimit": null,
+        "note": "来源只说外国游客另收许可费，未给金额。",
+        "sourceUrl": "https://trekverse.in/blog/hampta-pass-trek-guide"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，没有可访问的喜马偕尔邦官方页面发布 Hampta Pass 的封闭通告（邦旅游局与森林部门站点在本环境不可达，未能交叉核对）。11 月至次年 4 月的不可进入由积雪与公路封闭造成。",
+    "statusSourceUrl": "https://www.himalayanhikers.in/hampta-pass-trek/",
+    "note": "所有许可金额都查不到官方口径，全部 null。喜马偕尔邦政府站点（himachaltourism.gov.in、hpforest.nic.in）在本次调研中不可访问，是这条路线最大的证据缺口。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "季风降雨集中，Rani 河水位上涨、路径泥泞，Jobra 公路段有塌方与封路风险",
+      "sourceUrl": "https://www.himalayanhikers.in/hampta-pass-trek/",
+      "scope": "Jobra 至 Balu ka Ghera 河谷段"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 4,
+        "toDay": 30
+      },
+      "reason": "垭口积雪、Jobra 以上林道封闭，商业队停运",
+      "sourceUrl": "https://trekverse.in/blog/hampta-pass-trek-guide",
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Manali",
+    "nearestAirport": "Bhuntar（KUU，Kullu 机场）；国际段一般走 Chandigarh 或 Delhi",
+    "driveHoursFromCity": 1,
+    "selfDriveOk": false,
+    "charterNeeded": true,
+    "note": "Manali 到 Jobra 约 22 公里、1 小时，需包吉普或出租；出路 Chatru 在 Chandra 河谷，经 Atal Tunnel（4,114 m）回 Manali 约 156 公里、5-6 小时。德里到 Manali 夜巴 12-14 小时。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Chika",
+        "altitudeM": 3078,
+        "water": "Rani 河支流，需过滤",
+        "condition": "草甸营地，牧草与灌木，夜间凉",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Balu ka Ghera",
+        "altitudeM": 3783,
+        "water": "Rani 河上游，冰冷，需过滤",
+        "condition": "河滩草地营地，夜间可至 0℃ 以下，无遮蔽",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Shea Goru",
+        "altitudeM": 3735,
+        "water": "融雪溪流",
+        "condition": "Lahaul 侧营地，风大、地表多碎石",
+        "hasLodge": false
+      },
+      {
+        "day": 4,
+        "name": "Chatru",
+        "altitudeM": 3350,
+        "water": "Chandra 河，泥沙多，需沉淀过滤",
+        "condition": "公路边小店与茶馆，可搭车",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Manali 是唯一补给点；Jobra 与 Chatru 只有小卖部（饼干、茶、方便面），Chika 以上无补给。",
+    "waterSources": "Rani 河及其支流、Shea Goru 的融雪溪、Chandra 河；上游可取但全线建议过滤，Chatru 的 Chandra 河水含大量冰川泥沙。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Balu ka Ghera 放弃翻垭口，原路退回 Chika–Jobra（1 天）",
+      "Shea Goru 直接下到 Chatru 公路（3-4 小时），可搭车",
+      "Chatru 有公路，经 Atal Tunnel 回 Manali",
+      "垭口雪崩风险高时改走 Jobra 原路"
+    ],
+    "nearestHospital": "Manali 镇内医院；重伤转 Kullu 或 Chandigarh",
+    "rescueNote": "垭口两侧无直升机起降条件，救援靠背夫与马匹下撤到 Jobra 或 Chatru 公路；保险需含 4,000 米以上徒步。",
+    "satelliteRequired": false,
+    "signalCoverage": "Jobra 以上基本无信号，垭口与 Shea Goru 无覆盖；Chatru 有微弱信号。"
+  },
+  "experience": {
+    "highlights": [
+      "一天之内从 Kullu 的森林草甸走进 Lahaul 的裸岩荒漠",
+      "Hampta Pass 垭口两侧的强烈地貌对比",
+      "Chandratal 月牙湖（行程常加一天）",
+      "经 Atal Tunnel 穿越 Rohtang 山体回 Manali"
+    ],
+    "photographySpots": [
+      "垭口回望 Kullu 侧的绿色河谷",
+      "Balu ka Ghera 的河滩与雪峰",
+      "Chandratal 湖岸",
+      "Shea Goru 的 Lahaul 荒漠谷"
+    ],
+    "gearEssential": [
+      "防水登山鞋",
+      "登山杖",
+      "0℃ 睡袋",
+      "防风硬壳",
+      "保暖中层",
+      "防晒"
+    ],
+    "suitableFor": [
+      "第一次走高海拔线的人",
+      "只有 5-6 天假",
+      "想体验地貌切换而非技术攀登"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Atal Bihari Vajpayee Institute of Mountaineering and Allied Sports, Manali",
+        "url": "https://abvimas.org/",
+        "site": "ABVIMAS（Government of Himachal Pradesh）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Himachal Pradesh — Incredible India",
+        "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh",
+        "site": "Ministry of Tourism, Government of India",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Manali — Incredible India",
+        "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/manali",
+        "site": "Ministry of Tourism, Government of India",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Kullu — Incredible India",
+        "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/kullu",
+        "site": "Ministry of Tourism, Government of India",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Rohtang Pass — Incredible India",
+        "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/manali/rohtang-pass",
+        "site": "Ministry of Tourism, Government of India",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Hampta Pass Trek — Itinerary, Altitude & Cost",
+        "url": "https://www.himalayanhikers.in/hampta-pass-trek/",
+        "site": "Himalayan Hikers",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Hampta Pass Trek Guide 2026: From Kullu's Green to Lahaul",
+        "url": "https://trekverse.in/blog/hampta-pass-trek-guide",
+        "site": "Trekverse",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Hampta Pass Trek 2026 — Manali Treks",
+        "url": "https://www.travelhimalayas.in/trekking/manali-treks/hampta-pass-trek.html",
+        "site": "Travel Himalayas",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "这条线的官方证据最薄：喜马偕尔邦旅游局（himachaltourism.gov.in）、邦森林部门（hpforest.nic.in）与 HPTDC 站点在本环境全部不可达，能用的官方来源只有马纳利的国家登山学院与 India Tourism 的邦/市/县页面，而它们都不描述 Hampta Pass 本身，也不给许可金额。里程有两种口径 23 km 与 26 km（同一家行程页前后不一致），取 26 km。垭口高度 4,270 m（两家）与 4,310 m（一家）并存，取 4,310 m 作为最高点并在 note 说明差异。营地海拔 Chika 3,078（或 3,100）、Balu ka Ghera 3,783（或 3,600）、Shea Goru 3,735，来源间有 100-200 米出入。",
+    "crowdLevel": "many",
+    "crowdNote": "印度最热门的 5 天商业线之一，6-9 月 Jobra 与 Chika 每天数百人，营地要抢位置；10 月明显清静。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "low",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.maxAltitudeM": "medium",
+      "permit.requirements": "low",
+      "permit.status": "low",
+      "logistics.camps": "medium"
+    },
+    "needsReview": true
+  }
+}

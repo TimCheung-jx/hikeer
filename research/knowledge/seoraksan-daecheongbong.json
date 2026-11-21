@@ -1,0 +1,247 @@
+{
+  "id": "seoraksan-daecheongbong",
+  "name": "雪嶽山 大青峰（오색 코스）",
+  "aliases": [
+    "Seoraksan Daecheongbong",
+    "설악산 대청봉",
+    "雪岳山",
+    "Osaek Course"
+  ],
+  "location": {
+    "regionGroup": "韩国",
+    "province": "강원특별자치도",
+    "area": "양양군 서면 오색리／속초시",
+    "startPoint": "남설악탐방지원센터（오색탐방지원센터, Osaek）",
+    "endPoint": "남설악탐방지원센터（오색탐방지원센터, Osaek）"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "오색에서 남설악 최단 코스로 대청봉 1,708m를 오르는 편도 5km"
+  },
+  "intensity": {
+    "distanceKm": 10,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 1,
+    "daysMax": 1,
+    "maxAltitudeM": 1708,
+    "difficulty": 3,
+    "difficultyRationale": "공식 코스 안내는 편도 5.0km·4시간, 왕복 10km·8시간. 급경사가 이어져 초보자 단독 산행은 권장되지 않는다.",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "okMonths": [
+      4,
+      7,
+      8,
+      11
+    ],
+    "closedMonths": [],
+    "note": "7〜8월 장마·무더위, 12〜2월 설경이지만 결빙. 단풍은 10월 초."
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": "당일 산행은 별도 신청 없이 탐방로 입구에서 출입 기록 후 입산. 대피소 숙박 시 국립공원 예약시스템에서 사전 예약.",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "대피소 숙박 예약",
+        "mandatory": false,
+        "free": false,
+        "cost": null,
+        "where": "국립공원 예약시스템(reservation.knps.or.kr)",
+        "leadTime": null,
+        "materials": [
+          "예약자 정보",
+          "연락처"
+        ],
+        "ageLimit": null,
+        "note": "희운각·양폭·수렴동 등 대피소는 예약제. 당일 산행에는 불필요.",
+        "sourceUrl": "https://reservation.knps.or.kr/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "2026-11 시점, KNPS 코스 안내에 대청봉 코스 통제 공지 없음. 겨울철 결빙 구간 통제는 당일 공지 확인 필요.",
+    "statusSourceUrl": "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V012",
+    "note": "대청봉은 한국에서 세 번째로 높은 봉우리(1,708m)."
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 12,
+        "fromDay": 1,
+        "toMonth": 2,
+        "toDay": 28
+      },
+      "reason": "겨울철 결빙·강풍으로 대청봉 구간 통행 제한이 잦다.",
+      "sourceUrl": null,
+      "scope": "대청봉 정상부"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "장마와 집중호우로 계곡·탐방로가 통제될 수 있다.",
+      "sourceUrl": null,
+      "scope": "오색 코스 전 구간"
+    }
+  ],
+  "access": {
+    "nearestCity": "속초시",
+    "nearestAirport": "양양국제공항",
+    "driveHoursFromCity": 0.5,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "속초에서 오색까지 차로 약 30분. 오색탐방지원센터 주차장에서 출발. 대중교통은 속초→오색 버스."
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": null,
+        "name": "희운각대피소",
+        "altitudeM": null,
+        "water": null,
+        "condition": "예약제 대피소. 소공원 코스에서 이용.",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "오색 매표소 주변 상가. 탐방로 내 매점 없음.",
+    "waterSources": "미확인. 식수는 출발 전 확보.",
+    "lightPackPossible": null
+  },
+  "safety": {
+    "escapeRoutes": [
+      "오색 코스로 되돌아 하산",
+      "한계령 방향 서북능선으로 우회 하산"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "대청봉 정상은 강풍이 잦고 겨울 결빙 시 낙상 위험. 단독 산행 자제.",
+    "satelliteRequired": null,
+    "signalCoverage": "정상부 일부 통신 가능(미확인)."
+  },
+  "experience": {
+    "highlights": [
+      "대청봉 1,708m, 한국 제3봉",
+      "설악산 암릉과 동해 조망",
+      "10월 초 단풍"
+    ],
+    "photographySpots": [
+      "대청봉 정상 조망",
+      "오색 계곡",
+      "중청봉"
+    ],
+    "gearEssential": [
+      "등산화",
+      "스틱",
+      "방풍·방한복",
+      "헤드랜턴",
+      "식수"
+    ],
+    "suitableFor": [
+      "당일 8시간 산행이 가능한 사람"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "오색 대청봉코스",
+        "url": "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V012",
+        "site": "국립공원공단",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "백담 대청봉코스",
+        "url": "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V013",
+        "site": "국립공원공단",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "한계령 대청봉코스",
+        "url": "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V014",
+        "site": "국립공원공단",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "소공원 대청봉코스",
+        "url": "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V015",
+        "site": "국립공원공단",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "공룡능선 코스",
+        "url": "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V016",
+        "site": "국립공원공단",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "설악산에 오르다（속초시 관광）",
+        "url": "https://www.sokcho.go.kr/ct/tour/recommend/theme/seoraksan",
+        "site": "속초시",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "국립공원공단 포털",
+        "url": "https://www.knps.or.kr/portal/main.do",
+        "site": "국립공원공단",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "국립공원 예약시스템",
+        "url": "https://reservation.knps.or.kr/",
+        "site": "국립공원공단",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "설악산 대청봉 코스 비교",
+        "url": "https://pwkor.com/guides/seoraksan-daecheongbong-trail-comparison/",
+        "site": "pwkor",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "편도 5.0km·4시간, 왕복 10km·8시간은 KNPS 코스 안내 공식 값. 대청봉 1,708m는 KNPS 페이지에는 '한국 제3봉'만 있고 미터 표기가 없어 속초시 관광 페이지를 근거로 삼았다. 대피소 예약 규정은 KNPS 예약시스템 확인 필요.",
+    "crowdLevel": "many",
+    "crowdNote": "주말·단풍철 오색 코스가 가장 붐빈다. 오전 일찍 출발 권장.",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "high",
+      "intensity.maxAltitudeM": "medium",
+      "permit.requirements": "low"
+    },
+    "needsReview": true
+  }
+}

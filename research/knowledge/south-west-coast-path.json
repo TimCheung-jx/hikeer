@@ -1,0 +1,267 @@
+{
+  "id": "south-west-coast-path",
+  "name": "西南海岸步道",
+  "aliases": [
+    "South West Coast Path",
+    "SWCP",
+    "South West Coast Path National Trail"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "英国·英格兰西南（萨默塞特/德文/康沃尔/多塞特）",
+    "area": "Minehead → South Haven Point（Poole Harbour 入口）",
+    "startPoint": "Minehead（萨默塞特）",
+    "endPoint": "South Haven Point（多塞特，Poole Harbour 入口）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "沿英格兰西南海岸线，从萨默塞特走到多塞特的千公里国家步道"
+  },
+  "intensity": {
+    "distanceKm": 1014,
+    "totalAscentM": 35000,
+    "totalDescentM": 35000,
+    "daysMin": 30,
+    "daysMax": 56,
+    "maxAltitudeM": null,
+    "difficulty": 3,
+    "difficultyRationale": "官方给出 630 英里（1,014 km）与「超过 115,000 英尺（35,000 m）的上升和下降」，相当于每公里都在反复上下海岸台地；难度不在技术地形，而在连续数周的累积爬升与天气暴露。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      9
+    ],
+    "okMonths": [
+      4,
+      7,
+      8,
+      10
+    ],
+    "closedMonths": [],
+    "note": "官方明确「全年开放」。7-8 月为英国假期高峰，热门段（St Ives、Lizard、Jurassic Coast）住宿紧张；冬季风暴会冲毁部分崖边路段并临时改线。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": null,
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "河口渡轮（estuary ferries）",
+        "mandatory": true,
+        "free": false,
+        "cost": null,
+        "where": "Padstow、Hayle、St Ives、Fowey、Dart、Salcombe/Kingsbridge 等河口",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "官方说明步道需乘多趟渡轮跨越河口，无桥可绕（部分可绕行但大幅增加里程）；渡轮受潮汐、季节与天气影响，出发前需查当日班次。",
+        "sourceUrl": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/south-west-coast-path-national-trail"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，GOV.UK 国家步道页面标注全年开放，未见全线封闭公告；局部崖边塌方改线以 National Trails 与地方议会通告为准。",
+    "statusSourceUrl": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/south-west-coast-path-national-trail",
+    "note": "无需许可或通行证；实际约束是渡轮班次、潮汐与旺季住宿。"
+  },
+  "windows": [],
+  "access": {
+    "nearestCity": "Exeter（埃克塞特）",
+    "nearestAirport": "Exeter（EXT）或 Bristol（BRS）",
+    "driveHoursFromCity": 1,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Minehead 有 First Bus 28 路连接 Taunton（含火车站）；终点 South Haven Point 需从 Poole 乘渡轮/巴士接驳。沿线城镇密集，可分段乘火车（Exeter、Plymouth、Penzance、Truro）。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 7,
+        "name": "Westward Ho!（比迪福德附近）",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（第 1 段 87 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 14,
+        "name": "Padstow",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（第 2 段 78 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 20,
+        "name": "St Ives",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（第 3 段 66 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 26,
+        "name": "The Lizard",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（第 4 段 69 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 32,
+        "name": "Par",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（第 5 段 72 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 39,
+        "name": "Torcross",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（第 6 段 94 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 45,
+        "name": "Seaton",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（第 7 段 72 mi）",
+        "hasLodge": null
+      },
+      {
+        "day": 52,
+        "name": "South Haven Point",
+        "altitudeM": null,
+        "water": null,
+        "condition": "官方分段终点（第 8 段 92 mi）",
+        "hasLodge": null
+      }
+    ],
+    "resupplyPoints": "几乎每天经过村镇：Minehead、Ilfracombe、Bideford、Padstow、Newquay、St Ives、Penzance、Falmouth、Plymouth、Dartmouth、Exmouth、Weymouth、Swanage、Poole；超市与药房密集，无需背多日粮。",
+    "waterSources": "村镇有公共饮水点与咖啡馆；崖顶段补给点间距可达 10-15 km，夏季需自带 1-2 L。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "全线紧邻 A39/A30/A38 走廊，任一村镇可乘公交或火车撤离",
+      "Plymouth、Penzance、Truro、Exeter 有大型医院",
+      "涨潮与风暴期间崖边小径可能封闭，按地方议会改线绕行公路"
+    ],
+    "nearestHospital": "Plymouth（Derriford）、Truro（Royal Cornwall）、Exeter（RD&E）为主要医院。",
+    "rescueNote": "海岸救援由 HM Coastguard 负责，紧急电话 999/112；崖边坠落与涨潮困人是主要事故类型，独行者应告知行程。",
+    "satelliteRequired": false,
+    "signalCoverage": "村镇覆盖良好；个别深峡与崖下段无信号。"
+  },
+  "experience": {
+    "highlights": [
+      "侏罗纪海岸（Jurassic Coast）世界遗产段",
+      "康沃尔花岗岩悬崖与渔村",
+      "Exmoor 与北德文海岸的崖顶荒原"
+    ],
+    "photographySpots": [
+      "Durdle Door 海拱",
+      "Land's End 与 Longships 灯塔",
+      "St Ives 海湾",
+      "Lizard Point 最南端"
+    ],
+    "gearEssential": [
+      "防水鞋（防滑底）",
+      "硬壳与雨裤",
+      "登山杖",
+      "防晒",
+      "潮汐表/离线地图"
+    ],
+    "suitableFor": [
+      "长距离徒步者",
+      "分段完成的休假型徒步者",
+      "喜欢海岸线风景的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "South West Coast Path National Trail — GOV.UK（Defra/Natural England）",
+        "url": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/south-west-coast-path-national-trail",
+        "site": "gov.uk（英国政府）",
+        "type": "官方公告",
+        "publishedAt": "2026-06-24",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "South West Coast Path — National Trails",
+        "url": "https://www.nationaltrail.co.uk/en_GB/trails/south-west-coast-path/",
+        "site": "nationaltrail.co.uk（英格兰国家步道官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "South West Coast Path — Trail Information & Map",
+        "url": "https://www.nationaltrail.co.uk/en_GB/trails/south-west-coast-path/trail-information/",
+        "site": "nationaltrail.co.uk（英格兰国家步道官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "South West Coast Path Association",
+        "url": "https://www.southwestcoastpath.org.uk/",
+        "site": "southwestcoastpath.org.uk（步道官方协会）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Exmoor National Park — 步道与海岸段",
+        "url": "https://www.exmoor-nationalpark.gov.uk/",
+        "site": "exmoor-nationalpark.gov.uk（埃克斯穆尔国家公园官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "South West Coast Path — LDWA Long Distance Paths",
+        "url": "https://www.ldwa.org.uk/",
+        "site": "ldwa.org.uk（英国长距离徒步者协会）",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "South West Coast Path — Ordnance Survey 地图",
+        "url": "https://www.ordnancesurvey.co.uk/",
+        "site": "ordnancesurvey.co.uk（英国国家测绘局）",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "South West Coast Path — Komoot",
+        "url": "https://www.komoot.com/",
+        "site": "komoot.com",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "距离、爬升与天数均取自 GOV.UK 国家步道页面（2026-06-24 发布）：630 英里/1,014 km、>115,000 英尺/35,000 m 的上升与下降、官方称「约 30 至 56 天」并给出 52 天分段行程（本条目 camps 的天数即按该分段的 7/7/6/6/6/7/6/7 天累加）。最高海拔官方未公布（全线沿海，最高点仅在崖顶），留 null。渡轮为强制约束，官方明确列出。southwestcoastpath.org.uk 在本次抓取中被 Cloudflare 拦截（403），仅作机构级来源。逐日海拔分解未采集。",
+    "crowdLevel": "moderate",
+    "crowdNote": "热门段（St Ives、Lizard、Durdle Door）7-8 月人流密集；西段 Exmoor 与北德文相对清静。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.maxAltitudeM": "low",
+      "logistics.camps": "medium",
+      "season.bestMonths": "medium"
+    },
+    "needsReview": true
+  }
+}
