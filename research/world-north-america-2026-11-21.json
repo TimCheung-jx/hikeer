@@ -1,0 +1,1891 @@
+{
+  "routes": [
+    {
+      "id": "long-trail",
+      "name": "佛蒙特长径",
+      "aliases": ["Long Trail", "LT", "Vermont Long Trail", "End-to-End"],
+      "location": {
+        "regionGroup": "北美",
+        "province": "美国·佛蒙特州",
+        "area": "绿山山脉（Green Mountains）纵贯，加拿大边境至马萨诸塞州界",
+        "startPoint": "Journey's End（加拿大边境，Jay Peak 以北）",
+        "endPoint": "马萨诸塞州界（Williamstown, MA 以北）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "美国最老的长距步道，纵贯佛蒙特绿山 272 英里，70 余座免费木屋接力。"
+      },
+      "intensity": {
+        "distanceKm": 437.7,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 20,
+        "daysMax": 30,
+        "maxAltitudeM": 1339,
+        "difficulty": 4,
+        "difficultyRationale": "全程 272 英里，需背负 3–5 天补给连续行走；单日爬升常达 300–600m，Mansfield 与 Camel's Hump 段为裸露岩石路面，雨天湿滑。无技术攀爬，但耐力、负重与自理要求高。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Journey's End / Jay Camp",
+          "note": "北端起点，首日多为林间缓升；营地海拔官网未公布。"
+        },
+        {
+          "day": 8,
+          "campAltM": null,
+          "maxAltM": 1339,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Taft Lodge（Mansfield 南麓）",
+          "note": "翻越佛蒙特最高点 Mount Mansfield（1,339m）；该区 2,500 英尺以上禁帐篷与吊床。"
+        },
+        {
+          "day": 12,
+          "campAltM": null,
+          "maxAltM": 1244,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Montclair Glen Lodge",
+          "note": "Camel's Hump 裸露山脊，风雨暴露，需留意雷暴。"
+        },
+        {
+          "day": 17,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Stratton Pond Shelter",
+          "note": "南段与 Appalachian Trail 重合，庇护所与营地通常更挤。"
+        },
+        {
+          "day": 21,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Seth Warner Shelter",
+          "note": "接近马萨诸塞州界，最后一段以林间下撤为主。"
+        }
+      ],
+      "season": {
+        "bestMonths": [7, 8, 9],
+        "okMonths": [6, 10],
+        "closedMonths": [],
+        "note": "GMC 推荐 7/8/9 月出发；6 月仍可能有残雪且黑蝇最凶，10 月起进入冬季条件。10 月–次年 3 月不建议全线穿越，4–5 月 mud season 部分路段可被土地管理者关闭（官方未给固定起止日）。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": "全线无需许可或预约，70 处免费营地先到先得。穿越 Green Mountain National Forest 等联邦土地时须遵守当地储粮与露营规定；私有地段须按地役权通行。",
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "requirements": [
+          {
+            "name": "熊罐（GMNF 段）",
+            "mandatory": true,
+            "free": true,
+            "cost": "自备；GMC 提供免费借用",
+            "where": "Green Mountain National Forest 内过夜",
+            "leadTime": null,
+            "materials": ["IGBC 认证熊罐"],
+            "ageLimit": null,
+            "note": "联邦土地内强制使用合规储粮容器；黑熊在全线常见。",
+            "sourceUrl": "https://www.greenmountainclub.org/the-long-trail/overnight-accommodations/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-21 无全线封闭：mud season 已于 2026-05-22 结束；Cooper Lodge（LT/AT mile 97.3）自 2026-11-20 起关闭，属单一庇护所事件；Big Branch 吊桥已于 2026-11-04 重开。",
+        "statusSourceUrl": "https://greenmountainclub.org/trail-updates/",
+        "note": "营地免费但不可预订；部分路段穿越私人土地，须沿白色 blaze 行走。"
+      },
+      "windows": [
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 4,
+            "fromDay": 15,
+            "toMonth": 5,
+            "toDay": 21
+          },
+          "reason": "mud season：佛蒙特州 FPR 称约为融雪至阵亡将士纪念日的 6 周，土地管理者可关闭步道以防侵蚀；GMC 2026 季于 5/22 开放。官方未公布固定起止日，此处为按 2026 年公告的近似区间。",
+          "sourceUrl": "https://fpr.vermont.gov/recreation/mud-season",
+          "scope": "全线，尤其高海拔与陡坡路段"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 10,
+            "fromDay": 1,
+            "toMonth": 3,
+            "toDay": 31
+          },
+          "reason": "冬季条件：GMC 明确不建议 10 月–次年 3 月进行全线穿越（积雪、结冰、日照短、设施关闭）。",
+          "sourceUrl": "https://www.greenmountainclub.org/the-long-trail/overnight-accommodations/",
+          "scope": "全线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "dates",
+            "from": "2026-11-20",
+            "to": null
+          },
+          "reason": "Cooper Lodge（LT/AT mile 97.3，Killington Peak 支线以北）自 2026-11-20 起对公众关闭，未来管理方案待 GMC 与佛蒙特州 FPR 评估。",
+          "sourceUrl": "https://greenmountainclub.org/trail-updates/",
+          "scope": "Killington Peak 以北路段"
+        }
+      ],
+      "access": {
+        "nearestCity": "Burlington, VT",
+        "nearestAirport": "Burlington International Airport (BTV)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "南北端相距约 4 小时车程，多数人安排两端接驳。南端可经 US-7 至 Williamstown 一带，北端经 VT-242/VT-118 至 Journey's End；沿途公路交叉口多，便于分段进出。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Jay Camp",
+            "altitudeM": null,
+            "water": "附近溪流，需处理",
+            "condition": "三面木棚/ tent site，先到先得",
+            "hasLodge": true
+          },
+          {
+            "day": 8,
+            "name": "Taft Lodge",
+            "altitudeM": null,
+            "water": "季节性水源",
+            "condition": "Mansfield 南麓木屋，2026-09-02 重开；该区禁帐篷",
+            "hasLodge": true
+          },
+          {
+            "day": 12,
+            "name": "Montclair Glen Lodge",
+            "altitudeM": null,
+            "water": "附近溪流",
+            "condition": "Camel's Hump 西侧木屋",
+            "hasLodge": true
+          },
+          {
+            "day": 17,
+            "name": "Stratton Pond Shelter",
+            "altitudeM": null,
+            "water": "Stratton Pond（需处理）",
+            "condition": "热门营地，夏季较挤",
+            "hasLodge": true
+          },
+          {
+            "day": 21,
+            "name": "Seth Warner Shelter",
+            "altitudeM": null,
+            "water": "附近溪流",
+            "condition": "南段与 AT 共用",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Bennington、Manchester、Killington/Rutland、Waitsfield、Waterbury、Stowe、Johnson 等城镇均可补给；多数人每次带 3–5 天食物。上述营地为按 21 天完成的示意节点，非官方日程。",
+        "waterSources": "天然溪流与泉水为主，庇护所附近多有水源；旱季高处水源不稳定，建议保持 1–2L 余量并全程过滤。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "VT Route 4 / Sherburne Pass（Killington 附近）",
+          "VT Route 108 / Smugglers' Notch（Mansfield 北侧）",
+          "Lincoln Gap Road",
+          "Appalachian Gap / VT Route 17",
+          "VT Route 2（Jonesville）",
+          "VT Route 15（Johnson）"
+        ],
+        "nearestHospital": "University of Vermont Medical Center, Burlington",
+        "rescueNote": "搜救由佛蒙特州警与地方救援队承担；多数路段可在 1 天内下撤至公路交叉口。山脊与深谷基本无手机信号，独自徒步建议携带卫星通讯器。",
+        "satelliteRequired": false,
+        "signalCoverage": "城镇与谷地有 4G，山脊、垭口与深谷基本无信号"
+      },
+      "experience": {
+        "highlights": [
+          "Mount Mansfield 山顶（1,339m，佛蒙特最高点）",
+          "Camel's Hump 裸露山脊与 360° 视野",
+          "Stratton Pond 清晨倒影",
+          "北美最老长距步道的白色 blaze 传统与木屋文化"
+        ],
+        "photographySpots": [
+          "Mansfield 崖壁（Sunset Ridge 方向）",
+          "Camel's Hump 南脊",
+          "Stratton Pond 湖畔",
+          "Jay Peak 北望加拿大边境"
+        ],
+        "gearEssential": [
+          "IGBC 认证熊罐",
+          "防水靴与备换袜",
+          "3–5 天食物",
+          "净水器/滤水器",
+          "6 月防黑蝇头网"
+        ],
+        "suitableFor": [
+          "有 1–2 周负重徒步经验者",
+          "偏好木屋网络与成熟补给的长距离徒步者",
+          "可自理补给与接驳的独立徒步者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "The Long Trail",
+            "url": "https://greenmountainclub.org/hike/the-long-trail/",
+            "site": "Green Mountain Club",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Thru-Hiking the Long Trail",
+            "url": "https://www.greenmountainclub.org/the-long-trail/overnight-accommodations/",
+            "site": "Green Mountain Club",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Hiking Season 2026 Begins",
+            "url": "https://greenmountainclub.org/hiking-season-2026-begins/",
+            "site": "Green Mountain Club",
+            "type": "官方公告",
+            "publishedAt": "2026-05-19",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Trail Updates",
+            "url": "https://greenmountainclub.org/trail-updates/",
+            "site": "Green Mountain Club",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mud Season",
+            "url": "https://fpr.vermont.gov/recreation/mud-season",
+            "site": "Vermont Department of Forests, Parks and Recreation",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Thru-Hiking the Appalachian Trail",
+            "url": "https://appalachiantrail.org/explore/hike-the-a-t/thru-hiking/",
+            "site": "Appalachian Trail Conservancy",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "TrailFinder",
+            "url": "https://www.trailfinder.info/",
+            "site": "TrailFinder",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Green Mountain Club",
+            "url": "https://greenmountainclub.org/",
+            "site": "Green Mountain Club",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "距离取 GMC 官方 272 英里（437.7km）。天数存在官方内部差异：thru-hiking 页写平均 21–25 天，FAQ 写 20–30 天，本条目取 20–30 天并保留区间。庇护所数量官网两处分别写 70 与 72，本条目未写具体数字。mud season 官方只给「融雪至阵亡将士纪念日约 6 周」，无固定日期，window 中的 4/15–5/21 是按 2026 年 GMC 5/22 开季推算的近似值，已在 reason 中说明。累计爬升与营地海拔官网未公布，均留 null；altitudeProfile 的日程为示意节点。",
+        "crowdLevel": "moderate",
+        "crowdNote": "每年约 300 人完成全线；南段与 AT 重合，7–8 月庇护所较挤，北段相对清静。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "high",
+          "intensity.daysMin": "medium",
+          "intensity.totalAscentM": "low",
+          "season.bestMonths": "high",
+          "permit.status": "high",
+          "windows": "medium",
+          "altitudeProfile": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "tahoe-rim-trail",
+      "name": "太浩湖环湖步道",
+      "aliases": ["Tahoe Rim Trail", "TRT"],
+      "location": {
+        "regionGroup": "北美",
+        "province": "美国·加利福尼亚州 / 内华达州",
+        "area": "太浩湖盆地（Lake Tahoe Basin）环线",
+        "startPoint": "Tahoe City（常用起点/终点）",
+        "endPoint": "Tahoe City（环线闭合）"
+      },
+      "trail": {
+        "type": "环线",
+        "summary": "绕太浩湖盆地一周的高海拔环线，Desolation 荒野是唯一需许可的路段。"
+      },
+      "intensity": {
+        "distanceKm": 265.5,
+        "totalAscentM": 7437,
+        "totalDescentM": 7437,
+        "daysMin": 15,
+        "daysMax": 20,
+        "maxAltitudeM": 3151,
+        "difficulty": 3,
+        "difficultyRationale": "全程约 165 英里、累计升降 24,400 英尺（约 7,437m），日爬升可达 1,000m 以上；路径多为成熟单轨，但高海拔雪况、雷暴与东岸缺水增加难度。无技术路段。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Tahoe City 一带",
+          "note": "湖北岸起点，海拔约 1,900m；营地海拔官网未逐点公布。"
+        },
+        {
+          "day": 5,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Watson Lake",
+          "note": "仅限指定营地扎营；东岸段无全年水源。"
+        },
+        {
+          "day": 9,
+          "campAltM": null,
+          "maxAltM": 3151,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Relay Peak 一带",
+          "note": "全线最高点 Relay Peak 10,338 ft / 3,151m。"
+        },
+        {
+          "day": 13,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Marlette Peak 营地",
+          "note": "Nevada 州立公园段仅 Marlette Peak、Hobart、North Canyon 三处可扎营。"
+        }
+      ],
+      "season": {
+        "bestMonths": [7, 8, 9],
+        "okMonths": [6, 10],
+        "closedMonths": [],
+        "note": "官方无关闭月份，只有雪况：平均雪年 6 月底基本融雪，高海拔与北坡可拖到 7 月甚至 8 月初；夏季 highs 70s°F、lows 40s–50s°F，任何月份都可能下雪。多数人顺时针走。"
+      },
+      "permit": {
+        "required": true,
+        "types": ["Desolation Wilderness 过夜许可", "TRT Thru-Hike Overnight Permit（Zone 46）"],
+        "how": "全线仅 Desolation Wilderness 需许可。日间许可免费、各入口自填；过夜须在 recreation.gov（permit 233261）提前申请，可提前 6 个月。2026-03-20 起新增 TRT Thru-Hike 专属 Zone 46，走完整环线者须选此区。",
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "requirements": [
+          {
+            "name": "Desolation Wilderness 过夜许可",
+            "mandatory": true,
+            "free": false,
+            "cost": "成人第 1 晚 $5、第 2–14 晚每晚 $10；预订费 $6；≤12 岁免费",
+            "where": "recreation.gov，permit 233261",
+            "leadTime": "提前 6 个月",
+            "materials": ["许可证打印件", "硬式熊罐"],
+            "ageLimit": null,
+            "note": "配额季为 Memorial Day 前周五–9/30；每证最高 $100；取消 ≥8 天全退、≤7 天不退。",
+            "sourceUrl": "https://www.recreation.gov/permits/233261"
+          },
+          {
+            "name": "TRT Thru-Hike Overnight Permit（Zone 46）",
+            "mandatory": true,
+            "free": false,
+            "cost": "含于 Desolation 许可费用",
+            "where": "recreation.gov 233261，入口选 Echo Lakes 或 Richardson",
+            "leadTime": "许可可提前 14 天打印",
+            "materials": ["许可证", "硬式熊罐"],
+            "ageLimit": null,
+            "note": "每晚仅 10 名，最多在荒野内 2 晚；须在 PCT/TRT 走廊 300 英尺内扎营；Zone 33 Lake Aloha 禁扎营。",
+            "sourceUrl": "https://tahoerimtrail.org/regulations-permits/"
+          },
+          {
+            "name": "硬式熊罐",
+            "mandatory": true,
+            "free": false,
+            "cost": "自备或租借",
+            "where": "全线（2024-01 起强制）",
+            "leadTime": null,
+            "materials": ["硬式熊罐"],
+            "ageLimit": null,
+            "note": "软袋不被接受；违规可被开罚。",
+            "sourceUrl": "https://tahoerimtrail.org/regulations-permits/"
+          },
+          {
+            "name": "加州 Campfire Permit（炉具）",
+            "mandatory": true,
+            "free": true,
+            "cost": "免费",
+            "where": "readyforwildfire.org",
+            "leadTime": null,
+            "materials": ["Campfire Permit"],
+            "ageLimit": null,
+            "note": "气/液燃料炉需此证，年末过期；全线禁明火，木柴炉在 Tahoe 盆地被禁。",
+            "sourceUrl": "https://tahoerimtrail.org/regulations-permits/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-21 无封闭公告；冬季无正式关闭，但步道无标识、路标被雪埋，需自行导航。Desolation 配额季为 5 月下旬–9/30。",
+        "statusSourceUrl": "https://tahoerimtrail.org/regulations-permits/",
+        "note": "Nevada 州立公园段只能在 Marlette Peak、Hobart、North Canyon 三处扎营；Watson Lake 仅限营地；trailhead 禁扎营。"
+      },
+      "windows": [
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 5,
+            "fromDay": 22,
+            "toMonth": 9,
+            "toDay": 30
+          },
+          "reason": "Desolation Wilderness 配额季（Memorial Day 前周五–9/30），过夜须持配额许可；具体起始日随阵亡将士纪念日浮动。",
+          "sourceUrl": "https://www.recreation.gov/permits/233261",
+          "scope": "Desolation Wilderness 段（约全线 1/4）"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 5,
+            "toDay": 31
+          },
+          "reason": "冬季雪盖：路标被雪埋、步道无标识，需 GPS 与雪地经验；官方未设关闭日期，仅提示雪况。",
+          "sourceUrl": "https://tahoerimtrail.org/backpacking-thru-hiking/",
+          "scope": "全线，尤其高海拔与北坡"
+        }
+      ],
+      "access": {
+        "nearestCity": "South Lake Tahoe, CA / Truckee, CA",
+        "nearestAirport": "Reno–Tahoe International Airport (RNO)",
+        "driveHoursFromCity": 1,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "环线有 10 余个 trailhead（Echo Lakes、Barker Pass、Brockway、Spooner、Kingsbury、Mount Rose 等），可自驾分段进出；无环线公共交通。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Watson Lake",
+            "altitudeM": null,
+            "water": "湖水，需处理",
+            "condition": "仅限指定营地扎营",
+            "hasLodge": false
+          },
+          {
+            "day": 5,
+            "name": "Marlette Peak 营地",
+            "altitudeM": null,
+            "water": "季节性水源",
+            "condition": "Nevada 州立公园段三营地之一",
+            "hasLodge": false
+          },
+          {
+            "day": 7,
+            "name": "Hobart 营地",
+            "altitudeM": null,
+            "water": "附近溪流",
+            "condition": "Nevada 州立公园段三营地之一",
+            "hasLodge": false
+          },
+          {
+            "day": 9,
+            "name": "Gray Lake",
+            "altitudeM": null,
+            "water": "湖水，需处理",
+            "condition": "Desolation 区内，须持许可",
+            "hasLodge": false
+          },
+          {
+            "day": 11,
+            "name": "Middle Velma Lake",
+            "altitudeM": null,
+            "water": "湖水，需处理",
+            "condition": "Desolation 区内，须持许可",
+            "hasLodge": false
+          },
+          {
+            "day": 13,
+            "name": "Richardson Lake",
+            "altitudeM": null,
+            "water": "湖水，需处理",
+            "condition": "Desolation 区南入口附近",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "Tahoe City、South Lake Tahoe、Truckee、Incline Village 可补给；环线穿越公路多次，可安排中途补给，但需自行接驳。",
+        "waterSources": "湖泊与溪流为主，东岸与 Brockway 一带无全年水源；建议按 2–3L 容量并提前查水源状况，全程过滤。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Echo Lake / Echo Summit（US-50）",
+          "Barker Pass（Tahoe City 以北）",
+          "Brockway Summit（CA-267）",
+          "Spooner Summit（US-50）",
+          "Kingsbury Grade（NV-207）",
+          "Mount Rose Summit（NV-431）"
+        ],
+        "nearestHospital": "Barton Memorial Hospital, South Lake Tahoe",
+        "rescueNote": "沿线多处与公路相交，撤离相对容易；主要风险为高海拔雷暴、雪场残雪与东岸缺水。手机信号在荒野段大片不可靠。",
+        "satelliteRequired": false,
+        "signalCoverage": "环湖公路附近有信号，荒野与东岸大片无服务"
+      },
+      "experience": {
+        "highlights": [
+          "Relay Peak（3,151m）环视太浩湖全景",
+          "Desolation Wilderness 花岗岩湖群",
+          "Lake Aloha 浅蓝湖面（禁扎营，可日访）",
+          "Nevada 州立公园段湖岸视野"
+        ],
+        "photographySpots": [
+          "Relay Peak 日出",
+          "Lake Aloha 花岗岩倒影",
+          "Sand Harbor 湖湾（Nevada 段附近）",
+          "Marlette Lake 晨雾"
+        ],
+        "gearEssential": [
+          "硬式熊罐",
+          "净水器",
+          "防风防雨层",
+          "GPS/离线地图",
+          "防晒与 3L 水容量"
+        ],
+        "suitableFor": [
+          "有 1 周以上负重徒步经验者",
+          "希望环线穿越且补给点较多的高海拔徒步者",
+          "可自行安排分段接驳者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Thru-Hike the Tahoe Rim Trail",
+            "url": "https://tahoerimtrail.org/thru-hike/",
+            "site": "Tahoe Rim Trail Association",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Regulations & Permits",
+            "url": "https://tahoerimtrail.org/regulations-permits/",
+            "site": "Tahoe Rim Trail Association",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Backpacking & Thru-Hiking",
+            "url": "https://tahoerimtrail.org/backpacking-thru-hiking/",
+            "site": "Tahoe Rim Trail Association",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Thru Hiking the Tahoe Rim Trail（新闻稿）",
+            "url": "https://tahoerimtrail.org/wp-content/uploads/2024/04/Thru-Hiking-the-Tahoe-Rim-Trail.docx",
+            "site": "Tahoe Rim Trail Association",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Desolation Wilderness Overnight Permit",
+            "url": "https://www.recreation.gov/permits/233261",
+            "site": "Recreation.gov",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Lake Tahoe Nevada State Park",
+            "url": "https://parks.nv.gov/parks/lake-tahoe-nevada-state-park",
+            "site": "Nevada State Parks",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Eldorado National Forest",
+            "url": "https://www.fs.usda.gov/r05/eldorado",
+            "site": "USDA Forest Service",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Tahoe Rim Trail Association",
+            "url": "https://tahoerimtrail.org/",
+            "site": "Tahoe Rim Trail Association",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "距离取 TRTA 官方「环绕盆地约 165 英里」，thru-hiker 实走约 177 英里（含进出与绕行）；本条目用 265.5km，并在 altitudeProfile 与 note 保留 177 英里的说法。天数：TRTA 官网未公布自助徒步建议天数，只公布 15 天导览行程（日均 11.75 英里）；本条目 15–20 天是围绕该官方节奏的规划区间，非官方建议。爬升 7,437m 来自 TRTA 的 24,400 英尺累计升降。2026 年新增 Zone 46 限流 10 人/晚，是本线路最关键的许可变化，已单列为 requirement 与 window。",
+        "crowdLevel": "moderate",
+        "crowdNote": "夏季周末与 Desolation 入口较挤，Zone 46 每晚 10 人；东岸与南段相对清静。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.distanceKm": "high",
+          "intensity.totalAscentM": "high",
+          "intensity.daysMin": "medium",
+          "intensity.maxAltitudeM": "high",
+          "permit.requirements": "high",
+          "windows": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "timberline-trail",
+      "name": "木线步道",
+      "aliases": ["Timberline Trail", "Timberline Trail #600", "Mt Hood Loop"],
+      "location": {
+        "regionGroup": "北美",
+        "province": "美国·俄勒冈州",
+        "area": "胡德山（Mount Hood）环线，Mount Hood Wilderness",
+        "startPoint": "Timberline Lodge（常用起点/终点）",
+        "endPoint": "Timberline Lodge（环线闭合）"
+      },
+      "trail": {
+        "type": "环线",
+        "summary": "绕胡德山一周的经典高山环线，冰川溪渡涉与 Eliot 改线段是主要难点。"
+      },
+      "intensity": {
+        "distanceKm": 61.2,
+        "totalAscentM": 3048,
+        "totalDescentM": 3048,
+        "daysMin": 3,
+        "daysMax": 4,
+        "maxAltitudeM": 2236,
+        "difficulty": 4,
+        "difficultyRationale": "环线 38 英里、累计升降约 10,000 英尺（3,048m），多为高山草甸与碎石坡；Eliot Branch 等冰川溪无桥，融雪期渡涉是主要客观风险。路径清晰但暴露于天气变化。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": 1817,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Timberline Lodge",
+          "note": "起点海拔约 5,960 ft / 1,817m；首日多为草甸缓升。"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Elk Cove",
+          "note": "北坡草甸营地，水源充足。"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Cloud Cap",
+          "note": "东北侧历史客栈附近；Eliot Branch 渡口约在 mile 23.8。"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": 2236,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Ramona Falls",
+          "note": "最高点约 7,336 ft / 2,236m；末段经 Ramona Falls 返回。"
+        }
+      ],
+      "season": {
+        "bestMonths": [7, 8, 9],
+        "okMonths": [6, 10],
+        "closedMonths": [],
+        "note": "官方无关闭月份。7 月底–8 月初野花最佳；早夏（6 月–7 月中）残雪与冰川溪高水位，晚夏前多数溪流需涉水；10 月起降雪。冬季公路与 trailhead 受雪况限制，需 Sno-Park 许可。"
+      },
+      "permit": {
+        "required": true,
+        "types": ["免费自助荒野许可（Mt Hood Wilderness）"],
+        "how": "进入 Mount Hood Wilderness 需在 trailhead 自助填写免费荒野许可（self-issued），无需抽签或预约；部分 trailhead 停车需 NW Forest Pass。",
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "requirements": [
+          {
+            "name": "自助荒野许可",
+            "mandatory": true,
+            "free": true,
+            "cost": "$0",
+            "where": "Timberline Lodge、Cloud Cap、Ramona Falls 等主要 trailhead",
+            "leadTime": null,
+            "materials": ["许可表格（现场填写）"],
+            "ageLimit": null,
+            "note": "WTA 与商业攻略均称为免费自助、无抽签/预约/费用；USFS 官网未逐条列出 Timberline 的许可要求。",
+            "sourceUrl": "https://www.wta.org/go-hiking/hikes/timberline-trail"
+          },
+          {
+            "name": "NW Forest Pass（停车）",
+            "mandatory": false,
+            "free": false,
+            "cost": "$5/日 或 $30/年",
+            "where": "适用的 USFS trailhead",
+            "leadTime": null,
+            "materials": ["Pass 或日票"],
+            "ageLimit": null,
+            "note": "部分入口需；11/1–4/30 另需 ODOT Sno-Park 许可。",
+            "sourceUrl": "https://www.fs.usda.gov/r06/mthood/alerts"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-21，Mt Hood National Forest 的火情封闭（Grasshopper、Austin、Eagle Creek）均不涉及 Timberline 本体；未见步道关闭公告。Tamanawas Falls 关闭至 3/31，与环线无关。",
+        "statusSourceUrl": "https://www.fs.usda.gov/r06/mthood/alerts",
+        "note": "荒野内营地多但需遵守 200 英尺离水/离径规定；周末日行者多，过夜相对清静。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "Eliot Branch 无桥冰川渡口：融雪期水深流急，建议上午通过；水位过高时应绕行或改期。",
+          "sourceUrl": "https://guidepole.com/guides/timberline-trail-mount-hood",
+          "scope": "Eliot Branch 渡口（约 mile 23.8，海拔约 6,000 ft）"
+        },
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 4,
+            "toDay": 30
+          },
+          "reason": "ODOT Sno-Park 许可强制（11/1–4/30）；冬季公路与 trailhead 常因积雪受限。",
+          "sourceUrl": "https://www.fs.usda.gov/r06/mthood/alerts",
+          "scope": "Timberline Lodge / Cloud Cap 公路入口"
+        }
+      ],
+      "access": {
+        "nearestCity": "Government Camp, OR",
+        "nearestAirport": "Portland International Airport (PDX)",
+        "driveHoursFromCity": 1.5,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Timberline Lodge 位于 US-26 转 Timberline Road 尽头，距 Portland 约 1.5 小时；环线另有 Cloud Cap、Ramona Falls、Top Spur 等入口可分段进出。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Ramona Falls",
+            "altitudeM": null,
+            "water": "Sandy River 支流，需处理",
+            "condition": "瀑布附近营地，周末较挤",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Elk Cove",
+            "altitudeM": null,
+            "water": "溪流充足",
+            "condition": "北坡草甸营地",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Cloud Cap",
+            "altitudeM": null,
+            "water": "季节性水源",
+            "condition": "东北侧，近历史客栈；公路可达",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Cairn Basin",
+            "altitudeM": null,
+            "water": "溪流",
+            "condition": "高山花园营地，无遮蔽",
+            "hasLodge": false
+          },
+          {
+            "day": 4,
+            "name": "Paradise Park",
+            "altitudeM": null,
+            "water": "溪流",
+            "condition": "西南侧草甸，视野好",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "环线无中途补给；Government Camp 与 Timberline Lodge 可作起点补给。多数人 3–4 天全程自持。",
+        "waterSources": "冰川溪与季节泉为主；早夏水量大，晚夏部分溪流干涸，需按 2L 容量并过滤。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Timberline Lodge（起点，公路）",
+          "Cloud Cap Inn 公路",
+          "Ramona Falls Trailhead",
+          "Top Spur Trailhead",
+          "Bald Mountain / Lolo Pass Road"
+        ],
+        "nearestHospital": "Providence Hood River Memorial Hospital",
+        "rescueNote": "Clackamas 与 Hood River 县搜救队负责；Eliot 与 Sandy 冰川溪渡涉是主要事故点，无桥，水位高时勿强渡。山区天气变化快，雷暴时远离裸露山脊。",
+        "satelliteRequired": false,
+        "signalCoverage": "Timberline Lodge 与 US-26 沿线有信号，山脊与北坡断续"
+      },
+      "experience": {
+        "highlights": [
+          "Ramona Falls 玄武岩柱瀑布",
+          "Elk Cove 草甸与 Hood 北壁",
+          "Cairn Basin 高山花园",
+          "Eliot Branch 改线段与冰川地貌"
+        ],
+        "photographySpots": [
+          "Ramona Falls 正面",
+          "Elk Cove 日落",
+          "McNeil Point 俯瞰西坡",
+          "Cloud Cap 望 Hood 北脊"
+        ],
+        "gearEssential": [
+          "防水徒步鞋（渡溪后需速干）",
+          "登山杖",
+          "防风防雨层",
+          "净水器",
+          "离线地图/GPS"
+        ],
+        "suitableFor": [
+          "有 2–3 天负重徒步经验者",
+          "可接受无桥冰川溪渡涉的徒步者",
+          "想以较短假期完成经典高山环线者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mt. Hood Wilderness",
+            "url": "https://www.fs.usda.gov/r06/mthood/wilderness",
+            "site": "USDA Forest Service, Mt. Hood National Forest",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Alerts & Notices",
+            "url": "https://www.fs.usda.gov/r06/mthood/alerts",
+            "site": "USDA Forest Service, Mt. Hood National Forest",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Permits",
+            "url": "https://www.fs.usda.gov/r06/mthood/permits",
+            "site": "USDA Forest Service, Mt. Hood National Forest",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Timberline Trail",
+            "url": "https://www.wta.org/go-hiking/hikes/timberline-trail",
+            "site": "Washington Trails Association",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Timberline Trail (Mount Hood) Guide",
+            "url": "https://guidepole.com/guides/timberline-trail-mount-hood",
+            "site": "GuidePole",
+            "type": "商业俱乐部",
+            "publishedAt": "2026-09-22",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mount Hood Wilderness",
+            "url": "https://wilderness.net/visit-wilderness/?ID=374",
+            "site": "Wilderness.net",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Timberline Trail #600",
+            "url": "https://www.hikingproject.com/trail/7025318/timberline-trail-600",
+            "site": "Hiking Project",
+            "type": "地图/轨迹库",
+            "publishedAt": "2026-03-31",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mt. Hood National Forest",
+            "url": "https://www.fs.usda.gov/r06/mthood",
+            "site": "USDA Forest Service",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "距离存在三种口径：USFS 官网 38 英里（61.2km，本条目采用）、WTA 38.5 英里、商业攻略 41.5 英里（含改线绕行）。爬升官网未公布：WTA 计算 12,338 ft（约 3,761m），GuidePole 写约 10,000 ft（3,048m），本条目采用后者并标 low confidence；两者均为第三方计算，非官方数据。最高点取 WTA 的 7,336 ft。许可要求（免费自助）来自 WTA 与商业攻略，USFS 未在官网逐条列出，已在 requirement.note 说明。",
+        "crowdLevel": "many",
+        "crowdNote": "周末以日行者为主，Timberline Lodge 与 Ramona Falls 段最挤；过夜与工作日人少。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "high",
+          "intensity.totalAscentM": "low",
+          "intensity.maxAltitudeM": "medium",
+          "permit.required": "medium",
+          "permit.how": "low",
+          "windows": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "kalalau-trail",
+      "name": "卡拉劳步道",
+      "aliases": ["Kalalau Trail", "Nāpali Coast Trail"],
+      "location": {
+        "regionGroup": "北美",
+        "province": "美国·夏威夷州",
+        "area": "考艾岛北岸 Nāpali Coast State Wilderness Park",
+        "startPoint": "Kēʻē Beach / Hāʻena State Park",
+        "endPoint": "Kalalau Beach（11 英里处）"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "夏威夷最著名的海岸悬崖步道，单程 11 英里，许可与限流极为严格。"
+      },
+      "intensity": {
+        "distanceKm": 17.7,
+        "totalAscentM": 244,
+        "totalDescentM": 244,
+        "daysMin": 1,
+        "daysMax": 2,
+        "maxAltitudeM": null,
+        "difficulty": 4,
+        "difficultyRationale": "单程 11 英里，官方累计爬升约 800 英尺，但路径狭窄、紧贴悬崖，红土湿滑；需多次渡溪，全程无补给、无水源、无信号。夏季湿热，负重后难度显著上升。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 17.7,
+          "ascentM": 244,
+          "campName": "Kalalau Beach",
+          "note": "单程 11 英里；Hanakoa 谷约 6 英里处可扎营，是常见的中途过夜点。最高海拔官网未公布。"
+        }
+      ],
+      "season": {
+        "bestMonths": [5, 6, 7, 8, 9],
+        "okMonths": [4, 10],
+        "closedMonths": [],
+        "note": "全年可走，但冬季（11–3 月）北涌浪与强降雨风险最高，Hanakāpīʻai 溪暴涨会阻断通行；夏季许可最紧张。官方未设季节性关闭月份，实际封闭取决于风暴与灾后修复。"
+      },
+      "permit": {
+        "required": true,
+        "types": ["Nāpali Coast 露营许可", "Hāʻena 入园/停车预约"],
+        "how": "越过 Hanakāpīʻai 谷必须持 Nāpali Coast State Wilderness Park 露营许可（最早提前 90 天，camping.ehawaii.gov，details 1692）；仅到 Hanakāpīʻai 海滩/瀑布则需 Hāʻena State Park 入园与停车预约（gohaena.com）。无许可者禁止一日往返 22 英里。",
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "requirements": [
+          {
+            "name": "Nāpali Coast 露营许可",
+            "mandatory": true,
+            "free": false,
+            "cost": "非居民 $35/晚/营位，居民 $25/晚/营位",
+            "where": "camping.ehawaii.gov（details 1692）",
+            "leadTime": "提前 90 天开放；最多 5 晚",
+            "materials": ["许可证", "与许可证一致的证件"],
+            "ageLimit": null,
+            "note": "全线仅 Hanakoa 与 Kalalau 两处可扎营，Hanakoa 停留计 1 晚；每证最多 4 人、不得换人；旺季常在数月前售罄。",
+            "sourceUrl": "https://dlnr.hawaii.gov/dsp/parks/kauai/napali-coast-state-wilderness-park/park-info/"
+          },
+          {
+            "name": "Hāʻena 入园与停车预约",
+            "mandatory": true,
+            "free": false,
+            "cost": "非居民入园 $5/人、停车 $10/车；居民免费",
+            "where": "gohaena.com",
+            "leadTime": "提前 30 天（过夜停车可提前 90 天）",
+            "materials": ["预约凭证", "匹配证件"],
+            "ageLimit": null,
+            "note": "持 Nāpali 露营许可者免入园预约，但仍须另购过夜停车；车位极少、常售罄。",
+            "sourceUrl": "https://dlnr.hawaii.gov/dsp/parks/kauai/haena-state-park/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "2026-11-02 恢复持证过夜露营与 Hanakāpīʻai 日间徒步（飓风 Nolo / Lowell 灾后）；Hāʻena State Park 2026-10-15 重开；日夜均需预约。考艾岛其他营地与州立公园仍关闭。",
+        "statusSourceUrl": "https://dlnr.hawaii.gov/dsp/important-park-notices/",
+        "note": "许可证仅发放至 Kalalau，但可同时在 Hanakoa 扎营；无饮用水、无垃圾收运，需全部带出。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 11,
+            "toDay": 30
+          },
+          "reason": "中太平洋飓风季（6–11 月）：暴雨可致溪水暴涨、步道冲毁与临时关闭。",
+          "sourceUrl": "https://www.nhc.noaa.gov/climo/",
+          "scope": "全线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 3,
+            "toDay": 31
+          },
+          "reason": "冬季北涌浪与强降雨：Hanakāpīʻai 渡溪风险最高，海岸段可能被浪打湿。",
+          "sourceUrl": "https://dlnr.hawaii.gov/dsp/hiking/kauai/kalalau-trail/",
+          "scope": "Hanakāpīʻai 渡溪与海岸暴露段"
+        }
+      ],
+      "access": {
+        "nearestCity": "Hanalei / Princeville, Kauaʻi",
+        "nearestAirport": "Līhuʻe Airport (LIH)",
+        "driveHoursFromCity": 1.5,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "经 Kūhiō Highway 至 Kēʻē Beach；停车须预约且车位极少。也可乘接驳车至 Hāʻena，或由船只送达 Kalalau（需另安排）。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Hanakoa 营地",
+            "altitudeM": null,
+            "water": "溪水，需处理",
+            "condition": "距起点约 6 英里，有堆肥厕所；停留计 1 晚",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Kalalau 营地",
+            "altitudeM": null,
+            "water": "溪水，需处理",
+            "condition": "距起点 11 英里，有堆肥厕所；最多 5 晚",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "无补给点；出发前在 Hanalei 或 Princeville 备齐全部食物与燃料，按人数×天数携带。",
+        "waterSources": "仅溪流，无饮用水；需过滤或化学处理，旱季上游水量小。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "无中途下撤路线；唯一出口为原路返回 Kēʻē Beach",
+          "紧急时可请求海岸警卫队/直升机撤离（需卫星通讯）"
+        ],
+        "nearestHospital": "Wilcox Medical Center, Līhuʻe",
+        "rescueNote": "全线无手机信号；救援依赖海岸警卫队与直升机，响应慢。主要风险为坠落、溪水暴涨、中暑与脱水。出发前告知行程并携带卫星通讯器。",
+        "satelliteRequired": true,
+        "signalCoverage": "全线无手机信号"
+      },
+      "experience": {
+        "highlights": [
+          "Hanakāpīʻai 海滩与瀑布",
+          "Crawler's Ledge 悬崖横切",
+          "Kalalau 谷与海滩日落",
+          "Nāpali 海岸 4,000 英尺海崖全景"
+        ],
+        "photographySpots": [
+          "Hanakāpīʻai 湾俯瞰",
+          "Crawler's Ledge 回望海岸线",
+          "Kalalau Beach 日落",
+          "Kalalau 谷内瀑布"
+        ],
+        "gearEssential": [
+          "3L 以上水容量",
+          "防滑徒步鞋",
+          "轻量雨衣",
+          "净水器/滤水器",
+          "卫星通讯器"
+        ],
+        "suitableFor": [
+          "有陡峭海岸路线经验者",
+          "可负重 2 天以上自持的徒步者",
+          "能接受无信号、无补给环境者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Kalalau Trail",
+            "url": "https://dlnr.hawaii.gov/dsp/hiking/kauai/kalalau-trail/",
+            "site": "Hawaiʻi Department of Land and Natural Resources, Division of State Parks",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Nāpali Coast State Wilderness Park – Park Info",
+            "url": "https://dlnr.hawaii.gov/dsp/parks/kauai/napali-coast-state-wilderness-park/park-info/",
+            "site": "Hawaiʻi DLNR, Division of State Parks",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Nāpali Coast State Wilderness Park",
+            "url": "https://dlnr.hawaii.gov/dsp/parks/kauai/napali-coast-state-wilderness-park/",
+            "site": "Hawaiʻi DLNR, Division of State Parks",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Hāʻena State Park",
+            "url": "https://dlnr.hawaii.gov/dsp/parks/kauai/haena-state-park/",
+            "site": "Hawaiʻi DLNR, Division of State Parks",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Important Park Notices",
+            "url": "https://dlnr.hawaii.gov/dsp/important-park-notices/",
+            "site": "Hawaiʻi DLNR, Division of State Parks",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "2026 Kalalau Campsites Being Offered for Walk-In Applicants",
+            "url": "https://dlnr.hawaii.gov/dsp/announcements/2026-kalalau-campsites-being-offered-for-walk-in-applicants/",
+            "site": "Hawaiʻi DLNR, Division of State Parks",
+            "type": "官方公告",
+            "publishedAt": "2026-05-13",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Go Hāʻena Reservations",
+            "url": "https://gohaena.com/",
+            "site": "Go Hāʻena",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Hawaiʻi Camping Reservation – Nāpali Coast",
+            "url": "https://camping.ehawaii.gov/camping/all,details,1692.html",
+            "site": "eHawaii.gov",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Tropical Cyclone Climatology",
+            "url": "https://www.nhc.noaa.gov/climo/",
+            "site": "NOAA National Hurricane Center",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "官方把步道写作「22 miles round trip」（单程 11 英里），本条目按单程 17.7km 记录并注明往返 22 英里。许可体系容易混淆：走到 Hanakāpīʻai 只需 Hāʻena 入园/停车预约；越过 Hanakāpīʻai 必须有 Nāpali 露营许可，且许可只发 Kalalau（可顺带在 Hanakoa 扎营）。费用与限流以 DLNR 2026 年公告为准；2026-05-13 公告正文把年份误写成 2025，但页面标题与发布日期均为 2026，已在 note 中标注。最高海拔官网未公布，留 null。",
+        "crowdLevel": "many",
+        "crowdNote": "Kalalau 营地常态 60 人/晚，夏季增开 20 人/晚；Hanakāpīʻai 日间游客多，越往里越清静。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.distanceKm": "high",
+          "intensity.daysMin": "high",
+          "intensity.maxAltitudeM": "low",
+          "permit.requirements": "high",
+          "permit.status": "high",
+          "windows": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "west-coast-trail",
+      "name": "西海岸步道",
+      "aliases": ["West Coast Trail", "WCT"],
+      "location": {
+        "regionGroup": "北美",
+        "province": "加拿大·不列颠哥伦比亚省",
+        "area": "温哥华岛西岸，Pacific Rim National Park Reserve",
+        "startPoint": "Pachena Bay（Bamfield 附近，北端）",
+        "endPoint": "Gordon River（Port Renfrew 附近，南端）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "加拿大最著名的海岸荒野穿越，75 公里梯子、缆车与深泥。"
+      },
+      "intensity": {
+        "distanceKm": 75,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 6,
+        "daysMax": 8,
+        "maxAltitudeM": null,
+        "difficulty": 5,
+        "difficultyRationale": "75 公里内需反复爬梯、拉绳下沟、踩深泥与涉溪，负重 6–8 天；潮汐与天气决定能否通过若干海岸段。每年 60–80 人重伤需撤离，官方定位为高难度荒野路线。",
+        "acclimatizationDays": null
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Thrasher Cove",
+          "note": "南端起步后第一处主要营地；海拔接近海平面，官网未公布具体数值。"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Carmanah 营地",
+          "note": "Carmanah Point 灯塔按 Superintendent Order 关闭，营地仍可使用。"
+        },
+        {
+          "day": 5,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Tsusiat Falls",
+          "note": "瀑布旁营地，取水方便，是常见的中段休息点。"
+        },
+        {
+          "day": 7,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Michigan Creek",
+          "note": "接近北端 Pachena Bay，最后一段多为林间平路。"
+        }
+      ],
+      "season": {
+        "bestMonths": [7, 8],
+        "okMonths": [5, 6, 9],
+        "closedMonths": [1, 2, 3, 4, 11, 12],
+        "note": "步道每年 5/1–9/30 开放且可预订，10/7–4/30 因持续强降雨、风暴、高潮与短日照关闭（10 月前一周仍可能开放）。5–6 月最湿，7–8 月相对稳定但仍有雨。"
+      },
+      "permit": {
+        "required": true,
+        "types": ["Backcountry Use Permit", "Orientation"],
+        "how": "100% 预订制，无 standby。2026 季预订于 2026-02-05 08:00 PT 开放，可订至出发前 2 天；出发前须在三个 Orientation Centre 之一参加简报。Parks Canada 按日限制过夜人数，具体数字未公布。",
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "requirements": [
+          {
+            "name": "WCT 过夜许可",
+            "mandatory": true,
+            "free": false,
+            "cost": "$208.50/人（含许可 $184.75 + Orientation $23.75）",
+            "where": "reservation.pc.gc.ca",
+            "leadTime": "2026-02-05 开放；最晚出发前 2 天",
+            "materials": ["许可证", "与许可证一致的证件"],
+            "ageLimit": "最低 6 岁；不建议 12 岁以下",
+            "note": "团队上限 10 人；取消 ≥21 天可退许可与 orientation（预订费不退）。",
+            "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/visit/tarifs-fees"
+          },
+          {
+            "name": "Orientation 简报",
+            "mandatory": true,
+            "free": false,
+            "cost": "含在 $208.50 内",
+            "where": "Pachena Bay、Gordon River、Nitinaht Village 三个 Orientation Centre",
+            "leadTime": "出发当日",
+            "materials": ["许可证"],
+            "ageLimit": null,
+            "note": "5/1–10/5 每日 9:00–16:00 开放。",
+            "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/SCO-WCT"
+          },
+          {
+            "name": "Gordon River / Nitinaht Narrows 渡轮",
+            "mandatory": true,
+            "free": false,
+            "cost": "各 $28/人",
+            "where": "现场或预订",
+            "leadTime": null,
+            "materials": ["现金/卡"],
+            "ageLimit": null,
+            "note": "Gordon River 渡轮 5/1–10/7 每日运行，首班 08:45；Nitinaht 水上的士每日 08:00 出、16:30 回。",
+            "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/visit/tarifs-fees"
+          },
+          {
+            "name": "国家公园门票",
+            "mandatory": true,
+            "free": false,
+            "cost": "另计；Discovery Pass 成人 $83.50/年",
+            "where": "Parks Canada",
+            "leadTime": null,
+            "materials": ["门票/年票"],
+            "ageLimit": null,
+            "note": "走 WCT 另需有效的 park entry pass。",
+            "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/visit/tarifs-fees"
+          }
+        ],
+        "status": "seasonal_closed",
+        "statusNote": "2026 季（5/1–9/30）已结束；步道按惯例于 10/7–4/30 关闭。2027 季预订开放日期官网未公布。",
+        "statusSourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/SCO-WCT",
+        "note": "三个出入口：Pachena Bay（北）、Balaats’adt / Nitinaht Village（中，可缩短数天）、Gordon River（南）。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 10,
+            "fromDay": 7,
+            "toMonth": 4,
+            "toDay": 30
+          },
+          "reason": "年度关闭：持续强降雨、风暴、高潮与短日照使步道无法安全通行。",
+          "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/SCO-WCT",
+          "scope": "全线"
+        },
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 5,
+            "fromDay": 1,
+            "toMonth": 9,
+            "toDay": 30
+          },
+          "reason": "开放季仅限持许可者进入，100% 预订制、无 standby；须参加 Orientation。",
+          "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/SCO-WCT",
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Port Renfrew / Bamfield, BC",
+        "nearestAirport": "Victoria International Airport (YYJ)",
+        "driveHoursFromCity": 2,
+        "selfDriveOk": true,
+        "charterNeeded": true,
+        "note": "Gordon River 入口距 Victoria 约 2 小时；Bamfield 经 logging road 自 Port Alberni 约 2 小时、自 Duncan 约 2.5 小时。两端接驳需预订 shuttle 或水上飞机，trailhead 停车不设看守。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Thrasher Cove",
+            "altitudeM": null,
+            "water": "溪流，需处理",
+            "condition": "南端首营地，需看潮汐",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Camper Bay",
+            "altitudeM": null,
+            "water": "溪流",
+            "condition": "梯子与缆车密集段之后",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Carmanah 营地",
+            "altitudeM": null,
+            "water": "溪流",
+            "condition": "近 Carmanah Point 灯塔（灯塔关闭）",
+            "hasLodge": false
+          },
+          {
+            "day": 4,
+            "name": "Walbran 营地",
+            "altitudeM": null,
+            "water": "溪流",
+            "condition": "中段，常见泥泞",
+            "hasLodge": false
+          },
+          {
+            "day": 5,
+            "name": "Tsusiat Falls",
+            "altitudeM": null,
+            "water": "瀑布与溪流",
+            "condition": "热门营地，取水方便",
+            "hasLodge": false
+          },
+          {
+            "day": 6,
+            "name": "Michigan Creek",
+            "altitudeM": null,
+            "water": "溪流",
+            "condition": "近北端，最后一段林间平路",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "无中途补给；Pachena Bay 与 Gordon River 有少量装备/食物，Nitinaht Village 有小卖部（季节性）。全程需背负 6–8 天食物。",
+        "waterSources": "溪流与瀑布众多，但部分含单宁呈茶色；全线需过滤或煮沸。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Pachena Bay（北端，公路）",
+          "Nitinaht Village（中段，公路/水路）",
+          "Gordon River（南端，公路）",
+          "海上撤离（船或直升机，需天气窗口）"
+        ],
+        "nearestHospital": "Victoria General Hospital（重伤后送）",
+        "rescueNote": "每年 60–80 人重伤需撤离；无公路横穿，撤离依赖船或直升机，天气差时延迟。潮汐表与渡口时间必须提前核对。",
+        "satelliteRequired": true,
+        "signalCoverage": "仅极少数位置有信号；Pachena Bay 与 Nitinaht Village trailhead 均无信号"
+      },
+      "experience": {
+        "highlights": [
+          "Carmanah 巨杉与海岸线",
+          "Tsusiat Falls 瀑布营地",
+          "Nitinaht Narrows 独木舟渡口",
+          "100+ 木梯与人力缆车的历史路段"
+        ],
+        "photographySpots": [
+          "Carmanah Point 海崖",
+          "Tsusiat Falls 日落",
+          "Nitinaht Narrows 渡口",
+          "Pachena Bay 潮间带"
+        ],
+        "gearEssential": [
+          "防水袋与防水外套",
+          "登山杖",
+          "潮汐表",
+          "炉具与燃料",
+          "卫星通讯器",
+          "熊喷雾（每组至少 1 罐）"
+        ],
+        "suitableFor": [
+          "有 5 天以上负重海岸/山地经验者",
+          "能接受连续降雨与泥泞的徒步者",
+          "可提前数月规划许可与接驳者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "West Coast Trail",
+            "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/SCO-WCT",
+            "site": "Parks Canada, Pacific Rim National Park Reserve",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Fees – Pacific Rim National Park Reserve",
+            "url": "https://parks.canada.ca/pn-np/bc/pacificrim/visit/tarifs-fees",
+            "site": "Parks Canada",
+            "type": "景区/管理方",
+            "publishedAt": "2025-12-03",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Pacific Rim National Park Reserve",
+            "url": "https://parks.canada.ca/pn-np/bc/pacificrim",
+            "site": "Parks Canada",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Activities – Pacific Rim",
+            "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ",
+            "site": "Parks Canada",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Camping – Pacific Rim",
+            "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/camping",
+            "site": "Parks Canada",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Parks Canada Reservation Service",
+            "url": "https://reservation.pc.gc.ca/",
+            "site": "Parks Canada",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "BC Ferries",
+            "url": "https://www.bcferries.com/",
+            "site": "BC Ferries",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Tourism Vancouver Island",
+            "url": "https://www.tourismvancouverisland.com/",
+            "site": "Tourism Vancouver Island",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "距离与天数取 Parks Canada 官方：75km、多数人 6–8 天。累计爬升与最高海拔官网未公布（路线贴近海平面，累计升降无官方统计），均留 null。关闭日期官方明确为「10 月 7 日至次年 4 月 30 日」，但 10 月前一周可能仍开放，故 closedMonths 未列 10 月。许可为 100% 预订制、无 standby，2026 季 2/5 开放；Parks Canada 按日限流但未公布具体人数，已在 permit.how 说明。费用为 2025-12-03 更新版。",
+        "crowdLevel": "moderate",
+        "crowdNote": "每日过夜人数受配额限制，夏季许可常提前售罄；步道上人流分散，营地不显拥挤。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.distanceKm": "high",
+          "intensity.daysMin": "high",
+          "intensity.totalAscentM": "low",
+          "permit.requirements": "high",
+          "permit.status": "high",
+          "windows": "high"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "maroon-bells-four-pass-loop",
+      "name": "褐铃山四垭口环线",
+      "aliases": ["Four Pass Loop", "Maroon Bells Four Pass Loop", "4PL"],
+      "location": {
+        "regionGroup": "北美",
+        "province": "美国·科罗拉多州",
+        "area": "Maroon Bells–Snowmass Wilderness，White River National Forest",
+        "startPoint": "Maroon Lake Trailhead",
+        "endPoint": "Maroon Lake Trailhead（环线闭合）"
+      },
+      "trail": {
+        "type": "环线",
+        "summary": "科罗拉多褐铃山四垭口环线，26 英里翻越四个 12,000 英尺以上垭口。"
+      },
+      "intensity": {
+        "distanceKm": 41.8,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 3,
+        "daysMax": 4,
+        "maxAltitudeM": 3810,
+        "difficulty": 5,
+        "difficultyRationale": "26 英里内翻越四个 12,000 英尺以上垭口，累计爬升与下降各约 2,400m（第三方估算，官方未公布）；起点已近 2,900m，高反、午后雷暴、早夏渡河与残雪共同抬升难度。",
+        "acclimatizationDays": 1
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Crater Lake",
+          "note": "从 Maroon Lake（约 2,900m）上行至 Crater Lake；营地海拔官网未公布。"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": 3810,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Snowmass Lake",
+          "note": "翻越 Buckskin 与 Trail Rider 垭口，最高约 12,500 ft / 3,810m。"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Maroon Lake Trailhead",
+          "note": "经 Frigid Air 与 West Maroon 垭口返回；下降约 1,000m。"
+        }
+      ],
+      "season": {
+        "bestMonths": [7, 8, 9],
+        "okMonths": [6, 10],
+        "closedMonths": [],
+        "note": "官方称常自 10 月雪盖至次年 6 月；7–9 月最佳，但 7 月仍有残雪与危险渡河、8 月午后雷暴、9 月下旬可能早雪。冬季无正式封闭，但 Maroon Lake 公路季节性关闭（官网未公布日期）。"
+      },
+      "permit": {
+        "required": true,
+        "types": ["荒野分区过夜许可", "Maroon Lake 停车/接驳预约"],
+        "how": "过夜须在 recreation.gov（permit 4675333）按分区申请，全年需要、最多 7 晚、每人每年 2 张；进入 Maroon Bells Scenic Area 另需在 visitmaroonbells.com 预约停车或接驳车。",
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "requirements": [
+          {
+            "name": "荒野过夜许可（分区）",
+            "mandatory": true,
+            "free": false,
+            "cost": "5/1–10/31 每人每晚 $10；预订费 $6",
+            "where": "recreation.gov，permit 4675333",
+            "leadTime": "2027 季放票：2/15（4–7 月）、6/15（8–11 月）、10/15（12 月–次年 3 月）08:00 MT",
+            "materials": ["许可证", "熊罐"],
+            "ageLimit": null,
+            "note": "分区每晚配额：Snowmass Lake 13 组、Maroon 15、North Fork 17、Conundrum 20、Crater 11、Capitol 9、East Fork 7、Geneva 8、Upper Snowmass 6。",
+            "sourceUrl": "https://www.recreation.gov/permits/4675333"
+          },
+          {
+            "name": "IGBC 认证熊罐",
+            "mandatory": true,
+            "free": false,
+            "cost": "自备或租借",
+            "where": "全线",
+            "leadTime": null,
+            "materials": ["IGBC 认证熊罐"],
+            "ageLimit": null,
+            "note": "无罐会被开罚并驱逐；WAG 袋建议携带，Conundrum Creek 与 Snowmass Lake trailhead 可免费领取。",
+            "sourceUrl": "https://www.fs.usda.gov/r02/whiteriver/recreation/four-pass-loop-west-maroon-buckskin"
+          },
+          {
+            "name": "Maroon Lake 停车/接驳预约",
+            "mandatory": true,
+            "free": false,
+            "cost": "停车 $10/车；接驳车成人 $16、12 岁以下/65+ $10",
+            "where": "visitmaroonbells.com",
+            "leadTime": null,
+            "materials": ["预约凭证"],
+            "ageLimit": null,
+            "note": "8:00–17:00 私家车禁入（须 8 点前或 17 点后到）；持过夜许可有专用停车位，但仍需预约。",
+            "sourceUrl": "https://www.visitmaroonbells.com/wildernesspermit/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-21 无封闭公告；冬季道路与步道被雪覆盖，Maroon Lake 公路季节性关闭（官网未公布具体日期）。",
+        "statusSourceUrl": "https://www.fs.usda.gov/r02/whiteriver/recreation/four-pass-loop-west-maroon-buckskin",
+        "note": "团队上限 10 人、牲畜 15 头；营地须离步道与水源 70 大步；Maroon Valley 有长期禁令（禁入湖、禁营地外扎营、禁私车等）。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 10,
+            "fromDay": 1,
+            "toMonth": 6,
+            "toDay": 30
+          },
+          "reason": "官方称环线常自 10 月雪盖至次年 6 月；早夏渡河危险、垭口残雪可持续到盛夏，早秋也可能降雪。",
+          "sourceUrl": "https://www.fs.usda.gov/r02/whiteriver/recreation/four-pass-loop-west-maroon-buckskin",
+          "scope": "全线，尤其四个垭口与渡河段"
+        },
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 5,
+            "fromDay": 1,
+            "toMonth": 10,
+            "toDay": 31
+          },
+          "reason": "过夜许可收费与分区配额季（$10/人/晚），周末与假期配额紧张。",
+          "sourceUrl": "https://www.recreation.gov/permits/4675333",
+          "scope": "荒野过夜区域"
+        }
+      ],
+      "access": {
+        "nearestCity": "Aspen, CO",
+        "nearestAirport": "Aspen/Pitkin County Airport (ASE)",
+        "driveHoursFromCity": 1,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Aspen 至 Maroon Lake 约 25 分钟；夏季 8:00–17:00 私家车禁入，须预约停车或从 Aspen Highlands 乘接驳车。Denver 自驾约 3.5–4 小时。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Crater Lake",
+            "altitudeM": null,
+            "water": "湖水，需处理",
+            "condition": "需分区许可；靠近 Maroon Lake 一侧",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Snowmass Lake",
+            "altitudeM": null,
+            "water": "湖水，需处理",
+            "condition": "热门营地，配额 13 组/晚；熊罐强制",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Maroon Lake Trailhead",
+            "altitudeM": null,
+            "water": "无饮用水（本季）",
+            "condition": "返回起点；垃圾需带出",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "无中途补给；Aspen 是最后补给点。3 天行程需全程自持。",
+        "waterSources": "溪流与湖泊为主，早夏水量足、晚夏部分溪流减小；全程过滤或煮沸。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Maroon Lake Trailhead（起点）",
+          "Snowmass Lake Trailhead",
+          "West Maroon Trailhead（Schofield Pass 方向）",
+          "East Fork Trailhead"
+        ],
+        "nearestHospital": "Aspen Valley Hospital",
+        "rescueNote": "Mountain Rescue Aspen 负责；高反、雷暴与渡河是主要风险。午后雷暴前应下撤至林线以下；无手机信号，建议携带卫星通讯器。",
+        "satelliteRequired": true,
+        "signalCoverage": "基本无手机信号"
+      },
+      "experience": {
+        "highlights": [
+          "Maroon Bells 双峰与 Maroon Lake 倒影",
+          "Snowmass Lake 高山湖",
+          "四个 12,000 英尺以上垭口",
+          "九月白杨林秋色"
+        ],
+        "photographySpots": [
+          "Maroon Lake 日出倒影",
+          "Crater Lake 望 Maroon Bells",
+          "Trail Rider 垭口",
+          "Snowmass Lake 全景"
+        ],
+        "gearEssential": [
+          "IGBC 认证熊罐",
+          "防水徒步鞋",
+          "登山杖",
+          "净水器",
+          "卫星通讯器",
+          "保暖层（垭口低温）"
+        ],
+        "suitableFor": [
+          "有高海拔负重徒步经验者",
+          "可适应 3,800m 垭口者",
+          "能提前规划许可与停车预约者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Four Pass Loop – West Maroon / Buckskin",
+            "url": "https://www.fs.usda.gov/r02/whiteriver/recreation/four-pass-loop-west-maroon-buckskin",
+            "site": "USDA Forest Service, White River National Forest",
+            "type": "景区/管理方",
+            "publishedAt": "2026-04-27",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Maroon Bells–Snowmass Wilderness",
+            "url": "https://www.fs.usda.gov/r02/whiteriver/recreation/maroon-bells-snowmass-wilderness",
+            "site": "USDA Forest Service, White River National Forest",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Maroon Bells–Snowmass Wilderness Overnight Permit",
+            "url": "https://www.recreation.gov/permits/4675333",
+            "site": "Recreation.gov",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Wilderness Permit & Maroon Bells Reservations",
+            "url": "https://www.visitmaroonbells.com/wildernesspermit/",
+            "site": "Visit Maroon Bells",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Maroon Bells Scenic Area",
+            "url": "https://www.fs.usda.gov/r02/whiteriver/recreation/maroon-bells-scenic-area",
+            "site": "USDA Forest Service, White River National Forest",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Maroon Bells Scenic Area – Maroon Valley Prohibitions",
+            "url": "https://www.fs.usda.gov/r02/whiteriver/alerts/maroon-bells-scenic-area-maroon-valley-prohibitions",
+            "site": "USDA Forest Service, White River National Forest",
+            "type": "官方公告",
+            "publishedAt": "2022-04-26",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "White River National Forest",
+            "url": "https://www.fs.usda.gov/r02/whiteriver",
+            "site": "USDA Forest Service",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Aspen Chamber Resort Association",
+            "url": "https://www.aspenchamber.org/",
+            "site": "Aspen Chamber Resort Association",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "距离取 USFS 官方 26 英里（41.8km）。累计爬升与营地海拔官网未公布：第三方常用约 2,400m 升降，本条目留 null，仅在 difficultyRationale 注明为第三方估算。最高点取 USFS 页面 Elevation 12,500'（3,810m）。许可为分区配额制，2027 季放票日与分区配额均来自 recreation.gov；Maroon Lake 停车/接驳预约与荒野许可分开，容易漏办，已单列 requirement。团队上限 10 人与营地 70 大步规则来自荒野页面。",
+        "crowdLevel": "many",
+        "crowdNote": "Maroon Lake 与 Snowmass Lake 是全线最挤处；秋季白杨季周末需提前抢许可与停车。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.distanceKm": "high",
+          "intensity.totalAscentM": "low",
+          "intensity.maxAltitudeM": "high",
+          "permit.requirements": "high",
+          "windows": "medium"
+        },
+        "needsReview": true
+      }
+    }
+  ]
+}

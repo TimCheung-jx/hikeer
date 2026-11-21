@@ -1,0 +1,207 @@
+{
+  "id": "nakasendo",
+  "name": "中山道 · 马笼宿—妻笼宿",
+  "aliases": [
+    "Nakasendo",
+    "Magome-Tsumago",
+    "中山道",
+    "馬籠宿",
+    "妻籠宿",
+    "木曾路",
+    "Kiso Valley"
+  ],
+  "location": {
+    "regionGroup": "日本",
+    "province": "日本·长野县",
+    "area": "木曾郡南木曾町（妻笼宿）／岐阜县中津川市（马笼宿）·木曾谷",
+    "startPoint": "馬籠宿（岐阜県中津川市）",
+    "endPoint": "妻籠宿（長野県南木曽町）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "江户五街道之一中山道的精华段，8公里石板路连接马笼与妻笼两个保存完好的宿场。"
+  },
+  "intensity": {
+    "distanceKm": 8,
+    "totalAscentM": 256,
+    "totalDescentM": 449,
+    "daysMin": 1,
+    "daysMax": 1,
+    "maxAltitudeM": 801,
+    "difficulty": 2,
+    "difficultyRationale": "全程约8公里、累计上升约256米、下降约449米，多为石板路与林间缓坡，官方标示步行约3小时；唯一持续爬升在马笼峠前，普通体能即可完成。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 420,
+      "maxAltM": 801,
+      "distanceKm": 8,
+      "ascentM": 256,
+      "campName": "妻籠宿",
+      "note": "马笼峠（约801m）为全程最高点，之后一路下降至妻笼宿。"
+    }
+  ],
+  "season": {
+    "bestMonths": [],
+    "okMonths": [],
+    "closedMonths": [],
+    "note": "JNTO 与妻笼宿官方未公布推荐月份；沿线属温带气候，攻略站常推荐4–5月新绿与10–11月红叶。12–2月马笼峠一带可能积雪结冰，出发前应向当地观光协会确认路况。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": null,
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "行李配送（可选）",
+        "mandatory": false,
+        "free": false,
+        "cost": null,
+        "where": "马笼宿／妻笼宿观光协会或沿线宿场",
+        "leadTime": "建议提前1–3天预约",
+        "materials": [],
+        "ageLimit": null,
+        "note": "JNTO 提到两地之间提供行李配送服务，属付费可选服务，非强制。",
+        "sourceUrl": "https://www.japan.travel/en/ph/special-features/nakasendo-trail/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "公共步道常年开放，无需入山许可；2026-11-21 未查到封闭公告。冬季积雪结冰时部分路段难行，需以当地路况公告为准。",
+    "statusSourceUrl": "https://www.japan.travel/en/ph/special-features/nakasendo-trail/",
+    "note": "该段属公共步道，无门票、无入山证；沿途宿场可住宿、用餐与补给。"
+  },
+  "windows": [],
+  "access": {
+    "nearestCity": "名古屋",
+    "nearestAirport": "中部国际机场（NGO）",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "JNTO：名古屋乘 JR 中央本线至中津川约50分钟，转巴士约25分钟到马笼宿；妻笼宿可乘巴士至 JR 南木曾站。自驾可停马笼宿或妻笼宿停车场，两地间乘巴士返回取车。"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": "马笼宿、妻笼宿有便利店、饮食店与自动贩卖机；JNTO 提到两地间提供付费行李配送，需预约。",
+    "waterSources": "宿场、休息点与自动贩卖机可补水；山径段无可靠水源，夏季需自备。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "中途可在马笼峠附近折返，原路回马笼宿",
+      "沿线有公路与巴士站，可搭车撤回马笼或妻笼"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "路线短、海拔低，救援压力小；冬季结冰时滑倒受伤是主要风险，建议穿防滑鞋并告知住宿方行程。",
+    "satelliteRequired": false,
+    "signalCoverage": "宿场与公路沿线有手机信号，林间段较弱。"
+  },
+  "experience": {
+    "highlights": [
+      "马笼宿的石板坡道与木曾路宿场街景",
+      "妻笼宿保存完好的江户期町屋（重要传统建造物群保存地区）",
+      "马笼峠展望台可望惠那山与木曾川谷"
+    ],
+    "photographySpots": [
+      "马笼宿石板路",
+      "马笼峠展望台",
+      "妻笼宿街道"
+    ],
+    "gearEssential": [
+      "徒步鞋",
+      "雨具",
+      "保暖层",
+      "现金（部分店铺不收卡）",
+      "熊铃"
+    ],
+    "suitableFor": [
+      "初次徒步者",
+      "亲子",
+      "历史文化爱好者",
+      "摄影"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "中山道特集（Nakasendo Trail）",
+        "url": "https://www.japan.travel/en/ph/special-features/nakasendo-trail/",
+        "site": "日本政府观光局（JNTO）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "妻籠宿公式サイト",
+        "url": "https://www.tsumago.jp/",
+        "site": "妻籠宿観光協会",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "木曽路公式サイト（木曽広域連合）",
+        "url": "https://www.kisoji.com/",
+        "site": "木曽広域連合",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Nakasendo: Magome to Tsumago Stage 1",
+        "url": "https://trailsplits.com/trails/nakasendo-magome-tsumago/stage-1-magome-tsumago",
+        "site": "TrailSplits",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Magome-Tsumago Trail (Old Nakasendo)",
+        "url": "https://www.japan-guide.com/e/e6078.html",
+        "site": "Japan Guide",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Magome",
+        "url": "https://www.japan-guide.com/e/e6076.html",
+        "site": "Japan Guide",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Tsumago",
+        "url": "https://www.japan-guide.com/e/e6077.html",
+        "site": "Japan Guide",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "How to Enjoy the Nakasendo Post Town Trail in Kiso Valley",
+        "url": "https://www.snowmonkeyresorts.com/smr/kiso-valley/how-to-enjoy-the-nakasendo-post-town-trail-in-kiso-valley/",
+        "site": "Snow Monkey Resorts",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "JNTO 的 534km／69 宿场与 8–9km 精华段口径，与 TrailSplits 的 7.5km、+256m／−449m 略有差异；本条目取 8km（官方区间中值），爬升与下降取 TrailSplits。中山道全程约534km，本条只覆盖马笼—妻笼精华段，不代表全程强度。",
+    "crowdLevel": "many",
+    "crowdNote": "马笼—妻笼是中山道最热门的一段，春秋旺季与周末巴士团较多；清晨与傍晚相对清静。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.maxAltitudeM": "medium",
+      "altitudeProfile": "medium",
+      "season.bestMonths": "low",
+      "safety.nearestHospital": "low"
+    },
+    "needsReview": true
+  }
+}

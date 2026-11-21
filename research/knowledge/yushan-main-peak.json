@@ -1,0 +1,286 @@
+{
+  "id": "yushan-main-peak",
+  "name": "玉山主峰",
+  "aliases": [
+    "Yushan Main Peak",
+    "玉山主峰線",
+    "玉山",
+    "Mt. Jade",
+    "排雲山莊"
+  ],
+  "location": {
+    "regionGroup": "台湾",
+    "province": "台湾·南投县",
+    "area": "玉山國家公園·塔塔加—排雲山莊—玉山主峰",
+    "startPoint": "塔塔加登山口（玉山登山口，約2,610m）",
+    "endPoint": "玉山主峰（3,952m）"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "東北亞最高峰的传统路线，塔塔加经排雲山莊登顶，单程10.9公里。"
+  },
+  "intensity": {
+    "distanceKm": 21.8,
+    "totalAscentM": 1342,
+    "totalDescentM": 1342,
+    "daysMin": 2,
+    "daysMax": 2,
+    "maxAltitudeM": 3952,
+    "difficulty": 3,
+    "difficultyRationale": "两天往返21.8公里、净爬升约1,342米，路况良好但海拔近4,000米；主要难点是高山反应与排雲床位抽籤，而非技术地形。",
+    "acclimatizationDays": 1
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 3402,
+      "maxAltM": 3402,
+      "distanceKm": 8.5,
+      "ascentM": 792,
+      "campName": "排雲山莊",
+      "note": "塔塔加登山口8.5K至排雲山莊，沿途缓上，宿排雲以适应海拔。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": 3952,
+      "distanceKm": 10.9,
+      "ascentM": 550,
+      "campName": null,
+      "note": "排雲山莊2K至玉山主峰，原路下山8.5K返回塔塔加登山口。"
+    }
+  ],
+  "season": {
+    "bestMonths": [],
+    "okMonths": [],
+    "closedMonths": [],
+    "note": "玉山國家公園未公布「最佳月份」；冬季（约12月中旬–3月）为雪季，需雪地经验与装备并另附雪訓證明。夏季午后雷阵雨与台风季（7–9月）需留意天气预报。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "入園許可證",
+      "排雲山莊床位抽籤"
+    ],
+    "how": "於「臺灣國家公園入園入山線上申請服務網」（hike.taiwan.gov.tw）提出玉山線2天入園申請，並同時申請排雲山莊床位；床位以抽籤決定，中籤後3日內繳費。外籍人士有排雲保留名額（入園前35天至4個月）。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "入園許可證",
+        "mandatory": true,
+        "free": true,
+        "cost": "免費",
+        "where": "臺灣國家公園入園入山線上申請服務網（hike.taiwan.gov.tw）",
+        "leadTime": "預定入園日前5天至前2個月提出；須抽籤路線應於前2個月提出",
+        "materials": [
+          "身分證或護照",
+          "行程計畫",
+          "隊員基本資料"
+        ],
+        "ageLimit": null,
+        "note": "入園證免費，但須與排雲床位一併規劃；外籍提前名額為入園前35天至4個月。",
+        "sourceUrl": "https://hike.taiwan.gov.tw/news_7_1.aspx?ID=1147"
+      },
+      {
+        "name": "排雲山莊床位抽籤",
+        "mandatory": true,
+        "free": false,
+        "cost": "每人每宿 NT$480（現行）；官方2026年10月表示擬調漲為平日NT$1,000、假日NT$1,500，尚未實施",
+        "where": "hike.taiwan.gov.tw 排雲山莊申請",
+        "leadTime": "住宿日前2個月抽籤（例：5月15日住宿→4月15日15:00抽籤），中籤後3日內繳費",
+        "materials": [
+          "入園申請資料",
+          "繳費工具"
+        ],
+        "ageLimit": null,
+        "note": "週末中籤率常低至個位數；抽籤後1小時系統重新開放申請。",
+        "sourceUrl": "https://hike.taiwan.gov.tw/news_7_1.aspx?ID=2844"
+      },
+      {
+        "name": "雪季雪地裝備與經驗",
+        "mandatory": false,
+        "free": true,
+        "cost": null,
+        "where": "入園申請時檢附證明",
+        "leadTime": "雪季約12月中旬–3月",
+        "materials": [
+          "雪訓證明",
+          "冰爪",
+          "冰斧",
+          "保暖裝備"
+        ],
+        "ageLimit": null,
+        "note": "雪季期間須具雪地經驗與裝備，隊伍1–6人；未具備者不宜於雪季攀登。",
+        "sourceUrl": "https://hike.taiwan.gov.tw/nationpark/manasystem/news/files/news/484d6ec8-23ca-42fb-8fb0-78a067b31dfb.pdf"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至2026-11-21，玉山線入園申請系統仍開放受理2天行程（塔塔加—玉山線—塔塔加），未見封閉公告；雪季約12月中旬開始，屆時須附加雪地證明。",
+    "statusSourceUrl": "https://hike.taiwan.gov.tw/apply_1.aspx?searchOrg=c951cdcd-b75a-46b9-8002-8ef952ec95fd",
+    "note": "排雲山莊床位是唯一的中途住宿，抽籤未中則無法以2天行程攀登；單日往返需另申請「玉山線單日往返」且體能要求高。"
+  },
+  "windows": [
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 12,
+        "fromDay": 15,
+        "toMonth": 3,
+        "toDay": 31
+      },
+      "reason": "雪季（約12月中旬至3月）步道結冰積雪，須具雪訓證明與雪地裝備，隊伍限1–6人。",
+      "sourceUrl": "https://hike.taiwan.gov.tw/nationpark/manasystem/news/files/news/484d6ec8-23ca-42fb-8fb0-78a067b31dfb.pdf",
+      "scope": "玉山主峰線（塔塔加—排雲—主峰）"
+    }
+  ],
+  "access": {
+    "nearestCity": "嘉義市",
+    "nearestAirport": "嘉義機場（CYI）／台中清泉崗（RMQ）",
+    "driveHoursFromCity": 3,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "自嘉義經阿里山公路至塔塔加約3小時；或從南投水里經新中橫公路進入。大眾運輸可搭台灣好行阿里山線至阿里山，再轉計程車／包車至塔塔加登山口。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "排雲山莊",
+        "altitudeM": 3402,
+        "water": "山莊有蓄水，缺水期須節約；登山口可先補水",
+        "condition": "通鋪床位，需抽籤；供餐需事先預訂",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "塔塔加遊客中心有簡易販賣；排雲山莊供餐需預訂，沿途無商店。",
+    "waterSources": "塔塔加登山口可補水；排雲山莊蓄水有限，乾季須自背飲水。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "天候不佳或高山症發作時，由排雲山莊原路折返塔塔加",
+      "主峰前碎石坡段可隨時折返，不勉強登頂"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "高山症與失溫是主要風險；排雲山莊有管理員與無線電，山區救援由玉山國家公園管理處與空勤總隊執行。",
+    "satelliteRequired": false,
+    "signalCoverage": "塔塔加與排雲山莊有手機訊號，主峰步道多處無訊號。"
+  },
+  "experience": {
+    "highlights": [
+      "東北亞最高峰主峰石碑",
+      "排雲山莊夕陽與雲海",
+      "玉山圓柏與高山碎石坡景觀"
+    ],
+    "photographySpots": [
+      "主峰日出",
+      "排雲山莊前雲海",
+      "主峰碎石坡"
+    ],
+    "gearEssential": [
+      "保暖層",
+      "雨具",
+      "頭燈",
+      "登山杖",
+      "行動糧",
+      "保溫瓶",
+      "雪季另備冰爪與冰斧"
+    ],
+    "suitableFor": [
+      "有兩天高山行程經驗者",
+      "想完成東北亞最高峰者",
+      "高山攝影"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "玉山主峰線（單登玉山主峰）",
+        "url": "https://www.ysnp.gov.tw/Trail/7fa5c242-df1a-4a8e-bcab-32dc55b1f7b6?Tab=6",
+        "site": "玉山國家公園管理處",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "玉山國家公園全球資訊網",
+        "url": "https://www.ysnp.gov.tw/",
+        "site": "玉山國家公園管理處",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "入園申請—玉山線",
+        "url": "https://hike.taiwan.gov.tw/apply_1.aspx?searchOrg=c951cdcd-b75a-46b9-8002-8ef952ec95fd",
+        "site": "臺灣國家公園入園入山線上申請服務網",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "排雲山莊抽籤作業說明",
+        "url": "https://hike.taiwan.gov.tw/news_7_1.aspx?ID=2844",
+        "site": "臺灣國家公園入園入山線上申請服務網",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "入園申請期限說明",
+        "url": "https://hike.taiwan.gov.tw/news_7_1.aspx?ID=1147",
+        "site": "臺灣國家公園入園入山線上申請服務網",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "排雲山莊使用規費收費標準",
+        "url": "https://hike.taiwan.gov.tw/news_7_1.aspx?ID=1145",
+        "site": "臺灣國家公園入園入山線上申請服務網",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "玉山雪季申請與裝備規定",
+        "url": "https://hike.taiwan.gov.tw/nationpark/manasystem/news/files/news/484d6ec8-23ca-42fb-8fb0-78a067b31dfb.pdf",
+        "site": "臺灣國家公園入園入山線上申請服務網",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "玉山排雲山莊擬調漲住宿費",
+        "url": "https://www.chinatimes.com/realtimenews/20261019002134-260405",
+        "site": "中時新聞網",
+        "type": "攻略集合站",
+        "publishedAt": "2026-10-19",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "排雲山莊抽籤結果公告",
+        "url": "https://hike.taiwan.gov.tw/bed_3.aspx",
+        "site": "臺灣國家公園入園入山線上申請服務網",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "官方行程口徑為第一天塔塔加8.5K至排雲、第二天排雲2K至主峰後下山10.9K，單程合計10.9km（往返21.8km）；部分攻略稱單程10–12km，取官方數字。排雲費用現行為每人每宿NT$480，2026-10新聞稱擬調漲至平日1,000／假日1,500但尚未實施，故仍採480並註明。 主峰3,952m、排雲山莊3,402m、塔塔加約2,610m為通用標高；玉山官方步道頁以圖文呈現，未在抓取到的正文中列出，故海拔欄位標為 medium。",
+    "crowdLevel": "many",
+    "crowdNote": "排雲山莊床位週末與連假中籤率常低至個位數；主峰日出時段山頂人多，需排隊拍照。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.maxAltitudeM": "medium",
+      "intensity.totalAscentM": "medium",
+      "altitudeProfile": "medium",
+      "access.driveHoursFromCity": "low",
+      "safety.nearestHospital": "low"
+    },
+    "needsReview": true
+  }
+}

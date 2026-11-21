@@ -1,0 +1,279 @@
+{
+  "id": "laguna-de-los-tres",
+  "name": "三湖步道",
+  "aliases": [
+    "Laguna de los Tres",
+    "Laguna de los Tres Trail"
+  ],
+  "location": {
+    "province": "阿根廷·圣克鲁斯省",
+    "area": "Los Glaciares National Park / El Chaltén（Fitz Roy 北侧）",
+    "startPoint": "El Chaltén（Visitor Centre / 镇北步道口）",
+    "endPoint": "Laguna de los Tres（原路返回 El Chaltén）",
+    "regionGroup": "南美"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "从 El Chaltén 往返 Fitz Roy 脚下的冰川湖，末段陡升 400 m。"
+  },
+  "intensity": {
+    "distanceKm": 25,
+    "totalAscentM": 750,
+    "totalDescentM": 750,
+    "daysMin": 1,
+    "daysMax": 1,
+    "maxAltitudeM": 1350,
+    "difficulty": 3,
+    "difficultyRationale": "官方记 25 km 往返、中等偏高难度；末段 1 小时陡升约 400 m 的碎石坡，风雨天危险；单日 8–10 小时。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": 1350,
+      "distanceKm": 25,
+      "ascentM": 750,
+      "campName": null,
+      "note": "El Chaltén→Laguna Capri→Poincenot→Laguna de los Tres→原路返回；APN 记单程 10 km、爬升 750 m（自 Visitor Center），末段陡坡"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "okMonths": [
+      10,
+      4
+    ],
+    "closedMonths": [],
+    "note": "官方旅游网称最佳 10–3 月；冬季（5–9 月）步道仍开放，但高处积雪结冰，需冰爪与登山杖，部分路段可能封闭。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "国家公园门票",
+      "偏远区域登记（攀登/长途）"
+    ],
+    "how": "在 ventaweb.apn.gob.ar 购买 Los Glaciares 门票（El Chaltén 入口同价），入园出示；攀登或进入偏远区域须在 Visitor Centre 登记。",
+    "requirements": [
+      {
+        "name": "Los Glaciares 国家公园门票",
+        "mandatory": true,
+        "free": false,
+        "cost": "单日 General ARS 50,000；Nacional ARS 25,000；Provincial ARS 8,000；学生 ARS 15,000（2026-06-01 起）",
+        "where": "ventaweb.apn.gob.ar 或 El Chaltén 入口",
+        "leadTime": "建议提前在线购买",
+        "materials": [
+          "护照/身份证",
+          "学生证（如适用）"
+        ],
+        "ageLimit": "0–6 岁免费；退休/残障等免票",
+        "note": "3 日 Flexipass ARS 100,000、7 日 ARS 175,500；72 小时内第二天 50% 折扣。",
+        "sourceUrl": "https://www.argentina.gob.ar/parquesnacionales/tarifas"
+      },
+      {
+        "name": "偏远区域登记",
+        "mandatory": false,
+        "free": true,
+        "cost": null,
+        "where": "El Chaltén Visitor Centre",
+        "leadTime": "出发前",
+        "materials": [
+          "行程计划",
+          "紧急联系人"
+        ],
+        "ageLimit": null,
+        "note": "APN 规定偏远区域攀登/徒步须强制登记；Laguna de los Tres 日间步道通常不查，但进入 Fitz Roy 攀登区域需登记。",
+        "sourceUrl": "https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/planea-tu-visita"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": null,
+    "status": "open",
+    "statusNote": "步道正常开放；无封闭公告（以 APN/Visitor Centre 当日通知为准）。",
+    "statusSourceUrl": "https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares",
+    "note": "El Chaltén 侧入口是否单独收费以 APN 票价页「Portada El Chaltén」为准；冬季无官方封山，但商业向导报告要求冰爪。"
+  },
+  "windows": [
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 9,
+        "toDay": 30
+      },
+      "reason": "冬季步道积雪结冰，El Chaltén 向导报告要求冰爪与登山杖；高处路段可能因雪封闭。",
+      "sourceUrl": "https://fitzroyexpediciones.com.ar/es/estado-de-los-senderos/",
+      "scope": "Laguna de los Tres 末段及高处"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 10,
+        "fromDay": 1,
+        "toMonth": 3,
+        "toDay": 31
+      },
+      "reason": "APN 明示末段「Very steep trail. Dangerous when it's windy and rainy」；巴塔哥尼亚强风可使暴露路段行走困难。",
+      "sourceUrl": "https://www.argentina.gob.ar/sites/default/files/2019/06/folleto_senderos_zona_norte_pnlg_ingles_2024.pdf",
+      "scope": "Laguna de los Tres 末段"
+    }
+  ],
+  "access": {
+    "nearestCity": "El Chaltén",
+    "nearestAirport": "El Calafate Airport (FTE)",
+    "driveHoursFromCity": 3,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "El Calafate→El Chaltén 220 km、约 3 小时（巴士每日多班）；步道口在镇北，步行可达。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Camping Laguna Capri",
+        "altitudeM": null,
+        "water": "湖水/溪流，需处理",
+        "condition": "指定营地，旱厕；免费，先到先得",
+        "hasLodge": false
+      },
+      {
+        "day": 1,
+        "name": "Camping Poincenot",
+        "altitudeM": null,
+        "water": "溪流，需处理",
+        "condition": "指定营地，旱厕；免费，禁火",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "El Chaltén 镇内有超市、装备店与餐馆；步道无补给。",
+    "waterSources": "Laguna Capri、Poincenot 溪流与湖水；需过滤/煮沸。",
+    "lightPackPossible": true,
+    "note": "多数人当日往返；若看日出可住 Poincenot/Capri 营地（需自带帐篷与食物）。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "沿原路返回 El Chaltén",
+      "经 Laguna Capri 或 Poincenot 营地折返"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "步道无手机信号或极弱；严重伤病需返回 El Chaltén 后转 El Calafate 医院。 强风、雨雪与陡峭碎石坡是主要风险；冬季需冰爪；禁止无人机、宠物与明火。",
+    "satelliteRequired": false,
+    "signalCoverage": "无信号或极弱（APN 明示）。"
+  },
+  "experience": {
+    "highlights": [
+      "Laguna Capri 与 Fitz Roy 倒影",
+      "Poincenot 营地眺望 Fitz Roy（3,405 m）",
+      "Laguna de los Tres 冰川湖",
+      "Laguna Sucia 支线",
+      "Fitz Roy 日出（自营地）"
+    ],
+    "photographySpots": [
+      "Laguna Capri 晨雾",
+      "Poincenot 营地 Fitz Roy 全景",
+      "Laguna de los Tres 湖边",
+      "Laguna Sucia 冰川",
+      "El Chaltén 镇口日落"
+    ],
+    "gearEssential": [
+      "登山鞋",
+      "防风防水外套",
+      "保暖层",
+      "手套与帽子",
+      "头灯",
+      "1.5–2 L 水",
+      "防晒",
+      "冰爪（冬季）",
+      "现金（门票/营地）"
+    ],
+    "suitableFor": [
+      "有单日 8–10 小时徒步体能的旅行者",
+      "想近距离看 Fitz Roy 的摄影爱好者",
+      "可接受强风与碎石坡的徒步者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Hacer trekking en El Chaltén",
+        "url": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/hacer-trekking-en-el-chalten",
+        "site": "阿根廷国家旅游部",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Parque Nacional Los Glaciares",
+        "url": "https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares",
+        "site": "APN（阿根廷国家公园管理局）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Planeá tu visita – Parque Nacional Los Glaciares",
+        "url": "https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/planea-tu-visita",
+        "site": "APN（阿根廷国家公园管理局）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Senderos zona norte – folleto 2024 (PDF)",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2019/06/folleto_senderos_zona_norte_pnlg_ingles_2024.pdf",
+        "site": "APN（阿根廷国家公园管理局）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Tarifas – Parque Nacional Los Glaciares",
+        "url": "https://www.argentina.gob.ar/parquesnacionales/tarifas",
+        "site": "APN（阿根廷国家公园管理局）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "El Chaltén – turismo",
+        "url": "https://elchalten.tur.ar/",
+        "site": "El Chaltén 市旅游局",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Estado de los senderos de El Chaltén",
+        "url": "https://fitzroyexpediciones.com.ar/es/estado-de-los-senderos/",
+        "site": "Fitz Roy Expediciones",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Laguna de los Tres – El Chaltén",
+        "url": "https://elchalten.com/v4/es/laguna-de-los-tres-el-chalten.php",
+        "site": "El Chaltén 旅游指南",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "国家旅游官网记 25 km 往返、中等偏高难度；APN 官方步道 PDF 记自 Visitor Center 单程 10 km、爬升 750 m（往返约 20 km），两者冲突，取 25 km 并在 intensity 中说明。APN 未标最高点海拔，1,350 m 为通行资料。票价 2026-06-01 起生效；冬季无官方封山公告，冰爪要求来自商业向导的实时步道报告，已在 windows 标注来源性质。",
+    "crowdLevel": "packed",
+    "crowdNote": "El Chaltén 是阿根廷徒步之都；10–3 月 Laguna de los Tres 步道口清晨即排队，Poincenot 营地旺季满员。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "medium",
+    "needsReview": true,
+    "fieldConfidence": {}
+  }
+}

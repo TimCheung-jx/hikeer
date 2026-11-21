@@ -1,0 +1,215 @@
+{
+  "id": "west-highland-way",
+  "name": "西高地之路",
+  "aliases": [
+    "West Highland Way",
+    "WHW",
+    "西高地步道"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "英国（苏格兰）",
+    "area": "苏格兰·格拉斯哥北部—高地（Milngavie → Fort William）",
+    "startPoint": "Milngavie（格拉斯哥北郊）",
+    "endPoint": "Fort William"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "苏格兰第一条官方长距离步道，从格拉斯哥北郊一路走到高地 Fort William。"
+  },
+  "intensity": {
+    "distanceKm": 154,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 5,
+    "daysMax": 7,
+    "maxAltitudeM": null,
+    "difficulty": 3,
+    "difficultyRationale": "官方：96 英里（154 km），8 段；提供 5 天与 7 天官方行程，FAQ 称平均 6–7 天。无技术难度，但 Loch Lomond 北岸 Inversnaid—Inverarnan 段明显更难更慢；11 月—3 月需冬季技能。累计爬升与最高海拔官网未公布，故为 null。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      9
+    ],
+    "okMonths": [
+      4,
+      7,
+      8,
+      10
+    ],
+    "closedMonths": [],
+    "note": "官方 FAQ：5 月最热门；6–8 月有蠓虫（midge）；11 月—3 月需冬季技能，雪可掩盖路径、建议冰爪与冰镐。冬季并非封闭，故 closedMonths 留空。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": "无需许可证。野外露营依《苏格兰户外准入准则》允许（轻量、小队伍、同一地点最多 2–3 晚）；但 Loch Lomond & The Trossachs 国家公园的露营管理区在 3–9 月要求在指定营地/许可营位扎营。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "国家公园露营管理区许可",
+        "mandatory": true,
+        "free": false,
+        "cost": "许可营位/营地按营收费（官网未列统一价）",
+        "where": "Loch Lomond & The Trossachs 国家公园露营管理区（东 Loch Lomond 岸线等）",
+        "leadTime": "3–9 月生效；旺季营位需提前预订",
+        "materials": [],
+        "ageLimit": null,
+        "note": "2017 年引入的 byelaws，公园管理局称正在复核（2026 年 7–9 月公众咨询），执行细则可能变化。",
+        "sourceUrl": "https://www.lochlomond-trossachs.org/things-to-do/camping/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-21，官网 Notices 页无生效的封闭/改线公告（页面仅指向 About Us 下的 Notices 栏）。",
+    "statusSourceUrl": "https://www.westhighlandway.org/notices/",
+    "note": "status=open 仅表示无封闭公告；3–9 月露营管理区与住宿仍需自行安排。"
+  },
+  "windows": [
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 3,
+        "fromDay": 1,
+        "toMonth": 9,
+        "toDay": 30
+      },
+      "reason": "Loch Lomond & The Trossachs 国家公园露营管理区（含东 Loch Lomond 岸）在此期间要求使用许可营位/指定营地，并对生火有额外限制。",
+      "sourceUrl": "https://www.lochlomond-trossachs.org/things-to-do/camping/",
+      "scope": "Loch Lomond & The Trossachs 国家公园内路段"
+    }
+  ],
+  "access": {
+    "nearestCity": "Glasgow（Milngavie 为通勤铁路终点）",
+    "nearestAirport": "Glasgow GLA / Edinburgh EDI",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Milngavie 有铁路；Fort William 有 ScotRail 与长途巴士，两端可公共交通进出。车程官网未公布。"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": "Milngavie、Drymen、Balmaha、Rowardennan、Inverarnan、Crianlarich、Tyndrum、Bridge of Orchy、Kingshouse、Kinlochleven、Fort William 均有补给与住宿；官方建议提前订。",
+    "waterSources": "沿途溪流多但建议过滤；村庄可补水。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Drymen / Balmaha 有巴士",
+      "Crianlarich、Tyndrum 有火车站",
+      "Kingshouse 接 A82 公路",
+      "Kinlochleven 有巴士"
+    ],
+    "nearestHospital": "Fort William（Belford Hospital）；Glasgow 有大型医院",
+    "rescueNote": "英国山区救援拨 999 或 112 找 Police Scotland；官方建议出发前告知行程与返回时间。",
+    "satelliteRequired": false,
+    "signalCoverage": "村庄有信号；Loch Lomond 北岸与 Rannoch Moor 段信号弱或无（通行经验，官方未给覆盖图）。"
+  },
+  "experience": {
+    "highlights": [
+      "Loch Lomond 湖岸",
+      "Rannoch Moor 荒原",
+      "Glen Coe 边缘的 Kingshouse",
+      "Ben Nevis 山脚的 Fort William"
+    ],
+    "photographySpots": [
+      "Conic Hill 俯瞰 Loch Lomond",
+      "Rannoch Moor",
+      "Buachaille Etive Mòr 视角"
+    ],
+    "gearEssential": [
+      "防水鞋",
+      "雨衣",
+      "防蠓头网（6–8 月）",
+      "保暖层",
+      "11–3 月：冰爪与冰镐"
+    ],
+    "suitableFor": [
+      "首次尝试多日长线者",
+      "想住客栈、轻装的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "West Highland Way — 官网首页",
+        "url": "https://www.westhighlandway.org/",
+        "site": "westhighlandway.org（West Highland Way 官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "The Route — 96 miles / 154 km 与 8 段分段里程",
+        "url": "https://www.westhighlandway.org/the-route/",
+        "site": "westhighlandway.org（West Highland Way 官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Frequently Asked Questions — 露营、季节、蠓虫、天数",
+        "url": "https://www.westhighlandway.org/getting-started/frequently-asked-questions/",
+        "site": "westhighlandway.org（West Highland Way 官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Suggested Itineraries — 官方 5 天与 7 天行程",
+        "url": "https://www.westhighlandway.org/the-route/suggested-itineraries/",
+        "site": "westhighlandway.org（West Highland Way 官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Getting Started",
+        "url": "https://www.westhighlandway.org/getting-started/",
+        "site": "westhighlandway.org（West Highland Way 官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Notices — 当前封闭/改线公告",
+        "url": "https://www.westhighlandway.org/notices/",
+        "site": "westhighlandway.org（West Highland Way 官方）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Camping in Loch Lomond & The Trossachs（露营管理区与许可营位）",
+        "url": "https://www.lochlomond-trossachs.org/things-to-do/camping/",
+        "site": "lochlomond-trossachs.org（国家公园管理局）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "West Highland Way",
+        "url": "https://en.wikipedia.org/wiki/West_Highland_Way",
+        "site": "Wikipedia",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "里程取官网 The Route 页：96 英里 / 154 km（8 段，19+24+22.5+19.5+14.5+16+14.5+24=154 km，自洽）。天数取官方 5 天与 7 天行程及 FAQ「平均 6–7 天」；商业行程常排 7–8 天，但官方口径更可复核，故 daysMax=7。累计爬升与最高海拔官网未公布，留 null。露营规则两条线并存：苏格兰户外准入准则允许野外露营，但国家公园管理区 3–9 月需许可营位，二者不冲突、按区域叠加。",
+    "crowdLevel": "many",
+    "crowdNote": "官方称每年逾 45,000 人走完；5 月最热门，需提前订住宿。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "intensity.maxAltitudeM": "low"
+    },
+    "needsReview": true
+  }
+}

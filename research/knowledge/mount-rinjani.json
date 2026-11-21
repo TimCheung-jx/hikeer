@@ -1,0 +1,327 @@
+{
+  "id": "mount-rinjani",
+  "name": "林贾尼火山",
+  "aliases": [
+    "Mount Rinjani",
+    "Gunung Rinjani",
+    "Rinjani",
+    "林贾尼"
+  ],
+  "location": {
+    "regionGroup": "东南亚",
+    "province": "印尼·西努沙登加拉",
+    "area": "龙目岛·林贾尼国家公园（Gunung Rinjani National Park）",
+    "startPoint": "Sembalun 村（约1,156m）",
+    "endPoint": "Senaru 村（约600m）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "龙目岛火山穿越，经火山口湖与冲顶3,726米，2–3天，必须跟注册向导。"
+  },
+  "intensity": {
+    "distanceKm": 25,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 2,
+    "daysMax": 3,
+    "maxAltitudeM": 3726,
+    "difficulty": 4,
+    "difficultyRationale": "2–3天穿越约25公里，累计爬升超过2,500米，冲顶段为松软火山灰坡，暴露且无遮蔽；主要挑战是体力、低温与落石，技术难度不高。",
+    "acclimatizationDays": 1
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 2639,
+      "maxAltM": 2639,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Plawangan Sembalun 营地",
+      "note": "Sembalun村（约1,156m）起登，上升约1,500m至火山口边缘扎营。"
+    },
+    {
+      "day": 2,
+      "campAltM": 2000,
+      "maxAltM": 3726,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Segara Anak 湖畔",
+      "note": "凌晨冲顶（3,726m），下至火山口湖扎营，可泡温泉。"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": 2641,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": null,
+      "note": "沿Senaru线翻越Plawangan Senaru火山口边缘，下撤至Senaru村。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      4,
+      10,
+      11
+    ],
+    "closedMonths": [
+      1,
+      2,
+      3
+    ],
+    "note": "官方每年雨季（约1–3月）封山：2026年为1月1日–3月31日全线关闭。其余月份可登，4月与11月为过渡期，午后降雨较多。 最佳/次佳月份為商業行程通用建議，官方僅規定1–3月封山，未公布「最佳月份」。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "国家公园门票",
+      "eRinjani 预订",
+      "注册向导"
+    ],
+    "how": "通过官方 eRinjani 系统或注册的登山组织者预订门票与行程；每组至少2人，必须由持证向导带领，向导与背夫须持进入区通行卡。",
+    "guideRequired": "required",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "国家公园门票",
+        "mandatory": true,
+        "free": false,
+        "cost": "印尼籍 Rp5,000／人／天；外籍 Rp150,000／人／天",
+        "where": "eRinjani 线上系统或公园入口",
+        "leadTime": "建议提前预订；可改期1次，最晚H-1",
+        "materials": [
+          "护照或身份证"
+        ],
+        "ageLimit": null,
+        "note": "门票按天计；2026年1月1日–3月31日雨季封山期间不开放。",
+        "sourceUrl": "https://www.rinjaninationalpark.id/frequently-asked-questions"
+      },
+      {
+        "name": "注册向导",
+        "mandatory": true,
+        "free": false,
+        "cost": "费用由各登山组织者报价，官网未公布统一价",
+        "where": "通过注册的 trekking organizer 安排",
+        "leadTime": "建议提前1–2个月预订",
+        "materials": [],
+        "ageLimit": null,
+        "note": "TNGR规定必须使用向导；每组至少2人、禁止独自登山；17岁以下须成人陪同并带家长同意书。",
+        "sourceUrl": "https://travel.detik.com/travel-news/d-8529188/ingat-ke-rinjani-jangan-mendaki-sendirian-minimal-2-orang"
+      },
+      {
+        "name": "向导与背夫通行卡",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": "林贾尼国家公园管理处",
+        "leadTime": "由组织者/向导办理",
+        "materials": [],
+        "ageLimit": null,
+        "note": "官方要求向导与背夫必须持有进入区通行卡（kartu pass masuk kawasan）。",
+        "sourceUrl": "https://www.rinjaninationalpark.id/detail/guide-dan-porter-wajib-memiliki-kartu-pass-masuk-kawasan-tn-gunung-rinjani"
+      }
+    ],
+    "status": "open",
+    "statusNote": "2026年雨季封山（1/1–3/31）已结束，截至2026-11-21主线（Sembalun／Senaru）正常开放；Torean线自2026年9月因Setampol山火临时关闭，恢复时间未公布。",
+    "statusSourceUrl": "https://www.rinjaninationalpark.id/",
+    "note": "封山期与Torean线关闭是两件事：主线开放不代表Torean可走，出发前须查公园最新公告。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 1,
+        "fromDay": 1,
+        "toMonth": 3,
+        "toDay": 31
+      },
+      "reason": "雨季封山：官方以安全与生态保护为由，每年1–3月关闭所有登山步道；2026年为1月1日–3月31日。",
+      "sourceUrl": "https://www.rinjaninationalpark.id/detail/pendakian-rinjani-ditutup-demi-keselamatan-dan-kelestarian",
+      "scope": "Senaru、Torean、Sembalun、Timbanuh、Tetebatu、Aik Berik 全部步道"
+    },
+    {
+      "level": "blocked",
+      "span": {
+        "type": "dates",
+        "from": "2026-09-23",
+        "to": null
+      },
+      "reason": "Setampol山火导致Torean登山线临时关闭，截至核实日恢复时间未公布。",
+      "sourceUrl": "https://www.rinjaninationalpark.id/detail/jalur-pendakian-torean-ditutup-sementara",
+      "scope": "Torean线（Senaru侧支线）"
+    }
+  ],
+  "access": {
+    "nearestCity": "Mataram／Sembalun",
+    "nearestAirport": "龙目国际机场（LOP）",
+    "driveHoursFromCity": 2.5,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "从龙目机场或Mataram乘车至Sembalun约2.5–3小时；Senaru方向约2.5小时。登山组织者通常含接送。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Plawangan Sembalun",
+        "altitudeM": 2639,
+        "water": "无水，需背夫携带",
+        "condition": "火山口边缘草地，风大",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Segara Anak 湖畔",
+        "altitudeM": 2000,
+        "water": "湖水需过滤煮沸；有温泉",
+        "condition": "湖畔营地，较避风",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Plawangan Senaru（途经）",
+        "altitudeM": 2641,
+        "water": "无水",
+        "condition": "火山口边缘，仅途经",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "Sembalun与Senaru村有商店；山上无补给，全部由向导与背夫携带。",
+    "waterSources": "火山口湖与部分溪流可取水，需过滤或煮沸；干季水源不稳定。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "体力不支时由Sembalun原路下撤",
+      "经Senaru线下撤（需向导判断路线与天气）"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "主要风险为火山灰坡滑坠、落石、低温与高山反应；山区救援困难，建议购买含直升机后送的保险。",
+    "satelliteRequired": false,
+    "signalCoverage": "大部分路段无手机信号，营地高处偶有。"
+  },
+  "experience": {
+    "highlights": [
+      "Segara Anak 火山口湖",
+      "冲顶日出与龙目岛全景",
+      "湖畔温泉",
+      "火山灰坡与草原景观"
+    ],
+    "photographySpots": [
+      "Plawangan Sembalun 日落",
+      "冲顶日出",
+      "Segara Anak 湖"
+    ],
+    "gearEssential": [
+      "登山鞋",
+      "防风保暖层",
+      "头灯",
+      "手套",
+      "防晒",
+      "过滤水具",
+      "现金"
+    ],
+    "suitableFor": [
+      "有三天徒步经验者",
+      "想挑战火山冲顶者",
+      "摄影"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "林贾尼国家公园官方网站",
+        "url": "https://www.rinjaninationalpark.id/",
+        "site": "TNGR（林贾尼国家公园管理处）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Frequently Asked Questions",
+        "url": "https://www.rinjaninationalpark.id/frequently-asked-questions",
+        "site": "TNGR",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "向导与背夫须持通行卡",
+        "url": "https://www.rinjaninationalpark.id/detail/guide-dan-porter-wajib-memiliki-kartu-pass-masuk-kawasan-tn-gunung-rinjani",
+        "site": "TNGR",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Pendakian Rinjani ditutup demi keselamatan dan kelestarian",
+        "url": "https://www.rinjaninationalpark.id/detail/pendakian-rinjani-ditutup-demi-keselamatan-dan-kelestarian",
+        "site": "TNGR",
+        "type": "景区/管理方",
+        "publishedAt": "2026-01-20",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Jalur pendakian Torean ditutup sementara",
+        "url": "https://www.rinjaninationalpark.id/detail/jalur-pendakian-torean-ditutup-sementara",
+        "site": "TNGR",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Indonesia shuts Rinjani trails early 2026 amid rainy season risks",
+        "url": "https://en.antaranews.com/news/399745/indonesia-shuts-rinjani-trails-early-2026-amid-rainy-season-risks",
+        "site": "Antara News",
+        "type": "攻略集合站",
+        "publishedAt": "2026-01-13",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Jangan mendaki sendirian, minimal 2 orang",
+        "url": "https://travel.detik.com/travel-news/d-8529188/ingat-ke-rinjani-jangan-mendaki-sendirian-minimal-2-orang",
+        "site": "detikTravel",
+        "type": "攻略集合站",
+        "publishedAt": "2026-06-13",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Kebakaran di Gunung Rinjani kawasan Setampol",
+        "url": "https://www.rinjaninationalpark.id/detail/kebakaran-terjadi-di-gunung-rinjani-kawasan-setampol",
+        "site": "TNGR",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Mount Rinjani",
+        "url": "https://en.wikivoyage.org/wiki/Mount_Rinjani",
+        "site": "Wikivoyage",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "官方仅公布海拔3,726m、门票与封山安排，未公布总里程；25km为Sembalun上、Senaru下的商业行程通用口径，故 distanceKm 标为低置信。2026年1月1日–3月31日全线封山已结束；Torean线自2026年9月23日因山火另行关闭，恢复时间未公布。",
+    "crowdLevel": "moderate",
+    "crowdNote": "7–9月与公共假期Sembalun线较拥挤，Senaru线与Torean线人少；封山期完全无人。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.totalAscentM": "low",
+      "altitudeProfile": "medium",
+      "access.driveHoursFromCity": "low",
+      "safety.nearestHospital": "low"
+    },
+    "needsReview": true
+  }
+}

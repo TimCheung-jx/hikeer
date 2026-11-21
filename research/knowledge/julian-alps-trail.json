@@ -1,0 +1,496 @@
+{
+  "id": "julian-alps-trail",
+  "name": "朱利安阿尔卑斯步道（Juliana Trail）",
+  "aliases": [
+    "Juliana Trail",
+    "Julian Alps Trail",
+    "尤利安娜步道",
+    "朱利安阿尔卑斯环线"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "斯洛文尼亚",
+    "area": "朱利安阿尔卑斯（Triglav 国家公园外围，Gorenjska / Primorska 交界）",
+    "startPoint": "Kranjska Gora（克拉尼斯卡戈拉）",
+    "endPoint": "Kranjska Gora（环线回到起点）"
+  },
+  "trail": {
+    "type": "环线",
+    "summary": "环朱利安阿尔卑斯山脚的 270 km、16 段长线：不登顶，沿线无山屋"
+  },
+  "intensity": {
+    "distanceKm": 270,
+    "totalAscentM": 10000,
+    "totalDescentM": 10000,
+    "daysMin": 12,
+    "daysMax": 20,
+    "maxAltitudeM": null,
+    "difficulty": 2,
+    "difficultyRationale": "无技术路段，官方平均每段 17.5 km / 4–5 小时，多为山谷与村庄之间的低海拔步道；难点在于连续 16 段的耐力、住宿安排与天气，且沿线没有山屋，必须住村镇。官方未公布全线最高点；已知高点之一是 Stage 8 的 Vrh Bače 山口（1,273 m），故 maxAltitudeM 留 null。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 16.6,
+      "ascentM": null,
+      "campName": "Mojstrana",
+      "note": "Kranjska Gora→Mojstrana；官方 stage 里程"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 20.5,
+      "ascentM": null,
+      "campName": "Jesenice",
+      "note": "Mojstrana→Jesenice"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 17.7,
+      "ascentM": null,
+      "campName": "Begunje na Gorenjskem",
+      "note": "Jesenice→Begunje"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 15.1,
+      "ascentM": null,
+      "campName": "Bled",
+      "note": "Begunje→Bled"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 21.4,
+      "ascentM": null,
+      "campName": "Goreljek（Pokljuka）",
+      "note": "Bled→Goreljek，上到 Pokljuka 高原"
+    },
+    {
+      "day": 6,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 21.1,
+      "ascentM": null,
+      "campName": "Stara Fužina",
+      "note": "Goreljek→Stara Fužina（Bohinj 湖）"
+    },
+    {
+      "day": 7,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 11.5,
+      "ascentM": null,
+      "campName": "Bohinjska Bistrica",
+      "note": "Stara Fužina→Bohinjska Bistrica"
+    },
+    {
+      "day": 8,
+      "campAltM": null,
+      "maxAltM": 1273,
+      "distanceKm": 13.6,
+      "ascentM": null,
+      "campName": "Podbrdo",
+      "note": "Bohinjska Bistrica→Vrh Bače 山口（1,273 m）→Podbrdo；官方称该山口冬季无高山装备不可通行"
+    },
+    {
+      "day": 9,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Grahovo ob Bači",
+      "note": "Podbrdo→Grahovo（里程未从官方页面取得）"
+    },
+    {
+      "day": 10,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Most na Soči",
+      "note": "Grahovo→Most na Soči"
+    },
+    {
+      "day": 11,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Tolmin",
+      "note": "Most na Soči→Tolmin"
+    },
+    {
+      "day": 12,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Kobarid",
+      "note": "Tolmin→Kobarid"
+    },
+    {
+      "day": 13,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Bovec",
+      "note": "Kobarid→Bovec"
+    },
+    {
+      "day": 14,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Log pod Mangartom",
+      "note": "Bovec→Log pod Mangartom"
+    },
+    {
+      "day": 15,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": null,
+      "note": "官方 Stage 15–16 的分段名与里程本次未能核实（游客须以官方 stage 页为准）"
+    },
+    {
+      "day": 16,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Kranjska Gora",
+      "note": "回到起点，闭合环线（分段细节未核实）"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      6,
+      9
+    ],
+    "okMonths": [
+      5,
+      10
+    ],
+    "closedMonths": [],
+    "note": "官方未公布全线推荐月份，以上 best/ok 为本库据气候判断，非官方口径。低海拔村庄段全年可走，但 Stage 5（Pokljuka）与 Stage 8（Vrh Bače 1,273 m）高处冬季需高山装备；夏季 7–8 月午后雷暴频繁。"
+  },
+  "permit": {
+    "required": false,
+    "types": [
+      "国家公园行为规范"
+    ],
+    "how": "全线无需通行许可或预约。步道多段穿过 Triglav 国家公园外围与保护区，须遵守国家公园行为规范（禁止指定区外露营过夜、禁止生火、禁飞无人机、禁止在高山湖与溪流游泳、狗须牵绳）。",
+    "requirements": [
+      {
+        "name": "Triglav 国家公园行为规范",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": "Triglav 国家公园全园（含步道所经的 Bohinj、Trenta、Soča 一带）",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "官方原文：禁止在指定区域外露营/过夜（『山屋床位充足』——注意 Juliana Trail 本身沿线没有山屋）；禁止生火；未经许可禁飞无人机；禁止在高山湖与溪流游泳；禁止在自然环境中驾车或停车；自行车禁入自然区域；狗须牵绳。",
+        "sourceUrl": "https://www.tnp.si/en/visiting-park/information-for-visitors/code-of-conduct/"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "截至 2026-11-21 无全线封闭公告；个别路段可能因天气或施工临时调整，出发前应查国家公园的当前状况页。",
+    "statusSourceUrl": "https://www.tnp.si/en/visiting-park/latest/actual-conditions/",
+    "note": "官方站点明确『Juliana Trail 沿线没有山屋』，住宿全部在沿途村镇的旅馆/民宿；这是与多数阿尔卑斯长线最大的不同。"
+  },
+  "windows": [
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 4,
+        "toDay": 30
+      },
+      "reason": "Stage 8 的 Vrh Bače 山口海拔 1,273 m，官方称冬季无合适高山装备不可通行；冬季高处路段需冰爪/雪鞋与冬季导航能力。",
+      "sourceUrl": "https://julian-alps.com/en/tour/hiking-trail/juliana-trail-stage-8-bohinjska-bistrica-mountain-pass-vrh-bace-/34668391/",
+      "scope": "Stage 8（Bohinjska Bistrica–Podbrdo）及 Pokljuka 高处路段"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "夏季午后强对流与雷暴频繁，高处与山脊段暴露；官方游客指南建议早出发、避开午后雷雨。",
+      "sourceUrl": "https://julian-alps.com/en/p/visitor-guidelines/42623822/",
+      "scope": "全线高处路段"
+    }
+  ],
+  "access": {
+    "nearestCity": "Kranjska Gora（起点）/ Jesenice / Ljubljana",
+    "nearestAirport": "Ljubljana Jože Pučnik (LJU)；也可用 Venice (VCE)、Trieste (TRS)、Klagenfurt (KLU)",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Kranjska Gora 有火车（Jesenice 转）与巴士；全线经过 Bled、Bohinjska Bistrica、Tolmin、Kobarid、Bovec 等有公交的村镇，可分段接驳。车程未核实。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Kranjska Gora",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "村镇旅馆/民宿",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Mojstrana",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "村镇旅馆/民宿",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Jesenice",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "城镇旅馆",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Begunje na Gorenjskem",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "村庄旅馆/民宿",
+        "hasLodge": true
+      },
+      {
+        "day": 5,
+        "name": "Bled",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "城镇旅馆，补给最方便",
+        "hasLodge": true
+      },
+      {
+        "day": 6,
+        "name": "Goreljek（Pokljuka）",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "高原上的旅馆/民宿（数量少，需早订）",
+        "hasLodge": true
+      },
+      {
+        "day": 7,
+        "name": "Stara Fužina",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "村庄旅馆/民宿",
+        "hasLodge": true
+      },
+      {
+        "day": 8,
+        "name": "Podbrdo",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "村庄旅馆/民宿",
+        "hasLodge": true
+      },
+      {
+        "day": 9,
+        "name": "Grahovo ob Bači",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "村庄民宿",
+        "hasLodge": true
+      },
+      {
+        "day": 10,
+        "name": "Most na Soči",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "村庄旅馆",
+        "hasLodge": true
+      },
+      {
+        "day": 11,
+        "name": "Tolmin",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "城镇旅馆",
+        "hasLodge": true
+      },
+      {
+        "day": 12,
+        "name": "Kobarid",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "城镇旅馆",
+        "hasLodge": true
+      },
+      {
+        "day": 13,
+        "name": "Bovec",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "城镇旅馆，户外用品店集中",
+        "hasLodge": true
+      },
+      {
+        "day": 14,
+        "name": "Log pod Mangartom",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "村庄民宿（选择少）",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "沿线每 10–20 km 有村镇，Bled、Bohinjska Bistrica、Tolmin、Kobarid、Bovec 有超市与户外店；无需背多日食物。",
+    "waterSources": "村镇自来水可直饮；山间溪水普遍可饮，仍建议过滤。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "全线基本沿山谷与村镇，几乎每段都有公路或公交可撤离（Bled、Bohinjska Bistrica、Tolmin、Kobarid、Bovec）",
+      "Stage 8 若天气恶劣，可从 Bohinjska Bistrica 乘火车绕到 Podbrdo"
+    ],
+    "nearestHospital": "Jesenice（总医院）/ Tolmin（卫生站）；重伤送 Ljubljana",
+    "rescueNote": "紧急电话 112；斯洛文尼亚山地救援（Gorska reševalna služba）响应迅速。步道本身技术难度低，主要风险是雷暴、滑倒与中暑。",
+    "satelliteRequired": false,
+    "signalCoverage": "村镇与山谷有 4G；高处路段断续。"
+  },
+  "experience": {
+    "highlights": [
+      "Bled 湖与岛",
+      "Bohinj 湖与 Triglav 山体视角",
+      "Soča 河谷的翡翠水色",
+      "Kobarid 的一战历史（Isonzo 前线）"
+    ],
+    "photographySpots": [
+      "Bled 湖岛",
+      "Bohinj 湖清晨",
+      "Vrh Bače 山口",
+      "Soča 河源与 Kobarid 峡谷"
+    ],
+    "gearEssential": [
+      "轻量徒步鞋（多为谷道）",
+      "防雨外层",
+      "登山杖",
+      "1:50,000 纸质地图或离线轨迹"
+    ],
+    "suitableFor": [
+      "想走长线但不想露营、每晚住店的人",
+      "初次尝试 2 周长距离徒步的人",
+      "把徒步与村镇文化结合的旅行者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Long-distance hiking trail Juliana Trail",
+        "url": "https://julian-alps.com/en/p/long-distance-hiking-trail-juliana-trail/42271466/",
+        "site": "The Julian Alps（官方旅游机构，Verified partner）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Juliana Trail – overall tour",
+        "url": "https://julian-alps.com/en/tour/backpacking/juliana-trail-overall-tour/34541732/",
+        "site": "The Julian Alps（官方旅游机构）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Juliana Trail Stage 8 – Bohinjska Bistrica–Vrh Bače–Podbrdo",
+        "url": "https://julian-alps.com/en/tour/hiking-trail/juliana-trail-stage-8-bohinjska-bistrica-mountain-pass-vrh-bace-/34668391/",
+        "site": "The Julian Alps（官方旅游机构）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Visitor guidelines",
+        "url": "https://julian-alps.com/en/p/visitor-guidelines/42623822/",
+        "site": "The Julian Alps（官方旅游机构）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Triglav National Park – code of conduct",
+        "url": "https://www.tnp.si/en/visiting-park/information-for-visitors/code-of-conduct/",
+        "site": "Triglav National Park（国家公园管理局）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Triglav National Park – actual conditions",
+        "url": "https://www.tnp.si/en/visiting-park/latest/actual-conditions/",
+        "site": "Triglav National Park（国家公园管理局）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Slovenia.info – official tourism portal",
+        "url": "https://www.slovenia.info/en",
+        "site": "Slovenian Tourist Board",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Bohinj – official tourism site",
+        "url": "https://www.bohinj.si/en/",
+        "site": "Turizem Bohinj",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Soča Valley – official tourism site",
+        "url": "https://www.soca-valley.com/en/",
+        "site": "Turizem Dolina Soče",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "★ 命名与性质：中文常说的『朱利安阿尔卑斯步道 / Julian Alps Trail』官方名称是 Juliana Trail，是绕朱利安阿尔卑斯山脚、Triglav 国家公园边缘的 270 km 环线（16 段），不登顶任何山峰，沿线没有山屋（官方原文）。用户 brief 的『全长约 270 km』与官方一致。★ 数据冲突：官方介绍页正文称累计升降各 10,000 m，而同站的 overall tour 记录写 269.9 km、85:35 h、ascent 7,412 m / descent 7,412 m。两者相差约 2,600 m，本条目采用介绍页的 10,000 m（整数口径，且与 16 段设计一致），并在 fieldConfidence 标为 medium；评审时若以轨迹实测为准应改为 7,412 m。★ 天数：官方给 16 段（每日一段即 16 天），商业接驳行程常压到 8–12 天；本条目取 daysMin=12（压缩行程常见下限）、daysMax=20（含休整）。",
+    "crowdLevel": "moderate",
+    "crowdNote": "Bled、Bohinj、Bovec 夏季游客多；步道本身人流分散，多数路段安静。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "intensity.daysMin": "low",
+      "intensity.maxAltitudeM": "low",
+      "altitudeProfile": "medium",
+      "season.bestMonths": "low"
+    },
+    "needsReview": true
+  }
+}

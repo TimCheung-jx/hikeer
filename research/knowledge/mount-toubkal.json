@@ -1,0 +1,276 @@
+{
+  "id": "mount-toubkal",
+  "name": "图卜卡勒山",
+  "aliases": [
+    "Mount Toubkal",
+    "Jebel Toubkal",
+    "Toubkal"
+  ],
+  "location": {
+    "province": "摩洛哥·马拉喀什-萨菲",
+    "area": "High Atlas / Toubkal National Park（Imlil 出发）",
+    "startPoint": "Imlil（约 1,740–1,800 m）",
+    "endPoint": "Imlil（原路返回）",
+    "regionGroup": "非洲"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "从 Imlil 出发 2 天登顶北非最高峰 4,167 m，住 3,207 m 高山避难所。"
+  },
+  "intensity": {
+    "distanceKm": 30,
+    "totalAscentM": 2360,
+    "totalDescentM": 2360,
+    "daysMin": 2,
+    "daysMax": 3,
+    "maxAltitudeM": 4167,
+    "difficulty": 4,
+    "difficultyRationale": "2 天完成 30 km、累计爬升 2,360 m，第 2 天从 3,207 m 升至 4,167 m 后下撤 2,350 m；碎石坡陡滑，冬季需冰爪冰镐。",
+    "acclimatizationDays": 1
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 3207,
+      "maxAltM": 3207,
+      "distanceKm": 11,
+      "ascentM": 1400,
+      "campName": "Refuge du Toubkal",
+      "note": "Imlil→Aroumd→Sidi Chamharouch→Refuge，11–12 km、5–6 小时，宿 3,207 m"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": 4167,
+      "distanceKm": 19,
+      "ascentM": 960,
+      "campName": null,
+      "note": "Refuge→Tizi n'Toubkal（3,940 m）→顶峰 4,167 m→原路下撤至 Imlil，19 km、9–10 小时"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "okMonths": [
+      4,
+      11
+    ],
+    "closedMonths": [],
+    "note": "最佳 5–10 月，天气稳定、无技术装备即可登顶；11–4 月积雪结冰、雪崩风险高，需冰爪、冰镐与冬季经验。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "持证本地向导",
+      "检查站登记"
+    ],
+    "how": "在 Imlil 聘请持证山地向导；沿途 Ait Mizane 山谷检查站查验护照与向导资质，无向导会被劝返。",
+    "requirements": [
+      {
+        "name": "持证本地山地向导",
+        "mandatory": true,
+        "free": false,
+        "cost": "约 400–600 MAD/日（商业报价，官方未公布统一价）",
+        "where": "Imlil 向导协会/持证向导",
+        "leadTime": "出发前 1 天在 Imlil 安排",
+        "materials": [
+          "护照",
+          "向导资质证明（由向导提供）"
+        ],
+        "ageLimit": null,
+        "note": "maroc.ma 2025-08-12 官方文章称地方当局对每次登山强制配持证向导；商业指南对起始年份（2018/2019）说法不一。",
+        "sourceUrl": "https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%AC%D8%A8%D9%84%D9%8A%D8%A9-%D9%82%D8%B7%D8%A7%D8%B9-%D9%88%D8%A7%D8%B9%D8%AF-%D9%81%D9%8A-%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A-%D8%A8%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D9%88%D8%B2"
+      },
+      {
+        "name": "Refuge 床位预订",
+        "mandatory": false,
+        "free": false,
+        "cost": "CAF 会员 €20/晚、非会员 €27/晚（5/1–10/31）；冬季 €22/€32",
+        "where": "Refuge du Toubkal / Refuge Les Mouflons",
+        "leadTime": "旺季（5–10 月）建议提前预订",
+        "materials": [
+          "人数",
+          "日期"
+        ],
+        "ageLimit": null,
+        "note": "两间避难所均在 3,207 m；也可自带帐篷在指定区域扎营。",
+        "sourceUrl": "https://www.refugedutoubkal.com/en/rates-et-booking/23"
+      }
+    ],
+    "guideRequired": "required",
+    "horseRequired": null,
+    "status": "open",
+    "statusNote": "无公园封闭公告；检查站全年运作，冬季仍需向导。",
+    "statusSourceUrl": "https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%AC%D8%A8%D9%84%D9%8A%D8%A9-%D9%82%D8%B7%D8%A7%D8%B9-%D9%88%D8%A7%D8%B9%D8%AF-%D9%81%D9%8A-%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A-%D8%A8%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D9%88%D8%B2",
+    "note": "摩洛哥官方旅游/林业网站多不可用，ANEF 新站为占位页；无官方公园门票与许可证页面。"
+  },
+  "windows": [
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 4,
+        "toDay": 30
+      },
+      "reason": "冬季至早春积雪结冰、雪崩风险高，需冰爪、冰镐与冬季登山技能；商业向导多在此时段要求冬季装备。",
+      "sourceUrl": "https://waymarkroutes.com/blog/toubkal-in-two-days",
+      "scope": "Refuge 以上至顶峰"
+    }
+  ],
+  "access": {
+    "nearestCity": "Marrakech",
+    "nearestAirport": "Marrakech Menara Airport (RAK)",
+    "driveHoursFromCity": 1.5,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Marrakech→Imlil 约 75 km、1.5 小时（shared taxi 75–90 分钟）；Imlil 有向导、骡队与装备租赁。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Refuge du Toubkal",
+        "altitudeM": 3207,
+        "water": "避难所有供水；沿途 Sidi Chamharouch 有溪流",
+        "condition": "CAF 避难所：宿舍床位、餐饮（早 €5/午 €10/晚 €13）、厕所；需预订",
+        "hasLodge": true
+      },
+      {
+        "day": 1,
+        "name": "Refuge Les Mouflons",
+        "altitudeM": 3207,
+        "water": "避难所有供水",
+        "condition": "私营避难所，床位与餐饮；旺季需预订",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Imlil（起点）有商店、装备租赁与向导；Sidi Chamharouch 有小卖部/茶摊；Refuge 提供餐食。",
+    "waterSources": "Imlil 至 Sidi Chamharouch 沿溪可取水（需处理）；Refuge 以上无可靠水源，需自带。",
+    "lightPackPossible": false,
+    "note": "2 天行程通常住 Refuge；3 天版可在 Imlil/Aroumd 多住一晚适应。骡队可运送行李至 Refuge（另付费）。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "沿 Ait Mizane 山谷原路返回 Imlil",
+      "Refuge 可呼叫向导/骡队协助下撤"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "Imlil 以上大部分无手机信号；高山救援由宪兵/民防组织，商业团通常含向导应急与保险。 顶峰前碎石坡陡滑，冬季结冰；高原反应与失温是主要风险，不要在午后强行登顶。",
+    "satelliteRequired": false,
+    "signalCoverage": "Imlil 有信号，Refuge 以上大部分无信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Imlil 柏柏尔村落与核桃林",
+      "Sidi Chamharouch 圣石与茶摊",
+      "Refuge du Toubkal（3,207 m）日落",
+      "Tizi n'Toubkal 垭口（3,940 m）",
+      "4,167 m 顶峰俯瞰 High Atlas 与撒哈拉边缘"
+    ],
+    "photographySpots": [
+      "Imlil 山谷全景",
+      "Sidi Chamharouch 白蓝圣石",
+      "Refuge 日落",
+      "Tizi n'Toubkal 垭口",
+      "顶峰金属三角点"
+    ],
+    "gearEssential": [
+      "登山鞋（硬底）",
+      "保暖层与防风外套",
+      "手套与帽子",
+      "头灯",
+      "1–2 L 水",
+      "防晒",
+      "冰爪/冰镐（11–4 月）",
+      "护照（检查站）"
+    ],
+    "suitableFor": [
+      "有基础体能、能走 6–10 小时的徒步者",
+      "想 2 天登顶北非最高峰的短途登山者",
+      "可接受高山避难所住宿的旅行者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "السياحة الجبلية قطاع واعد في خدمة الاقتصاد المحلي بإقليم الحوز",
+        "url": "https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%AC%D8%A8%D9%84%D9%8A%D8%A9-%D9%82%D8%B7%D8%A7%D8%B9-%D9%88%D8%A7%D8%B9%D8%AF-%D9%81%D9%8A-%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A-%D8%A8%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D9%88%D8%B2",
+        "site": "Maroc.ma（摩洛哥政府门户）",
+        "type": "官方公告",
+        "publishedAt": "2025-08-12",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Mount Toubkal – Visit Morocco",
+        "url": "https://www.visitmorocco.com/en/travel/mount-toubkal",
+        "site": "ONMT（摩洛哥国家旅游局）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Morocco travel advice",
+        "url": "https://www.gov.uk/foreign-travel-advice/morocco",
+        "site": "UK FCDO",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Refuge du Toubkal – rates and booking",
+        "url": "https://www.refugedutoubkal.com/en/rates-et-booking/23",
+        "site": "CAF（法国高山俱乐部）",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Toubkal Trek Guide 2026",
+        "url": "https://www.morocco-escape.com/guides/toubkal-trek-guide/",
+        "site": "Morocco Escape",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Toubkal in Two Days from Imlil",
+        "url": "https://waymarkroutes.com/blog/toubkal-in-two-days",
+        "site": "Waymark Routes",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Can you climb Mount Toubkal without a guide?",
+        "url": "https://www.atlas-toubkal-trek.com/blog/can-you-climb-mount-toubkal-without-guide",
+        "site": "Atlas Toubkal Trek",
+        "type": "商业俱乐部",
+        "publishedAt": "2026-07-22",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Refuge Les Mouflons",
+        "url": "https://www.refugelesmouflons.com/",
+        "site": "Refuge Les Mouflons",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "摩洛哥官方仅 maroc.ma 2025-08-12 文章明确：地方当局在通往 Toubkal 顶峰的道路设检查站，并对每次登山强制配持证向导；未见官方公园门票/许可证页面（ANEF 等站点不可用）。距离 30 km 取 waymarkroutes，morocco-escape 记 22 km，冲突；Imlil 海拔 1,740 m（morocco-escape）与 1,800 m（waymarkroutes）两说；强制向导起始年份 2018（atlas-toubkal-trek）与 2019（waymarkroutes）两说。最高峰 4,167 m 各源一致。",
+    "crowdLevel": "many",
+    "crowdNote": "5–10 月 Imlil 与 Refuge 拥挤，周末摩洛哥本地登山者多；冬季人少但需技术装备。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "medium",
+    "needsReview": true,
+    "fieldConfidence": {}
+  }
+}

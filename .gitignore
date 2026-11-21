@@ -54,3 +54,8 @@ docs/screenshots/status-basis/
 .vscode/
 .next-e2e/
 .next-staging/
+
+# 已写好知识层但还缺 OSM 几何的路线：不参与建索引，等采集完成再 apply-knowledge --create
+# （知识层本身在 research/knowledge/<id>.json，已进仓库）
+data/routes-pending/
+research/.tmp/

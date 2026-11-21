@@ -1,0 +1,287 @@
+{
+  "id": "kalalau-trail",
+  "name": "卡拉劳步道",
+  "aliases": [
+    "Kalalau Trail",
+    "Nāpali Coast Trail"
+  ],
+  "location": {
+    "regionGroup": "北美",
+    "province": "美国·夏威夷州",
+    "area": "考艾岛北岸 Nāpali Coast State Wilderness Park",
+    "startPoint": "Kēʻē Beach / Hāʻena State Park",
+    "endPoint": "Kalalau Beach（11 英里处）"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "夏威夷最著名的海岸悬崖步道，单程 11 英里，许可与限流极为严格。"
+  },
+  "intensity": {
+    "distanceKm": 17.7,
+    "totalAscentM": 244,
+    "totalDescentM": 244,
+    "daysMin": 1,
+    "daysMax": 2,
+    "maxAltitudeM": null,
+    "difficulty": 4,
+    "difficultyRationale": "单程 11 英里，官方累计爬升约 800 英尺，但路径狭窄、紧贴悬崖，红土湿滑；需多次渡溪，全程无补给、无水源、无信号。夏季湿热，负重后难度显著上升。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 17.7,
+      "ascentM": 244,
+      "campName": "Kalalau Beach",
+      "note": "单程 11 英里；Hanakoa 谷约 6 英里处可扎营，是常见的中途过夜点。最高海拔官网未公布。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      4,
+      10
+    ],
+    "closedMonths": [],
+    "note": "全年可走，但冬季（11–3 月）北涌浪与强降雨风险最高，Hanakāpīʻai 溪暴涨会阻断通行；夏季许可最紧张。官方未设季节性关闭月份，实际封闭取决于风暴与灾后修复。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Nāpali Coast 露营许可",
+      "Hāʻena 入园/停车预约"
+    ],
+    "how": "越过 Hanakāpīʻai 谷必须持 Nāpali Coast State Wilderness Park 露营许可（最早提前 90 天，camping.ehawaii.gov，details 1692）；仅到 Hanakāpīʻai 海滩/瀑布则需 Hāʻena State Park 入园与停车预约（gohaena.com）。无许可者禁止一日往返 22 英里。",
+    "guideRequired": "not_needed",
+    "horseRequired": null,
+    "requirements": [
+      {
+        "name": "Nāpali Coast 露营许可",
+        "mandatory": true,
+        "free": false,
+        "cost": "非居民 $35/晚/营位，居民 $25/晚/营位",
+        "where": "camping.ehawaii.gov（details 1692）",
+        "leadTime": "提前 90 天开放；最多 5 晚",
+        "materials": [
+          "许可证",
+          "与许可证一致的证件"
+        ],
+        "ageLimit": null,
+        "note": "全线仅 Hanakoa 与 Kalalau 两处可扎营，Hanakoa 停留计 1 晚；每证最多 4 人、不得换人；旺季常在数月前售罄。",
+        "sourceUrl": "https://dlnr.hawaii.gov/dsp/parks/kauai/napali-coast-state-wilderness-park/park-info/"
+      },
+      {
+        "name": "Hāʻena 入园与停车预约",
+        "mandatory": true,
+        "free": false,
+        "cost": "非居民入园 $5/人、停车 $10/车；居民免费",
+        "where": "gohaena.com",
+        "leadTime": "提前 30 天（过夜停车可提前 90 天）",
+        "materials": [
+          "预约凭证",
+          "匹配证件"
+        ],
+        "ageLimit": null,
+        "note": "持 Nāpali 露营许可者免入园预约，但仍须另购过夜停车；车位极少、常售罄。",
+        "sourceUrl": "https://dlnr.hawaii.gov/dsp/parks/kauai/haena-state-park/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "2026-11-02 恢复持证过夜露营与 Hanakāpīʻai 日间徒步（飓风 Nolo / Lowell 灾后）；Hāʻena State Park 2026-10-15 重开；日夜均需预约。考艾岛其他营地与州立公园仍关闭。",
+    "statusSourceUrl": "https://dlnr.hawaii.gov/dsp/important-park-notices/",
+    "note": "许可证仅发放至 Kalalau，但可同时在 Hanakoa 扎营；无饮用水、无垃圾收运，需全部带出。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 11,
+        "toDay": 30
+      },
+      "reason": "中太平洋飓风季（6–11 月）：暴雨可致溪水暴涨、步道冲毁与临时关闭。",
+      "sourceUrl": "https://www.nhc.noaa.gov/climo/",
+      "scope": "全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 3,
+        "toDay": 31
+      },
+      "reason": "冬季北涌浪与强降雨：Hanakāpīʻai 渡溪风险最高，海岸段可能被浪打湿。",
+      "sourceUrl": "https://dlnr.hawaii.gov/dsp/hiking/kauai/kalalau-trail/",
+      "scope": "Hanakāpīʻai 渡溪与海岸暴露段"
+    }
+  ],
+  "access": {
+    "nearestCity": "Hanalei / Princeville, Kauaʻi",
+    "nearestAirport": "Līhuʻe Airport (LIH)",
+    "driveHoursFromCity": 1.5,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "经 Kūhiō Highway 至 Kēʻē Beach；停车须预约且车位极少。也可乘接驳车至 Hāʻena，或由船只送达 Kalalau（需另安排）。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Hanakoa 营地",
+        "altitudeM": null,
+        "water": "溪水，需处理",
+        "condition": "距起点约 6 英里，有堆肥厕所；停留计 1 晚",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Kalalau 营地",
+        "altitudeM": null,
+        "water": "溪水，需处理",
+        "condition": "距起点 11 英里，有堆肥厕所；最多 5 晚",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "无补给点；出发前在 Hanalei 或 Princeville 备齐全部食物与燃料，按人数×天数携带。",
+    "waterSources": "仅溪流，无饮用水；需过滤或化学处理，旱季上游水量小。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "无中途下撤路线；唯一出口为原路返回 Kēʻē Beach",
+      "紧急时可请求海岸警卫队/直升机撤离（需卫星通讯）"
+    ],
+    "nearestHospital": "Wilcox Medical Center, Līhuʻe",
+    "rescueNote": "全线无手机信号；救援依赖海岸警卫队与直升机，响应慢。主要风险为坠落、溪水暴涨、中暑与脱水。出发前告知行程并携带卫星通讯器。",
+    "satelliteRequired": true,
+    "signalCoverage": "全线无手机信号"
+  },
+  "experience": {
+    "highlights": [
+      "Hanakāpīʻai 海滩与瀑布",
+      "Crawler's Ledge 悬崖横切",
+      "Kalalau 谷与海滩日落",
+      "Nāpali 海岸 4,000 英尺海崖全景"
+    ],
+    "photographySpots": [
+      "Hanakāpīʻai 湾俯瞰",
+      "Crawler's Ledge 回望海岸线",
+      "Kalalau Beach 日落",
+      "Kalalau 谷内瀑布"
+    ],
+    "gearEssential": [
+      "3L 以上水容量",
+      "防滑徒步鞋",
+      "轻量雨衣",
+      "净水器/滤水器",
+      "卫星通讯器"
+    ],
+    "suitableFor": [
+      "有陡峭海岸路线经验者",
+      "可负重 2 天以上自持的徒步者",
+      "能接受无信号、无补给环境者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Kalalau Trail",
+        "url": "https://dlnr.hawaii.gov/dsp/hiking/kauai/kalalau-trail/",
+        "site": "Hawaiʻi Department of Land and Natural Resources, Division of State Parks",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Nāpali Coast State Wilderness Park – Park Info",
+        "url": "https://dlnr.hawaii.gov/dsp/parks/kauai/napali-coast-state-wilderness-park/park-info/",
+        "site": "Hawaiʻi DLNR, Division of State Parks",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Nāpali Coast State Wilderness Park",
+        "url": "https://dlnr.hawaii.gov/dsp/parks/kauai/napali-coast-state-wilderness-park/",
+        "site": "Hawaiʻi DLNR, Division of State Parks",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Hāʻena State Park",
+        "url": "https://dlnr.hawaii.gov/dsp/parks/kauai/haena-state-park/",
+        "site": "Hawaiʻi DLNR, Division of State Parks",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Important Park Notices",
+        "url": "https://dlnr.hawaii.gov/dsp/important-park-notices/",
+        "site": "Hawaiʻi DLNR, Division of State Parks",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "2026 Kalalau Campsites Being Offered for Walk-In Applicants",
+        "url": "https://dlnr.hawaii.gov/dsp/announcements/2026-kalalau-campsites-being-offered-for-walk-in-applicants/",
+        "site": "Hawaiʻi DLNR, Division of State Parks",
+        "type": "官方公告",
+        "publishedAt": "2026-05-13",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Go Hāʻena Reservations",
+        "url": "https://gohaena.com/",
+        "site": "Go Hāʻena",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Hawaiʻi Camping Reservation – Nāpali Coast",
+        "url": "https://camping.ehawaii.gov/camping/all,details,1692.html",
+        "site": "eHawaii.gov",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Tropical Cyclone Climatology",
+        "url": "https://www.nhc.noaa.gov/climo/",
+        "site": "NOAA National Hurricane Center",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "官方把步道写作「22 miles round trip」（单程 11 英里），本条目按单程 17.7km 记录并注明往返 22 英里。许可体系容易混淆：走到 Hanakāpīʻai 只需 Hāʻena 入园/停车预约；越过 Hanakāpīʻai 必须有 Nāpali 露营许可，且许可只发 Kalalau（可顺带在 Hanakoa 扎营）。费用与限流以 DLNR 2026 年公告为准；2026-05-13 公告正文把年份误写成 2025，但页面标题与发布日期均为 2026，已在 note 中标注。最高海拔官网未公布，留 null。",
+    "crowdLevel": "many",
+    "crowdNote": "Kalalau 营地常态 60 人/晚，夏季增开 20 人/晚；Hanakāpīʻai 日间游客多，越往里越清静。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.distanceKm": "high",
+      "intensity.daysMin": "high",
+      "intensity.maxAltitudeM": "low",
+      "permit.requirements": "high",
+      "permit.status": "high",
+      "windows": "medium"
+    },
+    "needsReview": true
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "id": "mount-kinabalu",
+  "name": "京那巴鲁山",
+  "aliases": [
+    "Mount Kinabalu",
+    "Gunung Kinabalu",
+    "神山",
+    "Low's Peak",
+    "京那巴鲁"
+  ],
+  "location": {
+    "regionGroup": "东南亚",
+    "province": "马来西亚·沙巴",
+    "area": "京那巴鲁公园（Kinabalu Park）·Timpohon Gate—Panalaban—Low's Peak",
+    "startPoint": "Timpohon Gate（1,866m）",
+    "endPoint": "Low's Peak（4,095.2m）"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "东南亚最高峰之一，Timpohon路线两天一夜登顶，须聘注册山导并抢山屋配额。"
+  },
+  "intensity": {
+    "distanceKm": 17.4,
+    "totalAscentM": 2229,
+    "totalDescentM": 2229,
+    "daysMin": 2,
+    "daysMax": 3,
+    "maxAltitudeM": 4095,
+    "difficulty": 4,
+    "difficultyRationale": "两天往返约17.4公里、爬升约2,229米，第一天连续石阶上升1,400余米，第二天凌晨摸黑冲顶；海拔与体力要求高，但无技术攀登。",
+    "acclimatizationDays": 1
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 3272,
+      "maxAltM": 3272,
+      "distanceKm": 6,
+      "ascentM": 1406,
+      "campName": "Panalaban 山屋",
+      "note": "Timpohon Gate（1,866m）至Panalaban（3,272m）约6公里，石阶与土路，需4–6小时。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": 4095,
+      "distanceKm": 11.4,
+      "ascentM": 823,
+      "campName": null,
+      "note": "02:00–03:30出发冲顶，约2.72公里；05:30前须到Sayat-Sayat检查站，日出后原路下撤回Timpohon Gate。"
+    }
+  ],
+  "season": {
+    "bestMonths": [],
+    "okMonths": [],
+    "closedMonths": [],
+    "note": "沙巴无真正的封山季，全年可登；10–1月降雨较多，山区午后雷暴常见。官方未公布「最佳月份」，商业行程多推荐3–9月。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "登山许可",
+      "山屋套餐（Panalaban）",
+      "注册山导",
+      "保险"
+    ],
+    "how": "通过Sabah Parks线上系统预订登山许可与Panalaban山屋套餐（含住宿、3餐、许可与保险），名额先到先得；抵达公园总部登记后分配注册山导，山导费现金另付。",
+    "guideRequired": "required",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "登山许可（Climbing Permit）",
+        "mandatory": true,
+        "free": false,
+        "cost": "国际成人 RM400；马来西亚成人 RM100（17岁以下 RM50）",
+        "where": "Sabah Parks 线上预订系统",
+        "leadTime": "2026季于2025-12-01 01:00开放；热门日期建议提前3–6个月",
+        "materials": [
+          "护照或身份证",
+          "山屋套餐确认单"
+        ],
+        "ageLimit": null,
+        "note": "许可与山屋套餐绑定；无确认名额不得上山。",
+        "sourceUrl": "https://sabahparks.org.my/index.php/services/mount-kinabalu-climbing"
+      },
+      {
+        "name": "Panalaban 山屋套餐",
+        "mandatory": true,
+        "free": false,
+        "cost": "国际成人 RM1,043.25（含7%服务费）；马来西亚成人 RM722.25；含住宿、3餐、许可与保险",
+        "where": "Sabah Parks 线上预订系统",
+        "leadTime": "与许可同时预订；Panalaban房间很快售罄",
+        "materials": [],
+        "ageLimit": null,
+        "note": "官方列Lemaing 20人/日、Panalaban 30人/日的套餐配额；商业网站另称全山每日163–165个许可。",
+        "sourceUrl": "https://sabahparks.org.my/index.php/services/mount-kinabalu-climbing"
+      },
+      {
+        "name": "注册山导",
+        "mandatory": true,
+        "free": false,
+        "cost": "费用未在官网公布，现金另付",
+        "where": "抵达公园总部后分配（07:00–10:30登记）",
+        "leadTime": "登山当日安排",
+        "materials": [],
+        "ageLimit": null,
+        "note": "园方规定必须聘注册山导；1名山导最多带5名16岁以上或2名16岁以下队员。",
+        "sourceUrl": "https://sabahparks.org.my/index.php/kinabalu-park/mount-kinabalu"
+      },
+      {
+        "name": "保险",
+        "mandatory": true,
+        "free": false,
+        "cost": "RM10",
+        "where": "随许可一并购买",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "Sabah Parks 套餐内列明的强制性保险。",
+        "sourceUrl": "https://sabahparks.org.my/index.php/services/mount-kinabalu-climbing"
+      }
+    ],
+    "status": "open",
+    "statusNote": "2026登山季正常开放，截至2026-11-21未见封闭公告；2027季预订截至2026-09-19尚未开放，开放后仅限线上预订。",
+    "statusSourceUrl": "https://sabahparks.org.my/index.php/services/mount-kinabalu-climbing",
+    "note": "山屋与许可名额是最大瓶颈，热门日期常在开放预订后数小时内售罄；未订到名额者无法登山。"
+  },
+  "windows": [],
+  "access": {
+    "nearestCity": "亚庇（Kota Kinabalu）",
+    "nearestAirport": "亚庇国际机场（BKI）",
+    "driveHoursFromCity": 2,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "京那巴鲁公园距亚庇约90公里，车程约2小时；可包车、租车或参加含接送的商业行程。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Panalaban 山屋",
+        "altitudeM": 3272,
+        "water": "山屋供水，另有付费瓶装水",
+        "condition": "通铺，含3餐；需套餐预订",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "公园总部有餐厅与商店；山上仅Panalaban山屋供餐，无商店。",
+    "waterSources": "Timpohon沿途有集水站（需处理）；Panalaban山屋可补水。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "体力不支或天气转坏时，由Panalaban原路返回Timpohon Gate",
+      "山顶段由山导判断是否继续，Sayat-Sayat检查站为最后折返点"
+    ],
+    "nearestHospital": "亚庇伊丽莎白女王医院（Queen Elizabeth Hospital）",
+    "rescueNote": "主要风险为高山反应、失温与湿滑石阶；山导与公园救援队负责山上救援，直升机后送需天气配合。",
+    "satelliteRequired": false,
+    "signalCoverage": "Timpohon至Panalaban大部分有信号，山顶段较弱。"
+  },
+  "experience": {
+    "highlights": [
+      "Low's Peak 日出与云海",
+      "Panalaban 山屋星空",
+      "高山猪笼草与花岗岩山体"
+    ],
+    "photographySpots": [
+      "Low's Peak 日出",
+      "Panalaban 山脊",
+      "Timpohon 雨林段"
+    ],
+    "gearEssential": [
+      "登山鞋",
+      "保暖层",
+      "防水外套",
+      "头灯",
+      "手套与帽子",
+      "现金（山导与背夫费）"
+    ],
+    "suitableFor": [
+      "有两天徒步经验者",
+      "想登东南亚最高峰者",
+      "高海拔摄影"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Mount Kinabalu Climbing（许可与套餐）",
+        "url": "https://sabahparks.org.my/index.php/services/mount-kinabalu-climbing",
+        "site": "Sabah Parks",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Mount Kinabalu（园方介绍）",
+        "url": "https://sabahparks.org.my/index.php/kinabalu-park/mount-kinabalu",
+        "site": "Sabah Parks",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Mount Kinabalu",
+        "url": "https://www.sabahtourism.com/destination/mount-kinabalu/",
+        "site": "Sabah Tourism Board",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Mount Kinabalu Climb Centre",
+        "url": "https://www.mountkinabalu.com/",
+        "site": "Amazing Borneo（商业预订平台）",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Mount Kinabalu FAQ（8.72km 与配额）",
+        "url": "https://www.mountkinabalu.com/faq",
+        "site": "Amazing Borneo（商业预订平台）",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "2D1N Mount Kinabalu Climb",
+        "url": "https://www.amazingborneo.com/index.php/package/2d1n-mount-kinabalu-climb/print",
+        "site": "Amazing Borneo",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Mount Kinabalu",
+        "url": "https://en.wikivoyage.org/wiki/Mount_Kinabalu",
+        "site": "Wikivoyage",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Kinabalu Park（京那巴鲁公园）",
+        "url": "https://sabahparks.org.my/index.php/kinabalu-park",
+        "site": "Sabah Parks",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "里程采8.72km单程（商业预订平台FAQ与Wikivoyage一致），往返17.4km；Sabah Parks网页未列总里程。配额存在冲突：Sabah Parks列Lemaing 20人/日、Panalaban 30人/日，Sabah Tourism称165人/日，商业平台称163人/日——本条目以Sabah Parks的分项配额为准，并在note保留其他口径。",
+    "crowdLevel": "many",
+    "crowdNote": "Panalaban山屋与许可名额常年紧张，3–9月与马来西亚公共假期最抢手。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.distanceKm": "medium",
+      "permit.requirements": "medium",
+      "logistics.lightPackPossible": "medium"
+    },
+    "needsReview": true
+  }
+}

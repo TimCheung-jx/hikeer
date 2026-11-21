@@ -1,0 +1,319 @@
+{
+  "id": "fuji-yoshida-trail",
+  "name": "富士山吉田路线",
+  "aliases": [
+    "Mount Fuji Yoshida Trail",
+    "吉田ルート",
+    "富士山吉田口",
+    "Fuji Yoshida"
+  ],
+  "location": {
+    "regionGroup": "日本",
+    "province": "日本·山梨县",
+    "area": "富士山北麓·吉田口（富士スバルライン五合目）",
+    "startPoint": "吉田口五合目（富士スバルライン五合目，2,305m）",
+    "endPoint": "富士山山顶（剣ヶ峰，3,776m）"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "日本最高峰最热门的登山道，五合目至山顶单程6.8公里，仅夏季开山。"
+  },
+  "intensity": {
+    "distanceKm": 13.8,
+    "totalAscentM": 1471,
+    "totalDescentM": 1471,
+    "daysMin": 1,
+    "daysMax": 2,
+    "maxAltitudeM": 3776,
+    "difficulty": 3,
+    "difficultyRationale": "单程6.8公里、爬升约1,471米，官方估计上山约6小时；海拔3,000米以上缺氧明显，主要风险是弹丸登山、低温与强风，而非技术难度。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": 3776,
+      "distanceKm": 13.8,
+      "ascentM": 1471,
+      "campName": null,
+      "note": "单日往返口径（上6.8km／下7km）。若住山屋则拆为两天：D1 五合目→山屋，D2 山屋→山顶→下山。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8
+    ],
+    "okMonths": [
+      9
+    ],
+    "closedMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      12
+    ],
+    "note": "2026 季开山期为7月1日–9月10日，其余时间五合目以上所有登山道冬季闭锁。开山初期可能有残雪，9月气温已低，须按官方装备清单准备。 7–8月为传统旺季、9月上旬仍开放但气温低；官方未另行公布「最佳月份」。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "登山通行料",
+      "通行预约（任意）",
+      "山屋预约"
+    ],
+    "how": "在富士山登山者预约网站（asoview）预付每人4,000日元通行料；预约非强制，未预约者可现场支付。山屋须另行向各山小屋预约。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "登山通行料",
+        "mandatory": true,
+        "free": false,
+        "cost": "4,000 日元／人／次（住山屋者同样需要）",
+        "where": "富士山登山者预约网站（asoview）在线支付，或五合目现场",
+        "leadTime": "建议出发前预约；预约日前两天起取消收取全额费用",
+        "materials": [
+          "信用卡"
+        ],
+        "ageLimit": null,
+        "note": "2026 季为4,000日元；通行料用于安全管理与环境保护。",
+        "sourceUrl": "https://www.fujisan-climb.jp/yamanashi-notice/"
+      },
+      {
+        "name": "通行预约（任意）",
+        "mandatory": false,
+        "free": true,
+        "cost": null,
+        "where": "富士山登山者预约网站（asoview）",
+        "leadTime": "可提前预约；未预约亦可现场排队",
+        "materials": [],
+        "ageLimit": null,
+        "note": "官方明确预约非强制；单日4,000人上限达到后五合目闸门关闭。",
+        "sourceUrl": "https://www.fujisan-climb.jp/yamanashi-notice/"
+      },
+      {
+        "name": "山屋住宿预约",
+        "mandatory": false,
+        "free": false,
+        "cost": null,
+        "where": "各山小屋（七合目—八合目）",
+        "leadTime": "开山期名额紧张，建议提前数月预约",
+        "materials": [],
+        "ageLimit": null,
+        "note": "住山屋者可在14:00–次日3:00闸门关闭时段通行；山顶无住宿。",
+        "sourceUrl": "https://www.fujisan-climb.jp/comparison-of-routes"
+      },
+      {
+        "name": "装备与誓约确认",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": "出发前自行核对／预约时提交",
+        "leadTime": null,
+        "materials": [
+          "防寒服",
+          "分体雨衣",
+          "登山鞋",
+          "头灯",
+          "手套与帽子",
+          "充足饮水"
+        ],
+        "ageLimit": null,
+        "note": "官方列出13项装备与誓约，禁止弹丸登山（夜间连续登顶不休息）。",
+        "sourceUrl": "https://www.fujisan-climb.jp/yamanashi-notice/"
+      }
+    ],
+    "status": "seasonal_closed",
+    "statusNote": "2026 登山季已于9月10日结束；截至2026-11-21，官方英文站明确写「Mt. Fuji is currently closed」，五合目以上全部登山道冬季闭锁，禁止通行。",
+    "statusSourceUrl": "https://www.fujisan-climb.jp/en/",
+    "note": "开山期外无山屋、无救援常驻、无巴士接驳，擅自进山属违规且极危险。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 9,
+        "fromDay": 11,
+        "toMonth": 6,
+        "toDay": 30
+      },
+      "reason": "非开山期，五合目以上所有登山道（吉田、须走、御殿场、富士宫）及山顶钵巡封闭。2026 季仅7月1日–9月10日开放。",
+      "sourceUrl": "https://www.fujisan-climb.jp/en/",
+      "scope": "四条路线五合目以上及山顶"
+    },
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 9,
+        "toDay": 10
+      },
+      "reason": "开山期实行五合目闸门管控：14:00–次日3:00关闭（山屋住宿者除外），单日4,000人上限，须缴4,000日元通行料。",
+      "sourceUrl": "https://www.fujisan-climb.jp/yamanashi-notice/",
+      "scope": "吉田路线五合目闸门"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 9,
+        "toDay": 10
+      },
+      "reason": "高海拔低温、强风与高原反应风险；官方禁止弹丸登山并要求13项装备。",
+      "sourceUrl": "https://www.fujisan-climb.jp/yamanashi-notice/",
+      "scope": null
+    }
+  ],
+  "access": {
+    "nearestCity": "富士吉田市／河口湖",
+    "nearestAirport": "东京羽田（HND）／成田（NRT）",
+    "driveHoursFromCity": 2.5,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "新宿有直达富士スバルライン五合目的高速巴士（约2.5小时）；也可乘富士急行线至河口湖／富士山站转登山巴士。开山期五合目停车管制，建议利用公共交通。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "七合目—八合目山小屋（需预约）",
+        "altitudeM": null,
+        "water": "山屋售卖饮水与热食，价格随海拔上升",
+        "condition": "通铺，需提前预约；开山期紧张",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "五合目有餐厅、商店与装备店；山上山屋售水、热食与氧气罐，价格较高。",
+    "waterSources": "五合目可补水；山上主要依赖山屋购买，官方建议自带足够饮水。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "各合目山屋可求助与避风，体力不支应原路下撤至五合目",
+      "九合目以上可经吉田下山道撤回五合目"
+    ],
+    "nearestHospital": "富士吉田市立病院（山麓）",
+    "rescueNote": "开山期山梨县侧设有救护所；事故多为低温症、高原反应与滑落，救援费用可能自担。",
+    "satelliteRequired": false,
+    "signalCoverage": "五合目与部分山屋有信号，山顶及山脊不稳定。"
+  },
+  "experience": {
+    "highlights": [
+      "山顶御来光",
+      "火山口钵巡",
+      "影富士与云海",
+      "八合目以上星空"
+    ],
+    "photographySpots": [
+      "山顶御来光",
+      "五合目夜景",
+      "九合目以上山脊"
+    ],
+    "gearEssential": [
+      "登山鞋",
+      "分体雨衣",
+      "防寒层",
+      "头灯",
+      "手套与帽子",
+      "充足饮水",
+      "现金",
+      "氧气罐（可选）"
+    ],
+    "suitableFor": [
+      "有基础体能者",
+      "想看御来光者",
+      "初次高海拔登山（建议住山屋分段上升）"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "富士山登山情報サイト「登山規制・通行料」",
+        "url": "https://www.fujisan-climb.jp/yamanashi-notice/",
+        "site": "富士山登山オフィシャルサイト（山梨県側）",
+        "type": "官方公告",
+        "publishedAt": "2026-04-17",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Mt. Fuji Climbing (English)",
+        "url": "https://www.fujisan-climb.jp/en/",
+        "site": "富士山登山オフィシャルサイト",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Comparison of Routes",
+        "url": "https://www.fujisan-climb.jp/comparison-of-routes",
+        "site": "富士山登山オフィシャルサイト",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "富士山登山オフィシャルサイト トップ",
+        "url": "https://www.fujisan-climb.jp/",
+        "site": "富士山登山オフィシャルサイト",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "よくある質問（FAQ）",
+        "url": "https://www.fujisan-climb.jp/faq/",
+        "site": "富士山登山オフィシャルサイト",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "山梨県 富士山総合対策",
+        "url": "https://www.pref.yamanashi.jp/fujisan/",
+        "site": "山梨県",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "富士山ネット（山梨県富士山保全推進機構）",
+        "url": "https://www.fujisan-net.jp/",
+        "site": "富士山ネット",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Mount Fuji",
+        "url": "https://en.wikivoyage.org/wiki/Mount_Fuji",
+        "site": "Wikivoyage",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "以富士山官方登山信息站（fujisan-climb.jp）与山梨县官网为准：2026季7/1–9/10、通行料4,000日元、五合目闸门14:00–次日3:00、单日4,000人上限。距离用官方吉田路线数据（上6.8km＋下7km＝13.8km），与部分攻略「单程13km」口径不同，已在 note 说明。",
+    "crowdLevel": "packed",
+    "crowdNote": "吉田路线是四条路线中最拥挤的，开山期周末与御来光时段五合目以上常排队；2026年起有单日4,000人上限与夜间闸门管制。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.acclimatizationDays": "medium",
+      "logistics.lightPackPossible": "medium",
+      "access.driveHoursFromCity": "low"
+    },
+    "needsReview": true
+  }
+}

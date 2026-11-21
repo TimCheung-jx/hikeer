@@ -1,0 +1,456 @@
+{
+  "id": "alta-via-1",
+  "name": "多洛米蒂 Alta Via 1（Dolomites High Route 1）",
+  "aliases": [
+    "Alta Via 1",
+    "Dolomites High Route 1",
+    "AV1",
+    "多洛米蒂高山路线 1 号",
+    "Alta Via delle Dolomiti n. 1"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "意大利",
+    "area": "多洛米蒂（Dolomiti）· 南蒂罗尔/威尼托",
+    "startPoint": "Lago di Braies / Pragser Wildsee（布拉耶斯湖，1,496 m）",
+    "endPoint": "Belluno（贝卢诺，389 m）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "多洛米蒂最经典的南北向高山穿越：12 段、15 座山屋，从布拉耶斯湖走到贝卢诺"
+  },
+  "intensity": {
+    "distanceKm": 125,
+    "totalAscentM": 7300,
+    "totalDescentM": 8400,
+    "daysMin": 9,
+    "daysMax": 12,
+    "maxAltitudeM": 2752,
+    "difficulty": 4,
+    "difficultyRationale": "官方将全线定为 medium to high：12 段里有 EE/EEA 级路段（Stage 11 Pian de Fontana→7° Alpini 有铁索与暴露岩壁），单日最长 15 km、升降常在 800–1,100 m。官方版为 12 天，商业行程普遍压到 9–11 天，压缩后单日强度明显上升，因此按 4 分（而非 3 分）取。",
+    "acclimatizationDays": 1
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 6,
+      "ascentM": 900,
+      "campName": "Rifugio Biella",
+      "note": "Stage 1 Braies→Biella，官方 6 km / +900 / −60 m，全程最短的一天"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 14,
+      "ascentM": 565,
+      "campName": "Rifugio Fanes",
+      "note": "Stage 2 Biella→Fanes / +565 / −830 m"
+    },
+    {
+      "day": 3,
+      "campAltM": 2752,
+      "maxAltM": 2752,
+      "distanceKm": 11,
+      "ascentM": 1070,
+      "campName": "Rifugio Lagazuoi",
+      "note": "Stage 3 Fanes→Lagazuoi；Lagazuoi 山屋 2,752 m 为全线最高点"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 15,
+      "ascentM": 636,
+      "campName": "Rifugio Nuvolau",
+      "note": "Stage 4 Lagazuoi→Nuvolau / +636 / −810 m，全线最长段之一"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 11,
+      "ascentM": 260,
+      "campName": "Rifugio Città di Fiume",
+      "note": "Stage 5 Nuvolau→Città di Fiume / +260 / −915 m"
+    },
+    {
+      "day": 6,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 12,
+      "ascentM": 580,
+      "campName": "Palafavera",
+      "note": "Stage 6 经 Rifugio Venezia 到 Palafavera / +580 / −990 m"
+    },
+    {
+      "day": 7,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 14,
+      "ascentM": 850,
+      "campName": "Rifugio Vazzoler",
+      "note": "Stage 7 Palafavera→Coldai→Tissi→Vazzoler / +850 / −650 m"
+    },
+    {
+      "day": 8,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 8,
+      "ascentM": 550,
+      "campName": "Rifugio Carestiato",
+      "note": "Stage 8 Vazzoler→Carestiato / +550 / −430 m"
+    },
+    {
+      "day": 9,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 13,
+      "ascentM": 450,
+      "campName": "Rifugio Sommariva al Pramperét",
+      "note": "Stage 9 Carestiato→Sommariva / +450 / −430 m"
+    },
+    {
+      "day": 10,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 6,
+      "ascentM": 540,
+      "campName": "Rifugio Pian de Fontana",
+      "note": "Stage 10 Sommariva→Pian de Fontana / +540 / −760 m"
+    },
+    {
+      "day": 11,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 7.5,
+      "ascentM": 830,
+      "campName": "Rifugio 7° Alpini",
+      "note": "Stage 11 Pian de Fontana→7° Alpini；官方标注 EE-EEA，含 via ferrata 路段"
+    },
+    {
+      "day": 12,
+      "campAltM": 389,
+      "maxAltM": null,
+      "distanceKm": 12,
+      "ascentM": 100,
+      "campName": "Belluno",
+      "note": "Stage 12 7° Alpini→Case Bortot→Belluno，净下降约 1,620 m 到 389 m"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8
+    ],
+    "okMonths": [
+      6,
+      9
+    ],
+    "closedMonths": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "note": "官方推荐期为 6 月底到 9 月底，山屋开放期 6–9 月；10 月至次年 5 月山屋关闭、高处积雪，不适合按山屋线路走。官方页面未给出逐月封闭日期，closedMonths 为按「山屋开放期 6–9 月」的直接推论。"
+  },
+  "permit": {
+    "required": false,
+    "types": [
+      "山屋床位预订"
+    ],
+    "how": "全线无通行许可或入园费。需要解决的是住宿：15 座山屋 + 1 个 bivouac，旺季（7–8 月）床位紧张，需直接向各山屋或通过预订平台提前订。",
+    "requirements": [
+      {
+        "name": "山屋床位预订",
+        "mandatory": false,
+        "free": false,
+        "cost": null,
+        "where": "各山屋官网 / 多洛米蒂山屋预订平台",
+        "leadTime": "旺季建议提前 2–4 个月",
+        "materials": [],
+        "ageLimit": null,
+        "note": "官方页面明确列出 15 座山屋与 1 个 bivouac，但未规定必须预订；不预订则可能无床位。",
+        "sourceUrl": "https://www.dolomiti.it/en/itineraries/alpine-paths-of-the-dolomites/alpine-path-of-the-dolomites-no-1"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "2026-11-21 核查：无封山、限流或准入管制公告。当前处于山屋关闭的雪季，属常规季节性安排而非管控。",
+    "statusSourceUrl": "https://www.dolomiti.it/en/itineraries/alpine-paths-of-the-dolomites/alpine-path-of-the-dolomites-no-1",
+    "note": "Stage 11 为 EE/EEA 级（铁索、暴露），官方建议具备 via ferrata 经验；Dolomiti Bellunesi 国家公园段（Stage 10–12）另受公园规则约束。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 10,
+        "fromDay": 1,
+        "toMonth": 6,
+        "toDay": 15
+      },
+      "reason": "山屋关闭、高海拔垭口积雪：官方推荐期只到 9 月底，山屋开放期 6–9 月。具体开山日期逐年由各山屋决定，此处为按官方季节描述的区间。",
+      "sourceUrl": "https://www.dolomiti.it/en/itineraries/alpine-paths-of-the-dolomites/alpine-path-of-the-dolomites-no-1",
+      "scope": "全线（山屋体系）"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 15,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "7 月中至 8 月底为意大利假期高峰，山屋与热门段（Lagazuoi、Nuvolau）拥挤，雷暴也多发生在午后。",
+      "sourceUrl": null,
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Dobbiaco（Toblach）/ Cortina d'Ampezzo",
+    "nearestAirport": "Venice Marco Polo (VCE) / Treviso (TSF)",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "起点 Lago di Braies 有公交接驳 Dobbiaco；终点 Belluno 有铁路。威尼斯机场到多洛米蒂的车程本次未从官方页面核实，故留空。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Rifugio Biella",
+        "altitudeM": null,
+        "water": "山屋自来水",
+        "condition": "山屋，需预订",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Rifugio Fanes",
+        "altitudeM": null,
+        "water": "山屋自来水",
+        "condition": "山屋，需预订",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Rifugio Lagazuoi",
+        "altitudeM": 2752,
+        "water": "山屋自来水",
+        "condition": "全线最高山屋，缆车可达 Passo Falzarego",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Rifugio Nuvolau",
+        "altitudeM": null,
+        "water": null,
+        "condition": "山屋",
+        "hasLodge": true
+      },
+      {
+        "day": 5,
+        "name": "Rifugio Città di Fiume",
+        "altitudeM": null,
+        "water": null,
+        "condition": "山屋",
+        "hasLodge": true
+      },
+      {
+        "day": 6,
+        "name": "Palafavera",
+        "altitudeM": null,
+        "water": null,
+        "condition": "山谷住宿/营地",
+        "hasLodge": true
+      },
+      {
+        "day": 7,
+        "name": "Rifugio Vazzoler",
+        "altitudeM": null,
+        "water": null,
+        "condition": "山屋",
+        "hasLodge": true
+      },
+      {
+        "day": 8,
+        "name": "Rifugio Carestiato",
+        "altitudeM": null,
+        "water": null,
+        "condition": "山屋",
+        "hasLodge": true
+      },
+      {
+        "day": 9,
+        "name": "Rifugio Sommariva al Pramperét",
+        "altitudeM": null,
+        "water": null,
+        "condition": "山屋",
+        "hasLodge": true
+      },
+      {
+        "day": 10,
+        "name": "Rifugio Pian de Fontana",
+        "altitudeM": null,
+        "water": null,
+        "condition": "山屋",
+        "hasLodge": true
+      },
+      {
+        "day": 11,
+        "name": "Rifugio 7° Alpini",
+        "altitudeM": null,
+        "water": null,
+        "condition": "山屋",
+        "hasLodge": true
+      },
+      {
+        "day": 12,
+        "name": "Belluno",
+        "altitudeM": 389,
+        "water": "城镇",
+        "condition": "城市住宿",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "沿线山屋提供餐食与简单补给（各山屋营业期 6–9 月）；Palafavera、Belluno 为完整补给点。",
+    "waterSources": "山屋自来水可饮；山间溪流与融雪水需过滤。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Lagazuoi 有缆车下到 Passo Falzarego（公路）",
+      "Palafavera、Pian de Fontana 附近有公路与山谷住宿，可分段撤离",
+      "Stage 12 一路下降到 Belluno，沿途村庄可退出"
+    ],
+    "nearestHospital": "Belluno（贝卢诺，线路终点城市）",
+    "rescueNote": "意大利山地救援为 118（部分区已并入 112）；山屋管理员可协助呼叫。Stage 11 的 via ferrata 段坠落风险最高。",
+    "satelliteRequired": false,
+    "signalCoverage": "山屋与垭口附近信号不稳定，深谷常无信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Lagazuoi 2,752 m 与一战隧道遗迹",
+      "Fanes 高原的拉登语村落与高山牧场",
+      "Nuvolau 山顶山屋的 360° 视野",
+      "Belluno 多洛米蒂国家公园的石灰岩壁"
+    ],
+    "photographySpots": [
+      "Lago di Braies 清晨倒影",
+      "Lagazuoi 垭口日出",
+      "Cinque Torri 与 Nuvolau",
+      "Croda da Lago 湖"
+    ],
+    "gearEssential": [
+      "登山杖",
+      "头盔（Stage 11 铁索段）",
+      "via ferrata 套装（如走铁索）",
+      "防风防雨外层",
+      "睡袋内胆"
+    ],
+    "suitableFor": [
+      "有 1 周以上连续徒步经验的徒步者",
+      "能接受 EE 级暴露路段的人",
+      "想住山屋、轻装走长线的徒步者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Dolomites High Route 1: from Lake Braies to Belluno",
+        "url": "https://www.dolomiti.it/en/itineraries/alpine-paths-of-the-dolomites/alpine-path-of-the-dolomites-no-1",
+        "site": "Dolomiti.it（多洛米蒂官方旅游门户）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Alta Via n. 1 – Parco Nazionale Dolomiti Bellunesi",
+        "url": "https://www.dolomitipark.it/visitare-il-parco/itinerari/a-piedi/itinerari-scelti/alta-via-n-1/",
+        "site": "Dolomiti Bellunesi 国家公园",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Rifugio Lagazuoi",
+        "url": "https://www.rifugiolagazuoi.com/en/",
+        "site": "Rifugio Lagazuoi（山屋官网）",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Alta Via 1 Self-Guided Trek",
+        "url": "https://www.altavia1.com/",
+        "site": "Alpenventures UNGUIDED",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Dolomites UNESCO World Heritage",
+        "url": "https://www.dolomitiunesco.info/en/",
+        "site": "Dolomiti UNESCO 基金会",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "South Tyrol – official tourism website",
+        "url": "https://www.suedtirol.info/en/",
+        "site": "Südtirol Marketing",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Club Alpino Italiano",
+        "url": "https://www.cai.it/",
+        "site": "CAI（意大利山岳俱乐部，非营利）",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Cortina d'Ampezzo – Dolomiti.org",
+        "url": "https://www.dolomiti.org/en/",
+        "site": "Cortina 旅游局",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Veneto – The Land of Venice",
+        "url": "https://www.veneto.eu/",
+        "site": "威尼托大区旅游局",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "距离/爬升/分段的官方口径为 125 km、12 段、+7,300/−8,400 m、最高 Lagazuoi 2,752 m（dolomiti.it）。用户 brief 写的「约 120 km、9–11 天」更接近商业行程：官方按 12 段设计，商业团通常把 Stage 5–6 或 11–12 合并压到 9–11 天。本次取 distanceKm=125（官方）、daysMin=9（商业常见下限）、daysMax=12（官方分段数），冲突已在 days 区间与 difficultyRationale 里标明。CAI 为非营利山岳俱乐部，本表按其运营山屋的角色归入「商业俱乐部」，属分类折衷。",
+    "crowdLevel": "many",
+    "crowdNote": "7–8 月山屋基本满员，Lagazuoi、Nuvolau 段日间人流大；6 月与 9 月明显清净。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.daysMin": "medium",
+      "intensity.daysMax": "high",
+      "season.closedMonths": "medium",
+      "access.driveHoursFromCity": "low",
+      "altitudeProfile.campAltM": "low"
+    },
+    "needsReview": true
+  }
+}

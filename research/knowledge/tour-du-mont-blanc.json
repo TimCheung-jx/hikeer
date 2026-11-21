@@ -1,0 +1,237 @@
+{
+  "id": "tour-du-mont-blanc",
+  "name": "环勃朗峰（TMB）",
+  "aliases": [
+    "Tour du Mont Blanc",
+    "TMB",
+    "环勃朗峰徒步",
+    "Mont Blanc circuit"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "法国/意大利/瑞士",
+    "area": "阿尔卑斯山脉·勃朗峰（Chamonix / Courmayeur / Champex-Lac）",
+    "startPoint": "Les Houches（法国，常规顺时针起点）",
+    "endPoint": "Les Houches（环线回到起点）"
+  },
+  "trail": {
+    "type": "环线",
+    "summary": "绕过勃朗峰主峰、穿行法意瑞三国的阿尔卑斯经典高山环线。"
+  },
+  "intensity": {
+    "distanceKm": 170,
+    "totalAscentM": 10000,
+    "totalDescentM": null,
+    "daysMin": 7,
+    "daysMax": 12,
+    "maxAltitudeM": 2600,
+    "difficulty": 4,
+    "difficultyRationale": "官方技术页标注 Difficulty: Difficult：170 km、累计爬升约 10,000 m，连续多日翻越 2,000–2,600 m 垭口；无技术攀爬，但天气突变、残雪与山屋床位紧张是主要风险。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      7,
+      8
+    ],
+    "okMonths": [
+      6,
+      9
+    ],
+    "closedMonths": [],
+    "note": "官方口径为 6 月中—9 月中（山屋营业期）。6 月与 7 月初高处仍有残雪、路标可能被雪覆盖（La Chamoniarde）；7 月中—8 月中为最拥挤时段。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "山屋床位预订",
+      "露营/bivouac 限制"
+    ],
+    "how": "全线无需许可证或入山登记，也不需要向导；但山屋床位需提前预订（旺季部分山屋强制），露营在三国均受严格限制：意大利 Aosta 侧 2,500 m 以下禁止 bivouac；瑞士 Valais 侧原则上禁止野营；法国 Chamonix 侧仅允许林线以上、日落至日出的 bivouac。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "山屋床位预订",
+        "mandatory": true,
+        "free": false,
+        "cost": "半食宿宿舍床位约 €65–95/人/晚；7–10 天 trek 山屋总花费约 €500–900",
+        "where": "各山屋官网或协会预订系统（montourdumontblanc.com 提供山屋名录）",
+        "leadTime": "旺季（7 月中—8 月中）建议提前数月；2027 夏季床位自 2026-10-15 开放预订",
+        "materials": [],
+        "ageLimit": null,
+        "note": "官方 FAQ：旺季部分山屋「必须预订」；取消条款各屋不同。价格与开放日均为官方 FAQ 原文数字。",
+        "sourceUrl": "https://www.montourdumontblanc.com/en/faq"
+      },
+      {
+        "name": "露营/bivouac 限制",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": null,
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "Aosta：2,500 m 以下全面禁止 bivouac（几乎覆盖意段全线）；Valais：禁止野营，仅林线以上紧急单晚被容忍；Chamonix：1992 年起禁止山屋外露营，仅林线以上日落—日出 bivouac；Aiguilles Rouges 保护区 6/1–9/30 需在 reserve-bivouac74.fr 预订营位。",
+        "sourceUrl": "https://www.autourdumontblanc.com/en/accomodations/bivouac"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-21，官网首页仅有瑞士段 Prayon–Branche（Treutsebo）落石改线公告（新线 2026-07-11 起开放并设路标，旧线永久关闭），未见全线封闭或限流公告。",
+    "statusSourceUrl": "https://www.autourdumontblanc.com/en/",
+    "note": "status=open 仅表示当前没有封闭公告；山屋床位与露营许可仍需自行落实。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "dates",
+        "from": "2026-07-11",
+        "to": null
+      },
+      "reason": "瑞士段 Prayon–Branche（Treutsebo 段）因落石风险永久改线：新线自 2026-07-11 起开放并有路标，旧线禁止通行；该区域禁止露营与 bivouac。图上是「改线生效」而非封闭结束，故 to 为 null。",
+      "sourceUrl": "https://www.autourdumontblanc.com/en/",
+      "scope": "瑞士段 Prayon–Branche"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 7,
+        "toDay": 5
+      },
+      "reason": "初夏高处垭口仍有残雪、路标可能被埋，需冰爪/冰镐与雪地经验；La Chamoniarde 称垭口积雪可持续到 6 月底—7 月初。",
+      "sourceUrl": "https://www.chamoniarde.com/en/your-activities/tour-du-mont-blanc",
+      "scope": "2,000 m 以上垭口"
+    }
+  ],
+  "access": {
+    "nearestCity": "Chamonix（法）/ Courmayeur（意）/ Martigny（瑞）",
+    "nearestAirport": "日内瓦 GVA（官方旅游局页面所列主要门户）",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "环线可在 Les Houches、Courmayeur、Champex、Trient 等多点进出；三国之间有大巴与火车接驳。车程官方未公布，留空。"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": "沿线段村庄密集：Les Houches、Les Contamines、Courmayeur、La Fouly、Champex、Trient、Argentière 均有超市/餐饮；山屋提供半食宿，可轻装。",
+    "waterSources": "村庄与山屋可补水；高处溪流建议过滤。官方未公布逐段水源清单。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Courmayeur 有缆车与公交可下撤",
+      "Champex、Trient、Argentière 有公路/巴士",
+      "瑞士段可经 Orsières/Le Châble 巴士撤离"
+    ],
+    "nearestHospital": "Chamonix（Hôpitaux du Pays du Mont-Blanc）；Courmayeur（Ospedale Regionale）",
+    "rescueNote": "三国山区救援电话均为 112。官方 FAQ 点名 Les Contamines–Les Chapieux–Courmayeur 段为通讯盲区。",
+    "satelliteRequired": false,
+    "signalCoverage": "山谷村庄有 4G；高山段多处无信号，官方点名 Les Contamines–Les Chapieux–Courmayeur 一段。"
+  },
+  "experience": {
+    "highlights": [
+      "勃朗峰主峰与冰川群",
+      "法意瑞三种山谷文化",
+      "Col de Balme、Grand Col Ferret 等经典垭口"
+    ],
+    "photographySpots": [
+      "Lac Blanc 望向勃朗峰",
+      "Col de Balme 法瑞界碑",
+      "Val Ferret 与 Grandes Jorasses"
+    ],
+    "gearEssential": [
+      "防水登山鞋",
+      "硬壳与雨裤",
+      "保暖中层",
+      "登山杖",
+      "6–7 月：轻量冰爪与冰镐"
+    ],
+    "suitableFor": [
+      "有长距离徒步经验的成人",
+      "10 岁以上儿童（官方 FAQ 口径）"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Tour du Mont Blanc — 官方总览（170 km / 10,000 m / 10 天）",
+        "url": "https://www.autourdumontblanc.com/en/",
+        "site": "autourdumontblanc.com（Fondazione Montagna Sicura）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Tour du Mont Blanc — 官方技术数据页（里程/爬升/最高点/难度）",
+        "url": "https://www.autourdumontblanc.com/en/routes/all-routes/tour-du-mont-blanc",
+        "site": "autourdumontblanc.com（Fondazione Montagna Sicura）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Bivouac — 法国/意大利/瑞士三国露营与 bivouac 规定",
+        "url": "https://www.autourdumontblanc.com/en/accomodations/bivouac",
+        "site": "autourdumontblanc.com（Fondazione Montagna Sicura）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Trails conditions（最近更新 2022-06-12，已过期，仅作历史参考）",
+        "url": "https://www.autourdumontblanc.com/en/information/trails-conditions",
+        "site": "autourdumontblanc.com（Fondazione Montagna Sicura）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "FAQ — 天数（7–12 天）、季节、山屋价格与 2027 预订开放日",
+        "url": "https://www.montourdumontblanc.com/en/faq",
+        "site": "montourdumontblanc.com（TMB 山屋管理人协会）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Le Tour du Mont Blanc — 季节、残雪与拥挤度",
+        "url": "https://www.chamoniarde.com/en/your-activities/tour-du-mont-blanc",
+        "site": "chamoniarde.com（La Chamoniarde / Société des Guides de Chamonix）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Chamonix 旅游局官网（进出山口与交通）",
+        "url": "https://en.chamonix.com/",
+        "site": "en.chamonix.com（Office de tourisme de Chamonix）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Tour du Mont Blanc",
+        "url": "https://en.wikipedia.org/wiki/Tour_du_Mont_Blanc",
+        "site": "Wikipedia",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "里程与爬升取官方技术页（170 km / 10,000 m / 最高 2,600 m / Difficult）；天数取山屋协会 FAQ「7–12 天」（La Chamoniarde 另称平均 8–10 天，属口径差异而非冲突）。冲突点：官方技术页写最高海拔 2,600 m 但未点名地点，而线路上最常被引用的高点 Grand Col Ferret 为 2,537 m——本库取官方 2,600 m 并在此说明。另有 168 km 一说（La Chamoniarde），相差 2 km，采用官方 170 km。下行爬升官方未单列，故 totalDescentM 为 null。status=open 依据官网首页：仅瑞士段落石改线，无全线封闭。",
+    "crowdLevel": "many",
+    "crowdNote": "官方与 La Chamoniarde 均指出 7 月中—8 月中为最拥挤时段，山屋床位紧张。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.totalDescentM": "low",
+      "access.driveHoursFromCity": "low"
+    },
+    "needsReview": true
+  }
+}

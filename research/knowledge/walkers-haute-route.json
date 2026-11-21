@@ -1,0 +1,241 @@
+{
+  "id": "walkers-haute-route",
+  "name": "沃克高路线（Chamonix–Zermatt）",
+  "aliases": [
+    "Walker's Haute Route",
+    "Haute Route pédestre",
+    "WHR",
+    "夏莫尼—采尔马特高路线"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "法国/瑞士",
+    "area": "阿尔卑斯山脉·勃朗峰—马特洪峰（Chamonix / Valais / Zermatt）",
+    "startPoint": "Chamonix（法国）",
+    "endPoint": "Zermatt（瑞士）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "从勃朗峰脚到马特洪峰脚的阿尔卑斯高山长线，连翻 11 座垭口。"
+  },
+  "intensity": {
+    "distanceKm": 215,
+    "totalAscentM": 14500,
+    "totalDescentM": 13920,
+    "daysMin": 10,
+    "daysMax": 14,
+    "maxAltitudeM": 2964,
+    "difficulty": 5,
+    "difficultyRationale": "Cicerone 2026 版：215 km、14 个 stage、约 14,500 m 爬升与 13,920 m 下降、11 座垭口，最高约 2,964 m；官方/指南一致描述为 demanding but non-technical（无需冰川行进或攀岩），但连续高山日、暴露地形与短天气窗口使其强度高于 TMB。",
+    "acclimatizationDays": 3
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      7,
+      8
+    ],
+    "okMonths": [
+      6,
+      9
+    ],
+    "closedMonths": [],
+    "note": "Cicerone 与 Wikivoyage 一致给「7 月中—9 月中」为最佳季；山屋 6 月中起陆续开门，6 月—7 月初高处残雪（Fenêtre d'Arpette、Verbier 上方垭口、Forcletta、Augstbordpass），需冰爪/冰镐并现场核实路况。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "山屋床位预订",
+      "野营限制"
+    ],
+    "how": "Wikivoyage 明确：法瑞两侧均无需许可证，步道免费开放。但山屋（SAC 与私人山屋）床位需预订；瑞士境内野营基本违法，法国 Chamonix 周边仅林线以上日落—日出的 bivouac 被容忍。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "山屋床位预订",
+        "mandatory": true,
+        "free": false,
+        "cost": "官网未公布统一价（SAC 会员价与非会员价不同，按屋计价）",
+        "where": "各山屋官网/电话；SAC 山屋见 sac-cas.ch（153 座山屋）",
+        "leadTime": "旺季 7 月中—8 月中务必提前数周至数月",
+        "materials": [],
+        "ageLimit": null,
+        "note": "Wikivoyage：山屋含晚早餐，需自备睡袋内胆；部分山屋只收现金（未逐屋核实）。",
+        "sourceUrl": "https://en.wikivoyage.org/wiki/Walker%27s_Haute_Route"
+      },
+      {
+        "name": "野营限制",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": null,
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "瑞士境内野营基本非法；法国 Chamonix 周边仅林线以上、日落至日出的 bivouac 被容忍。官方未公布逐州细则。",
+        "sourceUrl": "https://en.wikivoyage.org/wiki/Walker%27s_Haute_Route"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-21 未检索到封闭公告。该线没有单一管理主体（由既有步道网络组成），故只能按「无封闭公告」判为 open；出发前需逐段查当地公告与山屋营业状态。",
+    "statusSourceUrl": "https://en.wikivoyage.org/wiki/Walker%27s_Haute_Route",
+    "note": "status=open 不等于随时可走：山屋淡季关闭、垭口积雪期间需要冬季装备与经验。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 9,
+        "fromDay": 15,
+        "toMonth": 6,
+        "toDay": 14
+      },
+      "reason": "多数山屋 9 月中至次年 6 月中关闭，高海拔垭口积雪，常规徒步季结束；此段仅适合有冬季技术且自给的人。",
+      "sourceUrl": "https://www.chamonix.net/english/summer-activities/trekking/haute-route",
+      "scope": "全线（山屋营业期）"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 15,
+        "toMonth": 7,
+        "toDay": 14
+      },
+      "reason": "初夏残雪：Fenêtre d'Arpette（2,665 m）、Verbier 上方垭口、Forcletta 与 Augstbordpass 可能积雪到 7 月初，chamonix.net 称此期「冰爪与冰镐是必需品」。",
+      "sourceUrl": "https://en.wikivoyage.org/wiki/Walker%27s_Haute_Route",
+      "scope": "2,500 m 以上垭口"
+    }
+  ],
+  "access": {
+    "nearestCity": "Chamonix（法）/ Zermatt（瑞，无车小镇）",
+    "nearestAirport": "日内瓦 GVA（Wikivoyage 亦列苏黎世 ZRH、米兰 MXP）",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Zermatt 禁止私家车，需把车停在 Täsch 换乘穿梭火车（Wikivoyage：约每 20 分钟一班）。Chamonix 与 Zermatt 两端均有铁路接驳；车程官方未公布。"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": "Le Châble、Verbier、Zinal、Gruben、St. Niklaus 等村庄可补给；Wikivoyage 提醒第 6、7 两个高山山屋段无法中途买午餐，需在 Le Châble/Verbier 备足。",
+    "waterSources": "中低海拔溪流充足；2,500 m 以上（如 Grand Désert 高原）水源稀少，需按日携带。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Le Châble 缆车（可跳过 1,600 m 爬升）",
+      "Verbier / Le Châble 有巴士",
+      "Zinal、Gruben、St. Niklaus 有山谷巴士",
+      "Zermatt 有火车"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "法国山区救援 112，瑞士 144；Wikivoyage 建议每日查 MeteoSwiss（瑞士段）与 Météo-France Montagne（Chamonix 段）。最近医院未逐段核实，故留空。",
+    "satelliteRequired": false,
+    "signalCoverage": "山谷村庄有信号，高山垭口与 Grand Désert 高原段基本无信号（指南口径，官方未给覆盖图）。"
+  },
+  "experience": {
+    "highlights": [
+      "Grand Combin、Pigne d'Arolla、马特洪峰同框",
+      "Cabane du Mont Fort 与 Cabane de Prafleuri 两座高山山屋",
+      "Val d'Anniviers 与 Mattertal 山谷"
+    ],
+    "photographySpots": [
+      "Cabane du Mont Fort 露台望 Grand Combin",
+      "Lac des Dix 水库",
+      "Europahütte 望马特洪峰"
+    ],
+    "gearEssential": [
+      "登山鞋（硬底）",
+      "登山杖",
+      "全套防水",
+      "保暖层",
+      "6 月—7 月初：冰爪与冰镐",
+      "睡袋内胆（山屋强制）"
+    ],
+    "suitableFor": [
+      "有 TMB 级长线经验的徒步者",
+      "能连续 6–8 小时/天、日行 20 km 以上者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "The Walker's Haute Route: Chamonix to Zermatt — a complete planning guide",
+        "url": "https://www.cicerone.co.uk/blogs/articles/the-walkers-haute-route-chamonix-to-zermatt-a-complete-planning-guide",
+        "site": "cicerone.co.uk（Cicerone Press）",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Walker's Haute Route",
+        "url": "https://en.wikivoyage.org/wiki/Walker%27s_Haute_Route",
+        "site": "Wikivoyage",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "The Haute Route — Chamonix to Zermatt",
+        "url": "https://www.chamonix.net/english/summer-activities/trekking/haute-route",
+        "site": "chamonix.net",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Walker's Haute Route — Chamonix to Zermatt",
+        "url": "https://www.montblanctreks.com/walkers-haute-route",
+        "site": "montblanctreks.com（商业徒步运营商）",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Cabane du Mont Fort（2,457 m）— 山屋页面",
+        "url": "https://www.verbier.ch/en/practice/stay-accommodation-and-workation/cabane-mont-fort-verbier-en-2788465/",
+        "site": "verbier.ch（Verbier 旅游局）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Hiking in Zermatt",
+        "url": "https://www.zermatt.swiss/en/hiking",
+        "site": "zermatt.swiss（Zermatt 旅游局）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Huts and Tours — 153 座山屋与 6000 条路线",
+        "url": "https://www.sac-cas.ch/en/huts-and-tours/",
+        "site": "sac-cas.ch（瑞士阿尔卑斯俱乐部 SAC）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "map.geo.admin.ch（瑞士联邦地形图）",
+        "url": "https://map.geo.admin.ch/",
+        "site": "Swisstopo",
+        "type": "地图/轨迹库",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "里程取 Cicerone 2026 第 8 版（215 km、14 stage、14,500 m 上升、13,920 m 下降）；chamonix.net 另给「10–12 天」并明确最高垭口 2,964 m，Cicerone 只说「数个垭口接近 3,000 m 但不过冰川」，两者不冲突，取 2,964 m。天数区间取 Cicerone 10–14 天（12 天为常规）。任务书里的约 180 km 是旧版/走捷径（巴士、缆车、跳过 Stage 1）的常见里程，与 2026 版实测 215 km 不同，此处采用可复核的 215 km 并在卡片上以 10–14 天呈现。最大不确定性：2,964 m 这一高点 chamonix.net 未点名是哪座垭口，仅 Cicerone 给出「接近 3,000 m」的区间描述。",
+    "crowdLevel": "moderate",
+    "crowdNote": "7 月中—8 月中为旺季、山屋需提前订；6 月与 9 月人少但需接受残雪与山屋陆续关闭。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.maxAltitudeM": "low",
+      "access.driveHoursFromCity": "low"
+    },
+    "needsReview": true
+  }
+}

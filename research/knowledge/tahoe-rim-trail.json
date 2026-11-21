@@ -1,0 +1,368 @@
+{
+  "id": "tahoe-rim-trail",
+  "name": "太浩湖环湖步道",
+  "aliases": [
+    "Tahoe Rim Trail",
+    "TRT"
+  ],
+  "location": {
+    "regionGroup": "北美",
+    "province": "美国·加利福尼亚州 / 内华达州",
+    "area": "太浩湖盆地（Lake Tahoe Basin）环线",
+    "startPoint": "Tahoe City（常用起点/终点）",
+    "endPoint": "Tahoe City（环线闭合）"
+  },
+  "trail": {
+    "type": "环线",
+    "summary": "绕太浩湖盆地一周的高海拔环线，Desolation 荒野是唯一需许可的路段。"
+  },
+  "intensity": {
+    "distanceKm": 265.5,
+    "totalAscentM": 7437,
+    "totalDescentM": 7437,
+    "daysMin": 15,
+    "daysMax": 20,
+    "maxAltitudeM": 3151,
+    "difficulty": 3,
+    "difficultyRationale": "全程约 165 英里、累计升降 24,400 英尺（约 7,437m），日爬升可达 1,000m 以上；路径多为成熟单轨，但高海拔雪况、雷暴与东岸缺水增加难度。无技术路段。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Tahoe City 一带",
+      "note": "湖北岸起点，海拔约 1,900m；营地海拔官网未逐点公布。"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Watson Lake",
+      "note": "仅限指定营地扎营；东岸段无全年水源。"
+    },
+    {
+      "day": 9,
+      "campAltM": null,
+      "maxAltM": 3151,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Relay Peak 一带",
+      "note": "全线最高点 Relay Peak 10,338 ft / 3,151m。"
+    },
+    {
+      "day": 13,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Marlette Peak 营地",
+      "note": "Nevada 州立公园段仅 Marlette Peak、Hobart、North Canyon 三处可扎营。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      6,
+      10
+    ],
+    "closedMonths": [],
+    "note": "官方无关闭月份，只有雪况：平均雪年 6 月底基本融雪，高海拔与北坡可拖到 7 月甚至 8 月初；夏季 highs 70s°F、lows 40s–50s°F，任何月份都可能下雪。多数人顺时针走。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Desolation Wilderness 过夜许可",
+      "TRT Thru-Hike Overnight Permit（Zone 46）"
+    ],
+    "how": "全线仅 Desolation Wilderness 需许可。日间许可免费、各入口自填；过夜须在 recreation.gov（permit 233261）提前申请，可提前 6 个月。2026-03-20 起新增 TRT Thru-Hike 专属 Zone 46，走完整环线者须选此区。",
+    "guideRequired": "not_needed",
+    "horseRequired": null,
+    "requirements": [
+      {
+        "name": "Desolation Wilderness 过夜许可",
+        "mandatory": true,
+        "free": false,
+        "cost": "成人第 1 晚 $5、第 2–14 晚每晚 $10；预订费 $6；≤12 岁免费",
+        "where": "recreation.gov，permit 233261",
+        "leadTime": "提前 6 个月",
+        "materials": [
+          "许可证打印件",
+          "硬式熊罐"
+        ],
+        "ageLimit": null,
+        "note": "配额季为 Memorial Day 前周五–9/30；每证最高 $100；取消 ≥8 天全退、≤7 天不退。",
+        "sourceUrl": "https://www.recreation.gov/permits/233261"
+      },
+      {
+        "name": "TRT Thru-Hike Overnight Permit（Zone 46）",
+        "mandatory": true,
+        "free": false,
+        "cost": "含于 Desolation 许可费用",
+        "where": "recreation.gov 233261，入口选 Echo Lakes 或 Richardson",
+        "leadTime": "许可可提前 14 天打印",
+        "materials": [
+          "许可证",
+          "硬式熊罐"
+        ],
+        "ageLimit": null,
+        "note": "每晚仅 10 名，最多在荒野内 2 晚；须在 PCT/TRT 走廊 300 英尺内扎营；Zone 33 Lake Aloha 禁扎营。",
+        "sourceUrl": "https://tahoerimtrail.org/regulations-permits/"
+      },
+      {
+        "name": "硬式熊罐",
+        "mandatory": true,
+        "free": false,
+        "cost": "自备或租借",
+        "where": "全线（2024-01 起强制）",
+        "leadTime": null,
+        "materials": [
+          "硬式熊罐"
+        ],
+        "ageLimit": null,
+        "note": "软袋不被接受；违规可被开罚。",
+        "sourceUrl": "https://tahoerimtrail.org/regulations-permits/"
+      },
+      {
+        "name": "加州 Campfire Permit（炉具）",
+        "mandatory": true,
+        "free": true,
+        "cost": "免费",
+        "where": "readyforwildfire.org",
+        "leadTime": null,
+        "materials": [
+          "Campfire Permit"
+        ],
+        "ageLimit": null,
+        "note": "气/液燃料炉需此证，年末过期；全线禁明火，木柴炉在 Tahoe 盆地被禁。",
+        "sourceUrl": "https://tahoerimtrail.org/regulations-permits/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-21 无封闭公告；冬季无正式关闭，但步道无标识、路标被雪埋，需自行导航。Desolation 配额季为 5 月下旬–9/30。",
+    "statusSourceUrl": "https://tahoerimtrail.org/regulations-permits/",
+    "note": "Nevada 州立公园段只能在 Marlette Peak、Hobart、North Canyon 三处扎营；Watson Lake 仅限营地；trailhead 禁扎营。"
+  },
+  "windows": [
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 5,
+        "fromDay": 22,
+        "toMonth": 9,
+        "toDay": 30
+      },
+      "reason": "Desolation Wilderness 配额季（Memorial Day 前周五–9/30），过夜须持配额许可；具体起始日随阵亡将士纪念日浮动。",
+      "sourceUrl": "https://www.recreation.gov/permits/233261",
+      "scope": "Desolation Wilderness 段（约全线 1/4）"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "冬季雪盖：路标被雪埋、步道无标识，需 GPS 与雪地经验；官方未设关闭日期，仅提示雪况。",
+      "sourceUrl": "https://tahoerimtrail.org/backpacking-thru-hiking/",
+      "scope": "全线，尤其高海拔与北坡"
+    }
+  ],
+  "access": {
+    "nearestCity": "South Lake Tahoe, CA / Truckee, CA",
+    "nearestAirport": "Reno–Tahoe International Airport (RNO)",
+    "driveHoursFromCity": 1,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "环线有 10 余个 trailhead（Echo Lakes、Barker Pass、Brockway、Spooner、Kingsbury、Mount Rose 等），可自驾分段进出；无环线公共交通。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Watson Lake",
+        "altitudeM": null,
+        "water": "湖水，需处理",
+        "condition": "仅限指定营地扎营",
+        "hasLodge": false
+      },
+      {
+        "day": 5,
+        "name": "Marlette Peak 营地",
+        "altitudeM": null,
+        "water": "季节性水源",
+        "condition": "Nevada 州立公园段三营地之一",
+        "hasLodge": false
+      },
+      {
+        "day": 7,
+        "name": "Hobart 营地",
+        "altitudeM": null,
+        "water": "附近溪流",
+        "condition": "Nevada 州立公园段三营地之一",
+        "hasLodge": false
+      },
+      {
+        "day": 9,
+        "name": "Gray Lake",
+        "altitudeM": null,
+        "water": "湖水，需处理",
+        "condition": "Desolation 区内，须持许可",
+        "hasLodge": false
+      },
+      {
+        "day": 11,
+        "name": "Middle Velma Lake",
+        "altitudeM": null,
+        "water": "湖水，需处理",
+        "condition": "Desolation 区内，须持许可",
+        "hasLodge": false
+      },
+      {
+        "day": 13,
+        "name": "Richardson Lake",
+        "altitudeM": null,
+        "water": "湖水，需处理",
+        "condition": "Desolation 区南入口附近",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "Tahoe City、South Lake Tahoe、Truckee、Incline Village 可补给；环线穿越公路多次，可安排中途补给，但需自行接驳。",
+    "waterSources": "湖泊与溪流为主，东岸与 Brockway 一带无全年水源；建议按 2–3L 容量并提前查水源状况，全程过滤。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Echo Lake / Echo Summit（US-50）",
+      "Barker Pass（Tahoe City 以北）",
+      "Brockway Summit（CA-267）",
+      "Spooner Summit（US-50）",
+      "Kingsbury Grade（NV-207）",
+      "Mount Rose Summit（NV-431）"
+    ],
+    "nearestHospital": "Barton Memorial Hospital, South Lake Tahoe",
+    "rescueNote": "沿线多处与公路相交，撤离相对容易；主要风险为高海拔雷暴、雪场残雪与东岸缺水。手机信号在荒野段大片不可靠。",
+    "satelliteRequired": false,
+    "signalCoverage": "环湖公路附近有信号，荒野与东岸大片无服务"
+  },
+  "experience": {
+    "highlights": [
+      "Relay Peak（3,151m）环视太浩湖全景",
+      "Desolation Wilderness 花岗岩湖群",
+      "Lake Aloha 浅蓝湖面（禁扎营，可日访）",
+      "Nevada 州立公园段湖岸视野"
+    ],
+    "photographySpots": [
+      "Relay Peak 日出",
+      "Lake Aloha 花岗岩倒影",
+      "Sand Harbor 湖湾（Nevada 段附近）",
+      "Marlette Lake 晨雾"
+    ],
+    "gearEssential": [
+      "硬式熊罐",
+      "净水器",
+      "防风防雨层",
+      "GPS/离线地图",
+      "防晒与 3L 水容量"
+    ],
+    "suitableFor": [
+      "有 1 周以上负重徒步经验者",
+      "希望环线穿越且补给点较多的高海拔徒步者",
+      "可自行安排分段接驳者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Thru-Hike the Tahoe Rim Trail",
+        "url": "https://tahoerimtrail.org/thru-hike/",
+        "site": "Tahoe Rim Trail Association",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Regulations & Permits",
+        "url": "https://tahoerimtrail.org/regulations-permits/",
+        "site": "Tahoe Rim Trail Association",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Backpacking & Thru-Hiking",
+        "url": "https://tahoerimtrail.org/backpacking-thru-hiking/",
+        "site": "Tahoe Rim Trail Association",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Thru Hiking the Tahoe Rim Trail（新闻稿）",
+        "url": "https://tahoerimtrail.org/wp-content/uploads/2024/04/Thru-Hiking-the-Tahoe-Rim-Trail.docx",
+        "site": "Tahoe Rim Trail Association",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Desolation Wilderness Overnight Permit",
+        "url": "https://www.recreation.gov/permits/233261",
+        "site": "Recreation.gov",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Lake Tahoe Nevada State Park",
+        "url": "https://parks.nv.gov/parks/lake-tahoe-nevada-state-park",
+        "site": "Nevada State Parks",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Eldorado National Forest",
+        "url": "https://www.fs.usda.gov/r05/eldorado",
+        "site": "USDA Forest Service",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Tahoe Rim Trail Association",
+        "url": "https://tahoerimtrail.org/",
+        "site": "Tahoe Rim Trail Association",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "距离取 TRTA 官方「环绕盆地约 165 英里」，thru-hiker 实走约 177 英里（含进出与绕行）；本条目用 265.5km，并在 altitudeProfile 与 note 保留 177 英里的说法。天数：TRTA 官网未公布自助徒步建议天数，只公布 15 天导览行程（日均 11.75 英里）；本条目 15–20 天是围绕该官方节奏的规划区间，非官方建议。爬升 7,437m 来自 TRTA 的 24,400 英尺累计升降。2026 年新增 Zone 46 限流 10 人/晚，是本线路最关键的许可变化，已单列为 requirement 与 window。",
+    "crowdLevel": "moderate",
+    "crowdNote": "夏季周末与 Desolation 入口较挤，Zone 46 每晚 10 人；东岸与南段相对清静。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.distanceKm": "high",
+      "intensity.totalAscentM": "high",
+      "intensity.daysMin": "medium",
+      "intensity.maxAltitudeM": "high",
+      "permit.requirements": "high",
+      "windows": "medium"
+    },
+    "needsReview": true
+  }
+}

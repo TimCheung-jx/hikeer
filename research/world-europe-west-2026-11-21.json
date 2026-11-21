@@ -1,0 +1,1355 @@
+{
+  "routes": [
+    {
+      "id": "tour-du-mont-blanc",
+      "name": "环勃朗峰（TMB）",
+      "aliases": [
+        "Tour du Mont Blanc",
+        "TMB",
+        "环勃朗峰徒步",
+        "Mont Blanc circuit"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "法国/意大利/瑞士",
+        "area": "阿尔卑斯山脉·勃朗峰（Chamonix / Courmayeur / Champex-Lac）",
+        "startPoint": "Les Houches（法国，常规顺时针起点）",
+        "endPoint": "Les Houches（环线回到起点）"
+      },
+      "trail": {
+        "type": "环线",
+        "summary": "绕过勃朗峰主峰、穿行法意瑞三国的阿尔卑斯经典高山环线。"
+      },
+      "intensity": {
+        "distanceKm": 170,
+        "totalAscentM": 10000,
+        "totalDescentM": null,
+        "daysMin": 7,
+        "daysMax": 12,
+        "maxAltitudeM": 2600,
+        "difficulty": 4,
+        "difficultyRationale": "官方技术页标注 Difficulty: Difficult：170 km、累计爬升约 10,000 m，连续多日翻越 2,000–2,600 m 垭口；无技术攀爬，但天气突变、残雪与山屋床位紧张是主要风险。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          7,
+          8
+        ],
+        "okMonths": [
+          6,
+          9
+        ],
+        "closedMonths": [],
+        "note": "官方口径为 6 月中—9 月中（山屋营业期）。6 月与 7 月初高处仍有残雪、路标可能被雪覆盖（La Chamoniarde）；7 月中—8 月中为最拥挤时段。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "山屋床位预订",
+          "露营/bivouac 限制"
+        ],
+        "how": "全线无需许可证或入山登记，也不需要向导；但山屋床位需提前预订（旺季部分山屋强制），露营在三国均受严格限制：意大利 Aosta 侧 2,500 m 以下禁止 bivouac；瑞士 Valais 侧原则上禁止野营；法国 Chamonix 侧仅允许林线以上、日落至日出的 bivouac。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "山屋床位预订",
+            "mandatory": true,
+            "free": false,
+            "cost": "半食宿宿舍床位约 €65–95/人/晚；7–10 天 trek 山屋总花费约 €500–900",
+            "where": "各山屋官网或协会预订系统（montourdumontblanc.com 提供山屋名录）",
+            "leadTime": "旺季（7 月中—8 月中）建议提前数月；2027 夏季床位自 2026-10-15 开放预订",
+            "materials": [],
+            "ageLimit": null,
+            "note": "官方 FAQ：旺季部分山屋「必须预订」；取消条款各屋不同。价格与开放日均为官方 FAQ 原文数字。",
+            "sourceUrl": "https://www.montourdumontblanc.com/en/faq"
+          },
+          {
+            "name": "露营/bivouac 限制",
+            "mandatory": true,
+            "free": true,
+            "cost": null,
+            "where": null,
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "Aosta：2,500 m 以下全面禁止 bivouac（几乎覆盖意段全线）；Valais：禁止野营，仅林线以上紧急单晚被容忍；Chamonix：1992 年起禁止山屋外露营，仅林线以上日落—日出 bivouac；Aiguilles Rouges 保护区 6/1–9/30 需在 reserve-bivouac74.fr 预订营位。",
+            "sourceUrl": "https://www.autourdumontblanc.com/en/accomodations/bivouac"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-21，官网首页仅有瑞士段 Prayon–Branche（Treutsebo）落石改线公告（新线 2026-07-11 起开放并设路标，旧线永久关闭），未见全线封闭或限流公告。",
+        "statusSourceUrl": "https://www.autourdumontblanc.com/en/",
+        "note": "status=open 仅表示当前没有封闭公告；山屋床位与露营许可仍需自行落实。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "dates",
+            "from": "2026-07-11",
+            "to": null
+          },
+          "reason": "瑞士段 Prayon–Branche（Treutsebo 段）因落石风险永久改线：新线自 2026-07-11 起开放并有路标，旧线禁止通行；该区域禁止露营与 bivouac。图上是「改线生效」而非封闭结束，故 to 为 null。",
+          "sourceUrl": "https://www.autourdumontblanc.com/en/",
+          "scope": "瑞士段 Prayon–Branche"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 7,
+            "toDay": 5
+          },
+          "reason": "初夏高处垭口仍有残雪、路标可能被埋，需冰爪/冰镐与雪地经验；La Chamoniarde 称垭口积雪可持续到 6 月底—7 月初。",
+          "sourceUrl": "https://www.chamoniarde.com/en/your-activities/tour-du-mont-blanc",
+          "scope": "2,000 m 以上垭口"
+        }
+      ],
+      "access": {
+        "nearestCity": "Chamonix（法）/ Courmayeur（意）/ Martigny（瑞）",
+        "nearestAirport": "日内瓦 GVA（官方旅游局页面所列主要门户）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "环线可在 Les Houches、Courmayeur、Champex、Trient 等多点进出；三国之间有大巴与火车接驳。车程官方未公布，留空。"
+      },
+      "logistics": {
+        "camps": [],
+        "resupplyPoints": "沿线段村庄密集：Les Houches、Les Contamines、Courmayeur、La Fouly、Champex、Trient、Argentière 均有超市/餐饮；山屋提供半食宿，可轻装。",
+        "waterSources": "村庄与山屋可补水；高处溪流建议过滤。官方未公布逐段水源清单。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Courmayeur 有缆车与公交可下撤",
+          "Champex、Trient、Argentière 有公路/巴士",
+          "瑞士段可经 Orsières/Le Châble 巴士撤离"
+        ],
+        "nearestHospital": "Chamonix（Hôpitaux du Pays du Mont-Blanc）；Courmayeur（Ospedale Regionale）",
+        "rescueNote": "三国山区救援电话均为 112。官方 FAQ 点名 Les Contamines–Les Chapieux–Courmayeur 段为通讯盲区。",
+        "satelliteRequired": false,
+        "signalCoverage": "山谷村庄有 4G；高山段多处无信号，官方点名 Les Contamines–Les Chapieux–Courmayeur 一段。"
+      },
+      "experience": {
+        "highlights": [
+          "勃朗峰主峰与冰川群",
+          "法意瑞三种山谷文化",
+          "Col de Balme、Grand Col Ferret 等经典垭口"
+        ],
+        "photographySpots": [
+          "Lac Blanc 望向勃朗峰",
+          "Col de Balme 法瑞界碑",
+          "Val Ferret 与 Grandes Jorasses"
+        ],
+        "gearEssential": [
+          "防水登山鞋",
+          "硬壳与雨裤",
+          "保暖中层",
+          "登山杖",
+          "6–7 月：轻量冰爪与冰镐"
+        ],
+        "suitableFor": [
+          "有长距离徒步经验的成人",
+          "10 岁以上儿童（官方 FAQ 口径）"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Tour du Mont Blanc — 官方总览（170 km / 10,000 m / 10 天）",
+            "url": "https://www.autourdumontblanc.com/en/",
+            "site": "autourdumontblanc.com（Fondazione Montagna Sicura）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Tour du Mont Blanc — 官方技术数据页（里程/爬升/最高点/难度）",
+            "url": "https://www.autourdumontblanc.com/en/routes/all-routes/tour-du-mont-blanc",
+            "site": "autourdumontblanc.com（Fondazione Montagna Sicura）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Bivouac — 法国/意大利/瑞士三国露营与 bivouac 规定",
+            "url": "https://www.autourdumontblanc.com/en/accomodations/bivouac",
+            "site": "autourdumontblanc.com（Fondazione Montagna Sicura）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Trails conditions（最近更新 2022-06-12，已过期，仅作历史参考）",
+            "url": "https://www.autourdumontblanc.com/en/information/trails-conditions",
+            "site": "autourdumontblanc.com（Fondazione Montagna Sicura）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "FAQ — 天数（7–12 天）、季节、山屋价格与 2027 预订开放日",
+            "url": "https://www.montourdumontblanc.com/en/faq",
+            "site": "montourdumontblanc.com（TMB 山屋管理人协会）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Le Tour du Mont Blanc — 季节、残雪与拥挤度",
+            "url": "https://www.chamoniarde.com/en/your-activities/tour-du-mont-blanc",
+            "site": "chamoniarde.com（La Chamoniarde / Société des Guides de Chamonix）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Chamonix 旅游局官网（进出山口与交通）",
+            "url": "https://en.chamonix.com/",
+            "site": "en.chamonix.com（Office de tourisme de Chamonix）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Tour du Mont Blanc",
+            "url": "https://en.wikipedia.org/wiki/Tour_du_Mont_Blanc",
+            "site": "Wikipedia",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "里程与爬升取官方技术页（170 km / 10,000 m / 最高 2,600 m / Difficult）；天数取山屋协会 FAQ「7–12 天」（La Chamoniarde 另称平均 8–10 天，属口径差异而非冲突）。冲突点：官方技术页写最高海拔 2,600 m 但未点名地点，而线路上最常被引用的高点 Grand Col Ferret 为 2,537 m——本库取官方 2,600 m 并在此说明。另有 168 km 一说（La Chamoniarde），相差 2 km，采用官方 170 km。下行爬升官方未单列，故 totalDescentM 为 null。status=open 依据官网首页：仅瑞士段落石改线，无全线封闭。",
+        "crowdLevel": "many",
+        "crowdNote": "官方与 La Chamoniarde 均指出 7 月中—8 月中为最拥挤时段，山屋床位紧张。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.totalDescentM": "low",
+          "access.driveHoursFromCity": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "walkers-haute-route",
+      "name": "沃克高路线（Chamonix–Zermatt）",
+      "aliases": [
+        "Walker's Haute Route",
+        "Haute Route pédestre",
+        "WHR",
+        "夏莫尼—采尔马特高路线"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "法国/瑞士",
+        "area": "阿尔卑斯山脉·勃朗峰—马特洪峰（Chamonix / Valais / Zermatt）",
+        "startPoint": "Chamonix（法国）",
+        "endPoint": "Zermatt（瑞士）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "从勃朗峰脚到马特洪峰脚的阿尔卑斯高山长线，连翻 11 座垭口。"
+      },
+      "intensity": {
+        "distanceKm": 215,
+        "totalAscentM": 14500,
+        "totalDescentM": 13920,
+        "daysMin": 10,
+        "daysMax": 14,
+        "maxAltitudeM": 2964,
+        "difficulty": 5,
+        "difficultyRationale": "Cicerone 2026 版：215 km、14 个 stage、约 14,500 m 爬升与 13,920 m 下降、11 座垭口，最高约 2,964 m；官方/指南一致描述为 demanding but non-technical（无需冰川行进或攀岩），但连续高山日、暴露地形与短天气窗口使其强度高于 TMB。",
+        "acclimatizationDays": 3
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          7,
+          8
+        ],
+        "okMonths": [
+          6,
+          9
+        ],
+        "closedMonths": [],
+        "note": "Cicerone 与 Wikivoyage 一致给「7 月中—9 月中」为最佳季；山屋 6 月中起陆续开门，6 月—7 月初高处残雪（Fenêtre d'Arpette、Verbier 上方垭口、Forcletta、Augstbordpass），需冰爪/冰镐并现场核实路况。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "山屋床位预订",
+          "野营限制"
+        ],
+        "how": "Wikivoyage 明确：法瑞两侧均无需许可证，步道免费开放。但山屋（SAC 与私人山屋）床位需预订；瑞士境内野营基本违法，法国 Chamonix 周边仅林线以上日落—日出的 bivouac 被容忍。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "山屋床位预订",
+            "mandatory": true,
+            "free": false,
+            "cost": "官网未公布统一价（SAC 会员价与非会员价不同，按屋计价）",
+            "where": "各山屋官网/电话；SAC 山屋见 sac-cas.ch（153 座山屋）",
+            "leadTime": "旺季 7 月中—8 月中务必提前数周至数月",
+            "materials": [],
+            "ageLimit": null,
+            "note": "Wikivoyage：山屋含晚早餐，需自备睡袋内胆；部分山屋只收现金（未逐屋核实）。",
+            "sourceUrl": "https://en.wikivoyage.org/wiki/Walker%27s_Haute_Route"
+          },
+          {
+            "name": "野营限制",
+            "mandatory": true,
+            "free": true,
+            "cost": null,
+            "where": null,
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "瑞士境内野营基本非法；法国 Chamonix 周边仅林线以上、日落至日出的 bivouac 被容忍。官方未公布逐州细则。",
+            "sourceUrl": "https://en.wikivoyage.org/wiki/Walker%27s_Haute_Route"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-21 未检索到封闭公告。该线没有单一管理主体（由既有步道网络组成），故只能按「无封闭公告」判为 open；出发前需逐段查当地公告与山屋营业状态。",
+        "statusSourceUrl": "https://en.wikivoyage.org/wiki/Walker%27s_Haute_Route",
+        "note": "status=open 不等于随时可走：山屋淡季关闭、垭口积雪期间需要冬季装备与经验。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 9,
+            "fromDay": 15,
+            "toMonth": 6,
+            "toDay": 14
+          },
+          "reason": "多数山屋 9 月中至次年 6 月中关闭，高海拔垭口积雪，常规徒步季结束；此段仅适合有冬季技术且自给的人。",
+          "sourceUrl": "https://www.chamonix.net/english/summer-activities/trekking/haute-route",
+          "scope": "全线（山屋营业期）"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 15,
+            "toMonth": 7,
+            "toDay": 14
+          },
+          "reason": "初夏残雪：Fenêtre d'Arpette（2,665 m）、Verbier 上方垭口、Forcletta 与 Augstbordpass 可能积雪到 7 月初，chamonix.net 称此期「冰爪与冰镐是必需品」。",
+          "sourceUrl": "https://en.wikivoyage.org/wiki/Walker%27s_Haute_Route",
+          "scope": "2,500 m 以上垭口"
+        }
+      ],
+      "access": {
+        "nearestCity": "Chamonix（法）/ Zermatt（瑞，无车小镇）",
+        "nearestAirport": "日内瓦 GVA（Wikivoyage 亦列苏黎世 ZRH、米兰 MXP）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Zermatt 禁止私家车，需把车停在 Täsch 换乘穿梭火车（Wikivoyage：约每 20 分钟一班）。Chamonix 与 Zermatt 两端均有铁路接驳；车程官方未公布。"
+      },
+      "logistics": {
+        "camps": [],
+        "resupplyPoints": "Le Châble、Verbier、Zinal、Gruben、St. Niklaus 等村庄可补给；Wikivoyage 提醒第 6、7 两个高山山屋段无法中途买午餐，需在 Le Châble/Verbier 备足。",
+        "waterSources": "中低海拔溪流充足；2,500 m 以上（如 Grand Désert 高原）水源稀少，需按日携带。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Le Châble 缆车（可跳过 1,600 m 爬升）",
+          "Verbier / Le Châble 有巴士",
+          "Zinal、Gruben、St. Niklaus 有山谷巴士",
+          "Zermatt 有火车"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "法国山区救援 112，瑞士 144；Wikivoyage 建议每日查 MeteoSwiss（瑞士段）与 Météo-France Montagne（Chamonix 段）。最近医院未逐段核实，故留空。",
+        "satelliteRequired": false,
+        "signalCoverage": "山谷村庄有信号，高山垭口与 Grand Désert 高原段基本无信号（指南口径，官方未给覆盖图）。"
+      },
+      "experience": {
+        "highlights": [
+          "Grand Combin、Pigne d'Arolla、马特洪峰同框",
+          "Cabane du Mont Fort 与 Cabane de Prafleuri 两座高山山屋",
+          "Val d'Anniviers 与 Mattertal 山谷"
+        ],
+        "photographySpots": [
+          "Cabane du Mont Fort 露台望 Grand Combin",
+          "Lac des Dix 水库",
+          "Europahütte 望马特洪峰"
+        ],
+        "gearEssential": [
+          "登山鞋（硬底）",
+          "登山杖",
+          "全套防水",
+          "保暖层",
+          "6 月—7 月初：冰爪与冰镐",
+          "睡袋内胆（山屋强制）"
+        ],
+        "suitableFor": [
+          "有 TMB 级长线经验的徒步者",
+          "能连续 6–8 小时/天、日行 20 km 以上者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "The Walker's Haute Route: Chamonix to Zermatt — a complete planning guide",
+            "url": "https://www.cicerone.co.uk/blogs/articles/the-walkers-haute-route-chamonix-to-zermatt-a-complete-planning-guide",
+            "site": "cicerone.co.uk（Cicerone Press）",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Walker's Haute Route",
+            "url": "https://en.wikivoyage.org/wiki/Walker%27s_Haute_Route",
+            "site": "Wikivoyage",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "The Haute Route — Chamonix to Zermatt",
+            "url": "https://www.chamonix.net/english/summer-activities/trekking/haute-route",
+            "site": "chamonix.net",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Walker's Haute Route — Chamonix to Zermatt",
+            "url": "https://www.montblanctreks.com/walkers-haute-route",
+            "site": "montblanctreks.com（商业徒步运营商）",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Cabane du Mont Fort（2,457 m）— 山屋页面",
+            "url": "https://www.verbier.ch/en/practice/stay-accommodation-and-workation/cabane-mont-fort-verbier-en-2788465/",
+            "site": "verbier.ch（Verbier 旅游局）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Hiking in Zermatt",
+            "url": "https://www.zermatt.swiss/en/hiking",
+            "site": "zermatt.swiss（Zermatt 旅游局）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Huts and Tours — 153 座山屋与 6000 条路线",
+            "url": "https://www.sac-cas.ch/en/huts-and-tours/",
+            "site": "sac-cas.ch（瑞士阿尔卑斯俱乐部 SAC）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "map.geo.admin.ch（瑞士联邦地形图）",
+            "url": "https://map.geo.admin.ch/",
+            "site": "Swisstopo",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "里程取 Cicerone 2026 第 8 版（215 km、14 stage、14,500 m 上升、13,920 m 下降）；chamonix.net 另给「10–12 天」并明确最高垭口 2,964 m，Cicerone 只说「数个垭口接近 3,000 m 但不过冰川」，两者不冲突，取 2,964 m。天数区间取 Cicerone 10–14 天（12 天为常规）。任务书里的约 180 km 是旧版/走捷径（巴士、缆车、跳过 Stage 1）的常见里程，与 2026 版实测 215 km 不同，此处采用可复核的 215 km 并在卡片上以 10–14 天呈现。最大不确定性：2,964 m 这一高点 chamonix.net 未点名是哪座垭口，仅 Cicerone 给出「接近 3,000 m」的区间描述。",
+        "crowdLevel": "moderate",
+        "crowdNote": "7 月中—8 月中为旺季、山屋需提前订；6 月与 9 月人少但需接受残雪与山屋陆续关闭。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.maxAltitudeM": "low",
+          "access.driveHoursFromCity": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "west-highland-way",
+      "name": "西高地之路",
+      "aliases": [
+        "West Highland Way",
+        "WHW",
+        "西高地步道"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "英国（苏格兰）",
+        "area": "苏格兰·格拉斯哥北部—高地（Milngavie → Fort William）",
+        "startPoint": "Milngavie（格拉斯哥北郊）",
+        "endPoint": "Fort William"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "苏格兰第一条官方长距离步道，从格拉斯哥北郊一路走到高地 Fort William。"
+      },
+      "intensity": {
+        "distanceKm": 154,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 5,
+        "daysMax": 7,
+        "maxAltitudeM": null,
+        "difficulty": 3,
+        "difficultyRationale": "官方：96 英里（154 km），8 段；提供 5 天与 7 天官方行程，FAQ 称平均 6–7 天。无技术难度，但 Loch Lomond 北岸 Inversnaid—Inverarnan 段明显更难更慢；11 月—3 月需冬季技能。累计爬升与最高海拔官网未公布，故为 null。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          9
+        ],
+        "okMonths": [
+          4,
+          7,
+          8,
+          10
+        ],
+        "closedMonths": [],
+        "note": "官方 FAQ：5 月最热门；6–8 月有蠓虫（midge）；11 月—3 月需冬季技能，雪可掩盖路径、建议冰爪与冰镐。冬季并非封闭，故 closedMonths 留空。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": "无需许可证。野外露营依《苏格兰户外准入准则》允许（轻量、小队伍、同一地点最多 2–3 晚）；但 Loch Lomond & The Trossachs 国家公园的露营管理区在 3–9 月要求在指定营地/许可营位扎营。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "国家公园露营管理区许可",
+            "mandatory": true,
+            "free": false,
+            "cost": "许可营位/营地按营收费（官网未列统一价）",
+            "where": "Loch Lomond & The Trossachs 国家公园露营管理区（东 Loch Lomond 岸线等）",
+            "leadTime": "3–9 月生效；旺季营位需提前预订",
+            "materials": [],
+            "ageLimit": null,
+            "note": "2017 年引入的 byelaws，公园管理局称正在复核（2026 年 7–9 月公众咨询），执行细则可能变化。",
+            "sourceUrl": "https://www.lochlomond-trossachs.org/things-to-do/camping/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-21，官网 Notices 页无生效的封闭/改线公告（页面仅指向 About Us 下的 Notices 栏）。",
+        "statusSourceUrl": "https://www.westhighlandway.org/notices/",
+        "note": "status=open 仅表示无封闭公告；3–9 月露营管理区与住宿仍需自行安排。"
+      },
+      "windows": [
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 3,
+            "fromDay": 1,
+            "toMonth": 9,
+            "toDay": 30
+          },
+          "reason": "Loch Lomond & The Trossachs 国家公园露营管理区（含东 Loch Lomond 岸）在此期间要求使用许可营位/指定营地，并对生火有额外限制。",
+          "sourceUrl": "https://www.lochlomond-trossachs.org/things-to-do/camping/",
+          "scope": "Loch Lomond & The Trossachs 国家公园内路段"
+        }
+      ],
+      "access": {
+        "nearestCity": "Glasgow（Milngavie 为通勤铁路终点）",
+        "nearestAirport": "Glasgow GLA / Edinburgh EDI",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Milngavie 有铁路；Fort William 有 ScotRail 与长途巴士，两端可公共交通进出。车程官网未公布。"
+      },
+      "logistics": {
+        "camps": [],
+        "resupplyPoints": "Milngavie、Drymen、Balmaha、Rowardennan、Inverarnan、Crianlarich、Tyndrum、Bridge of Orchy、Kingshouse、Kinlochleven、Fort William 均有补给与住宿；官方建议提前订。",
+        "waterSources": "沿途溪流多但建议过滤；村庄可补水。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Drymen / Balmaha 有巴士",
+          "Crianlarich、Tyndrum 有火车站",
+          "Kingshouse 接 A82 公路",
+          "Kinlochleven 有巴士"
+        ],
+        "nearestHospital": "Fort William（Belford Hospital）；Glasgow 有大型医院",
+        "rescueNote": "英国山区救援拨 999 或 112 找 Police Scotland；官方建议出发前告知行程与返回时间。",
+        "satelliteRequired": false,
+        "signalCoverage": "村庄有信号；Loch Lomond 北岸与 Rannoch Moor 段信号弱或无（通行经验，官方未给覆盖图）。"
+      },
+      "experience": {
+        "highlights": [
+          "Loch Lomond 湖岸",
+          "Rannoch Moor 荒原",
+          "Glen Coe 边缘的 Kingshouse",
+          "Ben Nevis 山脚的 Fort William"
+        ],
+        "photographySpots": [
+          "Conic Hill 俯瞰 Loch Lomond",
+          "Rannoch Moor",
+          "Buachaille Etive Mòr 视角"
+        ],
+        "gearEssential": [
+          "防水鞋",
+          "雨衣",
+          "防蠓头网（6–8 月）",
+          "保暖层",
+          "11–3 月：冰爪与冰镐"
+        ],
+        "suitableFor": [
+          "首次尝试多日长线者",
+          "想住客栈、轻装的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "West Highland Way — 官网首页",
+            "url": "https://www.westhighlandway.org/",
+            "site": "westhighlandway.org（West Highland Way 官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "The Route — 96 miles / 154 km 与 8 段分段里程",
+            "url": "https://www.westhighlandway.org/the-route/",
+            "site": "westhighlandway.org（West Highland Way 官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Frequently Asked Questions — 露营、季节、蠓虫、天数",
+            "url": "https://www.westhighlandway.org/getting-started/frequently-asked-questions/",
+            "site": "westhighlandway.org（West Highland Way 官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Suggested Itineraries — 官方 5 天与 7 天行程",
+            "url": "https://www.westhighlandway.org/the-route/suggested-itineraries/",
+            "site": "westhighlandway.org（West Highland Way 官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Getting Started",
+            "url": "https://www.westhighlandway.org/getting-started/",
+            "site": "westhighlandway.org（West Highland Way 官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Notices — 当前封闭/改线公告",
+            "url": "https://www.westhighlandway.org/notices/",
+            "site": "westhighlandway.org（West Highland Way 官方）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Camping in Loch Lomond & The Trossachs（露营管理区与许可营位）",
+            "url": "https://www.lochlomond-trossachs.org/things-to-do/camping/",
+            "site": "lochlomond-trossachs.org（国家公园管理局）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "West Highland Way",
+            "url": "https://en.wikipedia.org/wiki/West_Highland_Way",
+            "site": "Wikipedia",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "里程取官网 The Route 页：96 英里 / 154 km（8 段，19+24+22.5+19.5+14.5+16+14.5+24=154 km，自洽）。天数取官方 5 天与 7 天行程及 FAQ「平均 6–7 天」；商业行程常排 7–8 天，但官方口径更可复核，故 daysMax=7。累计爬升与最高海拔官网未公布，留 null。露营规则两条线并存：苏格兰户外准入准则允许野外露营，但国家公园管理区 3–9 月需许可营位，二者不冲突、按区域叠加。",
+        "crowdLevel": "many",
+        "crowdNote": "官方称每年逾 45,000 人走完；5 月最热门，需提前订住宿。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.totalAscentM": "low",
+          "intensity.maxAltitudeM": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "coast-to-coast-walk",
+      "name": "海岸到海岸步道（Wainwright）",
+      "aliases": [
+        "Coast to Coast Walk",
+        "Wainwright's Coast to Coast",
+        "C2C",
+        "Wainwright 海岸到海岸"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "英国（英格兰）",
+        "area": "英格兰北部·湖区—约克郡谷地—北约克沼泽（St Bees → Robin Hood's Bay）",
+        "startPoint": "St Bees Head（爱尔兰海岸，Cumbria）",
+        "endPoint": "Robin Hood's Bay（北海）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "横穿英格兰北部的 190 英里长线，2026 年 3 月成为英国最新国家步道。"
+      },
+      "intensity": {
+        "distanceKm": 305.7,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 12,
+        "daysMax": 16,
+        "maxAltitudeM": null,
+        "difficulty": 4,
+        "difficultyRationale": "190 英里（305.7 km），横穿三个国家公园，湖区与北约克沼泽段天气暴露、导航要求高；Wainwright 原书分 12 段（约 12–14 天），商业行程多为 13–19 晚。累计爬升与最高海拔官方未公布，故为 null。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          9
+        ],
+        "okMonths": [
+          4,
+          7,
+          8,
+          10
+        ],
+        "closedMonths": [],
+        "note": "官方未给推荐月份；商业行程售卖季为 3 月 30 日—10 月 19 日（Contours）。冬季高地与沼泽段风雪、能见度差且多数住宿关闭，故不列入 ok。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": "无需许可证。英格兰野外露营除少数开放地外不合法，需住官方营地、民宿或取得地主许可（gov.uk National Trails 指南：You cannot usually wild camp on land near the trails）。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "住宿与露营安排",
+            "mandatory": true,
+            "free": false,
+            "cost": "民宿/营地按市价（官方未列价）",
+            "where": "官方营地、B&B、旅舍；如需露营须取得地主许可",
+            "leadTime": "旺季（春、夏、银行假日）沿线床位紧张，官方建议提前预订",
+            "materials": [],
+            "ageLimit": null,
+            "note": "gov.uk：步道沿线多为私人土地，通常不能野外露营；住宿点在全线分布不均，需按日规划。",
+            "sourceUrl": "https://www.gov.uk/guidance/national-trails-prepare-for-your-visit"
+          }
+        ],
+        "status": "open",
+        "statusNote": "2026-03-26 由 Natural England 正式启用为国家步道（gov.uk 公告），公告与后续指南均未提及封闭或限流。",
+        "statusSourceUrl": "https://www.gov.uk/government/news/wainwright-way-becomes-englands-newest-national-trail",
+        "note": "status=open 仅表示无封闭公告。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 3,
+            "toDay": 31
+          },
+          "reason": "冬季湖区与北约克沼泽段风雪、结冰、能见度差，多数住宿与部分渡口关闭；商业行程季到 10 月中结束。",
+          "sourceUrl": "https://www.contours.co.uk/coast-to-coast",
+          "scope": "全线（湖区与沼泽高地段最明显）"
+        }
+      ],
+      "access": {
+        "nearestCity": "Carlisle（St Bees 一侧）/ York 或 Middlesbrough（Robin Hood's Bay 一侧）",
+        "nearestAirport": "Newcastle NCL / Manchester MAN（两端均需铁路接驳）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "St Bees 有 Cumbrian Coast 线铁路站；Robin Hood's Bay 需从 Whitby 转巴士。车程官方未公布。"
+      },
+      "logistics": {
+        "camps": [],
+        "resupplyPoints": "St Bees、Ennerdale Bridge、Rosthwaite、Grasmere、Patterdale、Shap、Kirkby Stephen、Keld、Reeth、Richmond、Danby Wiske、Osmotherley、Great Broughton、Robin Hood's Bay 均有补给/住宿。",
+        "waterSources": "村庄与 pub 可补水；高地段溪流需过滤。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Patterdale / Kirkby Stephen / Richmond 有巴士",
+          "Keld、Reeth 有公路",
+          "Whitby 有铁路"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "英国山区救援拨 999 或 112 找 Police Scotland/Police；官方建议查天气与潮汐（部分海岸段）。最近医院未逐段核实，留空。",
+        "satelliteRequired": false,
+        "signalCoverage": "村庄有信号，湖区与沼泽高地段信号弱（通行经验，官方未给覆盖图）。"
+      },
+      "experience": {
+        "highlights": [
+          "湖区 Ennerdale 与 Grasmere",
+          "Kirkby Stephen 与 Nine Standards Rigg",
+          "北约克沼泽荒野与 Robin Hood's Bay 海岸终点"
+        ],
+        "photographySpots": [
+          "St Bees Head 海崖",
+          "Buttermere / Ennerdale",
+          "Nine Standards Rigg 石堆",
+          "Robin Hood's Bay 退潮时的海湾"
+        ],
+        "gearEssential": [
+          "防水鞋与绑腿",
+          "全套防水",
+          "保暖层",
+          "地图/离线导航（沼泽段路径不明显）"
+        ],
+        "suitableFor": [
+          "有 2 周长线经验的徒步者",
+          "喜欢村镇住宿、轻装的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "“Wainwright way” becomes England’s newest National Trail（2026-03-26 正式启用）",
+            "url": "https://www.gov.uk/government/news/wainwright-way-becomes-englands-newest-national-trail",
+            "site": "gov.uk（Defra / Natural England）",
+            "type": "官方公告",
+            "publishedAt": "2026-03-26",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "New National Trail status awarded for popular Coast to Coast route（2022-08-11 立项）",
+            "url": "https://www.gov.uk/government/news/new-national-trail-status-awarded-for-popular-coast-to-coast-route",
+            "site": "gov.uk（Defra / Natural England）",
+            "type": "官方公告",
+            "publishedAt": "2022-08-11",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "National Trails: prepare for your visit（住宿、露营、天气）",
+            "url": "https://www.gov.uk/guidance/national-trails-prepare-for-your-visit",
+            "site": "gov.uk（Natural England）",
+            "type": "官方公告",
+            "publishedAt": "2026-06-24",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "National Trails: maintaining the trails",
+            "url": "https://www.gov.uk/guidance/national-trails-maintaining-the-trails",
+            "site": "gov.uk（Natural England）",
+            "type": "官方公告",
+            "publishedAt": "2026-10-21",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Visit a National Trail in England（国家步道名录）",
+            "url": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england",
+            "site": "gov.uk（Natural England）",
+            "type": "官方公告",
+            "publishedAt": "2026-06-24",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Coast to Coast Walk — 全线 13–19 晚行程与售卖季（3/30–10/19）",
+            "url": "https://www.contours.co.uk/coast-to-coast",
+            "site": "contours.co.uk（Contours Walking Holidays）",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Coast to Coast Walk",
+            "url": "https://en.wikipedia.org/wiki/Coast_to_Coast_Walk",
+            "site": "Wikipedia",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Coast to Coast Path — National Trail（页面由 JS/WAF 渲染，机器不可读，仅作官方入口）",
+            "url": "https://www.nationaltrail.co.uk/en_GB/trails/coast-to-coast/",
+            "site": "nationaltrail.co.uk（National Trails）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "里程取 gov.uk 2026-03-26 公告的 190 英里（305.7 km）；BBC 同日报道数字一致（本库未收录 BBC，因来源类型枚举无「媒体」一栏）。天数无官方数字：Wainwright 原书为 12 段，Contours 全线产品为 13–19 晚（含休息日），故取 12–16 天并在此说明来源性质。累计爬升与最高海拔官方未公布，留 null。nationaltrail.co.uk 的官方页面被 JS/WAF 保护、机器不可读，仅作为官方入口收录，其内容未用于任何数字。",
+        "crowdLevel": "many",
+        "crowdNote": "2025 年约 6,000 人走完（Natural England 访客调查，经 gov.uk 公告引用）；2026 年升格国家步道后预计继续增长。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.daysMin": "low",
+          "intensity.daysMax": "low",
+          "intensity.totalAscentM": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "rota-vicentina",
+      "name": "维森蒂娜路线",
+      "aliases": [
+        "Rota Vicentina",
+        "GR 11",
+        "Historical Way",
+        "Fishermen's Trail",
+        "渔夫小径"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "葡萄牙",
+        "area": "阿连特茹西南部与维森蒂娜海岸（Sagres / Vila Nova de Milfontes / Odemira / Aljezur）",
+        "startPoint": "Sagres（GR 11 南端）",
+        "endPoint": null
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "葡萄牙西南海岸与内陆的 13 段长线，分历史之路与渔夫小径两支。"
+      },
+      "intensity": {
+        "distanceKm": 263,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 13,
+        "daysMax": 13,
+        "maxAltitudeM": null,
+        "difficulty": 3,
+        "difficultyRationale": "官方：Historical Way 13 段共 263 km，单日最长 33 km（Odemira–Sabóia），总体难度标为 easy；但 Fishermen's Trail 13 段 226.5 km 标为 somewhat difficult（沙地占 60–70%、悬崖边缘 erosion、恐高者不宜）。累计爬升与最高海拔官网未公布，故为 null。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [],
+        "okMonths": [
+          9,
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "closedMonths": [],
+        "note": "官方只给窗口不给排序：两条线均写「9 月—次年 6 月」，并明确 7–8 月最热、不适合长距离徒步。故 bestMonths 留空数组（官网未给月份排序），7–8 月不列入 okMonths。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": "无需许可证、无门票。自然公园内禁止野营（含生火、砍柴、丢弃垃圾），住宿需自行预订；Fishermen's Trail 单团上限 15 人。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "自然公园内禁止野营",
+            "mandatory": true,
+            "free": true,
+            "cost": null,
+            "where": null,
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "官方：西南阿连特茹与维森蒂娜海岸自然公园内禁止露营；Fishermen's Trail 页面直接写 No wild camping。",
+            "sourceUrl": "https://rotavicentina.com/en/fishermens-trail/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-21 官网未见封闭或限流公告。夏季野火风险季可能临时封路，需查葡萄牙民防（ANEPC）与市政公告，官网未给固定日期。",
+        "statusSourceUrl": "https://rotavicentina.com/en/help-guide/",
+        "note": "status=open 仅表示无封闭公告；禁野营与团体上限是所有季节都生效的规则。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "官方：整个夏季、尤其 7–8 月最热，「不是长距离徒步的时机」；同时为野火高风险期。",
+          "sourceUrl": "https://rotavicentina.com/en/help-guide/",
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Lagos / Portimão（南端）；Lisbon（北端经巴士/火车）",
+        "nearestAirport": "Faro FAO（南端）/ Lisbon LIS",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "官方页面只给 13 段的串联与「可双向行走」，未点名两端具体村镇；协会提供 transport 页面列接驳与行李转运。车程未公布。"
+      },
+      "logistics": {
+        "camps": [],
+        "resupplyPoints": "官方 help guide：并非每段都有商店/咖啡馆，需按日备食；Vila Nova de Milfontes、Odemira、Aljezur、Sagres 等村镇补给较全。",
+        "waterSources": "官方建议每人至少 1.5 L 水；部分路段无补给点。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "沿海村镇有巴士（协会 transports 页）",
+          "Odemira、Aljezur 有公路"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "葡萄牙紧急电话 112；环境警察 808 200 520（官网 SOS 栏）。最近医院未逐段核实，留空。",
+        "satelliteRequired": false,
+        "signalCoverage": "村镇有信号；海岸悬崖段信号不稳（官网未给覆盖图）。"
+      },
+      "experience": {
+        "highlights": [
+          "维森蒂娜海岸悬崖与沙滩",
+          "历史之路的软木橡树林与白色村镇",
+          "欧洲 ERA「Leading Quality Trails」认证"
+        ],
+        "photographySpots": [
+          "Cabo Sardão 海崖",
+          "Odeceixe 河口",
+          "Aljezur 城堡"
+        ],
+        "gearEssential": [
+          "透气徒步鞋（沙地多）",
+          "防晒",
+          "1.5 L 以上水袋",
+          "防风外套"
+        ],
+        "suitableFor": [
+          "想在冬季走长线的人",
+          "轻装、住客栈者",
+          "恐高者应避开 Fishermen's Trail 悬崖段"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Historical Way — 13 段 / 263 km / easy",
+            "url": "https://rotavicentina.com/en/historical-way/",
+            "site": "rotavicentina.com（Rota Vicentina 协会）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Fishermen's Trail — 13 段 / 226.5 km / somewhat difficult",
+            "url": "https://rotavicentina.com/en/fishermens-trail/",
+            "site": "rotavicentina.com（Rota Vicentina 协会）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Help Guide — 季节、饮水、露营与补给",
+            "url": "https://rotavicentina.com/en/help-guide/",
+            "site": "rotavicentina.com（Rota Vicentina 协会）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Association Rota Vicentina — 管理与认证背景",
+            "url": "https://rotavicentina.com/en/association-rota-vicentina/",
+            "site": "rotavicentina.com（Rota Vicentina 协会）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Walking — 步道网络总览",
+            "url": "https://rotavicentina.com/en/walking/",
+            "site": "rotavicentina.com（Rota Vicentina 协会）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Signposting — 路标系统",
+            "url": "https://rotavicentina.com/en/signposting/",
+            "site": "rotavicentina.com（Rota Vicentina 协会）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Transports — 接驳与转运",
+            "url": "https://rotavicentina.com/en/transports/",
+            "site": "rotavicentina.com（Rota Vicentina 协会）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Accommodations — 住宿网络",
+            "url": "https://rotavicentina.com/en/accommodations/",
+            "site": "rotavicentina.com（Rota Vicentina 协会）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "任务书的「约 230 km」对应的是 Fishermen's Trail（官方 226.5 km / 13 段），不是 Historical Way（官方 263 km / 13 段）。本库的 distanceKm 取 Historical Way 263 km（GR 11 主线），并在 aliases 中保留两条支线名；若按渔夫小径走则为 226.5 km，两者的单日强度也不同（easy vs somewhat difficult）。天数取官方 13 段 = 13 天；商业行程常加休息日，但官方无 14 天口径，故 daysMin=daysMax=13。季节：官方只给「9 月—6 月」窗口、未排序，bestMonths 按纪律留空。累计爬升、最高海拔、起终点村镇官网均未公布。",
+        "crowdLevel": "moderate",
+        "crowdNote": "官方对 Fishermen's Trail 设单团 15 人上限；春季与秋季为徒步季，夏季基本无人长距离徒步。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.maxAltitudeM": "low",
+          "location.startPoint": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "camino-portugues",
+      "name": "葡萄牙朝圣之路（中央线）",
+      "aliases": [
+        "Camino Portugués",
+        "Caminho Português",
+        "Portuguese Way",
+        "Central Route",
+        "中央线"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "葡萄牙/西班牙",
+        "area": "葡萄牙北部—西班牙加利西亚（Porto → Tui → Santiago de Compostela）",
+        "startPoint": "Porto（Sé do Porto 主教座堂）",
+        "endPoint": "Santiago de Compostela"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "从波尔图北上、经 Tui 进入加利西亚的朝圣主线，终点圣地亚哥。"
+      },
+      "intensity": {
+        "distanceKm": 245,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 10,
+        "daysMax": 14,
+        "maxAltitudeM": null,
+        "difficulty": 2,
+        "difficultyRationale": "中央线以低海拔丘陵、乡道与石铺路为主，单日 20–25 km；无技术难点，但连续两周负重、雨天泥泞与石板路是主要消耗。官方只公布加利西亚段 118.8 km（Tui–Santiago），全程里程与累计爬升、最高海拔官网未公布，故为 null / 多源比对值。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          9
+        ],
+        "okMonths": [
+          4,
+          7,
+          8,
+          10
+        ],
+        "closedMonths": [],
+        "note": "官方未给推荐月份。商业指南普遍建议春（4–6 月）与秋（9–10 月）；7–8 月炎热拥挤、11–2 月多雨且部分庇护所关闭。故 bestMonths 为综合建议、非官方排序。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "朝圣者凭证 Credencial"
+        ],
+        "how": "走线本身无需许可；但要在圣地亚哥领取 Compostela，需持教会发行的 Credencial 并在沿途盖章：步行至少连续 100 km、最后一段必须进入圣地亚哥，且最后 100 km 每天至少盖 2 个章；若在西班牙境外已开始徒步，西班牙境内里程不得少于 70 km。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "朝圣者凭证 Credencial",
+            "mandatory": true,
+            "free": true,
+            "cost": "通常免费或 €2（各发行机构自定，官方未统一）",
+            "where": "仅由教会机构发行：主教区、堂区、Confraternity 等；起点波尔图主教座堂与沿途堂区均可",
+            "leadTime": "出发前办理；全程需随身携带并逐站盖章",
+            "materials": [
+              "护照或身份证"
+            ],
+            "ageLimit": null,
+            "note": "官方：Credencial 为 16 折页纸本，章通常盖在过夜处；最后 100 km 每天至少 2 章。",
+            "sourceUrl": "https://oficinadelperegrino.com/en/pilgrimage/the-credencial/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至 2026-11-21 朝圣办公室未发布路线封闭公告；Compostela 领取需现场取 QR 号，客流高峰不保证当日领取。",
+        "statusSourceUrl": "https://oficinadelperegrino.com/en/pilgrimage/the-compostela/",
+        "note": "permit.required=true 指的是 Credencial（领 Compostela 与住公立庇护所必备），不是入山许可。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "商业指南一致将 7–8 月列为最热、最拥挤时段，正午长距离行走风险高；官方未发布封闭或限流。",
+          "sourceUrl": "https://www.stingynomads.com/camino-portugues/",
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Porto（起点）/ Santiago de Compostela（终点）",
+        "nearestAirport": "Porto OPO / Santiago SCQ（亦可 Vigo VGO）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "两端均有铁路与机场；Tui 与 Valença 之间可步行过国际桥。车程未公布。"
+      },
+      "logistics": {
+        "camps": [],
+        "resupplyPoints": "沿线村镇密集：Porto、Barcelos、Ponte de Lima、Valença、Tui、O Porriño、Redondela、Pontevedra、Caldas de Reis、Padrón、Santiago 均有超市/餐饮与庇护所。",
+        "waterSources": "村镇与公共饮水点可补水；夏季需自备 1.5 L 以上。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "沿线每 10–20 km 有村镇与巴士/铁路",
+          "Tui、Pontevedra、Padrón 有火车站"
+        ],
+        "nearestHospital": "Porto（大区医院）/ Vigo（Álvaro Cunqueiro）/ Santiago（Clínico Universitario）",
+        "rescueNote": "葡萄牙 112、西班牙 112；路线为低海拔乡道，救援可达性好。",
+        "satelliteRequired": false,
+        "signalCoverage": "沿线村镇 4G 覆盖良好（官方未给覆盖图）。"
+      },
+      "experience": {
+        "highlights": [
+          "波尔图老城与杜罗河口",
+          "Valença–Tui 跨国际桥",
+          "加利西亚石十字与 hórreo 谷仓",
+          "圣地亚哥主教座堂朝圣者弥撒"
+        ],
+        "photographySpots": [
+          "Porto Ribeira",
+          "Ponte de Lima 罗马桥",
+          "Padrón 与萨里亚方向的田园"
+        ],
+        "gearEssential": [
+          "缓震徒步鞋（石板路多）",
+          "雨具",
+          "防晒",
+          "水袋 1.5 L+"
+        ],
+        "suitableFor": [
+          "首次尝试长距离徒步者",
+          "想住庇护所、轻装的人",
+          "有宗教/文化动机的朝圣者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "The Compostela — 领取条件（连续 100 km、最后一段进入圣地亚哥）",
+            "url": "https://oficinadelperegrino.com/en/pilgrimage/the-compostela/",
+            "site": "oficinadelperegrino.com（Oficina del Peregrino，圣地亚哥朝圣办公室）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "The Credencial — 朝圣者凭证的发行与盖章规则",
+            "url": "https://oficinadelperegrino.com/en/pilgrimage/the-credencial/",
+            "site": "oficinadelperegrino.com（Oficina del Peregrino）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Statistics — 朝圣者统计（页面为图表组件，数字不可机器读取）",
+            "url": "https://oficinadelperegrino.com/en/statistics/",
+            "site": "oficinadelperegrino.com（Oficina del Peregrino）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "The Portuguese Way — 加利西亚段 118.8 km / Medium-Low",
+            "url": "https://www.caminodesantiago.gal/en/make-plans/the-ways/portuguese-way",
+            "site": "caminodesantiago.gal（Xunta de Galicia）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "The Portuguese Coastal Way — 海岸线加利西亚段 163.1 km",
+            "url": "https://www.caminodesantiago.gal/en/make-plans/the-ways/portuguese-coastal-way",
+            "site": "caminodesantiago.gal（Xunta de Galicia）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Rede pública de albergues — 加利西亚公立庇护所网络",
+            "url": "https://www.caminodesantiago.gal/en/red-publica-de-albergues",
+            "site": "caminodesantiago.gal（Xunta de Galicia）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Camino Portugués — 245 km Porto→Santiago、12 个徒步日",
+            "url": "https://www.caminoways.com/camino-portugues",
+            "site": "caminoways.com（商业朝圣行程商）",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Portuguese Camino — Central 243.5 km、10–12 天",
+            "url": "https://www.stingynomads.com/camino-portugues/",
+            "site": "stingynomads.com",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Camino Portugués — 分段里程（Tui–Santiago 六段）",
+            "url": "https://www.mundicamino.com/los-caminos/54/camino-portugues/",
+            "site": "mundicamino.com",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "里程冲突已核对：任务书「约 260 km」实为海岸线口径（CaminoWays 原文：around 260 km on the Coastal route）；中央线 Porto→Santiago 商业指南给 245 km（CaminoWays）、243.5 km（Stingy Nomads）、240 km（Mundicamino）。官方 Xunta 只公布加利西亚段 118.8 km（Tui–Santiago，Medium-Low），葡萄牙段无官方里程。本库取 245 km 并在字段层面保留冲突说明；天数 10–14 天与 12 个徒步日的商业行程一致。官方未公布最高海拔与累计爬升（低海拔线），留 null。Compostela 规则（100 km 连续、最后一段进入圣地亚哥、最后 100 km 每天 2 章、境外起步者西班牙境内至少 70 km）均逐条取自朝圣办公室官网。",
+        "crowdLevel": "many",
+        "crowdNote": "官方统计页仅以图表呈现、无法机器读取具体数字；商业指南称其为仅次于法国线的第二热门线路。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "medium",
+          "intensity.maxAltitudeM": "low"
+        },
+        "needsReview": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "id": "peaks-of-the-balkans",
+  "name": "巴尔干之巅步道（Peaks of the Balkans）",
+  "aliases": [
+    "Peaks of the Balkans",
+    "POTB",
+    "巴尔干之巅",
+    "Balkans Peak Trail"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "阿尔巴尼亚 / 科索沃 / 黑山",
+    "area": "Prokletije（诅咒山脉）三国交界：Theth、Valbona、Plav、Kuqishtë",
+    "startPoint": "Theth（阿尔巴尼亚）或 Plav（黑山）等，看环线方向",
+    "endPoint": "同上——完整环线回到起点（多点进出）"
+  },
+  "trail": {
+    "type": "多点进出",
+    "summary": "横跨阿尔巴尼亚、科索沃、黑山的三国环线，192 km，需分别办跨境许可"
+  },
+  "intensity": {
+    "distanceKm": 192,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 10,
+    "daysMax": 13,
+    "maxAltitudeM": null,
+    "difficulty": 4,
+    "difficultyRationale": "距离长（192 km）、累计爬升大，日行常达 15–20 km 且多次翻越 1,700–2,000 m 以上的垭口；真正的门槛是跨境手续：必须提前拿到三国各自的 border-crossing permission，且许可绑定日期与过境点，走错口岸或误期即无法通过。官方站点当前不可达，里程与最高点只能引用二手口径，故 maxAltitudeM 留 null。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      6,
+      10
+    ],
+    "closedMonths": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "note": "官方站点不可达，未能取得官方的推荐月份或封山期；11 月–5 月高海拔垭口积雪、山屋与山村住宿多关闭，跨境口岸也可能无人值守。7–9 月是最可靠的窗口。此判断属本库推断，非官方口径。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "跨境通行许可（三国分别办理）",
+      "国家公园登记"
+    ],
+    "how": "这条路线的『绿色边境』没有正式口岸，必须在出发前分别取得阿尔巴尼亚、科索沃、黑山三国的跨境许可（border-crossing permission），三国独立审批、缺一不可。典型过境点：Vusanje（黑山）→Theth（阿尔巴尼亚）、Dobërdol（阿）→Milishevc（科索沃）、Dobërdol（阿）→Babino Polje/Plav（黑山）、Kuqishtë（科索沃）→Babino Polje（黑山）。科索沃自 2026 年 9 月起可在线申请（bvms.kosovopolice.com，需护照信息与旅行证件照片，约 48 小时出证）；黑山需到 Plav 警察局取缴费单、再到 Plav 邮局缴费。许可绑定具体日期与口岸，须随身携带护照与许可原件。",
+    "requirements": [
+      {
+        "name": "科索沃跨境许可",
+        "mandatory": true,
+        "free": null,
+        "cost": null,
+        "where": "bvms.kosovopolice.com（科索沃警察在线许可系统）",
+        "leadTime": "约 48 小时出证",
+        "materials": [
+          "护照信息",
+          "旅行证件照片"
+        ],
+        "ageLimit": null,
+        "note": "2026 年 9 月起可在线申请；许可绑定具体日期与过境点，须打印/随身携带。",
+        "sourceUrl": "https://bvms.kosovopolice.com/"
+      },
+      {
+        "name": "黑山跨境许可",
+        "mandatory": true,
+        "free": false,
+        "cost": "按警方缴费单金额（本表未取得具体数额）",
+        "where": "Plav 警察局领缴费单 → Plav 邮局缴费",
+        "leadTime": null,
+        "materials": [
+          "护照"
+        ],
+        "ageLimit": null,
+        "note": "需本人到 Plav 办理；与科索沃、阿尔巴尼亚的许可相互独立。",
+        "sourceUrl": "https://hikebalkans.com/blog_articles/peaks-of-the-balkans-border-permits"
+      },
+      {
+        "name": "阿尔巴尼亚跨境许可",
+        "mandatory": true,
+        "free": null,
+        "cost": null,
+        "where": "阿尔巴尼亚警方（具体受理点未核实）",
+        "leadTime": null,
+        "materials": [
+          "护照"
+        ],
+        "ageLimit": null,
+        "note": "三国独立审批；缺任一国许可即无法完成整环。",
+        "sourceUrl": "https://hikebalkans.com/blog_articles/peaks-of-the-balkans-border-permits"
+      },
+      {
+        "name": "Prokletije 国家公园（黑山）入园/登记",
+        "mandatory": null,
+        "free": null,
+        "cost": null,
+        "where": "nparkovi.me（黑山国家公园公共企业）",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "国家公园由黑山国家公园公共企业管辖；票价与登记要求本次未能核实（官网无该公园专页，返回 404）。",
+        "sourceUrl": "https://www.nparkovi.me/"
+      }
+    ],
+    "guideRequired": "recommended",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "截至 2026-11-21 未见全线封闭公告；跨境许可是常规手续而非封控。冬季（11 月–5 月）实际不可通行，见 season 与 windows。",
+    "statusSourceUrl": "https://bvms.kosovopolice.com/",
+    "note": "无许可穿越边境可能被罚款；许可与护照必须随身携带。三国之间无统一救援调度。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "高海拔垭口（多在 1,700–2,000 m 以上）积雪，山村住宿与山屋多在冬季关闭；官方未公布统一封山期，此为据季节与住宿营业期的通行判断。",
+      "sourceUrl": null,
+      "scope": "全线高海拔垭口与山屋"
+    },
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 6,
+        "toDay": 20
+      },
+      "reason": "初夏残雪与融雪溪水上涨；跨境许可需按实际行程日期申请，改期需重新办理。",
+      "sourceUrl": "https://hikebalkans.com/blog_articles/peaks-of-the-balkans-border-permits",
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Pristina（科索沃）/ Podgorica（黑山）/ Tirana（阿尔巴尼亚）/ Shkodër（阿）",
+    "nearestAirport": "Pristina (PRN) / Podgorica (TGD) / Tirana (TIA)",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": true,
+    "note": "环线跨三国，公共交通班次少：通常需接驳车往返 Theth、Valbona、Plav、Kuqishtë。多数人雇当地接驳或参团。车程未核实。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": null,
+        "name": "Theth（阿尔巴尼亚）",
+        "altitudeM": null,
+        "water": "自来水/山泉",
+        "condition": "山村客栈（guesthouse）为主",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "Valbona（阿尔巴尼亚）",
+        "altitudeM": null,
+        "water": "山泉",
+        "condition": "山村客栈",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "Çerem（阿尔巴尼亚）",
+        "altitudeM": null,
+        "water": "山泉",
+        "condition": "山村客栈，规模小",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "Dobërdol（阿尔巴尼亚）",
+        "altitudeM": null,
+        "water": "山泉",
+        "condition": "牧屋/简易住宿，条件简陋",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "Milishevc（科索沃）",
+        "altitudeM": null,
+        "water": "山泉",
+        "condition": "山村客栈",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "Kuqishtë（科索沃）",
+        "altitudeM": null,
+        "water": "山泉",
+        "condition": "山村客栈",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "Vusanje（黑山）",
+        "altitudeM": null,
+        "water": "山泉",
+        "condition": "山村客栈",
+        "hasLodge": true
+      },
+      {
+        "day": null,
+        "name": "Plav（黑山）",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "城镇旅馆，补给与办证点",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "沿途山村有小商店，但品类有限；Plav、Theth、Valbona 补给较全。建议在 Pristina/Shkodër/Podgorica 备足 3–4 天食物。",
+    "waterSources": "山泉与溪水普遍可饮，仍建议过滤；夏季低海拔段水源可能干涸。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "多数山村（Theth、Valbona、Plav、Kuqishtë）有公路接驳，可联系接驳车撤出",
+      "跨境段一旦错过许可日期或口岸，只能原路返回最近村庄"
+    ],
+    "nearestHospital": "Shkodër（阿尔巴尼亚）/ Peja（科索沃）/ Berane 或 Podgorica（黑山）",
+    "rescueNote": "三国各有独立救援体系，无统一调度；山区手机信号差，强烈建议携带卫星通讯设备并购买含山地救援的保险。具体救援电话本次未逐一核实。",
+    "satelliteRequired": true,
+    "signalCoverage": "山村有信号，垭口与深谷基本无信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Theth 的 Blue Eye 与 Grunas 瀑布",
+      "Valbona 山谷的冰川地貌",
+      "Prokletije 的石灰岩尖峰",
+      "三国边境的牧道与山村生活"
+    ],
+    "photographySpots": [
+      "Valbona 山谷",
+      "Theth 教堂与山墙",
+      "Plav 湖",
+      "Tromedja 一带的垭口"
+    ],
+    "gearEssential": [
+      "防水徒步鞋",
+      "护照与三国许可（防水袋）",
+      "卫星通讯设备",
+      "现金（欧元，山村多不收卡）",
+      "睡袋内胆"
+    ],
+    "suitableFor": [
+      "有 10 天以上连续徒步经验的人",
+      "愿意处理跨境手续的独立旅行者",
+      "喜欢人文与山村住宿的徒步者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Peaks of the Balkans – border permits",
+        "url": "https://hikebalkans.com/blog_articles/peaks-of-the-balkans-border-permits",
+        "site": "Hike Balkans（商业徒步运营商）",
+        "type": "商业俱乐部",
+        "publishedAt": "2026-11-01",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Kosovo Police",
+        "url": "https://www.kosovopolice.com/",
+        "site": "Kosovo Police",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Kosovo border-crossing permit portal (BVMS)",
+        "url": "https://bvms.kosovopolice.com/",
+        "site": "Kosovo Police",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Nacionalni parkovi Crne Gore",
+        "url": "https://www.nparkovi.me/",
+        "site": "黑山国家公园公共企业",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "AKZM – 阿尔巴尼亚保护区机构",
+        "url": "https://akzm.gov.al/",
+        "site": "Agjencia Kombëtare e Zonave të Mbrojtura",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Albania.al – 阿尔巴尼亚官方旅游门户",
+        "url": "https://albania.al/",
+        "site": "阿尔巴尼亚旅游部",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Visit Albania",
+        "url": "https://www.visitalbania.al/",
+        "site": "阿尔巴尼亚国家旅游机构",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Montenegro.travel – official travel guide",
+        "url": "https://www.montenegro.travel/en",
+        "site": "黑山国家旅游局",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "★ 最大限制：Peaks of the Balkans 官方网站（peaks-of-the-balkans.com）在核实日不可达（fetch failed / 503，Wayback 无快照），因此 192 km、10–13 天、最高点均无法从官方页面复核；192 km 与 10–13 天为长期通行的口径，本条目保留但在 fieldConfidence 标为 low。跨境许可的现行流程取自商业运营商 Hike Balkans（页面标注 Last updated November 2026），与科索沃警察在线门户交叉一致；三国官方旅游/保护区站点只能佐证『存在跨境徒步与保护区』，不能佐证许可细节，故 requirement 的 where/leadTime 多来自该商业来源，已如实标 商业俱乐部。★ 季节：官方无推荐月份，season 与窗口均为本库推断。",
+    "crowdLevel": "few",
+    "crowdNote": "整体人流少；7–8 月 Theth–Valbona 段相对热门，其余路段一天可能遇不到人。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "low",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.daysMin": "low",
+      "intensity.daysMax": "low",
+      "intensity.maxAltitudeM": "low",
+      "season": "low",
+      "windows": "low",
+      "altitudeProfile": "low",
+      "permit.requirements": "medium"
+    },
+    "needsReview": true
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "id": "jeju-olle-trail",
+  "name": "济州偶来小路",
+  "aliases": [
+    "Jeju Olle Trail",
+    "제주올레",
+    "济州偶来",
+    "Olle Trail"
+  ],
+  "location": {
+    "regionGroup": "韩国",
+    "province": "韩国·济州特别自治道",
+    "area": "济州岛全岛海岸与村落（27条路线）",
+    "startPoint": "济州岛各路线起点（第1段始兴里等）",
+    "endPoint": "环岛及离岛支线终点"
+  },
+  "trail": {
+    "type": "多点进出",
+    "summary": "环济州岛的海岸徒步网络，27条路线共437公里，可分段走也可全程串联。"
+  },
+  "intensity": {
+    "distanceKm": 437,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 25,
+    "daysMax": 30,
+    "maxAltitudeM": null,
+    "difficulty": 2,
+    "difficultyRationale": "全程437公里、27段，多为海岸步道、村道与丘陵小径，单日爬升不大；主要挑战是连续多日的行程安排、天气与住宿，而非技术难度。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [],
+    "okMonths": [],
+    "closedMonths": [],
+    "note": "官方未公布「最佳月份」；全线为低海拔海岸与村道，全年可走。7–9月为台风与降雨集中期，海岸段可能临时封闭；冬季海风大，需防风保暖。"
+  },
+  "permit": {
+    "required": false,
+    "types": [
+      "Olle Passport（可选）"
+    ],
+    "how": "无需入山许可或预约；若想集章与申请完成证书，可购买纸质Olle Passport（₩20,000）或使用免费手机App护照。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "Olle Passport（可选）",
+        "mandatory": false,
+        "free": false,
+        "cost": "₩20,000（纸质）；手机App护照免费",
+        "where": "各路线起点资讯站或线上",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "非强制，仅用于集章与完成证书；不购买也可全程徒步。",
+        "sourceUrl": "https://seoulscope.com/jeju-olle-trail-hiking-guide/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "公共步道全年开放，无需许可；2026-11-21 未查到全线封闭公告。台风或强风时个别海岸段可能临时管制。",
+    "statusSourceUrl": "https://jejuolle.org/",
+    "note": "偶来小路是分段式步道，多数人一次走1–3段；全程走完通常需25–30天。"
+  },
+  "windows": [],
+  "access": {
+    "nearestCity": "济州市",
+    "nearestAirport": "济州国际机场（CJU）",
+    "driveHoursFromCity": 0.5,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "机场巴士或租车可达各段起点；多数路段起点与终点都有公交站，适合分段徒步。"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": "沿途村庄便利店、餐馆与民宿密集，可每日补给；离岛支线（牛岛、楸子岛）补给较少，需提前准备。",
+    "waterSources": "村庄、便利店与公共饮水点可补水；海岸悬崖段无水源。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "每段终点均有村庄与公交，可随时结束当日行程",
+      "台风或强风时可由海岸段改走内陆村道撤回"
+    ],
+    "nearestHospital": "济州大学医院（济州市）",
+    "rescueNote": "路线整体平缓，主要风险是海岸湿滑、强风与夏季台风；离岛支线救援较慢。",
+    "satelliteRequired": false,
+    "signalCoverage": "大部分路段有手机信号，海岸悬崖与林间较弱。"
+  },
+  "experience": {
+    "highlights": [
+      "火山岩海岸与黑沙滩",
+      "偶来小马标志与集章",
+      "海女文化与渔村",
+      "春季油菜花与秋季芒草"
+    ],
+    "photographySpots": [
+      "城山日出峰海岸段",
+      "涉地可支",
+      "挟才海水浴场",
+      "离岛楸子岛"
+    ],
+    "gearEssential": [
+      "徒步鞋",
+      "防风外套",
+      "雨具",
+      "防晒",
+      "现金（小店）"
+    ],
+    "suitableFor": [
+      "初次海外徒步",
+      "分段休闲徒步",
+      "摄影",
+      "独自旅行者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "济州偶来官方网站",
+        "url": "https://jejuolle.org/",
+        "site": "济州偶来基金会（사단법인 제주올레）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "济州偶来路线介绍",
+        "url": "https://jejuolle.org/trail",
+        "site": "济州偶来基金会",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "济州偶来小路（中文）",
+        "url": "https://www.visitjeju.net/zh/themtour/view?contentsid=CNTS_200000000011293",
+        "site": "济州特别自治道观光协会（VisitJeju）",
+        "type": "官方公告",
+        "publishedAt": "2021-04-09",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "济州偶来小路（英文）",
+        "url": "https://www.visitjeju.net/en/themtour/view?contentsid=CNTS_200000000011293",
+        "site": "济州特别自治道观光协会（VisitJeju）",
+        "type": "官方公告",
+        "publishedAt": "2021-04-09",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "제주올레 437km 27개 코스로 확대",
+        "url": "https://www.kctvjeju.com/kctvjeju/news/view.kctv?article=k187209",
+        "site": "KCTV 제주방송",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Jeju Olle Trail Hiking Guide: All 27 Routes, Costs & What to Know",
+        "url": "https://seoulscope.com/jeju-olle-trail-hiking-guide/",
+        "site": "Seoul Scope",
+        "type": "攻略集合站",
+        "publishedAt": "2026-09-18",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "ASEAN-Korea Olle route designated to showcase strengthening relations",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/20241111/asean-korea-olle-route-designated-to-showcase-strengthening-relations",
+        "site": "The Korea Times",
+        "type": "攻略集合站",
+        "publishedAt": "2024-11-11",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "济州特别自治道官方网站",
+        "url": "https://www.jeju.go.kr/",
+        "site": "济州特别自治道",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "官方旧口径为425km／26条路线（VisitJeju，页面日期2021-04-09）；2026年新增楸子岛18-2号路线后，KCTV与攻略站均称437km／27条（21条主环线＋6条支线）。本条目采用437km／27段。全程天数25–30天为按437km、日均约16km推算，非官方规定，已在 note 注明。 另：官方逐段里程表27段相加约402.8km，与公布的437km不一致；437取官方公布的全网络总里程，差额可能来自支线/绕行未计入逐段表。",
+    "crowdLevel": "moderate",
+    "crowdNote": "偶来小路整体不拥挤，第1段与城山日出峰附近较热门；离岛支线人少。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "medium",
+      "intensity.daysMin": "low",
+      "intensity.daysMax": "low",
+      "season.bestMonths": "low",
+      "safety.nearestHospital": "low"
+    },
+    "needsReview": true
+  }
+}

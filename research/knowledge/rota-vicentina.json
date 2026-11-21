@@ -1,0 +1,216 @@
+{
+  "id": "rota-vicentina",
+  "name": "维森蒂娜路线",
+  "aliases": [
+    "Rota Vicentina",
+    "GR 11",
+    "Historical Way",
+    "Fishermen's Trail",
+    "渔夫小径"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "葡萄牙",
+    "area": "阿连特茹西南部与维森蒂娜海岸（Sagres / Vila Nova de Milfontes / Odemira / Aljezur）",
+    "startPoint": "Sagres（GR 11 南端）",
+    "endPoint": null
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "葡萄牙西南海岸与内陆的 13 段长线，分历史之路与渔夫小径两支。"
+  },
+  "intensity": {
+    "distanceKm": 263,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 13,
+    "daysMax": 13,
+    "maxAltitudeM": null,
+    "difficulty": 3,
+    "difficultyRationale": "官方：Historical Way 13 段共 263 km，单日最长 33 km（Odemira–Sabóia），总体难度标为 easy；但 Fishermen's Trail 13 段 226.5 km 标为 somewhat difficult（沙地占 60–70%、悬崖边缘 erosion、恐高者不宜）。累计爬升与最高海拔官网未公布，故为 null。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [],
+    "okMonths": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "closedMonths": [],
+    "note": "官方只给窗口不给排序：两条线均写「9 月—次年 6 月」，并明确 7–8 月最热、不适合长距离徒步。故 bestMonths 留空数组（官网未给月份排序），7–8 月不列入 okMonths。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": "无需许可证、无门票。自然公园内禁止野营（含生火、砍柴、丢弃垃圾），住宿需自行预订；Fishermen's Trail 单团上限 15 人。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "自然公园内禁止野营",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": null,
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "官方：西南阿连特茹与维森蒂娜海岸自然公园内禁止露营；Fishermen's Trail 页面直接写 No wild camping。",
+        "sourceUrl": "https://rotavicentina.com/en/fishermens-trail/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-21 官网未见封闭或限流公告。夏季野火风险季可能临时封路，需查葡萄牙民防（ANEPC）与市政公告，官网未给固定日期。",
+    "statusSourceUrl": "https://rotavicentina.com/en/help-guide/",
+    "note": "status=open 仅表示无封闭公告；禁野营与团体上限是所有季节都生效的规则。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "官方：整个夏季、尤其 7–8 月最热，「不是长距离徒步的时机」；同时为野火高风险期。",
+      "sourceUrl": "https://rotavicentina.com/en/help-guide/",
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Lagos / Portimão（南端）；Lisbon（北端经巴士/火车）",
+    "nearestAirport": "Faro FAO（南端）/ Lisbon LIS",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "官方页面只给 13 段的串联与「可双向行走」，未点名两端具体村镇；协会提供 transport 页面列接驳与行李转运。车程未公布。"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": "官方 help guide：并非每段都有商店/咖啡馆，需按日备食；Vila Nova de Milfontes、Odemira、Aljezur、Sagres 等村镇补给较全。",
+    "waterSources": "官方建议每人至少 1.5 L 水；部分路段无补给点。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "沿海村镇有巴士（协会 transports 页）",
+      "Odemira、Aljezur 有公路"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "葡萄牙紧急电话 112；环境警察 808 200 520（官网 SOS 栏）。最近医院未逐段核实，留空。",
+    "satelliteRequired": false,
+    "signalCoverage": "村镇有信号；海岸悬崖段信号不稳（官网未给覆盖图）。"
+  },
+  "experience": {
+    "highlights": [
+      "维森蒂娜海岸悬崖与沙滩",
+      "历史之路的软木橡树林与白色村镇",
+      "欧洲 ERA「Leading Quality Trails」认证"
+    ],
+    "photographySpots": [
+      "Cabo Sardão 海崖",
+      "Odeceixe 河口",
+      "Aljezur 城堡"
+    ],
+    "gearEssential": [
+      "透气徒步鞋（沙地多）",
+      "防晒",
+      "1.5 L 以上水袋",
+      "防风外套"
+    ],
+    "suitableFor": [
+      "想在冬季走长线的人",
+      "轻装、住客栈者",
+      "恐高者应避开 Fishermen's Trail 悬崖段"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Historical Way — 13 段 / 263 km / easy",
+        "url": "https://rotavicentina.com/en/historical-way/",
+        "site": "rotavicentina.com（Rota Vicentina 协会）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Fishermen's Trail — 13 段 / 226.5 km / somewhat difficult",
+        "url": "https://rotavicentina.com/en/fishermens-trail/",
+        "site": "rotavicentina.com（Rota Vicentina 协会）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Help Guide — 季节、饮水、露营与补给",
+        "url": "https://rotavicentina.com/en/help-guide/",
+        "site": "rotavicentina.com（Rota Vicentina 协会）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Association Rota Vicentina — 管理与认证背景",
+        "url": "https://rotavicentina.com/en/association-rota-vicentina/",
+        "site": "rotavicentina.com（Rota Vicentina 协会）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Walking — 步道网络总览",
+        "url": "https://rotavicentina.com/en/walking/",
+        "site": "rotavicentina.com（Rota Vicentina 协会）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Signposting — 路标系统",
+        "url": "https://rotavicentina.com/en/signposting/",
+        "site": "rotavicentina.com（Rota Vicentina 协会）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Transports — 接驳与转运",
+        "url": "https://rotavicentina.com/en/transports/",
+        "site": "rotavicentina.com（Rota Vicentina 协会）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Accommodations — 住宿网络",
+        "url": "https://rotavicentina.com/en/accommodations/",
+        "site": "rotavicentina.com（Rota Vicentina 协会）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "任务书的「约 230 km」对应的是 Fishermen's Trail（官方 226.5 km / 13 段），不是 Historical Way（官方 263 km / 13 段）。本库的 distanceKm 取 Historical Way 263 km（GR 11 主线），并在 aliases 中保留两条支线名；若按渔夫小径走则为 226.5 km，两者的单日强度也不同（easy vs somewhat difficult）。天数取官方 13 段 = 13 天；商业行程常加休息日，但官方无 14 天口径，故 daysMin=daysMax=13。季节：官方只给「9 月—6 月」窗口、未排序，bestMonths 按纪律留空。累计爬升、最高海拔、起终点村镇官网均未公布。",
+    "crowdLevel": "moderate",
+    "crowdNote": "官方对 Fishermen's Trail 设单团 15 人上限；春季与秋季为徒步季，夏季基本无人长距离徒步。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.maxAltitudeM": "low",
+      "location.startPoint": "low"
+    },
+    "needsReview": true
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "id": "fagaras-ridge",
+  "name": "弗格拉什山脊穿越（Făgăraș Ridge Traverse）",
+  "aliases": [
+    "Fagaras Ridge",
+    "Făgăraș",
+    "弗格拉什",
+    "Transfăgărășan 山脊",
+    "Munții Făgăraș"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "罗马尼亚",
+    "area": "南喀尔巴阡·Făgăraș 山（Sibiu / Argeș / Brașov 三县交界，Natura 2000 ROSCI0122）",
+    "startPoint": "Turnu Roșu（图尔努罗舒，Sibiu–Râmnicu Vâlcea 铁路）",
+    "endPoint": "Cabana Plaiul Foii（Zărnești 上方）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "罗马尼亚最高山脊的红条纹穿越：92 km，其中 58 km 在 2,000 m 以上"
+  },
+  "intensity": {
+    "distanceKm": 92,
+    "totalAscentM": 6926,
+    "totalDescentM": 5586,
+    "daysMin": 5,
+    "daysMax": 7,
+    "maxAltitudeM": 2544,
+    "difficulty": 5,
+    "difficultyRationale": "全程沿 2,000 m 以上的裸岩山脊，需在 5–7 天内反复上下 1,000 m 以上，暴露路段（Custura Sărății 有铁链）与碎石坡多；无山屋段需自带帐篷或住避难所，天气可在半小时内转为风暴。坠落事故高发：2025-10 至 2026-10 该脊已发生多起滑坠致死。高海拔但无需高原适应，acclimatizationDays=1 只为缓解首日爬升。",
+    "acclimatizationDays": 1
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 1450,
+      "maxAltM": null,
+      "distanceKm": 19.5,
+      "ascentM": 1770,
+      "campName": "Cabana Suru",
+      "note": "Turnu Roșu→Cabana Suru；上到山脊后沿红条纹西行"
+    },
+    {
+      "day": 2,
+      "campAltM": 1546,
+      "maxAltM": 2535,
+      "distanceKm": 14.1,
+      "ascentM": 1300,
+      "campName": "Cabana Negoiu",
+      "note": "经 Negoiu（2,535 m）——罗马尼亚第二高峰"
+    },
+    {
+      "day": 3,
+      "campAltM": 2034,
+      "maxAltM": null,
+      "distanceKm": 11.4,
+      "ascentM": 1450,
+      "campName": "Bâlea Lac（Bâlea 冰川湖）",
+      "note": "山脊段至 Bâlea Lac，湖面 2,034 m"
+    },
+    {
+      "day": 4,
+      "campAltM": 2136,
+      "maxAltM": null,
+      "distanceKm": 8.9,
+      "ascentM": 900,
+      "campName": "Cabana Podragu",
+      "note": "经 Podragu 鞍部；山屋 2,136 m（2026 年开放期 6/15–10/15）"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": 2544,
+      "distanceKm": 11.3,
+      "ascentM": 1120,
+      "campName": "Fereastra Mică 避难所",
+      "note": "含 Moldoveanu（2,544 m，罗马尼亚最高峰）往返"
+    },
+    {
+      "day": 6,
+      "campAltM": 2120,
+      "maxAltM": null,
+      "distanceKm": 15,
+      "ascentM": 790,
+      "campName": "Curmătura Brătilei",
+      "note": "山脊东段，经 Strunga Doamnei（Strunga Dracului 已永久关闭）"
+    },
+    {
+      "day": 7,
+      "campAltM": 849,
+      "maxAltM": null,
+      "distanceKm": 25.3,
+      "ascentM": 360,
+      "campName": "Cabana Plaiul Foii",
+      "note": "长下坡出山；下降约 1,620 m"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8
+    ],
+    "okMonths": [
+      6,
+      9
+    ],
+    "closedMonths": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "note": "实际可走期约 7 月中–9 月中：Salvamont Sibiu 将主脊列为仅夏季可通行，Munții Noștri 称冬季不可进入；2025 年 6 月中旬山脊仍有厚软雪，2025-10-10 已发布软雪警告。10 月起风暴与早雪，11 月–5 月为雪季。"
+  },
+  "permit": {
+    "required": false,
+    "types": [
+      "Natura 2000 保护区露营限制"
+    ],
+    "how": "无通行许可或预约制度。但全线位于 Natura 2000 保护区 ROSCI0122 Munții Făgăraș 内，按 OUG 57/2007，在指定营位以外露营、离开标记路线可处 3,000–6,000 lei 罚款；山屋住宿需自行联系（Podragu 只收现金）。",
+    "requirements": [
+      {
+        "name": "Natura 2000 保护区内露营限制",
+        "mandatory": true,
+        "free": true,
+        "cost": "无费用；违规罚款 3,000–6,000 lei",
+        "where": "全线（ROSCI0122 Munții Făgăraș）",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "官方未公布『指定营位』清单，实践中以山屋周边与既有营地为限；禁止在指定地点外丢弃垃圾、破坏标识与避难所。",
+        "sourceUrl": "https://www.natura2000.ro/"
+      }
+    ],
+    "guideRequired": "recommended",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "截至 2026-11-21 无全线封闭公告；但主脊自 11 月起处于事实上的冬季关闭状态（Salvamont 口径），Transfăgărășan 自 2026-10-27 起因雪雾关闭。",
+    "statusSourceUrl": "https://salvamontsibiu.ro/",
+    "note": "Făgăraș 不是国家公园（常被误称），而是 Natura 2000 保护区；管理依据为 OUG 57/2007 与 2016 年管理计划。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 6,
+        "toDay": 15
+      },
+      "reason": "主脊冬季关闭：Salvamont Sibiu 将 Făgăraș 山脊列为仅夏季可通行，Munții Noștri 称冬季不可进入；11 月–5 月为积雪与雪崩期。",
+      "sourceUrl": "https://salvamontsibiu.ro/",
+      "scope": "Făgăraș 主脊（2,000 m 以上）"
+    },
+    {
+      "level": "blocked",
+      "span": {
+        "type": "dates",
+        "from": "2011-01-01",
+        "to": null
+      },
+      "reason": "Strunga Dracului 竖井 2011 年岩崩损毁后永久关闭（2018 年 Salvamont Sibiu 确认），须改走 Strunga Doamnei 下到 Curmătura Brătilei。官方未公布具体关闭日期，此处取 2011 年。",
+      "sourceUrl": "https://romaniaatlas.com/hiking/fagaras-ridge-traverse/",
+      "scope": "Negoiu 东侧的 Strunga Dracului 下降路线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "dates",
+        "from": "2026-10-27",
+        "to": null
+      },
+      "reason": "Transfăgărășan（DN7C）高段于 2026-10-27 18:00 因雪雾低温关闭，截至 2026-11-13 仍未宣布重开；公路关闭后到 Bâlea Lac 只能从 Bâlea Cascadă 乘缆车。",
+      "sourceUrl": "https://www.transfagarasan.net/",
+      "scope": "Bâlea Lac 公路通道（DN7C）"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 6,
+        "toDay": 30
+      },
+      "reason": "初夏残雪：2025 年 6 月中旬山脊仍有厚软雪，需冰爪/冰镐与雪坡经验；官方未统一封线。",
+      "sourceUrl": "https://romaniaatlas.com/hiking/fagaras-ridge-traverse/",
+      "scope": "全线高处与北向雪槽"
+    }
+  ],
+  "access": {
+    "nearestCity": "Sibiu（锡比乌，西端）/ Brașov（布拉索夫，东端）",
+    "nearestAirport": "Sibiu (SBZ) / Brașov-Ghimbav (GHV) / Bucharest Otopeni (OTP)",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": true,
+    "note": "西端 Turnu Roșu 站在 Sibiu–Râmnicu Vâlcea 铁路线上，距 Sibiu 约 25 km；东端 Cabana Plaiul Foii 距 Zărnești 约 11 km 公路，Zărnești 有火车/巴士到 Brașov，但 Zărnești–Plaiul Foii 无巴士，需出租车或包车。两端不在同一处，必须安排接驳。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Cabana Suru",
+        "altitudeM": 1450,
+        "water": "溪水",
+        "condition": "山屋，6/15–9/15 每日营业、其余周五–周日；约 100 lei/人",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Cabana Negoiu",
+        "altitudeM": 1546,
+        "water": "溪水",
+        "condition": "山屋，全年营业，135 lei 起",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Bâlea Lac",
+        "altitudeM": 2034,
+        "water": "湖水/自来水",
+        "condition": "山屋与旅馆，全年营业，双人含早 450–550 lei",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Cabana Podragu",
+        "altitudeM": 2136,
+        "water": "溪水",
+        "condition": "山屋，2026-06-15–10-15 营业，200 lei 含早，只收现金",
+        "hasLodge": true
+      },
+      {
+        "day": 5,
+        "name": "Fereastra Mică 避难所",
+        "altitudeM": null,
+        "water": "溪水（需处理）",
+        "condition": "简易避难所，无服务；亦可扎营",
+        "hasLodge": false
+      },
+      {
+        "day": 6,
+        "name": "Curmătura Brătilei",
+        "altitudeM": 2120,
+        "water": "溪水",
+        "condition": "避难所/营地，无服务",
+        "hasLodge": false
+      },
+      {
+        "day": 7,
+        "name": "Cabana Plaiul Foii",
+        "altitudeM": 849,
+        "water": "自来水",
+        "condition": "山屋，380 lei 起，出山点",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "山屋供餐但营业期不一（Podragu 只收现金）；Bâlea Lac 有小商店与餐厅，是全程唯一像样的补给点。Cabana Valea Sâmbetei 2024-02 拆除重建、Cabana Urlea 2019 年烧毁，均不可依赖。",
+    "waterSources": "山脊泉水与融雪水多，夏季低海拔段可能干涸；山屋有自来水。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Bâlea Lac 有缆车下到 Bâlea Cascadă（接公路），是全程最快撤离点",
+      "Cabana Negoiu、Cabana Suru 有山谷步道下到山脚村庄",
+      "Cabana Podragu 有步道下到 Victoria 方向的山谷（路况需现场确认）"
+    ],
+    "nearestHospital": "Sibiu（县急救医院）/ Brașov；山区重伤需直升机或长时间担架转运",
+    "rescueNote": "紧急电话 112；Salvamont 全国调度 0725 826 668，Salvamont 免费 app 仅罗马尼亚注册手机可用。建议至少 3 人同行并向山屋/朋友报备路线。风险：滑坠（2025-10-25 Netedu 附近 3 人滑坠 2 死、2026-08-16 Viștea Mare 附近坠亡、2026-10 Iezerul Caprei 滑坠死亡）、棕熊（2026-07 Bâlea 步道熊出没触发 RO-Alert；2025-11 起禁止任何形式喂熊，罚款 10,000–30,000 lei）、牧羊犬。",
+    "satelliteRequired": true,
+    "signalCoverage": "山脊大部分无信号；Bâlea Lac、山屋附近断续。"
+  },
+  "experience": {
+    "highlights": [
+      "Moldoveanu（2,544 m）与 Negoiu（2,535 m）两座罗马尼亚最高峰",
+      "Bâlea 冰川湖",
+      "Transfăgărășan 的盘山公路",
+      "Custura Sărății 的铁链暴露段"
+    ],
+    "photographySpots": [
+      "Bâlea Lac 晨雾",
+      "Negoiu 岩塔",
+      "Transfăgărășan 蛇形弯道",
+      "山脊东段的 Vânătarea 一带"
+    ],
+    "gearEssential": [
+      "登山杖",
+      "防风防雨硬壳",
+      "保暖中层",
+      "帐篷或避难所装备（若不住山屋）",
+      "头盔（落石段建议）"
+    ],
+    "suitableFor": [
+      "有 5 天以上山脊徒步经验的人",
+      "能接受无补给段与简易避难所的人",
+      "想爬罗马尼亚最高峰的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Făgăraș Ridge Traverse – complete hiking guide",
+        "url": "https://romaniaatlas.com/hiking/fagaras-ridge-traverse/",
+        "site": "Romania Atlas（攻略集合站）",
+        "type": "攻略集合站",
+        "publishedAt": "2026-11-01",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Salvamont România（全国山难救援）",
+        "url": "https://www.salvamontromania.ro/",
+        "site": "Salvamont România",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Salvamont Sibiu",
+        "url": "https://salvamontsibiu.ro/",
+        "site": "Salvamont Sibiu（Sibiu 县山难救援）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Ministerul Mediului（罗马尼亚环境部）",
+        "url": "https://www.mmediu.ro/",
+        "site": "Ministerul Mediului, Apelor și Pădurilor",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Natura 2000 România",
+        "url": "https://www.natura2000.ro/",
+        "site": "Natura 2000 官方信息站（环境部）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "CFR Călători（罗马尼亚国铁）",
+        "url": "https://www.cfrcalatori.ro/",
+        "site": "CFR Călători",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Transfăgărășan（DN7C）专题站",
+        "url": "https://www.transfagarasan.net/",
+        "site": "transfagarasan.net",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "AGERPRES（罗马尼亚国家通讯社）",
+        "url": "https://agerpres.ro/",
+        "site": "AGERPRES",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "★ 距离与爬升存在三套口径：攻略站 Romania Atlas 用其 OSM 实测给 92.4 km / 累计上升约 6,500 m；官方地图出版商 Munții Noștri 给 90 km / 上升 6,926 m / 下降 5,586 m / 42h15–45h45。本条目取 distanceKm=92（两套口径的中间，且接近 OSM 实测）、totalAscentM=6926 与 totalDescentM=5586（Munții Noștri，被攻略站引用），因此升降不等（净下降约 1,340 m），与实际走向一致（Turnu Roșu 1,200 m 上下 → Plaiul Foii 849 m 但中间反复上下）。用户 brief 的『70–90 km』偏短，92 km 为两端火车站到山屋的完整体。★ 天数：Munții Noștri 称有经验者 4–5 天，攻略站给 7 天行程（4 晚山屋 + 2 晚帐篷/避难所），本条目取 5–7 天。★ 官方来源说明：罗马尼亚的『官方』在山地事项上分散在 Salvamont（救援）、环境部/Natura 2000（保护区法规）、CFR（铁路）之间，没有统一的山径官方页；距离与分段只能依赖地图出版商与攻略站，已如实标注。",
+    "crowdLevel": "moderate",
+    "crowdNote": "Bâlea Lac 与 Transfăgărășan 夏季游客很多；一旦离开公路，山脊段人流迅速稀疏。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "medium",
+      "intensity.totalAscentM": "medium",
+      "intensity.totalDescentM": "medium",
+      "altitudeProfile.campAltM": "medium",
+      "season.bestMonths": "medium",
+      "permit.how": "medium"
+    },
+    "needsReview": true
+  }
+}

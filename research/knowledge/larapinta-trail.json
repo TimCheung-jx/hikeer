@@ -1,0 +1,394 @@
+{
+  "id": "larapinta-trail",
+  "name": "拉拉平塔步道",
+  "aliases": [
+    "Larapinta Trail"
+  ],
+  "location": {
+    "province": "澳大利亚·北领地",
+    "area": "Tjoritja / West MacDonnell National Park（Alice Springs 以西）",
+    "startPoint": "Alice Springs Telegraph Station",
+    "endPoint": "Mount Sonder 顶峰（Rwetyepme，1,380 m）",
+    "regionGroup": "大洋洲"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "沿西麦克唐奈山脉 230+ km 的 12 段沙漠长线，从爱丽斯泉走到 Mt Sonder。"
+  },
+  "intensity": {
+    "distanceKm": 231.1,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 12,
+    "daysMax": 24,
+    "maxAltitudeM": 1380,
+    "difficulty": 5,
+    "difficultyRationale": "官方分 12 段、每段 1–2 天，逐段相加 231.1 km；第 9 段 28.9 km 无可靠地表水，需背 2 天饮水；10–4 月可超 40°C，且大部分路段无手机信号。",
+    "acclimatizationDays": null
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 24.7,
+      "ascentM": null,
+      "campName": "Wallaby Gap",
+      "note": "Telegraph Station→Wallaby Gap，第 1 段 24.7 km"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 26.2,
+      "ascentM": null,
+      "campName": "Simpsons Gap",
+      "note": "第 2 段 26.2 km，经 Simpsons Gap 可补水/撤退"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 13.6,
+      "ascentM": null,
+      "campName": "Jay Creek",
+      "note": "第 3 段 13.6 km，较短，适合调整"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 17.9,
+      "ascentM": null,
+      "campName": "Standley Chasm",
+      "note": "第 4 段 17.9 km；Standley Chasm 为私营营地，需另付费"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 14.9,
+      "ascentM": null,
+      "campName": "Birthday Waterhole",
+      "note": "第 5 段 14.9 km，进入 Chewings Range"
+    },
+    {
+      "day": 6,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 28.9,
+      "ascentM": null,
+      "campName": "Hugh Gorge",
+      "note": "第 6 段 28.9 km，长且暴露"
+    },
+    {
+      "day": 7,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 12.8,
+      "ascentM": null,
+      "campName": "Ellery Creek Big Hole",
+      "note": "第 7 段 12.8 km，Ellery Creek 可补水"
+    },
+    {
+      "day": 8,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 13,
+      "ascentM": null,
+      "campName": "Serpentine Gorge",
+      "note": "第 8 段 13.0 km"
+    },
+    {
+      "day": 9,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 28.9,
+      "ascentM": null,
+      "campName": "Counts Point",
+      "note": "第 9 段 28.9 km，官方明示无可靠地表水，需背 2 天饮水；Counts Point 为著名观景点"
+    },
+    {
+      "day": 10,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 8.9,
+      "ascentM": null,
+      "campName": "Ormiston Gorge",
+      "note": "第 10 段 8.9 km，全线最短；Ormiston Gorge 可补给/撤退"
+    },
+    {
+      "day": 11,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 26.3,
+      "ascentM": null,
+      "campName": "Redbank Gorge",
+      "note": "第 11 段 26.3 km，至 Redbank Gorge"
+    },
+    {
+      "day": 12,
+      "campAltM": null,
+      "maxAltM": 1380,
+      "distanceKm": 15,
+      "ascentM": null,
+      "campName": null,
+      "note": "第 12 段 15.0 km 往返 Mount Sonder 顶峰（1,380 m）；碎石陡坡，需清晨出发"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "okMonths": [
+      4,
+      9
+    ],
+    "closedMonths": [],
+    "note": "官方建议 4–9 月行走；10–4 月气温可超 40°C，热天只在清晨/傍晚走。步道全年开放，无官方封山。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "多日徒步费",
+      "营地预订"
+    ],
+    "how": "出发前在 parkbookings.nt.gov.au 同时预订多日徒步费与每晚营地；园内无法缴费。",
+    "requirements": [
+      {
+        "name": "多日徒步费（multi-day walking trail fee）",
+        "mandatory": true,
+        "free": false,
+        "cost": "A$25/人/晚，连续多日封顶 A$125（2 天 A$25、3 天 A$50、4 天 A$75、5 天 A$100、6 天以上 A$125）",
+        "where": "parkbookings.nt.gov.au",
+        "leadTime": "出发前在线预订",
+        "materials": [
+          "行程日期",
+          "人数"
+        ],
+        "ageLimit": null,
+        "note": "费用不含营地费；园内不能付款。",
+        "sourceUrl": "https://web.archive.org/web/20260414200045/https://nt.gov.au/parks/find-a-park/tjoritja-west-macdonnell-national-park/larapinta-trail"
+      },
+      {
+        "name": "每晚指定营地预订",
+        "mandatory": true,
+        "free": false,
+        "cost": "营地费另计，按 parkbookings 页面计价",
+        "where": "parkbookings.nt.gov.au",
+        "leadTime": "与徒步费同时预订",
+        "materials": [
+          "每晚营地名称",
+          "人数"
+        ],
+        "ageLimit": null,
+        "note": "只能住 26 个指定营地；仅紧急/伤病可例外。",
+        "sourceUrl": "https://parkbookings.nt.gov.au/"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": null,
+    "status": "open",
+    "statusNote": "步道全年开放；无封闭公告（以 NT 官网 current conditions 为准）。",
+    "statusSourceUrl": "https://web.archive.org/web/20251130070525/https://nt.gov.au/parks/find-a-park/tjoritja-west-macdonnell-national-park/larapinta-trail",
+    "note": "官方只给「over 230 km」与 12 段里程，231.1 km 为分段相加；Mt Sonder 1,380 m 取自 Wikipedia（NT 页面未标海拔）。"
+  },
+  "windows": [
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 10,
+        "fromDay": 1,
+        "toMonth": 3,
+        "toDay": 31
+      },
+      "reason": "10–4 月气温可超 40°C，官方建议只在 4–9 月徒步；热天须清晨/傍晚行走并大幅增加饮水携带量。",
+      "sourceUrl": "https://web.archive.org/web/20250421094533/https://nt.gov.au/parks/find-a-park/tjoritja-west-macdonnell-national-park/larapinta-trail/larapinta-trail-safety-advice",
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Alice Springs",
+    "nearestAirport": "Alice Springs Airport (ASP)",
+    "driveHoursFromCity": 0.2,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "起点 Telegraph Station 距 Alice Springs 市区约 5 分钟车程；12 段均有公路/4WD 接驳点，可分段走。全程需安排起点与终点接驳。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Wallaby Gap",
+        "altitudeM": null,
+        "water": "无可靠水源，需自带",
+        "condition": "Category B 指定营地：旱厕、无淋浴；需预订",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Simpsons Gap",
+        "altitudeM": null,
+        "water": "有饮用水点（需确认开放）",
+        "condition": "指定营地；靠近公路，可撤退",
+        "hasLodge": false
+      },
+      {
+        "day": 6,
+        "name": "Hugh Gorge",
+        "altitudeM": null,
+        "water": "无可靠水源",
+        "condition": "Category B 指定营地；旱厕",
+        "hasLodge": false
+      },
+      {
+        "day": 9,
+        "name": "Counts Point",
+        "altitudeM": null,
+        "water": "无水源，第 9 段需背 2 天饮水",
+        "condition": "指定营地；暴露山脊，风大",
+        "hasLodge": false
+      },
+      {
+        "day": 10,
+        "name": "Ormiston Gorge",
+        "altitudeM": null,
+        "water": "有饮用水点",
+        "condition": "指定营地；有 ranger 站与补给点",
+        "hasLodge": false
+      },
+      {
+        "day": 11,
+        "name": "Redbank Gorge",
+        "altitudeM": null,
+        "water": "有饮用水点（季节性）",
+        "condition": "指定营地；Mt Sonder 登山口",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "Alice Springs（起点）、Standley Chasm（私营）、Ellery Creek、Ormiston Gorge、Redbank Gorge 可有限补给/取水；无商店，需提前安排 cache。",
+    "waterSources": "仅 Simpsons Gap、Ellery Creek、Ormiston Gorge、Redbank Gorge 等有可靠水点；第 9 段无可靠地表水，需背 2 天饮水。",
+    "lightPackPossible": false,
+    "note": "26 个指定营地均为 Category B（旱厕、无淋浴）；只能住指定营地并逐晚预订；无水段需提前埋水或背水。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Telegraph Station / Alice Springs（起点）",
+      "Simpsons Gap、Standley Chasm、Ellery Creek、Ormiston Gorge、Redbank Gorge 等公路接驳点"
+    ],
+    "nearestHospital": "Alice Springs Hospital",
+    "rescueNote": "官方要求至少 2–3 人同行，携带卫星电话/PLB，不要依赖手机；出发前告知亲友行程，未归则报警。 全线禁火（违者现场罚款），只允许 fuel stove 或指定点免费 BBQ；高温、脱水与迷路是主要风险。",
+    "satelliteRequired": true,
+    "signalCoverage": "大部分路段无手机信号，仅城镇与部分高点偶有。"
+  },
+  "experience": {
+    "highlights": [
+      "Simpsons Gap 与西麦克唐奈山脉红色岩壁",
+      "Standley Chasm 正午光柱",
+      "Counts Point 俯瞰 Chewings Range",
+      "Ormiston Gorge 与 Pound",
+      "Mount Sonder 日出（1,380 m）"
+    ],
+    "photographySpots": [
+      "Simpsons Gap 日落",
+      "Standley Chasm 正午",
+      "Counts Point 山脊",
+      "Ormiston Gorge 水潭",
+      "Mount Sonder 日出"
+    ],
+    "gearEssential": [
+      "3–4 季睡袋与帐篷",
+      "至少 4–6 L 水容量（无水段更多）",
+      "卫星电话/PLB",
+      "防晒（帽、长袖、SPF50+）",
+      "炉具与燃料",
+      "地图/导航 App 与备用电池",
+      "急救包",
+      "防蝇网"
+    ],
+    "suitableFor": [
+      "有沙漠徒步经验的重装行者",
+      "能自主导航与控水的独立队伍",
+      "想分段体验西麦克唐奈山脉的徒步者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Larapinta Trail",
+        "url": "https://web.archive.org/web/20251130070525/https://nt.gov.au/parks/find-a-park/tjoritja-west-macdonnell-national-park/larapinta-trail",
+        "site": "Northern Territory Government（archive 快照）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Plan your Larapinta Trail walk",
+        "url": "https://web.archive.org/web/20260415030526/https://nt.gov.au/parks/find-a-park/tjoritja-west-macdonnell-national-park/larapinta-trail/plan-larapinta-trail-walk",
+        "site": "Northern Territory Government（archive 快照）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Larapinta Trail safety advice",
+        "url": "https://web.archive.org/web/20250421094533/https://nt.gov.au/parks/find-a-park/tjoritja-west-macdonnell-national-park/larapinta-trail/larapinta-trail-safety-advice",
+        "site": "Northern Territory Government（archive 快照）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Larapinta Trail fees",
+        "url": "https://web.archive.org/web/20260414200045/https://nt.gov.au/parks/find-a-park/tjoritja-west-macdonnell-national-park/larapinta-trail",
+        "site": "Northern Territory Government（archive 快照）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Park bookings NT",
+        "url": "https://parkbookings.nt.gov.au/",
+        "site": "Northern Territory Government",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Mount Sonder",
+        "url": "https://en.wikipedia.org/wiki/Mount_Sonder",
+        "site": "Wikipedia",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Larapinta Trail",
+        "url": "https://en.wikipedia.org/wiki/Larapinta_Trail",
+        "site": "Wikipedia",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Climate averages – Alice Springs Airport (station 015590)",
+        "url": "http://www.bom.gov.au/climate/averages/tables/cw_015590.shtml",
+        "site": "Bureau of Meteorology（澳大利亚气象局）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "官网 nt.gov.au 被 Cloudflare 拦截（HTTP 403），引用 web.archive.org 快照。官方只公布「over 230 km」与 12 段里程（24.7/26.2/13.6/17.9/14.9/28.9/12.8/13.0/28.9/8.9/26.3/15.0），231.1 km 为分段相加。天数 12–24 按官方「每段 1–2 天」推算，商业团常见 12–16 天，故给 12–24。Mt Sonder 1,380 m 取自 Wikipedia，NT 页面未标海拔；夏季高温另引 BOM Alice Springs 气候均值作背景。",
+    "crowdLevel": "moderate",
+    "crowdNote": "全程人少；Simpsons Gap、Standley Chasm、Ormiston Gorge 等日间景点人多，长线段常见独行/小队。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "medium",
+    "needsReview": true,
+    "fieldConfidence": {}
+  }
+}

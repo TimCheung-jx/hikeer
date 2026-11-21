@@ -1,0 +1,377 @@
+{
+  "id": "overland-track",
+  "name": "陆上步道",
+  "aliases": [
+    "Overland Track",
+    "Overland Track (Tasmania)"
+  ],
+  "location": {
+    "province": "澳大利亚·塔斯马尼亚",
+    "area": "Cradle Mountain-Lake St Clair National Park（塔斯马尼亚荒野世界遗产区）",
+    "startPoint": "Ronny Creek（Cradle Mountain Visitor Centre 乘 shuttle）",
+    "endPoint": "Narcissus Hut（渡船至 Cynthia Bay）",
+    "regionGroup": "大洋洲"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "塔斯马尼亚 65 km 穿越，6 天走过 Cradle Mountain 与 Lake St Clair 之间的高山荒原。"
+  },
+  "intensity": {
+    "distanceKm": 65,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 6,
+    "daysMax": 7,
+    "maxAltitudeM": 1617,
+    "difficulty": 4,
+    "difficultyRationale": "官方 Grade 4：65 km、6 天，近半路程在 1,000 m 以上，Pelion 段暴露且泥泞；可选侧登 Mount Ossa（1,617 m）为全线最高点，需 4–5 小时往返。",
+    "acclimatizationDays": null
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 10.7,
+      "ascentM": null,
+      "campName": "Waterfall Valley Hut",
+      "note": "Ronny Creek→Waterfall Valley，10.7 km、4–6 小时；出发前在 Ronny Creek 登记"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 7.8,
+      "ascentM": null,
+      "campName": "Windermere Hut",
+      "note": "Waterfall Valley→Windermere，7.8 km、2.5–3.5 小时；湖畔 500 m 内禁露营"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 16.8,
+      "ascentM": null,
+      "campName": "Pelion Hut",
+      "note": "Windermere→Pelion，16.8 km、5–7 小时，全程最长的一天之一"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": 1617,
+      "distanceKm": 8.6,
+      "ascentM": null,
+      "campName": "Kia Ora Hut",
+      "note": "Pelion→Kia Ora，8.6 km、3–4 小时；可侧登 Mount Ossa（1,617 m，5.2 km、4–5 小时往返）"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 9.6,
+      "ascentM": null,
+      "campName": "Bert Nichols Hut (Windy Ridge)",
+      "note": "Kia Ora→Bert Nichols，9.6 km、3.5–4.5 小时，经 Du Cane Hut 与瀑布支线"
+    },
+    {
+      "day": 6,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 9,
+      "ascentM": null,
+      "campName": "Narcissus Hut",
+      "note": "Bert Nichols→Narcissus，9 km、3–4 小时；到渡船码头再走 15 分钟"
+    },
+    {
+      "day": 7,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 17.5,
+      "ascentM": null,
+      "campName": null,
+      "note": "可选：Narcissus→Cynthia Bay 沿湖步行 17.5 km、5–6 小时，替代渡船"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "okMonths": [
+      10,
+      11,
+      4,
+      5
+    ],
+    "closedMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "note": "官方夏季季 10/1–5/31；冬季 6/1–9/23 注册关闭（2026 年冬季注册不开放，2027 年 4 月重开），故 6–9 月不作为可出发月份。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Overland Track Pass",
+      "出发登记与 briefing",
+      "Narcissus 渡船（可选）"
+    ],
+    "how": "在 bookings.parks.tas.gov.au 购买 Overland Track Pass 并选定出发日；出发前到 Cradle Mountain Visitor Centre 出示预订、参加 briefing 并领取 Pass。",
+    "requirements": [
+      {
+        "name": "Overland Track Pass",
+        "mandatory": true,
+        "free": false,
+        "cost": "成人 A$312；17 岁及以下 A$272；concession A$272（10/1–5/31，含徒步期间公园门票）",
+        "where": "bookings.parks.tas.gov.au",
+        "leadTime": "出发日即预订日；旺季建议提前数月",
+        "materials": [
+          "徒步者姓名",
+          "出发日期",
+          "紧急联系人"
+        ],
+        "ageLimit": "不建议 8 岁以下",
+        "note": "每日最多 34 名 independent walkers 出发；hut 不可预订，必须携带帐篷。",
+        "sourceUrl": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track/overland-track-booking-information"
+      },
+      {
+        "name": "Cradle Mountain 侧出发登记与 briefing",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": "Cradle Mountain Visitor Centre / Ronny Creek Walker Registration booth",
+        "leadTime": "出发日 13:30 前领取 Pass（或前一日 15:00 后；4–5 月 12:30 前）",
+        "materials": [
+          "预订确认",
+          "Safety Checklist",
+          "身份证件"
+        ],
+        "ageLimit": null,
+        "note": "从 Visitor Centre 乘 shuttle 到 Ronny Creek，在登记亭签到后出发；shuttle 运营时段私家车不得进园。",
+        "sourceUrl": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track"
+      },
+      {
+        "name": "Narcissus Hut 渡船",
+        "mandatory": false,
+        "free": false,
+        "cost": "由 Lake St Clair Lodge 定价，官网未公布统一票价",
+        "where": "Lake St Clair Lodge（Narcissus Hut 电台确认）",
+        "leadTime": "出发前预订；到 hut 后用无线电台 reconfirm",
+        "materials": [
+          "渡船预订确认"
+        ],
+        "ageLimit": null,
+        "note": "不乘船可沿湖步行 17.5 km 到 Cynthia Bay，需多预留一天。",
+        "sourceUrl": "https://www.lakestclairlodge.com.au/"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": null,
+    "status": "open",
+    "statusNote": "2026/27 夏季季（10/1–5/31）开放预订；冬季注册目前关闭，2027 年 4 月重开。",
+    "statusSourceUrl": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track/overland-track-booking-information",
+    "note": "与新西兰 Great Walks 不同：hut 不能预订、必须带帐篷；但每日出发人数受限，Pass 必须提前购买。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 9,
+        "toDay": 23
+      },
+      "reason": "冬季注册关闭：2026 年冬季不开放，需待 2027 年 4 月重开；无注册不得按冬季线路出发。",
+      "sourceUrl": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track/overland-track-booking-information",
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Launceston / Hobart",
+    "nearestAirport": "Launceston Airport (LST)",
+    "driveHoursFromCity": 2.5,
+    "selfDriveOk": true,
+    "charterNeeded": true,
+    "note": "Launceston→Cradle Mountain 约 2.5 小时；Hobart→Lake St Clair 约 2.5 小时。两端相距远，需安排单程接驳；园内须乘 shuttle 到 Ronny Creek。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Waterfall Valley Hut",
+        "altitudeM": null,
+        "water": "雨水箱，需煮沸/处理",
+        "condition": "34 床；床垫、炊事区、厕所；无淋浴、无餐具",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Windermere Hut",
+        "altitudeM": null,
+        "water": "雨水箱，需煮沸/处理",
+        "condition": "34 床、8 个帐篷平台；湖畔 500 m 内禁露营",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Pelion Hut",
+        "altitudeM": null,
+        "water": "雨水箱，需煮沸/处理",
+        "condition": "36 床、1 个帐篷平台，草地可溢出扎营",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Kia Ora Hut",
+        "altitudeM": null,
+        "water": "雨水箱，需煮沸/处理",
+        "condition": "34 床、9 个帐篷平台",
+        "hasLodge": true
+      },
+      {
+        "day": 5,
+        "name": "Bert Nichols Hut (Windy Ridge)",
+        "altitudeM": null,
+        "water": "雨水箱，需煮沸/处理",
+        "condition": "24 床、9 个帐篷平台，带封闭餐厅",
+        "hasLodge": true
+      },
+      {
+        "day": 6,
+        "name": "Narcissus Hut",
+        "altitudeM": null,
+        "water": "雨水箱，需煮沸/处理",
+        "condition": "18 床、4 个帐篷平台；有渡船电台",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": null,
+    "waterSources": "各 hut 雨水箱；溪流与湖泊水需煮沸/过滤；干旱期部分水源可能枯竭。",
+    "lightPackPossible": false,
+    "note": "6 晚 hut/帐篷，无补给点；hut 不可预订，旺季也须带帐篷以防满员；食物全程背负。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Ronny Creek / Cradle Mountain Visitor Centre（起点）",
+      "Narcissus Hut 渡船或沿湖步道至 Cynthia Bay",
+      "Pelion / Kia Ora 附近有支线可下撤（需地图与额外时间）"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "大部分路段无手机信号；建议携带 PLB（可在 Service Tasmania 租借）。冬季与春秋暴风雪可致命，官方记录有夏季死亡案例。 天气可在数小时内剧变，风雪、暴雨与洪水常见；Mount Ossa 侧登在雪雨下危险，不要强行。",
+    "satelliteRequired": false,
+    "signalCoverage": "大部分路段无信号；Cradle Mountain 与 Lake St Clair 附近偶有。"
+  },
+  "experience": {
+    "highlights": [
+      "Cradle Mountain 与 Dove Lake 出发段",
+      "Waterfall Valley 高山荒原",
+      "Pelion Gap 与 Mount Ossa（1,617 m，塔斯马尼亚最高峰）",
+      "Du Cane Range 与瀑布群",
+      "Lake St Clair 渡船收尾"
+    ],
+    "photographySpots": [
+      "Cradle Mountain 倒影（Dove Lake）",
+      "Waterfall Valley 日出",
+      "Pelion Gap 草甸",
+      "Du Cane Hut 雨林",
+      "Narcissus 湖岸"
+    ],
+    "gearEssential": [
+      "防风防水外套与裤",
+      "保暖中层",
+      "帐篷（即使住 hut）",
+      "睡袋（3 季）",
+      "登山鞋",
+      "头灯",
+      "炉具与燃料",
+      "PLB",
+      "地图与指南针",
+      "防泥套/ gaiters"
+    ],
+    "suitableFor": [
+      "有 5 天以上重装徒步经验者",
+      "能应对高山天气变化的独立行者",
+      "想走塔斯马尼亚荒野世界遗产线的背包客"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Overland Track",
+        "url": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track",
+        "site": "Tasmania Parks & Wildlife Service",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Overland Track – booking information",
+        "url": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track/overland-track-booking-information",
+        "site": "Tasmania Parks & Wildlife Service",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Overland Track – walk notes",
+        "url": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track/overland-track-walk-notes",
+        "site": "Tasmania Parks & Wildlife Service",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Cradle Mountain",
+        "url": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain",
+        "site": "Tasmania Parks & Wildlife Service",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Lake St Clair",
+        "url": "https://parks.tas.gov.au/explore-our-parks/lake-st-clair",
+        "site": "Tasmania Parks & Wildlife Service",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Park passes",
+        "url": "https://parks.tas.gov.au/explore-our-parks/parks-passes",
+        "site": "Tasmania Parks & Wildlife Service",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Overland Track Pass booking",
+        "url": "https://bookings.parks.tas.gov.au/",
+        "site": "Tasmania Parks & Wildlife Service",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Lake St Clair Lodge – ferry",
+        "url": "https://www.lakestclairlodge.com.au/",
+        "site": "Lake St Clair Lodge",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "PWS 官方口径：65 km、6 天单程、Grade 4，近半在 1,000 m 以上；每日最多 34 名 independent walkers，hut 不可预订、必须带帐篷；Summer season 10/1–5/31，冬季 6/1–9/23 注册关闭（2026 年不开放、2027-04 重开）。Cradle Mountain 侧须在 Ronny Creek 登记，出发日 13:30 前（或前一日 15:00 后）在 Visitor Centre 领 Pass。最高海拔取 Mount Ossa 侧登 1,617 m（主线低于此）。",
+    "crowdLevel": "many",
+    "crowdNote": "夏季每日 34 人上限，旺季 Pass 常提前售罄；hut 满员时须扎营。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "needsReview": true,
+    "fieldConfidence": {}
+  }
+}

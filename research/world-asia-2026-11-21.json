@@ -1,0 +1,1608 @@
+{
+  "routes": [
+    {
+      "id": "nakasendo",
+      "name": "中山道 · 马笼宿—妻笼宿",
+      "aliases": [
+        "Nakasendo",
+        "Magome-Tsumago",
+        "中山道",
+        "馬籠宿",
+        "妻籠宿",
+        "木曾路",
+        "Kiso Valley"
+      ],
+      "location": {
+        "regionGroup": "日本",
+        "province": "日本·长野县",
+        "area": "木曾郡南木曾町（妻笼宿）／岐阜县中津川市（马笼宿）·木曾谷",
+        "startPoint": "馬籠宿（岐阜県中津川市）",
+        "endPoint": "妻籠宿（長野県南木曽町）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "江户五街道之一中山道的精华段，8公里石板路连接马笼与妻笼两个保存完好的宿场。"
+      },
+      "intensity": {
+        "distanceKm": 8.0,
+        "totalAscentM": 256,
+        "totalDescentM": 449,
+        "daysMin": 1,
+        "daysMax": 1,
+        "maxAltitudeM": 801,
+        "difficulty": 2,
+        "difficultyRationale": "全程约8公里、累计上升约256米、下降约449米，多为石板路与林间缓坡，官方标示步行约3小时；唯一持续爬升在马笼峠前，普通体能即可完成。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 420,
+          "maxAltM": 801,
+          "distanceKm": 8.0,
+          "ascentM": 256,
+          "campName": "妻籠宿",
+          "note": "马笼峠（约801m）为全程最高点，之后一路下降至妻笼宿。"
+        }
+      ],
+      "season": {
+        "bestMonths": [],
+        "okMonths": [],
+        "closedMonths": [],
+        "note": "JNTO 与妻笼宿官方未公布推荐月份；沿线属温带气候，攻略站常推荐4–5月新绿与10–11月红叶。12–2月马笼峠一带可能积雪结冰，出发前应向当地观光协会确认路况。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": null,
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "行李配送（可选）",
+            "mandatory": false,
+            "free": false,
+            "cost": null,
+            "where": "马笼宿／妻笼宿观光协会或沿线宿场",
+            "leadTime": "建议提前1–3天预约",
+            "materials": [],
+            "ageLimit": null,
+            "note": "JNTO 提到两地之间提供行李配送服务，属付费可选服务，非强制。",
+            "sourceUrl": "https://www.japan.travel/en/ph/special-features/nakasendo-trail/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "公共步道常年开放，无需入山许可；2026-11-21 未查到封闭公告。冬季积雪结冰时部分路段难行，需以当地路况公告为准。",
+        "statusSourceUrl": "https://www.japan.travel/en/ph/special-features/nakasendo-trail/",
+        "note": "该段属公共步道，无门票、无入山证；沿途宿场可住宿、用餐与补给。"
+      },
+      "windows": [],
+      "access": {
+        "nearestCity": "名古屋",
+        "nearestAirport": "中部国际机场（NGO）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "JNTO：名古屋乘 JR 中央本线至中津川约50分钟，转巴士约25分钟到马笼宿；妻笼宿可乘巴士至 JR 南木曾站。自驾可停马笼宿或妻笼宿停车场，两地间乘巴士返回取车。"
+      },
+      "logistics": {
+        "camps": [],
+        "resupplyPoints": "马笼宿、妻笼宿有便利店、饮食店与自动贩卖机；JNTO 提到两地间提供付费行李配送，需预约。",
+        "waterSources": "宿场、休息点与自动贩卖机可补水；山径段无可靠水源，夏季需自备。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "中途可在马笼峠附近折返，原路回马笼宿",
+          "沿线有公路与巴士站，可搭车撤回马笼或妻笼"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "路线短、海拔低，救援压力小；冬季结冰时滑倒受伤是主要风险，建议穿防滑鞋并告知住宿方行程。",
+        "satelliteRequired": false,
+        "signalCoverage": "宿场与公路沿线有手机信号，林间段较弱。"
+      },
+      "experience": {
+        "highlights": [
+          "马笼宿的石板坡道与木曾路宿场街景",
+          "妻笼宿保存完好的江户期町屋（重要传统建造物群保存地区）",
+          "马笼峠展望台可望惠那山与木曾川谷"
+        ],
+        "photographySpots": [
+          "马笼宿石板路",
+          "马笼峠展望台",
+          "妻笼宿街道"
+        ],
+        "gearEssential": [
+          "徒步鞋",
+          "雨具",
+          "保暖层",
+          "现金（部分店铺不收卡）",
+          "熊铃"
+        ],
+        "suitableFor": [
+          "初次徒步者",
+          "亲子",
+          "历史文化爱好者",
+          "摄影"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "中山道特集（Nakasendo Trail）",
+            "url": "https://www.japan.travel/en/ph/special-features/nakasendo-trail/",
+            "site": "日本政府观光局（JNTO）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "妻籠宿公式サイト",
+            "url": "https://www.tsumago.jp/",
+            "site": "妻籠宿観光協会",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "木曽路公式サイト（木曽広域連合）",
+            "url": "https://www.kisoji.com/",
+            "site": "木曽広域連合",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Nakasendo: Magome to Tsumago Stage 1",
+            "url": "https://trailsplits.com/trails/nakasendo-magome-tsumago/stage-1-magome-tsumago",
+            "site": "TrailSplits",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Magome-Tsumago Trail (Old Nakasendo)",
+            "url": "https://www.japan-guide.com/e/e6078.html",
+            "site": "Japan Guide",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Magome",
+            "url": "https://www.japan-guide.com/e/e6076.html",
+            "site": "Japan Guide",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Tsumago",
+            "url": "https://www.japan-guide.com/e/e6077.html",
+            "site": "Japan Guide",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "How to Enjoy the Nakasendo Post Town Trail in Kiso Valley",
+            "url": "https://www.snowmonkeyresorts.com/smr/kiso-valley/how-to-enjoy-the-nakasendo-post-town-trail-in-kiso-valley/",
+            "site": "Snow Monkey Resorts",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "JNTO 的 534km／69 宿场与 8–9km 精华段口径，与 TrailSplits 的 7.5km、+256m／−449m 略有差异；本条目取 8km（官方区间中值），爬升与下降取 TrailSplits。中山道全程约534km，本条只覆盖马笼—妻笼精华段，不代表全程强度。",
+        "crowdLevel": "many",
+        "crowdNote": "马笼—妻笼是中山道最热门的一段，春秋旺季与周末巴士团较多；清晨与傍晚相对清静。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.maxAltitudeM": "medium",
+          "altitudeProfile": "medium",
+          "season.bestMonths": "low",
+          "safety.nearestHospital": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "fuji-yoshida-trail",
+      "name": "富士山吉田路线",
+      "aliases": [
+        "Mount Fuji Yoshida Trail",
+        "吉田ルート",
+        "富士山吉田口",
+        "Fuji Yoshida"
+      ],
+      "location": {
+        "regionGroup": "日本",
+        "province": "日本·山梨县",
+        "area": "富士山北麓·吉田口（富士スバルライン五合目）",
+        "startPoint": "吉田口五合目（富士スバルライン五合目，2,305m）",
+        "endPoint": "富士山山顶（剣ヶ峰，3,776m）"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "日本最高峰最热门的登山道，五合目至山顶单程6.8公里，仅夏季开山。"
+      },
+      "intensity": {
+        "distanceKm": 13.8,
+        "totalAscentM": 1471,
+        "totalDescentM": 1471,
+        "daysMin": 1,
+        "daysMax": 2,
+        "maxAltitudeM": 3776,
+        "difficulty": 3,
+        "difficultyRationale": "单程6.8公里、爬升约1,471米，官方估计上山约6小时；海拔3,000米以上缺氧明显，主要风险是弹丸登山、低温与强风，而非技术难度。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": 3776,
+          "distanceKm": 13.8,
+          "ascentM": 1471,
+          "campName": null,
+          "note": "单日往返口径（上6.8km／下7km）。若住山屋则拆为两天：D1 五合目→山屋，D2 山屋→山顶→下山。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8
+        ],
+        "okMonths": [
+          9
+        ],
+        "closedMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          11,
+          12
+        ],
+        "note": "2026 季开山期为7月1日–9月10日，其余时间五合目以上所有登山道冬季闭锁。开山初期可能有残雪，9月气温已低，须按官方装备清单准备。 7–8月为传统旺季、9月上旬仍开放但气温低；官方未另行公布「最佳月份」。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "登山通行料",
+          "通行预约（任意）",
+          "山屋预约"
+        ],
+        "how": "在富士山登山者预约网站（asoview）预付每人4,000日元通行料；预约非强制，未预约者可现场支付。山屋须另行向各山小屋预约。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "登山通行料",
+            "mandatory": true,
+            "free": false,
+            "cost": "4,000 日元／人／次（住山屋者同样需要）",
+            "where": "富士山登山者预约网站（asoview）在线支付，或五合目现场",
+            "leadTime": "建议出发前预约；预约日前两天起取消收取全额费用",
+            "materials": [
+              "信用卡"
+            ],
+            "ageLimit": null,
+            "note": "2026 季为4,000日元；通行料用于安全管理与环境保护。",
+            "sourceUrl": "https://www.fujisan-climb.jp/yamanashi-notice/"
+          },
+          {
+            "name": "通行预约（任意）",
+            "mandatory": false,
+            "free": true,
+            "cost": null,
+            "where": "富士山登山者预约网站（asoview）",
+            "leadTime": "可提前预约；未预约亦可现场排队",
+            "materials": [],
+            "ageLimit": null,
+            "note": "官方明确预约非强制；单日4,000人上限达到后五合目闸门关闭。",
+            "sourceUrl": "https://www.fujisan-climb.jp/yamanashi-notice/"
+          },
+          {
+            "name": "山屋住宿预约",
+            "mandatory": false,
+            "free": false,
+            "cost": null,
+            "where": "各山小屋（七合目—八合目）",
+            "leadTime": "开山期名额紧张，建议提前数月预约",
+            "materials": [],
+            "ageLimit": null,
+            "note": "住山屋者可在14:00–次日3:00闸门关闭时段通行；山顶无住宿。",
+            "sourceUrl": "https://www.fujisan-climb.jp/comparison-of-routes"
+          },
+          {
+            "name": "装备与誓约确认",
+            "mandatory": true,
+            "free": true,
+            "cost": null,
+            "where": "出发前自行核对／预约时提交",
+            "leadTime": null,
+            "materials": [
+              "防寒服",
+              "分体雨衣",
+              "登山鞋",
+              "头灯",
+              "手套与帽子",
+              "充足饮水"
+            ],
+            "ageLimit": null,
+            "note": "官方列出13项装备与誓约，禁止弹丸登山（夜间连续登顶不休息）。",
+            "sourceUrl": "https://www.fujisan-climb.jp/yamanashi-notice/"
+          }
+        ],
+        "status": "seasonal_closed",
+        "statusNote": "2026 登山季已于9月10日结束；截至2026-11-21，官方英文站明确写「Mt. Fuji is currently closed」，五合目以上全部登山道冬季闭锁，禁止通行。",
+        "statusSourceUrl": "https://www.fujisan-climb.jp/en/",
+        "note": "开山期外无山屋、无救援常驻、无巴士接驳，擅自进山属违规且极危险。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 9,
+            "fromDay": 11,
+            "toMonth": 6,
+            "toDay": 30
+          },
+          "reason": "非开山期，五合目以上所有登山道（吉田、须走、御殿场、富士宫）及山顶钵巡封闭。2026 季仅7月1日–9月10日开放。",
+          "sourceUrl": "https://www.fujisan-climb.jp/en/",
+          "scope": "四条路线五合目以上及山顶"
+        },
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 9,
+            "toDay": 10
+          },
+          "reason": "开山期实行五合目闸门管控：14:00–次日3:00关闭（山屋住宿者除外），单日4,000人上限，须缴4,000日元通行料。",
+          "sourceUrl": "https://www.fujisan-climb.jp/yamanashi-notice/",
+          "scope": "吉田路线五合目闸门"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 9,
+            "toDay": 10
+          },
+          "reason": "高海拔低温、强风与高原反应风险；官方禁止弹丸登山并要求13项装备。",
+          "sourceUrl": "https://www.fujisan-climb.jp/yamanashi-notice/",
+          "scope": null
+        }
+      ],
+      "access": {
+        "nearestCity": "富士吉田市／河口湖",
+        "nearestAirport": "东京羽田（HND）／成田（NRT）",
+        "driveHoursFromCity": 2.5,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "新宿有直达富士スバルライン五合目的高速巴士（约2.5小时）；也可乘富士急行线至河口湖／富士山站转登山巴士。开山期五合目停车管制，建议利用公共交通。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "七合目—八合目山小屋（需预约）",
+            "altitudeM": null,
+            "water": "山屋售卖饮水与热食，价格随海拔上升",
+            "condition": "通铺，需提前预约；开山期紧张",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "五合目有餐厅、商店与装备店；山上山屋售水、热食与氧气罐，价格较高。",
+        "waterSources": "五合目可补水；山上主要依赖山屋购买，官方建议自带足够饮水。",
+        "lightPackPossible": false
+      },
+      "safety": {
+        "escapeRoutes": [
+          "各合目山屋可求助与避风，体力不支应原路下撤至五合目",
+          "九合目以上可经吉田下山道撤回五合目"
+        ],
+        "nearestHospital": "富士吉田市立病院（山麓）",
+        "rescueNote": "开山期山梨县侧设有救护所；事故多为低温症、高原反应与滑落，救援费用可能自担。",
+        "satelliteRequired": false,
+        "signalCoverage": "五合目与部分山屋有信号，山顶及山脊不稳定。"
+      },
+      "experience": {
+        "highlights": [
+          "山顶御来光",
+          "火山口钵巡",
+          "影富士与云海",
+          "八合目以上星空"
+        ],
+        "photographySpots": [
+          "山顶御来光",
+          "五合目夜景",
+          "九合目以上山脊"
+        ],
+        "gearEssential": [
+          "登山鞋",
+          "分体雨衣",
+          "防寒层",
+          "头灯",
+          "手套与帽子",
+          "充足饮水",
+          "现金",
+          "氧气罐（可选）"
+        ],
+        "suitableFor": [
+          "有基础体能者",
+          "想看御来光者",
+          "初次高海拔登山（建议住山屋分段上升）"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "富士山登山情報サイト「登山規制・通行料」",
+            "url": "https://www.fujisan-climb.jp/yamanashi-notice/",
+            "site": "富士山登山オフィシャルサイト（山梨県側）",
+            "type": "官方公告",
+            "publishedAt": "2026-04-17",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mt. Fuji Climbing (English)",
+            "url": "https://www.fujisan-climb.jp/en/",
+            "site": "富士山登山オフィシャルサイト",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Comparison of Routes",
+            "url": "https://www.fujisan-climb.jp/comparison-of-routes",
+            "site": "富士山登山オフィシャルサイト",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "富士山登山オフィシャルサイト トップ",
+            "url": "https://www.fujisan-climb.jp/",
+            "site": "富士山登山オフィシャルサイト",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "よくある質問（FAQ）",
+            "url": "https://www.fujisan-climb.jp/faq/",
+            "site": "富士山登山オフィシャルサイト",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "山梨県 富士山総合対策",
+            "url": "https://www.pref.yamanashi.jp/fujisan/",
+            "site": "山梨県",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "富士山ネット（山梨県富士山保全推進機構）",
+            "url": "https://www.fujisan-net.jp/",
+            "site": "富士山ネット",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mount Fuji",
+            "url": "https://en.wikivoyage.org/wiki/Mount_Fuji",
+            "site": "Wikivoyage",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "以富士山官方登山信息站（fujisan-climb.jp）与山梨县官网为准：2026季7/1–9/10、通行料4,000日元、五合目闸门14:00–次日3:00、单日4,000人上限。距离用官方吉田路线数据（上6.8km＋下7km＝13.8km），与部分攻略「单程13km」口径不同，已在 note 说明。",
+        "crowdLevel": "packed",
+        "crowdNote": "吉田路线是四条路线中最拥挤的，开山期周末与御来光时段五合目以上常排队；2026年起有单日4,000人上限与夜间闸门管制。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.acclimatizationDays": "medium",
+          "logistics.lightPackPossible": "medium",
+          "access.driveHoursFromCity": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "yushan-main-peak",
+      "name": "玉山主峰",
+      "aliases": [
+        "Yushan Main Peak",
+        "玉山主峰線",
+        "玉山",
+        "Mt. Jade",
+        "排雲山莊"
+      ],
+      "location": {
+        "regionGroup": "台湾",
+        "province": "台湾·南投县",
+        "area": "玉山國家公園·塔塔加—排雲山莊—玉山主峰",
+        "startPoint": "塔塔加登山口（玉山登山口，約2,610m）",
+        "endPoint": "玉山主峰（3,952m）"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "東北亞最高峰的传统路线，塔塔加经排雲山莊登顶，单程10.9公里。"
+      },
+      "intensity": {
+        "distanceKm": 21.8,
+        "totalAscentM": 1342,
+        "totalDescentM": 1342,
+        "daysMin": 2,
+        "daysMax": 2,
+        "maxAltitudeM": 3952,
+        "difficulty": 3,
+        "difficultyRationale": "两天往返21.8公里、净爬升约1,342米，路况良好但海拔近4,000米；主要难点是高山反应与排雲床位抽籤，而非技术地形。",
+        "acclimatizationDays": 1
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 3402,
+          "maxAltM": 3402,
+          "distanceKm": 8.5,
+          "ascentM": 792,
+          "campName": "排雲山莊",
+          "note": "塔塔加登山口8.5K至排雲山莊，沿途缓上，宿排雲以适应海拔。"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": 3952,
+          "distanceKm": 10.9,
+          "ascentM": 550,
+          "campName": null,
+          "note": "排雲山莊2K至玉山主峰，原路下山8.5K返回塔塔加登山口。"
+        }
+      ],
+      "season": {
+        "bestMonths": [],
+        "okMonths": [],
+        "closedMonths": [],
+        "note": "玉山國家公園未公布「最佳月份」；冬季（约12月中旬–3月）为雪季，需雪地经验与装备并另附雪訓證明。夏季午后雷阵雨与台风季（7–9月）需留意天气预报。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "入園許可證",
+          "排雲山莊床位抽籤"
+        ],
+        "how": "於「臺灣國家公園入園入山線上申請服務網」（hike.taiwan.gov.tw）提出玉山線2天入園申請，並同時申請排雲山莊床位；床位以抽籤決定，中籤後3日內繳費。外籍人士有排雲保留名額（入園前35天至4個月）。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "入園許可證",
+            "mandatory": true,
+            "free": true,
+            "cost": "免費",
+            "where": "臺灣國家公園入園入山線上申請服務網（hike.taiwan.gov.tw）",
+            "leadTime": "預定入園日前5天至前2個月提出；須抽籤路線應於前2個月提出",
+            "materials": [
+              "身分證或護照",
+              "行程計畫",
+              "隊員基本資料"
+            ],
+            "ageLimit": null,
+            "note": "入園證免費，但須與排雲床位一併規劃；外籍提前名額為入園前35天至4個月。",
+            "sourceUrl": "https://hike.taiwan.gov.tw/news_7_1.aspx?ID=1147"
+          },
+          {
+            "name": "排雲山莊床位抽籤",
+            "mandatory": true,
+            "free": false,
+            "cost": "每人每宿 NT$480（現行）；官方2026年10月表示擬調漲為平日NT$1,000、假日NT$1,500，尚未實施",
+            "where": "hike.taiwan.gov.tw 排雲山莊申請",
+            "leadTime": "住宿日前2個月抽籤（例：5月15日住宿→4月15日15:00抽籤），中籤後3日內繳費",
+            "materials": [
+              "入園申請資料",
+              "繳費工具"
+            ],
+            "ageLimit": null,
+            "note": "週末中籤率常低至個位數；抽籤後1小時系統重新開放申請。",
+            "sourceUrl": "https://hike.taiwan.gov.tw/news_7_1.aspx?ID=2844"
+          },
+          {
+            "name": "雪季雪地裝備與經驗",
+            "mandatory": false,
+            "free": true,
+            "cost": null,
+            "where": "入園申請時檢附證明",
+            "leadTime": "雪季約12月中旬–3月",
+            "materials": [
+              "雪訓證明",
+              "冰爪",
+              "冰斧",
+              "保暖裝備"
+            ],
+            "ageLimit": null,
+            "note": "雪季期間須具雪地經驗與裝備，隊伍1–6人；未具備者不宜於雪季攀登。",
+            "sourceUrl": "https://hike.taiwan.gov.tw/nationpark/manasystem/news/files/news/484d6ec8-23ca-42fb-8fb0-78a067b31dfb.pdf"
+          }
+        ],
+        "status": "open",
+        "statusNote": "截至2026-11-21，玉山線入園申請系統仍開放受理2天行程（塔塔加—玉山線—塔塔加），未見封閉公告；雪季約12月中旬開始，屆時須附加雪地證明。",
+        "statusSourceUrl": "https://hike.taiwan.gov.tw/apply_1.aspx?searchOrg=c951cdcd-b75a-46b9-8002-8ef952ec95fd",
+        "note": "排雲山莊床位是唯一的中途住宿，抽籤未中則無法以2天行程攀登；單日往返需另申請「玉山線單日往返」且體能要求高。"
+      },
+      "windows": [
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 12,
+            "fromDay": 15,
+            "toMonth": 3,
+            "toDay": 31
+          },
+          "reason": "雪季（約12月中旬至3月）步道結冰積雪，須具雪訓證明與雪地裝備，隊伍限1–6人。",
+          "sourceUrl": "https://hike.taiwan.gov.tw/nationpark/manasystem/news/files/news/484d6ec8-23ca-42fb-8fb0-78a067b31dfb.pdf",
+          "scope": "玉山主峰線（塔塔加—排雲—主峰）"
+        }
+      ],
+      "access": {
+        "nearestCity": "嘉義市",
+        "nearestAirport": "嘉義機場（CYI）／台中清泉崗（RMQ）",
+        "driveHoursFromCity": 3.0,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "自嘉義經阿里山公路至塔塔加約3小時；或從南投水里經新中橫公路進入。大眾運輸可搭台灣好行阿里山線至阿里山，再轉計程車／包車至塔塔加登山口。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "排雲山莊",
+            "altitudeM": 3402,
+            "water": "山莊有蓄水，缺水期須節約；登山口可先補水",
+            "condition": "通鋪床位，需抽籤；供餐需事先預訂",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "塔塔加遊客中心有簡易販賣；排雲山莊供餐需預訂，沿途無商店。",
+        "waterSources": "塔塔加登山口可補水；排雲山莊蓄水有限，乾季須自背飲水。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "天候不佳或高山症發作時，由排雲山莊原路折返塔塔加",
+          "主峰前碎石坡段可隨時折返，不勉強登頂"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "高山症與失溫是主要風險；排雲山莊有管理員與無線電，山區救援由玉山國家公園管理處與空勤總隊執行。",
+        "satelliteRequired": false,
+        "signalCoverage": "塔塔加與排雲山莊有手機訊號，主峰步道多處無訊號。"
+      },
+      "experience": {
+        "highlights": [
+          "東北亞最高峰主峰石碑",
+          "排雲山莊夕陽與雲海",
+          "玉山圓柏與高山碎石坡景觀"
+        ],
+        "photographySpots": [
+          "主峰日出",
+          "排雲山莊前雲海",
+          "主峰碎石坡"
+        ],
+        "gearEssential": [
+          "保暖層",
+          "雨具",
+          "頭燈",
+          "登山杖",
+          "行動糧",
+          "保溫瓶",
+          "雪季另備冰爪與冰斧"
+        ],
+        "suitableFor": [
+          "有兩天高山行程經驗者",
+          "想完成東北亞最高峰者",
+          "高山攝影"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "玉山主峰線（單登玉山主峰）",
+            "url": "https://www.ysnp.gov.tw/Trail/7fa5c242-df1a-4a8e-bcab-32dc55b1f7b6?Tab=6",
+            "site": "玉山國家公園管理處",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "玉山國家公園全球資訊網",
+            "url": "https://www.ysnp.gov.tw/",
+            "site": "玉山國家公園管理處",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "入園申請—玉山線",
+            "url": "https://hike.taiwan.gov.tw/apply_1.aspx?searchOrg=c951cdcd-b75a-46b9-8002-8ef952ec95fd",
+            "site": "臺灣國家公園入園入山線上申請服務網",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "排雲山莊抽籤作業說明",
+            "url": "https://hike.taiwan.gov.tw/news_7_1.aspx?ID=2844",
+            "site": "臺灣國家公園入園入山線上申請服務網",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "入園申請期限說明",
+            "url": "https://hike.taiwan.gov.tw/news_7_1.aspx?ID=1147",
+            "site": "臺灣國家公園入園入山線上申請服務網",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "排雲山莊使用規費收費標準",
+            "url": "https://hike.taiwan.gov.tw/news_7_1.aspx?ID=1145",
+            "site": "臺灣國家公園入園入山線上申請服務網",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "玉山雪季申請與裝備規定",
+            "url": "https://hike.taiwan.gov.tw/nationpark/manasystem/news/files/news/484d6ec8-23ca-42fb-8fb0-78a067b31dfb.pdf",
+            "site": "臺灣國家公園入園入山線上申請服務網",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "玉山排雲山莊擬調漲住宿費",
+            "url": "https://www.chinatimes.com/realtimenews/20261019002134-260405",
+            "site": "中時新聞網",
+            "type": "攻略集合站",
+            "publishedAt": "2026-10-19",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "排雲山莊抽籤結果公告",
+            "url": "https://hike.taiwan.gov.tw/bed_3.aspx",
+            "site": "臺灣國家公園入園入山線上申請服務網",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "官方行程口徑為第一天塔塔加8.5K至排雲、第二天排雲2K至主峰後下山10.9K，單程合計10.9km（往返21.8km）；部分攻略稱單程10–12km，取官方數字。排雲費用現行為每人每宿NT$480，2026-10新聞稱擬調漲至平日1,000／假日1,500但尚未實施，故仍採480並註明。 主峰3,952m、排雲山莊3,402m、塔塔加約2,610m為通用標高；玉山官方步道頁以圖文呈現，未在抓取到的正文中列出，故海拔欄位標為 medium。",
+        "crowdLevel": "many",
+        "crowdNote": "排雲山莊床位週末與連假中籤率常低至個位數；主峰日出時段山頂人多，需排隊拍照。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.maxAltitudeM": "medium",
+          "intensity.totalAscentM": "medium",
+          "altitudeProfile": "medium",
+          "access.driveHoursFromCity": "low",
+          "safety.nearestHospital": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "jeju-olle-trail",
+      "name": "济州偶来小路",
+      "aliases": [
+        "Jeju Olle Trail",
+        "제주올레",
+        "济州偶来",
+        "Olle Trail"
+      ],
+      "location": {
+        "regionGroup": "韩国",
+        "province": "韩国·济州特别自治道",
+        "area": "济州岛全岛海岸与村落（27条路线）",
+        "startPoint": "济州岛各路线起点（第1段始兴里等）",
+        "endPoint": "环岛及离岛支线终点"
+      },
+      "trail": {
+        "type": "多点进出",
+        "summary": "环济州岛的海岸徒步网络，27条路线共437公里，可分段走也可全程串联。"
+      },
+      "intensity": {
+        "distanceKm": 437.0,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 25,
+        "daysMax": 30,
+        "maxAltitudeM": null,
+        "difficulty": 2,
+        "difficultyRationale": "全程437公里、27段，多为海岸步道、村道与丘陵小径，单日爬升不大；主要挑战是连续多日的行程安排、天气与住宿，而非技术难度。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [],
+        "okMonths": [],
+        "closedMonths": [],
+        "note": "官方未公布「最佳月份」；全线为低海拔海岸与村道，全年可走。7–9月为台风与降雨集中期，海岸段可能临时封闭；冬季海风大，需防风保暖。"
+      },
+      "permit": {
+        "required": false,
+        "types": [
+          "Olle Passport（可选）"
+        ],
+        "how": "无需入山许可或预约；若想集章与申请完成证书，可购买纸质Olle Passport（₩20,000）或使用免费手机App护照。",
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "Olle Passport（可选）",
+            "mandatory": false,
+            "free": false,
+            "cost": "₩20,000（纸质）；手机App护照免费",
+            "where": "各路线起点资讯站或线上",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "非强制，仅用于集章与完成证书；不购买也可全程徒步。",
+            "sourceUrl": "https://seoulscope.com/jeju-olle-trail-hiking-guide/"
+          }
+        ],
+        "status": "open",
+        "statusNote": "公共步道全年开放，无需许可；2026-11-21 未查到全线封闭公告。台风或强风时个别海岸段可能临时管制。",
+        "statusSourceUrl": "https://jejuolle.org/",
+        "note": "偶来小路是分段式步道，多数人一次走1–3段；全程走完通常需25–30天。"
+      },
+      "windows": [],
+      "access": {
+        "nearestCity": "济州市",
+        "nearestAirport": "济州国际机场（CJU）",
+        "driveHoursFromCity": 0.5,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "机场巴士或租车可达各段起点；多数路段起点与终点都有公交站，适合分段徒步。"
+      },
+      "logistics": {
+        "camps": [],
+        "resupplyPoints": "沿途村庄便利店、餐馆与民宿密集，可每日补给；离岛支线（牛岛、楸子岛）补给较少，需提前准备。",
+        "waterSources": "村庄、便利店与公共饮水点可补水；海岸悬崖段无水源。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "每段终点均有村庄与公交，可随时结束当日行程",
+          "台风或强风时可由海岸段改走内陆村道撤回"
+        ],
+        "nearestHospital": "济州大学医院（济州市）",
+        "rescueNote": "路线整体平缓，主要风险是海岸湿滑、强风与夏季台风；离岛支线救援较慢。",
+        "satelliteRequired": false,
+        "signalCoverage": "大部分路段有手机信号，海岸悬崖与林间较弱。"
+      },
+      "experience": {
+        "highlights": [
+          "火山岩海岸与黑沙滩",
+          "偶来小马标志与集章",
+          "海女文化与渔村",
+          "春季油菜花与秋季芒草"
+        ],
+        "photographySpots": [
+          "城山日出峰海岸段",
+          "涉地可支",
+          "挟才海水浴场",
+          "离岛楸子岛"
+        ],
+        "gearEssential": [
+          "徒步鞋",
+          "防风外套",
+          "雨具",
+          "防晒",
+          "现金（小店）"
+        ],
+        "suitableFor": [
+          "初次海外徒步",
+          "分段休闲徒步",
+          "摄影",
+          "独自旅行者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "济州偶来官方网站",
+            "url": "https://jejuolle.org/",
+            "site": "济州偶来基金会（사단법인 제주올레）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "济州偶来路线介绍",
+            "url": "https://jejuolle.org/trail",
+            "site": "济州偶来基金会",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "济州偶来小路（中文）",
+            "url": "https://www.visitjeju.net/zh/themtour/view?contentsid=CNTS_200000000011293",
+            "site": "济州特别自治道观光协会（VisitJeju）",
+            "type": "官方公告",
+            "publishedAt": "2021-04-09",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "济州偶来小路（英文）",
+            "url": "https://www.visitjeju.net/en/themtour/view?contentsid=CNTS_200000000011293",
+            "site": "济州特别自治道观光协会（VisitJeju）",
+            "type": "官方公告",
+            "publishedAt": "2021-04-09",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "제주올레 437km 27개 코스로 확대",
+            "url": "https://www.kctvjeju.com/kctvjeju/news/view.kctv?article=k187209",
+            "site": "KCTV 제주방송",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Jeju Olle Trail Hiking Guide: All 27 Routes, Costs & What to Know",
+            "url": "https://seoulscope.com/jeju-olle-trail-hiking-guide/",
+            "site": "Seoul Scope",
+            "type": "攻略集合站",
+            "publishedAt": "2026-09-18",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "ASEAN-Korea Olle route designated to showcase strengthening relations",
+            "url": "https://www.koreatimes.co.kr/foreignaffairs/20241111/asean-korea-olle-route-designated-to-showcase-strengthening-relations",
+            "site": "The Korea Times",
+            "type": "攻略集合站",
+            "publishedAt": "2024-11-11",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "济州特别自治道官方网站",
+            "url": "https://www.jeju.go.kr/",
+            "site": "济州特别自治道",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "官方旧口径为425km／26条路线（VisitJeju，页面日期2021-04-09）；2026年新增楸子岛18-2号路线后，KCTV与攻略站均称437km／27条（21条主环线＋6条支线）。本条目采用437km／27段。全程天数25–30天为按437km、日均约16km推算，非官方规定，已在 note 注明。 另：官方逐段里程表27段相加约402.8km，与公布的437km不一致；437取官方公布的全网络总里程，差额可能来自支线/绕行未计入逐段表。",
+        "crowdLevel": "moderate",
+        "crowdNote": "偶来小路整体不拥挤，第1段与城山日出峰附近较热门；离岛支线人少。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "medium",
+          "intensity.daysMin": "low",
+          "intensity.daysMax": "low",
+          "season.bestMonths": "low",
+          "safety.nearestHospital": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "mount-kinabalu",
+      "name": "京那巴鲁山",
+      "aliases": [
+        "Mount Kinabalu",
+        "Gunung Kinabalu",
+        "神山",
+        "Low's Peak",
+        "京那巴鲁"
+      ],
+      "location": {
+        "regionGroup": "东南亚",
+        "province": "马来西亚·沙巴",
+        "area": "京那巴鲁公园（Kinabalu Park）·Timpohon Gate—Panalaban—Low's Peak",
+        "startPoint": "Timpohon Gate（1,866m）",
+        "endPoint": "Low's Peak（4,095.2m）"
+      },
+      "trail": {
+        "type": "往返",
+        "summary": "东南亚最高峰之一，Timpohon路线两天一夜登顶，须聘注册山导并抢山屋配额。"
+      },
+      "intensity": {
+        "distanceKm": 17.4,
+        "totalAscentM": 2229,
+        "totalDescentM": 2229,
+        "daysMin": 2,
+        "daysMax": 3,
+        "maxAltitudeM": 4095,
+        "difficulty": 4,
+        "difficultyRationale": "两天往返约17.4公里、爬升约2,229米，第一天连续石阶上升1,400余米，第二天凌晨摸黑冲顶；海拔与体力要求高，但无技术攀登。",
+        "acclimatizationDays": 1
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 3272,
+          "maxAltM": 3272,
+          "distanceKm": 6.0,
+          "ascentM": 1406,
+          "campName": "Panalaban 山屋",
+          "note": "Timpohon Gate（1,866m）至Panalaban（3,272m）约6公里，石阶与土路，需4–6小时。"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": 4095,
+          "distanceKm": 11.4,
+          "ascentM": 823,
+          "campName": null,
+          "note": "02:00–03:30出发冲顶，约2.72公里；05:30前须到Sayat-Sayat检查站，日出后原路下撤回Timpohon Gate。"
+        }
+      ],
+      "season": {
+        "bestMonths": [],
+        "okMonths": [],
+        "closedMonths": [],
+        "note": "沙巴无真正的封山季，全年可登；10–1月降雨较多，山区午后雷暴常见。官方未公布「最佳月份」，商业行程多推荐3–9月。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "登山许可",
+          "山屋套餐（Panalaban）",
+          "注册山导",
+          "保险"
+        ],
+        "how": "通过Sabah Parks线上系统预订登山许可与Panalaban山屋套餐（含住宿、3餐、许可与保险），名额先到先得；抵达公园总部登记后分配注册山导，山导费现金另付。",
+        "guideRequired": "required",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "登山许可（Climbing Permit）",
+            "mandatory": true,
+            "free": false,
+            "cost": "国际成人 RM400；马来西亚成人 RM100（17岁以下 RM50）",
+            "where": "Sabah Parks 线上预订系统",
+            "leadTime": "2026季于2025-12-01 01:00开放；热门日期建议提前3–6个月",
+            "materials": [
+              "护照或身份证",
+              "山屋套餐确认单"
+            ],
+            "ageLimit": null,
+            "note": "许可与山屋套餐绑定；无确认名额不得上山。",
+            "sourceUrl": "https://sabahparks.org.my/index.php/services/mount-kinabalu-climbing"
+          },
+          {
+            "name": "Panalaban 山屋套餐",
+            "mandatory": true,
+            "free": false,
+            "cost": "国际成人 RM1,043.25（含7%服务费）；马来西亚成人 RM722.25；含住宿、3餐、许可与保险",
+            "where": "Sabah Parks 线上预订系统",
+            "leadTime": "与许可同时预订；Panalaban房间很快售罄",
+            "materials": [],
+            "ageLimit": null,
+            "note": "官方列Lemaing 20人/日、Panalaban 30人/日的套餐配额；商业网站另称全山每日163–165个许可。",
+            "sourceUrl": "https://sabahparks.org.my/index.php/services/mount-kinabalu-climbing"
+          },
+          {
+            "name": "注册山导",
+            "mandatory": true,
+            "free": false,
+            "cost": "费用未在官网公布，现金另付",
+            "where": "抵达公园总部后分配（07:00–10:30登记）",
+            "leadTime": "登山当日安排",
+            "materials": [],
+            "ageLimit": null,
+            "note": "园方规定必须聘注册山导；1名山导最多带5名16岁以上或2名16岁以下队员。",
+            "sourceUrl": "https://sabahparks.org.my/index.php/kinabalu-park/mount-kinabalu"
+          },
+          {
+            "name": "保险",
+            "mandatory": true,
+            "free": false,
+            "cost": "RM10",
+            "where": "随许可一并购买",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "Sabah Parks 套餐内列明的强制性保险。",
+            "sourceUrl": "https://sabahparks.org.my/index.php/services/mount-kinabalu-climbing"
+          }
+        ],
+        "status": "open",
+        "statusNote": "2026登山季正常开放，截至2026-11-21未见封闭公告；2027季预订截至2026-09-19尚未开放，开放后仅限线上预订。",
+        "statusSourceUrl": "https://sabahparks.org.my/index.php/services/mount-kinabalu-climbing",
+        "note": "山屋与许可名额是最大瓶颈，热门日期常在开放预订后数小时内售罄；未订到名额者无法登山。"
+      },
+      "windows": [],
+      "access": {
+        "nearestCity": "亚庇（Kota Kinabalu）",
+        "nearestAirport": "亚庇国际机场（BKI）",
+        "driveHoursFromCity": 2.0,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "京那巴鲁公园距亚庇约90公里，车程约2小时；可包车、租车或参加含接送的商业行程。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Panalaban 山屋",
+            "altitudeM": 3272,
+            "water": "山屋供水，另有付费瓶装水",
+            "condition": "通铺，含3餐；需套餐预订",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "公园总部有餐厅与商店；山上仅Panalaban山屋供餐，无商店。",
+        "waterSources": "Timpohon沿途有集水站（需处理）；Panalaban山屋可补水。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "体力不支或天气转坏时，由Panalaban原路返回Timpohon Gate",
+          "山顶段由山导判断是否继续，Sayat-Sayat检查站为最后折返点"
+        ],
+        "nearestHospital": "亚庇伊丽莎白女王医院（Queen Elizabeth Hospital）",
+        "rescueNote": "主要风险为高山反应、失温与湿滑石阶；山导与公园救援队负责山上救援，直升机后送需天气配合。",
+        "satelliteRequired": false,
+        "signalCoverage": "Timpohon至Panalaban大部分有信号，山顶段较弱。"
+      },
+      "experience": {
+        "highlights": [
+          "Low's Peak 日出与云海",
+          "Panalaban 山屋星空",
+          "高山猪笼草与花岗岩山体"
+        ],
+        "photographySpots": [
+          "Low's Peak 日出",
+          "Panalaban 山脊",
+          "Timpohon 雨林段"
+        ],
+        "gearEssential": [
+          "登山鞋",
+          "保暖层",
+          "防水外套",
+          "头灯",
+          "手套与帽子",
+          "现金（山导与背夫费）"
+        ],
+        "suitableFor": [
+          "有两天徒步经验者",
+          "想登东南亚最高峰者",
+          "高海拔摄影"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mount Kinabalu Climbing（许可与套餐）",
+            "url": "https://sabahparks.org.my/index.php/services/mount-kinabalu-climbing",
+            "site": "Sabah Parks",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mount Kinabalu（园方介绍）",
+            "url": "https://sabahparks.org.my/index.php/kinabalu-park/mount-kinabalu",
+            "site": "Sabah Parks",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mount Kinabalu",
+            "url": "https://www.sabahtourism.com/destination/mount-kinabalu/",
+            "site": "Sabah Tourism Board",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mount Kinabalu Climb Centre",
+            "url": "https://www.mountkinabalu.com/",
+            "site": "Amazing Borneo（商业预订平台）",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mount Kinabalu FAQ（8.72km 与配额）",
+            "url": "https://www.mountkinabalu.com/faq",
+            "site": "Amazing Borneo（商业预订平台）",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "2D1N Mount Kinabalu Climb",
+            "url": "https://www.amazingborneo.com/index.php/package/2d1n-mount-kinabalu-climb/print",
+            "site": "Amazing Borneo",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mount Kinabalu",
+            "url": "https://en.wikivoyage.org/wiki/Mount_Kinabalu",
+            "site": "Wikivoyage",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Kinabalu Park（京那巴鲁公园）",
+            "url": "https://sabahparks.org.my/index.php/kinabalu-park",
+            "site": "Sabah Parks",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "里程采8.72km单程（商业预订平台FAQ与Wikivoyage一致），往返17.4km；Sabah Parks网页未列总里程。配额存在冲突：Sabah Parks列Lemaing 20人/日、Panalaban 30人/日，Sabah Tourism称165人/日，商业平台称163人/日——本条目以Sabah Parks的分项配额为准，并在note保留其他口径。",
+        "crowdLevel": "many",
+        "crowdNote": "Panalaban山屋与许可名额常年紧张，3–9月与马来西亚公共假期最抢手。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.distanceKm": "medium",
+          "permit.requirements": "medium",
+          "logistics.lightPackPossible": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "mount-rinjani",
+      "name": "林贾尼火山",
+      "aliases": [
+        "Mount Rinjani",
+        "Gunung Rinjani",
+        "Rinjani",
+        "林贾尼"
+      ],
+      "location": {
+        "regionGroup": "东南亚",
+        "province": "印尼·西努沙登加拉",
+        "area": "龙目岛·林贾尼国家公园（Gunung Rinjani National Park）",
+        "startPoint": "Sembalun 村（约1,156m）",
+        "endPoint": "Senaru 村（约600m）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "龙目岛火山穿越，经火山口湖与冲顶3,726米，2–3天，必须跟注册向导。"
+      },
+      "intensity": {
+        "distanceKm": 25.0,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 2,
+        "daysMax": 3,
+        "maxAltitudeM": 3726,
+        "difficulty": 4,
+        "difficultyRationale": "2–3天穿越约25公里，累计爬升超过2,500米，冲顶段为松软火山灰坡，暴露且无遮蔽；主要挑战是体力、低温与落石，技术难度不高。",
+        "acclimatizationDays": 1
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 2639,
+          "maxAltM": 2639,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Plawangan Sembalun 营地",
+          "note": "Sembalun村（约1,156m）起登，上升约1,500m至火山口边缘扎营。"
+        },
+        {
+          "day": 2,
+          "campAltM": 2000,
+          "maxAltM": 3726,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Segara Anak 湖畔",
+          "note": "凌晨冲顶（3,726m），下至火山口湖扎营，可泡温泉。"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": 2641,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": null,
+          "note": "沿Senaru线翻越Plawangan Senaru火山口边缘，下撤至Senaru村。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          4,
+          10,
+          11
+        ],
+        "closedMonths": [
+          1,
+          2,
+          3
+        ],
+        "note": "官方每年雨季（约1–3月）封山：2026年为1月1日–3月31日全线关闭。其余月份可登，4月与11月为过渡期，午后降雨较多。 最佳/次佳月份為商業行程通用建議，官方僅規定1–3月封山，未公布「最佳月份」。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "国家公园门票",
+          "eRinjani 预订",
+          "注册向导"
+        ],
+        "how": "通过官方 eRinjani 系统或注册的登山组织者预订门票与行程；每组至少2人，必须由持证向导带领，向导与背夫须持进入区通行卡。",
+        "guideRequired": "required",
+        "horseRequired": false,
+        "requirements": [
+          {
+            "name": "国家公园门票",
+            "mandatory": true,
+            "free": false,
+            "cost": "印尼籍 Rp5,000／人／天；外籍 Rp150,000／人／天",
+            "where": "eRinjani 线上系统或公园入口",
+            "leadTime": "建议提前预订；可改期1次，最晚H-1",
+            "materials": [
+              "护照或身份证"
+            ],
+            "ageLimit": null,
+            "note": "门票按天计；2026年1月1日–3月31日雨季封山期间不开放。",
+            "sourceUrl": "https://www.rinjaninationalpark.id/frequently-asked-questions"
+          },
+          {
+            "name": "注册向导",
+            "mandatory": true,
+            "free": false,
+            "cost": "费用由各登山组织者报价，官网未公布统一价",
+            "where": "通过注册的 trekking organizer 安排",
+            "leadTime": "建议提前1–2个月预订",
+            "materials": [],
+            "ageLimit": null,
+            "note": "TNGR规定必须使用向导；每组至少2人、禁止独自登山；17岁以下须成人陪同并带家长同意书。",
+            "sourceUrl": "https://travel.detik.com/travel-news/d-8529188/ingat-ke-rinjani-jangan-mendaki-sendirian-minimal-2-orang"
+          },
+          {
+            "name": "向导与背夫通行卡",
+            "mandatory": true,
+            "free": true,
+            "cost": null,
+            "where": "林贾尼国家公园管理处",
+            "leadTime": "由组织者/向导办理",
+            "materials": [],
+            "ageLimit": null,
+            "note": "官方要求向导与背夫必须持有进入区通行卡（kartu pass masuk kawasan）。",
+            "sourceUrl": "https://www.rinjaninationalpark.id/detail/guide-dan-porter-wajib-memiliki-kartu-pass-masuk-kawasan-tn-gunung-rinjani"
+          }
+        ],
+        "status": "open",
+        "statusNote": "2026年雨季封山（1/1–3/31）已结束，截至2026-11-21主线（Sembalun／Senaru）正常开放；Torean线自2026年9月因Setampol山火临时关闭，恢复时间未公布。",
+        "statusSourceUrl": "https://www.rinjaninationalpark.id/",
+        "note": "封山期与Torean线关闭是两件事：主线开放不代表Torean可走，出发前须查公园最新公告。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 1,
+            "fromDay": 1,
+            "toMonth": 3,
+            "toDay": 31
+          },
+          "reason": "雨季封山：官方以安全与生态保护为由，每年1–3月关闭所有登山步道；2026年为1月1日–3月31日。",
+          "sourceUrl": "https://www.rinjaninationalpark.id/detail/pendakian-rinjani-ditutup-demi-keselamatan-dan-kelestarian",
+          "scope": "Senaru、Torean、Sembalun、Timbanuh、Tetebatu、Aik Berik 全部步道"
+        },
+        {
+          "level": "blocked",
+          "span": {
+            "type": "dates",
+            "from": "2026-09-23",
+            "to": null
+          },
+          "reason": "Setampol山火导致Torean登山线临时关闭，截至核实日恢复时间未公布。",
+          "sourceUrl": "https://www.rinjaninationalpark.id/detail/jalur-pendakian-torean-ditutup-sementara",
+          "scope": "Torean线（Senaru侧支线）"
+        }
+      ],
+      "access": {
+        "nearestCity": "Mataram／Sembalun",
+        "nearestAirport": "龙目国际机场（LOP）",
+        "driveHoursFromCity": 2.5,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "从龙目机场或Mataram乘车至Sembalun约2.5–3小时；Senaru方向约2.5小时。登山组织者通常含接送。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Plawangan Sembalun",
+            "altitudeM": 2639,
+            "water": "无水，需背夫携带",
+            "condition": "火山口边缘草地，风大",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Segara Anak 湖畔",
+            "altitudeM": 2000,
+            "water": "湖水需过滤煮沸；有温泉",
+            "condition": "湖畔营地，较避风",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Plawangan Senaru（途经）",
+            "altitudeM": 2641,
+            "water": "无水",
+            "condition": "火山口边缘，仅途经",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "Sembalun与Senaru村有商店；山上无补给，全部由向导与背夫携带。",
+        "waterSources": "火山口湖与部分溪流可取水，需过滤或煮沸；干季水源不稳定。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "体力不支时由Sembalun原路下撤",
+          "经Senaru线下撤（需向导判断路线与天气）"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "主要风险为火山灰坡滑坠、落石、低温与高山反应；山区救援困难，建议购买含直升机后送的保险。",
+        "satelliteRequired": false,
+        "signalCoverage": "大部分路段无手机信号，营地高处偶有。"
+      },
+      "experience": {
+        "highlights": [
+          "Segara Anak 火山口湖",
+          "冲顶日出与龙目岛全景",
+          "湖畔温泉",
+          "火山灰坡与草原景观"
+        ],
+        "photographySpots": [
+          "Plawangan Sembalun 日落",
+          "冲顶日出",
+          "Segara Anak 湖"
+        ],
+        "gearEssential": [
+          "登山鞋",
+          "防风保暖层",
+          "头灯",
+          "手套",
+          "防晒",
+          "过滤水具",
+          "现金"
+        ],
+        "suitableFor": [
+          "有三天徒步经验者",
+          "想挑战火山冲顶者",
+          "摄影"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "林贾尼国家公园官方网站",
+            "url": "https://www.rinjaninationalpark.id/",
+            "site": "TNGR（林贾尼国家公园管理处）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Frequently Asked Questions",
+            "url": "https://www.rinjaninationalpark.id/frequently-asked-questions",
+            "site": "TNGR",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "向导与背夫须持通行卡",
+            "url": "https://www.rinjaninationalpark.id/detail/guide-dan-porter-wajib-memiliki-kartu-pass-masuk-kawasan-tn-gunung-rinjani",
+            "site": "TNGR",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Pendakian Rinjani ditutup demi keselamatan dan kelestarian",
+            "url": "https://www.rinjaninationalpark.id/detail/pendakian-rinjani-ditutup-demi-keselamatan-dan-kelestarian",
+            "site": "TNGR",
+            "type": "景区/管理方",
+            "publishedAt": "2026-01-20",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Jalur pendakian Torean ditutup sementara",
+            "url": "https://www.rinjaninationalpark.id/detail/jalur-pendakian-torean-ditutup-sementara",
+            "site": "TNGR",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Indonesia shuts Rinjani trails early 2026 amid rainy season risks",
+            "url": "https://en.antaranews.com/news/399745/indonesia-shuts-rinjani-trails-early-2026-amid-rainy-season-risks",
+            "site": "Antara News",
+            "type": "攻略集合站",
+            "publishedAt": "2026-01-13",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Jangan mendaki sendirian, minimal 2 orang",
+            "url": "https://travel.detik.com/travel-news/d-8529188/ingat-ke-rinjani-jangan-mendaki-sendirian-minimal-2-orang",
+            "site": "detikTravel",
+            "type": "攻略集合站",
+            "publishedAt": "2026-06-13",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Kebakaran di Gunung Rinjani kawasan Setampol",
+            "url": "https://www.rinjaninationalpark.id/detail/kebakaran-terjadi-di-gunung-rinjani-kawasan-setampol",
+            "site": "TNGR",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mount Rinjani",
+            "url": "https://en.wikivoyage.org/wiki/Mount_Rinjani",
+            "site": "Wikivoyage",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "官方仅公布海拔3,726m、门票与封山安排，未公布总里程；25km为Sembalun上、Senaru下的商业行程通用口径，故 distanceKm 标为低置信。2026年1月1日–3月31日全线封山已结束；Torean线自2026年9月23日因山火另行关闭，恢复时间未公布。",
+        "crowdLevel": "moderate",
+        "crowdNote": "7–9月与公共假期Sembalun线较拥挤，Senaru线与Torean线人少；封山期完全无人。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "low",
+          "intensity.totalAscentM": "low",
+          "altitudeProfile": "medium",
+          "access.driveHoursFromCity": "low",
+          "safety.nearestHospital": "low"
+        },
+        "needsReview": true
+      }
+    }
+  ]
+}

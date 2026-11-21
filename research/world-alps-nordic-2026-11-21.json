@@ -1,0 +1,2402 @@
+{
+  "routes": [
+    {
+      "id": "alta-via-1",
+      "name": "多洛米蒂 Alta Via 1（Dolomites High Route 1）",
+      "aliases": [
+        "Alta Via 1",
+        "Dolomites High Route 1",
+        "AV1",
+        "多洛米蒂高山路线 1 号",
+        "Alta Via delle Dolomiti n. 1"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "意大利",
+        "area": "多洛米蒂（Dolomiti）· 南蒂罗尔/威尼托",
+        "startPoint": "Lago di Braies / Pragser Wildsee（布拉耶斯湖，1,496 m）",
+        "endPoint": "Belluno（贝卢诺，389 m）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "多洛米蒂最经典的南北向高山穿越：12 段、15 座山屋，从布拉耶斯湖走到贝卢诺"
+      },
+      "intensity": {
+        "distanceKm": 125,
+        "totalAscentM": 7300,
+        "totalDescentM": 8400,
+        "daysMin": 9,
+        "daysMax": 12,
+        "maxAltitudeM": 2752,
+        "difficulty": 4,
+        "difficultyRationale": "官方将全线定为 medium to high：12 段里有 EE/EEA 级路段（Stage 11 Pian de Fontana→7° Alpini 有铁索与暴露岩壁），单日最长 15 km、升降常在 800–1,100 m。官方版为 12 天，商业行程普遍压到 9–11 天，压缩后单日强度明显上升，因此按 4 分（而非 3 分）取。",
+        "acclimatizationDays": 1
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 6,
+          "ascentM": 900,
+          "campName": "Rifugio Biella",
+          "note": "Stage 1 Braies→Biella，官方 6 km / +900 / −60 m，全程最短的一天"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 14,
+          "ascentM": 565,
+          "campName": "Rifugio Fanes",
+          "note": "Stage 2 Biella→Fanes / +565 / −830 m"
+        },
+        {
+          "day": 3,
+          "campAltM": 2752,
+          "maxAltM": 2752,
+          "distanceKm": 11,
+          "ascentM": 1070,
+          "campName": "Rifugio Lagazuoi",
+          "note": "Stage 3 Fanes→Lagazuoi；Lagazuoi 山屋 2,752 m 为全线最高点"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 15,
+          "ascentM": 636,
+          "campName": "Rifugio Nuvolau",
+          "note": "Stage 4 Lagazuoi→Nuvolau / +636 / −810 m，全线最长段之一"
+        },
+        {
+          "day": 5,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 11,
+          "ascentM": 260,
+          "campName": "Rifugio Città di Fiume",
+          "note": "Stage 5 Nuvolau→Città di Fiume / +260 / −915 m"
+        },
+        {
+          "day": 6,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 12,
+          "ascentM": 580,
+          "campName": "Palafavera",
+          "note": "Stage 6 经 Rifugio Venezia 到 Palafavera / +580 / −990 m"
+        },
+        {
+          "day": 7,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 14,
+          "ascentM": 850,
+          "campName": "Rifugio Vazzoler",
+          "note": "Stage 7 Palafavera→Coldai→Tissi→Vazzoler / +850 / −650 m"
+        },
+        {
+          "day": 8,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 8,
+          "ascentM": 550,
+          "campName": "Rifugio Carestiato",
+          "note": "Stage 8 Vazzoler→Carestiato / +550 / −430 m"
+        },
+        {
+          "day": 9,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 13,
+          "ascentM": 450,
+          "campName": "Rifugio Sommariva al Pramperét",
+          "note": "Stage 9 Carestiato→Sommariva / +450 / −430 m"
+        },
+        {
+          "day": 10,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 6,
+          "ascentM": 540,
+          "campName": "Rifugio Pian de Fontana",
+          "note": "Stage 10 Sommariva→Pian de Fontana / +540 / −760 m"
+        },
+        {
+          "day": 11,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 7.5,
+          "ascentM": 830,
+          "campName": "Rifugio 7° Alpini",
+          "note": "Stage 11 Pian de Fontana→7° Alpini；官方标注 EE-EEA，含 via ferrata 路段"
+        },
+        {
+          "day": 12,
+          "campAltM": 389,
+          "maxAltM": null,
+          "distanceKm": 12,
+          "ascentM": 100,
+          "campName": "Belluno",
+          "note": "Stage 12 7° Alpini→Case Bortot→Belluno，净下降约 1,620 m 到 389 m"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8
+        ],
+        "okMonths": [
+          6,
+          9
+        ],
+        "closedMonths": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "官方推荐期为 6 月底到 9 月底，山屋开放期 6–9 月；10 月至次年 5 月山屋关闭、高处积雪，不适合按山屋线路走。官方页面未给出逐月封闭日期，closedMonths 为按「山屋开放期 6–9 月」的直接推论。"
+      },
+      "permit": {
+        "required": false,
+        "types": [
+          "山屋床位预订"
+        ],
+        "how": "全线无通行许可或入园费。需要解决的是住宿：15 座山屋 + 1 个 bivouac，旺季（7–8 月）床位紧张，需直接向各山屋或通过预订平台提前订。",
+        "requirements": [
+          {
+            "name": "山屋床位预订",
+            "mandatory": false,
+            "free": false,
+            "cost": null,
+            "where": "各山屋官网 / 多洛米蒂山屋预订平台",
+            "leadTime": "旺季建议提前 2–4 个月",
+            "materials": [],
+            "ageLimit": null,
+            "note": "官方页面明确列出 15 座山屋与 1 个 bivouac，但未规定必须预订；不预订则可能无床位。",
+            "sourceUrl": "https://www.dolomiti.it/en/itineraries/alpine-paths-of-the-dolomites/alpine-path-of-the-dolomites-no-1"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "2026-11-21 核查：无封山、限流或准入管制公告。当前处于山屋关闭的雪季，属常规季节性安排而非管控。",
+        "statusSourceUrl": "https://www.dolomiti.it/en/itineraries/alpine-paths-of-the-dolomites/alpine-path-of-the-dolomites-no-1",
+        "note": "Stage 11 为 EE/EEA 级（铁索、暴露），官方建议具备 via ferrata 经验；Dolomiti Bellunesi 国家公园段（Stage 10–12）另受公园规则约束。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 10,
+            "fromDay": 1,
+            "toMonth": 6,
+            "toDay": 15
+          },
+          "reason": "山屋关闭、高海拔垭口积雪：官方推荐期只到 9 月底，山屋开放期 6–9 月。具体开山日期逐年由各山屋决定，此处为按官方季节描述的区间。",
+          "sourceUrl": "https://www.dolomiti.it/en/itineraries/alpine-paths-of-the-dolomites/alpine-path-of-the-dolomites-no-1",
+          "scope": "全线（山屋体系）"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 15,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "7 月中至 8 月底为意大利假期高峰，山屋与热门段（Lagazuoi、Nuvolau）拥挤，雷暴也多发生在午后。",
+          "sourceUrl": null,
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Dobbiaco（Toblach）/ Cortina d'Ampezzo",
+        "nearestAirport": "Venice Marco Polo (VCE) / Treviso (TSF)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "起点 Lago di Braies 有公交接驳 Dobbiaco；终点 Belluno 有铁路。威尼斯机场到多洛米蒂的车程本次未从官方页面核实，故留空。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Rifugio Biella",
+            "altitudeM": null,
+            "water": "山屋自来水",
+            "condition": "山屋，需预订",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Rifugio Fanes",
+            "altitudeM": null,
+            "water": "山屋自来水",
+            "condition": "山屋，需预订",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Rifugio Lagazuoi",
+            "altitudeM": 2752,
+            "water": "山屋自来水",
+            "condition": "全线最高山屋，缆车可达 Passo Falzarego",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Rifugio Nuvolau",
+            "altitudeM": null,
+            "water": null,
+            "condition": "山屋",
+            "hasLodge": true
+          },
+          {
+            "day": 5,
+            "name": "Rifugio Città di Fiume",
+            "altitudeM": null,
+            "water": null,
+            "condition": "山屋",
+            "hasLodge": true
+          },
+          {
+            "day": 6,
+            "name": "Palafavera",
+            "altitudeM": null,
+            "water": null,
+            "condition": "山谷住宿/营地",
+            "hasLodge": true
+          },
+          {
+            "day": 7,
+            "name": "Rifugio Vazzoler",
+            "altitudeM": null,
+            "water": null,
+            "condition": "山屋",
+            "hasLodge": true
+          },
+          {
+            "day": 8,
+            "name": "Rifugio Carestiato",
+            "altitudeM": null,
+            "water": null,
+            "condition": "山屋",
+            "hasLodge": true
+          },
+          {
+            "day": 9,
+            "name": "Rifugio Sommariva al Pramperét",
+            "altitudeM": null,
+            "water": null,
+            "condition": "山屋",
+            "hasLodge": true
+          },
+          {
+            "day": 10,
+            "name": "Rifugio Pian de Fontana",
+            "altitudeM": null,
+            "water": null,
+            "condition": "山屋",
+            "hasLodge": true
+          },
+          {
+            "day": 11,
+            "name": "Rifugio 7° Alpini",
+            "altitudeM": null,
+            "water": null,
+            "condition": "山屋",
+            "hasLodge": true
+          },
+          {
+            "day": 12,
+            "name": "Belluno",
+            "altitudeM": 389,
+            "water": "城镇",
+            "condition": "城市住宿",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "沿线山屋提供餐食与简单补给（各山屋营业期 6–9 月）；Palafavera、Belluno 为完整补给点。",
+        "waterSources": "山屋自来水可饮；山间溪流与融雪水需过滤。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Lagazuoi 有缆车下到 Passo Falzarego（公路）",
+          "Palafavera、Pian de Fontana 附近有公路与山谷住宿，可分段撤离",
+          "Stage 12 一路下降到 Belluno，沿途村庄可退出"
+        ],
+        "nearestHospital": "Belluno（贝卢诺，线路终点城市）",
+        "rescueNote": "意大利山地救援为 118（部分区已并入 112）；山屋管理员可协助呼叫。Stage 11 的 via ferrata 段坠落风险最高。",
+        "satelliteRequired": false,
+        "signalCoverage": "山屋与垭口附近信号不稳定，深谷常无信号。"
+      },
+      "experience": {
+        "highlights": [
+          "Lagazuoi 2,752 m 与一战隧道遗迹",
+          "Fanes 高原的拉登语村落与高山牧场",
+          "Nuvolau 山顶山屋的 360° 视野",
+          "Belluno 多洛米蒂国家公园的石灰岩壁"
+        ],
+        "photographySpots": [
+          "Lago di Braies 清晨倒影",
+          "Lagazuoi 垭口日出",
+          "Cinque Torri 与 Nuvolau",
+          "Croda da Lago 湖"
+        ],
+        "gearEssential": [
+          "登山杖",
+          "头盔（Stage 11 铁索段）",
+          "via ferrata 套装（如走铁索）",
+          "防风防雨外层",
+          "睡袋内胆"
+        ],
+        "suitableFor": [
+          "有 1 周以上连续徒步经验的徒步者",
+          "能接受 EE 级暴露路段的人",
+          "想住山屋、轻装走长线的徒步者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Dolomites High Route 1: from Lake Braies to Belluno",
+            "url": "https://www.dolomiti.it/en/itineraries/alpine-paths-of-the-dolomites/alpine-path-of-the-dolomites-no-1",
+            "site": "Dolomiti.it（多洛米蒂官方旅游门户）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Alta Via n. 1 – Parco Nazionale Dolomiti Bellunesi",
+            "url": "https://www.dolomitipark.it/visitare-il-parco/itinerari/a-piedi/itinerari-scelti/alta-via-n-1/",
+            "site": "Dolomiti Bellunesi 国家公园",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Rifugio Lagazuoi",
+            "url": "https://www.rifugiolagazuoi.com/en/",
+            "site": "Rifugio Lagazuoi（山屋官网）",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Alta Via 1 Self-Guided Trek",
+            "url": "https://www.altavia1.com/",
+            "site": "Alpenventures UNGUIDED",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Dolomites UNESCO World Heritage",
+            "url": "https://www.dolomitiunesco.info/en/",
+            "site": "Dolomiti UNESCO 基金会",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "South Tyrol – official tourism website",
+            "url": "https://www.suedtirol.info/en/",
+            "site": "Südtirol Marketing",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Club Alpino Italiano",
+            "url": "https://www.cai.it/",
+            "site": "CAI（意大利山岳俱乐部，非营利）",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Cortina d'Ampezzo – Dolomiti.org",
+            "url": "https://www.dolomiti.org/en/",
+            "site": "Cortina 旅游局",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Veneto – The Land of Venice",
+            "url": "https://www.veneto.eu/",
+            "site": "威尼托大区旅游局",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "距离/爬升/分段的官方口径为 125 km、12 段、+7,300/−8,400 m、最高 Lagazuoi 2,752 m（dolomiti.it）。用户 brief 写的「约 120 km、9–11 天」更接近商业行程：官方按 12 段设计，商业团通常把 Stage 5–6 或 11–12 合并压到 9–11 天。本次取 distanceKm=125（官方）、daysMin=9（商业常见下限）、daysMax=12（官方分段数），冲突已在 days 区间与 difficultyRationale 里标明。CAI 为非营利山岳俱乐部，本表按其运营山屋的角色归入「商业俱乐部」，属分类折衷。",
+        "crowdLevel": "many",
+        "crowdNote": "7–8 月山屋基本满员，Lagazuoi、Nuvolau 段日间人流大；6 月与 9 月明显清净。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.daysMin": "medium",
+          "intensity.daysMax": "high",
+          "season.closedMonths": "medium",
+          "access.driveHoursFromCity": "low",
+          "altitudeProfile.campAltM": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "kungsleden",
+      "name": "国王之路（Kungsleden，Abisko–Nikkaluokta 段）",
+      "aliases": [
+        "Kungsleden",
+        "King's Trail",
+        "国王小径",
+        "瑞典国王之路",
+        "Abisko–Nikkaluokta"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "瑞典",
+        "area": "北博滕省·瑞典拉普兰（Abisko / Kebnekaise）",
+        "startPoint": "Abisko（阿比斯库游客站）",
+        "endPoint": "Nikkaluokta（尼卡卢奥克塔）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "瑞典国王之路最热门的 Abisko–Nikkaluokta 段 107 km；全线约 450 km"
+      },
+      "intensity": {
+        "distanceKm": 107,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 5,
+        "daysMax": 7,
+        "maxAltitudeM": null,
+        "difficulty": 3,
+        "difficultyRationale": "★ 口径：distanceKm 与天数取 Abisko–Nikkaluokta 段的官方口径（107 km / 5–7 天），不是全线 450 km（约一个月、分 5 段）——本条目只覆盖最热门的一段，全长已在 trail.summary 与 reviewSummary 标明。地形平缓、无技术路段，沼泽木板路与碎石谷道为主，主要难点是负重与天气：日行 15–20 km、连续 5–7 天，遇雨雪时路面泥泞。官方未给该段最高点，Tjäktja 垭口（约 1,150 m）为常被提到的最高点，但本次未能从官方页面核实该数字，故 maxAltitudeM 留 null。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Abiskojaure 山屋",
+          "note": "Abisko→Abiskojaure；官方分段里程未从页面核实（STF 页面正文由 JS 渲染）"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Alesjaure 山屋",
+          "note": "进入 Vistas/Abisko 高原；山屋间距 10–20 km（Visit Sweden）"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Tjäktja 山屋",
+          "note": "翻越 Tjäktja 垭口，本段最高点；海拔未从官方核实"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Sälka 山屋",
+          "note": "垭口下行至 Sälka 谷地"
+        },
+        {
+          "day": 5,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Singi 山屋",
+          "note": "Singi 为通往 Kebnekaise 的岔路口，STF 有山屋"
+        },
+        {
+          "day": 6,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Kebnekaise fjällstation",
+          "note": "可加登瑞典最高峰 Kebnekaise（2,096 m，往返 1 天）"
+        },
+        {
+          "day": 7,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Nikkaluokta",
+          "note": "出山，巴士接驳 Kiruna"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8
+        ],
+        "okMonths": [
+          6,
+          9
+        ],
+        "closedMonths": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "STF 山屋仅在夏季营业，官方未公布统一开山/封山日期；10 月–5 月为积雪与极夜期，属滑雪季，需完全不同装备与导航能力。6 月与 9 月可能遇残雪与夜间低温。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "山屋床位预订"
+        ],
+        "how": "本段无通行许可要求，但山屋与补给点由 STF 运营，旺季必须提前在 STF 官网预订床位；无预订不保证住宿与餐食。",
+        "requirements": [
+          {
+            "name": "STF 山屋床位预订",
+            "mandatory": false,
+            "free": false,
+            "cost": "按床位/餐食计费，价格见 STF 山屋页",
+            "where": "STF 官网 svenskaturistforeningen.se",
+            "leadTime": "旺季（7–8 月）建议提前数月",
+            "materials": [
+              "信用卡"
+            ],
+            "ageLimit": null,
+            "note": "STF 会员享折扣；部分山屋只收预订客。",
+            "sourceUrl": "https://www.svenskaturistforeningen.se/guider-tips/leder/abisko-nikkaluokta/"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "截至 2026-11-21 无封闭或管控公告；山屋冬季关闭属常规季节性安排，不是临时封控。",
+        "statusSourceUrl": "https://www.svenskaturistforeningen.se/guider-tips/leder/kungsleden/",
+        "note": "全线穿越 Abisko、Stora Sjöfallet、Sarek、Pieljekaise 四个国家公园与 Laponia 世界遗产；部分段落需划船过湖（Abisko–Nikkaluokta 段不涉及）。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 10,
+            "fromDay": 1,
+            "toMonth": 6,
+            "toDay": 15
+          },
+          "reason": "STF 山屋与定期补给关闭、垭口积雪，常规徒步季结束。官方未公布确切开山日，此为据山屋营业期的常年雪季区间。",
+          "sourceUrl": "https://www.svenskaturistforeningen.se/boende/fjallstugor/",
+          "scope": "Abisko–Nikkaluokta 段山屋体系"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 6,
+            "toDay": 20
+          },
+          "reason": "初夏残雪与融雪溪水上涨，木板路下常为积水沼泽；官方建议出发前查询山屋与步道状况。",
+          "sourceUrl": "https://visitsweden.com/where-to-go/northern-sweden/arctic-sweden/kings-trail-kungsleden/",
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Abisko / Kiruna（基律纳）",
+        "nearestAirport": "Kiruna Airport (KRN)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Stockholm 乘 SJ 夜车可直达 Abisko；Kiruna 机场转火车或巴士约 1.5 小时（Visit Sweden）。Nikkaluokta 端有巴士回 Kiruna。自驾车程未核实。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Abiskojaure 山屋",
+            "altitudeM": null,
+            "water": "湖水/溪水，需煮沸",
+            "condition": "STF 山屋，床位与厨房",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Alesjaure 山屋",
+            "altitudeM": null,
+            "water": "溪水",
+            "condition": "STF 山屋，规模较大",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Tjäktja 山屋",
+            "altitudeM": null,
+            "water": "溪水",
+            "condition": "STF 山屋，较小，垭口下方",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Sälka 山屋",
+            "altitudeM": null,
+            "water": "溪水",
+            "condition": "STF 山屋",
+            "hasLodge": true
+          },
+          {
+            "day": 5,
+            "name": "Singi 山屋",
+            "altitudeM": null,
+            "water": "溪水",
+            "condition": "STF 山屋，Kebnekaise 岔路口",
+            "hasLodge": true
+          },
+          {
+            "day": 6,
+            "name": "Kebnekaise fjällstation",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "STF 山地站，可加登 Kebnekaise",
+            "hasLodge": true
+          },
+          {
+            "day": 7,
+            "name": "Nikkaluokta",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "出山点，有巴士与餐厅",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "STF 山屋有小卖部（食品、燃气），但选择有限且价高；Kebnekaise fjällstation 补给最全。Kvikkjokk–Ammarnäs 段无 STF 山屋，本段不受影响。",
+        "waterSources": "溪流与湖泊水普遍可饮，仍建议过滤或煮沸；山屋有自来水。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "多数山屋有无线电/电话，可联系 STF 与救援部门",
+          "Kebnekaise fjällstation 有公路接驳至 Nikkaluokta",
+          "Singi 可经 Kungsleden 南段或原路撤回 Abisko"
+        ],
+        "nearestHospital": "Kiruna（基律纳医院）",
+        "rescueNote": "瑞典山区救援由警署协调，紧急电话 112；山屋管理员可协助联络。主要风险为失温、涉水与天气突变，而非技术难度。",
+        "satelliteRequired": false,
+        "signalCoverage": "大部分路段无手机信号，山屋附近偶有；建议带离线地图与备用电源。"
+      },
+      "experience": {
+        "highlights": [
+          "Lapporten U 形山谷的经典视角",
+          "Tjäktja 垭口的开阔高原",
+          "可加登瑞典最高峰 Kebnekaise（2,096 m）",
+          "Laponia 世界遗产与萨米人放牧地"
+        ],
+        "photographySpots": [
+          "Abisko 的 Lapporten 山口",
+          "Tjäktja 垭口",
+          "Alesjaure 湖群",
+          "Kebnekaise 山麓"
+        ],
+        "gearEssential": [
+          "防水徒步鞋（沼泽与涉水）",
+          "防蚊头网（6–7 月）",
+          "保暖中层与防风外层",
+          "睡袋内胆（山屋）",
+          "现金/卡（山屋小卖部）"
+        ],
+        "suitableFor": [
+          "首次尝试多日山屋徒步的人",
+          "想轻装走长线、每晚有床的徒步者",
+          "能接受多变天气与泥泞路面的徒步者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Kungsleden – the King's Trail in Swedish Lapland",
+            "url": "https://visitsweden.com/where-to-go/northern-sweden/arctic-sweden/kings-trail-kungsleden/",
+            "site": "Visit Sweden（瑞典国家旅游局）",
+            "type": "官方公告",
+            "publishedAt": "2026-03-13",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Kungsleden Abisko–Nikkaluokta: 107 km på 5–7 dagar",
+            "url": "https://www.svenskaturistforeningen.se/guider-tips/leder/abisko-nikkaluokta/",
+            "site": "Svenska Turistföreningen (STF)",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Vandra Kungsleden – etapper, karta och svårighetsgrad",
+            "url": "https://www.svenskaturistforeningen.se/guider-tips/leder/kungsleden/",
+            "site": "Svenska Turistföreningen (STF)",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "STF Abisko fjällstuga",
+            "url": "https://www.svenskaturistforeningen.se/boende/fjallstuga/abisko/",
+            "site": "Svenska Turistföreningen (STF)",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "STF Singi fjällstuga",
+            "url": "https://www.svenskaturistforeningen.se/boende/fjallstuga/singi/",
+            "site": "Svenska Turistföreningen (STF)",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "STF fjällstugor（山屋总览）",
+            "url": "https://www.svenskaturistforeningen.se/boende/fjallstugor/",
+            "site": "Svenska Turistföreningen (STF)",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Länsstyrelsen Norrbotten",
+            "url": "https://www.lansstyrelsen.se/norrbotten/",
+            "site": "瑞典北博滕省行政委员会",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Kiruna Lappland",
+            "url": "https://www.kirunalapland.se/",
+            "site": "Kiruna Lappland 旅游局",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Naturvårdsverket（瑞典环境保护署）",
+            "url": "https://www.naturvardsverket.se/",
+            "site": "Naturvårdsverket",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "SJ（瑞典国铁）",
+            "url": "https://www.sj.se/",
+            "site": "SJ AB",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "★ 口径说明：Kungsleden 全长「more than 450 kilometres」（Visit Sweden，约 450 km，分 5 段，全程约一个月）；本条目取最热门的 Abisko–Nikkaluokta 段，官方口径 107 km / 5–7 天（Visit Sweden 与 STF 页面标题一致），故 distanceKm=107、daysMin=5、daysMax=7，不代表全线。用户 brief 的「全长约 440 km」与官方「450 km 以上」不符，本文以 Visit Sweden 为准并在 trail.summary 中写明全长。爬升、最高点、逐日里程均未从官方页面取得（STF 正文由 JS 渲染），故留 null，不用游记数字补。",
+        "crowdLevel": "many",
+        "crowdNote": "7–8 月 Abisko–Nikkaluokta 段是全线最挤的一段，山屋常满；6 月与 9 月人少但天气更不稳。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.totalAscentM": "low",
+          "intensity.maxAltitudeM": "low",
+          "altitudeProfile": "low",
+          "season.bestMonths": "medium",
+          "windows": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "laugavegur",
+      "name": "劳加维格步道（Laugavegur，Landmannalaugar–Þórsmörk）",
+      "aliases": [
+        "Laugavegur",
+        "Laugavegurinn",
+        "劳加维格",
+        "兰德曼纳劳卡步道"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "冰岛",
+        "area": "南部高地·Fjallabak 自然保护区（Rangárþing ytra）",
+        "startPoint": "Landmannalaugar（兰德曼纳劳卡）",
+        "endPoint": "Þórsmörk（索尔斯莫克）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "冰岛最著名的 4 天高地步道：从兰德曼纳劳卡到索尔斯莫克，火山与冰川"
+      },
+      "intensity": {
+        "distanceKm": 54,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 4,
+        "daysMax": 6,
+        "maxAltitudeM": 1100,
+        "difficulty": 3,
+        "difficultyRationale": "无技术路段，但需在 4–6 天内承受火山黑砂、冰岛苔原与 3 处必须蹚水的河流；天气可在数小时内从晴转暴风雪，官方称恶劣天气时山屋管理员可禁止出发。maxAltitudeM 取 Hrafntinnusker 山屋的 1,100 m（FÍ 官方页面给出的海拔），全线最高点官方未单列。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 1100,
+          "maxAltM": null,
+          "distanceKm": 12,
+          "ascentM": null,
+          "campName": "Hrafntinnusker 山屋",
+          "note": "Landmannalaugar 出发，经 Laugahraun 熔岩原与 Brennisteinsalda；山屋海拔 1,100 m（FÍ）"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 12,
+          "ascentM": null,
+          "campName": "Álftavatn 山屋",
+          "note": "经 Hrafntinnusker 荒原下到 Álftavatn 湖；官方 4 天分段的第 2 天"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Emstrur 山屋",
+          "note": "渡河段（官方称须蹚水过 3 条河），进入 Mýrdalssandur 黑砂"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Þórsmörk",
+          "note": "出山；Þórsmörk 有巴士与游客中心（分段里程官方 4 天口径为 15 km，本次未逐段核实）"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8
+        ],
+        "okMonths": [
+          6,
+          9
+        ],
+        "closedMonths": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          10,
+          11,
+          12
+        ],
+        "note": "FÍ 官方开放期为 6 月 25 日–9 月 15 日（山屋与营地），最可靠的是 7–8 月；9 月 16 日后山屋关闭上锁，步道进入雪季。6 月下旬可能仍有残雪与融水上涨。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "山屋/营地预订",
+          "Landmannalaugar 停车预约"
+        ],
+        "how": "步道本身无通行许可，但沿线山屋与营地由 FÍ 运营，必须提前在 FÍ 官网预订；FÍ 明确『出发前应已确认山屋或营地预订』，无预订不保证住宿。若自驾，Landmannalaugar 在 6/20–9/13 的 9:00–16:00 需提前预约停车并付费。",
+        "requirements": [
+          {
+            "name": "FÍ 山屋/营地预订",
+            "mandatory": true,
+            "free": false,
+            "cost": "按床位或营位计费（价格见 FÍ 条款页）",
+            "where": "FÍ 官网 fi.is",
+            "leadTime": "旺季（7–8 月）需提前数月；无预订不保证住宿",
+            "materials": [
+              "信用卡"
+            ],
+            "ageLimit": null,
+            "note": "只接受 Landmannalaugar→Þórsmörk 北→南方向的订房；山屋无电无 WiFi，有燃气灶具与锅具，自来水可直饮（Hrafntinnusker 无淋浴）。",
+            "sourceUrl": "https://www.fi.is/en/mountain-huts/faq"
+          },
+          {
+            "name": "Landmannalaugar 停车预约",
+            "mandatory": true,
+            "free": false,
+            "cost": "按车辆计费（金额以预约页为准）",
+            "where": "Landmannalaugar 停车预约系统",
+            "leadTime": "6/20–9/13 每日 9:00–16:00 需预约",
+            "materials": [
+              "车牌号"
+            ],
+            "ageLimit": null,
+            "note": "仅自驾者需要；巴士抵达者不适用。",
+            "sourceUrl": "https://www.fi.is/en/hiking-trails/trails/view/laugavegur"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "截至 2026-11-21 无封闭公告；当前处于季节性关闭期（山屋 9/16 关闭），非临时封控。",
+        "statusSourceUrl": "https://www.fi.is/en/hiking-trails/trails/view/laugavegur",
+        "note": "Fjallabak 自然保护区（环境署 ust.is 管辖）：禁止离开标记路径、禁止在非指定地点露营，火山岩与苔藓极脆弱。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 9,
+            "fromDay": 16,
+            "toMonth": 6,
+            "toDay": 24
+          },
+          "reason": "FÍ 山屋与营地关闭期：官方公布开放期为 6 月 25 日–9 月 15 日，此后山屋上锁、无补给与避难。",
+          "sourceUrl": "https://www.fi.is/en/hiking-trails/trails/view/laugavegur",
+          "scope": "全线山屋与营地"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 25,
+            "toMonth": 7,
+            "toDay": 10
+          },
+          "reason": "初夏融雪使河水上涨，蹚水段风险最高；FÍ 建议出发前查 road.is 与 safetravel.is 的路况与水情。",
+          "sourceUrl": "https://safetravel.is/",
+          "scope": "Álftavatn–Emstrur 之间的渡河段"
+        }
+      ],
+      "access": {
+        "nearestCity": "Reykjavík（雷克雅未克）",
+        "nearestAirport": "Keflavík International (KEF)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "无公共交通直达：夏季有从 Reykjavík 出发的高地巴士，Landmannalaugar 需经 F208 等碎石路，必须 4x4；Þórsmörk 端同样只能巴士或包车。车程未核实。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Hrafntinnusker 山屋",
+            "altitudeM": 1100,
+            "water": "需自带或融雪",
+            "condition": "FÍ 山屋，52 人，无淋浴，冬季上锁",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Álftavatn 山屋",
+            "altitudeM": null,
+            "water": "湖水/溪水",
+            "condition": "FÍ 山屋，72 人，有淋浴",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Emstrur 山屋",
+            "altitudeM": null,
+            "water": "溪水",
+            "condition": "FÍ 山屋，60 人，有淋浴",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Þórsmörk（Húsadalur/Básar）",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "FÍ 营地与山屋（Þórsmörk 73 人），有巴士",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "沿线无商店，只有山屋小卖部（有限食品与燃气）；Landmannalaugar 与 Þórsmörk 有少量补给。必须自带全部食物。",
+        "waterSources": "溪流与湖泊水可直接饮用（冰岛惯例），仍建议过滤；山屋有自来水。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Hrafntinnusker→Landmannalaugar 原路返回（约 12 km）",
+          "Álftavatn、Emstrur 有 4x4 车道，可联系救援车辆接出",
+          "Þórsmörk 有巴士与游客中心，可正常出山"
+        ],
+        "nearestHospital": "Selfoss（南岸城镇，有卫生站；重伤后送 Reykjavík）",
+        "rescueNote": "紧急电话 112；冰岛搜救队（Björgunarsveit）响应，山区无手机信号时需依赖卫星通讯或山屋无线电。官方建议出发前在 safetravel.is 报备行程。",
+        "satelliteRequired": true,
+        "signalCoverage": "山屋附近偶有信号，荒原与河谷基本无信号。"
+      },
+      "experience": {
+        "highlights": [
+          "Landmannalaugar 的彩色流纹岩与地热温泉",
+          "Hrafntinnusker 的黑曜石荒原",
+          "Álftavatn 湖与 Mýrdalssandur 黑砂",
+          "Þórsmörk 的桦木林与冰川河谷"
+        ],
+        "photographySpots": [
+          "Brennisteinsalda 彩色山坡",
+          "Álftavatn 湖",
+          "Emstrur 的 Markarfljót 峡谷",
+          "Þórsmörk 的 Eyjafjallajökull 视角"
+        ],
+        "gearEssential": [
+          "防水徒步鞋（蹚水）",
+          "防水袋（过河用）",
+          "防风防雨硬壳",
+          "保暖中层",
+          "登山杖"
+        ],
+        "suitableFor": [
+          "有 3–5 天连续徒步经验的人",
+          "想住山屋、轻装走线的徒步者",
+          "能接受蹚水与快速变天的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Laugavegur hiking trail",
+            "url": "https://www.fi.is/en/hiking-trails/trails/view/laugavegur",
+            "site": "Ferðafélag Íslands (FÍ)",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mountain huts – FAQ",
+            "url": "https://www.fi.is/en/mountain-huts/faq",
+            "site": "Ferðafélag Íslands (FÍ)",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Hrafntinnusker mountain hut",
+            "url": "https://www.fi.is/en/mountain-huts/all-mountain-huts/hrafntinnusker",
+            "site": "Ferðafélag Íslands (FÍ)",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Camping",
+            "url": "https://www.fi.is/en/mountain-huts/camping",
+            "site": "Ferðafélag Íslands (FÍ)",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Terms and conditions",
+            "url": "https://www.fi.is/en/mountain-huts/terms-and-conditions",
+            "site": "Ferðafélag Íslands (FÍ)",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Fjallabak Nature Reserve",
+            "url": "https://ust.is/english/visiting-iceland/protected-areas/south/fjallabak-nature-reserve/",
+            "site": "Umhverfisstofnun（冰岛环境署）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Safetravel Iceland",
+            "url": "https://safetravel.is/",
+            "site": "SafeTravel（冰岛官方旅行安全站）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Road conditions – road.is",
+            "url": "https://www.road.is/",
+            "site": "Vegagerðin（冰岛公路局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "FÍ 官方步道页同时给出两个数字：结构化字段写 Distance 54 km、Estimated walking time 4 days，正文写『55-kilometer』。本次取 54 km（结构化字段），并在 trail.summary 里保留 4 天口径。daysMin=4 对应官方 4 天经典分段（12/12/16/15 km），daysMax=6 覆盖慢速队伍与加走 Fimmvörðuháls 前的缓冲——FÍ 官方 FAQ 另称多数徒步者在步道上住 5 晚（即 5–6 天），两者并不矛盾，已在 season.note 与 intensity 说明。用户 brief 的『约 55 km、4 天』与官方一致。爬升官方未给，留 null。",
+        "crowdLevel": "many",
+        "crowdNote": "7–8 月山屋与营地几乎满员，Landmannalaugar 停车场与温泉白天人很多；6 月下旬与 9 月初明显清净。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.totalAscentM": "low",
+          "intensity.maxAltitudeM": "medium",
+          "altitudeProfile.distanceKm": "medium",
+          "access.driveHoursFromCity": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "julian-alps-trail",
+      "name": "朱利安阿尔卑斯步道（Juliana Trail）",
+      "aliases": [
+        "Juliana Trail",
+        "Julian Alps Trail",
+        "尤利安娜步道",
+        "朱利安阿尔卑斯环线"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "斯洛文尼亚",
+        "area": "朱利安阿尔卑斯（Triglav 国家公园外围，Gorenjska / Primorska 交界）",
+        "startPoint": "Kranjska Gora（克拉尼斯卡戈拉）",
+        "endPoint": "Kranjska Gora（环线回到起点）"
+      },
+      "trail": {
+        "type": "环线",
+        "summary": "环朱利安阿尔卑斯山脚的 270 km、16 段长线：不登顶，沿线无山屋"
+      },
+      "intensity": {
+        "distanceKm": 270,
+        "totalAscentM": 10000,
+        "totalDescentM": 10000,
+        "daysMin": 12,
+        "daysMax": 20,
+        "maxAltitudeM": null,
+        "difficulty": 2,
+        "difficultyRationale": "无技术路段，官方平均每段 17.5 km / 4–5 小时，多为山谷与村庄之间的低海拔步道；难点在于连续 16 段的耐力、住宿安排与天气，且沿线没有山屋，必须住村镇。官方未公布全线最高点；已知高点之一是 Stage 8 的 Vrh Bače 山口（1,273 m），故 maxAltitudeM 留 null。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 16.6,
+          "ascentM": null,
+          "campName": "Mojstrana",
+          "note": "Kranjska Gora→Mojstrana；官方 stage 里程"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 20.5,
+          "ascentM": null,
+          "campName": "Jesenice",
+          "note": "Mojstrana→Jesenice"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 17.7,
+          "ascentM": null,
+          "campName": "Begunje na Gorenjskem",
+          "note": "Jesenice→Begunje"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 15.1,
+          "ascentM": null,
+          "campName": "Bled",
+          "note": "Begunje→Bled"
+        },
+        {
+          "day": 5,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 21.4,
+          "ascentM": null,
+          "campName": "Goreljek（Pokljuka）",
+          "note": "Bled→Goreljek，上到 Pokljuka 高原"
+        },
+        {
+          "day": 6,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 21.1,
+          "ascentM": null,
+          "campName": "Stara Fužina",
+          "note": "Goreljek→Stara Fužina（Bohinj 湖）"
+        },
+        {
+          "day": 7,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 11.5,
+          "ascentM": null,
+          "campName": "Bohinjska Bistrica",
+          "note": "Stara Fužina→Bohinjska Bistrica"
+        },
+        {
+          "day": 8,
+          "campAltM": null,
+          "maxAltM": 1273,
+          "distanceKm": 13.6,
+          "ascentM": null,
+          "campName": "Podbrdo",
+          "note": "Bohinjska Bistrica→Vrh Bače 山口（1,273 m）→Podbrdo；官方称该山口冬季无高山装备不可通行"
+        },
+        {
+          "day": 9,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Grahovo ob Bači",
+          "note": "Podbrdo→Grahovo（里程未从官方页面取得）"
+        },
+        {
+          "day": 10,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Most na Soči",
+          "note": "Grahovo→Most na Soči"
+        },
+        {
+          "day": 11,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Tolmin",
+          "note": "Most na Soči→Tolmin"
+        },
+        {
+          "day": 12,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Kobarid",
+          "note": "Tolmin→Kobarid"
+        },
+        {
+          "day": 13,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Bovec",
+          "note": "Kobarid→Bovec"
+        },
+        {
+          "day": 14,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Log pod Mangartom",
+          "note": "Bovec→Log pod Mangartom"
+        },
+        {
+          "day": 15,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": null,
+          "note": "官方 Stage 15–16 的分段名与里程本次未能核实（游客须以官方 stage 页为准）"
+        },
+        {
+          "day": 16,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Kranjska Gora",
+          "note": "回到起点，闭合环线（分段细节未核实）"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          6,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "closedMonths": [],
+        "note": "官方未公布全线推荐月份，以上 best/ok 为本库据气候判断，非官方口径。低海拔村庄段全年可走，但 Stage 5（Pokljuka）与 Stage 8（Vrh Bače 1,273 m）高处冬季需高山装备；夏季 7–8 月午后雷暴频繁。"
+      },
+      "permit": {
+        "required": false,
+        "types": [
+          "国家公园行为规范"
+        ],
+        "how": "全线无需通行许可或预约。步道多段穿过 Triglav 国家公园外围与保护区，须遵守国家公园行为规范（禁止指定区外露营过夜、禁止生火、禁飞无人机、禁止在高山湖与溪流游泳、狗须牵绳）。",
+        "requirements": [
+          {
+            "name": "Triglav 国家公园行为规范",
+            "mandatory": true,
+            "free": true,
+            "cost": null,
+            "where": "Triglav 国家公园全园（含步道所经的 Bohinj、Trenta、Soča 一带）",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "官方原文：禁止在指定区域外露营/过夜（『山屋床位充足』——注意 Juliana Trail 本身沿线没有山屋）；禁止生火；未经许可禁飞无人机；禁止在高山湖与溪流游泳；禁止在自然环境中驾车或停车；自行车禁入自然区域；狗须牵绳。",
+            "sourceUrl": "https://www.tnp.si/en/visiting-park/information-for-visitors/code-of-conduct/"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "截至 2026-11-21 无全线封闭公告；个别路段可能因天气或施工临时调整，出发前应查国家公园的当前状况页。",
+        "statusSourceUrl": "https://www.tnp.si/en/visiting-park/latest/actual-conditions/",
+        "note": "官方站点明确『Juliana Trail 沿线没有山屋』，住宿全部在沿途村镇的旅馆/民宿；这是与多数阿尔卑斯长线最大的不同。"
+      },
+      "windows": [
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 4,
+            "toDay": 30
+          },
+          "reason": "Stage 8 的 Vrh Bače 山口海拔 1,273 m，官方称冬季无合适高山装备不可通行；冬季高处路段需冰爪/雪鞋与冬季导航能力。",
+          "sourceUrl": "https://julian-alps.com/en/tour/hiking-trail/juliana-trail-stage-8-bohinjska-bistrica-mountain-pass-vrh-bace-/34668391/",
+          "scope": "Stage 8（Bohinjska Bistrica–Podbrdo）及 Pokljuka 高处路段"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 7,
+            "fromDay": 1,
+            "toMonth": 8,
+            "toDay": 31
+          },
+          "reason": "夏季午后强对流与雷暴频繁，高处与山脊段暴露；官方游客指南建议早出发、避开午后雷雨。",
+          "sourceUrl": "https://julian-alps.com/en/p/visitor-guidelines/42623822/",
+          "scope": "全线高处路段"
+        }
+      ],
+      "access": {
+        "nearestCity": "Kranjska Gora（起点）/ Jesenice / Ljubljana",
+        "nearestAirport": "Ljubljana Jože Pučnik (LJU)；也可用 Venice (VCE)、Trieste (TRS)、Klagenfurt (KLU)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Kranjska Gora 有火车（Jesenice 转）与巴士；全线经过 Bled、Bohinjska Bistrica、Tolmin、Kobarid、Bovec 等有公交的村镇，可分段接驳。车程未核实。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Kranjska Gora",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "村镇旅馆/民宿",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Mojstrana",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "村镇旅馆/民宿",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Jesenice",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "城镇旅馆",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Begunje na Gorenjskem",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "村庄旅馆/民宿",
+            "hasLodge": true
+          },
+          {
+            "day": 5,
+            "name": "Bled",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "城镇旅馆，补给最方便",
+            "hasLodge": true
+          },
+          {
+            "day": 6,
+            "name": "Goreljek（Pokljuka）",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "高原上的旅馆/民宿（数量少，需早订）",
+            "hasLodge": true
+          },
+          {
+            "day": 7,
+            "name": "Stara Fužina",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "村庄旅馆/民宿",
+            "hasLodge": true
+          },
+          {
+            "day": 8,
+            "name": "Podbrdo",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "村庄旅馆/民宿",
+            "hasLodge": true
+          },
+          {
+            "day": 9,
+            "name": "Grahovo ob Bači",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "村庄民宿",
+            "hasLodge": true
+          },
+          {
+            "day": 10,
+            "name": "Most na Soči",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "村庄旅馆",
+            "hasLodge": true
+          },
+          {
+            "day": 11,
+            "name": "Tolmin",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "城镇旅馆",
+            "hasLodge": true
+          },
+          {
+            "day": 12,
+            "name": "Kobarid",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "城镇旅馆",
+            "hasLodge": true
+          },
+          {
+            "day": 13,
+            "name": "Bovec",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "城镇旅馆，户外用品店集中",
+            "hasLodge": true
+          },
+          {
+            "day": 14,
+            "name": "Log pod Mangartom",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "村庄民宿（选择少）",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "沿线每 10–20 km 有村镇，Bled、Bohinjska Bistrica、Tolmin、Kobarid、Bovec 有超市与户外店；无需背多日食物。",
+        "waterSources": "村镇自来水可直饮；山间溪水普遍可饮，仍建议过滤。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "全线基本沿山谷与村镇，几乎每段都有公路或公交可撤离（Bled、Bohinjska Bistrica、Tolmin、Kobarid、Bovec）",
+          "Stage 8 若天气恶劣，可从 Bohinjska Bistrica 乘火车绕到 Podbrdo"
+        ],
+        "nearestHospital": "Jesenice（总医院）/ Tolmin（卫生站）；重伤送 Ljubljana",
+        "rescueNote": "紧急电话 112；斯洛文尼亚山地救援（Gorska reševalna služba）响应迅速。步道本身技术难度低，主要风险是雷暴、滑倒与中暑。",
+        "satelliteRequired": false,
+        "signalCoverage": "村镇与山谷有 4G；高处路段断续。"
+      },
+      "experience": {
+        "highlights": [
+          "Bled 湖与岛",
+          "Bohinj 湖与 Triglav 山体视角",
+          "Soča 河谷的翡翠水色",
+          "Kobarid 的一战历史（Isonzo 前线）"
+        ],
+        "photographySpots": [
+          "Bled 湖岛",
+          "Bohinj 湖清晨",
+          "Vrh Bače 山口",
+          "Soča 河源与 Kobarid 峡谷"
+        ],
+        "gearEssential": [
+          "轻量徒步鞋（多为谷道）",
+          "防雨外层",
+          "登山杖",
+          "1:50,000 纸质地图或离线轨迹"
+        ],
+        "suitableFor": [
+          "想走长线但不想露营、每晚住店的人",
+          "初次尝试 2 周长距离徒步的人",
+          "把徒步与村镇文化结合的旅行者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Long-distance hiking trail Juliana Trail",
+            "url": "https://julian-alps.com/en/p/long-distance-hiking-trail-juliana-trail/42271466/",
+            "site": "The Julian Alps（官方旅游机构，Verified partner）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Juliana Trail – overall tour",
+            "url": "https://julian-alps.com/en/tour/backpacking/juliana-trail-overall-tour/34541732/",
+            "site": "The Julian Alps（官方旅游机构）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Juliana Trail Stage 8 – Bohinjska Bistrica–Vrh Bače–Podbrdo",
+            "url": "https://julian-alps.com/en/tour/hiking-trail/juliana-trail-stage-8-bohinjska-bistrica-mountain-pass-vrh-bace-/34668391/",
+            "site": "The Julian Alps（官方旅游机构）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Visitor guidelines",
+            "url": "https://julian-alps.com/en/p/visitor-guidelines/42623822/",
+            "site": "The Julian Alps（官方旅游机构）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Triglav National Park – code of conduct",
+            "url": "https://www.tnp.si/en/visiting-park/information-for-visitors/code-of-conduct/",
+            "site": "Triglav National Park（国家公园管理局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Triglav National Park – actual conditions",
+            "url": "https://www.tnp.si/en/visiting-park/latest/actual-conditions/",
+            "site": "Triglav National Park（国家公园管理局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Slovenia.info – official tourism portal",
+            "url": "https://www.slovenia.info/en",
+            "site": "Slovenian Tourist Board",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Bohinj – official tourism site",
+            "url": "https://www.bohinj.si/en/",
+            "site": "Turizem Bohinj",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Soča Valley – official tourism site",
+            "url": "https://www.soca-valley.com/en/",
+            "site": "Turizem Dolina Soče",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "★ 命名与性质：中文常说的『朱利安阿尔卑斯步道 / Julian Alps Trail』官方名称是 Juliana Trail，是绕朱利安阿尔卑斯山脚、Triglav 国家公园边缘的 270 km 环线（16 段），不登顶任何山峰，沿线没有山屋（官方原文）。用户 brief 的『全长约 270 km』与官方一致。★ 数据冲突：官方介绍页正文称累计升降各 10,000 m，而同站的 overall tour 记录写 269.9 km、85:35 h、ascent 7,412 m / descent 7,412 m。两者相差约 2,600 m，本条目采用介绍页的 10,000 m（整数口径，且与 16 段设计一致），并在 fieldConfidence 标为 medium；评审时若以轨迹实测为准应改为 7,412 m。★ 天数：官方给 16 段（每日一段即 16 天），商业接驳行程常压到 8–12 天；本条目取 daysMin=12（压缩行程常见下限）、daysMax=20（含休整）。",
+        "crowdLevel": "moderate",
+        "crowdNote": "Bled、Bohinj、Bovec 夏季游客多；步道本身人流分散，多数路段安静。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.totalAscentM": "low",
+          "intensity.daysMin": "low",
+          "intensity.maxAltitudeM": "low",
+          "altitudeProfile": "medium",
+          "season.bestMonths": "low"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "peaks-of-the-balkans",
+      "name": "巴尔干之巅步道（Peaks of the Balkans）",
+      "aliases": [
+        "Peaks of the Balkans",
+        "POTB",
+        "巴尔干之巅",
+        "Balkans Peak Trail"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "阿尔巴尼亚 / 科索沃 / 黑山",
+        "area": "Prokletije（诅咒山脉）三国交界：Theth、Valbona、Plav、Kuqishtë",
+        "startPoint": "Theth（阿尔巴尼亚）或 Plav（黑山）等，看环线方向",
+        "endPoint": "同上——完整环线回到起点（多点进出）"
+      },
+      "trail": {
+        "type": "多点进出",
+        "summary": "横跨阿尔巴尼亚、科索沃、黑山的三国环线，192 km，需分别办跨境许可"
+      },
+      "intensity": {
+        "distanceKm": 192,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 10,
+        "daysMax": 13,
+        "maxAltitudeM": null,
+        "difficulty": 4,
+        "difficultyRationale": "距离长（192 km）、累计爬升大，日行常达 15–20 km 且多次翻越 1,700–2,000 m 以上的垭口；真正的门槛是跨境手续：必须提前拿到三国各自的 border-crossing permission，且许可绑定日期与过境点，走错口岸或误期即无法通过。官方站点当前不可达，里程与最高点只能引用二手口径，故 maxAltitudeM 留 null。",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [],
+      "season": {
+        "bestMonths": [
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          6,
+          10
+        ],
+        "closedMonths": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "官方站点不可达，未能取得官方的推荐月份或封山期；11 月–5 月高海拔垭口积雪、山屋与山村住宿多关闭，跨境口岸也可能无人值守。7–9 月是最可靠的窗口。此判断属本库推断，非官方口径。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "跨境通行许可（三国分别办理）",
+          "国家公园登记"
+        ],
+        "how": "这条路线的『绿色边境』没有正式口岸，必须在出发前分别取得阿尔巴尼亚、科索沃、黑山三国的跨境许可（border-crossing permission），三国独立审批、缺一不可。典型过境点：Vusanje（黑山）→Theth（阿尔巴尼亚）、Dobërdol（阿）→Milishevc（科索沃）、Dobërdol（阿）→Babino Polje/Plav（黑山）、Kuqishtë（科索沃）→Babino Polje（黑山）。科索沃自 2026 年 9 月起可在线申请（bvms.kosovopolice.com，需护照信息与旅行证件照片，约 48 小时出证）；黑山需到 Plav 警察局取缴费单、再到 Plav 邮局缴费。许可绑定具体日期与口岸，须随身携带护照与许可原件。",
+        "requirements": [
+          {
+            "name": "科索沃跨境许可",
+            "mandatory": true,
+            "free": null,
+            "cost": null,
+            "where": "bvms.kosovopolice.com（科索沃警察在线许可系统）",
+            "leadTime": "约 48 小时出证",
+            "materials": [
+              "护照信息",
+              "旅行证件照片"
+            ],
+            "ageLimit": null,
+            "note": "2026 年 9 月起可在线申请；许可绑定具体日期与过境点，须打印/随身携带。",
+            "sourceUrl": "https://bvms.kosovopolice.com/"
+          },
+          {
+            "name": "黑山跨境许可",
+            "mandatory": true,
+            "free": false,
+            "cost": "按警方缴费单金额（本表未取得具体数额）",
+            "where": "Plav 警察局领缴费单 → Plav 邮局缴费",
+            "leadTime": null,
+            "materials": [
+              "护照"
+            ],
+            "ageLimit": null,
+            "note": "需本人到 Plav 办理；与科索沃、阿尔巴尼亚的许可相互独立。",
+            "sourceUrl": "https://hikebalkans.com/blog_articles/peaks-of-the-balkans-border-permits"
+          },
+          {
+            "name": "阿尔巴尼亚跨境许可",
+            "mandatory": true,
+            "free": null,
+            "cost": null,
+            "where": "阿尔巴尼亚警方（具体受理点未核实）",
+            "leadTime": null,
+            "materials": [
+              "护照"
+            ],
+            "ageLimit": null,
+            "note": "三国独立审批；缺任一国许可即无法完成整环。",
+            "sourceUrl": "https://hikebalkans.com/blog_articles/peaks-of-the-balkans-border-permits"
+          },
+          {
+            "name": "Prokletije 国家公园（黑山）入园/登记",
+            "mandatory": null,
+            "free": null,
+            "cost": null,
+            "where": "nparkovi.me（黑山国家公园公共企业）",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "国家公园由黑山国家公园公共企业管辖；票价与登记要求本次未能核实（官网无该公园专页，返回 404）。",
+            "sourceUrl": "https://www.nparkovi.me/"
+          }
+        ],
+        "guideRequired": "recommended",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "截至 2026-11-21 未见全线封闭公告；跨境许可是常规手续而非封控。冬季（11 月–5 月）实际不可通行，见 season 与 windows。",
+        "statusSourceUrl": "https://bvms.kosovopolice.com/",
+        "note": "无许可穿越边境可能被罚款；许可与护照必须随身携带。三国之间无统一救援调度。"
+      },
+      "windows": [
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 5,
+            "toDay": 31
+          },
+          "reason": "高海拔垭口（多在 1,700–2,000 m 以上）积雪，山村住宿与山屋多在冬季关闭；官方未公布统一封山期，此为据季节与住宿营业期的通行判断。",
+          "sourceUrl": null,
+          "scope": "全线高海拔垭口与山屋"
+        },
+        {
+          "level": "restricted",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 6,
+            "toDay": 20
+          },
+          "reason": "初夏残雪与融雪溪水上涨；跨境许可需按实际行程日期申请，改期需重新办理。",
+          "sourceUrl": "https://hikebalkans.com/blog_articles/peaks-of-the-balkans-border-permits",
+          "scope": "全线"
+        }
+      ],
+      "access": {
+        "nearestCity": "Pristina（科索沃）/ Podgorica（黑山）/ Tirana（阿尔巴尼亚）/ Shkodër（阿）",
+        "nearestAirport": "Pristina (PRN) / Podgorica (TGD) / Tirana (TIA)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": true,
+        "note": "环线跨三国，公共交通班次少：通常需接驳车往返 Theth、Valbona、Plav、Kuqishtë。多数人雇当地接驳或参团。车程未核实。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": null,
+            "name": "Theth（阿尔巴尼亚）",
+            "altitudeM": null,
+            "water": "自来水/山泉",
+            "condition": "山村客栈（guesthouse）为主",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Valbona（阿尔巴尼亚）",
+            "altitudeM": null,
+            "water": "山泉",
+            "condition": "山村客栈",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Çerem（阿尔巴尼亚）",
+            "altitudeM": null,
+            "water": "山泉",
+            "condition": "山村客栈，规模小",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Dobërdol（阿尔巴尼亚）",
+            "altitudeM": null,
+            "water": "山泉",
+            "condition": "牧屋/简易住宿，条件简陋",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Milishevc（科索沃）",
+            "altitudeM": null,
+            "water": "山泉",
+            "condition": "山村客栈",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Kuqishtë（科索沃）",
+            "altitudeM": null,
+            "water": "山泉",
+            "condition": "山村客栈",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Vusanje（黑山）",
+            "altitudeM": null,
+            "water": "山泉",
+            "condition": "山村客栈",
+            "hasLodge": true
+          },
+          {
+            "day": null,
+            "name": "Plav（黑山）",
+            "altitudeM": null,
+            "water": "自来水",
+            "condition": "城镇旅馆，补给与办证点",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "沿途山村有小商店，但品类有限；Plav、Theth、Valbona 补给较全。建议在 Pristina/Shkodër/Podgorica 备足 3–4 天食物。",
+        "waterSources": "山泉与溪水普遍可饮，仍建议过滤；夏季低海拔段水源可能干涸。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "多数山村（Theth、Valbona、Plav、Kuqishtë）有公路接驳，可联系接驳车撤出",
+          "跨境段一旦错过许可日期或口岸，只能原路返回最近村庄"
+        ],
+        "nearestHospital": "Shkodër（阿尔巴尼亚）/ Peja（科索沃）/ Berane 或 Podgorica（黑山）",
+        "rescueNote": "三国各有独立救援体系，无统一调度；山区手机信号差，强烈建议携带卫星通讯设备并购买含山地救援的保险。具体救援电话本次未逐一核实。",
+        "satelliteRequired": true,
+        "signalCoverage": "山村有信号，垭口与深谷基本无信号。"
+      },
+      "experience": {
+        "highlights": [
+          "Theth 的 Blue Eye 与 Grunas 瀑布",
+          "Valbona 山谷的冰川地貌",
+          "Prokletije 的石灰岩尖峰",
+          "三国边境的牧道与山村生活"
+        ],
+        "photographySpots": [
+          "Valbona 山谷",
+          "Theth 教堂与山墙",
+          "Plav 湖",
+          "Tromedja 一带的垭口"
+        ],
+        "gearEssential": [
+          "防水徒步鞋",
+          "护照与三国许可（防水袋）",
+          "卫星通讯设备",
+          "现金（欧元，山村多不收卡）",
+          "睡袋内胆"
+        ],
+        "suitableFor": [
+          "有 10 天以上连续徒步经验的人",
+          "愿意处理跨境手续的独立旅行者",
+          "喜欢人文与山村住宿的徒步者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Peaks of the Balkans – border permits",
+            "url": "https://hikebalkans.com/blog_articles/peaks-of-the-balkans-border-permits",
+            "site": "Hike Balkans（商业徒步运营商）",
+            "type": "商业俱乐部",
+            "publishedAt": "2026-11-01",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Kosovo Police",
+            "url": "https://www.kosovopolice.com/",
+            "site": "Kosovo Police",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Kosovo border-crossing permit portal (BVMS)",
+            "url": "https://bvms.kosovopolice.com/",
+            "site": "Kosovo Police",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Nacionalni parkovi Crne Gore",
+            "url": "https://www.nparkovi.me/",
+            "site": "黑山国家公园公共企业",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "AKZM – 阿尔巴尼亚保护区机构",
+            "url": "https://akzm.gov.al/",
+            "site": "Agjencia Kombëtare e Zonave të Mbrojtura",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Albania.al – 阿尔巴尼亚官方旅游门户",
+            "url": "https://albania.al/",
+            "site": "阿尔巴尼亚旅游部",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Visit Albania",
+            "url": "https://www.visitalbania.al/",
+            "site": "阿尔巴尼亚国家旅游机构",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Montenegro.travel – official travel guide",
+            "url": "https://www.montenegro.travel/en",
+            "site": "黑山国家旅游局",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "★ 最大限制：Peaks of the Balkans 官方网站（peaks-of-the-balkans.com）在核实日不可达（fetch failed / 503，Wayback 无快照），因此 192 km、10–13 天、最高点均无法从官方页面复核；192 km 与 10–13 天为长期通行的口径，本条目保留但在 fieldConfidence 标为 low。跨境许可的现行流程取自商业运营商 Hike Balkans（页面标注 Last updated November 2026），与科索沃警察在线门户交叉一致；三国官方旅游/保护区站点只能佐证『存在跨境徒步与保护区』，不能佐证许可细节，故 requirement 的 where/leadTime 多来自该商业来源，已如实标 商业俱乐部。★ 季节：官方无推荐月份，season 与窗口均为本库推断。",
+        "crowdLevel": "few",
+        "crowdNote": "整体人流少；7–8 月 Theth–Valbona 段相对热门，其余路段一天可能遇不到人。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "low",
+        "fieldConfidence": {
+          "intensity.distanceKm": "low",
+          "intensity.daysMin": "low",
+          "intensity.daysMax": "low",
+          "intensity.maxAltitudeM": "low",
+          "season": "low",
+          "windows": "low",
+          "altitudeProfile": "low",
+          "permit.requirements": "medium"
+        },
+        "needsReview": true
+      }
+    },
+    {
+      "id": "fagaras-ridge",
+      "name": "弗格拉什山脊穿越（Făgăraș Ridge Traverse）",
+      "aliases": [
+        "Fagaras Ridge",
+        "Făgăraș",
+        "弗格拉什",
+        "Transfăgărășan 山脊",
+        "Munții Făgăraș"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "罗马尼亚",
+        "area": "南喀尔巴阡·Făgăraș 山（Sibiu / Argeș / Brașov 三县交界，Natura 2000 ROSCI0122）",
+        "startPoint": "Turnu Roșu（图尔努罗舒，Sibiu–Râmnicu Vâlcea 铁路）",
+        "endPoint": "Cabana Plaiul Foii（Zărnești 上方）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "罗马尼亚最高山脊的红条纹穿越：92 km，其中 58 km 在 2,000 m 以上"
+      },
+      "intensity": {
+        "distanceKm": 92,
+        "totalAscentM": 6926,
+        "totalDescentM": 5586,
+        "daysMin": 5,
+        "daysMax": 7,
+        "maxAltitudeM": 2544,
+        "difficulty": 5,
+        "difficultyRationale": "全程沿 2,000 m 以上的裸岩山脊，需在 5–7 天内反复上下 1,000 m 以上，暴露路段（Custura Sărății 有铁链）与碎石坡多；无山屋段需自带帐篷或住避难所，天气可在半小时内转为风暴。坠落事故高发：2025-10 至 2026-10 该脊已发生多起滑坠致死。高海拔但无需高原适应，acclimatizationDays=1 只为缓解首日爬升。",
+        "acclimatizationDays": 1
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 1450,
+          "maxAltM": null,
+          "distanceKm": 19.5,
+          "ascentM": 1770,
+          "campName": "Cabana Suru",
+          "note": "Turnu Roșu→Cabana Suru；上到山脊后沿红条纹西行"
+        },
+        {
+          "day": 2,
+          "campAltM": 1546,
+          "maxAltM": 2535,
+          "distanceKm": 14.1,
+          "ascentM": 1300,
+          "campName": "Cabana Negoiu",
+          "note": "经 Negoiu（2,535 m）——罗马尼亚第二高峰"
+        },
+        {
+          "day": 3,
+          "campAltM": 2034,
+          "maxAltM": null,
+          "distanceKm": 11.4,
+          "ascentM": 1450,
+          "campName": "Bâlea Lac（Bâlea 冰川湖）",
+          "note": "山脊段至 Bâlea Lac，湖面 2,034 m"
+        },
+        {
+          "day": 4,
+          "campAltM": 2136,
+          "maxAltM": null,
+          "distanceKm": 8.9,
+          "ascentM": 900,
+          "campName": "Cabana Podragu",
+          "note": "经 Podragu 鞍部；山屋 2,136 m（2026 年开放期 6/15–10/15）"
+        },
+        {
+          "day": 5,
+          "campAltM": null,
+          "maxAltM": 2544,
+          "distanceKm": 11.3,
+          "ascentM": 1120,
+          "campName": "Fereastra Mică 避难所",
+          "note": "含 Moldoveanu（2,544 m，罗马尼亚最高峰）往返"
+        },
+        {
+          "day": 6,
+          "campAltM": 2120,
+          "maxAltM": null,
+          "distanceKm": 15.0,
+          "ascentM": 790,
+          "campName": "Curmătura Brătilei",
+          "note": "山脊东段，经 Strunga Doamnei（Strunga Dracului 已永久关闭）"
+        },
+        {
+          "day": 7,
+          "campAltM": 849,
+          "maxAltM": null,
+          "distanceKm": 25.3,
+          "ascentM": 360,
+          "campName": "Cabana Plaiul Foii",
+          "note": "长下坡出山；下降约 1,620 m"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8
+        ],
+        "okMonths": [
+          6,
+          9
+        ],
+        "closedMonths": [
+          10,
+          11,
+          12,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "note": "实际可走期约 7 月中–9 月中：Salvamont Sibiu 将主脊列为仅夏季可通行，Munții Noștri 称冬季不可进入；2025 年 6 月中旬山脊仍有厚软雪，2025-10-10 已发布软雪警告。10 月起风暴与早雪，11 月–5 月为雪季。"
+      },
+      "permit": {
+        "required": false,
+        "types": [
+          "Natura 2000 保护区露营限制"
+        ],
+        "how": "无通行许可或预约制度。但全线位于 Natura 2000 保护区 ROSCI0122 Munții Făgăraș 内，按 OUG 57/2007，在指定营位以外露营、离开标记路线可处 3,000–6,000 lei 罚款；山屋住宿需自行联系（Podragu 只收现金）。",
+        "requirements": [
+          {
+            "name": "Natura 2000 保护区内露营限制",
+            "mandatory": true,
+            "free": true,
+            "cost": "无费用；违规罚款 3,000–6,000 lei",
+            "where": "全线（ROSCI0122 Munții Făgăraș）",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "官方未公布『指定营位』清单，实践中以山屋周边与既有营地为限；禁止在指定地点外丢弃垃圾、破坏标识与避难所。",
+            "sourceUrl": "https://www.natura2000.ro/"
+          }
+        ],
+        "guideRequired": "recommended",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "截至 2026-11-21 无全线封闭公告；但主脊自 11 月起处于事实上的冬季关闭状态（Salvamont 口径），Transfăgărășan 自 2026-10-27 起因雪雾关闭。",
+        "statusSourceUrl": "https://salvamontsibiu.ro/",
+        "note": "Făgăraș 不是国家公园（常被误称），而是 Natura 2000 保护区；管理依据为 OUG 57/2007 与 2016 年管理计划。"
+      },
+      "windows": [
+        {
+          "level": "blocked",
+          "span": {
+            "type": "annual",
+            "fromMonth": 11,
+            "fromDay": 1,
+            "toMonth": 6,
+            "toDay": 15
+          },
+          "reason": "主脊冬季关闭：Salvamont Sibiu 将 Făgăraș 山脊列为仅夏季可通行，Munții Noștri 称冬季不可进入；11 月–5 月为积雪与雪崩期。",
+          "sourceUrl": "https://salvamontsibiu.ro/",
+          "scope": "Făgăraș 主脊（2,000 m 以上）"
+        },
+        {
+          "level": "blocked",
+          "span": {
+            "type": "dates",
+            "from": "2011-01-01",
+            "to": null
+          },
+          "reason": "Strunga Dracului 竖井 2011 年岩崩损毁后永久关闭（2018 年 Salvamont Sibiu 确认），须改走 Strunga Doamnei 下到 Curmătura Brătilei。官方未公布具体关闭日期，此处取 2011 年。",
+          "sourceUrl": "https://romaniaatlas.com/hiking/fagaras-ridge-traverse/",
+          "scope": "Negoiu 东侧的 Strunga Dracului 下降路线"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "dates",
+            "from": "2026-10-27",
+            "to": null
+          },
+          "reason": "Transfăgărășan（DN7C）高段于 2026-10-27 18:00 因雪雾低温关闭，截至 2026-11-13 仍未宣布重开；公路关闭后到 Bâlea Lac 只能从 Bâlea Cascadă 乘缆车。",
+          "sourceUrl": "https://www.transfagarasan.net/",
+          "scope": "Bâlea Lac 公路通道（DN7C）"
+        },
+        {
+          "level": "advisory",
+          "span": {
+            "type": "annual",
+            "fromMonth": 6,
+            "fromDay": 1,
+            "toMonth": 6,
+            "toDay": 30
+          },
+          "reason": "初夏残雪：2025 年 6 月中旬山脊仍有厚软雪，需冰爪/冰镐与雪坡经验；官方未统一封线。",
+          "sourceUrl": "https://romaniaatlas.com/hiking/fagaras-ridge-traverse/",
+          "scope": "全线高处与北向雪槽"
+        }
+      ],
+      "access": {
+        "nearestCity": "Sibiu（锡比乌，西端）/ Brașov（布拉索夫，东端）",
+        "nearestAirport": "Sibiu (SBZ) / Brașov-Ghimbav (GHV) / Bucharest Otopeni (OTP)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": true,
+        "note": "西端 Turnu Roșu 站在 Sibiu–Râmnicu Vâlcea 铁路线上，距 Sibiu 约 25 km；东端 Cabana Plaiul Foii 距 Zărnești 约 11 km 公路，Zărnești 有火车/巴士到 Brașov，但 Zărnești–Plaiul Foii 无巴士，需出租车或包车。两端不在同一处，必须安排接驳。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Cabana Suru",
+            "altitudeM": 1450,
+            "water": "溪水",
+            "condition": "山屋，6/15–9/15 每日营业、其余周五–周日；约 100 lei/人",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Cabana Negoiu",
+            "altitudeM": 1546,
+            "water": "溪水",
+            "condition": "山屋，全年营业，135 lei 起",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Bâlea Lac",
+            "altitudeM": 2034,
+            "water": "湖水/自来水",
+            "condition": "山屋与旅馆，全年营业，双人含早 450–550 lei",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Cabana Podragu",
+            "altitudeM": 2136,
+            "water": "溪水",
+            "condition": "山屋，2026-06-15–10-15 营业，200 lei 含早，只收现金",
+            "hasLodge": true
+          },
+          {
+            "day": 5,
+            "name": "Fereastra Mică 避难所",
+            "altitudeM": null,
+            "water": "溪水（需处理）",
+            "condition": "简易避难所，无服务；亦可扎营",
+            "hasLodge": false
+          },
+          {
+            "day": 6,
+            "name": "Curmătura Brătilei",
+            "altitudeM": 2120,
+            "water": "溪水",
+            "condition": "避难所/营地，无服务",
+            "hasLodge": false
+          },
+          {
+            "day": 7,
+            "name": "Cabana Plaiul Foii",
+            "altitudeM": 849,
+            "water": "自来水",
+            "condition": "山屋，380 lei 起，出山点",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "山屋供餐但营业期不一（Podragu 只收现金）；Bâlea Lac 有小商店与餐厅，是全程唯一像样的补给点。Cabana Valea Sâmbetei 2024-02 拆除重建、Cabana Urlea 2019 年烧毁，均不可依赖。",
+        "waterSources": "山脊泉水与融雪水多，夏季低海拔段可能干涸；山屋有自来水。",
+        "lightPackPossible": true
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Bâlea Lac 有缆车下到 Bâlea Cascadă（接公路），是全程最快撤离点",
+          "Cabana Negoiu、Cabana Suru 有山谷步道下到山脚村庄",
+          "Cabana Podragu 有步道下到 Victoria 方向的山谷（路况需现场确认）"
+        ],
+        "nearestHospital": "Sibiu（县急救医院）/ Brașov；山区重伤需直升机或长时间担架转运",
+        "rescueNote": "紧急电话 112；Salvamont 全国调度 0725 826 668，Salvamont 免费 app 仅罗马尼亚注册手机可用。建议至少 3 人同行并向山屋/朋友报备路线。风险：滑坠（2025-10-25 Netedu 附近 3 人滑坠 2 死、2026-08-16 Viștea Mare 附近坠亡、2026-10 Iezerul Caprei 滑坠死亡）、棕熊（2026-07 Bâlea 步道熊出没触发 RO-Alert；2025-11 起禁止任何形式喂熊，罚款 10,000–30,000 lei）、牧羊犬。",
+        "satelliteRequired": true,
+        "signalCoverage": "山脊大部分无信号；Bâlea Lac、山屋附近断续。"
+      },
+      "experience": {
+        "highlights": [
+          "Moldoveanu（2,544 m）与 Negoiu（2,535 m）两座罗马尼亚最高峰",
+          "Bâlea 冰川湖",
+          "Transfăgărășan 的盘山公路",
+          "Custura Sărății 的铁链暴露段"
+        ],
+        "photographySpots": [
+          "Bâlea Lac 晨雾",
+          "Negoiu 岩塔",
+          "Transfăgărășan 蛇形弯道",
+          "山脊东段的 Vânătarea 一带"
+        ],
+        "gearEssential": [
+          "登山杖",
+          "防风防雨硬壳",
+          "保暖中层",
+          "帐篷或避难所装备（若不住山屋）",
+          "头盔（落石段建议）"
+        ],
+        "suitableFor": [
+          "有 5 天以上山脊徒步经验的人",
+          "能接受无补给段与简易避难所的人",
+          "想爬罗马尼亚最高峰的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Făgăraș Ridge Traverse – complete hiking guide",
+            "url": "https://romaniaatlas.com/hiking/fagaras-ridge-traverse/",
+            "site": "Romania Atlas（攻略集合站）",
+            "type": "攻略集合站",
+            "publishedAt": "2026-11-01",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Salvamont România（全国山难救援）",
+            "url": "https://www.salvamontromania.ro/",
+            "site": "Salvamont România",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Salvamont Sibiu",
+            "url": "https://salvamontsibiu.ro/",
+            "site": "Salvamont Sibiu（Sibiu 县山难救援）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Ministerul Mediului（罗马尼亚环境部）",
+            "url": "https://www.mmediu.ro/",
+            "site": "Ministerul Mediului, Apelor și Pădurilor",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Natura 2000 România",
+            "url": "https://www.natura2000.ro/",
+            "site": "Natura 2000 官方信息站（环境部）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "CFR Călători（罗马尼亚国铁）",
+            "url": "https://www.cfrcalatori.ro/",
+            "site": "CFR Călători",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Transfăgărășan（DN7C）专题站",
+            "url": "https://www.transfagarasan.net/",
+            "site": "transfagarasan.net",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "AGERPRES（罗马尼亚国家通讯社）",
+            "url": "https://agerpres.ro/",
+            "site": "AGERPRES",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "★ 距离与爬升存在三套口径：攻略站 Romania Atlas 用其 OSM 实测给 92.4 km / 累计上升约 6,500 m；官方地图出版商 Munții Noștri 给 90 km / 上升 6,926 m / 下降 5,586 m / 42h15–45h45。本条目取 distanceKm=92（两套口径的中间，且接近 OSM 实测）、totalAscentM=6926 与 totalDescentM=5586（Munții Noștri，被攻略站引用），因此升降不等（净下降约 1,340 m），与实际走向一致（Turnu Roșu 1,200 m 上下 → Plaiul Foii 849 m 但中间反复上下）。用户 brief 的『70–90 km』偏短，92 km 为两端火车站到山屋的完整体。★ 天数：Munții Noștri 称有经验者 4–5 天，攻略站给 7 天行程（4 晚山屋 + 2 晚帐篷/避难所），本条目取 5–7 天。★ 官方来源说明：罗马尼亚的『官方』在山地事项上分散在 Salvamont（救援）、环境部/Natura 2000（保护区法规）、CFR（铁路）之间，没有统一的山径官方页；距离与分段只能依赖地图出版商与攻略站，已如实标注。",
+        "crowdLevel": "moderate",
+        "crowdNote": "Bâlea Lac 与 Transfăgărășan 夏季游客很多；一旦离开公路，山脊段人流迅速稀疏。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "medium",
+        "fieldConfidence": {
+          "intensity.distanceKm": "medium",
+          "intensity.totalAscentM": "medium",
+          "intensity.totalDescentM": "medium",
+          "altitudeProfile.campAltM": "medium",
+          "season.bestMonths": "medium",
+          "permit.how": "medium"
+        },
+        "needsReview": true
+      }
+    }
+  ]
+}

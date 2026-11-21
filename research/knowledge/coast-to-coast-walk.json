@@ -1,0 +1,215 @@
+{
+  "id": "coast-to-coast-walk",
+  "name": "海岸到海岸步道（Wainwright）",
+  "aliases": [
+    "Coast to Coast Walk",
+    "Wainwright's Coast to Coast",
+    "C2C",
+    "Wainwright 海岸到海岸"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "英国（英格兰）",
+    "area": "英格兰北部·湖区—约克郡谷地—北约克沼泽（St Bees → Robin Hood's Bay）",
+    "startPoint": "St Bees Head（爱尔兰海岸，Cumbria）",
+    "endPoint": "Robin Hood's Bay（北海）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "横穿英格兰北部的 190 英里长线，2026 年 3 月成为英国最新国家步道。"
+  },
+  "intensity": {
+    "distanceKm": 305.7,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 12,
+    "daysMax": 16,
+    "maxAltitudeM": null,
+    "difficulty": 4,
+    "difficultyRationale": "190 英里（305.7 km），横穿三个国家公园，湖区与北约克沼泽段天气暴露、导航要求高；Wainwright 原书分 12 段（约 12–14 天），商业行程多为 13–19 晚。累计爬升与最高海拔官方未公布，故为 null。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      9
+    ],
+    "okMonths": [
+      4,
+      7,
+      8,
+      10
+    ],
+    "closedMonths": [],
+    "note": "官方未给推荐月份；商业行程售卖季为 3 月 30 日—10 月 19 日（Contours）。冬季高地与沼泽段风雪、能见度差且多数住宿关闭，故不列入 ok。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": "无需许可证。英格兰野外露营除少数开放地外不合法，需住官方营地、民宿或取得地主许可（gov.uk National Trails 指南：You cannot usually wild camp on land near the trails）。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "住宿与露营安排",
+        "mandatory": true,
+        "free": false,
+        "cost": "民宿/营地按市价（官方未列价）",
+        "where": "官方营地、B&B、旅舍；如需露营须取得地主许可",
+        "leadTime": "旺季（春、夏、银行假日）沿线床位紧张，官方建议提前预订",
+        "materials": [],
+        "ageLimit": null,
+        "note": "gov.uk：步道沿线多为私人土地，通常不能野外露营；住宿点在全线分布不均，需按日规划。",
+        "sourceUrl": "https://www.gov.uk/guidance/national-trails-prepare-for-your-visit"
+      }
+    ],
+    "status": "open",
+    "statusNote": "2026-03-26 由 Natural England 正式启用为国家步道（gov.uk 公告），公告与后续指南均未提及封闭或限流。",
+    "statusSourceUrl": "https://www.gov.uk/government/news/wainwright-way-becomes-englands-newest-national-trail",
+    "note": "status=open 仅表示无封闭公告。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 3,
+        "toDay": 31
+      },
+      "reason": "冬季湖区与北约克沼泽段风雪、结冰、能见度差，多数住宿与部分渡口关闭；商业行程季到 10 月中结束。",
+      "sourceUrl": "https://www.contours.co.uk/coast-to-coast",
+      "scope": "全线（湖区与沼泽高地段最明显）"
+    }
+  ],
+  "access": {
+    "nearestCity": "Carlisle（St Bees 一侧）/ York 或 Middlesbrough（Robin Hood's Bay 一侧）",
+    "nearestAirport": "Newcastle NCL / Manchester MAN（两端均需铁路接驳）",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "St Bees 有 Cumbrian Coast 线铁路站；Robin Hood's Bay 需从 Whitby 转巴士。车程官方未公布。"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": "St Bees、Ennerdale Bridge、Rosthwaite、Grasmere、Patterdale、Shap、Kirkby Stephen、Keld、Reeth、Richmond、Danby Wiske、Osmotherley、Great Broughton、Robin Hood's Bay 均有补给/住宿。",
+    "waterSources": "村庄与 pub 可补水；高地段溪流需过滤。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Patterdale / Kirkby Stephen / Richmond 有巴士",
+      "Keld、Reeth 有公路",
+      "Whitby 有铁路"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "英国山区救援拨 999 或 112 找 Police Scotland/Police；官方建议查天气与潮汐（部分海岸段）。最近医院未逐段核实，留空。",
+    "satelliteRequired": false,
+    "signalCoverage": "村庄有信号，湖区与沼泽高地段信号弱（通行经验，官方未给覆盖图）。"
+  },
+  "experience": {
+    "highlights": [
+      "湖区 Ennerdale 与 Grasmere",
+      "Kirkby Stephen 与 Nine Standards Rigg",
+      "北约克沼泽荒野与 Robin Hood's Bay 海岸终点"
+    ],
+    "photographySpots": [
+      "St Bees Head 海崖",
+      "Buttermere / Ennerdale",
+      "Nine Standards Rigg 石堆",
+      "Robin Hood's Bay 退潮时的海湾"
+    ],
+    "gearEssential": [
+      "防水鞋与绑腿",
+      "全套防水",
+      "保暖层",
+      "地图/离线导航（沼泽段路径不明显）"
+    ],
+    "suitableFor": [
+      "有 2 周长线经验的徒步者",
+      "喜欢村镇住宿、轻装的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "“Wainwright way” becomes England’s newest National Trail（2026-03-26 正式启用）",
+        "url": "https://www.gov.uk/government/news/wainwright-way-becomes-englands-newest-national-trail",
+        "site": "gov.uk（Defra / Natural England）",
+        "type": "官方公告",
+        "publishedAt": "2026-03-26",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "New National Trail status awarded for popular Coast to Coast route（2022-08-11 立项）",
+        "url": "https://www.gov.uk/government/news/new-national-trail-status-awarded-for-popular-coast-to-coast-route",
+        "site": "gov.uk（Defra / Natural England）",
+        "type": "官方公告",
+        "publishedAt": "2022-08-11",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "National Trails: prepare for your visit（住宿、露营、天气）",
+        "url": "https://www.gov.uk/guidance/national-trails-prepare-for-your-visit",
+        "site": "gov.uk（Natural England）",
+        "type": "官方公告",
+        "publishedAt": "2026-06-24",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "National Trails: maintaining the trails",
+        "url": "https://www.gov.uk/guidance/national-trails-maintaining-the-trails",
+        "site": "gov.uk（Natural England）",
+        "type": "官方公告",
+        "publishedAt": "2026-10-21",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Visit a National Trail in England（国家步道名录）",
+        "url": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england",
+        "site": "gov.uk（Natural England）",
+        "type": "官方公告",
+        "publishedAt": "2026-06-24",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Coast to Coast Walk — 全线 13–19 晚行程与售卖季（3/30–10/19）",
+        "url": "https://www.contours.co.uk/coast-to-coast",
+        "site": "contours.co.uk（Contours Walking Holidays）",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Coast to Coast Walk",
+        "url": "https://en.wikipedia.org/wiki/Coast_to_Coast_Walk",
+        "site": "Wikipedia",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Coast to Coast Path — National Trail（页面由 JS/WAF 渲染，机器不可读，仅作官方入口）",
+        "url": "https://www.nationaltrail.co.uk/en_GB/trails/coast-to-coast/",
+        "site": "nationaltrail.co.uk（National Trails）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "里程取 gov.uk 2026-03-26 公告的 190 英里（305.7 km）；BBC 同日报道数字一致（本库未收录 BBC，因来源类型枚举无「媒体」一栏）。天数无官方数字：Wainwright 原书为 12 段，Contours 全线产品为 13–19 晚（含休息日），故取 12–16 天并在此说明来源性质。累计爬升与最高海拔官方未公布，留 null。nationaltrail.co.uk 的官方页面被 JS/WAF 保护、机器不可读，仅作为官方入口收录，其内容未用于任何数字。",
+    "crowdLevel": "many",
+    "crowdNote": "2025 年约 6,000 人走完（Natural England 访客调查，经 gov.uk 公告引用）；2026 年升格国家步道后预计继续增长。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.daysMin": "low",
+      "intensity.daysMax": "low",
+      "intensity.totalAscentM": "low"
+    },
+    "needsReview": true
+  }
+}

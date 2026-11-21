@@ -1,0 +1,327 @@
+{
+  "id": "laugavegur",
+  "name": "劳加维格步道（Laugavegur，Landmannalaugar–Þórsmörk）",
+  "aliases": [
+    "Laugavegur",
+    "Laugavegurinn",
+    "劳加维格",
+    "兰德曼纳劳卡步道"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "冰岛",
+    "area": "南部高地·Fjallabak 自然保护区（Rangárþing ytra）",
+    "startPoint": "Landmannalaugar（兰德曼纳劳卡）",
+    "endPoint": "Þórsmörk（索尔斯莫克）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "冰岛最著名的 4 天高地步道：从兰德曼纳劳卡到索尔斯莫克，火山与冰川"
+  },
+  "intensity": {
+    "distanceKm": 54,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 4,
+    "daysMax": 6,
+    "maxAltitudeM": 1100,
+    "difficulty": 3,
+    "difficultyRationale": "无技术路段，但需在 4–6 天内承受火山黑砂、冰岛苔原与 3 处必须蹚水的河流；天气可在数小时内从晴转暴风雪，官方称恶劣天气时山屋管理员可禁止出发。maxAltitudeM 取 Hrafntinnusker 山屋的 1,100 m（FÍ 官方页面给出的海拔），全线最高点官方未单列。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 1100,
+      "maxAltM": null,
+      "distanceKm": 12,
+      "ascentM": null,
+      "campName": "Hrafntinnusker 山屋",
+      "note": "Landmannalaugar 出发，经 Laugahraun 熔岩原与 Brennisteinsalda；山屋海拔 1,100 m（FÍ）"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 12,
+      "ascentM": null,
+      "campName": "Álftavatn 山屋",
+      "note": "经 Hrafntinnusker 荒原下到 Álftavatn 湖；官方 4 天分段的第 2 天"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Emstrur 山屋",
+      "note": "渡河段（官方称须蹚水过 3 条河），进入 Mýrdalssandur 黑砂"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Þórsmörk",
+      "note": "出山；Þórsmörk 有巴士与游客中心（分段里程官方 4 天口径为 15 km，本次未逐段核实）"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8
+    ],
+    "okMonths": [
+      6,
+      9
+    ],
+    "closedMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      11,
+      12
+    ],
+    "note": "FÍ 官方开放期为 6 月 25 日–9 月 15 日（山屋与营地），最可靠的是 7–8 月；9 月 16 日后山屋关闭上锁，步道进入雪季。6 月下旬可能仍有残雪与融水上涨。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "山屋/营地预订",
+      "Landmannalaugar 停车预约"
+    ],
+    "how": "步道本身无通行许可，但沿线山屋与营地由 FÍ 运营，必须提前在 FÍ 官网预订；FÍ 明确『出发前应已确认山屋或营地预订』，无预订不保证住宿。若自驾，Landmannalaugar 在 6/20–9/13 的 9:00–16:00 需提前预约停车并付费。",
+    "requirements": [
+      {
+        "name": "FÍ 山屋/营地预订",
+        "mandatory": true,
+        "free": false,
+        "cost": "按床位或营位计费（价格见 FÍ 条款页）",
+        "where": "FÍ 官网 fi.is",
+        "leadTime": "旺季（7–8 月）需提前数月；无预订不保证住宿",
+        "materials": [
+          "信用卡"
+        ],
+        "ageLimit": null,
+        "note": "只接受 Landmannalaugar→Þórsmörk 北→南方向的订房；山屋无电无 WiFi，有燃气灶具与锅具，自来水可直饮（Hrafntinnusker 无淋浴）。",
+        "sourceUrl": "https://www.fi.is/en/mountain-huts/faq"
+      },
+      {
+        "name": "Landmannalaugar 停车预约",
+        "mandatory": true,
+        "free": false,
+        "cost": "按车辆计费（金额以预约页为准）",
+        "where": "Landmannalaugar 停车预约系统",
+        "leadTime": "6/20–9/13 每日 9:00–16:00 需预约",
+        "materials": [
+          "车牌号"
+        ],
+        "ageLimit": null,
+        "note": "仅自驾者需要；巴士抵达者不适用。",
+        "sourceUrl": "https://www.fi.is/en/hiking-trails/trails/view/laugavegur"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "截至 2026-11-21 无封闭公告；当前处于季节性关闭期（山屋 9/16 关闭），非临时封控。",
+    "statusSourceUrl": "https://www.fi.is/en/hiking-trails/trails/view/laugavegur",
+    "note": "Fjallabak 自然保护区（环境署 ust.is 管辖）：禁止离开标记路径、禁止在非指定地点露营，火山岩与苔藓极脆弱。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 9,
+        "fromDay": 16,
+        "toMonth": 6,
+        "toDay": 24
+      },
+      "reason": "FÍ 山屋与营地关闭期：官方公布开放期为 6 月 25 日–9 月 15 日，此后山屋上锁、无补给与避难。",
+      "sourceUrl": "https://www.fi.is/en/hiking-trails/trails/view/laugavegur",
+      "scope": "全线山屋与营地"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 25,
+        "toMonth": 7,
+        "toDay": 10
+      },
+      "reason": "初夏融雪使河水上涨，蹚水段风险最高；FÍ 建议出发前查 road.is 与 safetravel.is 的路况与水情。",
+      "sourceUrl": "https://safetravel.is/",
+      "scope": "Álftavatn–Emstrur 之间的渡河段"
+    }
+  ],
+  "access": {
+    "nearestCity": "Reykjavík（雷克雅未克）",
+    "nearestAirport": "Keflavík International (KEF)",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "无公共交通直达：夏季有从 Reykjavík 出发的高地巴士，Landmannalaugar 需经 F208 等碎石路，必须 4x4；Þórsmörk 端同样只能巴士或包车。车程未核实。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Hrafntinnusker 山屋",
+        "altitudeM": 1100,
+        "water": "需自带或融雪",
+        "condition": "FÍ 山屋，52 人，无淋浴，冬季上锁",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Álftavatn 山屋",
+        "altitudeM": null,
+        "water": "湖水/溪水",
+        "condition": "FÍ 山屋，72 人，有淋浴",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Emstrur 山屋",
+        "altitudeM": null,
+        "water": "溪水",
+        "condition": "FÍ 山屋，60 人，有淋浴",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Þórsmörk（Húsadalur/Básar）",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "FÍ 营地与山屋（Þórsmörk 73 人），有巴士",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "沿线无商店，只有山屋小卖部（有限食品与燃气）；Landmannalaugar 与 Þórsmörk 有少量补给。必须自带全部食物。",
+    "waterSources": "溪流与湖泊水可直接饮用（冰岛惯例），仍建议过滤；山屋有自来水。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Hrafntinnusker→Landmannalaugar 原路返回（约 12 km）",
+      "Álftavatn、Emstrur 有 4x4 车道，可联系救援车辆接出",
+      "Þórsmörk 有巴士与游客中心，可正常出山"
+    ],
+    "nearestHospital": "Selfoss（南岸城镇，有卫生站；重伤后送 Reykjavík）",
+    "rescueNote": "紧急电话 112；冰岛搜救队（Björgunarsveit）响应，山区无手机信号时需依赖卫星通讯或山屋无线电。官方建议出发前在 safetravel.is 报备行程。",
+    "satelliteRequired": true,
+    "signalCoverage": "山屋附近偶有信号，荒原与河谷基本无信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Landmannalaugar 的彩色流纹岩与地热温泉",
+      "Hrafntinnusker 的黑曜石荒原",
+      "Álftavatn 湖与 Mýrdalssandur 黑砂",
+      "Þórsmörk 的桦木林与冰川河谷"
+    ],
+    "photographySpots": [
+      "Brennisteinsalda 彩色山坡",
+      "Álftavatn 湖",
+      "Emstrur 的 Markarfljót 峡谷",
+      "Þórsmörk 的 Eyjafjallajökull 视角"
+    ],
+    "gearEssential": [
+      "防水徒步鞋（蹚水）",
+      "防水袋（过河用）",
+      "防风防雨硬壳",
+      "保暖中层",
+      "登山杖"
+    ],
+    "suitableFor": [
+      "有 3–5 天连续徒步经验的人",
+      "想住山屋、轻装走线的徒步者",
+      "能接受蹚水与快速变天的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Laugavegur hiking trail",
+        "url": "https://www.fi.is/en/hiking-trails/trails/view/laugavegur",
+        "site": "Ferðafélag Íslands (FÍ)",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Mountain huts – FAQ",
+        "url": "https://www.fi.is/en/mountain-huts/faq",
+        "site": "Ferðafélag Íslands (FÍ)",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Hrafntinnusker mountain hut",
+        "url": "https://www.fi.is/en/mountain-huts/all-mountain-huts/hrafntinnusker",
+        "site": "Ferðafélag Íslands (FÍ)",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Camping",
+        "url": "https://www.fi.is/en/mountain-huts/camping",
+        "site": "Ferðafélag Íslands (FÍ)",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Terms and conditions",
+        "url": "https://www.fi.is/en/mountain-huts/terms-and-conditions",
+        "site": "Ferðafélag Íslands (FÍ)",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Fjallabak Nature Reserve",
+        "url": "https://ust.is/english/visiting-iceland/protected-areas/south/fjallabak-nature-reserve/",
+        "site": "Umhverfisstofnun（冰岛环境署）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Safetravel Iceland",
+        "url": "https://safetravel.is/",
+        "site": "SafeTravel（冰岛官方旅行安全站）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Road conditions – road.is",
+        "url": "https://www.road.is/",
+        "site": "Vegagerðin（冰岛公路局）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "FÍ 官方步道页同时给出两个数字：结构化字段写 Distance 54 km、Estimated walking time 4 days，正文写『55-kilometer』。本次取 54 km（结构化字段），并在 trail.summary 里保留 4 天口径。daysMin=4 对应官方 4 天经典分段（12/12/16/15 km），daysMax=6 覆盖慢速队伍与加走 Fimmvörðuháls 前的缓冲——FÍ 官方 FAQ 另称多数徒步者在步道上住 5 晚（即 5–6 天），两者并不矛盾，已在 season.note 与 intensity 说明。用户 brief 的『约 55 km、4 天』与官方一致。爬升官方未给，留 null。",
+    "crowdLevel": "many",
+    "crowdNote": "7–8 月山屋与营地几乎满员，Landmannalaugar 停车场与温泉白天人很多；6 月下旬与 9 月初明显清净。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "intensity.maxAltitudeM": "medium",
+      "altitudeProfile.distanceKm": "medium",
+      "access.driveHoursFromCity": "low"
+    },
+    "needsReview": true
+  }
+}

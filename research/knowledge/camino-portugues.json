@@ -1,0 +1,227 @@
+{
+  "id": "camino-portugues",
+  "name": "葡萄牙朝圣之路（中央线）",
+  "aliases": [
+    "Camino Portugués",
+    "Caminho Português",
+    "Portuguese Way",
+    "Central Route",
+    "中央线"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "葡萄牙/西班牙",
+    "area": "葡萄牙北部—西班牙加利西亚（Porto → Tui → Santiago de Compostela）",
+    "startPoint": "Porto（Sé do Porto 主教座堂）",
+    "endPoint": "Santiago de Compostela"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "从波尔图北上、经 Tui 进入加利西亚的朝圣主线，终点圣地亚哥。"
+  },
+  "intensity": {
+    "distanceKm": 245,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 10,
+    "daysMax": 14,
+    "maxAltitudeM": null,
+    "difficulty": 2,
+    "difficultyRationale": "中央线以低海拔丘陵、乡道与石铺路为主，单日 20–25 km；无技术难点，但连续两周负重、雨天泥泞与石板路是主要消耗。官方只公布加利西亚段 118.8 km（Tui–Santiago），全程里程与累计爬升、最高海拔官网未公布，故为 null / 多源比对值。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      9
+    ],
+    "okMonths": [
+      4,
+      7,
+      8,
+      10
+    ],
+    "closedMonths": [],
+    "note": "官方未给推荐月份。商业指南普遍建议春（4–6 月）与秋（9–10 月）；7–8 月炎热拥挤、11–2 月多雨且部分庇护所关闭。故 bestMonths 为综合建议、非官方排序。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "朝圣者凭证 Credencial"
+    ],
+    "how": "走线本身无需许可；但要在圣地亚哥领取 Compostela，需持教会发行的 Credencial 并在沿途盖章：步行至少连续 100 km、最后一段必须进入圣地亚哥，且最后 100 km 每天至少盖 2 个章；若在西班牙境外已开始徒步，西班牙境内里程不得少于 70 km。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "朝圣者凭证 Credencial",
+        "mandatory": true,
+        "free": true,
+        "cost": "通常免费或 €2（各发行机构自定，官方未统一）",
+        "where": "仅由教会机构发行：主教区、堂区、Confraternity 等；起点波尔图主教座堂与沿途堂区均可",
+        "leadTime": "出发前办理；全程需随身携带并逐站盖章",
+        "materials": [
+          "护照或身份证"
+        ],
+        "ageLimit": null,
+        "note": "官方：Credencial 为 16 折页纸本，章通常盖在过夜处；最后 100 km 每天至少 2 章。",
+        "sourceUrl": "https://oficinadelperegrino.com/en/pilgrimage/the-credencial/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-21 朝圣办公室未发布路线封闭公告；Compostela 领取需现场取 QR 号，客流高峰不保证当日领取。",
+    "statusSourceUrl": "https://oficinadelperegrino.com/en/pilgrimage/the-compostela/",
+    "note": "permit.required=true 指的是 Credencial（领 Compostela 与住公立庇护所必备），不是入山许可。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 7,
+        "fromDay": 1,
+        "toMonth": 8,
+        "toDay": 31
+      },
+      "reason": "商业指南一致将 7–8 月列为最热、最拥挤时段，正午长距离行走风险高；官方未发布封闭或限流。",
+      "sourceUrl": "https://www.stingynomads.com/camino-portugues/",
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Porto（起点）/ Santiago de Compostela（终点）",
+    "nearestAirport": "Porto OPO / Santiago SCQ（亦可 Vigo VGO）",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "两端均有铁路与机场；Tui 与 Valença 之间可步行过国际桥。车程未公布。"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": "沿线村镇密集：Porto、Barcelos、Ponte de Lima、Valença、Tui、O Porriño、Redondela、Pontevedra、Caldas de Reis、Padrón、Santiago 均有超市/餐饮与庇护所。",
+    "waterSources": "村镇与公共饮水点可补水；夏季需自备 1.5 L 以上。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "沿线每 10–20 km 有村镇与巴士/铁路",
+      "Tui、Pontevedra、Padrón 有火车站"
+    ],
+    "nearestHospital": "Porto（大区医院）/ Vigo（Álvaro Cunqueiro）/ Santiago（Clínico Universitario）",
+    "rescueNote": "葡萄牙 112、西班牙 112；路线为低海拔乡道，救援可达性好。",
+    "satelliteRequired": false,
+    "signalCoverage": "沿线村镇 4G 覆盖良好（官方未给覆盖图）。"
+  },
+  "experience": {
+    "highlights": [
+      "波尔图老城与杜罗河口",
+      "Valença–Tui 跨国际桥",
+      "加利西亚石十字与 hórreo 谷仓",
+      "圣地亚哥主教座堂朝圣者弥撒"
+    ],
+    "photographySpots": [
+      "Porto Ribeira",
+      "Ponte de Lima 罗马桥",
+      "Padrón 与萨里亚方向的田园"
+    ],
+    "gearEssential": [
+      "缓震徒步鞋（石板路多）",
+      "雨具",
+      "防晒",
+      "水袋 1.5 L+"
+    ],
+    "suitableFor": [
+      "首次尝试长距离徒步者",
+      "想住庇护所、轻装的人",
+      "有宗教/文化动机的朝圣者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "The Compostela — 领取条件（连续 100 km、最后一段进入圣地亚哥）",
+        "url": "https://oficinadelperegrino.com/en/pilgrimage/the-compostela/",
+        "site": "oficinadelperegrino.com（Oficina del Peregrino，圣地亚哥朝圣办公室）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "The Credencial — 朝圣者凭证的发行与盖章规则",
+        "url": "https://oficinadelperegrino.com/en/pilgrimage/the-credencial/",
+        "site": "oficinadelperegrino.com（Oficina del Peregrino）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Statistics — 朝圣者统计（页面为图表组件，数字不可机器读取）",
+        "url": "https://oficinadelperegrino.com/en/statistics/",
+        "site": "oficinadelperegrino.com（Oficina del Peregrino）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "The Portuguese Way — 加利西亚段 118.8 km / Medium-Low",
+        "url": "https://www.caminodesantiago.gal/en/make-plans/the-ways/portuguese-way",
+        "site": "caminodesantiago.gal（Xunta de Galicia）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "The Portuguese Coastal Way — 海岸线加利西亚段 163.1 km",
+        "url": "https://www.caminodesantiago.gal/en/make-plans/the-ways/portuguese-coastal-way",
+        "site": "caminodesantiago.gal（Xunta de Galicia）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Rede pública de albergues — 加利西亚公立庇护所网络",
+        "url": "https://www.caminodesantiago.gal/en/red-publica-de-albergues",
+        "site": "caminodesantiago.gal（Xunta de Galicia）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Camino Portugués — 245 km Porto→Santiago、12 个徒步日",
+        "url": "https://www.caminoways.com/camino-portugues",
+        "site": "caminoways.com（商业朝圣行程商）",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Portuguese Camino — Central 243.5 km、10–12 天",
+        "url": "https://www.stingynomads.com/camino-portugues/",
+        "site": "stingynomads.com",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Camino Portugués — 分段里程（Tui–Santiago 六段）",
+        "url": "https://www.mundicamino.com/los-caminos/54/camino-portugues/",
+        "site": "mundicamino.com",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "里程冲突已核对：任务书「约 260 km」实为海岸线口径（CaminoWays 原文：around 260 km on the Coastal route）；中央线 Porto→Santiago 商业指南给 245 km（CaminoWays）、243.5 km（Stingy Nomads）、240 km（Mundicamino）。官方 Xunta 只公布加利西亚段 118.8 km（Tui–Santiago，Medium-Low），葡萄牙段无官方里程。本库取 245 km 并在字段层面保留冲突说明；天数 10–14 天与 12 个徒步日的商业行程一致。官方未公布最高海拔与累计爬升（低海拔线），留 null。Compostela 规则（100 km 连续、最后一段进入圣地亚哥、最后 100 km 每天 2 章、境外起步者西班牙境内至少 70 km）均逐条取自朝圣办公室官网。",
+    "crowdLevel": "many",
+    "crowdNote": "官方统计页仅以图表呈现、无法机器读取具体数字；商业指南称其为仅次于法国线的第二热门线路。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "medium",
+      "intensity.maxAltitudeM": "low"
+    },
+    "needsReview": true
+  }
+}

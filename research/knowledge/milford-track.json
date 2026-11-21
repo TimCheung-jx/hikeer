@@ -1,0 +1,333 @@
+{
+  "id": "milford-track",
+  "name": "米尔福德步道",
+  "aliases": [
+    "Milford Track"
+  ],
+  "location": {
+    "province": "新西兰·峡湾国家公园",
+    "area": "南岛·Fiordland National Park（Te Anau / Milford Sound）",
+    "startPoint": "Glade Wharf（Te Anau Downs 乘船）",
+    "endPoint": "Sandfly Point（乘船至 Milford Sound）",
+    "regionGroup": "大洋洲"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "新西兰最著名的 Great Walk：单向 53.5 km、4 天 3 晚，翻 McKinnon Pass 出峡湾。"
+  },
+  "intensity": {
+    "distanceKm": 53.5,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 4,
+    "daysMax": 4,
+    "maxAltitudeM": 1154,
+    "difficulty": 4,
+    "difficultyRationale": "53.5 km 分 4 天，第 3 天翻 1,154 m McKinnon Pass，单日爬升逾 500 m、下降 1,000 m；步道湿滑、天气变化快，且无公路退出。",
+    "acclimatizationDays": null
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 5,
+      "ascentM": null,
+      "campName": "Clinton Hut",
+      "note": "Glade Wharf→Clinton Hut，官方 5 km、1–1.5 小时，平缓热身"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 17.5,
+      "ascentM": null,
+      "campName": "Mintaro Hut",
+      "note": "Clinton→Mintaro，17.5 km、约 6 小时，沿 Clinton 河谷缓升"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": 1154,
+      "distanceKm": 13,
+      "ascentM": null,
+      "campName": "Dumpling Hut",
+      "note": "翻 Omanui/McKinnon Pass（1,154 m，全线最高），当日爬升超 500 m、下降 1,000 m，6–7 小时"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 18,
+      "ascentM": null,
+      "campName": null,
+      "note": "Dumpling Hut→Sandfly Point，18 km、5.5–6 小时，末段乘船 20 分钟到 Milford Sound"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "okMonths": [
+      4,
+      10
+    ],
+    "closedMonths": [],
+    "note": "Great Walks 季 2026-11-01–2027-04-30（最后出发日 2027-04-28）；5–10 月不作为 Great Walk 运营，步道仍开放但需 alpine 技能与自主保障。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Great Walk 住宿预订（hut）",
+      "船运接驳预订"
+    ],
+    "how": "2026/27 季在 bookings.doc.govt.nz 预订三晚 hut；预订于 2026-05-12 开放（DOC 公告），旺季床位常提前售罄。",
+    "requirements": [
+      {
+        "name": "Great Walk 三晚 hut 预订",
+        "mandatory": true,
+        "free": false,
+        "cost": "旺季成人 NZ$106/晚（国际游客 NZ$152）；儿童 5–17 岁 NZ$53（国际游客 NZ$76）；婴儿免费",
+        "where": "bookings.doc.govt.nz",
+        "leadTime": "2026-05-12 开放 2026/27 季预订；旺季建议开放日订",
+        "materials": [
+          "行程日期",
+          "人数",
+          "徒步者姓名与国籍"
+        ],
+        "ageLimit": "不建议 10 岁以下儿童",
+        "note": "全线禁止露营；无有效 hut 预订不得入山。",
+        "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/fees-and-bookings/"
+      },
+      {
+        "name": "两端船运接驳",
+        "mandatory": true,
+        "free": false,
+        "cost": "由 Te Anau Downs / Milford Sound 运营商定价，官网未公布统一票价",
+        "where": "Te Anau Downs 码头（起点）、Sandfly Point（终点）",
+        "leadTime": "必须提前预订；旺季船位紧张",
+        "materials": [
+          "船票预订确认",
+          "hut 预订确认"
+        ],
+        "ageLimit": null,
+        "note": "DOC 明示「Transport must be booked in advance. There is no vehicle or private access to the start/end of the track.」；Te Anau→Te Anau Downs 巴士约 30 分钟，船约 1 小时 15 分。",
+        "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/getting-there/"
+      },
+      {
+        "name": "非旺季 Backcountry Hut Ticket/Pass",
+        "mandatory": false,
+        "free": false,
+        "cost": "成人 NZ$30/晚、儿童 NZ$15/晚（5/1–10/31）",
+        "where": "DOC visitor centre 或线上购买",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "非旺季不需预订、先到先得；但 DOC 页面另一处模板文字称仍需预订，采信 Bookings 段。",
+        "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": null,
+    "status": "open",
+    "statusNote": "2026/27 Great Walks 季正常开放，hut 预订已开放；冬季步道未封闭但非 Great Walk 运营。",
+    "statusSourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/fees-and-bookings/",
+    "note": "与 Routeburn/Kepler 不同：Milford 只能单向行走、严禁露营、两端必须船接驳，且不允许自由选择住宿点。"
+  },
+  "windows": [
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 5,
+        "fromDay": 1,
+        "toMonth": 10,
+        "toDay": 31
+      },
+      "reason": "非 Great Walks 季：hut 不作为 Great Walk 运营，桥梁拆除、无 ranger、设施缩减；需冰镐、冰爪、雪崩三件套与 PLB，且需自行承担救援风险。",
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/",
+      "scope": "全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 12,
+        "toDay": 31
+      },
+      "reason": "雪崩风险可延续至 12 月；DOC 可能在危险路段安排付费直升机飞越。",
+      "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/",
+      "scope": "McKinnon Pass 及雪崩路段"
+    }
+  ],
+  "access": {
+    "nearestCity": "Te Anau",
+    "nearestAirport": "Queenstown Airport (ZQN)",
+    "driveHoursFromCity": 2,
+    "selfDriveOk": true,
+    "charterNeeded": true,
+    "note": "Queenstown→Te Anau 约 2 小时；Te Anau→Te Anau Downs 巴士 30 分钟，再乘船 1 小时 15 分到 Glade Wharf；终点 Sandfly Point 乘船 20 分钟到 Milford Sound，需再接巴士返回 Te Anau/Queenstown。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Clinton Hut",
+        "altitudeM": null,
+        "water": "hut 冷水与雨水箱；溪流补水需处理",
+        "condition": "Great Walk hut：床垫、燃气灶、冲水厕所、太阳能灯、ranger；无淋浴、无被褥、无餐具",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Mintaro Hut",
+        "altitudeM": null,
+        "water": "hut 冷水与雨水箱；溪流补水需处理",
+        "condition": "Great Walk hut：床垫、燃气灶、冲水厕所、太阳能灯、ranger；无淋浴、无被褥、无餐具",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Dumpling Hut",
+        "altitudeM": null,
+        "water": "hut 冷水与雨水箱；溪流补水需处理",
+        "condition": "Great Walk hut：床垫、燃气灶、冲水厕所、太阳能灯、ranger；无淋浴、无被褥、无餐具",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": null,
+    "waterSources": "三间 hut 有冷水与雨水箱；沿途溪流可补水但需过滤/煮沸；冬季室内供水关闭。",
+    "lightPackPossible": false,
+    "note": "4 天 3 晚全程住固定 hut，无补给点；食物与个人装备需一次背齐；hut 不提供餐具与炊具。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "McKinnon Pass 北侧无公路，唯一常规退出为继续走完或由 DOC/直升机撤离"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "全线无手机信号；DOC 建议携带 PLB/distress beacon。严重伤病需直升机撤离，Te Anau 为最近医疗点。 第 3 天下降 1,000 m 对膝盖压力大；暴雨后溪流暴涨，不要强行过河；11 月前仍有残雪与雪崩风险。",
+    "satelliteRequired": false,
+    "signalCoverage": "全线无手机信号（DOC 明示）。"
+  },
+  "experience": {
+    "highlights": [
+      "Omanui/McKinnon Pass（1,154 m）与纪念碑",
+      "Clinton 河谷温带雨林",
+      "Sutherland Falls 远眺（新西兰最高瀑布之一）",
+      "Arthur 河谷与 Dumpling Hut 段",
+      "Milford Sound 峡湾入口"
+    ],
+    "photographySpots": [
+      "McKinnon Pass 观景台",
+      "Clinton 河谷晨雾",
+      "Sutherland Falls 远眺点",
+      "Arthur 河谷吊桥",
+      "Sandfly Point 峡湾"
+    ],
+    "gearEssential": [
+      "防水外套与防水裤",
+      "3–4 季睡袋",
+      "登山鞋",
+      "头灯与备用电池",
+      "急救包",
+      "PLB/distress beacon",
+      "餐具与炊具（hut 不提供）",
+      "防沙蝇用品",
+      "防晒"
+    ],
+    "suitableFor": [
+      "有 3–4 天徒步经验的独立行者",
+      "想体验新西兰 Great Walk 的背包客",
+      "摄影与峡湾风光爱好者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Milford Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Fees and bookings – Milford Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/fees-and-bookings/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Getting there – Milford Track",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/getting-there/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Great Walks",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/things-to-do/walking-and-tramping/great-walks/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Clinton Hut",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/huts/clinton-hut/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Mintaro Hut",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/huts/mintaro-hut/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Dumpling Hut",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/huts/dumpling-hut/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Ready, set, naturing: DOC Great Walk, hut and campsite bookings open from 12 May",
+        "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/ready-set-naturing-doc-great-walk-hut-and-campsite-bookings-open-from-12-may/",
+        "site": "DOC（新西兰环保部）",
+        "type": "官方公告",
+        "publishedAt": "2026-03-26",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Milford Track transport – Tracknet",
+        "url": "https://www.tracknet.net/",
+        "site": "Tracknet",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "DOC 2026/27 季（2026-11-01–2027-04-30）正常开放，三晚 hut 必须预订；53.5 km 为 DOC 四天里程（5+17.5+13+18）相加，官方未给单一总里程。DOC 页面在非旺季一处模板文字称仍须预订、另一处 Bookings 段称不需预订，采信后者并在此记录冲突。旺季价格为 NZ$106/国际游客 NZ$152，2026-05-12 开放预订。",
+    "crowdLevel": "packed",
+    "crowdNote": "DOC 称 Milford 是入住率最高的 Great Walk 之一（2025/26 夏约 95%），旺季床位开放日即被抢订。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "needsReview": true,
+    "fieldConfidence": {}
+  }
+}

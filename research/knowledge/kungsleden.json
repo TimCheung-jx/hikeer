@@ -1,0 +1,381 @@
+{
+  "id": "kungsleden",
+  "name": "国王之路（Kungsleden，Abisko–Nikkaluokta 段）",
+  "aliases": [
+    "Kungsleden",
+    "King's Trail",
+    "国王小径",
+    "瑞典国王之路",
+    "Abisko–Nikkaluokta"
+  ],
+  "location": {
+    "regionGroup": "欧洲",
+    "province": "瑞典",
+    "area": "北博滕省·瑞典拉普兰（Abisko / Kebnekaise）",
+    "startPoint": "Abisko（阿比斯库游客站）",
+    "endPoint": "Nikkaluokta（尼卡卢奥克塔）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "瑞典国王之路最热门的 Abisko–Nikkaluokta 段 107 km；全线约 450 km"
+  },
+  "intensity": {
+    "distanceKm": 107,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 5,
+    "daysMax": 7,
+    "maxAltitudeM": null,
+    "difficulty": 3,
+    "difficultyRationale": "★ 口径：distanceKm 与天数取 Abisko–Nikkaluokta 段的官方口径（107 km / 5–7 天），不是全线 450 km（约一个月、分 5 段）——本条目只覆盖最热门的一段，全长已在 trail.summary 与 reviewSummary 标明。地形平缓、无技术路段，沼泽木板路与碎石谷道为主，主要难点是负重与天气：日行 15–20 km、连续 5–7 天，遇雨雪时路面泥泞。官方未给该段最高点，Tjäktja 垭口（约 1,150 m）为常被提到的最高点，但本次未能从官方页面核实该数字，故 maxAltitudeM 留 null。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Abiskojaure 山屋",
+      "note": "Abisko→Abiskojaure；官方分段里程未从页面核实（STF 页面正文由 JS 渲染）"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Alesjaure 山屋",
+      "note": "进入 Vistas/Abisko 高原；山屋间距 10–20 km（Visit Sweden）"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Tjäktja 山屋",
+      "note": "翻越 Tjäktja 垭口，本段最高点；海拔未从官方核实"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Sälka 山屋",
+      "note": "垭口下行至 Sälka 谷地"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Singi 山屋",
+      "note": "Singi 为通往 Kebnekaise 的岔路口，STF 有山屋"
+    },
+    {
+      "day": 6,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Kebnekaise fjällstation",
+      "note": "可加登瑞典最高峰 Kebnekaise（2,096 m，往返 1 天）"
+    },
+    {
+      "day": 7,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Nikkaluokta",
+      "note": "出山，巴士接驳 Kiruna"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8
+    ],
+    "okMonths": [
+      6,
+      9
+    ],
+    "closedMonths": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "note": "STF 山屋仅在夏季营业，官方未公布统一开山/封山日期；10 月–5 月为积雪与极夜期，属滑雪季，需完全不同装备与导航能力。6 月与 9 月可能遇残雪与夜间低温。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "山屋床位预订"
+    ],
+    "how": "本段无通行许可要求，但山屋与补给点由 STF 运营，旺季必须提前在 STF 官网预订床位；无预订不保证住宿与餐食。",
+    "requirements": [
+      {
+        "name": "STF 山屋床位预订",
+        "mandatory": false,
+        "free": false,
+        "cost": "按床位/餐食计费，价格见 STF 山屋页",
+        "where": "STF 官网 svenskaturistforeningen.se",
+        "leadTime": "旺季（7–8 月）建议提前数月",
+        "materials": [
+          "信用卡"
+        ],
+        "ageLimit": null,
+        "note": "STF 会员享折扣；部分山屋只收预订客。",
+        "sourceUrl": "https://www.svenskaturistforeningen.se/guider-tips/leder/abisko-nikkaluokta/"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "截至 2026-11-21 无封闭或管控公告；山屋冬季关闭属常规季节性安排，不是临时封控。",
+    "statusSourceUrl": "https://www.svenskaturistforeningen.se/guider-tips/leder/kungsleden/",
+    "note": "全线穿越 Abisko、Stora Sjöfallet、Sarek、Pieljekaise 四个国家公园与 Laponia 世界遗产；部分段落需划船过湖（Abisko–Nikkaluokta 段不涉及）。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 10,
+        "fromDay": 1,
+        "toMonth": 6,
+        "toDay": 15
+      },
+      "reason": "STF 山屋与定期补给关闭、垭口积雪，常规徒步季结束。官方未公布确切开山日，此为据山屋营业期的常年雪季区间。",
+      "sourceUrl": "https://www.svenskaturistforeningen.se/boende/fjallstugor/",
+      "scope": "Abisko–Nikkaluokta 段山屋体系"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 1,
+        "toMonth": 6,
+        "toDay": 20
+      },
+      "reason": "初夏残雪与融雪溪水上涨，木板路下常为积水沼泽；官方建议出发前查询山屋与步道状况。",
+      "sourceUrl": "https://visitsweden.com/where-to-go/northern-sweden/arctic-sweden/kings-trail-kungsleden/",
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "Abisko / Kiruna（基律纳）",
+    "nearestAirport": "Kiruna Airport (KRN)",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Stockholm 乘 SJ 夜车可直达 Abisko；Kiruna 机场转火车或巴士约 1.5 小时（Visit Sweden）。Nikkaluokta 端有巴士回 Kiruna。自驾车程未核实。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Abiskojaure 山屋",
+        "altitudeM": null,
+        "water": "湖水/溪水，需煮沸",
+        "condition": "STF 山屋，床位与厨房",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Alesjaure 山屋",
+        "altitudeM": null,
+        "water": "溪水",
+        "condition": "STF 山屋，规模较大",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Tjäktja 山屋",
+        "altitudeM": null,
+        "water": "溪水",
+        "condition": "STF 山屋，较小，垭口下方",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Sälka 山屋",
+        "altitudeM": null,
+        "water": "溪水",
+        "condition": "STF 山屋",
+        "hasLodge": true
+      },
+      {
+        "day": 5,
+        "name": "Singi 山屋",
+        "altitudeM": null,
+        "water": "溪水",
+        "condition": "STF 山屋，Kebnekaise 岔路口",
+        "hasLodge": true
+      },
+      {
+        "day": 6,
+        "name": "Kebnekaise fjällstation",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "STF 山地站，可加登 Kebnekaise",
+        "hasLodge": true
+      },
+      {
+        "day": 7,
+        "name": "Nikkaluokta",
+        "altitudeM": null,
+        "water": "自来水",
+        "condition": "出山点，有巴士与餐厅",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "STF 山屋有小卖部（食品、燃气），但选择有限且价高；Kebnekaise fjällstation 补给最全。Kvikkjokk–Ammarnäs 段无 STF 山屋，本段不受影响。",
+    "waterSources": "溪流与湖泊水普遍可饮，仍建议过滤或煮沸；山屋有自来水。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "多数山屋有无线电/电话，可联系 STF 与救援部门",
+      "Kebnekaise fjällstation 有公路接驳至 Nikkaluokta",
+      "Singi 可经 Kungsleden 南段或原路撤回 Abisko"
+    ],
+    "nearestHospital": "Kiruna（基律纳医院）",
+    "rescueNote": "瑞典山区救援由警署协调，紧急电话 112；山屋管理员可协助联络。主要风险为失温、涉水与天气突变，而非技术难度。",
+    "satelliteRequired": false,
+    "signalCoverage": "大部分路段无手机信号，山屋附近偶有；建议带离线地图与备用电源。"
+  },
+  "experience": {
+    "highlights": [
+      "Lapporten U 形山谷的经典视角",
+      "Tjäktja 垭口的开阔高原",
+      "可加登瑞典最高峰 Kebnekaise（2,096 m）",
+      "Laponia 世界遗产与萨米人放牧地"
+    ],
+    "photographySpots": [
+      "Abisko 的 Lapporten 山口",
+      "Tjäktja 垭口",
+      "Alesjaure 湖群",
+      "Kebnekaise 山麓"
+    ],
+    "gearEssential": [
+      "防水徒步鞋（沼泽与涉水）",
+      "防蚊头网（6–7 月）",
+      "保暖中层与防风外层",
+      "睡袋内胆（山屋）",
+      "现金/卡（山屋小卖部）"
+    ],
+    "suitableFor": [
+      "首次尝试多日山屋徒步的人",
+      "想轻装走长线、每晚有床的徒步者",
+      "能接受多变天气与泥泞路面的徒步者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Kungsleden – the King's Trail in Swedish Lapland",
+        "url": "https://visitsweden.com/where-to-go/northern-sweden/arctic-sweden/kings-trail-kungsleden/",
+        "site": "Visit Sweden（瑞典国家旅游局）",
+        "type": "官方公告",
+        "publishedAt": "2026-03-13",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Kungsleden Abisko–Nikkaluokta: 107 km på 5–7 dagar",
+        "url": "https://www.svenskaturistforeningen.se/guider-tips/leder/abisko-nikkaluokta/",
+        "site": "Svenska Turistföreningen (STF)",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Vandra Kungsleden – etapper, karta och svårighetsgrad",
+        "url": "https://www.svenskaturistforeningen.se/guider-tips/leder/kungsleden/",
+        "site": "Svenska Turistföreningen (STF)",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "STF Abisko fjällstuga",
+        "url": "https://www.svenskaturistforeningen.se/boende/fjallstuga/abisko/",
+        "site": "Svenska Turistföreningen (STF)",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "STF Singi fjällstuga",
+        "url": "https://www.svenskaturistforeningen.se/boende/fjallstuga/singi/",
+        "site": "Svenska Turistföreningen (STF)",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "STF fjällstugor（山屋总览）",
+        "url": "https://www.svenskaturistforeningen.se/boende/fjallstugor/",
+        "site": "Svenska Turistföreningen (STF)",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Länsstyrelsen Norrbotten",
+        "url": "https://www.lansstyrelsen.se/norrbotten/",
+        "site": "瑞典北博滕省行政委员会",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Kiruna Lappland",
+        "url": "https://www.kirunalapland.se/",
+        "site": "Kiruna Lappland 旅游局",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Naturvårdsverket（瑞典环境保护署）",
+        "url": "https://www.naturvardsverket.se/",
+        "site": "Naturvårdsverket",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "SJ（瑞典国铁）",
+        "url": "https://www.sj.se/",
+        "site": "SJ AB",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "★ 口径说明：Kungsleden 全长「more than 450 kilometres」（Visit Sweden，约 450 km，分 5 段，全程约一个月）；本条目取最热门的 Abisko–Nikkaluokta 段，官方口径 107 km / 5–7 天（Visit Sweden 与 STF 页面标题一致），故 distanceKm=107、daysMin=5、daysMax=7，不代表全线。用户 brief 的「全长约 440 km」与官方「450 km 以上」不符，本文以 Visit Sweden 为准并在 trail.summary 中写明全长。爬升、最高点、逐日里程均未从官方页面取得（STF 正文由 JS 渲染），故留 null，不用游记数字补。",
+    "crowdLevel": "many",
+    "crowdNote": "7–8 月 Abisko–Nikkaluokta 段是全线最挤的一段，山屋常满；6 月与 9 月人少但天气更不稳。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "intensity.maxAltitudeM": "low",
+      "altitudeProfile": "low",
+      "season.bestMonths": "medium",
+      "windows": "medium"
+    },
+    "needsReview": true
+  }
+}
