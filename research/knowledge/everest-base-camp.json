@@ -1,0 +1,266 @@
+{
+  "id": "everest-base-camp",
+  "name": "EBC 珠峰大本营",
+  "trail": {
+    "summary": "从卢卡拉走进萨加玛塔国家公园，沿夏尔巴村落抵达珠峰大本营。"
+  },
+  "intensity": {
+    "distanceKm": null,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 12,
+    "daysMax": 16,
+    "maxAltitudeM": 5350,
+    "difficulty": 5,
+    "difficultyRationale": "单日爬升常见 600–900 m，全程在 2,600–5,350 m 之间；真正的难点是高原适应与急性高原病（AMS/HAPE/HACE）风险 —— 本线从卢卡拉（2,860 m）直接向上，适应时间比多数路线更紧。",
+    "acclimatizationDays": null
+  },
+  "season": {
+    "bestMonths": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "okMonths": [
+      12,
+      1,
+      2,
+      6,
+      7,
+      8,
+      9
+    ],
+    "closedMonths": [],
+    "note": "NTB《Sagarmatha National Park》官方 Best Season 原文：October-November and March-May。12–2 月有雪、白天约 5°C；6–9 月为雨季。官方未宣布任何月份封闭。"
+  },
+  "permit": {
+    "required": true,
+    "types": [],
+    "how": "Sagarmatha National Park 入园许可 TIMS 卡（Revised TIMS） Khumbu Pasanglhamu 乡镇旅游费 尼泊尔旅游签证（入境）",
+    "requirements": [
+      {
+        "name": "Sagarmatha National Park 入园许可",
+        "mandatory": true,
+        "free": true,
+        "cost": "NPR 3,000（非 SAARC 外国人）；NPR 1,500（SAARC）；NPR 100（尼泊尔人）；10 岁以下免费",
+        "where": "加德满都 Bhrikutimandap 的 Tourist Service Center；或 Jorsale 等公园 entry point",
+        "leadTime": "页面未规定提前期；可在加德满都或入口现场办理",
+        "materials": [],
+        "ageLimit": null,
+        "note": "依据 NTB《Park Entry Fees》：Sagarmatha National Park 外国人 NPR 3,000、SAARC NPR 1,500、尼泊尔人 NPR 100，10 岁以下免费；费用可在 Tourist Service Center, Bhrikutimandap, Kathmandu 或 entry points 支付。NTB《Sagarmatha National Park》页把尼泊尔人票价写作 NPR 25，与前者冲突；外国人/SAARC 价格两页一致。",
+        "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees"
+      },
+      {
+        "name": "TIMS 卡（Revised TIMS）",
+        "mandatory": true,
+        "free": true,
+        "cost": "NPR 2,000（非 SAARC）；NPR 1,000（SAARC）",
+        "where": "tims.ntb.gov.np（仅注册旅行社可操作）",
+        "leadTime": "页面未规定提前期；须在出发前由注册旅行社线上申请",
+        "materials": [],
+        "ageLimit": null,
+        "note": "依据 NTB《TIMS Card》：Revised TIMS 自 2023-03-31 生效；Everest Region（含 EBC）在列；必须由持证向导陪同并由注册旅行社签发；TIMS 费 NPR 1,000 SAARC / NPR 2,000 其他；线上支付，系统 tims.ntb.gov.np。TAAN《TIMS Overview》将 EBC 的 TIMS 进出点均列为 Monjo。注意 NTB《Trekking in Nepal》仍写可独自徒步，与 2023 修订版冲突，应以 TIMS 页为准。",
+        "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card"
+      },
+      {
+        "name": "Khumbu Pasanglhamu 乡镇旅游费",
+        "mandatory": true,
+        "free": true,
+        "cost": "NPR 3,000（非 SAARC、非中国）；NPR 2,000（SAARC 及中国）",
+        "where": "Lukla、Jorsalle、Lukla 直升机坪（三个征收点）",
+        "leadTime": "现场缴纳；报道未规定提前期",
+        "materials": [],
+        "ageLimit": null,
+        "note": "依据 Kantipur（ekantipur.com）2025-05-26 尼泊尔语报道：Khumbu Pasanglhamu 乡镇向外籍游客收取旅游费，后段原文 'सार्क र चीनका पर्यटकबाट प्रतिव्यक्ति दुई हजार रुपैयाँ र सार्क बाहेकका अन्य मुलुकका पर्यटकहरूबाट प्रतिव्यक्ति तीन हजार रुपैयाँ'（SAARC 与中国 2,000，其他 3,000）；征收点为 Lukla、Jorsalle、Lukla 直升机坪。报道前段又写外国人 2,000，与后段冲突，采用后段更具体表述。乡镇官网 khumbupasanglhamumun.gov.np 多次抓取失败，未取得官方原文；2026 年是否调整未查到更新。",
+        "sourceUrl": "https://ekantipur.com/koshi-pradesh/2025/05/26/khumbu-pasanglhamu-rural-municipality-collected-150-million-revenue-as-tourism-fee-47-26.html"
+      },
+      {
+        "name": "尼泊尔旅游签证（入境）",
+        "mandatory": true,
+        "free": true,
+        "cost": "US$30（15 天多次入境）；US$50（30 天）；US$125（90 天）",
+        "where": "TIA、Pokhara、Lumbini 机场落地签；或 nepaliport.immigration.gov.np 预填；或尼泊尔驻外使领馆",
+        "leadTime": "落地签现场办理；在线预填表可提前完成",
+        "materials": [],
+        "ageLimit": null,
+        "note": "依据 NTB《Tourist Visa》：除印度外所有外国游客须持旅游签证；可落地签或提前申请；多次入境 15 天 US$30、30 天 US$50、90 天 US$125；印度公民免签。此为非徒步许可，但属入境强制要求。",
+        "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tourist-visa"
+      }
+    ],
+    "guideRequired": "required",
+    "horseRequired": null,
+    "status": "open",
+    "statusNote": "截至 2026-11-21，在 NTB、DNPWC、TAAN、NTNC 的相关页面未查到针对 EBC 的封闭或限制公告；Sagarmatha 国家公园无独立官网（sagarmathanationalpark.gov.np 返回 404），DNPWC 的公园页也无公告。NTB 最新旅行预警为 2026-10-29《Travel Advisory: Heavy Rainfall》：Cyclone Arnab 影响，10/30–31 高海拔与喜马拉雅山区可能大雪、暴风雪、雪崩，建议推迟前往 high-hill and Himalayan areas；该预警针对特定日期，已过期，不是当前封闭。verdict=open 仅表示未查到封闭公告，不是官方开放保证。",
+    "statusSourceUrl": "https://ntb.gov.np/en/travel-updates1",
+    "note": null
+  },
+  "access": {
+    "nearestCity": "加德满都（Kathmandu，门户城市）",
+    "nearestAirport": "加德满都 KTM 转机至卢卡拉 LUA（约 30 分钟，受天气影响大）；或加德满都乘车至 Jiri 后步行进入",
+    "driveHoursFromCity": null,
+    "selfDriveOk": null,
+    "charterNeeded": null,
+    "note": "NTB《Sagarmatha National Park》原文：'Fly to Lukla which is 30 minutes by air from Kathmandu OR take a bus to Jiri, and trek onward'；NTB《Everest》原文：从 Jiri 步行约多 10 天到 Namche（3,500 m）。NTB 未给 IATA 代码；LUA 为通用代码，官方页未确认。"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": null,
+    "waterSources": null,
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [],
+    "nearestHospital": null,
+    "rescueNote": null,
+    "satelliteRequired": true,
+    "signalCoverage": "Namche 以上信号断续，Gorak Shep 与 EBC 基本无信号；建议自备卫星通讯。紧急电话 112（加德满都）；高山病可就近联系 HRA 的 Everest ER（Pheriche）。"
+  },
+  "experience": {
+    "highlights": [
+      "珠峰（8,848 m）与昆布冰川",
+      "珠峰大本营（5,350 m）",
+      "Kala Patthar 日出观景台",
+      "Namche Bazaar 集市与夏尔巴文化",
+      "Tengboche 寺与阿玛达布朗峰（6,812 m）",
+      "昆布地区的吊桥与杜鹃林"
+    ],
+    "photographySpots": [
+      "Kala Patthar 看珠峰日照金山",
+      "Tengboche 寺背靠阿玛达布朗",
+      "Namche Bazaar 山谷夜景",
+      "Thukla Pass 的纪念石堆",
+      "Khumbu 冰川与冰塔林（EBC 观景点）",
+      "Pangboche 老寺"
+    ],
+    "gearEssential": [
+      "分层保暖（Gorak Shep 夜间可到 -15°C，羽绒或厚抓绒必备）",
+      "防风防水外层",
+      "高帮徒步靴（碎石与冰面）",
+      "登山杖",
+      "头灯",
+      "睡袋（客栈被子普遍不足）",
+      "防晒与墨镜（雪面反射强，需 CAT 3–4）",
+      "水净化（药片或滤水器）",
+      "高原反应药（遵医嘱，勿自行滥用）",
+      "现金 NPR（山上无 ATM，汇率差）"
+    ],
+    "suitableFor": [
+      "有高海拔徒步经验者（建议先走过 4,000 m 以上路线）",
+      "能把行程留出适应日、不硬赶进度的人",
+      "能接受简陋住宿与高海拔睡眠质量下降的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Park Entry Fees",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "TIMS Card",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "TIMS Overview",
+        "url": "https://www.taan.org.np/page/tims-overview",
+        "site": "Trekking Agencies' Association of Nepal (TAAN)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Everest Base Camp",
+        "url": "https://ntb.gov.np/en/everest-base-camp",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Sagarmatha National Park",
+        "url": "https://ntb.gov.np/en/sagarmatha-national-park",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Everest",
+        "url": "https://ntb.gov.np/en/everest",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Safety in the Mountains",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/safety-in-the-mountains",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Everest ER",
+        "url": "https://www.himalayanrescue.org/everest-base-camp-clinic",
+        "site": "Himalayan Rescue Association Nepal (HRA)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Health Problems",
+        "url": "https://www.himalayanrescue.org/health-problems",
+        "site": "Himalayan Rescue Association Nepal (HRA)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Khumbu Pasanglhamu rural municipality collected 150 million revenue as tourism fee",
+        "url": "https://ekantipur.com/koshi-pradesh/2025/05/26/khumbu-pasanglhamu-rural-municipality-collected-150-million-revenue-as-tourism-fee-47-26.html",
+        "site": "Kantipur / ekantipur.com",
+        "type": "攻略集合站",
+        "publishedAt": "2025-05-26",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Travel Updates（最新条目 Travel Advisory: Heavy Rainfall，2026-10-29）",
+        "url": "https://ntb.gov.np/en/travel-updates1",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": "2026-10-29",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Tourist Visa",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tourist-visa",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "NTB 原文给出两项官方数字：天数（The two-week trek）与 EBC 海拔 5,350 m；全程距离与累计爬升官方无数据，故留空。轨迹为沿线真实聚落点位求解 + 直线连接（OSM 无可用完整徒步关系），地图标注「虚线 = 点位示意连线」。向导要求官方文档自相矛盾：NTB《Trekking in Nepal》仍写可独自徒步，但 2023-03-31 修订版 TIMS 要求 EBC/ABC/AC 必须持证向导 + 注册旅行社 —— 本站采用修订版 TIMS 页，标为「强制向导」。Khumbu 乡镇费金额取自 Kantipur 报道（官网抓取失败）。",
+    "crowdLevel": "many",
+    "crowdNote": "10–11 月与 3–5 月是旺季，Namche 以上客栈与 Lukla 航班都紧张；Lukla 航班受天气影响常连续取消。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.totalAscentM": "low",
+      "permit.requirements": "medium"
+    },
+    "needsReview": true
+  }
+}

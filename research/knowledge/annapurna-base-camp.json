@@ -1,0 +1,248 @@
+{
+  "id": "annapurna-base-camp",
+  "name": "ABC 安纳普尔纳大本营",
+  "trail": {
+    "summary": "沿 Modi Khola 峡谷上行，走到被 7,000 m 级群峰围住的安纳普尔纳大本营。"
+  },
+  "intensity": {
+    "distanceKm": null,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 7,
+    "daysMax": 11,
+    "maxAltitudeM": 4130,
+    "difficulty": 4,
+    "difficultyRationale": "总爬升集中在前 4 天，从 Nayapul（约 1,000 m）升到 ABC（约 4,100 m）；难点是连续的大台阶（Chhomrong 一带）、雨季的蚂蟥与湿滑石阶，以及 ABC 的低温。",
+    "acclimatizationDays": null
+  },
+  "season": {
+    "bestMonths": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "okMonths": [
+      12,
+      1,
+      2,
+      6,
+      7,
+      8
+    ],
+    "closedMonths": [],
+    "note": "NTB《Annapurna Conservation Area》官方 Best Season 原文：March-May; September-November。官方未列封闭月份。6–9 月为季风降雨（蚂蟥、滑坡风险）；12–2 月高海拔寒冷积雪，ABC 一带客栈多关闭。"
+  },
+  "permit": {
+    "required": true,
+    "types": [],
+    "how": "Annapurna Conservation Area Project (ACAP) 入园许可 TIMS 卡（Revised TIMS） 尼泊尔旅游签证（入境）",
+    "requirements": [
+      {
+        "name": "Annapurna Conservation Area Project (ACAP) 入园许可",
+        "mandatory": true,
+        "free": true,
+        "cost": "NPR 3,000（非 SAARC）；NPR 1,000（SAARC）；10 岁以下免费",
+        "where": "epermit.ntnc.org.np 在线；或 ACAP entry check-post 现场（现场办理费用翻倍）",
+        "leadTime": "页面未规定提前期；可在线申请",
+        "materials": [],
+        "ageLimit": null,
+        "note": "依据 NTNC 官方电子许可页：ACAP entry fee NRs. 3,000 foreigners、NRs. 1,000 SAARC（tax included）；online 支付另加 2.9% gateway charge；check-post 办理收双倍；单次入境有效；10 岁以下免许可。NTB《Park Entry Fees》同价（3,000/1,000）。注意 NTB《Annapurna Conservation Area》页仍显示旧价（外国人 2,000、SAARC 200、尼泊尔人免费），与上述两处冲突，应采用 epermit 与 Park Entry Fees。",
+        "sourceUrl": "https://epermit.ntnc.org.np/"
+      },
+      {
+        "name": "TIMS 卡（Revised TIMS）",
+        "mandatory": true,
+        "free": true,
+        "cost": "NPR 2,000（非 SAARC）；NPR 1,000（SAARC）",
+        "where": "tims.ntb.gov.np（仅注册旅行社可操作）",
+        "leadTime": "页面未规定提前期；须在出发前由注册旅行社线上申请",
+        "materials": [],
+        "ageLimit": null,
+        "note": "依据 NTB《TIMS Card》：Revised TIMS 自 2023-03-31 生效；Annapurna Region 的 Poon Hill-ABC 在列；必须由持证向导陪同并由注册旅行社签发；费用 NPR 1,000 SAARC / NPR 2,000 其他。TAAN《TIMS Overview》将 Poon Hill-ABC 的 TIMS 进出点均列为 Birethanti。",
+        "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card"
+      },
+      {
+        "name": "尼泊尔旅游签证（入境）",
+        "mandatory": true,
+        "free": true,
+        "cost": "US$30（15 天多次入境）；US$50（30 天）；US$125（90 天）",
+        "where": "TIA、Pokhara、Lumbini 机场落地签；或 nepaliport.immigration.gov.np 预填；或尼泊尔驻外使领馆",
+        "leadTime": "落地签现场办理；在线预填表可提前完成",
+        "materials": [],
+        "ageLimit": null,
+        "note": "依据 NTB《Tourist Visa》：除印度外所有外国游客须持旅游签证；多次入境 15 天 US$30、30 天 US$50、90 天 US$125；印度公民免签。此为非徒步许可，但属入境强制要求。",
+        "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tourist-visa"
+      }
+    ],
+    "guideRequired": "required",
+    "horseRequired": null,
+    "status": "open",
+    "statusNote": "截至 2026-11-21，在 NTB、DNPWC、NTNC、TAAN 官网未查到针对 ABC 的封闭或限制公告。NTB 最新旅行预警为 2026-10-29《Travel Advisory: Heavy Rainfall》：Cyclone Arnab 影响，10/30–31 高海拔与喜马拉雅山区可能大雪、暴风雪、雪崩，建议推迟前往 high-hill and Himalayan areas；该预警针对特定日期，已过期，不是当前封闭。verdict=open 仅表示未查到封闭公告，不是官方开放保证。",
+    "statusSourceUrl": "https://ntb.gov.np/en/travel-updates1",
+    "note": null
+  },
+  "access": {
+    "nearestCity": "博卡拉（Pokhara）",
+    "nearestAirport": "博卡拉 PKR（加德满都飞 30 分钟或公路 202 km），再乘车至 Nayapul",
+    "driveHoursFromCity": null,
+    "selfDriveOk": null,
+    "charterNeeded": null,
+    "note": "NTB《Annapurna Conservation Area》原文：'From Pokhara, which is 202 km by road or 30 minutes by air from Kathmandu'。NTB 未给 Pokhara 机场 IATA 代码；PKR 为通用代码，官方页未确认；也未给 Pokhara 到登山口的交通时长。"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": null,
+    "waterSources": null,
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [],
+    "nearestHospital": null,
+    "rescueNote": null,
+    "satelliteRequired": false,
+    "signalCoverage": "Chhomrong 以下信号断续，Bamboo 以上基本无信号。紧急电话 112。"
+  },
+  "experience": {
+    "highlights": [
+      "安纳普尔纳大本营（约 4,100 m）的环形雪峰",
+      "Poon Hill 日出（行程变体）",
+      "Ghandruk 的古荣族村落",
+      "Chhomrong 看安纳普尔纳南峰",
+      "Jhinu Danda 温泉",
+      "杜鹃林（3–4 月盛花）"
+    ],
+    "photographySpots": [
+      "Poon Hill 看道拉吉里与安纳普尔纳南峰",
+      "ABC 看安纳普尔纳 I 峰日照金山",
+      "Ghandruk 石屋与梯田",
+      "Chhomrong 的阶梯村落",
+      "Bamboo 一带的竹林雾景",
+      "Machhapuchhre（鱼尾峰）"
+    ],
+    "gearEssential": [
+      "防水外层与防水裤（峡谷湿热，雨季常下雨）",
+      "抓绒或薄羽绒（ABC 夜间可到 -10°C）",
+      "速干衣裤（低海拔湿热）",
+      "徒步鞋（大量石阶，抓地要好）",
+      "登山杖（台阶下坡护膝）",
+      "头灯",
+      "睡袋（客栈被子不足）",
+      "水净化（药片或滤水器）",
+      "防蚂蟥（雨季：绑腿、盐、驱虫剂）",
+      "现金 NPR（山上无 ATM）"
+    ],
+    "suitableFor": [
+      "有 4 天以上徒步经验、能连续爬升的人",
+      "想用一周左右拿到高海拔大本营体验的人",
+      "能接受湿滑石阶与客栈住宿的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "ACAP Online Permit",
+        "url": "https://epermit.ntnc.org.np/",
+        "site": "National Trust for Nature Conservation (NTNC)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Park Entry Fees",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "TIMS Card",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "TIMS Overview",
+        "url": "https://www.taan.org.np/page/tims-overview",
+        "site": "Trekking Agencies' Association of Nepal (TAAN)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Annapurna Conservation Area",
+        "url": "https://ntb.gov.np/en/annapurna-conservation-area",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Annapurna Conservation Area Project (ACAP)",
+        "url": "https://ntnc.org.np/project/annapurna-conservation-area-project-acap",
+        "site": "National Trust for Nature Conservation (NTNC)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Safety in the Mountains",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/safety-in-the-mountains",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Health Problems",
+        "url": "https://www.himalayanrescue.org/health-problems",
+        "site": "Himalayan Rescue Association Nepal (HRA)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Trekking in Nepal",
+        "url": "https://ntb.gov.np/en/things-to-do/trekking",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Travel Updates（最新条目 Travel Advisory: Heavy Rainfall，2026-10-29）",
+        "url": "https://ntb.gov.np/en/travel-updates1",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": "2026-10-29",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Tourist Visa",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tourist-visa",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "强度四项（距离、累计爬升、建议天数、最高海拔）官方全部没有：NTB 的 annapurna-base-camp 专页返回 404，《Annapurna Conservation Area》页只给季节、交通与 ACAP 费用。本站只保留编者给的 7–11 天，其余留空。轨迹为沿线真实聚落点位求解 + 直线连接，且 DEM 沿直线采样会削平峰谷，故不据此填最高海拔。向导要求：2023-03-31 修订版 TIMS 要求 ABC 必须持证向导 + 注册旅行社（与 NTB《Trekking in Nepal》旧文冲突，采用 TIMS 页）。 ABC 营地海拔通行资料约 4,130 m；本项目 DEM 采样得 4,082 m（SRTM/Copernicus 在陡峭谷地系统偏低约 50 m），KPI 取 4,130，剖面取采样值。",
+    "crowdLevel": "many",
+    "crowdNote": "10–11 月与 3–5 月旺季，Chhomrong 至 ABC 的客栈床位紧张；ABC 本身床位有限，常在下午就被占满。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.totalAscentM": "low",
+      "intensity.maxAltitudeM": "low",
+      "intensity.daysMin": "low",
+      "intensity.daysMax": "low"
+    },
+    "needsReview": true
+  }
+}

@@ -66,6 +66,15 @@ interface ResearchRoute {
  * 所以必须收敛。顺序即优先级：越具体的匹配放前面。
  */
 const SOURCE_TYPE_RULES: Array<[RegExp, string]> = [
+  /*
+   * 英文标签必须排在最前。西班牙那批调研用的是 `official` / `official-tourism` /
+   * `guide` 这种写法，中文正则一条都匹配不上，会**全部落到最后的默认值
+   * 「攻略集合站」**——于是官方朝圣者办公室、西班牙文化部、国民警卫队的页面
+   * 全被标成二手攻略站，来源可信度当场失真。
+   * 顺序还要注意：`official-tourism` 必须先于 `official`，否则前者被后者吃掉。
+   */
+  [/official[-_\s]?tourism|tourisme|tourism|turismo/i, "景区/管理方"],
+  [/official|\bgov\b|gouv|gobierno|ministerio|xunta|conselleria|patrimonio/i, "官方公告"],
   [/地图|轨迹|osm|gpx|wikiloc|gps/i, "地图/轨迹库"],
   [/个人|博客|blog|游记|日记|vlog/i, "个人游记"],
   [/商业|俱乐部|旅行社|tour\s*operator|expedition/i, "商业俱乐部"],
@@ -189,6 +198,8 @@ interface Editorial {
   satelliteRequired?: boolean | null;
   signalCoverage?: string | null;
   guideRequired?: "required" | "recommended" | "not_needed" | null;
+  /** 调研里的 nearestAirport 常是 {name, code} 对象，str() 会返回 null；需要时在此直接补一段文字 */
+  nearestAirport?: string | null;
   gear?: string[];
   highlights?: string[];
   suitableFor?: string[];
@@ -315,6 +326,279 @@ const EDITORIAL: Record<string, Editorial> = {
     needsReview: false,
     fieldConfidence: { "intensity.totalAscentM": "low" },
   },
+
+  // ── 圣地亚哥朝圣之路 · 法国线 ────────────────────────────────
+  // 关键取舍：官方（Turespaña）只写「Distance: 930 km. Stages: about 32.」，
+  // 而 930 km 含 Aragón 支线（官方单列 150 km），两支在 Puente la Reina 汇合。
+  // 930 − 150 = 780 km 才是经典法线主线 —— 这是**推算**，不是原文数字，
+  // 所以里程标 low。天数同理：官方「约 32 段」是分段数，不是行程建议，
+  // 30–35 天是编者按 780 km / 每天 22–26 km 定的。
+  "camino-frances": {
+    summary: "从法国边境的圣让皮耶德波尔走到圣地亚哥，780 km 的朝圣主线。",
+    daysMin: 30,
+    daysMax: 35,
+    difficulty: 2,
+    difficultyRationale:
+      "单日强度不高（常见 20–25 km、爬升温和、每天都有村镇），难的是连续 30 天以上的累积消耗、足部损伤和 Meseta 段的无聊。",
+    okMonths: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    closedMonths: [],
+    seasonNote:
+      "全线全年开放，官方未宣布任何封闭月份，也未指定推荐月份。可引的官方提示只有国民警卫队《Decálogo》建议尽量避免 11 月至 3 月独行、尽量在白天行进。冬季部分山区庇护所关闭，7–8 月 Meseta 段高温。2027 年为 Jacobeo 圣年（Real Decreto-ley 8/2025 列为特殊公共利益事件），人流会显著增加。",
+    guideRequired: "not_needed",
+    lightPackPossible: true,
+    satelliteRequired: false,
+    signalCoverage: "沿途村镇有信号，山区与 Meseta 段有盲区。紧急电话 112。",
+    gear: [
+      "徒步鞋（以轻便耐磨为先，不必重装登山靴）",
+      "防水外套与薄雨披",
+      "速干衣裤",
+      "抓绒或薄羽绒（春秋清晨与加利西亚段）",
+      "登山杖（长下坡护膝）",
+      "睡袋内胆（住公立庇护所 albergue）",
+      "头灯",
+      "水壶或水袋",
+      "防晒与宽檐帽（Meseta 无遮荫）",
+      "急救包与足部护理（水泡是这条线最高发的伤）",
+    ],
+    highlights: [
+      "圣地亚哥大教堂与朝圣者弥撒",
+      "Pamplona 老城与海明威路线",
+      "Burgos 大教堂",
+      "León 大教堂的彩窗",
+      "Meseta 高原的辽阔与空旷",
+      "O Cebreiro 山口进入加利西亚",
+      "抵达 Santiago 的 Praza do Obradoiro",
+    ],
+    photographySpots: [
+      "Roncesvalles 修道院晨雾",
+      "Puente la Reina 的六拱桥",
+      "Meseta 的孤树与长直路",
+      "León 大教堂彩窗",
+      "O Cebreiro 石屋",
+      "Santiago 大教堂正面与朝圣者广场",
+    ],
+    suitableFor: [
+      "第一次走长距离的人",
+      "喜欢人文、村镇与同伴多过荒野独处的人",
+      "能接受 30 天以上连续行走与单调路段的人",
+    ],
+    crowdLevel: "many",
+    crowdNote: "夏季与 Jacobeo 圣年（2027）人最多；公立庇护所先到先得，旺季需早起抢床位。",
+    reviewSummary:
+      "里程为推算值：官方页写 930 km / 约 32 段，同页把 Aragón 支线（150 km）单列，扣除得主线约 780 km；页面另一处写「after another 800 kilometres」，与推算值接近但非原文数字。累计爬升与最高海拔官方无数据。全线徒步无需许可证：Credencial 是教会护照（朝圣者办公室原文「The Credencial does not generate any rights to the pilgrim」），用于住教会庇护所与申请 Compostela；Compostela 需同一路线连续步行 ≥100 km 且最后一段走进 Santiago 大教堂。",
+    confidence: "high",
+    needsReview: false,
+    fieldConfidence: {
+      "intensity.distanceKm": "low",
+      "intensity.daysMin": "low",
+      "intensity.daysMax": "low",
+      "season.bestMonths": "low",
+    },
+  },
+
+  // ── EBC 珠峰大本营 ─────────────────────────────────────────
+  // 只有天数和最高海拔是官方数字（NTB 原文「The two-week trek」「EBC 海拔 5,350m」）。
+  // 里程和爬升官方确实没有，不编 —— 但轨迹仍是自己采的，所以把「这条线有多长」
+  // 留在 geometry.note 里说清楚，intensity.distanceKm 保持 null。
+  "everest-base-camp": {
+    summary: "从卢卡拉走进萨加玛塔国家公园，沿夏尔巴村落抵达珠峰大本营。",
+    daysMin: 12,
+    daysMax: 16,
+    difficulty: 5,
+    difficultyRationale:
+      "单日爬升常见 600–900 m，全程在 2,600–5,350 m 之间；真正的难点是高原适应与急性高原病（AMS/HAPE/HACE）风险 —— 本线从卢卡拉（2,860 m）直接向上，适应时间比多数路线更紧。",
+    // 官方 Best Season 原文「October-November and March-May」；12–2 月有雪、
+    // 6–9 月雨季但从未宣布封闭 —— 所以其余月份进 okMonths 而不是 closedMonths。
+    okMonths: [12, 1, 2, 6, 7, 8, 9],
+    closedMonths: [],
+    seasonNote:
+      "NTB《Sagarmatha National Park》官方 Best Season 原文：October-November and March-May。12–2 月有雪、白天约 5°C；6–9 月为雨季。官方未宣布任何月份封闭。",
+    guideRequired: "required",
+    lightPackPossible: true,
+    satelliteRequired: true,
+    signalCoverage: "Namche 以上信号断续，Gorak Shep 与 EBC 基本无信号；建议自备卫星通讯。紧急电话 112（加德满都）；高山病可就近联系 HRA 的 Everest ER（Pheriche）。",
+    gear: [
+      "分层保暖（Gorak Shep 夜间可到 -15°C，羽绒或厚抓绒必备）",
+      "防风防水外层",
+      "高帮徒步靴（碎石与冰面）",
+      "登山杖",
+      "头灯",
+      "睡袋（客栈被子普遍不足）",
+      "防晒与墨镜（雪面反射强，需 CAT 3–4）",
+      "水净化（药片或滤水器）",
+      "高原反应药（遵医嘱，勿自行滥用）",
+      "现金 NPR（山上无 ATM，汇率差）",
+    ],
+    highlights: [
+      "珠峰（8,848 m）与昆布冰川",
+      "珠峰大本营（5,350 m）",
+      "Kala Patthar 日出观景台",
+      "Namche Bazaar 集市与夏尔巴文化",
+      "Tengboche 寺与阿玛达布朗峰（6,812 m）",
+      "昆布地区的吊桥与杜鹃林",
+    ],
+    photographySpots: [
+      "Kala Patthar 看珠峰日照金山",
+      "Tengboche 寺背靠阿玛达布朗",
+      "Namche Bazaar 山谷夜景",
+      "Thukla Pass 的纪念石堆",
+      "Khumbu 冰川与冰塔林（EBC 观景点）",
+      "Pangboche 老寺",
+    ],
+    suitableFor: [
+      "有高海拔徒步经验者（建议先走过 4,000 m 以上路线）",
+      "能把行程留出适应日、不硬赶进度的人",
+      "能接受简陋住宿与高海拔睡眠质量下降的人",
+    ],
+    crowdLevel: "many",
+    crowdNote: "10–11 月与 3–5 月是旺季，Namche 以上客栈与 Lukla 航班都紧张；Lukla 航班受天气影响常连续取消。",
+    reviewSummary:
+      "NTB 原文给出两项官方数字：天数（The two-week trek）与 EBC 海拔 5,350 m；全程距离与累计爬升官方无数据，故留空。轨迹为沿线真实聚落点位求解 + 直线连接（OSM 无可用完整徒步关系），地图标注「虚线 = 点位示意连线」。向导要求官方文档自相矛盾：NTB《Trekking in Nepal》仍写可独自徒步，但 2023-03-31 修订版 TIMS 要求 EBC/ABC/AC 必须持证向导 + 注册旅行社 —— 本站采用修订版 TIMS 页，标为「强制向导」。Khumbu 乡镇费金额取自 Kantipur 报道（官网抓取失败）。",
+    confidence: "medium",
+    needsReview: true,
+    nearestAirport: "加德满都 KTM 转机至卢卡拉 LUA（约 30 分钟，受天气影响大）；或加德满都乘车至 Jiri 后步行进入",
+    fieldConfidence: {
+      "intensity.distanceKm": "low",
+      "intensity.totalAscentM": "low",
+      "permit.requirements": "medium",
+    },
+  },
+
+  // ── ABC 安纳普尔纳大本营 ───────────────────────────────────
+  // 四个强度字段官方全无（NTB 的 /annapurna-base-camp 直接 404），
+  // 所以 distanceKm / totalAscentM / maxAltitudeM 一律 null；
+  // 天数是编者按通行行程给的 7–11 天。
+  "annapurna-base-camp": {
+    summary: "沿 Modi Khola 峡谷上行，走到被 7,000 m 级群峰围住的安纳普尔纳大本营。",
+    daysMin: 7,
+    daysMax: 11,
+    difficulty: 4,
+    difficultyRationale:
+      "总爬升集中在前 4 天，从 Nayapul（约 1,000 m）升到 ABC（约 4,100 m）；难点是连续的大台阶（Chhomrong 一带）、雨季的蚂蟥与湿滑石阶，以及 ABC 的低温。",
+    okMonths: [12, 1, 2, 6, 7, 8],
+    closedMonths: [],
+    seasonNote:
+      "NTB《Annapurna Conservation Area》官方 Best Season 原文：March-May; September-November。官方未列封闭月份。6–9 月为季风降雨（蚂蟥、滑坡风险）；12–2 月高海拔寒冷积雪，ABC 一带客栈多关闭。",
+    guideRequired: "required",
+    lightPackPossible: true,
+    satelliteRequired: false,
+    signalCoverage: "Chhomrong 以下信号断续，Bamboo 以上基本无信号。紧急电话 112。",
+    gear: [
+      "防水外层与防水裤（峡谷湿热，雨季常下雨）",
+      "抓绒或薄羽绒（ABC 夜间可到 -10°C）",
+      "速干衣裤（低海拔湿热）",
+      "徒步鞋（大量石阶，抓地要好）",
+      "登山杖（台阶下坡护膝）",
+      "头灯",
+      "睡袋（客栈被子不足）",
+      "水净化（药片或滤水器）",
+      "防蚂蟥（雨季：绑腿、盐、驱虫剂）",
+      "现金 NPR（山上无 ATM）",
+    ],
+    highlights: [
+      "安纳普尔纳大本营（约 4,100 m）的环形雪峰",
+      "Poon Hill 日出（行程变体）",
+      "Ghandruk 的古荣族村落",
+      "Chhomrong 看安纳普尔纳南峰",
+      "Jhinu Danda 温泉",
+      "杜鹃林（3–4 月盛花）",
+    ],
+    photographySpots: [
+      "Poon Hill 看道拉吉里与安纳普尔纳南峰",
+      "ABC 看安纳普尔纳 I 峰日照金山",
+      "Ghandruk 石屋与梯田",
+      "Chhomrong 的阶梯村落",
+      "Bamboo 一带的竹林雾景",
+      "Machhapuchhre（鱼尾峰）",
+    ],
+    suitableFor: [
+      "有 4 天以上徒步经验、能连续爬升的人",
+      "想用一周左右拿到高海拔大本营体验的人",
+      "能接受湿滑石阶与客栈住宿的人",
+    ],
+    crowdLevel: "many",
+    crowdNote: "10–11 月与 3–5 月旺季，Chhomrong 至 ABC 的客栈床位紧张；ABC 本身床位有限，常在下午就被占满。",
+    reviewSummary:
+      "强度四项（距离、累计爬升、建议天数、最高海拔）官方全部没有：NTB 的 annapurna-base-camp 专页返回 404，《Annapurna Conservation Area》页只给季节、交通与 ACAP 费用。本站只保留编者给的 7–11 天，其余留空。轨迹为沿线真实聚落点位求解 + 直线连接，且 DEM 沿直线采样会削平峰谷，故不据此填最高海拔。向导要求：2023-03-31 修订版 TIMS 要求 ABC 必须持证向导 + 注册旅行社（与 NTB《Trekking in Nepal》旧文冲突，采用 TIMS 页）。",
+    confidence: "medium",
+    needsReview: true,
+    nearestAirport: "博卡拉 PKR（加德满都飞 30 分钟或公路 202 km），再乘车至 Nayapul",
+    fieldConfidence: {
+      "intensity.distanceKm": "low",
+      "intensity.totalAscentM": "low",
+      "intensity.maxAltitudeM": "low",
+      "intensity.daysMin": "low",
+      "intensity.daysMax": "low",
+    },
+  },
+
+  // ── 安纳普尔纳大环线 ───────────────────────────────────────
+  // 同名陷阱：最高点 Thorong La 垭口海拔官方未发布（HRA 只给垭口下方的
+  // Thorong Phedi 4,550 m），所以 maxAltitudeM 也不填 —— 宁可空着，
+  // 也不把 5,416 这个到处能看到的数字当成"有出处"。
+  "annapurna-circuit": {
+    summary: "绕安纳普尔纳峰一整圈，从亚热带峡谷走到青藏高原边缘再翻回。",
+    daysMin: 12,
+    daysMax: 18,
+    difficulty: 5,
+    difficultyRationale:
+      "海拔跨度从 Besisahar 约 760 m 到 Thorong La 垭口 5,000 m 以上，是这批路线里海拔落差最大的一条；翻垭口当天要凌晨出发、走 8–10 小时，且垭口天气说变就变。",
+    okMonths: [12, 1, 2, 6, 7, 8],
+    closedMonths: [],
+    seasonNote:
+      "NTB《Annapurna Conservation Area》官方 Best Season 原文：March-May; September-November。官方未宣布 Thorong La 冬季封闭，但高海拔垭口可能积雪，冬季翻垭口风险高。季风期 Manang / Mustang 属雨影区，相对可走（NTB《Trekking in Nepal》）。",
+    guideRequired: "required",
+    lightPackPossible: false,
+    satelliteRequired: true,
+    signalCoverage: "大部分村落有信号，Thorong La 两侧与 Mustang 段有较长盲区。紧急电话 112；HRA 的 Thorong Phedi 诊所已停诊，最近医疗点在 Jomsom 与 Pokhara。",
+    gear: [
+      "分层保暖（垭口可到 -20°C，羽绒必备）",
+      "防风防水外层与防水裤",
+      "高帮徒步靴",
+      "登山杖",
+      "头灯（翻垭口凌晨出发）",
+      "睡袋（客栈被子不足）",
+      "墨镜与防晒（雪面反射）",
+      "水净化（药片或滤水器）",
+      "高原反应药（遵医嘱）",
+      "现金 NPR（山上无 ATM；Mustang 段换汇点少）",
+    ],
+    highlights: [
+      "Thorong La 垭口",
+      "Manang 与 Mustang 的雨影区地貌",
+      "Muktinath 寺（印度教与佛教圣地）",
+      "Jomsom 的风与卡利甘达基河谷",
+      "Tatopani 温泉",
+      "从亚热带到高原的垂直植被带变化",
+    ],
+    photographySpots: [
+      "Thorong La 垭口的经幡与雪山",
+      "Manang 看安纳普尔纳 II/III/IV 峰",
+      "Muktinath 寺",
+      "卡利甘达基河谷的风蚀地貌",
+      "Upper Pisang 的村落与雪山",
+      "Tilicho 湖（行程变体）",
+    ],
+    suitableFor: [
+      "有多次高海拔徒步经验者",
+      "能接受 5,000 m 以上垭口与凌晨出发的人",
+      "喜欢地貌与人文变化胜过单点风景的人",
+    ],
+    crowdLevel: "moderate",
+    crowdNote: "10–11 月与 3–5 月为主季；翻垭口前一晚 Thorong Phedi / High Camp 床位紧张，需早到。",
+    reviewSummary:
+      "强度四项官方全部没有：NTB 的 annapurna-circuit 专页返回 404，《Annapurna Conservation Area》页未给距离、爬升、天数与最高海拔；HRA 只给 Thorong Phedi 4,550 m（垭口下方），未给 Thorong La 垭口海拔，故最高海拔也留空。本站只保留编者给的 12–18 天。轨迹为沿线真实聚落点位求解 + 直线连接（OSM 关系 1187310 仅 46% way 连通），地图标注「虚线 = 点位示意连线」。主线不需限制区许可；绕 Nar/Phu 侧线需另办 Manang 限制区许可。",
+    confidence: "medium",
+    needsReview: true,
+    nearestAirport: "博卡拉 PKR，再乘车至 Besisahar（起点）或从 Jomsom 飞回博卡拉",
+    fieldConfidence: {
+      "intensity.distanceKm": "low",
+      "intensity.totalAscentM": "low",
+      "intensity.maxAltitudeM": "low",
+      "intensity.daysMin": "low",
+      "intensity.daysMax": "low",
+    },
+  },
 };
 
 function buildKnowledge(r: ResearchRoute): Record<string, unknown> {
@@ -328,7 +612,8 @@ function buildKnowledge(r: ResearchRoute): Record<string, unknown> {
   const exp = (r.experience ?? {}) as Record<string, unknown>;
 
   const days = num(inten.days);
-  const bestMonths = parseMonths(season.recommendedMonths);
+  // 调研口径不统一：日本/欧洲用 recommendedMonths，尼泊尔用 bestMonths。两个都认。
+  const bestMonths = parseMonths(season.recommendedMonths ?? season.bestMonths);
 
   return {
     id: r.id,
@@ -376,7 +661,7 @@ function buildKnowledge(r: ResearchRoute): Record<string, unknown> {
     },
     access: {
       nearestCity: str(access.nearestCity),
-      nearestAirport: str(access.nearestAirport),
+      nearestAirport: ed.nearestAirport ?? str(access.nearestAirport),
       driveHoursFromCity: null,
       selfDriveOk: null,
       charterNeeded: null,

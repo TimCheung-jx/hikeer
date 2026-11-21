@@ -1,0 +1,236 @@
+{
+  "id": "camino-frances",
+  "name": "圣地亚哥朝圣之路 法国之路",
+  "trail": {
+    "summary": "从法国边境的圣让皮耶德波尔走到圣地亚哥，780 km 的朝圣主线。"
+  },
+  "intensity": {
+    "distanceKm": 780,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 30,
+    "daysMax": 35,
+    "maxAltitudeM": 1492,
+    "difficulty": 2,
+    "difficultyRationale": "单日强度不高（常见 20–25 km、爬升温和、每天都有村镇），难的是连续 30 天以上的累积消耗、足部损伤和 Meseta 段的无聊。",
+    "acclimatizationDays": null
+  },
+  "season": {
+    "bestMonths": [],
+    "okMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "closedMonths": [],
+    "note": "全线全年开放，官方未宣布任何封闭月份，也未指定推荐月份。可引的官方提示只有国民警卫队《Decálogo》建议尽量避免 11 月至 3 月独行、尽量在白天行进。冬季部分山区庇护所关闭，7–8 月 Meseta 段高温。2027 年为 Jacobeo 圣年（Real Decreto-ley 8/2025 列为特殊公共利益事件），人流会显著增加。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": "Credencial（朝圣者证书） Compostela（朝圣完成证书）",
+    "requirements": [
+      {
+        "name": "Credencial（朝圣者证书）",
+        "mandatory": false,
+        "free": true,
+        "cost": null,
+        "where": "教会机构：堂区教堂、兄弟会（confraternity）、教区、Camino 之友协会",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "不是许可证，全线徒步本身不需要任何许可；但不带 Credencial 无法入住教会庇护所，也无法申请 Compostela。Oficina del Peregrino 原文说它有两个用途：“1) access to hostels offered by the Christian hospitality of the Way, 2) serve as certification in applying for the Compostela”，并强调 “The Credencial does not generate any rights to the pilgrim.” 页面未标价格，故 cost 填 null。",
+        "sourceUrl": "https://oficinadelperegrino.com/en/pilgrimage/the-credencial/"
+      },
+      {
+        "name": "Compostela（朝圣完成证书）",
+        "mandatory": false,
+        "free": true,
+        "cost": "免费",
+        "where": "Santiago de Compostela 朝圣者办公室，Rúa Carretas nº33, 15705",
+        "leadTime": "现场凭 QR 排队票办理；旺季官方明示不保证当日领取",
+        "materials": [],
+        "ageLimit": null,
+        "note": "领取条件原文：“completion of at least 100 continuous kilometers on the same route”（步行或骑马；骑车 200 km）；“The final stage must include at least, the last one leading into Santiago's Cathedral.”；若在西班牙境外已开始官方认可路线，“the required distance in Spain shall be no less than 70 kilometers.”。需 Credencial 沿途盖章，且只发给以宗教或灵性为动机的朝圣者。",
+        "sourceUrl": "https://oficinadelperegrino.com/en/pilgrimage/the-compostela/"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": null,
+    "status": "open",
+    "statusNote": "截至 2026-11-21 未检索到官方封闭、限流或改线通告。官方页面未列出任何许可证要求，全线徒步本身无需许可；实际必须准备的是 Credencial（见 permits）。朝圣者办公室官网显示每日 10:00–19:00 办公（12/25、1/1 除外），新闻更新到 2026-01-06，首页“今日到达人数”为动态计数（抓取时为 0），未见异常告示。2027 年为 Jacobeo 圣年，西班牙政府已依 Real Decreto-ley 8/2025（2025-07-08）将其列为“acontecimiento de excepcional interés público”，但官方尚未公布圣年期间的封路或限流安排。",
+    "statusSourceUrl": "https://oficinadelperegrino.com/en/",
+    "note": null
+  },
+  "access": {
+    "nearestCity": "Saint-Jean-Pied-de-Port（法国起点）；Bayonne（最近铁路枢纽）；Pamplona（西班牙侧最近大城市）",
+    "nearestAirport": "Bayonne-Anglet-Biarritz 国际机场（Biarritz Pays Basque）；另有 Pau-Pyrénées、San Sebastián、Bilbao 机场",
+    "driveHoursFromCity": null,
+    "selfDriveOk": null,
+    "charterNeeded": null,
+    "note": "出自 Saint-Jean-Pied-de-Port 旅游局“Comment venir ?”页：“Gare SNCF de Saint-Jean-Pied-de-Port : Liaisons quotidiennes avec la gare de Bayonne”；“Toute l'année, un service de navettes de bus assurant la liaison Saint-Palais/Saint-Jean-Pied-de-Port/Saint-Etienne-de-Baïgorry est proposé par la société Hiruak Bat.”。机场写作“Aéroport international de Bayonne-Anglet-Biarritz”，每日直飞巴黎、里昂、Clermont-Ferrand、伦敦；…"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": null,
+    "waterSources": null,
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [],
+    "nearestHospital": null,
+    "rescueNote": "紧急电话 112（医疗、消防、治安通用）；国民警卫队 062；国家警察 091；地方警察 092；内政部 AlertCops App 可发送带定位的报警，含 Camino 专用“Guardián Benemérito”功能（24/7 中心）",
+    "satelliteRequired": false,
+    "signalCoverage": "沿途村镇有信号，山区与 Meseta 段有盲区。紧急电话 112。"
+  },
+  "experience": {
+    "highlights": [
+      "圣地亚哥大教堂与朝圣者弥撒",
+      "Pamplona 老城与海明威路线",
+      "Burgos 大教堂",
+      "León 大教堂的彩窗",
+      "Meseta 高原的辽阔与空旷",
+      "O Cebreiro 山口进入加利西亚",
+      "抵达 Santiago 的 Praza do Obradoiro"
+    ],
+    "photographySpots": [
+      "Roncesvalles 修道院晨雾",
+      "Puente la Reina 的六拱桥",
+      "Meseta 的孤树与长直路",
+      "León 大教堂彩窗",
+      "O Cebreiro 石屋",
+      "Santiago 大教堂正面与朝圣者广场"
+    ],
+    "gearEssential": [
+      "徒步鞋（以轻便耐磨为先，不必重装登山靴）",
+      "防水外套与薄雨披",
+      "速干衣裤",
+      "抓绒或薄羽绒（春秋清晨与加利西亚段）",
+      "登山杖（长下坡护膝）",
+      "睡袋内胆（住公立庇护所 albergue）",
+      "头灯",
+      "水壶或水袋",
+      "防晒与宽檐帽（Meseta 无遮荫）",
+      "急救包与足部护理（水泡是这条线最高发的伤）"
+    ],
+    "suitableFor": [
+      "第一次走长距离的人",
+      "喜欢人文、村镇与同伴多过荒野独处的人",
+      "能接受 30 天以上连续行走与单调路段的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "The Compostela",
+        "url": "https://oficinadelperegrino.com/en/pilgrimage/the-compostela/",
+        "site": "Oficina del Peregrino (Catedral de Santiago)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "The Credencial",
+        "url": "https://oficinadelperegrino.com/en/pilgrimage/the-credencial/",
+        "site": "Oficina del Peregrino (Catedral de Santiago)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Pilgrim's Office – Home",
+        "url": "https://oficinadelperegrino.com/en/",
+        "site": "Oficina del Peregrino (Catedral de Santiago)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "The French Way – Camino de Santiago",
+        "url": "https://www.spain.info/en/camino-santiago/french-way-camino-santiago/",
+        "site": "Turespaña（西班牙国家旅游局）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Camino Francés",
+        "url": "https://www.gronze.com/camino-frances",
+        "site": "Gronze",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Consejos y recomendaciones",
+        "url": "https://www.caminodesantiago.gal/es/preparate/consejos-y-recomendaciones",
+        "site": "Xunta de Galicia",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "La Red Pública de Albergues del Camino de Santiago en Galicia",
+        "url": "https://www.caminodesantiago.gal/es/descubre/el-camino-en-la-actualidad/la-red-de-albergues-publicos",
+        "site": "Xunta de Galicia",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Año Santo Jacobeo 2027",
+        "url": "https://www.cultura.gob.es/consejo-jacobeo/es/anos-santos-jacobeos/2027.html",
+        "site": "Ministerio de Cultura de España",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "La Xunta invita en Argentina a vivir un Xacobeo 2027 abierto al mundo",
+        "url": "https://www.caminodesantiago.gal/ja/sala-de-prensa/detalle?content=/60-Espazo-institucional/.content/noticias/noticia_1855.xml",
+        "site": "Xunta de Galicia",
+        "type": "官方公告",
+        "publishedAt": "2026-10-08",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Decálogo sobre usos y consejos para el buen peregrino",
+        "url": "https://web.guardiacivil.es/pdflink/es/fb46b663-4062-11eb-8bde-6d0b3e4c7555/Consejos-de-Seguridad-en-el-Camino-de-Santiago-y-Camino-Lebaniego.pdf",
+        "site": "Guardia Civil（Ministerio del Interior）",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Comment venir ?",
+        "url": "https://www.st-jean-pied-de-port.fr/decouvrir/comment-venir/",
+        "site": "Office de Tourisme de Saint-Jean-Pied-de-Port",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "里程为推算值：官方页写 930 km / 约 32 段，同页把 Aragón 支线（150 km）单列，扣除得主线约 780 km；页面另一处写「after another 800 kilometres」，与推算值接近但非原文数字。累计爬升与最高海拔官方无数据。全线徒步无需许可证：Credencial 是教会护照（朝圣者办公室原文「The Credencial does not generate any rights to the pilgrim」），用于住教会庇护所与申请 Compostela；Compostela 需同一路线连续步行 ≥100 km 且最后一段走进 Santiago 大教堂。 全线最高海拔官方未公布；1,492 m 取本项目沿 OSM 关系轨迹的 DEM 采样最高点，与剖面一致，属低置信推算。",
+    "crowdLevel": "many",
+    "crowdNote": "夏季与 Jacobeo 圣年（2027）人最多；公立庇护所先到先得，旺季需早起抢床位。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.daysMin": "low",
+      "intensity.daysMax": "low",
+      "season.bestMonths": "low",
+      "intensity.maxAltitudeM": "low"
+    },
+    "needsReview": false
+  }
+}

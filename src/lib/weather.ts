@@ -86,7 +86,13 @@ export function altitudeBands(route: Route): AltitudeBand[] {
     );
     bands.push({
       key: "highpoint",
-      label: pass?.kind === "summit" ? "顶峰" : "最高点（垭口）",
+      /*
+       * 只有真的对上具名垭口/顶峰点位时才敢说「垭口」。
+       * 以前不管对不对得上都写「最高点（垭口）」，于是安纳普尔纳大本营
+       * （终点是营地）和圣地亚哥朝圣之路（最高点是铁十字架）也被标成「垭口」——
+       * 一个查得到的地方被我们改了个性质，比留空更糟。
+       */
+      label: !pass ? "全线最高点" : pass.kind === "summit" ? "顶峰" : "最高点（垭口）",
       altM: maxAlt,
       kind: "pass",
       place: pass?.name ?? null,

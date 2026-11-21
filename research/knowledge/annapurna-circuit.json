@@ -1,0 +1,272 @@
+{
+  "id": "annapurna-circuit",
+  "name": "Annapurna Circuit 安纳普尔纳大环线",
+  "trail": {
+    "summary": "绕安纳普尔纳峰一整圈，从亚热带峡谷走到青藏高原边缘再翻回。"
+  },
+  "intensity": {
+    "distanceKm": null,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 12,
+    "daysMax": 18,
+    "maxAltitudeM": 5416,
+    "difficulty": 5,
+    "difficultyRationale": "海拔跨度从 Besisahar 约 760 m 到 Thorong La 垭口 5,000 m 以上，是这批路线里海拔落差最大的一条；翻垭口当天要凌晨出发、走 8–10 小时，且垭口天气说变就变。",
+    "acclimatizationDays": null
+  },
+  "season": {
+    "bestMonths": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "okMonths": [
+      12,
+      1,
+      2,
+      6,
+      7,
+      8
+    ],
+    "closedMonths": [],
+    "note": "NTB《Annapurna Conservation Area》官方 Best Season 原文：March-May; September-November。官方未宣布 Thorong La 冬季封闭，但高海拔垭口可能积雪，冬季翻垭口风险高。季风期 Manang / Mustang 属雨影区，相对可走（NTB《Trekking in Nepal》）。"
+  },
+  "permit": {
+    "required": true,
+    "types": [],
+    "how": "Annapurna Conservation Area Project (ACAP) 入园许可 TIMS 卡（Revised TIMS） 尼泊尔旅游签证（入境）",
+    "requirements": [
+      {
+        "name": "Annapurna Conservation Area Project (ACAP) 入园许可",
+        "mandatory": true,
+        "free": true,
+        "cost": "NPR 3,000（非 SAARC）；NPR 1,000（SAARC）；10 岁以下免费",
+        "where": "epermit.ntnc.org.np 在线；或 ACAP entry check-post 现场（现场办理费用翻倍）",
+        "leadTime": "页面未规定提前期；可在线申请",
+        "materials": [],
+        "ageLimit": null,
+        "note": "依据 NTNC 官方电子许可页：ACAP entry fee NRs. 3,000 foreigners、NRs. 1,000 SAARC（tax included）；online 支付另加 2.9% gateway charge；check-post 办理收双倍；单次入境有效；10 岁以下免许可。NTB《Park Entry Fees》同价（3,000/1,000）。注意 NTB《Annapurna Conservation Area》页仍显示旧价（外国人 2,000、SAARC 200、尼泊尔人免费），与上述两处冲突，应采用 epermit 与 Park Entry Fees。主线不需限制区许可；若绕 Nar/Phu 侧线，需另办 Manang 限制区许可（NTB《Trekking Permit》：Narpa/Nasho 9–11 月 USD 100/人/周、12–8 月 USD 75/人/周）。",
+        "sourceUrl": "https://epermit.ntnc.org.np/"
+      },
+      {
+        "name": "TIMS 卡（Revised TIMS）",
+        "mandatory": true,
+        "free": true,
+        "cost": "NPR 2,000（非 SAARC）；NPR 1,000（SAARC）",
+        "where": "tims.ntb.gov.np（仅注册旅行社可操作）",
+        "leadTime": "页面未规定提前期；须在出发前由注册旅行社线上申请",
+        "materials": [],
+        "ageLimit": null,
+        "note": "依据 NTB《TIMS Card》：Revised TIMS 自 2023-03-31 生效；Annapurna Circuit 在列；必须由持证向导陪同并由注册旅行社签发；费用 NPR 1,000 SAARC / NPR 2,000 其他。TAAN《TIMS Overview》将 Annapurna Circuit 的 TIMS 入口列为 Jagat，出口列为 Jomsom/Gharkhola。",
+        "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card"
+      },
+      {
+        "name": "尼泊尔旅游签证（入境）",
+        "mandatory": true,
+        "free": true,
+        "cost": "US$30（15 天多次入境）；US$50（30 天）；US$125（90 天）",
+        "where": "TIA、Pokhara、Lumbini 机场落地签；或 nepaliport.immigration.gov.np 预填；或尼泊尔驻外使领馆",
+        "leadTime": "落地签现场办理；在线预填表可提前完成",
+        "materials": [],
+        "ageLimit": null,
+        "note": "依据 NTB《Tourist Visa》：除印度外所有外国游客须持旅游签证；多次入境 15 天 US$30、30 天 US$50、90 天 US$125；印度公民免签。此为非徒步许可，但属入境强制要求。",
+        "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tourist-visa"
+      }
+    ],
+    "guideRequired": "required",
+    "horseRequired": null,
+    "status": "open",
+    "statusNote": "截至 2026-11-21，在 NTB、DNPWC、NTNC、TAAN 官网未查到针对 Annapurna Circuit 的封闭或限制公告。NTB 最新旅行预警为 2026-10-29《Travel Advisory: Heavy Rainfall》：Cyclone Arnab 影响，10/30–31 高海拔与喜马拉雅山区可能大雪、暴风雪、雪崩，建议推迟前往 high-hill and Himalayan areas；该预警针对特定日期，已过期，不是当前封闭。verdict=open 仅表示未查到封闭公告，不是官方开放保证。",
+    "statusSourceUrl": "https://ntb.gov.np/en/travel-updates1",
+    "note": null
+  },
+  "access": {
+    "nearestCity": "博卡拉（Pokhara）",
+    "nearestAirport": "博卡拉 PKR，再乘车至 Besisahar（起点）或从 Jomsom 飞回博卡拉",
+    "driveHoursFromCity": null,
+    "selfDriveOk": null,
+    "charterNeeded": null,
+    "note": "NTB《Annapurna Conservation Area》原文：'From Pokhara, which is 202 km by road or 30 minutes by air from Kathmandu'。NTB 未给 Pokhara 机场 IATA 代码；PKR 为通用代码，官方页未确认；也未给 Pokhara 到 Besisahar 的交通时长。"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": null,
+    "waterSources": null,
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [],
+    "nearestHospital": null,
+    "rescueNote": null,
+    "satelliteRequired": true,
+    "signalCoverage": "大部分村落有信号，Thorong La 两侧与 Mustang 段有较长盲区。紧急电话 112；HRA 的 Thorong Phedi 诊所已停诊，最近医疗点在 Jomsom 与 Pokhara。"
+  },
+  "experience": {
+    "highlights": [
+      "Thorong La 垭口",
+      "Manang 与 Mustang 的雨影区地貌",
+      "Muktinath 寺（印度教与佛教圣地）",
+      "Jomsom 的风与卡利甘达基河谷",
+      "Tatopani 温泉",
+      "从亚热带到高原的垂直植被带变化"
+    ],
+    "photographySpots": [
+      "Thorong La 垭口的经幡与雪山",
+      "Manang 看安纳普尔纳 II/III/IV 峰",
+      "Muktinath 寺",
+      "卡利甘达基河谷的风蚀地貌",
+      "Upper Pisang 的村落与雪山",
+      "Tilicho 湖（行程变体）"
+    ],
+    "gearEssential": [
+      "分层保暖（垭口可到 -20°C，羽绒必备）",
+      "防风防水外层与防水裤",
+      "高帮徒步靴",
+      "登山杖",
+      "头灯（翻垭口凌晨出发）",
+      "睡袋（客栈被子不足）",
+      "墨镜与防晒（雪面反射）",
+      "水净化（药片或滤水器）",
+      "高原反应药（遵医嘱）",
+      "现金 NPR（山上无 ATM；Mustang 段换汇点少）"
+    ],
+    "suitableFor": [
+      "有多次高海拔徒步经验者",
+      "能接受 5,000 m 以上垭口与凌晨出发的人",
+      "喜欢地貌与人文变化胜过单点风景的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "ACAP Online Permit",
+        "url": "https://epermit.ntnc.org.np/",
+        "site": "National Trust for Nature Conservation (NTNC)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Park Entry Fees",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "TIMS Card",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "TIMS Overview",
+        "url": "https://www.taan.org.np/page/tims-overview",
+        "site": "Trekking Agencies' Association of Nepal (TAAN)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Trekking Permit",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/trekking-permit",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Annapurna Conservation Area",
+        "url": "https://ntb.gov.np/en/annapurna-conservation-area",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Annapurna Conservation Area Project (ACAP)",
+        "url": "https://ntnc.org.np/project/annapurna-conservation-area-project-acap",
+        "site": "National Trust for Nature Conservation (NTNC)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Safety in the Mountains",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/safety-in-the-mountains",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Manang Aid Post",
+        "url": "https://www.himalayanrescue.org/manang-aid-post",
+        "site": "Himalayan Rescue Association Nepal (HRA)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Thorong Phedi Satellite Clinic",
+        "url": "https://www.himalayanrescue.org/thorong-phedi-satellite-clinic",
+        "site": "Himalayan Rescue Association Nepal (HRA)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Health Problems",
+        "url": "https://www.himalayanrescue.org/health-problems",
+        "site": "Himalayan Rescue Association Nepal (HRA)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Trekking in Nepal",
+        "url": "https://ntb.gov.np/en/things-to-do/trekking",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Travel Updates（最新条目 Travel Advisory: Heavy Rainfall，2026-10-29）",
+        "url": "https://ntb.gov.np/en/travel-updates1",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": "2026-10-29",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Tourist Visa",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tourist-visa",
+        "site": "Nepal Tourism Board (NTB)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "强度四项官方全部没有：NTB 的 annapurna-circuit 专页返回 404，《Annapurna Conservation Area》页未给距离、爬升、天数与最高海拔；HRA 只给 Thorong Phedi 4,550 m（垭口下方），未给 Thorong La 垭口海拔，故最高海拔也留空。本站只保留编者给的 12–18 天。轨迹为沿线真实聚落点位求解 + 直线连接（OSM 关系 1187310 仅 46% way 连通），地图标注「虚线 = 点位示意连线」。主线不需限制区许可；绕 Nar/Phu 侧线需另办 Manang 限制区许可。 最高点为陀龙垭口 Thorong La，5,416 m 取自 OSM 节点 node/1345507422 的 ele 标签；本项目 DEM 采样得 5,412 m，两者一致。",
+    "crowdLevel": "moderate",
+    "crowdNote": "10–11 月与 3–5 月为主季；翻垭口前一晚 Thorong Phedi / High Camp 床位紧张，需早到。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.totalAscentM": "low",
+      "intensity.maxAltitudeM": "low",
+      "intensity.daysMin": "low",
+      "intensity.daysMax": "low"
+    },
+    "needsReview": true
+  }
+}
