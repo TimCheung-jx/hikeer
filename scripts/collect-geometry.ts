@@ -398,6 +398,126 @@ const CONFIG: RouteConfig[] = [
     note: "OSM 关系「Wonderland Trail」89/89 条 way 全连通，体检长度 139.0 km（NPS 公布 93 英里 ≈ 150 km，环线口径差异）。",
   },
 
+  /*
+    ══ 分段拼接：圣地亚哥朝圣之路 · 法国线 ══
+
+    这条线在 OSM 里被拆成 6 段，而且**编号缺号、拼写不统一**：
+
+      2163569  Camino Francés - 01（名字里没写端点，实为 Saint-Jean-Pied-de-Port → Logroño）
+      2163558  Camino Francés - 03 Logroño a Burgos
+      2163560  Camino Francés - 04 Burgos a León
+      2163561  Camino Francés - 06 León a Cacabelos
+      2163565  Camino Francés - 07 Cacabelos a Palas de Rei
+      2163559  Camiño Francés - 08 Palas de Rei a Compostela
+
+    缺 02 与 05，但**缺的是编号不是路**：01 的终点 Logroño 正好是 03 的起点，
+    04→06、06→07、07→08 也都在同一城镇相接，拼起来是一条连续线。
+
+    体检（screen-world.ts）当时只看到单段 163.3 km，原因有两个：
+      ① 分段是按 ` - 01` 这类后缀分组的，而 ` - 03 Logroño a Burgos` 后缀里
+         还带着地名，分组正则剥不掉，于是每段各算一组；
+      ② 最后一段是加利亚语拼写 **Camiño**（不是 Camino），西语正则检索直接漏掉。
+    第 ② 条正是「用别人给的名字去查数据」这种做法的典型翻车方式。
+  */
+  {
+    id: "camino-frances",
+    relationId: null,
+    relationIds: [2163569, 2163558, 2163560, 2163561, 2163565, 2163559],
+    relationName: "Camino Francés",
+    bbox: [42.0, -9.7, 43.7, 2.0],
+    note: "6 段 OSM 关系拼接；缺号 02/05 只是编号缺失，路线在 Logroño、León 等城镇连续相接。",
+  },
+
+  /*
+    ══ 点位连线：尼泊尔三条 ══
+
+    EBC、ABC、Annapurna Circuit 在 OSM 里都**没有完整的徒步关系**：
+      · EBC 连同名关系都没有；
+      · ABC 的关系 17548991 只有 24.1 km（真实约 100+ km）；
+      · Annapurna Circuit 的关系 1187310 只有 46% 的 way 能接上。
+    硬用它们会画出一条只有实际四分之一长的轨迹 —— 那比没有更糟。
+
+    所以这三条改用**具名点位连线**：取沿线真实聚落节点，先让 OSRM 沿已测绘
+    山径求解（成功即 osm_routed，剖面上的里程是真路径长度）；求解不出来才退回
+    直线示意（osm_waypoints，界面上画虚线并标「点位示意连线」）。
+    无论哪种，`geometry.note` 都会写明这条轨迹不是实测 GPX。
+
+    点位选取的两条硬规矩：
+      ① 只用**唯一**的名字。尼泊尔有 5 个地方叫 Deurali，用它必错；
+      ② 名字要能命中 name 或 name:en —— 当地节点的 name 常是尼泊尔文
+         （नाम्चे बजार），英文名只在 name:en 里。
+  */
+  {
+    id: "everest-base-camp",
+    relationId: null,
+    bbox: [27.65, 86.65, 28.02, 87.00],
+    waypoints: [
+      { match: "^Lukla$", exact: "Lukla", label: "卢卡拉（Lukla，起点）", kind: "start", day: 1 },
+      { match: "^Phakding$", exact: "Phakding", label: "帕克丁 Phakding", kind: "village", day: 1 },
+      { match: "^Monjo$", exact: "Monjo", label: "Monjo（萨加玛塔公园检查站）", kind: "village", day: 2 },
+      { match: "^Namche Bazaar$", exact: "Namche Bazaar", label: "南池市场 Namche Bazaar", kind: "village", day: 2 },
+      { match: "^Tengboche$", exact: "Tengboche", label: "汤波切寺 Tengboche", kind: "village", day: 3 },
+      { match: "^Pangboche$", exact: "Pangboche", label: "Pangboche", kind: "village", day: 4 },
+      { match: "^Dingboche$", exact: "Dingboche", label: "丁伯切 Dingboche", kind: "village", day: 4 },
+      { match: "^Lobuche$", exact: "Lobuche", label: "罗布切 Lobuche", kind: "village", day: 6 },
+      { match: "^Gorak Shep$", exact: "Gorak Shep", label: "戈拉克谢普 Gorak Shep", kind: "village", day: 7 },
+      { match: "^Everest Base Camp$", exact: "Everest Base Camp", label: "珠峰大本营 Everest Base Camp（终点）", kind: "end", day: 7 },
+    ],
+    note: "OSM 无可用徒步关系；轨迹由卢卡拉—EBC 沿线真实聚落点位求解/连线生成，非实测 GPX。",
+  },
+  {
+    id: "annapurna-base-camp",
+    relationId: null,
+    bbox: [28.25, 83.72, 28.56, 84.00],
+    waypoints: [
+      { match: "^Nayapul$", exact: "Nayapul", label: "Nayapul（起点）", kind: "start", day: 1 },
+      { match: "^Ghandruk$", exact: "Ghandruk", label: "甘杜克 Ghandruk", kind: "village", day: 1 },
+      // 没有这个点的话 Ghandruk→Chhomrong 直线 5km、OSRM 绕 28km（6 倍），
+      // 整条线会被判定"山径不连通"而降级成直线。这个岔路口一插，两段都能沿真实山径求解。
+      { match: "^Komrong$", exact: "Komrong", label: "Komrong（山脊岔口）", kind: "village", day: 2 },
+      { match: "^Chhomrong$", exact: "Chhomrong", label: "Chhomrong", kind: "village", day: 2 },
+      { match: "^Bamboo$", exact: "Bamboo", label: "Bamboo", kind: "village", day: 3 },
+      { match: "^Dovan$", exact: "Dovan", label: "Dovan", kind: "village", day: 3 },
+      { match: "^Himalaya$", exact: "Himalaya", label: "Himalaya", kind: "village", day: 4 },
+      { match: "^Annapurna Base Camp", label: "安纳普尔纳大本营 ABC（终点）", kind: "end", day: 5 },
+    ],
+    note: "OSM 无可用徒步关系；轨迹由 Nayapul—ABC 沿线真实聚落点位求解/连线生成，非实测 GPX。",
+  },
+  {
+    id: "annapurna-circuit",
+    relationId: null,
+    bbox: [28.15, 83.60, 28.90, 84.45],
+    waypoints: [
+      { match: "^Besisahar$", exact: "Besisahar", label: "Besisahar（起点）", kind: "start", day: 1 },
+      { match: "^Bhulbhule$", exact: "Bhulbhule", label: "Bhulbhule", kind: "village", day: 1 },
+      { match: "^Chame$", exact: "Chame", label: "Chame", kind: "village", day: 3 },
+      { match: "^Upper Pisang$", exact: "Upper Pisang", label: "Upper Pisang", kind: "village", day: 4 },
+      { match: "^Manang$", exact: "Manang", label: "Manang（马南）", kind: "village", day: 5 },
+      // Manang→Thorong Phedi 直线 13km，OSRM 绕 294km（22 倍）——中间这一段是
+      // 峡谷里的单一山径，引擎找不到可路由路径就会绕整个行政区。两个补给村一插，
+      // 每段都短到引擎能沿真实山径求解。
+      { match: "^Yak Kharka$", exact: "Yak Kharka", label: "Yak Kharka", kind: "village", day: 7 },
+      { match: "^Leddar$", exact: "Leddar", label: "Leddar（Churi Ledar）", kind: "village", day: 7 },
+      { match: "^Thorong Phedi$", exact: "Thorong Phedi", label: "Thorong Phedi", kind: "village", day: 8 },
+      { match: "^Thorong High Camp$", exact: "Thorong High Camp", label: "Thorong High Camp", kind: "camp", day: 8 },
+      /*
+       * 垭口本身必须是一个点位，不能只靠两端连线"路过"。
+       *
+       * 直线兜底段只在端点生成几何，中间的起伏一律被抹平 —— 不把 Thorong La
+       * 单列出来，剖面就会从 High Camp 4,874m 一路平滑降到 Muktinath 3,735m，
+       * 一条以"翻 5,416m 垭口"为最大难点的路线，在图上看不出翻过任何垭口。
+       * 这也是点位示意连线的正确用法：宁可承认是示意，也不要画出错误的地形。
+       * ele 取自 OSM 节点本身的标签（node/1345507422，ele=5416）。
+       */
+      { match: "^Thorong La$", exact: "Thorong La", label: "陀龙垭口 Thorong La", kind: "pass", day: 9 },
+      { match: "^Muktinath$", exact: "Muktinath", label: "穆克蒂纳特 Muktinath（翻过垭口）", kind: "village", day: 9 },
+      { match: "^Jomsom$", exact: "Jomsom", label: "Jomsom", kind: "village", day: 10 },
+      { match: "^Tatopani$", exact: "Tatopani", label: "Tatopani（温泉）", kind: "village", day: 12 },
+      { match: "^Nayapul$", exact: "Nayapul", label: "Nayapul（终点）", kind: "end", day: 14 },
+    ],
+    note: "OSM 无可用徒步关系（1187310 仅 46% way 连通）；轨迹由沿线真实聚落点位求解/连线生成，非实测 GPX。",
+  },
+
 ];
 
 /* ────────────────────────  网络  ──────────────────────── */
@@ -949,13 +1069,34 @@ async function fetchWaypointNodes(
   const [s, w, n, e] = bbox;
   // Overpass 用 POSIX ERE：不支持 (?:...) 非捕获组，普通括号可以
   const regex = specs.map((sp) => `(${sp.match})`).join("|");
-  const q = `[out:json][timeout:60];node["name"~"${regex}"](${s},${w},${n},${e});out tags center;`;
+  /*
+   * **同时查 `name` 与 `name:en`。**
+   *
+   * 中国境内的点位 `name` 就是中文，只查 name 够用；到尼泊尔立刻失效 ——
+   * 南池市场的节点名是「नाम्चे बजार」，英文名只存在 `name:en` 里，
+   * 只按 name 匹配的话整条点位链一个点都找不到。
+   * 两个标签各查一次再合并，对已有路线无影响（它们 name 本来就命中）。
+   */
+  const q =
+    `[out:json][timeout:60];(` +
+    `node["name"~"${regex}"](${s},${w},${n},${e});` +
+    `node["name:en"~"${regex}"](${s},${w},${n},${e});` +
+    `);out tags center;`;
   const d = await overpass(q);
 
   const nodes = (d.elements as Record<string, unknown>[]).map((el) => {
     const t = (el.tags ?? {}) as Record<string, string>;
+    const name = t.name ?? "";
+    const nameEn = t["name:en"] ?? "";
+    /*
+     * 展示用的名字：本地文字里没有拉丁字母时（尼泊尔/日本等），
+     * 优先用 name:en，否则 note 里会出现一串看不懂的字。
+     */
+    const display = /[A-Za-z]/.test(name) ? name : nameEn || name;
     return {
-      name: t.name ?? "",
+      name: display,
+      nameRaw: name,
+      nameEn,
       lat: el.lat as number,
       lon: el.lon as number,
       osmId: `node/${el.id}`,
@@ -965,7 +1106,7 @@ async function fetchWaypointNodes(
   const out = new Map<WaypointSpec, { name: string; lat: number; lon: number; osmId: string }>();
   for (const spec of specs) {
     const re = new RegExp(spec.match);
-    const cands = nodes.filter((nd) => re.test(nd.name));
+    const cands = nodes.filter((nd) => re.test(nd.name) || re.test(nd.nameRaw) || re.test(nd.nameEn));
     if (cands.length === 0) continue;
 
     /*
@@ -975,12 +1116,17 @@ async function fetchWaypointNodes(
      * 「哈巴雪山」（山峰）、「哈巴雪山大本营」「哈巴雪山新大本营」（营地）。
      * 只按 OSM id 排序的话，可能把营地当成了山峰 —— 轨迹就画错了。
      * 精确同名几乎没有歧义，先用它，剩下的才退到"取最早录入的"。
+     *
+     * 跨国之后同名歧义变多：尼泊尔有 5 个地方叫 Deurali。所以调用方
+     * 应尽量挑唯一的名字（如南池市场、Thorong Phedi），不要用 Deurali 这种。
      */
-    const exact = cands.find((nd) => nd.name === spec.exact);
+    const exact = cands.find(
+      (nd) => nd.name === spec.exact || nd.nameRaw === spec.exact || nd.nameEn === spec.exact,
+    );
     const hit =
       exact ??
       cands.sort((a, b) => Number(a.osmId.split("/")[1]) - Number(b.osmId.split("/")[1]))[0];
-    out.set(spec, hit);
+    out.set(spec, { name: hit.name, lat: hit.lat, lon: hit.lon, osmId: hit.osmId });
   }
   return out;
 }
@@ -1048,11 +1194,29 @@ async function routeOnFoot(
          * 但超过 3 倍几乎只可能是"这段山径在 OSM 里不连通，引擎绕了远路"。
          * 那种情况下宁可画直线 —— 直线至少不会假装自己贴着路走。
          */
-        if (ratio <= 2.2) {
+        if (ratio <= 2.2 && ratio >= 0.95) {
           seg = d.routes[0].geometry.coordinates.map(
             ([lon, lat]) => [lat, lon] as [number, number],
           );
           totalKm += km;
+        } else if (ratio < 0.95) {
+          /*
+           * **下界守卫**（2026-11-21 补）。任何真实路径都不可能短于两点之间的
+           * 直线距离（三角不等式），所以 ratio < 1 只可能是一个原因：
+           * 引擎把两个端点都吸附到了同一个最近的可路由节点上 —— 也就是说
+           * 这段路在它的步行图里**根本没有连通**。
+           *
+           * 这条是被 EBC 逼出来的：Lobuche→Gorak Shep 直线 3.9 km，
+           * OSRM 返回 77 m；Gorak Shep→EBC 直线 2.7 km，返回 0 m。
+           * 旧代码只守上界（防绕远），于是这两段被当成「完美连通」，
+           * 日志打印「全部路段均沿已测绘山径连通」，而轨迹实际在半路就断了 ——
+           * 一条看起来完整、实则少了最后 7 公里的线。这种错误不会报错，
+           * 只会在用户照着它走的时候暴露。
+           */
+          badSegments += 1;
+          console.log(
+            `     ⚠ 第 ${i + 1} 段路由只有 ${km.toFixed(2)}km，短于直线 ${straight.toFixed(1)}km —— 端点未被真正连通（吸附到了同一节点），该段退回直线`,
+          );
         } else {
           badSegments += 1;
           console.log(
@@ -1065,6 +1229,16 @@ async function routeOnFoot(
     }
 
     if (seg) {
+      /*
+       * 求解段的起点是 OSRM 把 a **吸附**到最近可路由节点后的位置，可能离 a 很远。
+       * 如果直接 `seg.slice(1)`，a 本身就从轨迹里消失了：实测安纳普尔纳环线
+       * 第 9 段（High Camp→Thorong La）兜底成直线、第 10 段（Thorong La→Muktinath）
+       * 求解成功，于是 Thorong La 这个点位被整段跳过 —— 翻垭口的路在轨迹里不存在，
+       * 剖面最高只到 4,880m（High Camp），而垭口是 5,416m。
+       * 修法：求解段之前若上一点离 a 太远，先把 a 补进去。
+       */
+      const last = track[track.length - 1];
+      if (last && haversine(last, a) > 0.05) track.push(a);
       track.push(...(track.length > 0 ? seg.slice(1) : seg));
     } else {
       // 直线兜底：起终点本身是真实点位，只是中间没有形状
@@ -1085,7 +1259,8 @@ async function sampleElevation(
   points: [number, number][],
   n: number,
 ): Promise<{ km: number; altM: number }[]> {
-  const idx = Array.from({ length: n }, (_, i) => Math.round((i * (points.length - 1)) / (n - 1)));
+  // 按里程取点，不按索引 —— 理由见 indicesByDistance 的注释（EBC / 安纳普尔纳环线的坑）
+  const idx = indicesByDistance(points, n);
   const picked = idx.map((i) => points[i]);
 
   /*
@@ -1136,7 +1311,93 @@ async function sampleElevation(
  * 后面每条线都会连着失败，最后得到一堆"没有地形"的路线，
  * 而真实原因是我们自己把接口打爆了。
  */
-async function fetchElevations(
+/*
+ * DEM 源降级链
+ * ============
+ *
+ * Open-Meteo 的 Copernicus DEM 免费档有**日请求上限**。一条 300km 的线要 400+ 个
+ * 高程点、再加一块三维地形网格，几条线连着采就把日限打爆了 —— 实测撞过两次
+ * `Daily API request limit exceeded. Please try again tomorrow.`，而且这个
+ * 「明天再来」是字面意思：离重置还有 18 小时。
+ *
+ * 打爆之后旧的实现会把 elevation 写成空数组、照样 `--write` 落盘 ——
+ * 结果是一条地图上看得到轨迹、剖面上却没有山的路线。数据看着"有"，其实是残的。
+ *
+ * 所以加一条备选源：opentopodata.org 的 SRTM 30m（免费、无需 key、100 点/请求、
+ * 1 请求/秒）。两者在喜马拉雅实测差 5~20m（Thorong High Camp：
+ * Copernicus 4874m / SRTM 4879m；Thorong La：5416 官方 / 5396 SRTM），剖面够用。
+ *
+ * **同一条线内不允许混用两个源**：混用会让"这个数字哪来的"说不清。
+ * 所以每条线开始前把 demUsed 清空，取高程时先试 Copernicus、到日限就整条切 SRTM，
+ * 并把实际用过的源写进 attribution。
+ */
+type DemProvider = "copernicus" | "srtm30m";
+let demUsed = new Set<DemProvider>();
+const DEM_LABEL: Record<DemProvider, string> = {
+  copernicus: "Open-Meteo / Copernicus DEM",
+  srtm30m: "SRTM 30m（opentopodata.org）",
+};
+function demCredit(): string {
+  if (demUsed.size === 0) return DEM_LABEL.copernicus;
+  return [...demUsed].map((p) => DEM_LABEL[p]).join(" + ");
+}
+
+/** 取高程的统一入口：Copernicus 优先，日限满了整条线切 SRTM。 */
+async function fetchElevations(lats: number[], lons: number[]): Promise<number[]> {
+  if (demUsed.has("srtm30m")) return fetchElevationsSrtm(lats, lons);
+  try {
+    const alts = await fetchElevationsCopernicus(lats, lons);
+    demUsed.add("copernicus");
+    return alts;
+  } catch (e) {
+    if (/daily/i.test(String(e))) {
+      console.log(`     · Open-Meteo DEM 日限已满 → 整条线改用 ${DEM_LABEL.srtm30m}`);
+      const alts = await fetchElevationsSrtm(lats, lons);
+      demUsed.add("srtm30m");
+      return alts;
+    }
+    throw e;
+  }
+}
+
+/** 备选源：opentopodata 公共 API（SRTM 30m）。限 1 请求/秒、100 点/请求。 */
+async function fetchElevationsSrtm(lats: number[], lons: number[]): Promise<number[]> {
+  const CHUNK = 100;
+  const out: number[] = [];
+  for (let start = 0; start < lats.length; start += CHUNK) {
+    const ls = lats.slice(start, start + CHUNK).map((v) => v.toFixed(5));
+    const lns = lons.slice(start, start + CHUNK).map((v) => v.toFixed(5));
+    const locations = ls.map((la, i) => `${la},${lns[i]}`).join("|");
+    const url = `https://api.opentopodata.org/v1/srtm30m?locations=${locations}`;
+    const ck = cachePath(`dem-srtm:${url}`);
+    if (fs.existsSync(ck)) {
+      out.push(...(JSON.parse(fs.readFileSync(ck, "utf8")) as { alts: number[] }).alts);
+      continue;
+    }
+    const raw = curlGet(url, 90);
+    const j = JSON.parse(raw) as {
+      status?: string;
+      results?: { elevation: number | null }[];
+      error?: string;
+    };
+    if (j.status !== "OK" || !Array.isArray(j.results)) {
+      throw new Error(`opentopodata 返回异常：${j.error ?? raw.slice(0, 120)}`);
+    }
+    const alts = j.results.map((r) => r.elevation);
+    const nulls = alts.filter((v) => v === null).length;
+    if (nulls > 0) {
+      throw new Error(`opentopodata 有 ${nulls} 个点没有高程数据（空值不能当 0 米用）`);
+    }
+    const nums = alts as number[];
+    fs.mkdirSync(CACHE_DIR, { recursive: true });
+    fs.writeFileSync(ck, JSON.stringify({ alts: nums }));
+    out.push(...nums);
+    await sleep(1_200); // 公共 API 限 1 请求/秒
+  }
+  return out;
+}
+
+async function fetchElevationsCopernicus(
   lats: number[],
   lons: number[],
   attempts = 4,
@@ -1274,17 +1535,70 @@ export function haversine(a: [number, number], b: [number, number]): number {
   return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)));
 }
 
-/** 均匀抽稀到最多 max 个点（比 DP 简单可靠，轨迹显示够用） */
+/**
+ * 按**里程**等距取 n 个点的下标。
+ *
+ * 为什么不能按**索引**等分：这条轨迹是「OSRM 求解段 + 直线兜底段」拼起来的，
+ * 两种段的点密度差几个数量级 —— 一条 225km 的线里，求解段上万点、兜底段一段 1 个点。
+ * 按索引等分等于按点的多少分配采样预算，兜底段（往往正好是没被测绘图、最难的那几段）
+ * 会被整段跳过。实测安纳普尔纳大环线：按索引抽稀后 Thorong High Camp
+ * 离最近的轨迹点有 9.5 km，翻 5,000m 垭口那段在图上直接消失；
+ * 高程采样同样按索引取点，于是剖面最高只画到 4,150m，而垭口实际约 5,416m。
+ *
+ * 这类错误不抛异常、不报警，只是把最危险的一段悄悄抹平。
+ */
+function indicesByDistance(pts: [number, number][], n: number): number[] {
+  if (pts.length <= n) return pts.map((_, i) => i);
+  const cum: number[] = [0];
+  for (let i = 1; i < pts.length; i++) {
+    cum.push(cum[i - 1] + haversine(pts[i - 1], pts[i]));
+  }
+  const total = cum[cum.length - 1];
+  if (!(total > 0)) {
+    const step = (pts.length - 1) / (n - 1);
+    return Array.from({ length: n }, (_, i) => Math.round(i * step));
+  }
+  const out: number[] = [];
+  let j = 0;
+  for (let i = 0; i < n; i++) {
+    const target = (i / (n - 1)) * total;
+    while (j < pts.length - 1 && cum[j] < target) j++;
+    // 相邻采样落到同一个点时不要重复（重复点会让下游出现零长度线段）
+    if (out.length === 0 || out[out.length - 1] !== j) out.push(j);
+  }
+  if (out[out.length - 1] !== pts.length - 1) out.push(pts.length - 1);
+  return out;
+}
+
+/** 按里程均匀抽稀到最多 max 个点（比 DP 简单可靠，轨迹显示够用） */
 function decimate(pts: [number, number][], max: number): [number, number][] {
   if (pts.length <= max) return pts;
-  const step = (pts.length - 1) / (max - 1);
-  return Array.from({ length: max }, (_, i) => pts[Math.round(i * step)]);
+  return indicesByDistance(pts, max).map((i) => pts[i]);
 }
 
 /* ────────────────────────  主流程  ──────────────────────── */
 
 const TARGET_TRACK_POINTS = 400;
-const ELEVATION_SAMPLES = 140;
+const ELEVATION_SAMPLES_MIN = 140;
+const ELEVATION_SAMPLES_MAX = 420;
+/**
+ * DEM 采样点数按线路长度自适应。
+ *
+ * 固定 140 点在短线上够用（36km 的熊野古道 = 每 260m 一个采样），
+ * 但长线会把地形削平：安纳普尔纳大环线 225km / 140 点 = 每 1.6km 一个采样，
+ * Thorong La（约 5,416m）这种一公里宽的垭口直接被跳过 ——
+ * 剖面画出来最高只到 4,167m，比真实垭口低了 1,250m，
+ * 一条以"翻 5,000m 垭口"为核心的路线，显示成了一条缓坡。
+ *
+ * 这种错误不抛异常、不报警，只是悄悄把最险的一段画平。
+ * 改成每 0.6km 一个采样，下限 140、上限 420（上限是文件体积与渲染的共同折中）。
+ */
+function elevationSampleCount(lengthKm: number): number {
+  return Math.min(
+    ELEVATION_SAMPLES_MAX,
+    Math.max(ELEVATION_SAMPLES_MIN, Math.round(lengthKm / 0.6)),
+  );
+}
 /** 采集当天，写进 geometry.sources[].fetchedAt 供回溯 */
 const TODAY = new Date().toISOString().slice(0, 10);
 
@@ -1561,6 +1875,8 @@ async function processRoute(cfg: RouteConfig) {
 
   /* ③ 抽稀 + 采样真实高程 */
   let elevation: { km: number; altM: number }[] = [];
+  demUsed = new Set<DemProvider>();
+
   let terrainData: {
     bbox: [number, number, number, number];
     nx: number;
@@ -1583,25 +1899,26 @@ async function processRoute(cfg: RouteConfig) {
       `     · 抽稀至 ${track.length} 点；原始折线 ${rawKm.toFixed(1)} km`,
     );
     try {
-      elevation = await sampleElevation(fullTrack, ELEVATION_SAMPLES);
+      const samples = elevationSampleCount(rawKm);
+      elevation = await sampleElevation(fullTrack, samples);
       const alts = elevation.map((e) => e.altM);
       console.log(
         `     ✓ DEM 采样 ${elevation.length} 点，海拔 ${Math.min(...alts)}~${Math.max(...alts)} m`,
       );
-      // 点位海拔直接用同一次 DEM 服务查（点位少，单独查更准）
+      /*
+       * 点位海拔也走统一的 DEM 降级链。
+       *
+       * 这里原来直连 Open-Meteo：日限一满，整条线的 14 个点位海拔全变成 null，
+       * 而轨迹高程用的是备选源、照样有数 —— 结果同一页上"轨迹有海拔、点位没海拔"。
+       * 现在统一走 fetchElevations，怎么降级都对得上。
+       */
       if (waypoints.length > 0) {
-        const lats = waypoints.map((w) => (w.lat as number).toFixed(5)).join(",");
-        const lons = waypoints.map((w) => (w.lon as number).toFixed(5)).join(",");
-        const wpUrl = `https://api.open-meteo.com/v1/elevation?latitude=${lats}&longitude=${lons}`;
-        const wpCache = cachePath(`elev:${wpUrl}`);
-        const raw = fs.existsSync(wpCache) ? fs.readFileSync(wpCache, "utf8") : curlGet(wpUrl, 60);
-        if (!fs.existsSync(wpCache)) {
-          fs.mkdirSync(CACHE_DIR, { recursive: true });
-          fs.writeFileSync(wpCache, raw);
-        }
-        const j = JSON.parse(raw) as { elevation: number[] };
+        const wAlts = await fetchElevations(
+          waypoints.map((w) => w.lat as number),
+          waypoints.map((w) => w.lon as number),
+        );
         waypoints.forEach((w, i) => {
-          w.altitudeM = j.elevation?.[i] ?? null;
+          w.altitudeM = wAlts[i] ?? null;
         });
       }
     } catch (e) {
@@ -1615,7 +1932,7 @@ async function processRoute(cfg: RouteConfig) {
       if (terrain) {
         terrainData = {
           ...terrain,
-          source: "Copernicus DEM via Open-Meteo（地形高程，不含植被与建筑）",
+          source: `${demCredit()}（地形高程，不含植被与建筑）`,
         };
         const t = terrain.alts;
         console.log(
@@ -1642,8 +1959,8 @@ async function processRoute(cfg: RouteConfig) {
       quality === "none"
         ? null
         : quality === "official_gis"
-          ? "轨迹 © 漁農自然護理署 / 空間數據共享平台 CSDI（香港政府開放數據）；地形高程 © Open-Meteo / Copernicus DEM"
-          : "轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © Open-Meteo / Copernicus DEM",
+          ? `轨迹 © 漁農自然護理署 / 空間數據共享平台 CSDI（香港政府開放數據）；地形高程 © ${demCredit()}`
+          : `轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © ${demCredit()}`,
     osmIds,
     sources: geometrySources,
     note: cfg.note ?? null,
