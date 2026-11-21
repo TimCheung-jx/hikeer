@@ -54,7 +54,16 @@ export function ProfilePane({
 
   const geom = useMemo(() => {
     const pts = profile.filter((p) => p.ele !== null);
-    if (pts.length < 8) return null;
+    /*
+     * 原来门槛是 8 个点，不足就整块画「没有 DEM 采样，无法绘制地形剖面」。
+     * 那些「点位示意连线」的路线（玉山 7 点、劳加维格 4 点、京那巴鲁 4 点、
+     * 林贾尼 3 点、四垭口 5 点）因此整块空白 —— 可它们其实是有高程的，
+     * 只是采样点少：4 个点画出来的折线依然能看出「先升后降」。
+     *
+     * 改成 ≥2 就画，但标记 `sparse`，在图例旁明确写「点位估算剖面」。
+     * 空着不给信息，画出来又不说清楚，两种都不对；画出来并说明来源才对。
+     */
+    if (pts.length < 2) return null;
 
     const total = profile[profile.length - 1].dist;
     const alts = pts.map((p) => p.ele!);
@@ -116,7 +125,21 @@ export function ProfilePane({
     const kmTicks: number[] = [];
     for (let v = 0; v <= total + EPS; v += kmStep) kmTicks.push(v);
 
-    return { pts, total, lo, hi, x, y, line, area, ticks, kmTicks, innerW, innerH };
+    return {
+      pts,
+      total,
+      lo,
+      hi,
+      x,
+      y,
+      line,
+      area,
+      ticks,
+      kmTicks,
+      innerW,
+      innerH,
+      sparse: pts.length < 8,
+    };
   }, [profile]);
 
   const scrub = useCallback(
@@ -172,6 +195,14 @@ export function ProfilePane({
           <span className="ml-1.5 font-normal text-ink-faint/80">
             每格一天，颜色表示该段的陡缓
           </span>
+          {geom.sparse && (
+            <span
+              className="ml-2 rounded-[3px] bg-warn/10 px-1.5 py-[1px] font-normal text-warn"
+              title={`只有 ${geom.pts.length} 个高程采样点，是沿点位连线采的，不是实测剖面`}
+            >
+              点位估算剖面 · {geom.pts.length} 个高程点
+            </span>
+          )}
         </span>
         <div className="flex items-center gap-2.5 text-[10px] text-ink-faint">
           {(Object.keys(SLOPE_LABEL) as (keyof typeof SLOPE_LABEL)[]).map((k) => (
