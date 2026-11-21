@@ -1,0 +1,320 @@
+{
+  "id": "inca-trail",
+  "name": "印加古道",
+  "aliases": [
+    "Camino Inca",
+    "Inca Trail",
+    "Camino Inka",
+    "Inca Trail to Machu Picchu"
+  ],
+  "location": {
+    "province": "秘鲁",
+    "area": "库斯科大区·Piscacucho（km 82）—Machu Picchu",
+    "startPoint": "Piscacucho（km 82）",
+    "endPoint": "Machu Picchu（太阳门）",
+    "regionGroup": "南美"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "沿安第斯古道翻越两座垭口，经太阳门进入马丘比丘的经典4日线。"
+  },
+  "intensity": {
+    "distanceKm": 43,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 2,
+    "daysMax": 5,
+    "maxAltitudeM": 4215,
+    "difficulty": 4,
+    "difficultyRationale": "经典4日线43公里、最高4,215米，需翻两座高山垭口；高海拔与连续6—8小时行走是主要难点。",
+    "acclimatizationDays": 2
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 3000,
+      "maxAltM": null,
+      "distanceKm": 12,
+      "ascentM": null,
+      "campName": "Wayllabamba",
+      "note": "Piscacucho（km 82）出发，官方路线01营地。"
+    },
+    {
+      "day": 2,
+      "campAltM": 3600,
+      "maxAltM": 4215,
+      "distanceKm": 11,
+      "ascentM": null,
+      "campName": "Pacaymayo Alto",
+      "note": "翻越 Warmiwañusca（死女人山口）4,215米。"
+    },
+    {
+      "day": 3,
+      "campAltM": 2680,
+      "maxAltM": 3950,
+      "distanceKm": 16,
+      "ascentM": null,
+      "campName": "Wiñay Wayna",
+      "note": "经 Runkurakay（3,950米）、Sayacmarca、Phuyupatamarca。"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": 2730,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Machu Picchu／Aguas Calientes",
+      "note": "经 Inti Punku 太阳门（2,730米）进入马丘比丘，当日巴士与火车返库斯科。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "okMonths": [
+      4,
+      11
+    ],
+    "closedMonths": [
+      2
+    ],
+    "note": "旱季5—10月最佳，6—8月天空最清但人最多；4月与11月为肩季；11—3月为雨季，1—2月雨最多；2月全线年度维护关闭。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Camino Inka 入场票（boleto）",
+      "授权旅行社＋官方向导",
+      "实名护照核验"
+    ],
+    "how": "在 https://tuboleto.cultura.pe 预订入场票；2026年票于2025-11-17 08:00开卖；必须由与 SERNANP 签约的旅行社组织并配官方向导；经典线每日500人（路线01—04），旱季建议提前至多6个月。",
+    "requirements": [
+      {
+        "name": "Camino Inka 入场票",
+        "mandatory": true,
+        "free": false,
+        "cost": null,
+        "where": "https://tuboleto.cultura.pe/inicio",
+        "leadTime": "2026年票自2025-11-17开卖；旱季建议提前至多6个月",
+        "materials": [
+          "有效护照（票面实名",
+          "不可转让）"
+        ],
+        "ageLimit": null,
+        "note": "路线01—04每日500人、路线05每日250人、路线06每日100人；票须与授权旅行社行程绑定。",
+        "sourceUrl": "https://www.gob.pe/institucion/cultura/normas-legales/7375645-294-2025-mc"
+      },
+      {
+        "name": "授权旅行社＋官方向导",
+        "mandatory": true,
+        "free": false,
+        "cost": null,
+        "where": "与 SERNANP 签订服务合同的旅行社",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "RM 069-2017-MC 第15条：旅游运营须由授权旅行社组织，每组4—42人，并指定官方向导；禁止无授权自由行。",
+        "sourceUrl": "https://www.gob.pe/institucion/cultura/normas-legales/208669-069-2017-mc"
+      },
+      {
+        "name": "有效护照／身份证件",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": null,
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "入园与营地登记须出示有效护照或身份证件；短程线亦须原护照。",
+        "sourceUrl": "https://www.gob.pe/institucion/cultura/normas-legales/208669-069-2017-mc"
+      }
+    ],
+    "guideRequired": "required",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "2026-03-01 重开，路线1（km 82）、2（km 88）、3（Salkantay）完全开放，路线5（km 104）临时改走修复的替代入口；2月年度维护关闭已结束；截至2026-11-21未发现新的关闭公告。",
+    "statusSourceUrl": "https://www.gob.pe/institucion/sernanp/noticias/1359896-el-santuario-historico-de-machupicchu-reabre-su-red-de-caminos-inka-tras-temporada-de-lluvias",
+    "note": "2月为年度维护关闭；路线05（km 104 短程）只能从 Ollantaytambo 乘火车至 Chachabamba；门票实名、不可转让，须随身携带原护照。"
+  },
+  "access": {
+    "nearestCity": "库斯科",
+    "nearestAirport": "库斯科国际机场",
+    "driveHoursFromCity": null,
+    "selfDriveOk": null,
+    "charterNeeded": null,
+    "note": "km 82 起点通常由授权旅行社用车送往 Piscacucho；km 104 短程须从 Ollantaytambo 乘火车至 Chachabamba。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Wayllabamba",
+        "altitudeM": 3000,
+        "water": null,
+        "condition": "官方 Anexo E 指定营地（路线01-A/B/C）",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Pacaymayo Alto",
+        "altitudeM": 3600,
+        "water": null,
+        "condition": "官方 Anexo E 指定营地（路线01-A/B）",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Wiñay Wayna",
+        "altitudeM": 2680,
+        "water": null,
+        "condition": "官方 Anexo E 指定营地（路线01-A/C）",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": null,
+    "waterSources": null,
+    "lightPackPossible": null,
+    "note": "营地与餐食由授权旅行社安排，按官方 Anexo E 指定；不得在指定营地外过夜；禁止明火。"
+  },
+  "safety": {
+    "escapeRoutes": [],
+    "nearestHospital": null,
+    "rescueNote": "最高约4,215米，建议提前1—2天适应；2月为年度维护关闭；须随授权旅行社与官方向导行动。",
+    "satelliteRequired": null,
+    "signalCoverage": null
+  },
+  "experience": {
+    "highlights": [
+      "太阳门（Inti Punku）",
+      "Wiñay Wayna 梯田遗址",
+      "Phuyupatamarca 云上遗址",
+      "Sayacmarca",
+      "马丘比丘云雾林"
+    ],
+    "photographySpots": [
+      "Inti Punku 日出",
+      "Wiñay Wayna",
+      "Phuyupatamarca",
+      "Sayacmarca"
+    ],
+    "gearEssential": [
+      "登山鞋",
+      "雨具",
+      "保暖层",
+      "防晒",
+      "头灯",
+      "水袋或水瓶",
+      "护照",
+      "现金"
+    ],
+    "suitableFor": [
+      "有高海拔徒步经验者",
+      "想以徒步方式抵达马丘比丘者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Ministerio de Cultura inicia hoy el proceso de venta de boletos de ingreso a la Red de Caminos Inka y a la Llaqta de Machupicchu para 2026",
+        "url": "https://www.gob.pe/institucion/cultura/noticias/1290142-ministerio-de-cultura-inicia-hoy-el-proceso-de-venta-de-boletos-de-ingreso-a-la-red-de-caminos-inka-y-a-la-llaqta-de-machupicchu-para-2026",
+        "site": "Ministerio de Cultura del Perú",
+        "type": "官方公告",
+        "publishedAt": "2025-11-17",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Resolución Ministerial N.° 294-2025-MC",
+        "url": "https://www.gob.pe/institucion/cultura/normas-legales/7375645-294-2025-mc",
+        "site": "Ministerio de Cultura del Perú",
+        "type": "官方公告",
+        "publishedAt": "2025-11-05",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Resolución Ministerial N.° 069-2017-MC",
+        "url": "https://www.gob.pe/institucion/cultura/normas-legales/208669-069-2017-mc",
+        "site": "Ministerio de Cultura del Perú",
+        "type": "官方公告",
+        "publishedAt": "2017-02-21",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Resolución Ministerial N.° 069-2017-MC（El Peruano 公布版）",
+        "url": "https://busquedas.elperuano.pe/dispositivo/NL/1489031-1",
+        "site": "El Peruano",
+        "type": "官方公告",
+        "publishedAt": "2017-02-23",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Comunicado: Red de Caminos Inka: suspensión temporal por conservación y mantenimiento anual",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1340984-comunicado-red-de-caminos-inka-suspension-temporal-por-conservacion-y-mantenimiento-anual",
+        "site": "SERNANP",
+        "type": "官方公告",
+        "publishedAt": "2026-01-26",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "El Santuario Histórico de Machupicchu reabre su Red de Caminos Inka tras temporada de lluvias",
+        "url": "https://www.gob.pe/institucion/sernanp/noticias/1359896-el-santuario-historico-de-machupicchu-reabre-su-red-de-caminos-inka-tras-temporada-de-lluvias",
+        "site": "SERNANP",
+        "type": "官方公告",
+        "publishedAt": "2026-02-28",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Red de Caminos Incas – Sector Turístico",
+        "url": "https://visitaareasnaturales.sernanp.gob.pe/sector-turistico/red-de-caminos-incas/",
+        "site": "SERNANP",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Trekking hacia Machu Picchu: 5 consejos para aumentar tu resistencia física",
+        "url": "https://www.peru.travel/es/inspirate/trekking-hacia-machupicchu-5-consejos-para-aumentar-tu-resistencia-fisica",
+        "site": "peru.travel（PROMPERÚ）",
+        "type": "景区/管理方",
+        "publishedAt": "2021-07-09",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "¿Cuál es la mejor época para hacer el Camino Inca?",
+        "url": "https://www.explorandes.com/es/peru/guias-viaje/camino-inca/mejor-epoca",
+        "site": "Explorandes",
+        "type": "商业俱乐部",
+        "publishedAt": "2026-09-01",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Itinerario Camino Inca 4 días",
+        "url": "https://inkajungletour.com/itinerario-camino-inca-4-dias/",
+        "site": "Inka Jungle Tour",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Guía del Camino Inca corto",
+        "url": "https://www.inkayniperutours.com/blog/es/guia-del-camino-inca-corto",
+        "site": "Inkayni Peru Tours",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "秘鲁文化部与 SERNANP 官方文件确认：经典线每日500人、必须由与 SERNANP 签约的旅行社组织并配官方向导、门票实名且经 tuboleto 预订；2026-03-01 已重开，2月为年度维护关闭。43公里、最高4,215米等强度数据来自商业行程，官方页面未公布里程与海拔，相关数值应保留误差。",
+    "crowdLevel": "many",
+    "crowdNote": "每日500人上限（含向导与后勤），旱季常提前数月售罄。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "medium",
+    "needsReview": true,
+    "fieldConfidence": {}
+  },
+  "windows": []
+}

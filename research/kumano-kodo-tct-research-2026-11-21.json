@@ -1,0 +1,434 @@
+{
+  "routes": [
+    {
+      "id": "kumano-kodo-nakahechi",
+      "name": "熊野古道 中边路（Kumano Kodo Nakahechi）",
+      "permits": [
+        {
+          "name": "入山许可 / 登山登记",
+          "mandatory": false,
+          "cost": null,
+          "where": null,
+          "leadTime": null,
+          "note": "未找到任何官方『需要许可』的表述。田边市熊野观光局的中边路总览页、两段路线数据页、Tips & Safety 页、FAQ 页、交通页均无 permit / 入山許可 / 入园费条目；和歌山县官方封闭公告也不涉及许可。故按『官方未设许可要求』处理——这是基于官方页面无许可条目的推断，而非官方原句，谨慎起见 cost/where/leadTime 置 null。",
+          "sourceUrl": "https://www.tb-kumano.jp/en/kumano-kodo/tips/"
+        }
+      ],
+      "currentStatus": {
+        "verdict": "open",
+        "note": "① 和歌山县官方观光网站公告页（页面显示日期 2026-10-02，但正文已含 2026/11/2 的条目，说明内容在持续更新）『熊野古道・各参詣道の通行止めのお知らせ』列出的封闭为：高野参詣道女人道（2026/11/2 熊目击，高野三山周辺部分区间）、高野参詣道黒河道（2026/10/2 熊出没致负伤者，全区間）、熊野古道中辺路『曼荼羅の道』（2026/6/9 土砂崩れ，那智駅～熊野那智大社之间，临时通行止め，改走県道43号那智勝浦古座川線）、大辺路（新田平見道～安指平見大師堂，2026-06-08～2027-04末 道路施工）、小辺路（伯母子峠～上西家跡北側，崩落，绕行急陡尾根，復旧未定）——均不在中边路主线（滝尻王子→熊野本宮大社）上。② 田边市熊野观光局 Tips & Safety 页的『Detours and Closures』栏同日核查，同样只列大辺路、小辺路大股越迂回、高野山巴士绕行、美术馆/温泉休业，未列中边路主线。③ 熊：观光局 2025-11-25 专文『Kumano Kodo Nakahechi and Bears』称『There have been no incidents reported along the Kumano Kodo Nakahechi route at this time.』；田边市 2026-02-27 页面称『農作物の食害や人的被害の報告は出ていません』（但同页称目击情报增加）。结论：主线 open；那智侧曼荼羅の道须绕行県道43号；全县熊目击增加、黑河道已因熊伤人全线封闭，出发前应再查当日公告。",
+        "sourceUrl": "https://www.wakayama-kanko.or.jp/news/detail_16.html"
+      },
+      "season": {
+        "recommendedMonths": "全年可走；官方称春季与秋季为热门季节",
+        "climate": "官方：『The Nakahechi route is open year-round.』『The weather in the southern portion of the Kii Peninsula is generally mild.』夏季『Summers are often hot, humid, and wet. Spring and fall are popular seasons on the trail.』冬季『The winters can see some freezing temperatures, and snow falls rarely at the higher elevations, usually melting quickly.』另『From the end of December to the end of February, there is a chance of freezing temperatures and snow when large cold fronts sweep over Japan.』『Snow often melts during the day or sticks around for a couple of days on the passes』。",
+        "rainySeason": "官方未给梅雨（つゆ）具体起止日期；仅称『The area has high rainfall.』并提醒『Weather can change rapidly in the Kumano mountain environment.』『Please be prepared, especially for rain.』",
+        "typhoon": "官方设 Typhoon 专节：『Typhoons can be unpredictable, and officials are uncertain how the storm will affect the area.』并给 JMA / NHK World / JR West 链接；『Sometimes, JR trains do not run or are behind schedule because of typhoons』。",
+        "bearSeason": "官方未给熊活动月份。田边市 2026-02-27 页：『近年、ツキノワグマ分布域だけでなく、旧市内においてもクマらしき動物の目撃情報が増加しています。』但『農作物の食害や人的被害の報告は出ていません』。观光局熊专文提醒黄昏熊更活跃（建议白天行走）。",
+        "note": "以上引文均出自 https://www.tb-kumano.jp/en/kumano-kodo/tips/ 与 https://www.city.tanabe.lg.jp/soshiki/norinsuisan/1/1/3/2396.html 。",
+        "sourceUrl": "https://www.tb-kumano.jp/en/kumano-kodo/tips/"
+      },
+      "intensity": {
+        "start": "滝尻王子（Takijiri-oji）",
+        "end": "熊野本宮大社（Kumano Hongu Taisha）",
+        "distanceKm": 38,
+        "ascentM": 2110,
+        "descentM": 2210,
+        "days": 4,
+        "maxAltitudeM": null,
+        "note": "官方未给单条『全程 38km』的整数句，此处为官方两段数据相加：第一段 https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/takijiri-oji-to-tsugizakura-oji/ 标注『Distance ~17 km (~10.6 mi)』『Total Elevation Gain ~1260 m (~4100 ft)』『Total Elevation Loss ~850 m (~2800 ft)』『Time 7~10 hrs』；第二段 https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/tsugizakura-oji-to-kumano-hongu-taisha/ 标注『Distance ~21 km (~13 mi)』『Total Elevation Gain ~850 m (~2790 ft)』『Total Elevation Loss ~1360 m (~4460 ft)』『Time 8~11 hrs』『The 7-kilometer section from Hosshinmon-oji to Kumano Hongu Taisha is a very popular half-day walk.』。注意官方 FAQ 另有口径：Chikatsuyu-oji→本宮 约 25 km / 9-12 小时；Tsugizakura-oji→本宮 约 21.5 km / 8-11 小时；Hosshinmon-oji→本宮 约 7.5 km / 2-3 小时。天数 4 天取自官方 Model Itineraries 的『Kumano Kodo Trek – 4 days | Nakahechi, Takijiri to Hongu』。最高海拔：官方网页、两段数据页与官方 Nakahechi 地图 PDF（图形版，pdftotext 无海拔数字）均未给出，故填 null。",
+        "sourceUrl": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/"
+      },
+      "access": {
+        "nearestCity": "和歌山县田边市（JR 纪伊田边站 / Kii-Tanabe）",
+        "nearestAirport": "南纪白滨机场（SHM，国内线）；最近国际机场为关西国际机场（KIX）",
+        "toTrailhead": "JR 纪伊田边站 2 号巴士站乘往本宫方向巴士至『滝尻』：6:16→6:52、6:38→7:16、8:30→9:08、8:37→9:15、10:25→11:03（约 36-38 分钟），票价『Kii-Tanabe Station → Takijiri ¥970』；从南纪白滨机场 9:43 发车、11:03 到滝尻（约 80 分钟）。",
+        "fromOsakaKyoto": "官方 Train 页：『From Osaka take the express Kuroshio Tennoji -> Kii-Tanabe (1hr 45min) Shin-Osaka -> Kii-Tanabe (2 hrs)』『From Kyoto take the express Kuroshio Kyoto ->Kii-Tanabe (2 hrs 35min)』。自驾：大阪→田边走收费道路，IC 名『Nanki-Tanabe』。",
+        "fromKansaiAirport": "官方 Airplane 页：『Kansai International Airport is the nearest international airport. Transfer at Hineno Station for trains south towards Tanabe.』KIX→JR 日根野约 10 分钟，日根野→田边特急约 2 小时（部分班次需换乘）。",
+        "airportNote": "SHM 代码与航班：南纪白滨机场官网可检出『SHM』；官方页称『There are daily flights from Haneda Airport in Tokyo to Nanki-Shirahama Airport. 1hr 10 min.』KIX 三字码未能在关西机场官网核实（kansai-airport.or.jp 返回 Access Denied），故 KIX 仅作通行代码标注、未视为已核实。",
+        "note": "时刻与票价出自 2026-09-19 版官方时刻表 PDF https://www2.tb-kumano.jp/en/transport/pdf/Tanabe-Shirahama-to-Hongu-bus.pdf ；铁路用时出自 https://www.tb-kumano.jp/en/transport/train/ ；机场接驳出自 https://www.tb-kumano.jp/en/transport/airplane/ 。",
+        "sourceUrl": "https://www.tb-kumano.jp/en/transport/"
+      },
+      "logistics": {
+        "lodging": "沿线住宿以民宿（minshuku）、家庭旅馆、温泉旅馆为主；官方：『There are limited places to stay along the trail, especially in the smaller settlements.』",
+        "booking": "必须提前预订。官方：『Please be aware that just walking up to accommodations is not common in Japan. Pre-booking accommodations is very important』；『Accommodations may be full, or not have food prepared for meals, or sometimes be closed if there are no reservations on that date.』；官方推荐用 KUMANO TRAVEL Community Reservation System 统一预订（该提示同时说明可用于向当地登记行程）。",
+        "supplies": "村落有小商店/自动售货机可买饮料，但『Natural water sources along the trail have not been tested.』，建议出发前在住宿处灌满水；现金必备（『many facilities and service providers do not accept credit cards』，邮局 ATM 最可靠）。",
+        "luggage": "有每日行李托运服务：『There are a variety of daily luggage shuttle service companies along the Nakahechi route.』；行李寄存：『There are luggage storage facilities at the TANABE Tourist Information Center located next to the Kii-Tanabe station』，熊野本宮大社附近的 Torii-no-Mise 亦可寄存（营业时间不定）。",
+        "camping": "仅 Chikatsuyu、Kawayu Onsen、Wataze Onsen、Koguchi 有官方营地；官方称『camping is frowned upon outside of official camping areas』，禁止明火。",
+        "note": "以上均出自 https://www.tb-kumano.jp/en/kumano-kodo/tips/ 。",
+        "sourceUrl": "https://www.tb-kumano.jp/en/kumano-kodo/tips/"
+      },
+      "safety": {
+        "emergency": "官方：『Emergency Number: 119』（火警/急救，24 小时，可要求中英韩西葡口译）、『Koban Police Box: 110』，另有 Japan Visitor Hotline。",
+        "rescue": "官方未设/未提专门的山地救援机构，建议『Buy travel insurance and include emergency evacuation if possible.』",
+        "bear": "观光局：『There are not many left in the area, but have been known to be seen on rare occasions. If spotted, keep a distance and report them first chance you get to local authorities.』专文补充：结伴、在水声处格外留意、出声（『the human voice is the best sound, bear bells are often not the most effective bear deterrent』）、白天行走、食物垃圾带走、不戴耳机；遇熊不慌、不直视、不突然移动、慢退不转身；若被攻击则趴地护头颈。田边市另建议熊铃/收音机、避开恶劣天气与黄昏、发现粪便足迹即折返、注意带崽母熊。",
+        "comms": "官方仅称免费公共 WIFI 常见（信息中心与多数住宿），并建议在机场租便携 wifi；未给山区手机信号覆盖说明，故不推断信号状况。",
+        "hazards": "『Most injuries on the Kumano Kodo are from slips and falls on the stone and root-lined trails.』石阶湿滑；夏季高温需防 heat exhaustion；台风季 JR 可能停运；另有蜱虫叮咬风险。",
+        "note": "紧急电话、保险、受伤主因、通讯均出自 https://www.tb-kumano.jp/en/kumano-kodo/tips/ ；熊专文 https://www.tb-kumano.jp/en/2025/11/25/16153/ ；田边市 https://www.city.tanabe.lg.jp/soshiki/norinsuisan/1/1/3/2396.html 。",
+        "sourceUrl": "https://www.tb-kumano.jp/en/kumano-kodo/tips/"
+      },
+      "sources": [
+        {
+          "title": "Kumano Kodo Nakahechi Route（中边路总览）",
+          "url": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/",
+          "site": "Tanabe City Kumano Tourism Bureau（田边市熊野观光局）",
+          "type": "官方-地方旅游局",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Nakahechi: Takijiri-oji to Tsugizakura-oji（第一段数据）",
+          "url": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/takijiri-oji-to-tsugizakura-oji/",
+          "site": "Tanabe City Kumano Tourism Bureau",
+          "type": "官方-地方旅游局",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Nakahechi: Tsugizakura-oji to Kumano Hongu Taisha（第二段数据）",
+          "url": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/tsugizakura-oji-to-kumano-hongu-taisha/",
+          "site": "Tanabe City Kumano Tourism Bureau",
+          "type": "官方-地方旅游局",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Kumano Kodo Tips & Safety（含 Detours and Closures、熊、台风、住宿、行李托运）",
+          "url": "https://www.tb-kumano.jp/en/kumano-kodo/tips/",
+          "site": "Tanabe City Kumano Tourism Bureau",
+          "type": "官方-地方旅游局",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "FAQs（分段里程与用时口径）",
+          "url": "https://www.tb-kumano.jp/en/faqs/",
+          "site": "Tanabe City Kumano Tourism Bureau",
+          "type": "官方-地方旅游局",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Getting to Tanabe（交通总览）",
+          "url": "https://www.tb-kumano.jp/en/transport/",
+          "site": "Tanabe City Kumano Tourism Bureau",
+          "type": "官方-地方旅游局",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Train（大阪/京都→纪伊田边用时）",
+          "url": "https://www.tb-kumano.jp/en/transport/train/",
+          "site": "Tanabe City Kumano Tourism Bureau",
+          "type": "官方-地方旅游局",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Airplane（南纪白滨/关西机场接驳）",
+          "url": "https://www.tb-kumano.jp/en/transport/airplane/",
+          "site": "Tanabe City Kumano Tourism Bureau",
+          "type": "官方-地方旅游局",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Bus（路线巴士总览）",
+          "url": "https://www.tb-kumano.jp/en/transport/bus/",
+          "site": "Tanabe City Kumano Tourism Bureau",
+          "type": "官方-地方旅游局",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Tanabe/Shirahama ⇒ Kumano Hongu Taisha bus timetable（2026-09-19 版，含滝尻时刻与票价）",
+          "url": "https://www2.tb-kumano.jp/en/transport/pdf/Tanabe-Shirahama-to-Hongu-bus.pdf",
+          "site": "Tanabe City Kumano Tourism Bureau",
+          "type": "官方-时刻表 PDF",
+          "publishedAt": "2026-09-19",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Model Itineraries（官方 4 天中边路行程）",
+          "url": "https://www.tb-kumano.jp/en/resources/model-itineraries/",
+          "site": "Tanabe City Kumano Tourism Bureau",
+          "type": "官方-地方旅游局",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Kumano Kodo Nakahechi and Bears（熊专文，页面日期 11/25/2025）",
+          "url": "https://www.tb-kumano.jp/en/2025/11/25/16153/",
+          "site": "Tanabe City Kumano Tourism Bureau",
+          "type": "官方-地方旅游局",
+          "publishedAt": "2025-11-25",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "熊野古道・各参詣道の通行止めのお知らせ（和歌山县官方封闭公告，页面日期 2026-10-02）",
+          "url": "https://www.wakayama-kanko.or.jp/news/detail_16.html",
+          "site": "和歌山県公式観光サイト（和歌山县观光联盟）",
+          "type": "官方-县政府",
+          "publishedAt": "2026-10-02",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "ツキノワグマの出没・目撃情報について（田边市，更新日 2026-02-27）",
+          "url": "https://www.city.tanabe.lg.jp/soshiki/norinsuisan/1/1/3/2396.html",
+          "site": "田辺市役所",
+          "type": "官方-市政府",
+          "publishedAt": "2026-02-27",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "お知らせ（中辺路町観光協会・熊野古道館 公告栏）",
+          "url": "https://www.nakahechi.jp/category/information/",
+          "site": "中辺路町観光協会／熊野古道館",
+          "type": "官方-地方观光协会",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "南紀白浜空港（机场官网，含 SHM 代码与羽田航班）",
+          "url": "http://shirahama-airport.jp/",
+          "site": "南紀白浜空港",
+          "type": "官方-机场",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": "transcaucasian-trail-georgia-upper-svaneti",
+      "name": "外高加索步道 格鲁吉亚段（Upper Svaneti 上斯瓦涅季）",
+      "permits": [
+        {
+          "name": "步道通行许可 / 保护区入园费",
+          "mandatory": false,
+          "cost": "0",
+          "where": null,
+          "leadTime": null,
+          "note": "官方 Thru-Hike FAQ 原文：『You don't need any permits to walk most of the TCT, although you do need to check in with the rangers in certain protected areas, and some national parks require a small usage fee.』该 FAQ 在格鲁吉亚只点名两处：『In Georgia, you need to have a border permit to be in the border zone along Georgia's border with Russia... (between Zeskho and Ghebi, Georgia). There is also one section of trail in Borjomi National Park that requires registration at the national park ranger stations.』Upper Svaneti 段（Chuberi→Ushguli）不在其列；APA 英文站 Protected Areas 页也未列出 Svaneti 国家公园（唯一 Svaneti 提及为 Samegrelo-Zemo Svaneti 的 Colchic 雨林世界遗产）。故判本段无需许可、无入园费——属『官方枚举未含本段』的推断，官方未逐段声明。",
+          "sourceUrl": "https://transcaucasiantrail.org/en/thru-hike-the-tct/"
+        },
+        {
+          "name": "俄格边境通行证（border permit）",
+          "mandatory": false,
+          "cost": null,
+          "where": "Zeskho–Ghebi 边境区（格鲁吉亚与俄罗斯边境）",
+          "leadTime": null,
+          "note": "官方同一 FAQ 点名『between Zeskho and Ghebi, Georgia』需 border permit；该位置不在 Upper Svaneti 段（Chuberi→Ushguli）范围内，故本段不适用，列此仅为说明官方唯一的格鲁吉亚边境许可要求。",
+          "sourceUrl": "https://transcaucasiantrail.org/en/thru-hike-the-tct/"
+        }
+      ],
+      "currentStatus": {
+        "verdict": "unknown",
+        "note": "TCT 官网不提供实时路况/封闭公告页：Trail Notes & Maps 导航与首页（2026-11-21 访问）均无 conditions/closure 栏目，首页仅有 2026 年团队活动招募，无步道封闭消息。官网仅有免责声明：『actual trail conditions may be different, and such information may not be accurate or complete.』（Upper Svaneti 总览页）。因此判 unknown——不是已知封闭，而是无官方实时状态可核实；不能据『没有公告』推断开放。另按官方季节信息（7-9 月，有时至 10 月中），11 月下旬已过推荐季，高海拔垭口可能积雪。",
+        "sourceUrl": "https://transcaucasiantrail.org/en/hike/upper-svaneti-georgia/"
+      },
+      "season": {
+        "recommendedMonths": "7 月–9 月（有时可至 10 月中）",
+        "climate": "官方 Practical Information：『The hiking season in Upper Svaneti generally lasts from July through September (sometimes mid-October).』『the trail does not become completely snow-free until July』。When to Hike 页：『the window for this route is from mid-May to mid-October in Armenia and early July to early October in Georgia』；Svaneti/Racha 高海拔垭口在『before mid-June and from early October onwards』有残雪/早雪；并称 2000-3000 m 夜间即使 7-8 月也可能降至 0°C。",
+        "hazards": "夏季强雷暴（Practical Information 的 Hazards 段）、高水位渡河、giant hogweed、护牛羊猛犬。",
+        "note": "引文出自 https://transcaucasiantrail.org/en/hike/upper-svaneti-georgia/practical-information/ 与 https://transcaucasiantrail.org/en/explore-the-trail/when-to-hike/ 。",
+        "sourceUrl": "https://transcaucasiantrail.org/en/hike/upper-svaneti-georgia/practical-information/"
+      },
+      "intensity": {
+        "start": "Chuberi（Nenskra 谷，最大村落 Kvemo Marghi）",
+        "end": "Ushguli（斯瓦涅季最高村）",
+        "distanceKm": 140,
+        "ascentM": 9727,
+        "descentM": 8806,
+        "days": "7-9",
+        "maxAltitudeM": 2954,
+        "sections": [
+          {
+            "name": "S1 Chuberi (Kvemo Marghi) → Nakra",
+            "km": 27,
+            "ascentM": 2296,
+            "descentM": 1861,
+            "maxM": 2707,
+            "minM": 844,
+            "difficulty": "Difficult",
+            "time": "约 10 小时"
+          },
+          {
+            "name": "S2 Nakra → Becho Valley (Mazeri)",
+            "km": 35,
+            "ascentM": 2411,
+            "descentM": 2422,
+            "maxM": 2462,
+            "minM": 1176,
+            "difficulty": "Medium",
+            "time": "1–2 天"
+          },
+          {
+            "name": "S3 Becho Valley → Mestia",
+            "km": 21,
+            "ascentM": 1627,
+            "descentM": 1806,
+            "maxM": 2954,
+            "minM": 1401,
+            "difficulty": "Difficult",
+            "time": "约 10 小时（有雪更久）"
+          },
+          {
+            "name": "S4 Mestia → Adishi",
+            "km": 27.9,
+            "ascentM": 1969,
+            "descentM": 1269,
+            "maxM": 2480,
+            "minM": 1396,
+            "difficulty": "Moderate",
+            "time": "1–2 天"
+          },
+          {
+            "name": "S5 Adishi → Ushguli",
+            "km": 28.8,
+            "ascentM": 1424,
+            "descentM": 1448,
+            "maxM": 2712,
+            "minM": 1765,
+            "difficulty": "Moderate to Difficult",
+            "time": "1–2 天"
+          }
+        ],
+        "note": "距离取官方总览『A guide to 140km (7-9 days) of hiking on the Transcaucasian Trail』（五段精确合计 139.7 km）。爬升/下降/最高点为官方五份分段 trail notes PDF 开头 OVERVIEW 表数值相加：爬升 2296+2411+1627+1969+1424=9727 m；下降 1861+2422+1806+1269+1448=8806 m；最高点 2954 m 出现在 S3（Becho Valley→Mestia），最低 844 m 在 S1。总览页称本段『leads hikers over five major mountain passes』。天数 7-9 天为官方口径。",
+        "sourceUrl": "https://transcaucasiantrail.org/en/hike/upper-svaneti-georgia/"
+      },
+      "access": {
+        "nearestCity": "Mestia（本段中点、区域最大城镇，被称为『gateway to Svaneti』）；起点 Chuberi 位于 Nenskra 谷",
+        "nearestAirport": "第比利斯国际机场（TBS）或库塔伊西 David the Builder 国际机场（KUT）；Mestia 另有每日往返第比利斯的支线机场（官方未给 IATA 代码）",
+        "toTrailhead": "官方：『The most direct way is to get a marshrutka in Zugdidi that is headed to Mestia and, if planning to begin between Chuberi and Mestia, get dropped off at the closest spot to the part of the trail you wish to hike. You will have to walk from the main road to the trail, but it is usually only a few kilometers.』即第比利斯/库塔伊西→Zugdidi→搭往 Mestia 的 marshrutka，在 Chuberi 附近下车再步行数公里到步道口。",
+        "roadTimes": "格鲁吉亚国家旅游局 Mestia 页：『Distance to the location by road from: Tbilisi 7:10 hr Kutaisi 4:20 hr Batumi 5:45 hr』；『The 3-hour-long drive from Zugdidi to Mestia...』。官方 TCT 交通页：格鲁吉亚两大机场为『Tbilisi International Airport (TBS)』与『David the Builder Kutaisi International Airport (KUT)』，『if you are traveling to Svaneti, Kutaisi is located much closer than Tbilisi is.』",
+        "airportNote": "Mestia 机场代码：官方总览仅称『the area's only airport with daily flights to/from Tbilisi』，未给 IATA 代码，故不填（未核实）。",
+        "note": "交通方式引文出自 https://transcaucasiantrail.org/en/hike/upper-svaneti-georgia/practical-information/ ；公路用时出自 https://georgia.travel/mestia ；机场与代码出自 https://transcaucasiantrail.org/en/explore-the-trail/transportation/ 。",
+        "sourceUrl": "https://transcaucasiantrail.org/en/hike/upper-svaneti-georgia/practical-information/"
+      },
+      "logistics": {
+        "lodging": "官方：『Guesthouses are frequent along this route, particularly between Mestia and Ushguli.』『Wild camping is also a popular option, and camping spots are plentiful and easy to find.』另有 TCT Trail Passport（2024 年起在第比利斯与 Mestia 发售）可享合作民宿折扣。",
+        "booking": "官方未把预订写成强制要求，只说民宿密集；但旺季（7-9 月）Mestia–Ushguli 段人流最大，官方也提示『Due to the increasing popularity of the trail...』要求野营者谨慎选址、无痕山林。是否预订官方无硬性规定——不推断为『必须』。",
+        "supplies": "『Carrying more than 2 days' worth of food is unnecessary for this section, as you will pass many towns and villages along this section, many of which have small markets.』小店只有基本食材，部分民宿卖 khatchapuri；Mestia 有大型连锁超市可集中补给；气罐在 Mestia 纪念品店有售，若从别的起点出发需从第比利斯带。",
+        "water": "山泉与村里自来水可饮；『Other water sources along the route, such as rivers and streams, should generally be filtered due to the presence of livestock in the region.』建议带滤水器。",
+        "luggage": "官方未提供行李托运服务（本条为『官方页面未提』）。仅 S5 在 Adishi 后约 4 km 的 Adishchala 河无桥，旺季当地人以马匹载客过河，『about 30 lari per person (cash only)』。",
+        "note": "引文出自 https://transcaucasiantrail.org/en/hike/upper-svaneti-georgia/practical-information/ 与 S5 PDF。",
+        "sourceUrl": "https://transcaucasiantrail.org/en/hike/upper-svaneti-georgia/practical-information/"
+      },
+      "safety": {
+        "emergency": "格鲁吉亚统一紧急电话 112（官方：『The Georgian Emergency Services phone number is 112.』）。",
+        "rescue": "官方 Stay Safe：『Georgia has limited medical services outside the major cities. Major hospitals can be found in Tbilisi and Kutaisi, both of which are several hours from the TCT. The hospital in Mestia has limited resources, which you won't want to rely on for serious treatment. Ambulance services and emergency first responders are rare outside of Tbilisi.』并提醒：『Be prepared to keep yourself warm and wait... help will likely come, but it will take a while and will probably be a guy on a horse or in a 4×4 instead of a helicopter.』建议携带 PLB/卫星通讯器。",
+        "bear": "官方 Stay Safe：『Many villagers will warn you about wolves and bears, but they're rare to see.』真正的动物威胁是护院/护牛羊的狗：『Aggressive dogs can be by far the biggest animal threat to TCT hikers.』",
+        "comms": "官方：『This section has pretty good cellphone service, particularly for Magti subscribers.』民宿未必有 wifi，不建议依赖 wifi。",
+        "hazards": "难找路、冲毁桥梁与高水位渡河、giant hogweed、夏季强雷暴、蜱虫（Lyme/CCHF）。",
+        "note": "引文出自 https://transcaucasiantrail.org/en/explore-the-trail/stay-safe/ 与 https://transcaucasiantrail.org/en/hike/upper-svaneti-georgia/practical-information/ 。",
+        "sourceUrl": "https://transcaucasiantrail.org/en/explore-the-trail/stay-safe/"
+      },
+      "sources": [
+        {
+          "title": "Upper Svaneti, Georgia（官方段总览：140km / 7-9 天 / Chuberi→Ushguli）",
+          "url": "https://transcaucasiantrail.org/en/hike/upper-svaneti-georgia/",
+          "site": "Transcaucasian Trail（TCT 官方）",
+          "type": "官方-步道组织",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Upper Svaneti Practical Information（季节、交通、住宿、补给、医疗通讯）",
+          "url": "https://transcaucasiantrail.org/en/hike/upper-svaneti-georgia/practical-information/",
+          "site": "Transcaucasian Trail",
+          "type": "官方-步道组织",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "When to Hike（格鲁吉亚徒步窗口与垭口积雪）",
+          "url": "https://transcaucasiantrail.org/en/explore-the-trail/when-to-hike/",
+          "site": "Transcaucasian Trail",
+          "type": "官方-步道组织",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Thru-Hike the TCT（许可 FAQ、分段完成度说明）",
+          "url": "https://transcaucasiantrail.org/en/thru-hike-the-tct/",
+          "site": "Transcaucasian Trail",
+          "type": "官方-步道组织",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Stay Safe（格鲁吉亚医疗与救援、野生动物、PLB）",
+          "url": "https://transcaucasiantrail.org/en/explore-the-trail/stay-safe/",
+          "site": "Transcaucasian Trail",
+          "type": "官方-步道组织",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Transportation（TBS/KUT、marshrutka）",
+          "url": "https://transcaucasiantrail.org/en/explore-the-trail/transportation/",
+          "site": "Transcaucasian Trail",
+          "type": "官方-步道组织",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Section 1 trail notes: Chuberi (Kvemo Marghi) → Nakra（PDF，27 km / +2296 m / 最高 2707 m）",
+          "url": "https://transcaucasiantrail.org/wp-content/uploads/2024/02/Chuberi-Village-Kvemo-Marghi-to-Nakra.pdf",
+          "site": "Transcaucasian Trail",
+          "type": "官方-分段路书 PDF",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Section 2 trail notes: Nakra → Becho Valley（PDF，35 km / +2411 m / 最高 2462 m）",
+          "url": "https://transcaucasiantrail.org/wp-content/uploads/2025/08/Nakra-to-Becho-Valley.pdf",
+          "site": "Transcaucasian Trail",
+          "type": "官方-分段路书 PDF",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Section 3 trail notes: Becho Valley → Mestia（PDF，21 km / +1627 m / 最高 2954 m）",
+          "url": "https://transcaucasiantrail.org/wp-content/uploads/2024/02/Becho-Valley-to-Mestia.pdf",
+          "site": "Transcaucasian Trail",
+          "type": "官方-分段路书 PDF",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Section 4 trail notes: Mestia → Adishi（PDF，27.9 km / +1969 m / 最高 2480 m）",
+          "url": "https://transcaucasiantrail.org/wp-content/uploads/2024/02/Mestia-to-Adishi.pdf",
+          "site": "Transcaucasian Trail",
+          "type": "官方-分段路书 PDF",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Section 5 trail notes: Adishi → Ushguli（PDF，28.8 km / +1424 m / 最高 2712 m）",
+          "url": "https://transcaucasiantrail.org/wp-content/uploads/2024/02/Adishi-to-Ushguli.pdf",
+          "site": "Transcaucasian Trail",
+          "type": "官方-分段路书 PDF",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Mestia – Land of Myth and Magic（Mestia 公路距离与 Zugdidi 车程）",
+          "url": "https://georgia.travel/mestia",
+          "site": "Georgia Travel（格鲁吉亚国家旅游局）",
+          "type": "官方-国家旅游局",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Protected Areas（格鲁吉亚保护区局，未见 Svaneti 国家公园条目）",
+          "url": "https://apa.gov.ge/En/Home/ProtectedInHomePage",
+          "site": "Agency of Protected Areas of Georgia（APA）",
+          "type": "官方-保护区管理局",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        }
+      ]
+    }
+  ]
+}

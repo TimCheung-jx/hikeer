@@ -1,0 +1,284 @@
+{
+  "id": "kepler-track",
+  "name": "开普勒步道",
+  "aliases": [
+    "Kepler Track"
+  ],
+  "location": {
+    "province": "新西兰",
+    "area": "南岛·峡湾国家公园（Lake Te Anau / Lake Manapouri）",
+    "startPoint": "Kepler Track carpark（Te Anau 以西 5 km）",
+    "endPoint": "Kepler Track carpark（同一地点，环线）",
+    "regionGroup": "大洋洲"
+  },
+  "trail": {
+    "type": "环线",
+    "summary": "环绕蒂阿瑙湖与马纳普里湖的环线，登 Luxmore 山脊俯瞰峡湾。"
+  },
+  "intensity": {
+    "distanceKm": 60.1,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 3,
+    "daysMax": 4,
+    "maxAltitudeM": 1472,
+    "difficulty": 3,
+    "difficultyRationale": "60.1 km 环线、通常4天3晚，Luxmore 段暴露且无可靠水源；天气变化快，冬季雪崩。",
+    "acclimatizationDays": null
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 1085,
+      "maxAltM": 1085,
+      "distanceKm": 13.8,
+      "ascentM": null,
+      "campName": "Luxmore Hut",
+      "note": "Kepler carpark→Brod Bay→Luxmore Hut；爬出林线，约5–6小时"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": 1472,
+      "distanceKm": 14.6,
+      "ascentM": null,
+      "campName": "Iris Burn Hut",
+      "note": "可加登 Mount Luxmore（1,472 m，约30分钟）；alpine 段无可靠水源，出发前在 Luxmore 补水"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 16.2,
+      "ascentM": null,
+      "campName": "Moturau Hut",
+      "note": "下至 Lake Manapouri 湖畔，约5–6小时"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 15.5,
+      "ascentM": null,
+      "campName": null,
+      "note": "Moturau→Rainbow Reach（6 km）→carpark（9.5 km）；可在 Rainbow Reach 搭 shuttle"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      1,
+      2,
+      3
+    ],
+    "okMonths": [
+      11,
+      12,
+      4
+    ],
+    "closedMonths": [],
+    "note": "Great Walks 季 10/27–4/30；5–10 月非 Great Walk，Luxmore 仍需预订，其余先到先得；冬季雪崩频繁。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Great Walk 住宿预订（hut/campsite）",
+      "Luxmore Hut 冬季预订"
+    ],
+    "how": "2026/27 住期于 2026-05-19 09:30 开放；旺季必须按行程预订对应 hut/campsite，Luxmore 冬季也需预订。",
+    "requirements": [
+      {
+        "name": "Great Walk 旺季住宿预订",
+        "mandatory": true,
+        "free": true,
+        "cost": "旺季 hut 成人 NZ$88（国际游客 NZ$132）/人/晚；营地 NZ$28（国际游客 NZ$42）",
+        "where": "bookings.doc.govt.nz",
+        "leadTime": "2026-05-19 09:30 开放；DOC 建议尽早预订",
+        "materials": [
+          "行程日期",
+          "人数",
+          "入住时核对预订确认与证件"
+        ],
+        "ageLimit": "5–17 岁儿童半价；0–4 岁免费",
+        "note": "DOC 称2025/26夏季 Kepler 入住率约91%，旺季应尽早预订。",
+        "sourceUrl": "https://www.doc.govt.nz/keplertrack"
+      },
+      {
+        "name": "Luxmore Hut 冬季预订",
+        "mandatory": true,
+        "free": false,
+        "cost": "NZ$35/人/晚（5/1–10/26）",
+        "where": "bookings.doc.govt.nz",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": "5–17 岁儿童 NZ$17.50；0–4 岁免费",
+        "note": "冬季 Luxmore 必须预订；Iris Burn、Moturau、Brod Bay 先到先得。",
+        "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/huts/luxmore-hut/"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": null,
+    "status": "open",
+    "statusNote": "2026/27 Great Walks 季（2026-10-27–2027-04-30）正常开放，住宿预订已开放。",
+    "statusSourceUrl": "https://www.doc.govt.nz/keplertrack",
+    "note": "限流=床位/营地容量+强制预订，DOC 未公布单独配额；三 hut 共144床、两营地。2025/26夏季入住率约91%。"
+  },
+  "access": {
+    "nearestCity": "Te Anau",
+    "nearestAirport": null,
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Kepler carpark 距 Te Anau 5 km；旺季有每日 shuttle，也可乘船至 Brod Bay；Rainbow Reach 距 Te Anau 12 km。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Luxmore Hut",
+        "altitudeM": 1085,
+        "water": "hut 内冷水；出发前装满，次日 alpine 段无可靠水源",
+        "condition": "54床；床垫、烹饪设施（含燃料）、冲水厕所、太阳能灯、ranger；无淋浴/被褥/餐具",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Iris Burn Hut",
+        "altitudeM": null,
+        "water": "hut 内冷水；冬季室内供水关闭，取室外水箱或溪流",
+        "condition": "50床；床垫、烹饪设施（含燃料）、冲水厕所、太阳能灯、ranger；无淋浴/被褥/餐具",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Moturau Hut",
+        "altitudeM": null,
+        "water": "hut 内冷水；紧邻 Lake Manapouri",
+        "condition": "40床；床垫、烹饪设施（含燃料）、冲水厕所、太阳能灯、ranger；无淋浴/被褥/餐具",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": null,
+    "waterSources": "Luxmore 出发前装满水；Luxmore→Iris Burn alpine 段无可靠水源；hut 有冷水。",
+    "lightPackPossible": true,
+    "note": "3 huts/2 campsites（Brod Bay、Iris Burn）；禁止在 Forest Burn/Hanging Valley shelters 过夜。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Kepler Track carpark",
+      "Rainbow Reach car park",
+      "Brod Bay（季节性船运）"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "DOC 装备清单建议携带 distress beacon/PLB；Luxmore 段天气变化快，遇险应退回 hut 或下撤。 Luxmore→Iris Burn 暴露，无可靠水源；冬季雪崩路径多，DOC 可关闭 alpine 段；kea 会破坏帐篷与装备。",
+    "satelliteRequired": false,
+    "signalCoverage": null
+  },
+  "experience": {
+    "highlights": [
+      "Luxmore 山脊与 Mount Luxmore（1,472 m）全景",
+      "Lake Te Anau 与 Murchison 山脉",
+      "Iris Burn 谷与瀑布",
+      "Lake Manapouri 湖畔 Moturau Hut",
+      "Brod Bay 毛榉林湖岸"
+    ],
+    "photographySpots": [
+      "Luxmore 山脊日出/日落",
+      "Mount Luxmore 山顶",
+      "Iris Burn 山谷",
+      "Moturau Hut 湖岸",
+      "Rainbow Reach 湿地"
+    ],
+    "gearEssential": [
+      "防水外套与防水裤",
+      "3–4季睡袋",
+      "登山鞋",
+      "头灯与备用电池",
+      "急救包",
+      "地图与指南针",
+      "PLB/distress beacon",
+      "餐具与炊具（hut 不提供）",
+      "防晒与防沙蝇"
+    ],
+    "suitableFor": [
+      "有3–4天徒步经验者",
+      "能应对暴露 alpine 地形的行者",
+      "摄影爱好者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Kepler Track",
+        "url": "https://www.doc.govt.nz/keplertrack",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Luxmore Hut",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/huts/luxmore-hut/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Iris Burn Hut",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/huts/iris-burn-hut/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Moturau Hut",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/huts/moturau-hut/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Compare Great Walks",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/things-to-do/walking-and-tramping/great-walks/compare-great-walks/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Ready, set, naturing: DOC Great Walk, hut and campsite bookings open from 12 May",
+        "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/ready-set-naturing-doc-great-walk-hut-and-campsite-bookings-open-from-12-may/",
+        "site": "DOC（新西兰环保部）",
+        "type": "官方公告",
+        "publishedAt": "2026-03-26",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Kepler Track brochure (PDF)",
+        "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/southland/great-walks-kepler-track-brochure.pdf",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Great Walks pricing",
+        "url": "https://www.doc.govt.nz/about-us/our-role/managing-conservation/recreation-management/great-walks-management/pricing/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "DOC 2026/27 季（10/27–4/30）开放；60.1 km 环线、典型4天3晚，三间 hut 共144床、两处营地。限流通过强制预订与床位/营地容量实现，DOC 称2025/26夏季入住率约91%。alpine 段暴露、无可靠水源，冬季雪崩频繁。",
+    "crowdLevel": "many",
+    "crowdNote": "DOC 公布2025/26夏季 Kepler 入住率约91%；12月第一个周六的 Kepler Challenge 期间步道拥挤。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "needsReview": false,
+    "fieldConfidence": {}
+  },
+  "windows": []
+}

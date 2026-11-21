@@ -1,0 +1,203 @@
+{
+  "id": "john-muir-trail",
+  "name": "约翰缪尔步道",
+  "trail": {
+    "summary": "从优胜美地谷走到惠特尼峰，340 km 的美国荒野纵走经典。"
+  },
+  "intensity": {
+    "distanceKm": 340,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 18,
+    "daysMax": 25,
+    "maxAltitudeM": 4421,
+    "difficulty": 5,
+    "difficultyRationale": "340 km、通常 3 周，全程海拔 1,200–4,421 m。真正难的不是技术地形，是许可抽签、补给安排和高海拔适应。",
+    "acclimatizationDays": null
+  },
+  "season": {
+    "bestMonths": [],
+    "okMonths": [
+      7,
+      8,
+      9
+    ],
+    "closedMonths": [],
+    "note": "许可预订只覆盖 5–10 月；11 月至次年 4 月为冬季非配额期，许可仍必需但步道积雪、路径难辨。SEKI 2026 配额季 2026-05-22–2026-09-26。"
+  },
+  "permit": {
+    "required": true,
+    "types": [],
+    "how": "Yosemite Wilderness Permit（南向全程 JMT） Inyo National Forest Wilderness Permit（北向，Whitney Portal 出发）",
+    "requirements": [
+      {
+        "name": "Yosemite Wilderness Permit（南向全程 JMT）",
+        "mandatory": true,
+        "free": true,
+        "cost": "抽签申请费 US$10/次；中签后另付 US$5/人（NPS 页面列明的费用）。",
+        "where": "Recreation.gov（Yosemite Wilderness Permits）",
+        "leadTime": "60% 配额提前 24 周每周抽签（周日至周六申请、周一公布、周四 23:59 前接受并付款）；40% 提前 7 天 07:00 PDT 先到先得；抽签季 11 月中旬至 5 月上旬，仅覆盖 5–10 月行程。",
+        "materials": [],
+        "ageLimit": null,
+        "note": "依据 NPS JMT 页：“If you plan to hike the John Muir Trail (JMT) as a continuous hike, you only need one wilderness permit from Yosemite for the entire trip (you do not need a ‘Whitney stamp’ or permits from other national forests or national parks).” 两个完整 JMT 入口：“Happy Isles to Past LYV (Donohue Pass eligible)”与“Lyell Canyon (Donohue Pass eligible)”。NPS 另明确 Donohue Pass 出口配额 45 人/天：Happy Isles 15、Lyell Canyon 30，且 Happy Isles 出发第一晚不得扎营 Little Yosemite Valley。",
+        "sourceUrl": "https://www.nps.gov/yose/planyourvisit/jmt.htm"
+      },
+      {
+        "name": "Inyo National Forest Wilderness Permit（北向，Whitney Portal 出发）",
+        "mandatory": true,
+        "free": null,
+        "cost": "预订费 US$6/单；Whitney Zone US$15/人；其他区域 US$5/人。",
+        "where": "Recreation.gov（Inyo National Forest Wilderness Permits）",
+        "leadTime": "60% 提前 6 个月每天 07:00 PST 释放；40% 提前 2 周同日释放；许可全年必需。",
+        "materials": [],
+        "ageLimit": null,
+        "note": "依据 Recreation.gov 的 Inyo NF 许可页：许可全年必需；“60%… six months in advance… 40%… two weeks in advance”；费用 $6/单 + Whitney Zone $15/人或 $5/人；以 Mt Whitney (Whitney Portal) 为终点的行程须把出口写成 “Mt Whitney (Trail Crest Exit)”。北向从 Whitney Portal 出发即属 Inyo 管辖，需此许可而非 Yosemite 许可。",
+        "sourceUrl": "https://www.recreation.gov/permits/233262"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": null,
+    "status": "open",
+    "statusNote": "2026-11-21 抓取 NPS Yosemite 当前条件页：Tioga Road 因雪“Closed for the season due to snow”；并称未列出的步道“may be snowy and very difficult to find from about November through May/June”。JMT 高海拔段已进入冬季条件；荒野许可全年仍需，但 11 月–4 月可直接在出发前一日/当日到签发站办理。",
+    "statusSourceUrl": "https://www.nps.gov/yose/planyourvisit/conditions.htm",
+    "note": null
+  },
+  "access": {
+    "nearestCity": "Lone Pine（南端最近城镇，NPS 原文“the nearest town to Mount Whitney”）；Yosemite Valley（北端）",
+    "nearestAirport": null,
+    "driveHoursFromCity": null,
+    "selfDriveOk": null,
+    "charterNeeded": null,
+    "note": "北端：YARTS Highway 120 East 从 Mammoth Lakes 到 Yosemite Valley；南端：Eastern Sierra Transit 从 Lone Pine 到 Mammoth Lakes。Whitney Portal 与 Yosemite 之间无公共交通。 依据 NPS JMT 页：“There is no public transportation available between Whitney Portal and Yosemite, the southern and northern terminuses of the John Muir Trail. However, Eastern Sierra Transit provides bus service from Lone Pine… to Mammoth Lakes.…"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": null,
+    "waterSources": null,
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [],
+    "nearestHospital": null,
+    "rescueNote": "高海拔、积雪、雷暴与失温风险；两端无公共交通接驳，退出/求援需提前规划。NPS 未在 JMT 页给专门救援电话。",
+    "satelliteRequired": false,
+    "signalCoverage": "NPS 未说明信号覆盖；荒野内不应依赖手机，建议自备卫星通讯。"
+  },
+  "experience": {
+    "highlights": [
+      "惠特尼峰（4,421 m，美国本土最高点）",
+      "Rae Lakes 与六十湖盆地",
+      "Muir Pass 与 Muir Hut",
+      "Evolution Basin 冰蚀谷",
+      "Ansel Adams Wilderness"
+    ],
+    "photographySpots": [
+      "Rae Lakes 晨雾",
+      "Muir Pass 石屋",
+      "Evolution Lake",
+      "千岛湖（Thousand Island Lake）",
+      "惠特尼峰顶"
+    ],
+    "gearEssential": [
+      "熊罐（Yosemite 全境强制，禁止挂食）",
+      "帐篷与 -5℃ 级睡袋",
+      "防水外层与保暖层",
+      "炉具与燃料",
+      "登山鞋",
+      "登山杖",
+      "头灯与备用电池",
+      "急救包",
+      "卫星通讯设备（建议）"
+    ],
+    "suitableFor": [
+      "有两周以上重装经验者",
+      "能连续多日高海拔行走、适应良好者",
+      "愿意提前半年规划许可与补给的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "John Muir and Pacific Crest Trails",
+        "url": "https://www.nps.gov/yose/planyourvisit/jmt.htm",
+        "site": "National Park Service (Yosemite)",
+        "type": "官方公告",
+        "publishedAt": "2025-07-31",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Wilderness Permits",
+        "url": "https://www.nps.gov/yose/planyourvisit/wildpermits.htm",
+        "site": "National Park Service (Yosemite)",
+        "type": "官方公告",
+        "publishedAt": "2025-12-31",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Wilderness Permit Reservations",
+        "url": "https://www.nps.gov/yose/planyourvisit/wpres.htm",
+        "site": "National Park Service (Yosemite)",
+        "type": "官方公告",
+        "publishedAt": "2026-06-22",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Wilderness Permits Reservation Window",
+        "url": "https://www.nps.gov/yose/planyourvisit/wildpermitdates.htm",
+        "site": "National Park Service (Yosemite)",
+        "type": "官方公告",
+        "publishedAt": "2026-10-23",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Current Conditions",
+        "url": "https://www.nps.gov/yose/planyourvisit/conditions.htm",
+        "site": "National Park Service (Yosemite)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Seeing and Climbing Mt. Whitney",
+        "url": "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+        "site": "National Park Service (Sequoia & Kings Canyon)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Airports",
+        "url": "https://www.nps.gov/yose/planyourvisit/airports.htm",
+        "site": "National Park Service (Yosemite)",
+        "type": "官方公告",
+        "publishedAt": "2024-04-12",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Inyo National Forest - Wilderness Permits",
+        "url": "https://www.recreation.gov/permits/233262",
+        "site": "Recreation.gov",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Wilderness Permits - Sequoia & Kings Canyon",
+        "url": "https://www.nps.gov/seki/planyourvisit/wilderness_permits.htm",
+        "site": "National Park Service (Sequoia & Kings Canyon)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "NPS 与 SEKI 官方数据：211 mi（约 340 km）、最高点惠特尼峰 4,421 m、南向一张 Yosemite wilderness permit 即可全线，强制熊罐、全程露营无山屋。累计爬升官方未给。",
+    "crowdLevel": "many",
+    "crowdNote": "南向许可 60% 靠提前 24 周抽签、40% 靠提前 7 天；Donohue Pass 出口每天仅 45 人。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low"
+    },
+    "needsReview": false
+  }
+}

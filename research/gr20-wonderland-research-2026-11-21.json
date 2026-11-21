@@ -1,0 +1,1083 @@
+{
+  "routes": [
+    {
+      "id": "gr20-corsica",
+      "name": "GR20 科西嘉",
+      "aliases": [
+        "GR 20",
+        "GR20",
+        "Fra li Monti",
+        "GR®20"
+      ],
+      "location": {
+        "regionGroup": "欧洲",
+        "province": "法国·科西嘉（Corse）",
+        "area": "科西嘉自然公园（PNRC）·北南纵贯",
+        "startPoint": "Calenzana",
+        "endPoint": "Conca"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "科西嘉岛纵贯线，北段技术破碎、南段较缓，16 段山屋接力。"
+      },
+      "intensity": {
+        "distanceKm": 183.6,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 16,
+        "daysMax": 16,
+        "maxAltitudeM": null,
+        "difficulty": 5,
+        "difficultyRationale": "183.6 km、官方 16 段/16 天；PNRC 称北段「非常技术、非常破碎」，南段较缓；官方未公布累计爬升与全线最高点（仅给第 2 段 2,020 m、第 3 段 2,010 m）。早季第 7 段残雪需冰爪/冰镐/绳，夏季缺水与火险封山。",
+        "acclimatizationDays": null
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 1520,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Ortu di u Piobbu",
+          "note": "Calenzana（出发）→ Ortu di u Piobbu；官方 6h30；Calenzana 11:00 后禁止出发（市政令）。"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": 2020,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Carrozzu",
+          "note": "翻 Bocca di Pisciaghja（官方 2,020 m）；出发后至 Carrozzu 无水。"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": 2010,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Ascu Stagnu",
+          "note": "全程无水；Lac de la Muvrella 水不可饮；Bocca di Stagnu 2,010 m 为当日最高点。"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Tighjettu",
+          "note": "Cirque de la Solitude 自 2015-06-10 起封闭，走官方绕行线；近 1,200 m 爬升。"
+        },
+        {
+          "day": 5,
+          "campAltM": 1991,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Ciottulu di i Mori",
+          "note": "经 Bocca Fuciale 至 Ciottulu di i Mori（1,991 m）；可加登 Paglia Orba。"
+        },
+        {
+          "day": 6,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Manganu",
+          "note": "官方第 6 段终点；山屋住宿需预订。"
+        },
+        {
+          "day": 7,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Petra Piana",
+          "note": "早季可能有残雪，需冰爪、冰镐与绳（PNRC 第 7 段提示）。"
+        },
+        {
+          "day": 8,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "L'Onda",
+          "note": "L'Onda 仅 16 床，bivouac 区较大；官方第 8 段。"
+        },
+        {
+          "day": 9,
+          "campAltM": 920,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Vizzavona",
+          "note": "经 Cascades des Anglais；Vizzavona（920 m）为北段终点，有火车与补给。"
+        },
+        {
+          "day": 10,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "E Capannelle",
+          "note": "南段开始，技术难度低于北段；注意森林岔路。"
+        },
+        {
+          "day": 11,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Prati",
+          "note": "官方第 11 段终点；山屋住宿需预订。"
+        },
+        {
+          "day": 12,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Usciolu",
+          "note": "夏季（7–8 月）缺水（PNRC 第 12 段提示）。"
+        },
+        {
+          "day": 13,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Cuscionu",
+          "note": "Cuscionu 高原；禁止使用登山杖。"
+        },
+        {
+          "day": 14,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Asinao",
+          "note": "官方第 14 段终点；山屋住宿需预订。"
+        },
+        {
+          "day": 15,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Paliri",
+          "note": "官方第 15 段终点；山屋住宿需预订。"
+        },
+        {
+          "day": 16,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Conca",
+          "note": "Conca 终点；可电话接驳至 Porto-Vecchio（04 95 71 46 55）。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          6,
+          9
+        ],
+        "okMonths": [
+          5,
+          7,
+          8,
+          10
+        ],
+        "closedMonths": [],
+        "note": "PNRC 山屋季 2026-05-16–10-04；FFR 称 6 月初与 9 月初最抢手；7–8 月缺水/火险，早季第 7 段残雪；11–5 月山屋与补给关闭。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "山屋/营地住宿预订（pnr-resa）"
+        ],
+        "how": "在 pnr-resa.corsica 预订每晚住宿（refuge bat-flanc 或 bivouac 位）；2026 季预订 2026-01-20 开放，山屋季 5/16–10/4；预订实名、仅线上信用卡支付；改期需提前 48 小时，取消需提前 2 个月。带自己的帐篷也必须订 bivouac 位。",
+        "requirements": [
+          {
+            "name": "山屋/营地夜宿预订",
+            "mandatory": true,
+            "free": false,
+            "cost": "bat-flanc 20 €/人；bivouac 12 €/人；帐篷租赁 27–39 €",
+            "where": "pnr-resa.corsica（线上）",
+            "leadTime": "2026-01-20 开放；改期提前 48 小时；取消提前 2 个月",
+            "materials": [
+              "实名信息",
+              "信用卡",
+              "预订确认（姓名/日期/山屋）"
+            ],
+            "ageLimit": null,
+            "note": "床位保留至 19:00；餐食现场向 guardian 订（早餐约 10 €、午餐篮约 10 €、晚餐约 20 €）；付款现金或支票。",
+            "sourceUrl": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti"
+          },
+          {
+            "name": "禁止野营（Bivouac sauvage interdit）",
+            "mandatory": true,
+            "free": true,
+            "cost": "0 €",
+            "where": "仅山屋附近或指定 bivouac 区",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "依市政法令禁止野生 bivouac；高海拔湖禁止游泳；Lac de Ninu 与 Cuscionu 高原禁用登山杖。",
+            "sourceUrl": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "status": "seasonal_closed",
+        "statusNote": "截至 2026-11-21：2026 山屋季 5/16–10/4 已结束，2027 季预订未公布；山屋与补给关闭、野营被禁止，步道本身无法律封闭，但冬季不能按标准 16 段山屋行程完成。",
+        "statusSourceUrl": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti",
+        "note": "Cirque de la Solitude 自 2015-06-10 落石事故后封闭，现行官方路线为绕行线；火险期出发前查 PNRC/市政公告。"
+      },
+      "windows": [],
+      "access": {
+        "nearestCity": "Calvi（北）/ Porto-Vecchio（南）",
+        "nearestAirport": "Calvi (CLY) / Bastia (BIA)（北）；Figari (FSC) / Ajaccio (AJA)（南）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Calvi 机场至 Calenzana 14 km/30 min（Calvi 机场官网）；北端亦可用 Bastia。南端 Conca 近 Figari/Ajaccio，Figari 有巴士、Porto-Vecchio 有接驳（Petit Futé）；Vizzavona 有火车往 Ajaccio/Bastia（PNRC）；Conca 可按需接驳 04 95 71 46 55（PNRC）。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Ortu di u Piobbu",
+            "altitudeM": 1520,
+            "water": "山屋有自来水点；需过滤/净水片。",
+            "condition": "PNRC 山屋：小卖部、淋浴、干厕、室外厨房、餐厅（晚餐/早餐/午餐篮）；充电免费（Ortu/Asinao 收费）；夜间必须预订。",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Carrozzu",
+            "altitudeM": null,
+            "water": "山屋有自来水点；需过滤/净水片。",
+            "condition": "PNRC 山屋：小卖部、淋浴、干厕、室外厨房、餐厅（晚餐/早餐/午餐篮）；充电免费（Ortu/Asinao 收费）；夜间必须预订。",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Ascu Stagnu",
+            "altitudeM": null,
+            "water": "山屋有自来水点；需过滤/净水片。",
+            "condition": "PNRC 山屋：小卖部、淋浴、干厕、室外厨房、餐厅（晚餐/早餐/午餐篮）；充电免费（Ortu/Asinao 收费）；夜间必须预订。",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Tighjettu",
+            "altitudeM": null,
+            "water": "山屋有自来水点；需过滤/净水片。",
+            "condition": "PNRC 山屋：小卖部、淋浴、干厕、室外厨房、餐厅（晚餐/早餐/午餐篮）；充电免费（Ortu/Asinao 收费）；夜间必须预订。",
+            "hasLodge": true
+          },
+          {
+            "day": 5,
+            "name": "Ciottulu di i Mori",
+            "altitudeM": 1991,
+            "water": "山屋有自来水点；需过滤/净水片。",
+            "condition": "PNRC 山屋：小卖部、淋浴、干厕、室外厨房、餐厅（晚餐/早餐/午餐篮）；充电免费（Ortu/Asinao 收费）；夜间必须预订。",
+            "hasLodge": true
+          },
+          {
+            "day": 6,
+            "name": "Manganu",
+            "altitudeM": null,
+            "water": "山屋有自来水点；需过滤/净水片。",
+            "condition": "PNRC 山屋：小卖部、淋浴、干厕、室外厨房、餐厅（晚餐/早餐/午餐篮）；充电免费（Ortu/Asinao 收费）；夜间必须预订。",
+            "hasLodge": true
+          },
+          {
+            "day": 7,
+            "name": "Petra Piana",
+            "altitudeM": null,
+            "water": "山屋有自来水点；需过滤/净水片。",
+            "condition": "PNRC 山屋：小卖部、淋浴、干厕、室外厨房、餐厅（晚餐/早餐/午餐篮）；充电免费（Ortu/Asinao 收费）；夜间必须预订。",
+            "hasLodge": true
+          },
+          {
+            "day": 8,
+            "name": "L'Onda",
+            "altitudeM": null,
+            "water": "山屋有自来水点；需过滤/净水片。",
+            "condition": "PNRC 山屋：小卖部、淋浴、干厕、室外厨房、餐厅（晚餐/早餐/午餐篮）；充电免费（Ortu/Asinao 收费）；夜间必须预订。",
+            "hasLodge": true
+          },
+          {
+            "day": 9,
+            "name": "Vizzavona",
+            "altitudeM": 920,
+            "water": "村庄与住宿点水源；补给方便。",
+            "condition": "Vizzavona 村庄/火车站；酒店、gîte、补给、bivouac（私营）；非 PNRC 山屋。",
+            "hasLodge": true
+          },
+          {
+            "day": 10,
+            "name": "E Capannelle",
+            "altitudeM": null,
+            "water": "山屋有自来水点；需过滤/净水片。",
+            "condition": "PNRC 山屋：小卖部、淋浴、干厕、室外厨房、餐厅（晚餐/早餐/午餐篮）；充电免费（Ortu/Asinao 收费）；夜间必须预订。",
+            "hasLodge": true
+          },
+          {
+            "day": 11,
+            "name": "Prati",
+            "altitudeM": null,
+            "water": "山屋有自来水点；需过滤/净水片。",
+            "condition": "PNRC 山屋：小卖部、淋浴、干厕、室外厨房、餐厅（晚餐/早餐/午餐篮）；充电免费（Ortu/Asinao 收费）；夜间必须预订。",
+            "hasLodge": true
+          },
+          {
+            "day": 12,
+            "name": "Usciolu",
+            "altitudeM": null,
+            "water": "山屋有自来水点；需过滤/净水片。",
+            "condition": "PNRC 山屋：小卖部、淋浴、干厕、室外厨房、餐厅（晚餐/早餐/午餐篮）；充电免费（Ortu/Asinao 收费）；夜间必须预订。",
+            "hasLodge": true
+          },
+          {
+            "day": 13,
+            "name": "Cuscionu",
+            "altitudeM": null,
+            "water": "山屋有自来水点；需过滤/净水片。",
+            "condition": "PNRC 山屋：小卖部、淋浴、干厕、室外厨房、餐厅（晚餐/早餐/午餐篮）；充电免费（Ortu/Asinao 收费）；夜间必须预订。",
+            "hasLodge": true
+          },
+          {
+            "day": 14,
+            "name": "Asinao",
+            "altitudeM": null,
+            "water": "山屋有自来水点；需过滤/净水片。",
+            "condition": "PNRC 山屋：小卖部、淋浴、干厕、室外厨房、餐厅（晚餐/早餐/午餐篮）；充电免费（Ortu/Asinao 收费）；夜间必须预订。",
+            "hasLodge": true
+          },
+          {
+            "day": 15,
+            "name": "Paliri",
+            "altitudeM": null,
+            "water": "山屋有自来水点；需过滤/净水片。",
+            "condition": "PNRC 山屋：小卖部、淋浴、干厕、室外厨房、餐厅（晚餐/早餐/午餐篮）；充电免费（Ortu/Asinao 收费）；夜间必须预订。",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": "Vizzavona（920 m）有酒店、gîte、补给与 bivouac；各山屋有小卖部与餐食（现场向 guardian 订，全天约 50 €）；Calenzana 与 Conca 为端点补给。",
+        "waterSources": "山屋有自来水点；第 2 段出发后至 Carrozzu 无水；第 3 段全程无水且 Lac de la Muvrella 水不可饮；第 12 段夏季缺水；第 16 段出发前灌满；需过滤水壶+净水片（PNRC 强制装备）。",
+        "lightPackPossible": true,
+        "note": "16 段；山屋/营地夜间必须预订；带帐篷也需订 bivouac；床位保留至 19:00；付款现金/支票；山屋餐食约 50 €/天。"
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Calenzana（公路）",
+          "Ascu Stagnu（公路）",
+          "Vizzavona（铁路/公路）",
+          "Conca（公路）"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "紧急拨 112（可用卫星）、17（宪兵）、18（消防）；PGHM Corse 04 95 24 24 00。PNRC 官网未列最近医院。北段技术/暴露度高，Cirque de la Solitude 自 2015 封闭；早季第 7 段残雪需冰爪/冰镐/绳；火险期 massif 可随时关闭；8 处山屋附近电话不可用/不可靠。",
+        "satelliteRequired": false,
+        "signalCoverage": "全线不稳定；Ortu di u Piobbu、Carrozzu、Tighjettu、Ciottulu di i Mori、Manganu、L'Onda、Usciolu、Paliri 附近电话不可能/不可靠（PNRC）。"
+      },
+      "experience": {
+        "highlights": [
+          "Bocca di Pisciaghja（官方 2,020 m）与北段花岗岩尖峰",
+          "Lac de Ninu 与 Cuscionu 高原",
+          "Vizzavona 栗树林与 Cascades des Anglais",
+          "Bavella 针峰",
+          "Conca 终点与地中海景观"
+        ],
+        "photographySpots": [
+          "Bocca di Pisciaghja",
+          "Lac de Ninu",
+          "Cuscionu 高原",
+          "Bavella 针峰",
+          "Vizzavona 森林"
+        ],
+        "gearEssential": [
+          "山屋/营地预订确认（pnr-resa.corsica）",
+          "现金或支票（山屋付款）",
+          "睡袋（PNRC 强制装备清单）",
+          "Gore-Tex 雨衣与保暖层",
+          "头灯",
+          "过滤水壶+净水片",
+          "早季第 7 段的冰爪、冰镐与绳",
+          "TopoGuide «À travers la Montagne Corse» ref. 067"
+        ],
+        "suitableFor": [
+          "有阿尔卑斯式多日徒步经验、能应对技术地形与暴露感的独立行者",
+          "愿意提前数月预订山屋并接受山屋/营地住宿的人",
+          "早季出发需具备冰雪行走经验"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "GR®20 : FRÀ LI MONTI®",
+            "url": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti",
+            "site": "Parc Naturel Régional de Corse（PNRC）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "GR® 20 : Ouverture des réservations pour la saison 2026",
+            "url": "https://www.ffrandonnee.fr/s-informer/actualites/gr-20-ouverture-des-reservations-pour-la-saison-2026",
+            "site": "FFRandonnée（法国徒步联合会）",
+            "type": "官方公告",
+            "publishedAt": "2026-01-30",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Relation: GR 20 Principale (12484370)",
+            "url": "https://www.openstreetmap.org/relation/12484370",
+            "site": "OpenStreetMap",
+            "type": "地图/轨迹库",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Préparer le GR 20 en Corse : conseils et informations pour le réussir en 2026",
+            "url": "https://www.petitfute.com/r13-corse/actualite/m17-top-10-insolites-voyage/a39918-preparer-le-gr-20-en-corse-conseils-et-informations-pour-le-reussir.html",
+            "site": "Petit Futé",
+            "type": "攻略集合站",
+            "publishedAt": "2025-05-19",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Key distances – Calvi Sainte-Catherine Airport",
+            "url": "https://calvi-aeroport.cci.corsica/en/main-distances/",
+            "site": "Calvi Sainte-Catherine Airport（CCI Corse）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "PNRC 官方：16 段 Calenzana–Conca，2026 山屋季 5/16–10/4，所有过夜（含 bivouac）必须预订；北段技术破碎、南段较缓；官方未公布总里程/累计爬升/全线最高点。里程 183.6 km 为用户提供的实测值（对应 OSM relation 12484370），非官方公布（medium）；官方页面仅列第 2 段 2,020 m、第 3 段 2,010 m 等高点。",
+        "crowdLevel": "many",
+        "crowdNote": "FFR：Ortu di u Piobbu、Carrozzu、Usciolu 每年最早售罄；6 月初/9 月初最抢手。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.distanceKm": "medium",
+          "intensity.totalAscentM": "low",
+          "intensity.totalDescentM": "low",
+          "intensity.maxAltitudeM": "low",
+          "access.driveHoursFromCity": "low"
+        },
+        "needsReview": false
+      }
+    },
+    {
+      "id": "wonderland-trail",
+      "name": "Wonderland Trail（仙境步道）",
+      "aliases": [
+        "Wonderland Trail",
+        "WT",
+        "仙境步道"
+      ],
+      "location": {
+        "regionGroup": "北美",
+        "province": "美国·华盛顿州",
+        "area": "雷尼尔山国家公园（Mount Rainier National Park）",
+        "startPoint": "Longmire",
+        "endPoint": "Longmire"
+      },
+      "trail": {
+        "type": "环线",
+        "summary": "绕雷尼尔山一圈的 93 英里荒野环线，冰川、草甸与 21 座营地。"
+      },
+      "intensity": {
+        "distanceKm": 150.0,
+        "totalAscentM": 8230,
+        "totalDescentM": 8230,
+        "daysMin": null,
+        "daysMax": null,
+        "maxAltitudeM": null,
+        "difficulty": 4,
+        "difficultyRationale": "150 km 环线、官方爬升/下降约 8,230 m；持续上下、冰川溪流渡涉、早季雪坡；NPS 未公布建议天数与全线最高点；2026-11 因火警部分封闭。",
+        "acclimatizationDays": null
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 1153,
+          "maxAltM": null,
+          "distanceKm": 5.3,
+          "ascentM": 382,
+          "campName": "Pyramid Creek",
+          "note": "NPS 官方顺时针分段（Longmire 出发），非固定每日行程；全线最高点官网未公布。"
+        },
+        {
+          "day": 2,
+          "campAltM": 1523,
+          "maxAltM": null,
+          "distanceKm": 4.0,
+          "ascentM": 427,
+          "campName": "Devil's Dream",
+          "note": "官方分段；营地海拔取自 NPS trail 页。"
+        },
+        {
+          "day": 3,
+          "campAltM": 1300,
+          "maxAltM": null,
+          "distanceKm": 10.5,
+          "ascentM": 579,
+          "campName": "South Puyallup River",
+          "note": "官方分段；营地海拔取自 NPS trail 页。"
+        },
+        {
+          "day": 4,
+          "campAltM": 1678,
+          "maxAltM": null,
+          "distanceKm": 6.6,
+          "ascentM": 640,
+          "campName": "Klapatche Park",
+          "note": "官方分段；营地海拔取自 NPS trail 页。"
+        },
+        {
+          "day": 5,
+          "campAltM": 1137,
+          "maxAltM": null,
+          "distanceKm": 4.2,
+          "ascentM": 30,
+          "campName": "North Puyallup River",
+          "note": "官方分段；营地海拔取自 NPS trail 页。"
+        },
+        {
+          "day": 6,
+          "campAltM": 1506,
+          "maxAltM": null,
+          "distanceKm": 8.2,
+          "ascentM": 579,
+          "campName": "Golden Lakes",
+          "note": "官方分段；营地海拔取自 NPS trail 页。"
+        },
+        {
+          "day": 7,
+          "campAltM": 853,
+          "maxAltM": null,
+          "distanceKm": 9.3,
+          "ascentM": 61,
+          "campName": "South Mowich River",
+          "note": "官方分段；该营地目前无水，需在营地南侧取水。"
+        },
+        {
+          "day": 8,
+          "campAltM": 1505,
+          "maxAltM": null,
+          "distanceKm": 7.1,
+          "ascentM": 732,
+          "campName": "Mowich Lake",
+          "note": "Mowich Lake 为非荒野营地；SR165 断桥，当前无公众车辆通道。"
+        },
+        {
+          "day": 9,
+          "campAltM": 754,
+          "maxAltM": null,
+          "distanceKm": 9.0,
+          "ascentM": 122,
+          "campName": "Ipsut Creek",
+          "note": "Ipsut Creek 为非荒野营地；Carbon River Road 需步行进入。"
+        },
+        {
+          "day": 10,
+          "campAltM": 984,
+          "maxAltM": null,
+          "distanceKm": 6.4,
+          "ascentM": 396,
+          "campName": "Carbon River",
+          "note": "官方分段；营地海拔取自 NPS trail 页。"
+        },
+        {
+          "day": 11,
+          "campAltM": 1259,
+          "maxAltM": null,
+          "distanceKm": 2.1,
+          "ascentM": 305,
+          "campName": "Dick Creek",
+          "note": "官方分段；营地海拔取自 NPS trail 页。"
+        },
+        {
+          "day": 12,
+          "campAltM": 1705,
+          "maxAltM": null,
+          "distanceKm": 6.0,
+          "ascentM": 640,
+          "campName": "Mystic",
+          "note": "官方分段；营地海拔取自 NPS trail 页。"
+        },
+        {
+          "day": 13,
+          "campAltM": 1786,
+          "maxAltM": null,
+          "distanceKm": 6.6,
+          "ascentM": 457,
+          "campName": "Granite Creek",
+          "note": "官方分段；营地海拔取自 NPS trail 页。"
+        },
+        {
+          "day": 14,
+          "campAltM": 1907,
+          "maxAltM": null,
+          "distanceKm": 7.4,
+          "ascentM": 427,
+          "campName": "Sunrise",
+          "note": "Sunrise 为非荒野营地；Sunrise 路冬季关闭。"
+        },
+        {
+          "day": 15,
+          "campAltM": 1327,
+          "maxAltM": null,
+          "distanceKm": 5.6,
+          "ascentM": 30,
+          "campName": "White River",
+          "note": "White River 为非荒野营地；White River 路冬季关闭。"
+        },
+        {
+          "day": 16,
+          "campAltM": 1816,
+          "maxAltM": null,
+          "distanceKm": 11.3,
+          "ascentM": 701,
+          "campName": "Summerland",
+          "note": "官方分段；营地海拔取自 NPS trail 页。"
+        },
+        {
+          "day": 17,
+          "campAltM": 1553,
+          "maxAltM": null,
+          "distanceKm": 7.6,
+          "ascentM": 366,
+          "campName": "Indian Bar",
+          "note": "官方分段；营地海拔取自 NPS trail 页。"
+        },
+        {
+          "day": 18,
+          "campAltM": 1060,
+          "maxAltM": null,
+          "distanceKm": 10.9,
+          "ascentM": 427,
+          "campName": "Nickel Creek",
+          "note": "官方分段；营地海拔取自 NPS trail 页。"
+        },
+        {
+          "day": 19,
+          "campAltM": 872,
+          "maxAltM": null,
+          "distanceKm": 5.8,
+          "ascentM": 183,
+          "campName": "Maple Creek",
+          "note": "官方分段；营地海拔取自 NPS trail 页。"
+        },
+        {
+          "day": 20,
+          "campAltM": 1202,
+          "maxAltM": null,
+          "distanceKm": 11.7,
+          "ascentM": 762,
+          "campName": "Paradise River",
+          "note": "官方分段；营地海拔取自 NPS trail 页。"
+        },
+        {
+          "day": 21,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 5.8,
+          "ascentM": 30,
+          "campName": "Longmire",
+          "note": "回到 Longmire；Longmire 无营地。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          6,
+          10
+        ],
+        "closedMonths": [],
+        "note": "NPS：7 月中–10 月通常无雪；平均雪年 7 月中前不建议；早季需冬季技能与冰镐；11–5 月道路/设施关闭，冬季进入需雪地技能。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "荒野露营许可（Wilderness Permit）"
+        ],
+        "how": "夏季（6–9 月）约 2/3 的 backpacking 名额可提前在 Recreation.gov 预订（至少提前 2 天），其余 1/3 在 Longmire/Paradise/White River WIC 先到先得（最多提前 1 天）；Early Access Lottery 每年 2 月开放，4/25 转 general on-sale，可订日期 6/1–10/10；费用 $6 + $12/人/晚，最长 13 晚；出发日 12:00 前未领取取消。",
+        "requirements": [
+          {
+            "name": "荒野露营许可（Wilderness Permit）",
+            "mandatory": true,
+            "free": false,
+            "cost": "$6 预订费 + $12/人/晚",
+            "where": "Recreation.gov 或 Longmire/Paradise/White River WIC",
+            "leadTime": "Early Access Lottery 2 月；general on-sale 4/25；可订 6/1–10/10；现场最多提前 1 天",
+            "materials": [
+              "带照片的身份证件",
+              "紧急联系人信息",
+              "园内过夜车辆颜色/车型/车牌"
+            ],
+            "ageLimit": null,
+            "note": "完整环线建议抽签；出发日 12:00 前未领取取消；最长 13 晚/14 天。",
+            "sourceUrl": "https://www.nps.gov/mora/planyourvisit/wilderness-permit.htm"
+          },
+          {
+            "name": "食物储存（熊罐/熊杆）",
+            "mandatory": false,
+            "free": false,
+            "cost": "自备",
+            "where": "营地 bear pole；熊杆撤下季节自带熊罐",
+            "leadTime": null,
+            "materials": [
+              "熊罐（bear canister）"
+            ],
+            "ageLimit": null,
+            "note": "NPS 夏季：亚高山无高树区域强烈建议熊罐；冬季/早季熊杆撤下，实际需自带熊罐。",
+            "sourceUrl": "https://www.nps.gov/mora/planyourvisit/wilderness-guidelines-and-regulations.htm"
+          },
+          {
+            "name": "入园门票",
+            "mandatory": true,
+            "free": false,
+            "cost": "$30/车/7 天；步行/骑行 $15/人；年票 $55",
+            "where": "公园入口或 Recreation.gov",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "全园 cashless；2026 年无 timed entry。",
+            "sourceUrl": "https://www.nps.gov/mora/planyourvisit/fees.htm"
+          },
+          {
+            "name": "指定营地露营",
+            "mandatory": true,
+            "free": true,
+            "cost": "0（含在 permit 内）",
+            "where": "仅 designated camps",
+            "leadTime": null,
+            "materials": [],
+            "ageLimit": null,
+            "note": "完整 Wonderland 不得用 cross-country zones；Cougar Rock 非荒野营地需在 Recreation.gov 另订；Longmire 无营地。",
+            "sourceUrl": "https://www.nps.gov/mora/planyourvisit/the-wonderland-trail.htm"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "status": "temp_closed",
+        "statusNote": "截至 2026-11-21：Wonderland Trail 因 Wonderland Complex Fires 从 Carbon River Suspension Bridge 至 White River Campground 关闭，Sunrise/White River 道路亦因冬季关闭；完整环线不可行，开放段仍需 wilderness permit。火警解除时间未公布。",
+        "statusSourceUrl": "https://www.nps.gov/mora/planyourvisit/conditions.htm",
+        "note": "完整环线只能住 designated camps；Cougar Rock 非荒野营地需在 Recreation.gov 另订；SR165 Fairfax Bridge 永久关闭，Mowich Lake/Carbon River 无公众车辆或步行通道。"
+      },
+      "windows": [],
+      "access": {
+        "nearestCity": "Ashford, WA",
+        "nearestAirport": "Seattle-Tacoma International Airport (SEA)",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "NPS 只给里程：SEA 到 Ashford 85 miles（PDX 131、Yakima 134）；无园内 shuttle；SR165 Fairfax Bridge 永久关闭，Carbon River/Mowich Lake 无车行/步行通道；Longmire 为起点/终点。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Pyramid Creek",
+            "altitudeM": 1153,
+            "water": "附近水源；需处理。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Devil's Dream",
+            "altitudeM": 1523,
+            "water": "附近水源；需处理。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "South Puyallup River",
+            "altitudeM": 1300,
+            "water": "附近水源；需处理。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": 4,
+            "name": "Klapatche Park",
+            "altitudeM": 1678,
+            "water": "附近水源；需处理。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": 5,
+            "name": "North Puyallup River",
+            "altitudeM": 1137,
+            "water": "附近水源；需处理。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": 6,
+            "name": "Golden Lakes",
+            "altitudeM": 1506,
+            "water": "附近水源；需处理。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": 7,
+            "name": "South Mowich River",
+            "altitudeM": 853,
+            "water": "目前无水；需在营地南侧取水（NPS 2026-10）。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": 10,
+            "name": "Carbon River",
+            "altitudeM": 984,
+            "water": "附近水源；需处理。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": 11,
+            "name": "Dick Creek",
+            "altitudeM": 1259,
+            "water": "附近水源；需处理。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": 12,
+            "name": "Mystic",
+            "altitudeM": 1705,
+            "water": "附近水源；需处理。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": 13,
+            "name": "Granite Creek",
+            "altitudeM": 1786,
+            "water": "附近水源；需处理。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": 16,
+            "name": "Summerland",
+            "altitudeM": 1816,
+            "water": "附近水源；需处理。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": 17,
+            "name": "Indian Bar",
+            "altitudeM": 1553,
+            "water": "附近水源；需处理。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": 18,
+            "name": "Nickel Creek",
+            "altitudeM": 1060,
+            "water": "附近水源；需处理。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": 19,
+            "name": "Maple Creek",
+            "altitudeM": 872,
+            "water": "附近水源；需处理。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": 20,
+            "name": "Paradise River",
+            "altitudeM": 1202,
+            "water": "附近水源；需处理。",
+            "condition": "primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": null,
+            "name": "Eagle's Roost（Spray Park 备选）",
+            "altitudeM": 1504,
+            "water": "附近水源；需处理。",
+            "condition": "Spray Park 备选线；primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          },
+          {
+            "day": null,
+            "name": "Cataract Valley（Spray Park 备选）",
+            "altitudeM": 1394,
+            "water": "附近水源；需处理。",
+            "condition": "Spray Park 备选线；primitive 厕所、指定营位、bear pole（冬季撤下）。",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": "Longmire General Store 与 Sunrise Day Lodge（营业时）可买基础补给；7–9 月可在 Longmire WIC、White River Campground 缓存食物（每团每点最多 5 个 5-gallon 容器，需标签）；园方不运送、无 shuttle；Mowich Lake 因 SR165 断桥禁止缓存。",
+        "waterSources": "营地附近多有水源（需过滤/处理）；South Mowich River Camp 目前无水，需在营地南侧取水；冰川溪流渡涉是本线主要风险，NPS 建议水不过膝、清晨渡、用手杖保持两点接触。",
+        "lightPackPossible": false,
+        "note": "21 个营地；完整环线只能住 designated camps；Longmire 无营地；需食物缓存/熊罐；园内无 shuttle。"
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Longmire",
+          "White River Campground",
+          "Sunrise",
+          "Box Canyon",
+          "Reflection Lakes",
+          "Cougar Rock"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "拨 911；大部分园区无手机信号，建议 PLB；主要游客区有 emergency phone（NPS）。NPS 官网未列最近医院。渡溪：水不过膝、清晨水位最低、用手杖保持两点接触、解开背包腰带、面向上游；火警期间 Carbon River–White River 关闭。",
+        "satelliteRequired": false,
+        "signalCoverage": "大部分园区无手机信号（NPS Hiking Safety 原文）。"
+      },
+      "experience": {
+        "highlights": [
+          "Panhandle Gap 高山草甸与冰川景观",
+          "Indian Bar 冰斗与石屋",
+          "Summerland 草甸与 Tahoma 冰川",
+          "Spray Park 野花草甸",
+          "Carbon Glacier 冰舌",
+          "Mowich Lake 与 Golden Lakes",
+          "Klapatche Park 黄昏/日出"
+        ],
+        "photographySpots": [
+          "Panhandle Gap",
+          "Indian Bar",
+          "Summerland",
+          "Spray Park",
+          "Carbon Glacier",
+          "Golden Lakes",
+          "Klapatche Park"
+        ],
+        "gearEssential": [
+          "熊罐（夏季亚高山无高树区强烈建议；熊杆撤下季节实际必需）",
+          "冰镐（早季雪坡 self-arrest）；冰爪视雪况",
+          "渡溪鞋/备用鞋与登山杖",
+          "食物缓存容器（Longmire WIC / White River，7–9 月）",
+          "wilderness permit 确认与带照片 ID",
+          "地图、指南针、PLB"
+        ],
+        "suitableFor": [
+          "有 7–10 天背包经验、能背负全部食物的人",
+          "能应对冰川溪流渡涉与快速变化的天气",
+          "提前参与抽签/规划营地的人"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "The Wonderland Trail",
+            "url": "https://www.nps.gov/mora/planyourvisit/the-wonderland-trail.htm",
+            "site": "NPS（美国国家公园管理局）Mount Rainier National Park",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Wilderness Permits",
+            "url": "https://www.nps.gov/mora/planyourvisit/wilderness-permit.htm",
+            "site": "NPS（美国国家公园管理局）Mount Rainier National Park",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Wilderness Guidelines And Regulations",
+            "url": "https://www.nps.gov/mora/planyourvisit/wilderness-guidelines-and-regulations.htm",
+            "site": "NPS（美国国家公园管理局）Mount Rainier National Park",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Caching Food and Fuel",
+            "url": "https://www.nps.gov/mora/planyourvisit/caching-food-and-fuel.htm",
+            "site": "NPS（美国国家公园管理局）Mount Rainier National Park",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Directions",
+            "url": "https://www.nps.gov/mora/planyourvisit/directions.htm",
+            "site": "NPS（美国国家公园管理局）Mount Rainier National Park",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Fees & Passes",
+            "url": "https://www.nps.gov/mora/planyourvisit/fees.htm",
+            "site": "NPS（美国国家公园管理局）Mount Rainier National Park",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Alerts & Conditions",
+            "url": "https://www.nps.gov/mora/planyourvisit/conditions.htm",
+            "site": "NPS（美国国家公园管理局）Mount Rainier National Park",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Trails and Backcountry Camp Conditions",
+            "url": "https://www.nps.gov/mora/planyourvisit/trails-and-backcountry-camp-conditions.htm",
+            "site": "NPS（美国国家公园管理局）Mount Rainier National Park",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Hiking Safety",
+            "url": "https://www.nps.gov/mora/planyourvisit/hiking-safety.htm",
+            "site": "NPS（美国国家公园管理局）Mount Rainier National Park",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Wilderness Trip Planner Aid",
+            "url": "https://www.nps.gov/mora/planyourvisit/upload/Wilderness-Trip-Planner-Aid_COMBO_v1_508.pdf",
+            "site": "NPS（美国国家公园管理局）Mount Rainier National Park",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "NPS 官方：93 mi/150 km、爬升/下降约 27,000 ft/8,230 m、21 个营地（18 wilderness + 3 非荒野）；完整环线只能住 designated camps。用户自采轨迹实测 139.0 km，与 NPS 口径不同，本条目采用官方 150 km；官方分段表合计 94.1 mi（约 151.5 km），与 93 mi 概数略有差异。NPS 未公布建议天数与全线最高点；2026-11-21 因火警 Carbon River–White River 关闭，status=temp_closed。",
+        "crowdLevel": "many",
+        "crowdNote": "NPS：约 2/3 名额可提前订，完整环线在 general on-sale 阶段几乎凑不齐，建议参加 2 月抽签。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "fieldConfidence": {
+          "intensity.maxAltitudeM": "low",
+          "intensity.daysMin": "low",
+          "intensity.daysMax": "low"
+        },
+        "needsReview": false
+      }
+    }
+  ]
+}

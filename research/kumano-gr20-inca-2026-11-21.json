@@ -1,0 +1,1126 @@
+{
+  "routes": [
+    {
+      "id": "kumano-kodo-nakahechi",
+      "name": "熊野古道 中边路",
+      "aliases": [
+        "Kumano Kodo Nakahechi",
+        "熊野古道中辺路",
+        "Nakahechi Route",
+        "Imperial Route to Kumano"
+      ],
+      "location": {
+        "province": "日本",
+        "area": "和歌山县·田边市（滝尻）—本宫町",
+        "startPoint": "滝尻王子",
+        "endPoint": "熊野本宫大社"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "自滝尻王子沿千年参拜古道翻山至熊野本宫大社，串联熊野三社信仰。"
+      },
+      "intensity": {
+        "distanceKm": 38,
+        "totalAscentM": 2110,
+        "totalDescentM": 2210,
+        "daysMin": 2,
+        "daysMax": 6,
+        "maxAltitudeM": null,
+        "difficulty": 4,
+        "difficultyRationale": "官方两段难度均评为4/5，合计爬升约2,110米，多陡峭湿滑石阶，需全天负重行走。",
+        "acclimatizationDays": null
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 3.7,
+          "ascentM": null,
+          "campName": "高原（Takahara）",
+          "note": "官方子段 3.7 km／约2小时，难度2.5。"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": 690,
+          "distanceKm": 9.3,
+          "ascentM": null,
+          "campName": "近露（Chikatsuyu）",
+          "note": "高原—牛马童子口 8 km＋1.3 km；Uwada-jaya 茶屋迹约690米为该段最高点。"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 4,
+          "ascentM": null,
+          "campName": "継桜（Tsugizakura）",
+          "note": "近露王子—継桜王子，官方难度1.5。"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 21,
+          "ascentM": null,
+          "campName": "熊野本宫大社／本宫",
+          "note": "継桜王子—本宫大社，官方21 km／8—11小时，难度4；含発心門王子—本宫7 km 热门段。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          4,
+          5,
+          10,
+          11
+        ],
+        "okMonths": [
+          3,
+          6,
+          9,
+          12
+        ],
+        "closedMonths": [],
+        "note": "中边路全年开放；春秋最热门，官方提醒旺季巴士可能拥挤或满员；夏季湿热多雨，冬季高处偶有结冰、降雪但通常很快融化；台风季需留意公告。"
+      },
+      "permit": {
+        "required": false,
+        "types": [],
+        "how": null,
+        "requirements": [
+          {
+            "name": "Dual Pilgrim 双朝圣认证（自愿，非准入许可）",
+            "mandatory": false,
+            "free": true,
+            "cost": "免费",
+            "where": "田边观光信息中心或熊野本宫 Heritage Center 登记",
+            "leadTime": null,
+            "materials": "Camino 完成证明＋熊野盖章册",
+            "ageLimit": null,
+            "note": "需步行完成滝尻王子—本宫约38公里；完成章在本宫大社；这是认证而非徒步许可。",
+            "sourceUrl": "https://www.tb-kumano.jp/en/kumano-kodo/dual-pilgrim/"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "中边路主线（滝尻王子—熊野本宫大社）目前无封闭；那智侧「曼荼罗之道」自2026-06-09因土砂崩落封闭，需改走县道43号（和歌山县观光联盟2026-10-02公告）。",
+        "statusSourceUrl": "https://www.wakayama-kanko.or.jp/news/detail_16.html",
+        "note": "官方未设徒步许可或配额；住宿需自行预订（KUMANO TRAVEL 系统），Dual Pilgrim 为自愿认证而非准入许可。"
+      },
+      "access": {
+        "nearestCity": "田边市（JR 纪伊田边站）",
+        "nearestAirport": "南纪白滨机场（Nanki-Shirahama Airport）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "从纪伊田边乘巴士至滝尻王子；本宫与纪伊田边、新宫之间有巴士；南纪白滨机场有每日东京航班；大阪方向经收费道路至田边（Nanki-Tanabe IC）。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 2,
+            "name": "近露（Iris Park Auto Campground／Sam's Camp）",
+            "altitudeM": null,
+            "water": "营地有水；自然水源未经检测，建议在住宿处补水",
+            "condition": "Iris Park 有营位、小木屋、淋浴与停车；Sam's Camp 位于河边，可帐篷或小木屋",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "川汤温泉（Tanabe Kawayu Campground）",
+            "altitudeM": null,
+            "water": null,
+            "condition": "川汤温泉下游的官方推荐营地",
+            "hasLodge": null
+          },
+          {
+            "day": 4,
+            "name": "渡瀬温泉（Otonashi-no-Sato／Wataze Outdoor）",
+            "altitudeM": null,
+            "water": null,
+            "condition": "渡瀬温泉旁的官方推荐营地",
+            "hasLodge": null
+          }
+        ],
+        "resupplyPoints": [],
+        "waterSources": "官方提示自然水源未经检测，不建议直接饮用；应在住宿处补水。",
+        "lightPackPossible": true,
+        "note": "官方页面称沿线有行李运送服务；住宿须提前预订；官方露营区外扎营不被认可，禁止明火。"
+      },
+      "safety": {
+        "escapeRoutes": [
+          "滝尻王子巴士站",
+          "Nonaka Ipposugi 巴士站（近継桜）",
+          "熊野本宫大社前巴士站"
+        ],
+        "nearestHospital": null,
+        "rescueNote": null,
+        "satelliteRequired": null,
+        "signalCoverage": "官方建议携带手机与充电宝；免费 Wi-Fi 在信息中心与多数住宿常见，山区信号可能不稳。",
+        "note": "多雨且天气变化快；台风季留意公告；高野参诣道因熊出没部分封闭，但不影响中边路主线。"
+      },
+      "experience": {
+        "highlights": [
+          "滝尻王子",
+          "高原（Takahara）草原与牛马童子",
+          "熊野本宫大社",
+          "汤峰／川汤／渡瀬温泉",
+          "Dual Pilgrim 双朝圣"
+        ],
+        "photographySpots": [
+          "滝尻王子鸟居",
+          "Takahara 高原晨雾",
+          "熊野本宫大社大鸟居",
+          "発心門王子参道"
+        ],
+        "gearEssential": [
+          "雨具",
+          "登山鞋",
+          "头灯",
+          "地图或离线轨迹",
+          "急救包",
+          "登山杖",
+          "饮水与行动粮",
+          "充电宝"
+        ],
+        "suitableFor": [
+          "初次尝试日本长距离古道者",
+          "文化朝圣与温泉爱好者",
+          "可分段的轻装徒步者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Nakahechi – Tanabe City Kumano Tourism Bureau",
+            "url": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/",
+            "site": "田边市熊野观光局",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Takijiri-oji to Tsugizakura-oji",
+            "url": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/takijiri-oji-to-tsugizakura-oji/",
+            "site": "田边市熊野观光局",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Tsugizakura-oji to Kumano Hongu Taisha",
+            "url": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/tsugizakura-oji-to-kumano-hongu-taisha/",
+            "site": "田边市熊野观光局",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Difficulty Rating",
+            "url": "https://www.tb-kumano.jp/en/kumano-kodo/difficulty-rating/",
+            "site": "田边市熊野观光局",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Takahara to Gyuba-doji-guchi",
+            "url": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/takijiri-oji-to-tsugizakura-oji/takahara-to-gyuba-doji-guchi/",
+            "site": "田边市熊野观光局",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Dual Pilgrim",
+            "url": "https://www.tb-kumano.jp/en/kumano-kodo/dual-pilgrim/",
+            "site": "田边市熊野观光局",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Kumano Kodo Tips & Safety",
+            "url": "https://www.tb-kumano.jp/en/kumano-kodo/tips/",
+            "site": "田边市熊野观光局",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Suggested Walks",
+            "url": "https://www.tb-kumano.jp/en/kumano-kodo/suggested-walks/",
+            "site": "田边市熊野观光局",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Bus Timetables",
+            "url": "https://www.tb-kumano.jp/en/transport/bus/",
+            "site": "田边市熊野观光局",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Campgrounds & Bungalows",
+            "url": "https://www.tb-kumano.jp/en/lodging/campgrounds-bungalows/",
+            "site": "田边市熊野观光局",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Access & Transport",
+            "url": "https://www.tb-kumano.jp/en/transport/",
+            "site": "田边市熊野观光局",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "熊野古道・各参詣道の通行止めのお知らせ",
+            "url": "https://www.wakayama-kanko.or.jp/news/detail_16.html",
+            "site": "和歌山县观光联盟",
+            "type": "官方公告",
+            "publishedAt": "2026-10-02",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Kumano Kodo (Nakahechi Route)",
+            "url": "https://www.japan-guide.com/e/e4952.html",
+            "site": "Japan Guide",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "田边市熊野观光局官方页面完整给出分段里程、爬升、难度、巴士与营地信息；和歌山县观光联盟2026-10-02公告显示中边路主线（滝尻—本宫）未封闭，仅那智侧曼荼罗之道因塌方改道。全程约38公里，可两日紧凑走完或四至五日从容安排；无徒步许可，但住宿与双朝圣认证需另行准备。",
+        "crowdLevel": "many",
+        "crowdNote": "春秋旺季巴士可能满员，官方建议提前订宿；截至2026-08-31，双朝圣累计17,683人。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "needsReview": false
+      }
+    },
+    {
+      "id": "gr20-corsica",
+      "name": "GR20 科西嘉穿越",
+      "aliases": [
+        "GR 20",
+        "Fra li Monti",
+        "GR20 Corse",
+        "GR 20 Corse"
+      ],
+      "location": {
+        "province": "法国",
+        "area": "科西嘉岛·Calenzana—Conca",
+        "startPoint": "Calenzana",
+        "endPoint": "Conca"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "纵贯科西嘉岛的高山长距离步道，16段山屋串联，以花岗岩脊线著称。"
+      },
+      "intensity": {
+        "distanceKm": 179,
+        "totalAscentM": 11000,
+        "totalDescentM": null,
+        "daysMin": 5,
+        "daysMax": 16,
+        "maxAltitudeM": 2607,
+        "difficulty": 5,
+        "difficultyRationale": "官方与攻略站均列为欧洲最难GR之一：179公里、约11,000米爬升，多段2000米以上高山地形与铁链。",
+        "acclimatizationDays": null
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 1520,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Ortu di u Piobbu",
+          "note": "Calenzana—Ortu di u Piobbu，官方6小时30分。"
+        },
+        {
+          "day": 2,
+          "campAltM": 1270,
+          "maxAltM": 2020,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Carrozzu",
+          "note": "经 Bocca di Pisciaghja（2,020米），官方7小时。"
+        },
+        {
+          "day": 3,
+          "campAltM": 1422,
+          "maxAltM": 2010,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Ascu Stagnu",
+          "note": "经 Bocca di Stagnu（2,010米），官方6小时10分。"
+        },
+        {
+          "day": 4,
+          "campAltM": 1683,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": 1200,
+          "campName": "Tighjettu",
+          "note": "官方8小时；Solitude 环谷禁入，走官方绕行，爬升近1,200米并有铁链。"
+        },
+        {
+          "day": 5,
+          "campAltM": 1991,
+          "maxAltM": 1991,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Ciottulu di i Mori",
+          "note": "官方4小时。"
+        },
+        {
+          "day": 6,
+          "campAltM": 1600,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Manganu",
+          "note": "官方8小时，经 Bocca d'Acqua Ciarnente（1,568米）。"
+        },
+        {
+          "day": 7,
+          "campAltM": 1842,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Petra Piana",
+          "note": "官方6小时30分；Brèche de Capitellu 季初需冰爪、绳与冰镐。"
+        },
+        {
+          "day": 8,
+          "campAltM": 1431,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "L'Onda",
+          "note": "官方4小时50分；L'Onda 仅16床（官方），旺季易满。"
+        },
+        {
+          "day": 9,
+          "campAltM": 920,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Vizzavona",
+          "note": "官方6小时05分；Vizzavona 有火车站，是全程中点。"
+        },
+        {
+          "day": 10,
+          "campAltM": 1586,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "E Capanelle",
+          "note": "官方5小时15分。"
+        },
+        {
+          "day": 11,
+          "campAltM": 1820,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Prati",
+          "note": "官方6小时10分。"
+        },
+        {
+          "day": 12,
+          "campAltM": 1750,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Usciolu",
+          "note": "官方5小时45分；7—8月此段可能缺水。"
+        },
+        {
+          "day": 13,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Cuscionu 高原",
+          "note": "官方4小时25分；高原禁止使用登山杖。"
+        },
+        {
+          "day": 14,
+          "campAltM": 1536,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Asinao",
+          "note": "官方4小时15分。"
+        },
+        {
+          "day": 15,
+          "campAltM": 1055,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Paliri",
+          "note": "官方7小时；有 alpine 变线。"
+        },
+        {
+          "day": 16,
+          "campAltM": 280,
+          "maxAltM": null,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Conca",
+          "note": "官方5小时；Conca 可预约接驳至 Porto-Vecchio／Santa Lucia。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          5,
+          10
+        ],
+        "closedMonths": [
+          11,
+          12,
+          1,
+          2,
+          3,
+          4
+        ],
+        "note": "PNRC 山屋有人看守期为5月16日—10月4日；6月初与9月初最抢手，7—8月最热且人多；冬季山屋关闭、积雪，不适合按标准行程穿越。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "PNRC 山屋／营地预订（含 bivouac）"
+        ],
+        "how": "在 https://pnr-resa.corsica 预订；2026季预订于1月20日开放；山屋内过夜、bivouac 与 bat-flanc 均强制预订；最晚18:00前抵达山屋才能订晚餐，改期须行山日前48小时。",
+        "requirements": [
+          {
+            "name": "山屋／帐篷位预订",
+            "mandatory": true,
+            "free": false,
+            "cost": "2026年：bat-flanc 20€／人；bivouac 12€／人；帐篷 27—39€",
+            "where": "https://pnr-resa.corsica",
+            "leadTime": "2026-01-20 开放；Ortu di u Piobbu、Carrozzu、Usciolu 最早订满",
+            "materials": null,
+            "ageLimit": null,
+            "note": "餐食、早餐与午餐篮只能到山屋现场订；取消须出发前2个月（见 CGV）。",
+            "sourceUrl": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti"
+          },
+          {
+            "name": "指定区域露营限制",
+            "mandatory": true,
+            "free": true,
+            "cost": null,
+            "where": null,
+            "leadTime": null,
+            "materials": null,
+            "ageLimit": null,
+            "note": "依市政令野营禁止，只允许山屋附近或指定营地；禁止明火，6月15日—9月30日禁烟禁火。",
+            "sourceUrl": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "status": "advisory",
+        "statusNote": "2026山屋季已于10月4日结束；11月5日上科西嘉因暴雨发布的一日禁行令（省长令 2B-2026-11-04-00004）已到期；截至2026-11-21未发现长期封山，但冬季山屋关闭、无补给与救援驻点。",
+        "statusSourceUrl": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti",
+        "note": "山屋预订是完成全程的实际准入前提；Cirque de la Solitude 自2015年落石事故后由省长令禁入，必须走官方绕行线。Calenzana 出发在11:00后禁止（防火市政令）。"
+      },
+      "access": {
+        "nearestCity": "Calvi",
+        "nearestAirport": "Calvi 机场",
+        "driveHoursFromCity": 0.25,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Calvi 机场至 Calenzana 12公里、约15分钟车程；巴士约30分钟，出租车约30分钟、35—40€；Bastia 100公里／1小时40分，Ajaccio 170公里／2小时45分；Vizzavona 有火车与 Ajaccio 8号线巴士。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Ortu di u Piobbu",
+            "altitudeM": 1520,
+            "water": "山屋有活水点",
+            "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Carrozzu",
+            "altitudeM": 1270,
+            "water": "山屋有活水点",
+            "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Ascu Stagnu",
+            "altitudeM": 1422,
+            "water": "山屋有活水点",
+            "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Tighjettu",
+            "altitudeM": 1683,
+            "water": "山屋有活水点",
+            "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+            "hasLodge": true
+          },
+          {
+            "day": 5,
+            "name": "Ciottulu di i Mori",
+            "altitudeM": 1991,
+            "water": "山屋有活水点",
+            "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+            "hasLodge": true
+          },
+          {
+            "day": 6,
+            "name": "Manganu",
+            "altitudeM": 1600,
+            "water": "山屋有活水点",
+            "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+            "hasLodge": true
+          },
+          {
+            "day": 7,
+            "name": "Petra Piana",
+            "altitudeM": 1842,
+            "water": "山屋有活水点",
+            "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+            "hasLodge": true
+          },
+          {
+            "day": 8,
+            "name": "L'Onda",
+            "altitudeM": 1431,
+            "water": "山屋有活水点",
+            "condition": "官方仅16床，旺季易满；有 bivouac 区",
+            "hasLodge": true
+          },
+          {
+            "day": 9,
+            "name": "Vizzavona",
+            "altitudeM": 920,
+            "water": null,
+            "condition": "有火车、住宿与补给，是全程中点",
+            "hasLodge": true
+          },
+          {
+            "day": 10,
+            "name": "E Capanelle",
+            "altitudeM": 1586,
+            "water": "山屋有活水点",
+            "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+            "hasLodge": true
+          },
+          {
+            "day": 11,
+            "name": "Prati",
+            "altitudeM": 1820,
+            "water": "山屋有活水点",
+            "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+            "hasLodge": true
+          },
+          {
+            "day": 12,
+            "name": "Usciolu",
+            "altitudeM": 1750,
+            "water": "山屋有活水点；7—8月可能缺水",
+            "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+            "hasLodge": true
+          },
+          {
+            "day": 13,
+            "name": "Cuscionu",
+            "altitudeM": null,
+            "water": null,
+            "condition": "高原住宿点；具体床位与设施未核实",
+            "hasLodge": null
+          },
+          {
+            "day": 14,
+            "name": "Asinao",
+            "altitudeM": 1536,
+            "water": "山屋有活水点",
+            "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+            "hasLodge": true
+          },
+          {
+            "day": 15,
+            "name": "Paliri",
+            "altitudeM": 1055,
+            "water": "山屋有活水点",
+            "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+            "hasLodge": true
+          },
+          {
+            "day": 16,
+            "name": "Conca",
+            "altitudeM": 280,
+            "water": null,
+            "condition": "村镇终点，可预约接驳车",
+            "hasLodge": null
+          }
+        ],
+        "resupplyPoints": [
+          "Ascu Stagnu",
+          "Vizzavona"
+        ],
+        "waterSources": "山屋有活水点；Prati—Usciolu 段7—8月可能缺水，出发前向山屋确认。",
+        "lightPackPossible": null,
+        "note": "山屋与帐篷位必须预订，餐食现场订；野营仅限指定区域；全程需自带睡袋、雨具与急救装备。"
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Vizzavona（火车／公路）",
+          "Ascu Stagnu（公路）",
+          "Calenzana（公路）",
+          "Conca（预约接驳）"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "112（可经卫星）、17 宪兵、18 消防；PGHM Corse 04 95 24 24 00。",
+        "satelliteRequired": null,
+        "signalCoverage": "Ortu di u Piobbu、Carrozzu、Tighjettu、Ciottulu di i Mori、Manganu、L'Onda、Usciolu、Paliri 附近手机信号缺失或不可靠。",
+        "note": "Cirque de la Solitude 自2015年落石事故后禁入，须走官方绕行；Calenzana 11:00后禁止出发（防火令）；6月中—9月中 massif 可因火险临时关闭。"
+      },
+      "experience": {
+        "highlights": [
+          "Lac de Nino 与 pozzines 湿地",
+          "Aiguilles de Bavella 花岗岩尖峰",
+          "Pointe des Éboulis（2,607米）",
+          "Cirque de la Solitude 外围山脊（谷底禁入）"
+        ],
+        "photographySpots": [
+          "Lac de Nino",
+          "Aiguilles de Bavella",
+          "Pointe des Éboulis",
+          "Vizzavona 森林"
+        ],
+        "gearEssential": [
+          "睡袋",
+          "Gore-tex 雨衣",
+          "保暖层",
+          "长裤",
+          "急救包",
+          "求生毯",
+          "登山鞋",
+          "头灯",
+          "过滤水瓶与净水片",
+          "TopoGuide《À travers la Montagne Corse》Ref. 067"
+        ],
+        "suitableFor": [
+          "有阿尔卑斯或长距离重装经验者",
+          "能连续6—8小时日行且可负重者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "GR 20 – Fra li Monti",
+            "url": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti",
+            "site": "Parc naturel régional de Corse",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "GR 20 : ouverture des réservations pour la saison 2026",
+            "url": "https://www.ffrandonnee.fr/s-informer/actualites/gr-20-ouverture-des-reservations-pour-la-saison-2026",
+            "site": "Fédération française de la randonnée pédestre",
+            "type": "官方公告",
+            "publishedAt": "2026-01-30",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Les refuges du GR20",
+            "url": "https://gr20-infos.com/refuges/",
+            "site": "gr20-infos.com",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "GR20 interdit ce jeudi 5 novembre : la Haute-Corse ferme tous ses sentiers",
+            "url": "https://gr20-infos.com/gr20-interdit-ce-jeudi-5-novembre-la-haute-corse-ferme-tous-ses-sentiers/",
+            "site": "gr20-infos.com",
+            "type": "攻略集合站",
+            "publishedAt": "2026-11-05",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Accès au GR20",
+            "url": "https://gr20-infos.com/acces/",
+            "site": "gr20-infos.com",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "GR 20",
+            "url": "https://fr.wikipedia.org/wiki/GR_20",
+            "site": "Wikipédia",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "The GR20 in Corsica, much more than just a hike!",
+            "url": "https://www.france.fr/en/article/gr20-corsica/",
+            "site": "France.fr（法国旅游官方平台）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Le GR20 Corse : conseils pour vous aider à le réaliser",
+            "url": "https://gr20-infos.com/",
+            "site": "gr20-infos.com",
+            "type": "攻略集合站",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "PNRC 官方确认2026山屋季为5月16日—10月4日，所有山屋与 bivouac 过夜必须经 pnr-resa 预订，野营受市政令严格限制。2026-11-05 上科西嘉因暴雨曾一日禁行全部步道，禁令已到期，未发现持续性封山。全程16段、179公里、约11,000米爬升，属高山级GR，适合有经验且能负重的徒步者。",
+        "crowdLevel": "many",
+        "crowdNote": "年均约15,000人；Ortu di u Piobbu、Carrozzu、Usciolu 最早订满，6月初与9月初最抢手。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "needsReview": false
+      }
+    },
+    {
+      "id": "inca-trail",
+      "name": "印加古道",
+      "aliases": [
+        "Camino Inca",
+        "Inca Trail",
+        "Camino Inka",
+        "Inca Trail to Machu Picchu"
+      ],
+      "location": {
+        "province": "秘鲁",
+        "area": "库斯科大区·Piscacucho（km 82）—Machu Picchu",
+        "startPoint": "Piscacucho（km 82）",
+        "endPoint": "Machu Picchu（太阳门）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "沿安第斯古道翻越两座垭口，经太阳门进入马丘比丘的经典4日线。"
+      },
+      "intensity": {
+        "distanceKm": 43,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 2,
+        "daysMax": 5,
+        "maxAltitudeM": 4215,
+        "difficulty": 4,
+        "difficultyRationale": "经典4日线43公里、最高4,215米，需翻两座高山垭口；高海拔与连续6—8小时行走是主要难点。",
+        "acclimatizationDays": 2
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 3000,
+          "maxAltM": null,
+          "distanceKm": 12,
+          "ascentM": null,
+          "campName": "Wayllabamba",
+          "note": "Piscacucho（km 82）出发，官方路线01营地。"
+        },
+        {
+          "day": 2,
+          "campAltM": 3600,
+          "maxAltM": 4215,
+          "distanceKm": 11,
+          "ascentM": null,
+          "campName": "Pacaymayo Alto",
+          "note": "翻越 Warmiwañusca（死女人山口）4,215米。"
+        },
+        {
+          "day": 3,
+          "campAltM": 2680,
+          "maxAltM": 3950,
+          "distanceKm": 16,
+          "ascentM": null,
+          "campName": "Wiñay Wayna",
+          "note": "经 Runkurakay（3,950米）、Sayacmarca、Phuyupatamarca。"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": 2730,
+          "distanceKm": null,
+          "ascentM": null,
+          "campName": "Machu Picchu／Aguas Calientes",
+          "note": "经 Inti Punku 太阳门（2,730米）进入马丘比丘，当日巴士与火车返库斯科。"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "okMonths": [
+          4,
+          11
+        ],
+        "closedMonths": [
+          2
+        ],
+        "note": "旱季5—10月最佳，6—8月天空最清但人最多；4月与11月为肩季；11—3月为雨季，1—2月雨最多；2月全线年度维护关闭。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Camino Inka 入场票（boleto）",
+          "授权旅行社＋官方向导",
+          "实名护照核验"
+        ],
+        "how": "在 https://tuboleto.cultura.pe 预订入场票；2026年票于2025-11-17 08:00开卖；必须由与 SERNANP 签约的旅行社组织并配官方向导；经典线每日500人（路线01—04），旱季建议提前至多6个月。",
+        "requirements": [
+          {
+            "name": "Camino Inka 入场票",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "https://tuboleto.cultura.pe/inicio",
+            "leadTime": "2026年票自2025-11-17开卖；旱季建议提前至多6个月",
+            "materials": "有效护照（票面实名，不可转让）",
+            "ageLimit": null,
+            "note": "路线01—04每日500人、路线05每日250人、路线06每日100人；票须与授权旅行社行程绑定。",
+            "sourceUrl": "https://www.gob.pe/institucion/cultura/normas-legales/7375645-294-2025-mc"
+          },
+          {
+            "name": "授权旅行社＋官方向导",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "与 SERNANP 签订服务合同的旅行社",
+            "leadTime": null,
+            "materials": null,
+            "ageLimit": null,
+            "note": "RM 069-2017-MC 第15条：旅游运营须由授权旅行社组织，每组4—42人，并指定官方向导；禁止无授权自由行。",
+            "sourceUrl": "https://www.gob.pe/institucion/cultura/normas-legales/208669-069-2017-mc"
+          },
+          {
+            "name": "有效护照／身份证件",
+            "mandatory": true,
+            "free": true,
+            "cost": null,
+            "where": null,
+            "leadTime": null,
+            "materials": null,
+            "ageLimit": null,
+            "note": "入园与营地登记须出示有效护照或身份证件；短程线亦须原护照。",
+            "sourceUrl": "https://www.gob.pe/institucion/cultura/normas-legales/208669-069-2017-mc"
+          }
+        ],
+        "guideRequired": "required",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "2026-03-01 重开，路线1（km 82）、2（km 88）、3（Salkantay）完全开放，路线5（km 104）临时改走修复的替代入口；2月年度维护关闭已结束；截至2026-11-21未发现新的关闭公告。",
+        "statusSourceUrl": "https://www.gob.pe/institucion/sernanp/noticias/1359896-el-santuario-historico-de-machupicchu-reabre-su-red-de-caminos-inka-tras-temporada-de-lluvias",
+        "note": "2月为年度维护关闭；路线05（km 104 短程）只能从 Ollantaytambo 乘火车至 Chachabamba；门票实名、不可转让，须随身携带原护照。"
+      },
+      "access": {
+        "nearestCity": "库斯科",
+        "nearestAirport": "库斯科国际机场",
+        "driveHoursFromCity": null,
+        "selfDriveOk": null,
+        "charterNeeded": null,
+        "note": "km 82 起点通常由授权旅行社用车送往 Piscacucho；km 104 短程须从 Ollantaytambo 乘火车至 Chachabamba。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Wayllabamba",
+            "altitudeM": 3000,
+            "water": null,
+            "condition": "官方 Anexo E 指定营地（路线01-A/B/C）",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Pacaymayo Alto",
+            "altitudeM": 3600,
+            "water": null,
+            "condition": "官方 Anexo E 指定营地（路线01-A/B）",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Wiñay Wayna",
+            "altitudeM": 2680,
+            "water": null,
+            "condition": "官方 Anexo E 指定营地（路线01-A/C）",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": [],
+        "waterSources": null,
+        "lightPackPossible": null,
+        "note": "营地与餐食由授权旅行社安排，按官方 Anexo E 指定；不得在指定营地外过夜；禁止明火。"
+      },
+      "safety": {
+        "escapeRoutes": [],
+        "nearestHospital": null,
+        "rescueNote": null,
+        "satelliteRequired": null,
+        "signalCoverage": null,
+        "note": "最高约4,215米，建议提前1—2天适应；2月为年度维护关闭；须随授权旅行社与官方向导行动。"
+      },
+      "experience": {
+        "highlights": [
+          "太阳门（Inti Punku）",
+          "Wiñay Wayna 梯田遗址",
+          "Phuyupatamarca 云上遗址",
+          "Sayacmarca",
+          "马丘比丘云雾林"
+        ],
+        "photographySpots": [
+          "Inti Punku 日出",
+          "Wiñay Wayna",
+          "Phuyupatamarca",
+          "Sayacmarca"
+        ],
+        "gearEssential": [
+          "登山鞋",
+          "雨具",
+          "保暖层",
+          "防晒",
+          "头灯",
+          "水袋或水瓶",
+          "护照",
+          "现金"
+        ],
+        "suitableFor": [
+          "有高海拔徒步经验者",
+          "想以徒步方式抵达马丘比丘者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Ministerio de Cultura inicia hoy el proceso de venta de boletos de ingreso a la Red de Caminos Inka y a la Llaqta de Machupicchu para 2026",
+            "url": "https://www.gob.pe/institucion/cultura/noticias/1290142-ministerio-de-cultura-inicia-hoy-el-proceso-de-venta-de-boletos-de-ingreso-a-la-red-de-caminos-inka-y-a-la-llaqta-de-machupicchu-para-2026",
+            "site": "Ministerio de Cultura del Perú",
+            "type": "官方公告",
+            "publishedAt": "2025-11-17",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Resolución Ministerial N.° 294-2025-MC",
+            "url": "https://www.gob.pe/institucion/cultura/normas-legales/7375645-294-2025-mc",
+            "site": "Ministerio de Cultura del Perú",
+            "type": "官方公告",
+            "publishedAt": "2025-11-05",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Resolución Ministerial N.° 069-2017-MC",
+            "url": "https://www.gob.pe/institucion/cultura/normas-legales/208669-069-2017-mc",
+            "site": "Ministerio de Cultura del Perú",
+            "type": "官方公告",
+            "publishedAt": "2017-02-21",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Resolución Ministerial N.° 069-2017-MC（El Peruano 公布版）",
+            "url": "https://busquedas.elperuano.pe/dispositivo/NL/1489031-1",
+            "site": "El Peruano",
+            "type": "官方公告",
+            "publishedAt": "2017-02-23",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Comunicado: Red de Caminos Inka: suspensión temporal por conservación y mantenimiento anual",
+            "url": "https://www.gob.pe/institucion/sernanp/noticias/1340984-comunicado-red-de-caminos-inka-suspension-temporal-por-conservacion-y-mantenimiento-anual",
+            "site": "SERNANP",
+            "type": "官方公告",
+            "publishedAt": "2026-01-26",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "El Santuario Histórico de Machupicchu reabre su Red de Caminos Inka tras temporada de lluvias",
+            "url": "https://www.gob.pe/institucion/sernanp/noticias/1359896-el-santuario-historico-de-machupicchu-reabre-su-red-de-caminos-inka-tras-temporada-de-lluvias",
+            "site": "SERNANP",
+            "type": "官方公告",
+            "publishedAt": "2026-02-28",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Red de Caminos Incas – Sector Turístico",
+            "url": "https://visitaareasnaturales.sernanp.gob.pe/sector-turistico/red-de-caminos-incas/",
+            "site": "SERNANP",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Trekking hacia Machu Picchu: 5 consejos para aumentar tu resistencia física",
+            "url": "https://www.peru.travel/es/inspirate/trekking-hacia-machupicchu-5-consejos-para-aumentar-tu-resistencia-fisica",
+            "site": "peru.travel（PROMPERÚ）",
+            "type": "景区/管理方",
+            "publishedAt": "2021-07-09",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "¿Cuál es la mejor época para hacer el Camino Inca?",
+            "url": "https://www.explorandes.com/es/peru/guias-viaje/camino-inca/mejor-epoca",
+            "site": "Explorandes",
+            "type": "商业俱乐部",
+            "publishedAt": "2026-09-01",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Itinerario Camino Inca 4 días",
+            "url": "https://inkajungletour.com/itinerario-camino-inca-4-dias/",
+            "site": "Inka Jungle Tour",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Guía del Camino Inca corto",
+            "url": "https://www.inkayniperutours.com/blog/es/guia-del-camino-inca-corto",
+            "site": "Inkayni Peru Tours",
+            "type": "商业俱乐部",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "秘鲁文化部与 SERNANP 官方文件确认：经典线每日500人、必须由与 SERNANP 签约的旅行社组织并配官方向导、门票实名且经 tuboleto 预订；2026-03-01 已重开，2月为年度维护关闭。43公里、最高4,215米等强度数据来自商业行程，官方页面未公布里程与海拔，相关数值应保留误差。",
+        "crowdLevel": "many",
+        "crowdNote": "每日500人上限（含向导与后勤），旱季常提前数月售罄。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "medium",
+        "needsReview": true
+      }
+    }
+  ]
+}

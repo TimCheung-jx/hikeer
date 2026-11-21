@@ -1,0 +1,201 @@
+{
+  "id": "torres-del-paine-w",
+  "name": "百内 W 线",
+  "trail": {
+    "summary": "智利巴塔哥尼亚的 W 形穿越：格雷冰川、法国谷与百内塔一次走完。"
+  },
+  "intensity": {
+    "distanceKm": null,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 4,
+    "daysMax": 5,
+    "maxAltitudeM": null,
+    "difficulty": 4,
+    "difficultyRationale": "官方建议 4–6 天、单日最长 8 小时；难点是巴塔哥尼亚的强风与说变就变的天气，不是技术地形。",
+    "acclimatizationDays": null
+  },
+  "season": {
+    "bestMonths": [],
+    "okMonths": [
+      10,
+      11,
+      3,
+      4
+    ],
+    "closedMonths": [],
+    "note": "公园全年开放。旺季 2026-09-16–2027-04-30 可独立徒步；冬季 2026-05-01–2026-09-15 必须持认证向导。山屋与营地必须提前订好，无确认预订不得进入山区。"
+  },
+  "permit": {
+    "required": true,
+    "types": [],
+    "how": "百内国家公园门票（Entrada） W 线山屋/营地预订（Reserva de alojamiento） 认证向导（仅冬季强制）",
+    "requirements": [
+      {
+        "name": "百内国家公园门票（Entrada）",
+        "mandatory": true,
+        "free": true,
+        "cost": "外国成人日票 CLP 32,400；13–17 岁 CLP 16,600；12 岁以下免费；>2 天连续票 CLP 48,500（官网表内 13–17 岁同为 48,500）。本国成人日票 CLP 9,400、13–17 岁 CLP 5,200；>2 天 CLP 14,200 / 8,200。",
+        "where": "pasesparques.cl（CONAF 官方售票平台）",
+        "leadTime": "至少提前 24 小时购买；入园时间 08:00–19:00；Base Torres 方向最晚入园 09:30、最晚出园 15:00。",
+        "materials": [],
+        "ageLimit": null,
+        "note": "依据公园官网《Tarifas y horarios 2026》价目表：Visitante Extranjero“Pase diario: Liberado / 16.600 / 32.400”“> de 2 días: Liberado / 48.500 / 48.500”；Visitante Nacional“Pase diario: Liberado / 5.200 / 9.400”“> de 2 días: Liberado / 8.200 / 14.200”。另据《Sistema de Reservas》页：“deberá adquirir sus entradas a lo menos 24 horas antes de su ingreso”。",
+        "sourceUrl": "https://parquetorresdelpaine.cl/tarifas-y-horarios-2026/"
+      },
+      {
+        "name": "W 线山屋/营地预订（Reserva de alojamiento）",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": "仅通过两家特许经营商：Las Torres Patagonia（lastorres.com）与 Vértice Patagonia（vertice.travel）",
+        "leadTime": "出发前预订；无确认预订不得进入山区。",
+        "materials": [],
+        "ageLimit": null,
+        "note": "依据公园官网《Sistema de Reservas》页：“Para realizar los senderos de montaña W y el Circuito Macizo Paine deberá realizar sus reservas de alojamiento de manera obligatoria en los refugios y camping… sin ellas no podrá ingresar al área de montaña.” 公报并列“CONAF Campsites (Torres, Paso, Italiano): Permanently closed”。价格因山屋/营地与日期而异，官网未给统一价。",
+        "sourceUrl": "https://parquetorresdelpaine.cl/sistema-de-reservas/"
+      },
+      {
+        "name": "认证向导（仅冬季强制）",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": null,
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "依据 2026-2027 季公报英文版：“W Trek — Winter Season (May 1 – September 15, 2026): Mandatory entry only with a certified, specialized guide. High Season (September 16, 2026 – April 30, 2027): Open for independent hiking (no guide required). However, park authorities reserve the right to mandate certified guides during severe weather conditions.” 故旺季（含 2026-11-21）W 线可独立徒步，不强制向导；mandatory=true 仅指冬季。",
+        "sourceUrl": "https://parquetorresdelpaine.cl/wp-content/uploads/2026/11/English-version-boletin-pntp-2026-2027-3-reduced.pdf"
+      }
+    ],
+    "guideRequired": null,
+    "horseRequired": null,
+    "status": "open",
+    "statusNote": "依据公园官网 2026-2027 季公报（页面日期 2026-11-10）：W 线处于旺季（2026-09-16–2027-04-30）可独立徒步；仅 Pingo-Zapata 步道关闭。入园须提前购票并持有每晚住宿确认预订。",
+    "statusSourceUrl": "https://parquetorresdelpaine.cl/boletin-informativo-temporada-2026-2027/",
+    "note": null
+  },
+  "access": {
+    "nearestCity": "Puerto Natales",
+    "nearestAirport": null,
+    "driveHoursFromCity": null,
+    "selfDriveOk": null,
+    "charterNeeded": null,
+    "note": "Punta Arenas 乘巴士/租车 3 小时（250 km）到 Puerto Natales；再从 Puerto Natales 乘巴士/租车约 2 小时（129 km）到 Laguna Amarga 入口，转穿梭巴士到 Las Torres 起点。 依据 Chile Travel《W Circuit》：“From there, drive or take a bus for 3 hours (250 km) to Puerto Natales”；“Drive 129 km along Route 9 and Y-150 to the Laguna Amarga entrance.…"
+  },
+  "logistics": {
+    "camps": [],
+    "resupplyPoints": null,
+    "waterSources": null,
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [],
+    "nearestHospital": null,
+    "rescueNote": "最近医疗点为 Puerto Natales；CONAF 页面另列 Cerro Castillo 医院/急诊（距主入口 54 km，全年）及 Puerto Natales 医院（80–140 km）。园内须在 ranger 站登记，Paso 与 Perros 营地还须登记离开。",
+    "satelliteRequired": false,
+    "signalCoverage": "园内步道无手机信号与网络，连续数日失联。"
+  },
+  "experience": {
+    "highlights": [
+      "百内塔（Las Torres）三塔日出",
+      "格雷冰川与格雷湖",
+      "法国谷（Valle del Francés）",
+      "Cuernos 角峰与 Pehoé 湖",
+      "巴塔哥尼亚的强风与变幻天气本身"
+    ],
+    "photographySpots": [
+      "百内塔日出观景台",
+      "格雷冰川观景台",
+      "法国谷英国观景台（Mirador Británico）",
+      "Pehoé 湖畔 Cuernos 角峰",
+      "Torres 营地夜空"
+    ],
+    "gearEssential": [
+      "防风硬壳（巴塔哥尼亚的风是主要风险）",
+      "防水外层与防水裤",
+      "保暖层（抓绒 / 薄羽绒）",
+      "登山鞋（碎石与湿滑木栈道）",
+      "登山杖",
+      "头灯与备用电池",
+      "睡袋（住营地时）",
+      "防晒与墨镜（臭氧层薄、风大）",
+      "急救包"
+    ],
+    "suitableFor": [
+      "有 4 天以上重装经验者",
+      "能接受强风与连续阴雨、行程可能被天气打断的人",
+      "想一次看全冰川与花岗岩塔的摄影者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Tarifas y horarios 2026",
+        "url": "https://parquetorresdelpaine.cl/tarifas-y-horarios-2026/",
+        "site": "Parque Nacional Torres del Paine",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Sistema de Reservas",
+        "url": "https://parquetorresdelpaine.cl/sistema-de-reservas/",
+        "site": "Parque Nacional Torres del Paine",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Boletín Informativo Temporada 2026-2027",
+        "url": "https://parquetorresdelpaine.cl/boletin-informativo-temporada-2026-2027/",
+        "site": "Parque Nacional Torres del Paine",
+        "type": "官方公告",
+        "publishedAt": "2026-11-10",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "English version - Boletín PNTP 2026-2027 (PDF)",
+        "url": "https://parquetorresdelpaine.cl/wp-content/uploads/2026/11/English-version-boletin-pntp-2026-2027-3-reduced.pdf",
+        "site": "Parque Nacional Torres del Paine",
+        "type": "官方公告",
+        "publishedAt": "2026-11-10",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Recomendaciones para su viaje 2026",
+        "url": "https://parquetorresdelpaine.cl/recomendaciones-para-su-viaje-2026/",
+        "site": "Parque Nacional Torres del Paine",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "W Circuit",
+        "url": "https://chile.travel/en/attractions/w-circuit/",
+        "site": "Chile Travel (official tourism website)",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Parque Nacional Torres del Paine",
+        "url": "https://www.conaf.cl/parques/parque-nacional-torres-del-paine/",
+        "site": "CONAF",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "园方 2026-2027 季公报确认旺季可独立徒步、仅 Pingo-Zapata 步道关闭。W 线总里程与累计爬升官网未公布，本站里程取自己采集的 OSM 轨迹实测值，故标为低置信。住宿必须经 Las Torres 与 Vértice 两家特许经营商预订。",
+    "crowdLevel": "many",
+    "crowdNote": "旺季山屋与营地容量有限，热门日期需提前数月预订；无预订者不得进山。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.distanceKm": "low",
+      "intensity.totalAscentM": "low"
+    },
+    "needsReview": false
+  }
+}

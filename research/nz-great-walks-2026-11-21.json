@@ -1,0 +1,810 @@
+{
+  "routes": [
+    {
+      "id": "routeburn-track",
+      "name": "路特本步道",
+      "aliases": ["Routeburn Track"],
+      "location": {
+        "province": "新西兰",
+        "area": "南岛·峡湾国家公园 / 阿斯帕林山国家公园（Otago / Fiordland）",
+        "startPoint": "Routeburn Shelter（Glenorchy 一侧）",
+        "endPoint": "The Divide Shelter（Milford Road 一侧）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "穿越南阿尔卑斯山脊，连接阿斯帕林山与峡湾国家公园的高山步道。"
+      },
+      "intensity": {
+        "distanceKm": 33.1,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 2,
+        "daysMax": 4,
+        "maxAltitudeM": 1255,
+        "difficulty": 3,
+        "difficultyRationale": "33.1 km、通常3天2晚，翻越1,255 m Harris Saddle；陡峭湿滑，冬季雪崩与渡河风险高。",
+        "acclimatizationDays": null
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 9.8,
+          "ascentM": null,
+          "campName": "Routeburn Falls Hut",
+          "note": "Routeburn Shelter→Routeburn Flats→Falls Hut；约2.5–4小时"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": 1255,
+          "distanceKm": 11.3,
+          "ascentM": null,
+          "campName": "Lake Mackenzie Hut",
+          "note": "翻越 Harris Saddle/Tarahaka Whakatipu（全线最高点），经 Hollyford Face"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 12,
+          "ascentM": null,
+          "campName": null,
+          "note": "经 Earland Falls（174 m）至 The Divide；可加走 Key Summit"
+        }
+      ],
+      "season": {
+        "bestMonths": [1, 2, 3],
+        "okMonths": [11, 12, 4],
+        "closedMonths": [],
+        "note": "Great Walks 季 11/1–4/30；5–10 月仍开放但设施缩减、桥梁拆除、雪崩风险，需 alpine 技能；雪崩风险可延至12月。"
+      },
+      "permit": {
+        "required": true,
+        "types": ["Great Walk 住宿预订（hut/campsite）"],
+        "how": "在 bookings.doc.govt.nz 预订；2026/27 住期（2026-07-01–2027-06-30）于 2026-05-15 09:30 开放，旺季床位常提前售罄。",
+        "requirements": [
+          {
+            "name": "Great Walk 旺季住宿预订",
+            "mandatory": true,
+            "free": true,
+            "cost": "旺季 hut 成人 NZ$88（国际游客 NZ$132）/人/晚；营地 NZ$28（国际游客 NZ$42）",
+            "where": "bookings.doc.govt.nz",
+            "leadTime": "2026-05-15 09:30 开放；旺季建议开放日预订",
+            "materials": "行程日期、人数；入住时核对预订确认与证件",
+            "ageLimit": "5–17 岁儿童半价；0–4 岁免费",
+            "note": "无有效预订可能被罚款或拒绝入住。",
+            "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/routeburn-track/fees-and-bookings/"
+          },
+          {
+            "name": "Backcountry Hut Ticket/Pass（仅非旺季）",
+            "mandatory": false,
+            "free": false,
+            "cost": "5–6月 hut NZ$35；7–10月 NZ$30；营地 NZ$10",
+            "where": "DOC visitor centre 或线上购买",
+            "leadTime": null,
+            "materials": null,
+            "ageLimit": null,
+            "note": "5/1–10/31 不需预订，先到先得；Great Walk 季 Backcountry Hut Pass 不适用。",
+            "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/routeburn-track/"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "status": "open",
+        "statusNote": "2026/27 Great Walks 季（2026-11-01–2027-04-30）正常开放，住宿预订已开放；冬季非 Great Walk 但步道未封闭。",
+        "statusSourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/routeburn-track/fees-and-bookings/",
+        "note": "与 Milford Track 不同：Routeburn 可双向行走、两端公路可达、允许露营、通常3天2晚；Milford 仅单向、4天3晚、禁止露营且两端需船接驳，hut 旺季 NZ$106/国际游客 NZ$152。"
+      },
+      "access": {
+        "nearestCity": "Queenstown / Te Anau",
+        "nearestAirport": null,
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": true,
+        "note": "Routeburn Shelter 距 Glenorchy 25 km（部分碎石路），The Divide 距 Te Anau 85 km；两端相距 325 km，需在两端安排 shuttle 或车辆接驳；勿摸黑行走。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Routeburn Falls Hut",
+            "altitudeM": null,
+            "water": "hut 内冷水；冬季室内供水关闭，取室外水箱或溪流",
+            "condition": "48床；床垫、烹饪设施（含燃料）、冲水厕所、太阳能灯、ranger；无淋浴/被褥/餐具",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Lake Mackenzie Hut",
+            "altitudeM": null,
+            "water": "hut 内冷水；冬季室内供水关闭，取室外水箱或溪流",
+            "condition": "50床；床垫、烹饪设施（含燃料）、冲水厕所、太阳能灯、ranger；无淋浴/被褥/餐具",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": [],
+        "waterSources": "hut 与营地有冷水；溪流、瀑布可补水，需处理；冬季室内供水关闭。",
+        "lightPackPossible": true,
+        "note": "3 huts/2 campsites；典型3天2晚住 Falls + Mackenzie；也可住 Flats 调整为4天。营地不能使用 hut 设施。"
+      },
+      "safety": {
+        "escapeRoutes": ["Routeburn Shelter（Routeburn Road）", "The Divide Shelter（Milford Road）"],
+        "nearestHospital": null,
+        "rescueNote": "全线无手机信号；DOC 装备清单建议携带 distress beacon/PLB，救援需依靠信号设备或同行者。",
+        "satelliteRequired": false,
+        "signalCoverage": "无手机信号（DOC 明示）。",
+        "note": "陡峭湿滑、渡河与雪崩风险；暴雨后溪流暴涨，不要强行过河；5–10月桥梁可能拆除、设施缩减。"
+      },
+      "experience": {
+        "highlights": [
+          "Harris Saddle/Tarahaka Whakatipu 高山垭口（1,255 m）",
+          "Lake Harris 与 Hollyford Face 全景",
+          "Earland Falls（174 m）瀑布",
+          "Key Summit 高山湿地",
+          "毛榉林与冰蚀谷"
+        ],
+        "photographySpots": [
+          "Harris Saddle 与 Lake Harris",
+          "Hollyford Face 观景段",
+          "Earland Falls",
+          "Key Summit",
+          "Lake Mackenzie 晨雾"
+        ],
+        "gearEssential": [
+          "防水外套与防水裤",
+          "3–4季睡袋",
+          "登山鞋",
+          "头灯与备用电池",
+          "急救包",
+          "地图与指南针",
+          "PLB/distress beacon",
+          "餐具与炊具（hut 不提供）",
+          "防晒与防沙蝇"
+        ],
+        "suitableFor": [
+          "有2–3天徒步经验的独立行者",
+          "想体验 Great Walk hut 的背包客",
+          "摄影爱好者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Routeburn Track",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/routeburn-track/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Fees and bookings – Routeburn Track",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/routeburn-track/fees-and-bookings/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Description – Routeburn Track",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/routeburn-track/description/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Getting there – Routeburn Track",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/routeburn-track/getting-there/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Routeburn Flats Hut",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/huts/routeburn-flats-hut/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Routeburn Falls Hut",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/mount-aspiring-national-park/things-to-do/huts/routeburn-falls-hut/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Lake Mackenzie Hut",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/huts/lake-mackenzie-hut/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Compare Great Walks",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/things-to-do/walking-and-tramping/great-walks/compare-great-walks/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Ready, set, naturing: DOC Great Walk, hut and campsite bookings open from 12 May",
+            "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/ready-set-naturing-doc-great-walk-hut-and-campsite-bookings-open-from-12-may/",
+            "site": "DOC（新西兰环保部）",
+            "type": "官方公告",
+            "publishedAt": "2026-03-26",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Routeburn Track brochure (PDF)",
+            "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/southland/routeburn-track-brochure.pdf",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Milford Track",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "DOC 2026/27 季正常开放；旺季 hut/campsite 必须预订，三间 hut 共118床、两处营地。33.1 km、最高点 Harris Saddle 1,255 m，典型3天2晚；与 Milford Track 的单向、禁露营、船接驳模式不同。主要风险为陡峭湿滑、渡河与雪崩；全线无手机信号，5–10月设施缩减。",
+        "crowdLevel": "many",
+        "crowdNote": "DOC 称2025/26夏季 Milford、Abel Tasman 入住率约95%、Kepler 约91%；Routeburn 未单独公布，旺季床位仍需开放日抢订。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "needsReview": false
+      }
+    },
+    {
+      "id": "kepler-track",
+      "name": "开普勒步道",
+      "aliases": ["Kepler Track"],
+      "location": {
+        "province": "新西兰",
+        "area": "南岛·峡湾国家公园（Lake Te Anau / Lake Manapouri）",
+        "startPoint": "Kepler Track carpark（Te Anau 以西 5 km）",
+        "endPoint": "Kepler Track carpark（同一地点，环线）"
+      },
+      "trail": {
+        "type": "环线",
+        "summary": "环绕蒂阿瑙湖与马纳普里湖的环线，登 Luxmore 山脊俯瞰峡湾。"
+      },
+      "intensity": {
+        "distanceKm": 60.1,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 3,
+        "daysMax": 4,
+        "maxAltitudeM": 1472,
+        "difficulty": 3,
+        "difficultyRationale": "60.1 km 环线、通常4天3晚，Luxmore 段暴露且无可靠水源；天气变化快，冬季雪崩。",
+        "acclimatizationDays": null
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 1085,
+          "maxAltM": 1085,
+          "distanceKm": 13.8,
+          "ascentM": null,
+          "campName": "Luxmore Hut",
+          "note": "Kepler carpark→Brod Bay→Luxmore Hut；爬出林线，约5–6小时"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": 1472,
+          "distanceKm": 14.6,
+          "ascentM": null,
+          "campName": "Iris Burn Hut",
+          "note": "可加登 Mount Luxmore（1,472 m，约30分钟）；alpine 段无可靠水源，出发前在 Luxmore 补水"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 16.2,
+          "ascentM": null,
+          "campName": "Moturau Hut",
+          "note": "下至 Lake Manapouri 湖畔，约5–6小时"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 15.5,
+          "ascentM": null,
+          "campName": null,
+          "note": "Moturau→Rainbow Reach（6 km）→carpark（9.5 km）；可在 Rainbow Reach 搭 shuttle"
+        }
+      ],
+      "season": {
+        "bestMonths": [1, 2, 3],
+        "okMonths": [11, 12, 4],
+        "closedMonths": [],
+        "note": "Great Walks 季 10/27–4/30；5–10 月非 Great Walk，Luxmore 仍需预订，其余先到先得；冬季雪崩频繁。"
+      },
+      "permit": {
+        "required": true,
+        "types": ["Great Walk 住宿预订（hut/campsite）", "Luxmore Hut 冬季预订"],
+        "how": "2026/27 住期于 2026-05-19 09:30 开放；旺季必须按行程预订对应 hut/campsite，Luxmore 冬季也需预订。",
+        "requirements": [
+          {
+            "name": "Great Walk 旺季住宿预订",
+            "mandatory": true,
+            "free": true,
+            "cost": "旺季 hut 成人 NZ$88（国际游客 NZ$132）/人/晚；营地 NZ$28（国际游客 NZ$42）",
+            "where": "bookings.doc.govt.nz",
+            "leadTime": "2026-05-19 09:30 开放；DOC 建议尽早预订",
+            "materials": "行程日期、人数；入住时核对预订确认与证件",
+            "ageLimit": "5–17 岁儿童半价；0–4 岁免费",
+            "note": "DOC 称2025/26夏季 Kepler 入住率约91%，旺季应尽早预订。",
+            "sourceUrl": "https://www.doc.govt.nz/keplertrack"
+          },
+          {
+            "name": "Luxmore Hut 冬季预订",
+            "mandatory": true,
+            "free": false,
+            "cost": "NZ$35/人/晚（5/1–10/26）",
+            "where": "bookings.doc.govt.nz",
+            "leadTime": null,
+            "materials": null,
+            "ageLimit": "5–17 岁儿童 NZ$17.50；0–4 岁免费",
+            "note": "冬季 Luxmore 必须预订；Iris Burn、Moturau、Brod Bay 先到先得。",
+            "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/huts/luxmore-hut/"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "status": "open",
+        "statusNote": "2026/27 Great Walks 季（2026-10-27–2027-04-30）正常开放，住宿预订已开放。",
+        "statusSourceUrl": "https://www.doc.govt.nz/keplertrack",
+        "note": "限流=床位/营地容量+强制预订，DOC 未公布单独配额；三 hut 共144床、两营地。2025/26夏季入住率约91%。"
+      },
+      "access": {
+        "nearestCity": "Te Anau",
+        "nearestAirport": null,
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Kepler carpark 距 Te Anau 5 km；旺季有每日 shuttle，也可乘船至 Brod Bay；Rainbow Reach 距 Te Anau 12 km。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Luxmore Hut",
+            "altitudeM": 1085,
+            "water": "hut 内冷水；出发前装满，次日 alpine 段无可靠水源",
+            "condition": "54床；床垫、烹饪设施（含燃料）、冲水厕所、太阳能灯、ranger；无淋浴/被褥/餐具",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Iris Burn Hut",
+            "altitudeM": null,
+            "water": "hut 内冷水；冬季室内供水关闭，取室外水箱或溪流",
+            "condition": "50床；床垫、烹饪设施（含燃料）、冲水厕所、太阳能灯、ranger；无淋浴/被褥/餐具",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Moturau Hut",
+            "altitudeM": null,
+            "water": "hut 内冷水；紧邻 Lake Manapouri",
+            "condition": "40床；床垫、烹饪设施（含燃料）、冲水厕所、太阳能灯、ranger；无淋浴/被褥/餐具",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": [],
+        "waterSources": "Luxmore 出发前装满水；Luxmore→Iris Burn alpine 段无可靠水源；hut 有冷水。",
+        "lightPackPossible": true,
+        "note": "3 huts/2 campsites（Brod Bay、Iris Burn）；禁止在 Forest Burn/Hanging Valley shelters 过夜。"
+      },
+      "safety": {
+        "escapeRoutes": ["Kepler Track carpark", "Rainbow Reach car park", "Brod Bay（季节性船运）"],
+        "nearestHospital": null,
+        "rescueNote": "DOC 装备清单建议携带 distress beacon/PLB；Luxmore 段天气变化快，遇险应退回 hut 或下撤。",
+        "satelliteRequired": false,
+        "signalCoverage": null,
+        "note": "Luxmore→Iris Burn 暴露，无可靠水源；冬季雪崩路径多，DOC 可关闭 alpine 段；kea 会破坏帐篷与装备。"
+      },
+      "experience": {
+        "highlights": [
+          "Luxmore 山脊与 Mount Luxmore（1,472 m）全景",
+          "Lake Te Anau 与 Murchison 山脉",
+          "Iris Burn 谷与瀑布",
+          "Lake Manapouri 湖畔 Moturau Hut",
+          "Brod Bay 毛榉林湖岸"
+        ],
+        "photographySpots": [
+          "Luxmore 山脊日出/日落",
+          "Mount Luxmore 山顶",
+          "Iris Burn 山谷",
+          "Moturau Hut 湖岸",
+          "Rainbow Reach 湿地"
+        ],
+        "gearEssential": [
+          "防水外套与防水裤",
+          "3–4季睡袋",
+          "登山鞋",
+          "头灯与备用电池",
+          "急救包",
+          "地图与指南针",
+          "PLB/distress beacon",
+          "餐具与炊具（hut 不提供）",
+          "防晒与防沙蝇"
+        ],
+        "suitableFor": [
+          "有3–4天徒步经验者",
+          "能应对暴露 alpine 地形的行者",
+          "摄影爱好者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Kepler Track",
+            "url": "https://www.doc.govt.nz/keplertrack",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Luxmore Hut",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/huts/luxmore-hut/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Iris Burn Hut",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/huts/iris-burn-hut/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Moturau Hut",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/huts/moturau-hut/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Compare Great Walks",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/things-to-do/walking-and-tramping/great-walks/compare-great-walks/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Ready, set, naturing: DOC Great Walk, hut and campsite bookings open from 12 May",
+            "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/ready-set-naturing-doc-great-walk-hut-and-campsite-bookings-open-from-12-may/",
+            "site": "DOC（新西兰环保部）",
+            "type": "官方公告",
+            "publishedAt": "2026-03-26",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Kepler Track brochure (PDF)",
+            "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/southland/great-walks-kepler-track-brochure.pdf",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Great Walks pricing",
+            "url": "https://www.doc.govt.nz/about-us/our-role/managing-conservation/recreation-management/great-walks-management/pricing/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "DOC 2026/27 季（10/27–4/30）开放；60.1 km 环线、典型4天3晚，三间 hut 共144床、两处营地。限流通过强制预订与床位/营地容量实现，DOC 称2025/26夏季入住率约91%。alpine 段暴露、无可靠水源，冬季雪崩频繁。",
+        "crowdLevel": "many",
+        "crowdNote": "DOC 公布2025/26夏季 Kepler 入住率约91%；12月第一个周六的 Kepler Challenge 期间步道拥挤。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "needsReview": false
+      }
+    },
+    {
+      "id": "tongariro-northern-circuit",
+      "name": "汤加里罗北环线",
+      "aliases": ["Tongariro Northern Circuit"],
+      "location": {
+        "province": "新西兰",
+        "area": "北岛·汤加里罗国家公园（Central North Island）",
+        "startPoint": "Mangatepopo Carpark",
+        "endPoint": "Whakapapa Village"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "穿越汤加里罗火山高原，2026/27 因火情改为单程穿越。"
+      },
+      "intensity": {
+        "distanceKm": 35.5,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 3,
+        "daysMax": 4,
+        "maxAltitudeM": 1886,
+        "difficulty": 4,
+        "difficultyRationale": "35.5 km 火山高原穿越，Red Crater 1,886 m，翡翠湖下坡400 m碎石陡降；冬季需冰雪装备。",
+        "acclimatizationDays": null
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 1190,
+          "maxAltM": 1190,
+          "distanceKm": 1.7,
+          "ascentM": null,
+          "campName": "Mangatepopo Hut",
+          "note": "Mangatepopo Carpark→hut 1.7 km（25分钟）；各段相加37.2 km（含此接入段），DOC 公布总长35.5 km"
+        },
+        {
+          "day": 2,
+          "campAltM": 1360,
+          "maxAltM": 1886,
+          "distanceKm": 12,
+          "ascentM": null,
+          "campName": "Oturere Hut",
+          "note": "经 Mangatepopo Saddle、Red Crater（1,886 m）、Emerald Lakes；下坡400 m碎石陡降"
+        },
+        {
+          "day": 3,
+          "campAltM": 1150,
+          "maxAltM": null,
+          "distanceKm": 8.1,
+          "ascentM": null,
+          "campName": "Waihohonu Hut",
+          "note": "Oturere→Waihohonu，火山砾石地，约3小时"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 15.4,
+          "ascentM": null,
+          "campName": null,
+          "note": "经 Tama Saddle/Tama Lakes 至 Whakapapa Village；终点交通需提前安排"
+        }
+      ],
+      "season": {
+        "bestMonths": [12, 1, 2, 3],
+        "okMonths": [11, 4],
+        "closedMonths": [],
+        "note": "Great Walks 季 10/23–4/30；5–10 月仍可走但非 Great Walk，需冰爪/冰镐/雪崩三件套，7–10 月雪崩风险最高。"
+      },
+      "permit": {
+        "required": true,
+        "types": ["Great Walk 住宿预订（hut/campsite）"],
+        "how": "2026/27 住期于 2026-05-21 09:30 开放；hut/campsite 全年需预订，热门日期提前售罄。",
+        "requirements": [
+          {
+            "name": "Great Walk 住宿预订",
+            "mandatory": true,
+            "free": true,
+            "cost": "旺季 hut 成人 NZ$44（国际游客 NZ$66）/人/晚；营地 NZ$19（国际游客 NZ$28）",
+            "where": "bookings.doc.govt.nz",
+            "leadTime": "2026-05-21 09:30 开放；全年需预订",
+            "materials": "行程日期、人数；入住时核对预订确认与证件",
+            "ageLimit": "5–17 岁儿童半价；0–4 岁免费",
+            "note": "持 TNC hut/campsite 预订无需另订 Tongariro Alpine Crossing；日间穿越者需要。",
+            "sourceUrl": "https://www.doc.govt.nz/tongarironortherncircuit"
+          },
+          {
+            "name": "冬季 alpine 装备与经验",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": null,
+            "leadTime": null,
+            "materials": "冰爪、冰镐、雪崩收发器/探杆/雪铲、PLB、额外2天食物、炉具",
+            "ageLimit": null,
+            "note": "5–10月非 Great Walk，设施缩减、无 ranger、无燃气；7–10月雪崩风险最高。",
+            "sourceUrl": "https://www.doc.govt.nz/tongarironortherncircuit"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": null,
+        "status": "advisory",
+        "statusNote": "2026/27 季开放，但 2025 年火情导致 Whakapapa Village–Mangatepopo Hut 段关闭，路线改为 Mangatepopo Carpark→Whakapapa Village 的 35.5 km 单程穿越；Oturere 新 28 床 hut 启用。",
+        "statusSourceUrl": "https://www.doc.govt.nz/tongarironortherncircuit",
+        "note": "2025年火情导致 Whakapapa Village–Mangatepopo Hut 9.4 km 段关闭；2026/27 路线为 Mangatepopo Carpark→Whakapapa Village 的35.5 km 单程“弧线”，非完整环线；Oturere 新28床 hut 于2026年10月启用。对比页仍写43 km 环线，已过时。"
+      },
+      "access": {
+        "nearestCity": "Whakapapa Village / National Park Village",
+        "nearestAirport": null,
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": true,
+        "note": "2026/27 为单程：起点 Mangatepopo Carpark，终点 Whakapapa Village。旺季 Mangatepopo 停车场限停4小时，建议停 Whakapapa Village 并乘 shuttle；Waimarino（National Park Village）火车站/巴士站距 Whakapapa 15 km。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Mangatepopo Hut",
+            "altitudeM": 1190,
+            "water": "hut 内冷水；冬季室内供水关闭，取室外水箱或溪流",
+            "condition": "20床；床垫、旺季燃气烹饪、冲水厕所、ranger；无淋浴/被褥/餐具",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Oturere Hut",
+            "altitudeM": 1360,
+            "water": "hut 内冷水；冬季室内供水关闭，取室外水箱或溪流",
+            "condition": "28床新 hut（2026年10月启用；旧页面仍写26床），另有露营棚；旺季燃气、冲水厕所、ranger",
+            "hasLodge": true
+          },
+          {
+            "day": 3,
+            "name": "Waihohonu Hut",
+            "altitudeM": 1150,
+            "water": "hut 内冷水；冬季室内供水关闭，取室外水箱或溪流",
+            "condition": "28床；床垫、木炉、旺季燃气烹饪、冲水厕所、ranger；无淋浴/被褥/餐具",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": [],
+        "waterSources": "hut 与营地有冷水；冬季室内供水可能关闭，取室外水箱或溪流，建议处理后再饮。",
+        "lightPackPossible": true,
+        "note": "3 huts 均有邻近营地；禁止在步道500 m内露营；Oturere 为2026年10月启用的28床新 hut。"
+      },
+      "safety": {
+        "escapeRoutes": ["Mangatepopo Carpark", "Whakapapa Village", "Ketetahi Road（经 Tongariro Alpine Crossing）"],
+        "nearestHospital": null,
+        "rescueNote": "大部分路段手机信号尚可，Waihohonu Hut 一带无/极弱；携带 PLB，并告知他人行程。",
+        "satelliteRequired": false,
+        "signalCoverage": "大部分路段尚可，Waihohonu Hut 附近无或极弱。",
+        "note": "活火山地貌，注意火山喷发与落石；Red Crater 碎石坡易滑；Emerald Lakes→Oturere 有400 m陡降；禁止无人机。"
+      },
+      "experience": {
+        "highlights": [
+          "Emerald Lakes 翡翠湖",
+          "Red Crater（1,886 m）与火山地貌",
+          "Blue Lake",
+          "Tama Lakes",
+          "活跃火山景观与高山草甸"
+        ],
+        "photographySpots": [
+          "Red Crater 俯瞰 Emerald Lakes",
+          "Emerald Lakes 湖畔",
+          "Blue Lake",
+          "Tama Lakes",
+          "Whakapapa 日落"
+        ],
+        "gearEssential": [
+          "防水外套与防水裤",
+          "保暖层",
+          "登山鞋",
+          "头灯与备用电池",
+          "急救包",
+          "餐具与炊具（hut 不提供）",
+          "防晒与墨镜",
+          "PLB/distress beacon",
+          "冬季：冰爪、冰镐、雪崩三件套"
+        ],
+        "suitableFor": [
+          "有 alpine/火山地形经验的强健徒步者",
+          "想体验火山地貌的摄影者",
+          "能每天行走6–8小时的背包客"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Tongariro Northern Circuit",
+            "url": "https://www.doc.govt.nz/tongarironortherncircuit",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mangatepopo Hut",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/huts/mangatepopo-hut/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Oturere Hut",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/huts/oturere-hut/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Waihohonu Hut",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/huts/waihohonu-hut/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "New hut, updated route for Tongariro Northern Circuit walkers",
+            "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/new-hut-updated-route-for-tongariro-northern-circuit-walkers/",
+            "site": "DOC（新西兰环保部）",
+            "type": "官方公告",
+            "publishedAt": "2026-05-18",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Ready, set, naturing: DOC Great Walk, hut and campsite bookings open from 12 May",
+            "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/ready-set-naturing-doc-great-walk-hut-and-campsite-bookings-open-from-12-may/",
+            "site": "DOC（新西兰环保部）",
+            "type": "官方公告",
+            "publishedAt": "2026-03-26",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Description – Tongariro Alpine Crossing",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/tracks/tongariro-alpine-crossing/description",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Compare Great Walks",
+            "url": "https://www.doc.govt.nz/parks-and-recreation/things-to-do/walking-and-tramping/great-walks/compare-great-walks/",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Tongariro Northern Circuit brochure (PDF)",
+            "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/tongariro-taupo/tongariro-circuit-brochure.pdf",
+            "site": "DOC（新西兰环保部）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Tongariro Alpine Crossing shuttles",
+            "url": "https://www.visitruapehu.com/see-and-do/tongariro-alpine-crossing-shuttles",
+            "site": "Visit Ruapehu（Ruapehu 旅游局）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "2026/27 季恢复 Great Walk 资格，Oturere 新28床 hut 启用；但因2025年火情，Whakapapa Village–Mangatepopo Hut 段关闭，路线改为 Mangatepopo Carpark→Whakapapa Village 的35.5 km 单程穿越，不再完整环线。DOC 对比页仍写43 km 环线，信息滞后，应以主页面和2026-05-18新闻稿为准。冬季需冰爪/冰镐/雪崩装备，7–10月雪崩风险最高。",
+        "crowdLevel": "packed",
+        "crowdNote": "与 Tongariro Alpine Crossing 日间步道重叠，夏季日间人流叠加；2026/27 改为单程后仍为热门路线。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "medium",
+        "needsReview": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,1339 @@
+{
+  "routes": [
+    {
+      "id": "torres-del-paine-w",
+      "name": "百内国家公园 W 线",
+      "aliases": [
+        "Torres del Paine W Trek",
+        "Circuit W",
+        "La Ruta del W",
+        "Ruta W",
+        "W 线"
+      ],
+      "location": {
+        "province": "智利",
+        "area": "麦哲伦-智利南极大区·纳塔莱斯港以北（Torres del Paine 国家公园）",
+        "startPoint": "Refugio Paine Grande（Pudeto 一侧）",
+        "endPoint": "Hotel Las Torres（Laguna Amarga 一侧）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "Paine Grande 出发，经 Grey 冰川与 Francés 谷，终点 Base Torres 的经典线路"
+      },
+      "intensity": {
+        "distanceKm": 79.7,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 3,
+        "daysMax": 5,
+        "maxAltitudeM": null,
+        "difficulty": 4,
+        "difficultyRationale": "官方分段多标 media，Británico 与 Base Torres 冰碛段标 exigente；日行 7–19 km 负重",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 11.0,
+          "ascentM": null,
+          "campName": "Refugio Grey",
+          "note": "官方分段 Paine Grande–Grey 11 km / 3.5h / media；含 Grey 冰川观景台支线"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 18.5,
+          "ascentM": null,
+          "campName": "Camping Italiano",
+          "note": "Grey→Paine Grande 11 km + Paine Grande→Italiano 7.5 km（2.5h / media）"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 12.8,
+          "ascentM": null,
+          "campName": "Camping Francés",
+          "note": "Italiano→Mirador Británico 往返 10.8 km（3h / exigente）+ Italiano→Francés 2 km"
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 18.6,
+          "ascentM": null,
+          "campName": "Hotel Las Torres / Central",
+          "note": "Francés→Los Cuernos 7 km（2+5）+ Los Cuernos→Hotel Las Torres 11.6 km（4.5h / media）"
+        },
+        {
+          "day": 5,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 18.8,
+          "ascentM": null,
+          "campName": "Hotel Las Torres（出园）",
+          "note": "Las Torres→Chileno 5 km→Guardería 3 km→Mirador Base Torres 1.4 km（exigente，冰碛）原路返回"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          11,
+          12,
+          1,
+          2,
+          3
+        ],
+        "okMonths": [
+          4,
+          9,
+          10
+        ],
+        "closedMonths": [],
+        "note": "旺季 2026-09-16 至 2027-04-30 可自导；2026-05-01 至 09-15 强制持证向导并需冬季装备。Cuernos、Serón 11-01 开、03-30 关；Francés 09-15 至 04-27、Central/Chileno 10-01 至 04-25。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "公园门票（Entrada）",
+          "园内 refugio/camping 预订",
+          "护林员站登记",
+          "冬季持证向导（05-01–09-15）"
+        ],
+        "how": "①至少提前 24 小时在 pasesparques.cl 购门票；②在 Las Torres 或 Vértice 预订全程 refugio/camping，无预订不得进入山区；③入园后在每个护林员站登记，Paso 与 Perros 还需登记离开。",
+        "requirements": [
+          {
+            "name": "公园门票 Entrada",
+            "mandatory": true,
+            "free": false,
+            "cost": "外国人单日 32,400、>2 天 48,500；13–17 岁 16,600/48,500；<12 岁免费（页面未标货币，按智利比索）",
+            "where": "pasesparques.cl（官方售票平台）",
+            "leadTime": "至少提前 24 小时",
+            "materials": "护照或身份证件",
+            "ageLimit": "12 岁以下免费",
+            "note": "门票与住宿预订是两道独立闸口",
+            "sourceUrl": "https://parquetorresdelpaine.cl/tarifas-y-horarios-2026/"
+          },
+          {
+            "name": "园内住宿预订（refugio/camping）",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "Las Torres（lastorres.com）、Vértice（vertice.travel）或认证旅行社",
+            "leadTime": "旺季建议提前数月",
+            "materials": null,
+            "ageLimit": null,
+            "note": "W 线与 O 环线必须持有园内指定山屋/营地确认预订，否则禁止进入山区",
+            "sourceUrl": "https://parquetorresdelpaine.cl/sistema-de-reservas/"
+          },
+          {
+            "name": "护林员站登记",
+            "mandatory": true,
+            "free": true,
+            "cost": null,
+            "where": "各 sector guardería",
+            "leadTime": "到达时",
+            "materials": "门票与住宿预订凭证",
+            "ageLimit": null,
+            "note": "Paso、Perros 营地还须登记离开",
+            "sourceUrl": "https://parquetorresdelpaine.cl/recomendaciones-para-su-viaje-2026/"
+          },
+          {
+            "name": "冬季持证向导",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "认证向导/旅行社",
+            "leadTime": null,
+            "materials": null,
+            "ageLimit": null,
+            "note": "仅 2026-05-01 至 09-15 强制；旺季（09-16 起）W 线可自导，公园保留恶劣天气强制向导的权利",
+            "sourceUrl": "https://parquetorresdelpaine.cl/wp-content/uploads/2026/11/English-version-boletin-pntp-2026-2027-3-reduced.pdf"
+          },
+          {
+            "name": "微型冰爪与登山杖",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "自备",
+            "leadTime": null,
+            "materials": null,
+            "ageLimit": null,
+            "note": "官方明确 Base Torres 与 W 线仍强制使用 microcrampons 与 bastones",
+            "sourceUrl": "https://parquetorresdelpaine.cl/"
+          },
+          {
+            "name": "指定营地宿营",
+            "mandatory": true,
+            "free": null,
+            "cost": null,
+            "where": null,
+            "leadTime": null,
+            "materials": null,
+            "ageLimit": null,
+            "note": "只允许在官方地图标注的营地宿营，其他任何地点宿营严格禁止；仅可在营地指定区域用非植物燃料炉具",
+            "sourceUrl": "https://parquetorresdelpaine.cl/actividades-reguladas-y-no-autorizadas/"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "2026-27 季（2026-09-16 至 2027-04-30）W 线开放且可自导，入园须持门票与园内住宿预订；O 环线 2026-11-01 开放。依据公园 2026-11-10 公报与 2026-11-21 抓取的官网。",
+        "statusSourceUrl": "https://parquetorresdelpaine.cl/boletin-informativo-temporada-2026-2027/",
+        "note": "CONAF 自营 Torres、Paso、Italiano 营地已永久关闭，山屋与营地由 Las Torres、Vértice 特许经营；冬季（05-01–09-15）强制向导。"
+      },
+      "access": {
+        "nearestCity": "Puerto Natales",
+        "nearestAirport": "Punta Arenas（智利南部主要机场，转公路至 Puerto Natales）",
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "Punta Arenas–Puerto Natales 250 km 铺装路，再 150 km Ruta 9 Norte 至公园；或 Y-290（Lago Porteño）80 km。巴士每日 7:30、14:30 自 Puerto Natales 发车（Laguna Amarga–Pudeto–administración），园内无加油站。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Refugio Grey",
+            "altitudeM": null,
+            "water": "营地水源，需自行处理",
+            "condition": "山屋床位与营地，特许经营",
+            "hasLodge": true
+          },
+          {
+            "day": 2,
+            "name": "Camping Italiano",
+            "altitudeM": null,
+            "water": "就近溪流",
+            "condition": "帐篷营地，须预订",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Camping Francés",
+            "altitudeM": null,
+            "water": "就近溪流",
+            "condition": "营地与 domos，须预订",
+            "hasLodge": true
+          },
+          {
+            "day": 4,
+            "name": "Hotel Las Torres / Central",
+            "altitudeM": null,
+            "water": "山屋供水",
+            "condition": "山屋与营地，须预订",
+            "hasLodge": true
+          }
+        ],
+        "resupplyPoints": [
+          "Refugio Paine Grande",
+          "Refugio Grey",
+          "Camping Francés / Los Cuernos",
+          "Hotel Las Torres"
+        ],
+        "waterSources": "营地与山屋就近有水源；CONAF 明确山区无处理饮用水，需自行过滤或煮沸",
+        "lightPackPossible": true,
+        "note": "山屋与特许营地提供床位、餐饮及小卖部；园内及周边无加油站；山区只有简易无处理厕所。"
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Paine Grande → Pudeto（巴士接驳撤出）",
+          "Los Cuernos → Hotel Las Torres 11.6 km",
+          "Italiano → Paine Grande 7.5 km",
+          "Chileno → Hotel Las Torres 5 km"
+        ],
+        "nearestHospital": "Hospital de Puerto Natales（80–140 km）；Cerro Castillo 医院全年开放，距主门 54 km",
+        "rescueNote": "园内应急无线电 VHF 143.800 MHz；手机仅 Villa Monzino（Movistar）有信号；CONAF 省办公室 +56 61 2411843、区域 +56 61 2238554。",
+        "satelliteRequired": false,
+        "signalCoverage": "W/O 内部步道无电话与网络信号；仅 Villa Monzino 有 Movistar 信号与公用电话",
+        "note": "严禁离开步道与夜间行走；河水过膝不得涉渡；巴塔哥尼亚天气突变，官方称多数致命事故发生在独自离径者身上。"
+      },
+      "experience": {
+        "highlights": [
+          "Grey 冰川与浮冰湖",
+          "Valle del Francés 三面环山",
+          "Base Torres 三塔日出",
+          "巴塔哥尼亚荒原与冰川湖"
+        ],
+        "photographySpots": [
+          "Mirador Base Torres",
+          "Mirador Británico",
+          "Lago Grey 冰川观景台",
+          "Paine Grande 湖畔日落"
+        ],
+        "gearEssential": [
+          "微型冰爪（官方强制）",
+          "登山杖（官方强制）",
+          "防风防水三层着装",
+          "高帮登山靴",
+          "头灯",
+          "滤水器或净水药片"
+        ],
+        "suitableFor": [
+          "有 3–5 天负重经验者",
+          "希望住山屋/营地轻装者",
+          "冰川与高山摄影爱好者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Boletín informativo temporada 2026–2027",
+            "url": "https://parquetorresdelpaine.cl/boletin-informativo-temporada-2026-2027/",
+            "site": "parquetorresdelpaine.cl（官方园区站）",
+            "type": "官方公告",
+            "publishedAt": "2026-11-10",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "English version – Boletín PNTP 2026–2027 (PDF)",
+            "url": "https://parquetorresdelpaine.cl/wp-content/uploads/2026/11/English-version-boletin-pntp-2026-2027-3-reduced.pdf",
+            "site": "parquetorresdelpaine.cl（官方园区站）",
+            "type": "官方公告",
+            "publishedAt": "2026-11-10",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Tarifas y horarios temporada 2026",
+            "url": "https://parquetorresdelpaine.cl/tarifas-y-horarios-2026/",
+            "site": "parquetorresdelpaine.cl（官方园区站）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Sistema de reservas – Ruta W y Circuito O",
+            "url": "https://parquetorresdelpaine.cl/sistema-de-reservas/",
+            "site": "parquetorresdelpaine.cl（官方园区站）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Parque Nacional Torres del Paine – 官方公园页（分段里程、救援、通信）",
+            "url": "https://www.conaf.cl/parque_nacionales/parque-nacional-torres-del-paine/",
+            "site": "CONAF（智利国家林业局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Actividades reguladas y no autorizadas",
+            "url": "https://parquetorresdelpaine.cl/actividades-reguladas-y-no-autorizadas/",
+            "site": "parquetorresdelpaine.cl（官方园区站）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Recomendaciones para su viaje 2026",
+            "url": "https://parquetorresdelpaine.cl/recomendaciones-para-su-viaje-2026/",
+            "site": "parquetorresdelpaine.cl（官方园区站）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "首页 IMPORTANTE（向导要求变更）",
+            "url": "https://parquetorresdelpaine.cl/",
+            "site": "parquetorresdelpaine.cl（官方园区站）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "门票、住宿预订、登记与向导要求均有官方页面原文可核；分段里程取自 CONAF 官方公园页，79.7 km 为各官方分段相加（含 Británico 往返）。爬升、下降与营地海拔官方未公布，故留空。2026-27 季运营商与营地开关日期以 2026-11-10 公报为准。",
+        "crowdLevel": "many",
+        "crowdNote": "W 线为园区最热门线路，旺季园内床位需提前数月预订；官方对热门步道设最晚出发时间。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "needsReview": true
+      }
+    },
+    {
+      "id": "john-muir-trail",
+      "name": "约翰缪尔步道",
+      "aliases": [
+        "John Muir Trail",
+        "JMT",
+        "约翰·缪尔径"
+      ],
+      "location": {
+        "province": "美国",
+        "area": "加州·内华达山脉（Yosemite Valley 至 Mount Whitney）",
+        "startPoint": "Happy Isles（Yosemite Valley）",
+        "endPoint": "Whitney Portal（Inyo National Forest）"
+      },
+      "trail": {
+        "type": "穿越",
+        "summary": "从优胜美地谷 Happy Isles 纵贯内华达山脉至 Whitney Portal，主线 211 英里"
+      },
+      "intensity": {
+        "distanceKm": 358.1,
+        "totalAscentM": null,
+        "totalDescentM": null,
+        "daysMin": 18,
+        "daysMax": 24,
+        "maxAltitudeM": 4421,
+        "difficulty": 5,
+        "difficultyRationale": "211 英里连续穿越，翻越 9 座垭口（最高 Forester 13,200 ft），终点 4,421 m",
+        "acclimatizationDays": 2
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 19.3,
+          "ascentM": null,
+          "campName": "Little Yosemite Valley 以外（约 mile 12）",
+          "note": "Happy Isles past LYV（Donohue Pass eligible）许可首夜不得扎 Little Yosemite Valley，须推进到 LYV 之外"
+        },
+        {
+          "day": 2,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 19.1,
+          "ascentM": null,
+          "campName": "Tuolumne Meadows",
+          "note": "经 Cathedral Lakes；商店、邮局与 YARTS 巴士；Hwy 120 四英里内禁露营"
+        },
+        {
+          "day": 3,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 9.8,
+          "ascentM": null,
+          "campName": "Lyell Canyon",
+          "note": null
+        },
+        {
+          "day": 4,
+          "campAltM": null,
+          "maxAltM": 3368,
+          "distanceKm": 20.9,
+          "ascentM": null,
+          "campName": "Thousand Island Lake",
+          "note": "翻 Donohue Pass 11,050 ft（3,368 m），Yosemite/Inyo 界"
+        },
+        {
+          "day": 5,
+          "campAltM": null,
+          "maxAltM": 3117,
+          "distanceKm": 22.5,
+          "ascentM": null,
+          "campName": "Reds Meadow",
+          "note": "经 Island Pass 10,225 ft；Reds Meadow 有商店与接驳"
+        },
+        {
+          "day": 6,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 17.7,
+          "ascentM": null,
+          "campName": "Duck Creek",
+          "note": null
+        },
+        {
+          "day": 7,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 10.5,
+          "ascentM": null,
+          "campName": "Tully Hole",
+          "note": null
+        },
+        {
+          "day": 8,
+          "campAltM": null,
+          "maxAltM": 3338,
+          "distanceKm": 20.1,
+          "ascentM": null,
+          "campName": "Vermilion Valley Resort",
+          "note": "翻 Silver Pass 10,950 ft；VVR 在 Quail Meadows 附近"
+        },
+        {
+          "day": 9,
+          "campAltM": null,
+          "maxAltM": 3322,
+          "distanceKm": 20.9,
+          "ascentM": null,
+          "campName": "Seldon Pass 南侧",
+          "note": "翻 Seldon Pass 10,900 ft"
+        },
+        {
+          "day": 10,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 12.9,
+          "ascentM": null,
+          "campName": "Muir Trail Ranch",
+          "note": "可邮寄补给（mile 108）"
+        },
+        {
+          "day": 11,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 20.9,
+          "ascentM": null,
+          "campName": "McClure Meadow",
+          "note": null
+        },
+        {
+          "day": 12,
+          "campAltM": null,
+          "maxAltM": 3644,
+          "distanceKm": 10.5,
+          "ascentM": null,
+          "campName": "Muir Pass 南侧",
+          "note": "翻 Muir Pass 11,955 ft"
+        },
+        {
+          "day": 13,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 12.1,
+          "ascentM": null,
+          "campName": "Bishop Pass 岔口",
+          "note": "岔路 10 mi 至 South Lake，可撤出补给"
+        },
+        {
+          "day": 14,
+          "campAltM": null,
+          "maxAltM": 3682,
+          "distanceKm": 23.3,
+          "ascentM": null,
+          "campName": "Mather Pass 南侧",
+          "note": "翻 Mather Pass 12,080 ft"
+        },
+        {
+          "day": 15,
+          "campAltM": null,
+          "maxAltM": 3688,
+          "distanceKm": 15.3,
+          "ascentM": null,
+          "campName": "Pinchot Pass 南侧",
+          "note": "翻 Pinchot Pass 12,100 ft"
+        },
+        {
+          "day": 16,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 12.1,
+          "ascentM": null,
+          "campName": "Woods Creek",
+          "note": null
+        },
+        {
+          "day": 17,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 14.5,
+          "ascentM": null,
+          "campName": "Rae Lakes",
+          "note": "经 Woods Creek 吊桥"
+        },
+        {
+          "day": 18,
+          "campAltM": null,
+          "maxAltM": 4023,
+          "distanceKm": 18.5,
+          "ascentM": null,
+          "campName": "Forester Pass 南侧",
+          "note": "翻 Forester Pass 13,200 ft（全程最高垭口）"
+        },
+        {
+          "day": 19,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 12.9,
+          "ascentM": null,
+          "campName": "Wallace Creek",
+          "note": null
+        },
+        {
+          "day": 20,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 12.9,
+          "ascentM": null,
+          "campName": "Crabtree",
+          "note": "Whitney 前最后常规营地，需 wag bag"
+        },
+        {
+          "day": 21,
+          "campAltM": 2550,
+          "maxAltM": 4421,
+          "distanceKm": 31.4,
+          "ascentM": null,
+          "campName": "Whitney Portal（出山）",
+          "note": "经 Trail Crest 13,600 ft 登顶 Mt Whitney 14,505 ft 后下降 8.5 mi"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          6,
+          10
+        ],
+        "closedMonths": [],
+        "note": "高垭口通常 7 月至 9 月底无雪（Inyo 官方表述）；6 月与 10 月需冰爪/冰镐与冬季经验；11 月至次年 4 月为冬季技术路线，多数公路与服务关闭。配额季 05-01 至 11-01。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Yosemite Wilderness Permit（南向）",
+          "Inyo Wilderness Permit / Mt. Whitney Lottery（北向）",
+          "Donohue Pass 出口配额",
+          "Trail Crest 出口配额",
+          "Half Dome 加购许可（可选）"
+        ],
+        "how": "南向（Yosemite 起）：在 recreation.gov 申请 Yosemite Wilderness Permit，trailhead 只能选 Happy Isles past LYV 或 Lyell Canyon（均须 Donohue Pass eligible）；60% 名额提前 24 周抽签、40% 提前 7 天。北向（Whitney Portal 起）：参加 Inyo 的 Mt. Whitney Lottery，2/1–3/1 在 recreation.gov/permits/445860 申请、3/15 出结果、4/21 21:00 PT 前付 $15/人，4/22 07:00 PT 起剩余名额先到先得。",
+        "requirements": [
+          {
+            "name": "Yosemite Wilderness Permit（南向全程）",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "recreation.gov；Yosemite wilderness center 领取",
+            "leadTime": "60% 提前 24 周抽签、40% 提前 7 天",
+            "materials": "行程、入口 trailhead、出口日期",
+            "ageLimit": null,
+            "note": "连续走 JMT 只需这一张，全程有效，不需 Whitney stamp 或其他国家森林/公园许可；唯二入口为 Happy Isles past LYV 与 Lyell Canyon",
+            "sourceUrl": "https://www.nps.gov/yose/planyourvisit/jmt.htm"
+          },
+          {
+            "name": "Donohue Pass 出口配额",
+            "mandatory": true,
+            "free": null,
+            "cost": null,
+            "where": "随 Yosemite 许可一并申请",
+            "leadTime": "同许可申请",
+            "materials": null,
+            "ageLimit": null,
+            "note": "每天 45 人：Happy Isles 15、Lyell Canyon 30；走 Happy Isles 的首夜不得扎在 Little Yosemite Valley",
+            "sourceUrl": "https://www.nps.gov/yose/planyourvisit/jmt.htm"
+          },
+          {
+            "name": "Mt. Whitney Lottery（北向 / Whitney Portal 起）",
+            "mandatory": true,
+            "free": false,
+            "cost": "$15/人 + $6 预订费（无折扣，所有年龄均计）",
+            "where": "recreation.gov/permits/445860",
+            "leadTime": "2/1–3/1 申请，3/15 出结果，4/21 21:00 PT 前付款",
+            "materials": "最多 10 个备选日期，仅 1 份申请",
+            "ageLimit": null,
+            "note": "配额季 5/1–11/1：过夜 60/日、日行 100/日；4/22 07:00 PT 起剩余名额先到先得；以 Whitney Portal 结束须选 Overnight Exiting Mt. Whitney",
+            "sourceUrl": "https://www.fs.usda.gov/r05/inyo/wilderness/mount-whitney"
+          },
+          {
+            "name": "Trail Crest 出口配额（南向以 Whitney Portal 结束）",
+            "mandatory": true,
+            "free": null,
+            "cost": null,
+            "where": "随 Yosemite/Inyo 许可申请",
+            "leadTime": "15 个提前 6 个月、10 个提前 2 周",
+            "materials": null,
+            "ageLimit": null,
+            "note": "25 人/入园日；无论是否登顶都占配额；须带走固体排泄物；Trail Crest→Whitney Portal 禁止驮畜",
+            "sourceUrl": "https://www.fs.usda.gov/r05/inyo/permits/wilderness-permits"
+          },
+          {
+            "name": "防熊容器（bear canister）",
+            "mandatory": true,
+            "free": false,
+            "cost": "Yosemite 各 wilderness permit station 可租（价格未公布）",
+            "where": "Yosemite wilderness permit station 租借",
+            "leadTime": null,
+            "materials": null,
+            "ageLimit": null,
+            "note": "Yosemite 全境必须使用允许的 container 或食物柜，挂食违法，PCT through-hiker 无例外；Inyo 有熊冲突史区域必须用容器，其余可用容器或悬挂 ≥15 ft 高、距树干 ≥10 ft",
+            "sourceUrl": "https://www.nps.gov/yose/planyourvisit/bearcans.htm"
+          },
+          {
+            "name": "Half Dome 加购许可（可选）",
+            "mandatory": false,
+            "free": false,
+            "cost": "$10/人（不退）",
+            "where": "Yosemite wilderness center 领许可时加购",
+            "leadTime": "当日或前一日",
+            "materials": null,
+            "ageLimit": null,
+            "note": "从 Happy Isles past LYV 等 7 个指定 trailhead 进入可在领许可时直接加购，无需抽签；Yosemite 外签发的许可不能用于 Half Dome",
+            "sourceUrl": "https://www.nps.gov/yose/planyourvisit/hdwildpermits.htm"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "status": "open",
+        "statusNote": "2026 季配额制度正常运行：Yosemite 与 Inyo 两套许可均在 recreation.gov 发放，配额季 5/1–11/1；Inyo 荒野许可页 2026-09-28 更新、Whitney 抽签页 2025-12-16 更新。Reds Meadow/Devils Postpile 道路施工需行前查 Inyo 公告。",
+        "statusSourceUrl": "https://www.fs.usda.gov/r05/inyo/permits/wilderness-permits",
+        "note": "方向不同、许可不同：南向一张 Yosemite 许可全程通用；北向从 Whitney Portal 起须 Whitney Lottery 或非配额季预订。Yosemite 一侧必须用防熊罐。"
+      },
+      "access": {
+        "nearestCity": "Lone Pine（南端 Whitney Portal 最近城镇）/ Mammoth Lakes（中途补给）",
+        "nearestAirport": null,
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": true,
+        "note": "Whitney Portal 与 Yosemite 之间无公共交通；Eastern Sierra Transit 有 Lone Pine→Mammoth Lakes，YARTS Highway 120 East 有 Mammoth Lakes→Yosemite Valley；两端需自驾或包车接驳。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Little Yosemite Valley 以外（约 mile 12）",
+            "altitudeM": null,
+            "water": "溪流",
+            "condition": "指定营位，有食物柜",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Tuolumne Meadows",
+            "altitudeM": null,
+            "water": "溪流与营地供水",
+            "condition": "背包营地，有食物柜与商店",
+            "hasLodge": true
+          },
+          {
+            "day": 5,
+            "name": "Reds Meadow / Devils Postpile",
+            "altitudeM": null,
+            "water": "溪流",
+            "condition": "商店、餐饮、接驳",
+            "hasLodge": true
+          },
+          {
+            "day": 8,
+            "name": "Vermilion Valley Resort",
+            "altitudeM": null,
+            "water": "湖泊",
+            "condition": "度假村补给，需预约",
+            "hasLodge": true
+          },
+          {
+            "day": 10,
+            "name": "Muir Trail Ranch",
+            "altitudeM": null,
+            "water": "溪流",
+            "condition": "邮寄补给点（mile 108）",
+            "hasLodge": true
+          },
+          {
+            "day": 17,
+            "name": "Rae Lakes",
+            "altitudeM": null,
+            "water": "湖泊",
+            "condition": "高人气营地，需按许可扎营",
+            "hasLodge": false
+          },
+          {
+            "day": 21,
+            "name": "Whitney Portal",
+            "altitudeM": 2550,
+            "water": "溪流",
+            "condition": "出山口，有停车场",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": [
+          "Tuolumne Meadows（邮局/商店，邮局约 6 月中–9 月中收 General Delivery）",
+          "Reds Meadow / Devils Postpile（商店、餐饮、接驳）",
+          "Vermilion Valley Resort（Quail Meadows 附近，需预约）",
+          "Muir Trail Ranch（mile 108，邮寄补给）",
+          "Bishop Pass 岔口（10 mi 至 South Lake）",
+          "Kearsarge Pass 岔口（6.5 mi 至 Onion Valley）"
+        ],
+        "waterSources": "沿线湖泊溪流较多，需自行过滤或化学处理；高垭口段需按日规划取水",
+        "lightPackPossible": true,
+        "note": "可经 Tuolumne Meadows、Reds Meadow、VVR、Muir Trail Ranch 补给以减少单段负重；Yosemite Valley 邮局全年、Tuolumne Meadows 邮局季节性收 General Delivery，ranger station 不收食物包裹。"
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Lyell Canyon 退回 Tuolumne Meadows（Donohue Pass 前）",
+          "Reds Meadow 经 Devils Postpile 公路撤出",
+          "Bishop Pass 岔口 10 mi 至 South Lake",
+          "Kearsarge Pass 岔口 6.5 mi 至 Onion Valley",
+          "Whitney Portal 撤出"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "Inyo 荒野许可咨询 760-873-2526；Mt. Whitney Ranger District 760-876-6200；大部分路段无手机信号，建议携带卫星通讯设备。",
+        "satelliteRequired": false,
+        "signalCoverage": null,
+        "note": "高海拔反应与雷暴是主要风险；Whitney Zone 须用 wag bag 带走固体排泄物；Trail Crest 至 Whitney Portal 禁止驮畜。"
+      },
+      "experience": {
+        "highlights": [
+          "Donohue Pass 与 Lyell Canyon",
+          "Thousand Island Lake",
+          "Muir Pass 与 Muir Hut",
+          "Evolution Valley 与 McClure Meadow",
+          "Rae Lakes",
+          "Forester Pass",
+          "Mt Whitney 登顶"
+        ],
+        "photographySpots": [
+          "Thousand Island Lake",
+          "Rae Lakes",
+          "Evolution Valley",
+          "Forester Pass 南望",
+          "Whitney 山顶日出"
+        ],
+        "gearEssential": [
+          "防熊罐（Yosemite 强制）",
+          "滤水器或净水药片",
+          "wag bag（Whitney Zone）",
+          "3 季帐篷与 0°C 级睡袋",
+          "卫星通讯设备",
+          "冰爪/冰镐（6 月与 10 月）"
+        ],
+        "suitableFor": [
+          "有 2 周以上连续负重经验者",
+          "已完成多日高海拔徒步者",
+          "能自行规划补给与撤退路线者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "John Muir Trail",
+            "url": "https://www.nps.gov/yose/planyourvisit/jmt.htm",
+            "site": "nps.gov（Yosemite 国家公园）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Wilderness Permits",
+            "url": "https://www.nps.gov/yose/planyourvisit/wildpermits.htm",
+            "site": "nps.gov（Yosemite 国家公园）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Half Dome Wilderness Permits for Backpackers",
+            "url": "https://www.nps.gov/yose/planyourvisit/hdwildpermits.htm",
+            "site": "nps.gov（Yosemite 国家公园）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Bear Canisters",
+            "url": "https://www.nps.gov/yose/planyourvisit/bearcans.htm",
+            "site": "nps.gov（Yosemite 国家公园）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Inyo National Forest – Wilderness Permits",
+            "url": "https://www.fs.usda.gov/r05/inyo/permits/wilderness-permits",
+            "site": "fs.usda.gov（美国林务局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mount Whitney – Inyo National Forest",
+            "url": "https://www.fs.usda.gov/r05/inyo/wilderness/mount-whitney",
+            "site": "fs.usda.gov（美国林务局）",
+            "type": "官方公告",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "JMT camp locations (PDF)",
+            "url": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/inyo/JMT%20camp%20locations.pdf",
+            "site": "fs.usda.gov（美国林务局）",
+            "type": "官方公告",
+            "publishedAt": "2025-02-17",
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Inyo National Forest Wilderness Permits – Recreation.gov",
+            "url": "https://www.recreation.gov/permits/233262",
+            "site": "recreation.gov",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mount Whitney – Sequoia & Kings Canyon",
+            "url": "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+            "site": "nps.gov（Sequoia & Kings Canyon）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "Yosemite 与 Inyo 两套官方许可制度都有明确页面：南向一张 Yosemite 许可全程通用，北向从 Whitney Portal 起走 Whitney Lottery 或非配额季预订。里程与营地按 Inyo 官方 JMT camp locations 表（PDF，2025-02-17）逐点核对：主线 211 英里到 Whitney 山顶，经 Trail Crest 下到 Whitney Portal 共 222.5 英里（358.1 km），故 distanceKm 取端到端值。垭口海拔与 SEKI 的 Whitney 14,505 ft 均有出处。21 天行程为按官方里程点组合的建议分段（非官方强制），累计爬升官方未公布故留空。",
+        "crowdLevel": "many",
+        "crowdNote": "Donohue Pass 每日 45 人、Whitney 过夜每日 60 人，旺季名额紧张；Rae Lakes、Thousand Island Lake 营地竞争最激烈。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "needsReview": true
+      }
+    },
+    {
+      "id": "wonderland-trail",
+      "name": "仙境步道",
+      "aliases": [
+        "Wonderland Trail",
+        "雷尼尔山环线",
+        "Mount Rainier Wonderland Trail"
+      ],
+      "location": {
+        "province": "美国",
+        "area": "华盛顿州·雷尼尔山国家公园（Mount Rainier National Park）",
+        "startPoint": "Longmire",
+        "endPoint": "Longmire（环线回到起点）"
+      },
+      "trail": {
+        "type": "环线",
+        "summary": "绕雷尼尔山一周约 93 英里的环线，只能在指定荒野营地过夜"
+      },
+      "intensity": {
+        "distanceKm": 150,
+        "totalAscentM": 8230,
+        "totalDescentM": 8230,
+        "daysMin": 10,
+        "daysMax": 14,
+        "maxAltitudeM": null,
+        "difficulty": 4,
+        "difficultyRationale": "93 英里累计爬升 8,230 m，需连续多日 1,000 m 级爬升，且必须按许可行程逐夜扎营",
+        "acclimatizationDays": 0
+      },
+      "altitudeProfile": [
+        {
+          "day": 1,
+          "campAltM": 1523,
+          "maxAltM": null,
+          "distanceKm": 9.3,
+          "ascentM": 809,
+          "campName": "Devil's Dream",
+          "note": "Pyramid Creek 无 group site；Longmire 无营地，首日须直接走到营地"
+        },
+        {
+          "day": 2,
+          "campAltM": 1678,
+          "maxAltM": null,
+          "distanceKm": 17.1,
+          "ascentM": 1219,
+          "campName": "Klapatche Park",
+          "note": "无 group site"
+        },
+        {
+          "day": 3,
+          "campAltM": 1506,
+          "maxAltM": null,
+          "distanceKm": 12.4,
+          "ascentM": 610,
+          "campName": "Golden Lakes",
+          "note": null
+        },
+        {
+          "day": 4,
+          "campAltM": 853,
+          "maxAltM": null,
+          "distanceKm": 9.3,
+          "ascentM": 61,
+          "campName": "South Mowich River",
+          "note": null
+        },
+        {
+          "day": 5,
+          "campAltM": 1505,
+          "maxAltM": null,
+          "distanceKm": 7.1,
+          "ascentM": 732,
+          "campName": "Mowich Lake",
+          "note": "非荒野营地；SR165 关闭，本侧公路不可达"
+        },
+        {
+          "day": 6,
+          "campAltM": 984,
+          "maxAltM": null,
+          "distanceKm": 15.4,
+          "ascentM": 518,
+          "campName": "Carbon River",
+          "note": "Carbon River 入口关闭，无法经公路进出；Carbon River Ranger Station 关闭"
+        },
+        {
+          "day": 7,
+          "campAltM": 1705,
+          "maxAltM": null,
+          "distanceKm": 8.0,
+          "ascentM": 945,
+          "campName": "Mystic",
+          "note": "无 group site"
+        },
+        {
+          "day": 8,
+          "campAltM": 1907,
+          "maxAltM": null,
+          "distanceKm": 14.0,
+          "ascentM": 884,
+          "campName": "Sunrise",
+          "note": "园内最高营地；附近有 Sunrise Day Lodge（营业时）"
+        },
+        {
+          "day": 9,
+          "campAltM": 1816,
+          "maxAltM": null,
+          "distanceKm": 16.9,
+          "ascentM": 732,
+          "campName": "Summerland",
+          "note": "营地有 group site"
+        },
+        {
+          "day": 10,
+          "campAltM": 1060,
+          "maxAltM": null,
+          "distanceKm": 18.5,
+          "ascentM": 792,
+          "campName": "Nickel Creek",
+          "note": null
+        },
+        {
+          "day": 11,
+          "campAltM": 1202,
+          "maxAltM": null,
+          "distanceKm": 17.5,
+          "ascentM": 945,
+          "campName": "Paradise River",
+          "note": null
+        },
+        {
+          "day": 12,
+          "campAltM": null,
+          "maxAltM": null,
+          "distanceKm": 5.8,
+          "ascentM": 30,
+          "campName": "Longmire",
+          "note": "Longmire 无荒野营地，需当日结束行程"
+        }
+      ],
+      "season": {
+        "bestMonths": [
+          7,
+          8,
+          9
+        ],
+        "okMonths": [
+          6,
+          10
+        ],
+        "closedMonths": [],
+        "note": "通常 7 月中至 10 月基本无雪；平均雪年不建议早于 7 月中下旬，更早需冬季技术（导航、冰镐自我制动、冰川河涉渡）。营地可订日期 6/1–10/10，Early Access Lottery 2 月开放、4/25 全面开售。"
+      },
+      "permit": {
+        "required": true,
+        "types": [
+          "Wilderness Permit",
+          "Early Access Lottery（提前预订）",
+          "Walk-up 现场名额"
+        ],
+        "how": "在 recreation.gov（permit 4675317）预订：4/25 开售，须至少提前 2 天；2/3 名额可预订、1/3 现场先到先得（最多提前 1 天）。2 月参加 Early Access Lottery 可获得 3–4 月的预订窗口。出发前本人到 Wilderness Information Center 领纸质许可。",
+        "requirements": [
+          {
+            "name": "Wilderness Permit",
+            "mandatory": true,
+            "free": false,
+            "cost": "$6 不可退预订费 + $12/人/晚（15 岁及以下免费）",
+            "where": "recreation.gov/permits/4675317 或 ranger station",
+            "leadTime": "可预订窗口自 4/25 起，须至少提前 2 天；walk-up 最多提前 1 天",
+            "materials": "photo ID、紧急联系人电话、过夜车辆颜色/品牌/型号/车牌",
+            "ageLimit": "15 岁及以下免荒野费",
+            "note": "全程过夜均需许可；开始日 12:00 未领取则取消；最多连续 13 晚/14 天；取消须提前 4 个整日（$6 不退）",
+            "sourceUrl": "https://www.recreation.gov/permits/4675317"
+          },
+          {
+            "name": "按许可行程与指定营地扎营",
+            "mandatory": true,
+            "free": null,
+            "cost": null,
+            "where": null,
+            "leadTime": null,
+            "materials": null,
+            "ageLimit": null,
+            "note": "全程 Wonderland 只能在指定营地扎营，禁止使用越野区；只能在许可指定营地与指定日期扎营，recreation.gov 上每日营地间里程上限 17.5 trail miles",
+            "sourceUrl": "https://www.nps.gov/mora/planyourvisit/wilderness-guidelines-and-regulations.htm"
+          },
+          {
+            "name": "食物防熊存放",
+            "mandatory": true,
+            "free": false,
+            "cost": "WIC 可免费借用防熊罐",
+            "where": "各营地 bear pole；WIC 借罐",
+            "leadTime": null,
+            "materials": null,
+            "ageLimit": null,
+            "note": "指定营地内食物、垃圾与香味物品必须挂 bear-pole 或放入认可容器；无树高山与越野区强烈建议用防熊罐（非强制）",
+            "sourceUrl": "https://www.recreation.gov/permits/4675317"
+          },
+          {
+            "name": "公园门票",
+            "mandatory": true,
+            "free": false,
+            "cost": null,
+            "where": "园门或 recreation.gov sitepass",
+            "leadTime": null,
+            "materials": null,
+            "ageLimit": null,
+            "note": "荒野许可不含入园门票，需另付",
+            "sourceUrl": "https://www.nps.gov/mora/planyourvisit/fees.htm"
+          },
+          {
+            "name": "团体人数限制",
+            "mandatory": true,
+            "free": null,
+            "cost": null,
+            "where": null,
+            "leadTime": null,
+            "materials": null,
+            "ageLimit": null,
+            "note": "每营地/区域 5 人，6–12 人须用 group site；6 人以上团体须在指定 group site 扎营",
+            "sourceUrl": "https://www.nps.gov/mora/planyourvisit/wilderness-guidelines-and-regulations.htm"
+          },
+          {
+            "name": "食物缓存（可选）",
+            "mandatory": false,
+            "free": true,
+            "cost": "$0（容器自备）",
+            "where": "Longmire WIC（7:30–17:00）、White River Campground 储物箱",
+            "leadTime": "邮寄须至少提前 2 周",
+            "materials": "塑料容器（5 加仑桶），标签写姓名、领取地点与日期、许可号",
+            "ageLimit": null,
+            "note": "每组每点最多 5 个容器；Mowich Lake/Carbon 因 Fairfax Bridge 关闭暂停接受缓存；Longmire 只收 UPS/FedEx",
+            "sourceUrl": "https://www.nps.gov/mora/planyourvisit/caching-food-and-fuel.htm"
+          }
+        ],
+        "guideRequired": "not_needed",
+        "horseRequired": false,
+        "status": "advisory",
+        "statusNote": "SR165 Carbon River Fairfax Bridge 关闭（行人与车辆均不可通行，无替代路线），Carbon River 与 Mowich Lake 无法经公路进入，Carbon River Ranger Station 关闭、Mowich 停止接受食物缓存；规划经该段的队伍须先向公园确认。依据 NPS 2026-10-23 更新的荒野许可页。",
+        "statusSourceUrl": "https://www.nps.gov/mora/planyourvisit/wilderness-permit.htm",
+        "note": "许可必须本人领取，不可代领；旺季多数日期需 2 月抽签或 4/25 开售即订；Longmire 无任何营地。"
+      },
+      "access": {
+        "nearestCity": "Ashford（西南入口，SR706）/ Enumclaw（东北入口，SR410）",
+        "nearestAirport": null,
+        "driveHoursFromCity": null,
+        "selfDriveOk": true,
+        "charterNeeded": false,
+        "note": "主要公路入口：SR706（Nisqually/Longmire）、SR410（White River/Sunrise）、SR165（Carbon River/Mowich，当前因 Fairfax Bridge 关闭不可达）；各步道口均需自驾，园内无接驳到全部营地。"
+      },
+      "logistics": {
+        "camps": [
+          {
+            "day": 1,
+            "name": "Devil's Dream",
+            "altitudeM": 1523,
+            "water": "营地就近水源，需自行处理",
+            "condition": "原始厕所、标记营位、bear pole",
+            "hasLodge": false
+          },
+          {
+            "day": 2,
+            "name": "Klapatche Park",
+            "altitudeM": 1678,
+            "water": "营地就近水源，需自行处理",
+            "condition": "原始厕所、标记营位、bear pole",
+            "hasLodge": false
+          },
+          {
+            "day": 3,
+            "name": "Golden Lakes",
+            "altitudeM": 1506,
+            "water": "营地就近水源，需自行处理",
+            "condition": "原始厕所、标记营位、bear pole",
+            "hasLodge": false
+          },
+          {
+            "day": 4,
+            "name": "South Mowich River",
+            "altitudeM": 853,
+            "water": "营地就近水源，需自行处理",
+            "condition": "原始厕所、标记营位、bear pole",
+            "hasLodge": false
+          },
+          {
+            "day": 5,
+            "name": "Mowich Lake",
+            "altitudeM": 1505,
+            "water": "营地就近水源，需自行处理",
+            "condition": "原始厕所、标记营位、bear pole",
+            "hasLodge": false
+          },
+          {
+            "day": 6,
+            "name": "Carbon River",
+            "altitudeM": 984,
+            "water": "营地就近水源，需自行处理",
+            "condition": "原始厕所、标记营位、bear pole",
+            "hasLodge": false
+          },
+          {
+            "day": 7,
+            "name": "Mystic",
+            "altitudeM": 1705,
+            "water": "营地就近水源，需自行处理",
+            "condition": "原始厕所、标记营位、bear pole",
+            "hasLodge": false
+          },
+          {
+            "day": 8,
+            "name": "Sunrise",
+            "altitudeM": 1907,
+            "water": "营地就近水源，需自行处理",
+            "condition": "原始厕所、标记营位、bear pole",
+            "hasLodge": false
+          },
+          {
+            "day": 9,
+            "name": "Summerland",
+            "altitudeM": 1816,
+            "water": "营地就近水源，需自行处理",
+            "condition": "原始厕所、标记营位、bear pole",
+            "hasLodge": false
+          },
+          {
+            "day": 10,
+            "name": "Nickel Creek",
+            "altitudeM": 1060,
+            "water": "营地就近水源，需自行处理",
+            "condition": "原始厕所、标记营位、bear pole",
+            "hasLodge": false
+          },
+          {
+            "day": 11,
+            "name": "Paradise River",
+            "altitudeM": 1202,
+            "water": "营地就近水源，需自行处理",
+            "condition": "原始厕所、标记营位、bear pole",
+            "hasLodge": false
+          }
+        ],
+        "resupplyPoints": [
+          "Longmire（General Store、WIC 食物缓存）",
+          "White River Campground（食物缓存箱）",
+          "Sunrise Day Lodge（营业时可买基本补给）",
+          "Mowich Lake（因 SR165 关闭，暂停接受缓存）"
+        ],
+        "waterSources": "各营地就近有水源；需自行过滤或处理",
+        "lightPackPossible": false,
+        "note": "本表为 12 天建议行程实际使用的营地；全线共 18 个 trailside 荒野营地 + 3 个非荒野营地（Mowich Lake、White River、Cougar Rock），Cougar Rock 需另在 recreation.gov 预订；营地设施为原始厕所、标记营位、bear pole 与就近水源。"
+      },
+      "safety": {
+        "escapeRoutes": [
+          "Longmire（SR706）",
+          "White River（SR410）",
+          "Sunrise（SR410）",
+          "Mowich Lake（SR165，当前道路关闭）",
+          "Carbon River（当前不可达）"
+        ],
+        "nearestHospital": null,
+        "rescueNote": "荒野许可咨询 360-569-6650；公园总机 360 569-2211；建议携带卫星通讯设备。",
+        "satelliteRequired": false,
+        "signalCoverage": null,
+        "note": "冰川河涉渡与早季雪坡是主要风险；禁止明火（仅白汽油/异丁烷/酒精炉）、宠物、自行车；垃圾全部带出。"
+      },
+      "experience": {
+        "highlights": [
+          "Carbon Glacier 与 Mystic Lake",
+          "Sunrise 与 Summerland 高山草甸",
+          "Indian Bar 冰斗",
+          "Klapatche Park 日落",
+          "Panhandle Gap 高山段"
+        ],
+        "photographySpots": [
+          "Indian Bar",
+          "Summerland",
+          "Klapatche Park",
+          "Sunrise",
+          "Mystic Lake"
+        ],
+        "gearEssential": [
+          "防熊罐（强烈建议）",
+          "滤水器",
+          "防水外套与绑腿",
+          "冰爪/冰镐（6–7 月上旬）",
+          "卫星通讯设备",
+          "现金或卡（现场许可仅刷卡）"
+        ],
+        "suitableFor": [
+          "有 7–14 天连续徒步经验者",
+          "能按许可行程控制每日里程者",
+          "高山草甸与冰川景观爱好者"
+        ]
+      },
+      "provenance": {
+        "sources": [
+          {
+            "title": "Wilderness Permits – Mount Rainier",
+            "url": "https://www.nps.gov/mora/planyourvisit/wilderness-permit.htm",
+            "site": "nps.gov（Mount Rainier 国家公园）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Wilderness Guidelines and Regulations",
+            "url": "https://www.nps.gov/mora/planyourvisit/wilderness-guidelines-and-regulations.htm",
+            "site": "nps.gov（Mount Rainier 国家公园）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "The Wonderland Trail",
+            "url": "https://www.nps.gov/mora/planyourvisit/the-wonderland-trail.htm",
+            "site": "nps.gov（Mount Rainier 国家公园）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Caching Food and Fuel",
+            "url": "https://www.nps.gov/mora/planyourvisit/caching-food-and-fuel.htm",
+            "site": "nps.gov（Mount Rainier 国家公园）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Mount Rainier Wilderness and Climbing Permits – Recreation.gov",
+            "url": "https://www.recreation.gov/permits/4675317",
+            "site": "recreation.gov",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          },
+          {
+            "title": "Fees & Passes – Mount Rainier",
+            "url": "https://www.nps.gov/mora/planyourvisit/fees.htm",
+            "site": "nps.gov（Mount Rainier 国家公园）",
+            "type": "景区/管理方",
+            "publishedAt": null,
+            "fetchedAt": "2026-11-21"
+          }
+        ],
+        "reviewSummary": "NPS 官方数据完整：93 英里环线、21 段官方里程与爬升、20 个荒野营地海拔均可逐条核对，许可与费用、领取规则、食物缓存规定清楚。2026 年 SR165 Fairfax Bridge 关闭使 Carbon River/Mowich Lake 一侧公路不可达，需在行程中避开该侧补给与撤离。全程最高点官方页未给出，仅公布营地海拔（最高 Sunrise 6,256 ft / 1,907 m）。",
+        "crowdLevel": "many",
+        "crowdNote": "夏季营地需求极高，完整环线几乎必须走 2 月 Early Access Lottery 或 4/25 开售即订；1/3 现场名额需提前一天排队。",
+        "lastVerifiedAt": "2026-11-21",
+        "confidence": "high",
+        "needsReview": false
+      }
+    }
+  ]
+}

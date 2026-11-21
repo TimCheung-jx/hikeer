@@ -1,0 +1,605 @@
+{
+  "routes": [
+    {
+      "id": "everest-base-camp",
+      "name": "EBC 珠峰大本营",
+      "permits": [
+        {
+          "name": "Sagarmatha National Park 入园许可",
+          "mandatory": true,
+          "cost": "NPR 3,000（非 SAARC 外国人）；NPR 1,500（SAARC）；NPR 100（尼泊尔人）；10 岁以下免费",
+          "where": "加德满都 Bhrikutimandap 的 Tourist Service Center；或 Jorsale 等公园 entry point",
+          "leadTime": "页面未规定提前期；可在加德满都或入口现场办理",
+          "note": "依据 NTB《Park Entry Fees》：Sagarmatha National Park 外国人 NPR 3,000、SAARC NPR 1,500、尼泊尔人 NPR 100，10 岁以下免费；费用可在 Tourist Service Center, Bhrikutimandap, Kathmandu 或 entry points 支付。NTB《Sagarmatha National Park》页把尼泊尔人票价写作 NPR 25，与前者冲突；外国人/SAARC 价格两页一致。",
+          "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees"
+        },
+        {
+          "name": "TIMS 卡（Revised TIMS）",
+          "mandatory": true,
+          "cost": "NPR 2,000（非 SAARC）；NPR 1,000（SAARC）",
+          "where": "tims.ntb.gov.np（仅注册旅行社可操作）",
+          "leadTime": "页面未规定提前期；须在出发前由注册旅行社线上申请",
+          "note": "依据 NTB《TIMS Card》：Revised TIMS 自 2023-03-31 生效；Everest Region（含 EBC）在列；必须由持证向导陪同并由注册旅行社签发；TIMS 费 NPR 1,000 SAARC / NPR 2,000 其他；线上支付，系统 tims.ntb.gov.np。TAAN《TIMS Overview》将 EBC 的 TIMS 进出点均列为 Monjo。注意 NTB《Trekking in Nepal》仍写可独自徒步，与 2023 修订版冲突，应以 TIMS 页为准。",
+          "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card"
+        },
+        {
+          "name": "Khumbu Pasanglhamu 乡镇旅游费",
+          "mandatory": true,
+          "cost": "NPR 3,000（非 SAARC、非中国）；NPR 2,000（SAARC 及中国）",
+          "where": "Lukla、Jorsalle、Lukla 直升机坪（三个征收点）",
+          "leadTime": "现场缴纳；报道未规定提前期",
+          "note": "依据 Kantipur（ekantipur.com）2025-05-26 尼泊尔语报道：Khumbu Pasanglhamu 乡镇向外籍游客收取旅游费，后段原文 'सार्क र चीनका पर्यटकबाट प्रतिव्यक्ति दुई हजार रुपैयाँ र सार्क बाहेकका अन्य मुलुकका पर्यटकहरूबाट प्रतिव्यक्ति तीन हजार रुपैयाँ'（SAARC 与中国 2,000，其他 3,000）；征收点为 Lukla、Jorsalle、Lukla 直升机坪。报道前段又写外国人 2,000，与后段冲突，采用后段更具体表述。乡镇官网 khumbupasanglhamumun.gov.np 多次抓取失败，未取得官方原文；2026 年是否调整未查到更新。",
+          "sourceUrl": "https://ekantipur.com/koshi-pradesh/2025/05/26/khumbu-pasanglhamu-rural-municipality-collected-150-million-revenue-as-tourism-fee-47-26.html"
+        },
+        {
+          "name": "尼泊尔旅游签证（入境）",
+          "mandatory": true,
+          "cost": "US$30（15 天多次入境）；US$50（30 天）；US$125（90 天）",
+          "where": "TIA、Pokhara、Lumbini 机场落地签；或 nepaliport.immigration.gov.np 预填；或尼泊尔驻外使领馆",
+          "leadTime": "落地签现场办理；在线预填表可提前完成",
+          "note": "依据 NTB《Tourist Visa》：除印度外所有外国游客须持旅游签证；可落地签或提前申请；多次入境 15 天 US$30、30 天 US$50、90 天 US$125；印度公民免签。此为非徒步许可，但属入境强制要求。",
+          "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tourist-visa"
+        }
+      ],
+      "trailheadPermitCheckpoint": "Jorsale（Sagarmatha 国家公园入口，查验 SNP 许可）＋ Monjo（TIMS 检查站，进出均查）；Lukla、Jorsalle 及 Lukla 直升机坪另收 Khumbu 乡镇旅游费；需出示 SNP 入园许可、TIMS 卡与 Khumbu 费收据。依据：NTB《Everest Base Camp》原文 'just beyond Monjo is the entrance to the Sagarmatha National Park at Jorsale check point where permits are checked.'（https://ntb.gov.np/en/everest-base-camp）；TAAN TIMS 表 EBC 进出点均列 Monjo（https://www.taan.org.np/page/tims-overview）。",
+      "currentStatus": {
+        "verdict": "open",
+        "note": "截至 2026-11-21，在 NTB、DNPWC、TAAN、NTNC 的相关页面未查到针对 EBC 的封闭或限制公告；Sagarmatha 国家公园无独立官网（sagarmathanationalpark.gov.np 返回 404），DNPWC 的公园页也无公告。NTB 最新旅行预警为 2026-10-29《Travel Advisory: Heavy Rainfall》：Cyclone Arnab 影响，10/30–31 高海拔与喜马拉雅山区可能大雪、暴风雪、雪崩，建议推迟前往 high-hill and Himalayan areas；该预警针对特定日期，已过期，不是当前封闭。verdict=open 仅表示未查到封闭公告，不是官方开放保证。",
+        "sourceUrl": "https://ntb.gov.np/en/travel-updates1"
+      },
+      "season": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          10,
+          11
+        ],
+        "closedMonths": [],
+        "note": "NTB《Sagarmatha National Park》Best Season 原文：'October-November and March-May; December-February (snow, daytime temperature 5 degrees Celsius) June-September (rainy)'。官方未宣布任何月份封闭；12–2 月有雪、白天约 5°C，6–9 月雨季。",
+        "sourceUrl": "https://ntb.gov.np/en/sagarmatha-national-park"
+      },
+      "intensity": {
+        "distanceKm": null,
+        "ascentM": null,
+        "days": 14,
+        "maxAltitudeM": 5350,
+        "note": "天数依据 NTB《Everest Base Camp》原文 'The two-week trek starts and finishes at Lukla'。EBC 海拔 5,350 m 见 NTB《Safety in the Mountains》对 HRA Everest ER 的描述；这是 EBC 点位海拔，若加 Kala Patthar 最高点更高，官方未给 Kala Patthar 海拔。全程距离与累计爬升未查到官方数字，故 null。",
+        "sourceUrl": "https://ntb.gov.np/en/everest-base-camp"
+      },
+      "access": {
+        "nearestCity": "加德满都（Kathmandu，门户城市）",
+        "nearestAirport": {
+          "name": "Lukla Airport",
+          "code": "LUA"
+        },
+        "transport": [
+          "加德满都—Lukla 航班约 30 分钟（NTB）",
+          "或加德满都—Jiri 巴士，Jiri 步行至 Namche 比飞 Lukla 多约 10 天（NTB《Everest》）"
+        ],
+        "note": "NTB《Sagarmatha National Park》原文：'Fly to Lukla which is 30 minutes by air from Kathmandu OR take a bus to Jiri, and trek onward'；NTB《Everest》原文：从 Jiri 步行约多 10 天到 Namche（3,500 m）。NTB 未给 IATA 代码；LUA 为通用代码，官方页未确认。",
+        "sourceUrl": "https://ntb.gov.np/en/sagarmatha-national-park"
+      },
+      "logistics": {
+        "accommodation": "teahouse/lodge 为主；NTB 称 SNP 内有 resort hotels、lodges、tea houses、camping",
+        "bookingRequired": null,
+        "supplyPoints": [
+          "Namche",
+          "Tengboche",
+          "Pheriche/Dingboche",
+          "Lobuche",
+          "Gorak Shep"
+        ],
+        "note": "NTB《Sagarmatha National Park》Accommodation 列 resort hotels、lodges、tea houses、camping；NTB《Everest Base Camp》行程提到 Namche、Tengboche、Pangboche、Pheriche/Dingboche、Lobuche、Gorak Shep。是否必须提前预订未查到官方规定，故 bookingRequired=null。",
+        "sourceUrl": "https://ntb.gov.np/en/everest-base-camp"
+      },
+      "safety": {
+        "altitudeAdvice": [
+          "2,500 m 以上出现头痛、食欲下降、恶心、轻微活动即疲劳、头晕，应按 AMS 处理。",
+          "不要继续上升，休息、补水（不饮酒）；加重则与同伴下撤；症状完全消失后才继续上升。",
+          "预防：缓慢上升；2,500 m 以上睡眠海拔每日较前晚不超过 300–500 m；每上升 1,000 m 安排休息日；多喝干净水。",
+          "恶化信号：剧烈头痛、呕吐、走路像醉酒、意识改变、极度疲劳、静息呼吸困难 → 立即下撤（NTB 原文 'Descend! Descend! Descend!'）。"
+        ],
+        "aidPosts": [
+          "Pheriche（NTB 写 4,250 m；HRA 官网写 14,343 ft ≈ 4,372 m）",
+          "EBC 5,350 m（HRA Everest ER，约 4 月 1 日–5 月底）"
+        ],
+        "helicopterRescue": "HRA《Health Problems》明确：HACE（走路像醉汉/不稳）需 'immediate helicopter evacuation'。官方未给统一呼叫流程、费用或保险要求。",
+        "communications": "NTB《Trekking in Nepal》仅称较大村庄常有 email 设施（'the larger villages often have email facilities'），未给移动网络覆盖说明；具体覆盖未查到官方来源。",
+        "note": "高原建议依据 NTB《Safety in the Mountains》与 HRA《Altitude》《Health Problems》：2,500 m 以上不适按 AMS 处理；不要继续上升、休息、补水；加重则下撤；HACE 需立即直升机撤离。",
+        "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/safety-in-the-mountains"
+      },
+      "sources": [
+        {
+          "title": "Park Entry Fees",
+          "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "TIMS Card",
+          "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "TIMS Overview",
+          "url": "https://www.taan.org.np/page/tims-overview",
+          "site": "Trekking Agencies' Association of Nepal (TAAN)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Everest Base Camp",
+          "url": "https://ntb.gov.np/en/everest-base-camp",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Sagarmatha National Park",
+          "url": "https://ntb.gov.np/en/sagarmatha-national-park",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Everest",
+          "url": "https://ntb.gov.np/en/everest",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Safety in the Mountains",
+          "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/safety-in-the-mountains",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Everest ER",
+          "url": "https://www.himalayanrescue.org/everest-base-camp-clinic",
+          "site": "Himalayan Rescue Association Nepal (HRA)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Health Problems",
+          "url": "https://www.himalayanrescue.org/health-problems",
+          "site": "Himalayan Rescue Association Nepal (HRA)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Khumbu Pasanglhamu rural municipality collected 150 million revenue as tourism fee",
+          "url": "https://ekantipur.com/koshi-pradesh/2025/05/26/khumbu-pasanglhamu-rural-municipality-collected-150-million-revenue-as-tourism-fee-47-26.html",
+          "site": "Kantipur / ekantipur.com",
+          "type": "权威媒体",
+          "publishedAt": "2025-05-26",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Travel Updates（最新条目 Travel Advisory: Heavy Rainfall，2026-10-29）",
+          "url": "https://ntb.gov.np/en/travel-updates1",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方公告",
+          "publishedAt": "2026-10-29",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Tourist Visa",
+          "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tourist-visa",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": "annapurna-base-camp",
+      "name": "ABC 安纳普尔纳大本营",
+      "permits": [
+        {
+          "name": "Annapurna Conservation Area Project (ACAP) 入园许可",
+          "mandatory": true,
+          "cost": "NPR 3,000（非 SAARC）；NPR 1,000（SAARC）；10 岁以下免费",
+          "where": "epermit.ntnc.org.np 在线；或 ACAP entry check-post 现场（现场办理费用翻倍）",
+          "leadTime": "页面未规定提前期；可在线申请",
+          "note": "依据 NTNC 官方电子许可页：ACAP entry fee NRs. 3,000 foreigners、NRs. 1,000 SAARC（tax included）；online 支付另加 2.9% gateway charge；check-post 办理收双倍；单次入境有效；10 岁以下免许可。NTB《Park Entry Fees》同价（3,000/1,000）。注意 NTB《Annapurna Conservation Area》页仍显示旧价（外国人 2,000、SAARC 200、尼泊尔人免费），与上述两处冲突，应采用 epermit 与 Park Entry Fees。",
+          "sourceUrl": "https://epermit.ntnc.org.np/"
+        },
+        {
+          "name": "TIMS 卡（Revised TIMS）",
+          "mandatory": true,
+          "cost": "NPR 2,000（非 SAARC）；NPR 1,000（SAARC）",
+          "where": "tims.ntb.gov.np（仅注册旅行社可操作）",
+          "leadTime": "页面未规定提前期；须在出发前由注册旅行社线上申请",
+          "note": "依据 NTB《TIMS Card》：Revised TIMS 自 2023-03-31 生效；Annapurna Region 的 Poon Hill-ABC 在列；必须由持证向导陪同并由注册旅行社签发；费用 NPR 1,000 SAARC / NPR 2,000 其他。TAAN《TIMS Overview》将 Poon Hill-ABC 的 TIMS 进出点均列为 Birethanti。",
+          "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card"
+        },
+        {
+          "name": "尼泊尔旅游签证（入境）",
+          "mandatory": true,
+          "cost": "US$30（15 天多次入境）；US$50（30 天）；US$125（90 天）",
+          "where": "TIA、Pokhara、Lumbini 机场落地签；或 nepaliport.immigration.gov.np 预填；或尼泊尔驻外使领馆",
+          "leadTime": "落地签现场办理；在线预填表可提前完成",
+          "note": "依据 NTB《Tourist Visa》：除印度外所有外国游客须持旅游签证；多次入境 15 天 US$30、30 天 US$50、90 天 US$125；印度公民免签。此为非徒步许可，但属入境强制要求。",
+          "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tourist-visa"
+        }
+      ],
+      "trailheadPermitCheckpoint": "Birethanti（TIMS 检查站；TAAN 将 Poon Hill-ABC 的进出点均列为 Birethanti）；ACAP 许可在沿途 ACAP check-post 查验（NTNC 未列具体站名，需出示 ACAP 许可与 TIMS 卡）。依据：TAAN《TIMS Overview》（https://www.taan.org.np/page/tims-overview）；NTNC epermit（https://epermit.ntnc.org.np/）。",
+      "currentStatus": {
+        "verdict": "open",
+        "note": "截至 2026-11-21，在 NTB、DNPWC、NTNC、TAAN 官网未查到针对 ABC 的封闭或限制公告。NTB 最新旅行预警为 2026-10-29《Travel Advisory: Heavy Rainfall》：Cyclone Arnab 影响，10/30–31 高海拔与喜马拉雅山区可能大雪、暴风雪、雪崩，建议推迟前往 high-hill and Himalayan areas；该预警针对特定日期，已过期，不是当前封闭。verdict=open 仅表示未查到封闭公告，不是官方开放保证。",
+        "sourceUrl": "https://ntb.gov.np/en/travel-updates1"
+      },
+      "season": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "closedMonths": [],
+        "note": "NTB《Annapurna Conservation Area》Best Season 原文：'March-May; September-November'。官方未列封闭月份；6–9 月季风降雨，12–2 月高海拔寒冷/积雪（NTB 未给 ACAP 具体冬季温度）。",
+        "sourceUrl": "https://ntb.gov.np/en/annapurna-conservation-area"
+      },
+      "intensity": {
+        "distanceKm": null,
+        "ascentM": null,
+        "days": null,
+        "maxAltitudeM": null,
+        "note": "未查到官方来源：NTB 的 /annapurna-base-camp 返回 404；NTB《Annapurna Conservation Area》只给季节、交通、ACAP 费用，未给全程距离、累计爬升、建议天数、最高海拔。故四项均 null。",
+        "sourceUrl": "https://ntb.gov.np/en/annapurna-conservation-area"
+      },
+      "access": {
+        "nearestCity": "博卡拉（Pokhara）",
+        "nearestAirport": {
+          "name": "Pokhara Airport",
+          "code": "PKR"
+        },
+        "transport": [
+          "加德满都—Pokhara 202 km 公路或 30 分钟航班（NTB）",
+          "Pokhara 至 Nayapul/Birethanti 的常见乘车方式与时长未查到官方数字"
+        ],
+        "note": "NTB《Annapurna Conservation Area》原文：'From Pokhara, which is 202 km by road or 30 minutes by air from Kathmandu'。NTB 未给 Pokhara 机场 IATA 代码；PKR 为通用代码，官方页未确认；也未给 Pokhara 到登山口的交通时长。",
+        "sourceUrl": "https://ntb.gov.np/en/annapurna-conservation-area"
+      },
+      "logistics": {
+        "accommodation": "teahouse/lodge 为主；NTNC 称 ACAP 区内有 1,000+ lodges/teashops",
+        "bookingRequired": null,
+        "supplyPoints": null,
+        "note": "NTNC《ACAP》项目页原文：'over 1,000 lodges, teashops and hundreds of other subsidiary services'；NTB《Annapurna Conservation Area》列 Accommodation: Resort hotels, lodges, camping。是否需提前订未查到官方规定；具体补给点官方未列，故 supplyPoints=null。",
+        "sourceUrl": "https://ntnc.org.np/project/annapurna-conservation-area-project-acap"
+      },
+      "safety": {
+        "altitudeAdvice": [
+          "2,500 m 以上出现头痛、食欲下降、恶心、轻微活动即疲劳、头晕，应按 AMS 处理。",
+          "不要继续上升，休息、补水（不饮酒）；加重则与同伴下撤；症状完全消失后才继续上升。",
+          "预防：缓慢上升；2,500 m 以上睡眠海拔每日较前晚不超过 300–500 m；每上升 1,000 m 安排休息日；多喝干净水。",
+          "恶化信号：剧烈头痛、呕吐、走路像醉酒、意识改变、极度疲劳、静息呼吸困难 → 立即下撤（NTB 原文 'Descend! Descend! Descend!'）。"
+        ],
+        "aidPosts": [],
+        "helicopterRescue": "HRA《Health Problems》明确 HACE（走路像醉汉/不稳）需 'immediate helicopter evacuation'；但 HRA 官网只列 Pheriche、Manang、EBC 及已停诊的 Thorong Phedi，未列 ABC 常驻医疗点。官方未给直升机呼叫流程、费用或保险要求。",
+        "communications": "NTB《Trekking in Nepal》仅称较大村庄常有 email 设施（'the larger villages often have email facilities'），未给移动网络覆盖说明；具体覆盖未查到官方来源。",
+        "note": "高原建议依据 NTB《Safety in the Mountains》与 HRA《Altitude》《Health Problems》。ABC 线未查到 HRA 常驻 aid post，故 aidPosts 为空数组。",
+        "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/safety-in-the-mountains"
+      },
+      "sources": [
+        {
+          "title": "ACAP Online Permit",
+          "url": "https://epermit.ntnc.org.np/",
+          "site": "National Trust for Nature Conservation (NTNC)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Park Entry Fees",
+          "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "TIMS Card",
+          "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "TIMS Overview",
+          "url": "https://www.taan.org.np/page/tims-overview",
+          "site": "Trekking Agencies' Association of Nepal (TAAN)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Annapurna Conservation Area",
+          "url": "https://ntb.gov.np/en/annapurna-conservation-area",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Annapurna Conservation Area Project (ACAP)",
+          "url": "https://ntnc.org.np/project/annapurna-conservation-area-project-acap",
+          "site": "National Trust for Nature Conservation (NTNC)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Safety in the Mountains",
+          "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/safety-in-the-mountains",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Health Problems",
+          "url": "https://www.himalayanrescue.org/health-problems",
+          "site": "Himalayan Rescue Association Nepal (HRA)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Trekking in Nepal",
+          "url": "https://ntb.gov.np/en/things-to-do/trekking",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Travel Updates（最新条目 Travel Advisory: Heavy Rainfall，2026-10-29）",
+          "url": "https://ntb.gov.np/en/travel-updates1",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方公告",
+          "publishedAt": "2026-10-29",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Tourist Visa",
+          "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tourist-visa",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": "annapurna-circuit",
+      "name": "Annapurna Circuit 安纳普尔纳大环线",
+      "permits": [
+        {
+          "name": "Annapurna Conservation Area Project (ACAP) 入园许可",
+          "mandatory": true,
+          "cost": "NPR 3,000（非 SAARC）；NPR 1,000（SAARC）；10 岁以下免费",
+          "where": "epermit.ntnc.org.np 在线；或 ACAP entry check-post 现场（现场办理费用翻倍）",
+          "leadTime": "页面未规定提前期；可在线申请",
+          "note": "依据 NTNC 官方电子许可页：ACAP entry fee NRs. 3,000 foreigners、NRs. 1,000 SAARC（tax included）；online 支付另加 2.9% gateway charge；check-post 办理收双倍；单次入境有效；10 岁以下免许可。NTB《Park Entry Fees》同价（3,000/1,000）。注意 NTB《Annapurna Conservation Area》页仍显示旧价（外国人 2,000、SAARC 200、尼泊尔人免费），与上述两处冲突，应采用 epermit 与 Park Entry Fees。主线不需限制区许可；若绕 Nar/Phu 侧线，需另办 Manang 限制区许可（NTB《Trekking Permit》：Narpa/Nasho 9–11 月 USD 100/人/周、12–8 月 USD 75/人/周）。",
+          "sourceUrl": "https://epermit.ntnc.org.np/"
+        },
+        {
+          "name": "TIMS 卡（Revised TIMS）",
+          "mandatory": true,
+          "cost": "NPR 2,000（非 SAARC）；NPR 1,000（SAARC）",
+          "where": "tims.ntb.gov.np（仅注册旅行社可操作）",
+          "leadTime": "页面未规定提前期；须在出发前由注册旅行社线上申请",
+          "note": "依据 NTB《TIMS Card》：Revised TIMS 自 2023-03-31 生效；Annapurna Circuit 在列；必须由持证向导陪同并由注册旅行社签发；费用 NPR 1,000 SAARC / NPR 2,000 其他。TAAN《TIMS Overview》将 Annapurna Circuit 的 TIMS 入口列为 Jagat，出口列为 Jomsom/Gharkhola。",
+          "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card"
+        },
+        {
+          "name": "尼泊尔旅游签证（入境）",
+          "mandatory": true,
+          "cost": "US$30（15 天多次入境）；US$50（30 天）；US$125（90 天）",
+          "where": "TIA、Pokhara、Lumbini 机场落地签；或 nepaliport.immigration.gov.np 预填；或尼泊尔驻外使领馆",
+          "leadTime": "落地签现场办理；在线预填表可提前完成",
+          "note": "依据 NTB《Tourist Visa》：除印度外所有外国游客须持旅游签证；多次入境 15 天 US$30、30 天 US$50、90 天 US$125；印度公民免签。此为非徒步许可，但属入境强制要求。",
+          "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tourist-visa"
+        }
+      ],
+      "trailheadPermitCheckpoint": "Jagat（TIMS 检查站；TAAN 将 Annapurna Circuit 入口列为 Jagat，出口列为 Jomsom/Gharkhola）；ACAP 许可在沿途 ACAP check-post 查验（NTNC 未列具体站名，需出示 ACAP 许可与 TIMS 卡）。依据：TAAN《TIMS Overview》（https://www.taan.org.np/page/tims-overview）；NTNC epermit（https://epermit.ntnc.org.np/）。",
+      "currentStatus": {
+        "verdict": "open",
+        "note": "截至 2026-11-21，在 NTB、DNPWC、NTNC、TAAN 官网未查到针对 Annapurna Circuit 的封闭或限制公告。NTB 最新旅行预警为 2026-10-29《Travel Advisory: Heavy Rainfall》：Cyclone Arnab 影响，10/30–31 高海拔与喜马拉雅山区可能大雪、暴风雪、雪崩，建议推迟前往 high-hill and Himalayan areas；该预警针对特定日期，已过期，不是当前封闭。verdict=open 仅表示未查到封闭公告，不是官方开放保证。",
+        "sourceUrl": "https://ntb.gov.np/en/travel-updates1"
+      },
+      "season": {
+        "bestMonths": [
+          3,
+          4,
+          5,
+          9,
+          10,
+          11
+        ],
+        "closedMonths": [],
+        "note": "NTB《Annapurna Conservation Area》Best Season 原文：'March-May; September-November'。NTB《Trekking in Nepal》称季风期可去 Manang/Mustang 雨影区；官方未宣布 Thorong La 冬季封闭，但高海拔垭口可能积雪（未查到官方封闭公告）。",
+        "sourceUrl": "https://ntb.gov.np/en/annapurna-conservation-area"
+      },
+      "intensity": {
+        "distanceKm": null,
+        "ascentM": null,
+        "days": null,
+        "maxAltitudeM": null,
+        "note": "未查到官方来源：NTB 的 /annapurna-circuit 返回 404；NTB《Annapurna Conservation Area》未给距离、累计爬升、建议天数、最高海拔。HRA 只给 Thorong Phedi 4,550 m（垭口下方），未给 Thorong La 垭口海拔；故 maxAltitudeM 也不填。",
+        "sourceUrl": "https://ntb.gov.np/en/annapurna-conservation-area"
+      },
+      "access": {
+        "nearestCity": "博卡拉（Pokhara）",
+        "nearestAirport": {
+          "name": "Pokhara Airport",
+          "code": "PKR"
+        },
+        "transport": [
+          "加德满都—Pokhara 202 km 公路或 30 分钟航班（NTB）",
+          "常见起点 Besisahar；Pokhara—Besisahar 的官方时长/方式未查到"
+        ],
+        "note": "NTB《Annapurna Conservation Area》原文：'From Pokhara, which is 202 km by road or 30 minutes by air from Kathmandu'。NTB 未给 Pokhara 机场 IATA 代码；PKR 为通用代码，官方页未确认；也未给 Pokhara 到 Besisahar 的交通时长。",
+        "sourceUrl": "https://ntb.gov.np/en/annapurna-conservation-area"
+      },
+      "logistics": {
+        "accommodation": "teahouse/lodge 为主；NTNC 称 ACAP 区内有 1,000+ lodges/teashops",
+        "bookingRequired": null,
+        "supplyPoints": null,
+        "note": "NTNC《ACAP》项目页原文：'over 1,000 lodges, teashops and hundreds of other subsidiary services'；NTB《Annapurna Conservation Area》列 Accommodation: Resort hotels, lodges, camping。是否需提前订未查到官方规定；具体补给点官方未列，故 supplyPoints=null。",
+        "sourceUrl": "https://ntnc.org.np/project/annapurna-conservation-area-project-acap"
+      },
+      "safety": {
+        "altitudeAdvice": [
+          "2,500 m 以上出现头痛、食欲下降、恶心、轻微活动即疲劳、头晕，应按 AMS 处理。",
+          "不要继续上升，休息、补水（不饮酒）；加重则与同伴下撤；症状完全消失后才继续上升。",
+          "预防：缓慢上升；2,500 m 以上睡眠海拔每日较前晚不超过 300–500 m；每上升 1,000 m 安排休息日；多喝干净水。",
+          "恶化信号：剧烈头痛、呕吐、走路像醉酒、意识改变、极度疲劳、静息呼吸困难 → 立即下撤（NTB 原文 'Descend! Descend! Descend!'）。"
+        ],
+        "aidPosts": [
+          "Manang 3,550 m（HRA aid post；2018 年建 rescue center）",
+          "Thorong Phedi 4,550 m（HRA 卫星诊所，现已停诊）"
+        ],
+        "helicopterRescue": "HRA《Health Problems》明确 HACE（走路像醉汉/不稳）需 'immediate helicopter evacuation'。Manang 有 HRA aid post 与 rescue center（2018 年由 MoCTCA 协助建成）；官方未给统一直升机呼叫流程、费用或保险要求。",
+        "communications": "NTB《Trekking in Nepal》仅称较大村庄常有 email 设施（'the larger villages often have email facilities'），未给移动网络覆盖说明；具体覆盖未查到官方来源。",
+        "note": "高原建议依据 NTB《Safety in the Mountains》与 HRA《Altitude》《Health Problems》；Manang aid post 与 Thorong Phedi 卫星诊所信息见 HRA 页面（后者已停诊，不要当作可用医疗点）。",
+        "sourceUrl": "https://www.himalayanrescue.org/manang-aid-post"
+      },
+      "sources": [
+        {
+          "title": "ACAP Online Permit",
+          "url": "https://epermit.ntnc.org.np/",
+          "site": "National Trust for Nature Conservation (NTNC)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Park Entry Fees",
+          "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "TIMS Card",
+          "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "TIMS Overview",
+          "url": "https://www.taan.org.np/page/tims-overview",
+          "site": "Trekking Agencies' Association of Nepal (TAAN)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Trekking Permit",
+          "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/trekking-permit",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Annapurna Conservation Area",
+          "url": "https://ntb.gov.np/en/annapurna-conservation-area",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Annapurna Conservation Area Project (ACAP)",
+          "url": "https://ntnc.org.np/project/annapurna-conservation-area-project-acap",
+          "site": "National Trust for Nature Conservation (NTNC)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Safety in the Mountains",
+          "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/safety-in-the-mountains",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Manang Aid Post",
+          "url": "https://www.himalayanrescue.org/manang-aid-post",
+          "site": "Himalayan Rescue Association Nepal (HRA)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Thorong Phedi Satellite Clinic",
+          "url": "https://www.himalayanrescue.org/thorong-phedi-satellite-clinic",
+          "site": "Himalayan Rescue Association Nepal (HRA)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Health Problems",
+          "url": "https://www.himalayanrescue.org/health-problems",
+          "site": "Himalayan Rescue Association Nepal (HRA)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Trekking in Nepal",
+          "url": "https://ntb.gov.np/en/things-to-do/trekking",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Travel Updates（最新条目 Travel Advisory: Heavy Rainfall，2026-10-29）",
+          "url": "https://ntb.gov.np/en/travel-updates1",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方公告",
+          "publishedAt": "2026-10-29",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Tourist Visa",
+          "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tourist-visa",
+          "site": "Nepal Tourism Board (NTB)",
+          "type": "官方指南",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        }
+      ]
+    }
+  ]
+}

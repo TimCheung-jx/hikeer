@@ -1,0 +1,458 @@
+{
+  "id": "wonderland-trail",
+  "name": "仙境步道",
+  "aliases": [
+    "Wonderland Trail",
+    "雷尼尔山环线",
+    "Mount Rainier Wonderland Trail"
+  ],
+  "location": {
+    "province": "美国",
+    "area": "华盛顿州·雷尼尔山国家公园（Mount Rainier National Park）",
+    "startPoint": "Longmire",
+    "endPoint": "Longmire（环线回到起点）",
+    "regionGroup": "北美"
+  },
+  "trail": {
+    "type": "环线",
+    "summary": "绕雷尼尔山一周约 93 英里的环线，只能在指定荒野营地过夜"
+  },
+  "intensity": {
+    "distanceKm": 150,
+    "totalAscentM": 8230,
+    "totalDescentM": 8230,
+    "daysMin": 10,
+    "daysMax": 14,
+    "maxAltitudeM": null,
+    "difficulty": 4,
+    "difficultyRationale": "93 英里累计爬升 8,230 m，需连续多日 1,000 m 级爬升，且必须按许可行程逐夜扎营",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 1523,
+      "maxAltM": null,
+      "distanceKm": 9.3,
+      "ascentM": 809,
+      "campName": "Devil's Dream",
+      "note": "Pyramid Creek 无 group site；Longmire 无营地，首日须直接走到营地"
+    },
+    {
+      "day": 2,
+      "campAltM": 1678,
+      "maxAltM": null,
+      "distanceKm": 17.1,
+      "ascentM": 1219,
+      "campName": "Klapatche Park",
+      "note": "无 group site"
+    },
+    {
+      "day": 3,
+      "campAltM": 1506,
+      "maxAltM": null,
+      "distanceKm": 12.4,
+      "ascentM": 610,
+      "campName": "Golden Lakes",
+      "note": null
+    },
+    {
+      "day": 4,
+      "campAltM": 853,
+      "maxAltM": null,
+      "distanceKm": 9.3,
+      "ascentM": 61,
+      "campName": "South Mowich River",
+      "note": null
+    },
+    {
+      "day": 5,
+      "campAltM": 1505,
+      "maxAltM": null,
+      "distanceKm": 7.1,
+      "ascentM": 732,
+      "campName": "Mowich Lake",
+      "note": "非荒野营地；SR165 关闭，本侧公路不可达"
+    },
+    {
+      "day": 6,
+      "campAltM": 984,
+      "maxAltM": null,
+      "distanceKm": 15.4,
+      "ascentM": 518,
+      "campName": "Carbon River",
+      "note": "Carbon River 入口关闭，无法经公路进出；Carbon River Ranger Station 关闭"
+    },
+    {
+      "day": 7,
+      "campAltM": 1705,
+      "maxAltM": null,
+      "distanceKm": 8,
+      "ascentM": 945,
+      "campName": "Mystic",
+      "note": "无 group site"
+    },
+    {
+      "day": 8,
+      "campAltM": 1907,
+      "maxAltM": null,
+      "distanceKm": 14,
+      "ascentM": 884,
+      "campName": "Sunrise",
+      "note": "园内最高营地；附近有 Sunrise Day Lodge（营业时）"
+    },
+    {
+      "day": 9,
+      "campAltM": 1816,
+      "maxAltM": null,
+      "distanceKm": 16.9,
+      "ascentM": 732,
+      "campName": "Summerland",
+      "note": "营地有 group site"
+    },
+    {
+      "day": 10,
+      "campAltM": 1060,
+      "maxAltM": null,
+      "distanceKm": 18.5,
+      "ascentM": 792,
+      "campName": "Nickel Creek",
+      "note": null
+    },
+    {
+      "day": 11,
+      "campAltM": 1202,
+      "maxAltM": null,
+      "distanceKm": 17.5,
+      "ascentM": 945,
+      "campName": "Paradise River",
+      "note": null
+    },
+    {
+      "day": 12,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 5.8,
+      "ascentM": 30,
+      "campName": "Longmire",
+      "note": "Longmire 无荒野营地，需当日结束行程"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      6,
+      10
+    ],
+    "closedMonths": [],
+    "note": "通常 7 月中至 10 月基本无雪；平均雪年不建议早于 7 月中下旬，更早需冬季技术（导航、冰镐自我制动、冰川河涉渡）。营地可订日期 6/1–10/10，Early Access Lottery 2 月开放、4/25 全面开售。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Wilderness Permit",
+      "Early Access Lottery（提前预订）",
+      "Walk-up 现场名额"
+    ],
+    "how": "在 recreation.gov（permit 4675317）预订：4/25 开售，须至少提前 2 天；2/3 名额可预订、1/3 现场先到先得（最多提前 1 天）。2 月参加 Early Access Lottery 可获得 3–4 月的预订窗口。出发前本人到 Wilderness Information Center 领纸质许可。",
+    "requirements": [
+      {
+        "name": "Wilderness Permit",
+        "mandatory": true,
+        "free": false,
+        "cost": "$6 不可退预订费 + $12/人/晚（15 岁及以下免费）",
+        "where": "recreation.gov/permits/4675317 或 ranger station",
+        "leadTime": "可预订窗口自 4/25 起，须至少提前 2 天；walk-up 最多提前 1 天",
+        "materials": [
+          "photo ID",
+          "紧急联系人电话",
+          "过夜车辆颜色/品牌/型号/车牌"
+        ],
+        "ageLimit": "15 岁及以下免荒野费",
+        "note": "全程过夜均需许可；开始日 12:00 未领取则取消；最多连续 13 晚/14 天；取消须提前 4 个整日（$6 不退）",
+        "sourceUrl": "https://www.recreation.gov/permits/4675317"
+      },
+      {
+        "name": "按许可行程与指定营地扎营",
+        "mandatory": true,
+        "free": null,
+        "cost": null,
+        "where": null,
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "全程 Wonderland 只能在指定营地扎营，禁止使用越野区；只能在许可指定营地与指定日期扎营，recreation.gov 上每日营地间里程上限 17.5 trail miles",
+        "sourceUrl": "https://www.nps.gov/mora/planyourvisit/wilderness-guidelines-and-regulations.htm"
+      },
+      {
+        "name": "食物防熊存放",
+        "mandatory": true,
+        "free": false,
+        "cost": "WIC 可免费借用防熊罐",
+        "where": "各营地 bear pole；WIC 借罐",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "指定营地内食物、垃圾与香味物品必须挂 bear-pole 或放入认可容器；无树高山与越野区强烈建议用防熊罐（非强制）",
+        "sourceUrl": "https://www.recreation.gov/permits/4675317"
+      },
+      {
+        "name": "公园门票",
+        "mandatory": true,
+        "free": false,
+        "cost": null,
+        "where": "园门或 recreation.gov sitepass",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "荒野许可不含入园门票，需另付",
+        "sourceUrl": "https://www.nps.gov/mora/planyourvisit/fees.htm"
+      },
+      {
+        "name": "团体人数限制",
+        "mandatory": true,
+        "free": null,
+        "cost": null,
+        "where": null,
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "每营地/区域 5 人，6–12 人须用 group site；6 人以上团体须在指定 group site 扎营",
+        "sourceUrl": "https://www.nps.gov/mora/planyourvisit/wilderness-guidelines-and-regulations.htm"
+      },
+      {
+        "name": "食物缓存（可选）",
+        "mandatory": false,
+        "free": true,
+        "cost": "$0（容器自备）",
+        "where": "Longmire WIC（7:30–17:00）、White River Campground 储物箱",
+        "leadTime": "邮寄须至少提前 2 周",
+        "materials": [
+          "塑料容器（5 加仑桶）",
+          "标签写姓名",
+          "领取地点与日期",
+          "许可号"
+        ],
+        "ageLimit": null,
+        "note": "每组每点最多 5 个容器；Mowich Lake/Carbon 因 Fairfax Bridge 关闭暂停接受缓存；Longmire 只收 UPS/FedEx",
+        "sourceUrl": "https://www.nps.gov/mora/planyourvisit/caching-food-and-fuel.htm"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "SR165 Carbon River Fairfax Bridge 关闭（行人与车辆均不可通行，无替代路线），Carbon River 与 Mowich Lake 无法经公路进入，Carbon River Ranger Station 关闭、Mowich 停止接受食物缓存；规划经该段的队伍须先向公园确认。依据 NPS 2026-10-23 更新的荒野许可页。",
+    "statusSourceUrl": "https://www.nps.gov/mora/planyourvisit/wilderness-permit.htm",
+    "note": "许可必须本人领取，不可代领；旺季多数日期需 2 月抽签或 4/25 开售即订；Longmire 无任何营地。"
+  },
+  "access": {
+    "nearestCity": "Ashford（西南入口，SR706）/ Enumclaw（东北入口，SR410）",
+    "nearestAirport": null,
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "主要公路入口：SR706（Nisqually/Longmire）、SR410（White River/Sunrise）、SR165（Carbon River/Mowich，当前因 Fairfax Bridge 关闭不可达）；各步道口均需自驾，园内无接驳到全部营地。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Devil's Dream",
+        "altitudeM": 1523,
+        "water": "营地就近水源，需自行处理",
+        "condition": "原始厕所、标记营位、bear pole",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Klapatche Park",
+        "altitudeM": 1678,
+        "water": "营地就近水源，需自行处理",
+        "condition": "原始厕所、标记营位、bear pole",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Golden Lakes",
+        "altitudeM": 1506,
+        "water": "营地就近水源，需自行处理",
+        "condition": "原始厕所、标记营位、bear pole",
+        "hasLodge": false
+      },
+      {
+        "day": 4,
+        "name": "South Mowich River",
+        "altitudeM": 853,
+        "water": "营地就近水源，需自行处理",
+        "condition": "原始厕所、标记营位、bear pole",
+        "hasLodge": false
+      },
+      {
+        "day": 5,
+        "name": "Mowich Lake",
+        "altitudeM": 1505,
+        "water": "营地就近水源，需自行处理",
+        "condition": "原始厕所、标记营位、bear pole",
+        "hasLodge": false
+      },
+      {
+        "day": 6,
+        "name": "Carbon River",
+        "altitudeM": 984,
+        "water": "营地就近水源，需自行处理",
+        "condition": "原始厕所、标记营位、bear pole",
+        "hasLodge": false
+      },
+      {
+        "day": 7,
+        "name": "Mystic",
+        "altitudeM": 1705,
+        "water": "营地就近水源，需自行处理",
+        "condition": "原始厕所、标记营位、bear pole",
+        "hasLodge": false
+      },
+      {
+        "day": 8,
+        "name": "Sunrise",
+        "altitudeM": 1907,
+        "water": "营地就近水源，需自行处理",
+        "condition": "原始厕所、标记营位、bear pole",
+        "hasLodge": false
+      },
+      {
+        "day": 9,
+        "name": "Summerland",
+        "altitudeM": 1816,
+        "water": "营地就近水源，需自行处理",
+        "condition": "原始厕所、标记营位、bear pole",
+        "hasLodge": false
+      },
+      {
+        "day": 10,
+        "name": "Nickel Creek",
+        "altitudeM": 1060,
+        "water": "营地就近水源，需自行处理",
+        "condition": "原始厕所、标记营位、bear pole",
+        "hasLodge": false
+      },
+      {
+        "day": 11,
+        "name": "Paradise River",
+        "altitudeM": 1202,
+        "water": "营地就近水源，需自行处理",
+        "condition": "原始厕所、标记营位、bear pole",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "Longmire（General Store、WIC 食物缓存）；White River Campground（食物缓存箱）；Sunrise Day Lodge（营业时可买基本补给）；Mowich Lake（因 SR165 关闭，暂停接受缓存）",
+    "waterSources": "各营地就近有水源；需自行过滤或处理",
+    "lightPackPossible": false,
+    "note": "本表为 12 天建议行程实际使用的营地；全线共 18 个 trailside 荒野营地 + 3 个非荒野营地（Mowich Lake、White River、Cougar Rock），Cougar Rock 需另在 recreation.gov 预订；营地设施为原始厕所、标记营位、bear pole 与就近水源。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Longmire（SR706）",
+      "White River（SR410）",
+      "Sunrise（SR410）",
+      "Mowich Lake（SR165，当前道路关闭）",
+      "Carbon River（当前不可达）"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "荒野许可咨询 360-569-6650；公园总机 360 569-2211；建议携带卫星通讯设备。 冰川河涉渡与早季雪坡是主要风险；禁止明火（仅白汽油/异丁烷/酒精炉）、宠物、自行车；垃圾全部带出。",
+    "satelliteRequired": false,
+    "signalCoverage": null
+  },
+  "experience": {
+    "highlights": [
+      "Carbon Glacier 与 Mystic Lake",
+      "Sunrise 与 Summerland 高山草甸",
+      "Indian Bar 冰斗",
+      "Klapatche Park 日落",
+      "Panhandle Gap 高山段"
+    ],
+    "photographySpots": [
+      "Indian Bar",
+      "Summerland",
+      "Klapatche Park",
+      "Sunrise",
+      "Mystic Lake"
+    ],
+    "gearEssential": [
+      "防熊罐（强烈建议）",
+      "滤水器",
+      "防水外套与绑腿",
+      "冰爪/冰镐（6–7 月上旬）",
+      "卫星通讯设备",
+      "现金或卡（现场许可仅刷卡）"
+    ],
+    "suitableFor": [
+      "有 7–14 天连续徒步经验者",
+      "能按许可行程控制每日里程者",
+      "高山草甸与冰川景观爱好者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Wilderness Permits – Mount Rainier",
+        "url": "https://www.nps.gov/mora/planyourvisit/wilderness-permit.htm",
+        "site": "nps.gov（Mount Rainier 国家公园）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Wilderness Guidelines and Regulations",
+        "url": "https://www.nps.gov/mora/planyourvisit/wilderness-guidelines-and-regulations.htm",
+        "site": "nps.gov（Mount Rainier 国家公园）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "The Wonderland Trail",
+        "url": "https://www.nps.gov/mora/planyourvisit/the-wonderland-trail.htm",
+        "site": "nps.gov（Mount Rainier 国家公园）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Caching Food and Fuel",
+        "url": "https://www.nps.gov/mora/planyourvisit/caching-food-and-fuel.htm",
+        "site": "nps.gov（Mount Rainier 国家公园）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Mount Rainier Wilderness and Climbing Permits – Recreation.gov",
+        "url": "https://www.recreation.gov/permits/4675317",
+        "site": "recreation.gov",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Fees & Passes – Mount Rainier",
+        "url": "https://www.nps.gov/mora/planyourvisit/fees.htm",
+        "site": "nps.gov（Mount Rainier 国家公园）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "NPS 官方数据完整：93 英里环线、21 段官方里程与爬升、20 个荒野营地海拔均可逐条核对，许可与费用、领取规则、食物缓存规定清楚。2026 年 SR165 Fairfax Bridge 关闭使 Carbon River/Mowich Lake 一侧公路不可达，需在行程中避开该侧补给与撤离。全程最高点官方页未给出，仅公布营地海拔（最高 Sunrise 6,256 ft / 1,907 m）。",
+    "crowdLevel": "many",
+    "crowdNote": "夏季营地需求极高，完整环线几乎必须走 2 月 Early Access Lottery 或 4/25 开售即订；1/3 现场名额需提前一天排队。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "needsReview": false,
+    "fieldConfidence": {}
+  },
+  "windows": []
+}

@@ -1,0 +1,305 @@
+{
+  "routes": [
+    {
+      "id": "camino-frances",
+      "name": "圣地亚哥朝圣之路 法国之路",
+      "permits": [
+        {
+          "name": "Credencial（朝圣者证书）",
+          "mandatory": false,
+          "cost": null,
+          "where": "教会机构：堂区教堂、兄弟会（confraternity）、教区、Camino 之友协会",
+          "leadTime": null,
+          "note": "不是许可证，全线徒步本身不需要任何许可；但不带 Credencial 无法入住教会庇护所，也无法申请 Compostela。Oficina del Peregrino 原文说它有两个用途：“1) access to hostels offered by the Christian hospitality of the Way, 2) serve as certification in applying for the Compostela”，并强调 “The Credencial does not generate any rights to the pilgrim.” 页面未标价格，故 cost 填 null。",
+          "sourceUrl": "https://oficinadelperegrino.com/en/pilgrimage/the-credencial/"
+        },
+        {
+          "name": "Compostela（朝圣完成证书）",
+          "mandatory": false,
+          "cost": "免费",
+          "where": "Santiago de Compostela 朝圣者办公室，Rúa Carretas nº33, 15705",
+          "leadTime": "现场凭 QR 排队票办理；旺季官方明示不保证当日领取",
+          "note": "领取条件原文：“completion of at least 100 continuous kilometers on the same route”（步行或骑马；骑车 200 km）；“The final stage must include at least, the last one leading into Santiago's Cathedral.”；若在西班牙境外已开始官方认可路线，“the required distance in Spain shall be no less than 70 kilometers.”。需 Credencial 沿途盖章，且只发给以宗教或灵性为动机的朝圣者。",
+          "sourceUrl": "https://oficinadelperegrino.com/en/pilgrimage/the-compostela/"
+        }
+      ],
+      "currentStatus": {
+        "verdict": "open",
+        "note": "截至 2026-11-21 未检索到官方封闭、限流或改线通告。官方页面未列出任何许可证要求，全线徒步本身无需许可；实际必须准备的是 Credencial（见 permits）。朝圣者办公室官网显示每日 10:00–19:00 办公（12/25、1/1 除外），新闻更新到 2026-01-06，首页“今日到达人数”为动态计数（抓取时为 0），未见异常告示。2027 年为 Jacobeo 圣年，西班牙政府已依 Real Decreto-ley 8/2025（2025-07-08）将其列为“acontecimiento de excepcional interés público”，但官方尚未公布圣年期间的封路或限流安排。",
+        "sourceUrl": "https://oficinadelperegrino.com/en/"
+      },
+      "season": {
+        "months": null,
+        "note": "官方没有给出全线推荐月份。可引的官方季节提示来自国民警卫队《Decálogo》：“Evita caminar solo (sobre todo si eres mayor) y, a ser posible, entre los meses de noviembre y marzo.”（尽量避免 11 月至 3 月独行）；同页要求“Procura hacer tus desplazamientos durante las horas diurnas”。Xunta 只对骑行给建议：“La época ideal para hacerlo es a inicios de septiembre (clima agradable y días aún largos)”。夏季 Meseta 高温的官方原文未取得，因此 months 留 null，不凭印象写 4–10 月。",
+        "sourceUrl": "https://web.guardiacivil.es/pdflink/es/fb46b663-4062-11eb-8bde-6d0b3e4c7555/Consejos-de-Seguridad-en-el-Camino-de-Santiago-y-Camino-Lebaniego.pdf"
+      },
+      "intensity": {
+        "distanceKm": 780,
+        "ascentM": null,
+        "days": "约 32 天（按官方 32 段）",
+        "maxAltitudeM": null,
+        "note": "Turespaña 页首写“Distance: 930 km. Stages: about 32.”，同页把 Aragón 支线单列为“Approximate distance: 150 kilometres”，两支在 Puente de la Reina 汇合，故 930−150=780 km，即经典 Saint-Jean-Pied-de-Port/Roncesvalles→Santiago 主线。页面另有“arriving in Santiago de Compostela Cathedral after another 800 kilometres”，并未直接写 780，所以 780 是按官方分区数推算而非原文数字。累计爬升与最高海拔无官方数据，填 null；Gronze 的 33 段表也未给总里程或累计爬升；“about 32”是官方分段数，不等于每日行程建议。",
+        "sourceUrl": "https://www.spain.info/en/camino-santiago/french-way-camino-santiago/"
+      },
+      "access": {
+        "nearestCity": "Saint-Jean-Pied-de-Port（法国起点）；Bayonne（最近铁路枢纽）；Pamplona（西班牙侧最近大城市）",
+        "nearestAirport": "Bayonne-Anglet-Biarritz 国际机场（Biarritz Pays Basque）；另有 Pau-Pyrénées、San Sebastián、Bilbao 机场",
+        "transportToStart": "火车：Bayonne SNCF 站（巴黎 TGV 直达）每日有列车连接 Saint-Jean-Pied-de-Port 站（Avenue Renaud）；巴士：Hiruak Bat 全年运营 Saint-Palais–Saint-Jean-Pied-de-Port–Saint-Étienne-de-Baïgorry 接驳；公路：Bayonne 走 D932，Pamplona 经 Roncevaux/Arnéguy 走 C135+D933。",
+        "note": "出自 Saint-Jean-Pied-de-Port 旅游局“Comment venir ?”页：“Gare SNCF de Saint-Jean-Pied-de-Port : Liaisons quotidiennes avec la gare de Bayonne”；“Toute l'année, un service de navettes de bus assurant la liaison Saint-Palais/Saint-Jean-Pied-de-Port/Saint-Etienne-de-Baïgorry est proposé par la société Hiruak Bat.”。机场写作“Aéroport international de Bayonne-Anglet-Biarritz”，每日直飞巴黎、里昂、Clermont-Ferrand、伦敦；页面与机场官网均未印 IATA 代码，故不写 BIQ，避免把常识当来源。",
+        "sourceUrl": "https://www.st-jean-pied-de-port.fr/decouvrir/comment-venir/"
+      },
+      "logistics": {
+        "accommodation": "albergue（庇护所）体系，含公立、私立与教区/堂区庇护所；Credencial 是入住教会庇护所的凭证",
+        "bookingRequired": null,
+        "bookingHow": null,
+        "cost": null,
+        "resupply": null,
+        "campingRules": null,
+        "note": "Xunta 只给了加利西亚公立网络的数据：“La Red Pública de Albergues del Camino de Santiago en Galicia, gestionados por la S.A. de Xestión do Plan Xacobeo, nació en 1993 y alcanza hoy 76 centros y más de 3.000 plazas.”。官方页面未说明旺季是否必须预订、床位价格或全线补给点清单，故 bookingRequired、cost、resupply 均填 null。",
+        "sourceUrl": "https://www.caminodesantiago.gal/es/descubre/el-camino-en-la-actualidad/la-red-de-albergues-publicos"
+      },
+      "safety": {
+        "rescue": "紧急电话 112（医疗、消防、治安通用）；国民警卫队 062；国家警察 091；地方警察 092；内政部 AlertCops App 可发送带定位的报警，含 Camino 专用“Guardián Benemérito”功能（24/7 中心）",
+        "weatherRisk": null,
+        "communication": "随身携带电量充足的手机；可用 AlertCops 向 24/7 中心共享最近位置；官方建议让亲友知道你的行程",
+        "note": "国民警卫队《Decálogo》PDF 原文：“alerta al número universal (urgencia sanitaria, bomberos, seguridad ciudadana 112) o a las fuerzas y cuerpos de seguridad: Guardia CIVIL (062). Cuerpo Nacional de Policía (091). Policía Local (092).”；“Evita caminar solo (sobre todo si eres mayor) y, a ser posible, entre los meses de noviembre y marzo.”。AlertCops 部分写明：可在 Camino 沿线 30 个点位收到地理定位安全提示，可把最近 10 个位置共享给 24/7 警务中心，支持 100 种语言的聊天。天气风险（高温、降雪）无官方原文，weatherRisk 填 null。",
+        "sourceUrl": "https://web.guardiacivil.es/pdflink/es/fb46b663-4062-11eb-8bde-6d0b3e4c7555/Consejos-de-Seguridad-en-el-Camino-de-Santiago-y-Camino-Lebaniego.pdf"
+      },
+      "sources": [
+        {
+          "title": "The Compostela",
+          "url": "https://oficinadelperegrino.com/en/pilgrimage/the-compostela/",
+          "site": "Oficina del Peregrino (Catedral de Santiago)",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "The Credencial",
+          "url": "https://oficinadelperegrino.com/en/pilgrimage/the-credencial/",
+          "site": "Oficina del Peregrino (Catedral de Santiago)",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Pilgrim's Office – Home",
+          "url": "https://oficinadelperegrino.com/en/",
+          "site": "Oficina del Peregrino (Catedral de Santiago)",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "The French Way – Camino de Santiago",
+          "url": "https://www.spain.info/en/camino-santiago/french-way-camino-santiago/",
+          "site": "Turespaña（西班牙国家旅游局）",
+          "type": "official-tourism",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Camino Francés",
+          "url": "https://www.gronze.com/camino-frances",
+          "site": "Gronze",
+          "type": "guide",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Consejos y recomendaciones",
+          "url": "https://www.caminodesantiago.gal/es/preparate/consejos-y-recomendaciones",
+          "site": "Xunta de Galicia",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "La Red Pública de Albergues del Camino de Santiago en Galicia",
+          "url": "https://www.caminodesantiago.gal/es/descubre/el-camino-en-la-actualidad/la-red-de-albergues-publicos",
+          "site": "Xunta de Galicia",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Año Santo Jacobeo 2027",
+          "url": "https://www.cultura.gob.es/consejo-jacobeo/es/anos-santos-jacobeos/2027.html",
+          "site": "Ministerio de Cultura de España",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "La Xunta invita en Argentina a vivir un Xacobeo 2027 abierto al mundo",
+          "url": "https://www.caminodesantiago.gal/ja/sala-de-prensa/detalle?content=/60-Espazo-institucional/.content/noticias/noticia_1855.xml",
+          "site": "Xunta de Galicia",
+          "type": "official",
+          "publishedAt": "2026-10-08",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Decálogo sobre usos y consejos para el buen peregrino",
+          "url": "https://web.guardiacivil.es/pdflink/es/fb46b663-4062-11eb-8bde-6d0b3e4c7555/Consejos-de-Seguridad-en-el-Camino-de-Santiago-y-Camino-Lebaniego.pdf",
+          "site": "Guardia Civil（Ministerio del Interior）",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Comment venir ?",
+          "url": "https://www.st-jean-pied-de-port.fr/decouvrir/comment-venir/",
+          "site": "Office de Tourisme de Saint-Jean-Pied-de-Port",
+          "type": "official-tourism",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": "tour-du-mont-blanc",
+      "name": "环勃朗峰（Tour du Mont Blanc）",
+      "permits": [],
+      "currentStatus": {
+        "verdict": "advisory",
+        "note": "官方 FAQ、La Chamoniarde 与三国旅游局页面均未列出 TMB 的许可证要求（全线徒步本身无需许可），故 permits 为空。真正的强制项是旺季山屋预订和分国野营管制。按官方季节（6 月中–9 月中）推断，2026-11-21 已过徒步季：山屋应已关闭、高垭口有积雪，不应按夏季行走。官方通告：瑞士段 Prayon–Branche（Treutsebo）因落石改线，新线自 2026-07-11 起开放并设标识，旧线永久关闭，该区域严禁 camping/bivouac；其余路段本次未见封闭通告。",
+        "sourceUrl": "https://www.autourdumontblanc.com/en/"
+      },
+      "season": {
+        "months": "6月中旬–9月中旬",
+        "note": "TMB 官网：“ideal season runs from mid-June to mid-September. July and August offer the best conditions but also the highest footfall.”；FAQ：“classic season runs from mid-June to mid-September, when the passes are free of snow and the refuges are open. Patches of old snow may still remain in June and early July.”；La Chamoniarde：“Remaining snowfields can make passages over the great passes delicate until early July.”。山屋开放期同为 6 月中–9 月中。",
+        "sourceUrl": "https://www.montourdumontblanc.com/en/faq"
+      },
+      "intensity": {
+        "distanceKm": 170,
+        "ascentM": 10000,
+        "days": "7–12 天（官方）；山屋协会口径约 10 天",
+        "maxAltitudeM": 2537,
+        "note": "TMB 官网：“170 km through France, Italy and Switzerland”、“approximately 170 km and 10,000 m of elevation gain”、“usually walked in 7 to 12 days”；La Chamoniarde 给 168 km、8–10 天、每天约 6 小时。最高点：“The Grand Col Ferret (2,537 m) is generally considered the highest point on the classic Tour du Mont-Blanc route.”；Fenêtre d'Arpette 2,665 m 是变线，不计入经典线最高点。",
+        "sourceUrl": "https://www.montourdumontblanc.com/en/"
+      },
+      "access": {
+        "nearestCity": "Chamonix（法国）；Courmayeur（意大利）；Martigny（瑞士）",
+        "nearestAirport": "Geneva Airport（日内瓦机场，IATA: GVA）",
+        "transportToStart": "日内瓦机场→Chamonix 约 1 小时（火车/巴士/高速路）；Mont-Blanc Express：Saint-Gervais-les-Bains–Le Fayet↔Chamonix 谷（Les Bossons、Les Houches、Servoz），瑞士侧 Martigny↔Vallorcine/Argentière/Les Praz；巴黎、里昂、安纳西、Bellegarde、日内瓦、Martigny 均有定期火车到 Chamonix；意大利方向经 Mont Blanc Tunnel。",
+        "note": "Chamonix 旅游局原文：“Chamonix is near Geneva international airport (in Switzerland), to which it is connected by an expressway. The Mont Blanc Tunnel provides direct access from Italy.”；“Geneva, Lyon and Milan airports are respectively 1 and 2 hours from Chamonix.”；“There are regular trains to Chamonix from Paris, Lyon, Annecy, Bellegarde, Geneva and Martigny.”。该页只写“Geneva international airport”，未印 IATA 代码；GVA 是机场官网 gva.ch 对应的代码，标注在此但非页面正文。",
+        "sourceUrl": "https://en.chamonix.com/usual-information-services/transports"
+      },
+      "logistics": {
+        "accommodation": "refuge（山屋）为主，辅以 gîte/guesthouse；TMB 山屋协会“43 Members / 51 Refuges and guesthouses / 3 Countries represented”",
+        "bookingRequired": true,
+        "bookingHow": "autourdumontblanc.com 在线预订或各山屋官网；2027 夏季协会山屋预订自 2026-10-15 开放",
+        "cost": "半食宿宿舍约 €65–95/晚；7–10 天住宿合计约 €500–900",
+        "resupply": null,
+        "campingRules": "法国：野营一般允许一晚（日落–日出），但 Chamonix 市境内禁止（高处除外），Lac Blanc、Col des Posettes 禁止，Aiguilles Rouges 保护区指定点须在 reserve-bivouac74.fr 预订，Vallorcine 1700 m 以上允许，Les Contamines 的 Pont de la Rollaz/La Balme 指定区强制预订，Vallée des Glaciers（Mottets–Col de la Seigne）禁营；意大利 Aosta：一切 camping 禁止，2500 m 以下禁 bivouac，违者罚款 €566；瑞士 Valais：bivouac 普遍禁止，仅树线以上/紧急等例外，camping 限指定营地。",
+        "note": "FAQ 原文：“Do I need to book refuges in advance? Yes, booking is strongly recommended, and even essential in high season. The most popular refuges are often fully booked several months in advance.”；La Chamoniarde：“Booking accommodation is wise, and even mandatory in some places. It is required to pay a deposit in some huts.”；官方 good practices：“Bivouacking is regulated on the Tour du Mont-Blanc. Depending on the area, it may be limited, banned, or permitted only close to certain refuges and within specific hours.”。补给点无官方清单，resupply 填 null。",
+        "sourceUrl": "https://www.montourdumontblanc.com/en/faq"
+      },
+      "safety": {
+        "rescue": "112（法国、意大利、瑞士三国通用）",
+        "weatherRisk": "午后雷暴多发（约 14:00–17:00），建议早出发、15:00 前结束当日行程；6 月中前 Bonhomme、Col des Fours、Fenêtre d'Arpette 北坡仍有雪斑；垭口段注意落石、失温与能见度",
+        "communication": "三国均可拨 112；Les Contamines–Les Chapieux–Courmayeur 段有手机信号盲区；行前向山屋管理员确认路况",
+        "note": "FAQ：“112 works in all three countries (France, Italy, Switzerland)”，并提示 Les Contamines–Les Chapieux–Courmayeur 一段无信号；官方天气页（https://www.montourdumontblanc.com/en/actualites/weather-snow-and-trail-conditions-on-the-tmb）说午后雷暴集中在 14:00–17:00、建议 15:00 前收工，6 月中前 Bonhomme、Col des Fours、Fenêtre d'Arpette 北坡有残雪。La Chamoniarde 建议过垭口前向山屋管理员问路况、早出发并带保暖层。",
+        "sourceUrl": "https://www.montourdumontblanc.com/en/faq"
+      },
+      "sources": [
+        {
+          "title": "Tour du Mont-Blanc – Official site",
+          "url": "https://www.montourdumontblanc.com/en/",
+          "site": "Association des Gardiens de Refuges du TMB",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "FAQ – Tour du Mont Blanc",
+          "url": "https://www.montourdumontblanc.com/en/faq",
+          "site": "Association des Gardiens de Refuges du TMB",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "The passes of the Tour: the iconic crossings",
+          "url": "https://www.montourdumontblanc.com/en/actualites/the-passes-of-the-tour-the-iconic-crossings",
+          "site": "Association des Gardiens de Refuges du TMB",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Wild camping – Tour du Mont Blanc",
+          "url": "https://www.montourdumontblanc.com/en/wild-camping",
+          "site": "Association des Gardiens de Refuges du TMB",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Weather, snow and trail conditions on the TMB",
+          "url": "https://www.montourdumontblanc.com/en/actualites/weather-snow-and-trail-conditions-on-the-tmb",
+          "site": "Association des Gardiens de Refuges du TMB",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "About – Tour du Mont Blanc",
+          "url": "https://www.montourdumontblanc.com/en/about",
+          "site": "Association des Gardiens de Refuges du TMB",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Good practices – Tour du Mont Blanc",
+          "url": "https://www.montourdumontblanc.com/en/good-practices",
+          "site": "Association des Gardiens de Refuges du TMB",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Tour du Mont-Blanc",
+          "url": "https://www.chamoniarde.com/en/your-activities/tour-du-mont-blanc",
+          "site": "La Chamoniarde（Société des Guides de Chamonix）",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Bivouac",
+          "url": "https://www.chamoniarde.com/en/mountain-topics/bivouac",
+          "site": "La Chamoniarde（Société des Guides de Chamonix）",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Transports",
+          "url": "https://en.chamonix.com/usual-information-services/transports",
+          "site": "Office de Tourisme de Chamonix-Mont-Blanc",
+          "type": "official-tourism",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Autour du Mont Blanc",
+          "url": "https://www.autourdumontblanc.com/en/",
+          "site": "Fondazione Montagna Sicura / Espace Mont-Blanc",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Genève Aéroport – Passengers",
+          "url": "https://www.gva.ch/en/passengers",
+          "site": "Genève Aéroport",
+          "type": "official",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "routes": [
+    {
+      "id": "milford-track",
+      "name": "米尔福德步道",
+      "permits": [
+        {
+          "name": "Great Walks 小屋预订（Milford Track Huts）",
+          "mandatory": true,
+          "cost": "旺季 2026-11-01–2027-04-30：成人 NZ$106/人/晚；国际成人 NZ$152/人/晚；NZ 儿童（5–17 岁）NZ$53；国际儿童（0–17 岁）NZ$76；0–4 岁免费。淡季 2026-05-01–2026-10-31：成人 NZ$30、儿童 NZ$15（NZ 与国际同价）。",
+          "where": "DOC Great Walks 在线预订系统 bookings.doc.govt.nz（Milford Track，place_id=873）",
+          "leadTime": "2026/27 季（住 2026-07-01–2027-06-30）于 2026-05-13 09:30 开放预订；旺季须在出发前订满 3 晚（Clinton、Mintaro、Dumpling），名额有限。",
+          "note": "依据 DOC《Fees and bookings: Milford Track》：“Prices are per person, per night. NZ rates are for New Zealand visitors and INT rates are for international visitors.” 价目表列 1 November – 30 April：$106 / $152 / $53 / $76 / Free；1 May – 30 June 与 1 July – 31 October：$30 / $30 / $15 / $15。另据 DOC 2026-03-26 新闻，上一季 Milford Track 小屋入住率约 95%。",
+          "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/fees-and-bookings"
+        },
+        {
+          "name": "进出步道的船/巴士交通（必须提前预订）",
+          "mandatory": true,
+          "cost": null,
+          "where": "DOC 列出的 Fiordland 独立运输运营商（需自行向其预订船与巴士）",
+          "leadTime": "出发前预订；页面明确 “Transport must be booked in advance.”",
+          "note": "依据 DOC《Milford Track》页：“From Te Anau, take a bus or private transport to Te Anau Downs (30 minutes), then a boat trip to Glade Wharf at the head of Lake Te Anau (1 hour 15 minutes).” 以及 “There is no vehicle or private access to the start/end of the track.” 费用因运营商而异，官网未给统一价格。",
+          "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/"
+        }
+      ],
+      "currentStatus": {
+        "verdict": "open",
+        "note": "2026-11-21 抓取 DOC 主页面与 Fiordland alerts 页，均无 Milford Track 关闭通告；2026/27 旺季（1 Nov 2026–30 Apr 2027）正在进行。页面同时警告暴雨可能导致 track closures，且雪崩风险可延至 12 月。",
+        "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/alerts/"
+      },
+      "season": {
+        "openPeriod": "Great Walks 旺季 2026-11-01–2027-04-30（最后出发日 2027-04-28）；淡季 2026-05-01–2026-10-31 开放但无需预订。",
+        "note": "依据 DOC《Fees and bookings: Milford Track》：“In the Great Walks season (1 November 2026 – 30 April 2027 last departure 28 April 2027)” 与 “Outside the Great Walks season (1 May 2026 – 31 October 2026)… Bookings are not required. Bunks are first come, first served.”",
+        "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/fees-and-bookings"
+      },
+      "intensity": {
+        "distanceKm": 53.5,
+        "totalAscentM": null,
+        "suggestedDays": "4 天 3 晚",
+        "maxAltitudeM": 1154,
+        "note": "依据 DOC《Milford Track》页：“53.5 km one way”“4 days”“The Milford Track can only be walked in one direction over 3 nights and 4 days.”；最高点为 Omanui/McKinnon Pass（1154 m），第 3 天爬升超过 500 m、下降 1000 m。官网未给累计爬升数字。",
+        "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/"
+      },
+      "access": {
+        "nearestCity": "Te Anau（最近城镇）；Queenstown 为官方巴士可达的更大城市",
+        "nearestAirport": null,
+        "airportNote": "DOC 页面未提供机场信息，也未推荐机场；仅说明终点有巴士返回 Te Anau 并可前往 Queenstown。为避免推测“最近机场”，此处留空。",
+        "toTrailhead": "Te Anau 乘车 30 分钟到 Te Anau Downs，再乘船 1 小时 15 分到 Glade Wharf；终点 Sandfly Point 乘船 20 分钟到 Milford Sound，再乘巴士回 Te Anau 或 Queenstown。",
+        "note": "依据 DOC《Milford Track》页：“The track finishes at Sandfly Point on Milford Sound. Take a boat trip (20 minutes) to Milford Sound/Piopiotahi, where there are bus services back to Te Anau and on to Queenstown.” 页面并注明无手机信号。",
+        "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/"
+      },
+      "logistics": {
+        "huts": "3 座 DOC 小屋：Clinton Hut、Mintaro Hut、Dumpling Hut；有床位、床垫、暖气、厕所、基本炊事设施、太阳能照明和冷水；不提供餐具或淋浴；有 DOC ranger 驻守。",
+        "camping": "全程禁止露营（Camping is not permitted on the Milford Track）。",
+        "bookingRequired": true,
+        "resupply": "无补给点；需背 4 天食物，小屋不售食物。",
+        "note": "依据 DOC《Milford Track》页：“There are three huts on the Milford Track, which must be booked well in advance during the Great Walks season. Camping is not permitted on the Milford Track.” 以及 “Huts have bunks, mattresses, heating, toilets, basic cooking facilities, solar-powered lighting and cold running water.”",
+        "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/"
+      },
+      "safety": {
+        "rescue": "DOC 在旺季把雪崩风险控制在低水平，必要时可用直升机把徒步者飞越危险段（费用由徒步者承担）。",
+        "weather": "Fiordland 年降雨可达 9000 mm；暴雨可能造成步道关闭；雪崩风险可延至 12 月。",
+        "communication": "步道全线无手机信号（There is no cellphone coverage）。",
+        "note": "依据 DOC《Milford Track》页：“Fiordland National Park experiences very high rainfall (up to 9000 mm per year)… Track closures are possible”；“The risk of avalanche can extend into December… walkers may be flown (at their cost) over dangerous sections.”；同页 “There is no cellphone coverage.”",
+        "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/"
+      },
+      "sources": [
+        {
+          "title": "Milford Track",
+          "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/",
+          "site": "Department of Conservation (DOC)",
+          "type": "官方页面",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Fees and bookings: Milford Track",
+          "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/milford-track/fees-and-bookings",
+          "site": "Department of Conservation (DOC)",
+          "type": "官方页面",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Great Walks Milford Track brochure (PDF)",
+          "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/fiordland/great-walks-milford-track-brochure.pdf",
+          "site": "Department of Conservation (DOC)",
+          "type": "官方手册 PDF",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Ready, set, naturing: DOC Great Walk, hut and campsite bookings open from 12 May",
+          "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/ready-set-naturing-doc-great-walk-hut-and-campsite-bookings-open-from-12-may/",
+          "site": "Department of Conservation (DOC)",
+          "type": "官方新闻稿",
+          "publishedAt": "2026-03-26",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Alerts: Fiordland region",
+          "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/alerts/",
+          "site": "Department of Conservation (DOC)",
+          "type": "官方警报页",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Milford Track hut bookings",
+          "url": "https://bookings.doc.govt.nz/Web/Default.aspx#!greatwalk-result?place_id=873",
+          "site": "Department of Conservation (DOC) booking system",
+          "type": "官方预订系统",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": "overland-track",
+      "name": "欧弗兰步道",
+      "permits": [
+        {
+          "name": "Overland Track Pass",
+          "mandatory": true,
+          "cost": "2026-10-01–2027-05-31：成人 A$312；17 岁及以下 A$272；优惠 A$272。费用含步行期间的公园门票，以及 Cradle Mountain 游客中心→Ronny Creek 的穿梭巴士；6–9 月另需有效 park pass。",
+          "where": "Tasmania Parks & Wildlife Service 在线预订系统 azapps.customlinc.com.au/tasparksoverland",
+          "leadTime": "每年 7 月第一个周二 09:00（AEST）开放下一季；每组最多 8 人；每个出发日最多 34 名独立徒步者；仅限从北向南。",
+          "note": "依据 PWS《Overland Track》页：“Overland Track Pass Fees apply from 1 October - 31 May inclusive. Adults - $312; Children (17 years and under) - $272; Concession - $272”；“The Overland Track fee includes park entry for the duration of your walk during the booking season.” 以及 “You can only book up to eight people online.”（FAQ：每组最多 8 人）。",
+          "sourceUrl": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track"
+        },
+        {
+          "name": "Lake St Clair 渡轮（Narcissus Hut→Cynthia Bay）",
+          "mandatory": false,
+          "cost": null,
+          "where": "Lake St Clair Lodge（私人运营，需另行预订）",
+          "leadTime": "出发前预订；也可选择沿湖岸步道 17.5 km 走到游客中心（多 1 天）。",
+          "note": "依据 PWS《Overland Track》页：“The walk usually finishes at Narcissus Hut. Most walkers take a ferry from here to the Lake St Clair Visitor Centre (a ferry booking is required). Alternatively it's possible to walk the 17.5 km along the lake… adding an extra day.” 渡轮费用由运营方收取，官网未给价格。",
+          "sourceUrl": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track"
+        }
+      ],
+      "currentStatus": {
+        "verdict": "open",
+        "note": "2026-11-21 抓取 PWS Alerts 页无 Overland Track 关闭通告；主页面列夏季 1 Oct–31 May 正常开放，Features 标注 Fuel stove only（全程仅限燃料炉）。全州另有季节性禁火通告（2026-10-26 起），但页面未点名 Overland Track。",
+        "sourceUrl": "https://parks.tas.gov.au/alerts"
+      },
+      "season": {
+        "openPeriod": "夏季 2026-10-01–2027-05-31；冬季 2027-06-01–2027-09-23（2026 冬季注册已关闭，2027 年 4 月重开）。",
+        "note": "依据 PWS《Overland Track》页：“Season runs from 1 October to 31 May (inclusive).” 与 “Season runs from 1 June to 23 September (inclusive). Registrations are currently closed and will reopen for winter 2027 in April 2027.”",
+        "sourceUrl": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track"
+      },
+      "intensity": {
+        "distanceKm": 65,
+        "totalAscentM": null,
+        "suggestedDays": "6 天（多数徒步者）",
+        "maxAltitudeM": null,
+        "note": "依据 PWS《Overland Track》页：“6 days one way, 65km one way”；“Almost half of the track is above 1000 metres in elevation”；“Optional side trips lead to… Mount Ossa (1617 m), Tasmania’s highest peak.” Mount Ossa 为侧峰，官网未给主步道最高点，故 maxAltitudeM 留空；累计爬升亦未给。",
+        "sourceUrl": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track"
+      },
+      "access": {
+        "nearestCity": "Cradle Mountain 游客中心（北端）/ Cynthia Bay（南端）；Hobart、Launceston、Devonport 全年有交通",
+        "nearestAirport": {
+          "code": "HBA / LST / DPO",
+          "name": "Hobart / Launceston / Devonport",
+          "note": "PWS 仅列三城全年有交通，未比较距离；三地机场代码分别为 HBA、LST、DPO。"
+        },
+        "toTrailhead": "从 Cradle Mountain 游客中心乘穿梭巴士到 Ronny Creek 起点（含在 Pass 费用内）；终点 Narcissus Hut 乘渡轮到 Cynthia Bay，再转巴士。",
+        "note": "依据 PWS 页面：“Transport to and from Cradle Mountain and Lake St Clair visitor centres is available all year from Hobart, Launceston and Devonport”；“You can board the Shuttle Bus outside the Visitor Centre and travel to the departure point at Ronny Creek.”",
+        "sourceUrl": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track"
+      },
+      "logistics": {
+        "huts": "沿途设 DOC 小屋与指定营地；小屋不能预订、先到先得，可能满员，因此必须携带帐篷。",
+        "camping": "可在指定营地扎营；小屋满员时使用帐篷。",
+        "bookingRequired": true,
+        "resupply": "无补给点；需背 6 天食物与装备，终点 Cynthia Bay 才有游客中心。",
+        "note": "依据 PWS 页面：“Huts cannot be booked and there may not be space for all walkers. For this reason, you must carry a tent.” 以及 “Once you start walking, the next road and commercial centre you will come to at the end of the track, six days later. You will need to carry your own equipment and food for the entire journey.”",
+        "sourceUrl": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track"
+      },
+      "safety": {
+        "rescue": "可租 Personal Locator Beacon（PLB）：Service Tasmania 门店（Hobart、Launceston、Burnie、Devonport）或 Cradle Mountain、Lake St Clair 游客中心（数量有限、不可预留）。",
+        "weather": "高山天气突变，雪、雨、强风全年都可能；近半路线在 1000 m 以上。",
+        "communication": "官网建议携带 PLB 并在起点/终点及每座小屋的 log book 登记行程；页面未给手机信号覆盖说明。",
+        "note": "依据 PWS 页面：“Deaths have occurred, including in summer, when walkers were not properly prepared.”；“Almost half of the track is above 1000 metres in elevation on exposed plateaus in a remote area.”；“PLBs can be hired from Service Tasmania shops…”。",
+        "sourceUrl": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track"
+      },
+      "sources": [
+        {
+          "title": "Overland Track",
+          "url": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track",
+          "site": "Tasmania Parks & Wildlife Service",
+          "type": "官方页面",
+          "publishedAt": "2026-10-23",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Overland Track - booking information",
+          "url": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track/overland-track-booking-information",
+          "site": "Tasmania Parks & Wildlife Service",
+          "type": "官方页面",
+          "publishedAt": "2026-11-05",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Overland Track - frequently asked questions",
+          "url": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track/frequently-asked-questions",
+          "site": "Tasmania Parks & Wildlife Service",
+          "type": "官方 FAQ",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Alerts",
+          "url": "https://parks.tas.gov.au/alerts",
+          "site": "Tasmania Parks & Wildlife Service",
+          "type": "官方警报页",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Overland Track booking system",
+          "url": "https://azapps.customlinc.com.au/tasparksoverland/BookingCat/Availability/?Category=OVERLAND",
+          "site": "Tasmania Parks & Wildlife Service booking system",
+          "type": "官方预订系统",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": "torres-del-paine-w",
+      "name": "百内 W 线",
+      "permits": [
+        {
+          "name": "百内国家公园门票（Entrada）",
+          "mandatory": true,
+          "cost": "外国成人日票 CLP 32,400；13–17 岁 CLP 16,600；12 岁以下免费；>2 天连续票 CLP 48,500（官网表内 13–17 岁同为 48,500）。本国成人日票 CLP 9,400、13–17 岁 CLP 5,200；>2 天 CLP 14,200 / 8,200。",
+          "where": "pasesparques.cl（CONAF 官方售票平台）",
+          "leadTime": "至少提前 24 小时购买；入园时间 08:00–19:00；Base Torres 方向最晚入园 09:30、最晚出园 15:00。",
+          "note": "依据公园官网《Tarifas y horarios 2026》价目表：Visitante Extranjero“Pase diario: Liberado / 16.600 / 32.400”“> de 2 días: Liberado / 48.500 / 48.500”；Visitante Nacional“Pase diario: Liberado / 5.200 / 9.400”“> de 2 días: Liberado / 8.200 / 14.200”。另据《Sistema de Reservas》页：“deberá adquirir sus entradas a lo menos 24 horas antes de su ingreso”。",
+          "sourceUrl": "https://parquetorresdelpaine.cl/tarifas-y-horarios-2026/"
+        },
+        {
+          "name": "W 线山屋/营地预订（Reserva de alojamiento）",
+          "mandatory": true,
+          "cost": null,
+          "where": "仅通过两家特许经营商：Las Torres Patagonia（lastorres.com）与 Vértice Patagonia（vertice.travel）",
+          "leadTime": "出发前预订；无确认预订不得进入山区。",
+          "note": "依据公园官网《Sistema de Reservas》页：“Para realizar los senderos de montaña W y el Circuito Macizo Paine deberá realizar sus reservas de alojamiento de manera obligatoria en los refugios y camping… sin ellas no podrá ingresar al área de montaña.” 公报并列“CONAF Campsites (Torres, Paso, Italiano): Permanently closed”。价格因山屋/营地与日期而异，官网未给统一价。",
+          "sourceUrl": "https://parquetorresdelpaine.cl/sistema-de-reservas/"
+        },
+        {
+          "name": "认证向导（仅冬季强制）",
+          "mandatory": true,
+          "cost": null,
+          "where": null,
+          "leadTime": null,
+          "note": "依据 2026-2027 季公报英文版：“W Trek — Winter Season (May 1 – September 15, 2026): Mandatory entry only with a certified, specialized guide. High Season (September 16, 2026 – April 30, 2027): Open for independent hiking (no guide required). However, park authorities reserve the right to mandate certified guides during severe weather conditions.” 故旺季（含 2026-11-21）W 线可独立徒步，不强制向导；mandatory=true 仅指冬季。",
+          "sourceUrl": "https://parquetorresdelpaine.cl/wp-content/uploads/2026/11/English-version-boletin-pntp-2026-2027-3-reduced.pdf"
+        }
+      ],
+      "currentStatus": {
+        "verdict": "open",
+        "note": "依据公园官网 2026-2027 季公报（页面日期 2026-11-10）：W 线处于旺季（2026-09-16–2027-04-30）可独立徒步；仅 Pingo-Zapata 步道关闭。入园须提前购票并持有每晚住宿确认预订。",
+        "sourceUrl": "https://parquetorresdelpaine.cl/boletin-informativo-temporada-2026-2027/"
+      },
+      "season": {
+        "openPeriod": "公园全年开放；W 线旺季 2026-09-16–2027-04-30；冬季 2026-05-01–2026-09-15 强制认证向导。O 线开放季 2026-11-01–2027-03-31。",
+        "note": "依据公报：“W Trek — Winter Season (May 1 – September 15, 2026): Mandatory entry only with a certified, specialized guide. High Season (September 16, 2026 – April 30, 2027): Open for independent hiking (no guide required).”；“O CIRCUIT — Open Season: November 1, 2026 – March 31, 2027.”",
+        "sourceUrl": "https://parquetorresdelpaine.cl/wp-content/uploads/2026/11/English-version-boletin-pntp-2026-2027-3-reduced.pdf"
+      },
+      "intensity": {
+        "distanceKm": null,
+        "totalAscentM": null,
+        "suggestedDays": "4–6 天（Chile Travel 官方旅游网站）",
+        "maxAltitudeM": null,
+        "note": "公园官网与公报未给 W 线总里程或累计爬升；CONAF 公园页只列分段长度（如 Paine Grande–Guardería Italiano 7.5 km、Paine Grande–Administración 17 km），不足以相加成官方总里程。Chile Travel 的 W Circuit 页称其为 “a four- to six-day journey, with demanding hikes of up to eight hours a day”。故距离、爬升、最高海拔均留空。",
+        "sourceUrl": "https://chile.travel/en/attractions/w-circuit/"
+      },
+      "access": {
+        "nearestCity": "Puerto Natales",
+        "nearestAirport": {
+          "code": "PUQ",
+          "name": "Presidente Carlos Ibáñez del Campo Airport, Punta Arenas",
+          "note": "Chile Travel：“Land at Presidente Carlos Ibáñez del Campo Airport (PUQ) in Punta Arenas… Another option is Teniente Julio Gallardo Aerodrome (PNT) in Puerto Natales, which operates direct flights mainly in high season.”"
+        },
+        "toTrailhead": "Punta Arenas 乘巴士/租车 3 小时（250 km）到 Puerto Natales；再从 Puerto Natales 乘巴士/租车约 2 小时（129 km）到 Laguna Amarga 入口，转穿梭巴士到 Las Torres 起点。",
+        "note": "依据 Chile Travel《W Circuit》：“From there, drive or take a bus for 3 hours (250 km) to Puerto Natales”；“Drive 129 km along Route 9 and Y-150 to the Laguna Amarga entrance. The journey takes approximately 2 hours.” 官方公报另给 Las Torres Welcome Center–Laguna Amarga 穿梭巴士单程 CLP 5,000 / USD 6（现金）。",
+        "sourceUrl": "https://chile.travel/en/attractions/w-circuit/"
+      },
+      "logistics": {
+        "huts": "W 线住宿为特许经营山屋/营地：Las Torres 系统含 Central、Chileno、Cuernos、Serón 等；Vértice 系统含 Grey、Paine Grande、Francés、Dickson、Perros 等。CONAF 营地 Torres、Paso、Italiano 已永久关闭。",
+        "camping": "只能在指定营地扎营；必须提前订好每晚住宿，无预订不得进入山区。",
+        "bookingRequired": true,
+        "resupply": "园内无加油站；Puerto Natales 为最近补给城镇。公报未列园内商店/补给点。",
+        "note": "依据公报：“To hike either the W Trek or the O Circuit, you must confirmed lodging reservations at designated shelters or campsites within the park beforehand. Access to mountain routes is strictly prohibited without confirmed bookings.” 以及 “CONAF Campsites (Torres, Paso, Italiano): Permanently closed”；“There are no fuel stations inside the park.”（公报交通段）。",
+        "sourceUrl": "https://parquetorresdelpaine.cl/wp-content/uploads/2026/11/English-version-boletin-pntp-2026-2027-3-reduced.pdf"
+      },
+      "safety": {
+        "rescue": "最近医疗点为 Puerto Natales；CONAF 页面另列 Cerro Castillo 医院/急诊（距主入口 54 km，全年）及 Puerto Natales 医院（80–140 km）。园内须在 ranger 站登记，Paso 与 Perros 营地还须登记离开。",
+        "weather": "Patagonia 天气变化快，强风可致步道临时关闭；冬季（5/1–9/15）强制认证向导。",
+        "communication": "园内步道无手机信号与网络；走 W/O 会连续数天“失联”。",
+        "note": "依据《Recomendaciones para su viaje 2026》：“En los senderos interiores del parque no hay señal telefónica ni de internet… si hace los circuitos W o Macizo Paine (O) permanecerá varios días ‘desconectado’.”；“Es obligatorio registrarse al llegar a todas las estaciones de guardaparques. En los campamentos Paso y Perros… debe registrar la salida”；“el centro asistencial más cercano se encuentra en Puerto Natales”。CONAF 页面另给医院距离。",
+        "sourceUrl": "https://parquetorresdelpaine.cl/recomendaciones-para-su-viaje-2026/"
+      },
+      "sources": [
+        {
+          "title": "Tarifas y horarios 2026",
+          "url": "https://parquetorresdelpaine.cl/tarifas-y-horarios-2026/",
+          "site": "Parque Nacional Torres del Paine",
+          "type": "官方页面",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Sistema de Reservas",
+          "url": "https://parquetorresdelpaine.cl/sistema-de-reservas/",
+          "site": "Parque Nacional Torres del Paine",
+          "type": "官方页面",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Boletín Informativo Temporada 2026-2027",
+          "url": "https://parquetorresdelpaine.cl/boletin-informativo-temporada-2026-2027/",
+          "site": "Parque Nacional Torres del Paine",
+          "type": "官方公报",
+          "publishedAt": "2026-11-10",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "English version - Boletín PNTP 2026-2027 (PDF)",
+          "url": "https://parquetorresdelpaine.cl/wp-content/uploads/2026/11/English-version-boletin-pntp-2026-2027-3-reduced.pdf",
+          "site": "Parque Nacional Torres del Paine",
+          "type": "官方公报 PDF",
+          "publishedAt": "2026-11-10",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Recomendaciones para su viaje 2026",
+          "url": "https://parquetorresdelpaine.cl/recomendaciones-para-su-viaje-2026/",
+          "site": "Parque Nacional Torres del Paine",
+          "type": "官方页面",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "W Circuit",
+          "url": "https://chile.travel/en/attractions/w-circuit/",
+          "site": "Chile Travel (official tourism website)",
+          "type": "官方旅游网站",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Parque Nacional Torres del Paine",
+          "url": "https://www.conaf.cl/parques/parque-nacional-torres-del-paine/",
+          "site": "CONAF",
+          "type": "官方页面",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": "john-muir-trail",
+      "name": "约翰缪尔步道",
+      "permits": [
+        {
+          "name": "Yosemite Wilderness Permit（南向全程 JMT）",
+          "mandatory": true,
+          "cost": "抽签申请费 US$10/次；中签后另付 US$5/人（NPS 页面列明的费用）。",
+          "where": "Recreation.gov（Yosemite Wilderness Permits）",
+          "leadTime": "60% 配额提前 24 周每周抽签（周日至周六申请、周一公布、周四 23:59 前接受并付款）；40% 提前 7 天 07:00 PDT 先到先得；抽签季 11 月中旬至 5 月上旬，仅覆盖 5–10 月行程。",
+          "note": "依据 NPS JMT 页：“If you plan to hike the John Muir Trail (JMT) as a continuous hike, you only need one wilderness permit from Yosemite for the entire trip (you do not need a ‘Whitney stamp’ or permits from other national forests or national parks).” 两个完整 JMT 入口：“Happy Isles to Past LYV (Donohue Pass eligible)”与“Lyell Canyon (Donohue Pass eligible)”。NPS 另明确 Donohue Pass 出口配额 45 人/天：Happy Isles 15、Lyell Canyon 30，且 Happy Isles 出发第一晚不得扎营 Little Yosemite Valley。",
+          "sourceUrl": "https://www.nps.gov/yose/planyourvisit/jmt.htm"
+        },
+        {
+          "name": "Inyo National Forest Wilderness Permit（北向，Whitney Portal 出发）",
+          "mandatory": true,
+          "cost": "预订费 US$6/单；Whitney Zone US$15/人；其他区域 US$5/人。",
+          "where": "Recreation.gov（Inyo National Forest Wilderness Permits）",
+          "leadTime": "60% 提前 6 个月每天 07:00 PST 释放；40% 提前 2 周同日释放；许可全年必需。",
+          "note": "依据 Recreation.gov 的 Inyo NF 许可页：许可全年必需；“60%… six months in advance… 40%… two weeks in advance”；费用 $6/单 + Whitney Zone $15/人或 $5/人；以 Mt Whitney (Whitney Portal) 为终点的行程须把出口写成 “Mt Whitney (Trail Crest Exit)”。北向从 Whitney Portal 出发即属 Inyo 管辖，需此许可而非 Yosemite 许可。",
+          "sourceUrl": "https://www.recreation.gov/permits/233262"
+        }
+      ],
+      "currentStatus": {
+        "verdict": "advisory",
+        "note": "2026-11-21 抓取 NPS Yosemite 当前条件页：Tioga Road 因雪“Closed for the season due to snow”；并称未列出的步道“may be snowy and very difficult to find from about November through May/June”。JMT 高海拔段已进入冬季条件；荒野许可全年仍需，但 11 月–4 月可直接在出发前一日/当日到签发站办理。",
+        "sourceUrl": "https://www.nps.gov/yose/planyourvisit/conditions.htm"
+      },
+      "season": {
+        "openPeriod": "许可预订仅覆盖 5–10 月；SEKI 2026 配额季 2026-05-22–2026-09-26；11 月–次年 4 月为冬季非配额期（许可仍必需）。",
+        "note": "依据 NPS 荒野许可页：“Wilderness permits are required all year, but reservations are only available for trips May through October.”；SEKI 页列 2026 配额季 2026-05-22–2026-09-26，非配额季 2026-09-27–2027-05-20。",
+        "sourceUrl": "https://www.nps.gov/yose/planyourvisit/wildpermits.htm"
+      },
+      "intensity": {
+        "distanceKm": 340,
+        "totalAscentM": null,
+        "suggestedDays": null,
+        "maxAltitudeM": 4421,
+        "note": "依据 NPS JMT 页：“The 211-mile John Muir Trail… stretching from Yosemite Valley to Mount Whitney”（211 mi≈340 km）；SEKI Whitney 页：“The elevation at the summit is 14,505 feet (4,421 meters) (NAVD88).” NPS 未给 JMT 累计爬升与官方建议天数，故留空。",
+        "sourceUrl": "https://www.nps.gov/yose/planyourvisit/jmt.htm"
+      },
+      "access": {
+        "nearestCity": "Lone Pine（南端最近城镇，NPS 原文“the nearest town to Mount Whitney”）；Yosemite Valley（北端）",
+        "nearestAirport": {
+          "code": "FAT",
+          "name": "Fresno-Yosemite International Airport",
+          "note": "NPS Airports 页列 FAT 为距 Yosemite Valley 2.5 小时车程的商业机场；南端 Whitney Portal 无官方机场建议。"
+        },
+        "toTrailhead": "北端：YARTS Highway 120 East 从 Mammoth Lakes 到 Yosemite Valley；南端：Eastern Sierra Transit 从 Lone Pine 到 Mammoth Lakes。Whitney Portal 与 Yosemite 之间无公共交通。",
+        "note": "依据 NPS JMT 页：“There is no public transportation available between Whitney Portal and Yosemite, the southern and northern terminuses of the John Muir Trail. However, Eastern Sierra Transit provides bus service from Lone Pine… to Mammoth Lakes. The YARTS Highway 120 East bus provides service from Mammoth Lakes to Yosemite Valley.”",
+        "sourceUrl": "https://www.nps.gov/yose/planyourvisit/jmt.htm"
+      },
+      "logistics": {
+        "huts": "无山屋；全程露营。Yosemite 全境强制使用允许的熊罐，禁止挂食；可在任何荒野许可站租熊罐。",
+        "camping": "按许可指定的入口/出口与日期露营；Yosemite 内第一晚受入口规则限制（Happy Isles 出发不得在 Little Yosemite Valley）。",
+        "bookingRequired": true,
+        "resupply": "NPS 未给全程补给点清单。园内可在 Yosemite Valley（全年）与 Tuolumne Meadows（约 6 月中–9 月中）邮局以 General Delivery 寄送食物；Yosemite Valley 与 Tuolumne Meadows 可购买食物和露营用品。",
+        "note": "依据 NPS JMT 页：“Allowed bear canisters are required throughout Yosemite National Park. Hanging food is not permitted anywhere in Yosemite.”；“Post offices in Yosemite Valley (all year) and Tuolumne Meadows (approximately mid-June through mid-September) accept food packages mailed care of General Delivery.”；“You can purchase food and camping supplies in Yosemite Valley and Tuolumne Meadows.”",
+        "sourceUrl": "https://www.nps.gov/yose/planyourvisit/jmt.htm"
+      },
+      "safety": {
+        "rescue": "高海拔、积雪、雷暴与失温风险；两端无公共交通接驳，退出/求援需提前规划。NPS 未在 JMT 页给专门救援电话。",
+        "weather": "11 月至次年 5/6 月步道有雪、路径难辨；Tioga Road 季节性关闭。",
+        "communication": "NPS JMT 页未说明手机信号覆盖；荒野内不应依赖手机，需自备卫星通讯（官网未强制）。",
+        "note": "依据 NPS 当前条件页：“Trails not listed below are open, but may be snowy and very difficult to find from about November through May/June (and may have other hazards).”；“Tioga Road… Closed for the season due to snow”。",
+        "sourceUrl": "https://www.nps.gov/yose/planyourvisit/conditions.htm"
+      },
+      "sources": [
+        {
+          "title": "John Muir and Pacific Crest Trails",
+          "url": "https://www.nps.gov/yose/planyourvisit/jmt.htm",
+          "site": "National Park Service (Yosemite)",
+          "type": "官方页面",
+          "publishedAt": "2025-07-31",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Wilderness Permits",
+          "url": "https://www.nps.gov/yose/planyourvisit/wildpermits.htm",
+          "site": "National Park Service (Yosemite)",
+          "type": "官方页面",
+          "publishedAt": "2025-12-31",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Wilderness Permit Reservations",
+          "url": "https://www.nps.gov/yose/planyourvisit/wpres.htm",
+          "site": "National Park Service (Yosemite)",
+          "type": "官方页面",
+          "publishedAt": "2026-06-22",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Wilderness Permits Reservation Window",
+          "url": "https://www.nps.gov/yose/planyourvisit/wildpermitdates.htm",
+          "site": "National Park Service (Yosemite)",
+          "type": "官方页面",
+          "publishedAt": "2026-10-23",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Current Conditions",
+          "url": "https://www.nps.gov/yose/planyourvisit/conditions.htm",
+          "site": "National Park Service (Yosemite)",
+          "type": "官方页面",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Seeing and Climbing Mt. Whitney",
+          "url": "https://www.nps.gov/seki/planyourvisit/whitney.htm",
+          "site": "National Park Service (Sequoia & Kings Canyon)",
+          "type": "官方页面",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Airports",
+          "url": "https://www.nps.gov/yose/planyourvisit/airports.htm",
+          "site": "National Park Service (Yosemite)",
+          "type": "官方页面",
+          "publishedAt": "2024-04-12",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Inyo National Forest - Wilderness Permits",
+          "url": "https://www.recreation.gov/permits/233262",
+          "site": "Recreation.gov",
+          "type": "官方预订平台",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Wilderness Permits - Sequoia & Kings Canyon",
+          "url": "https://www.nps.gov/seki/planyourvisit/wilderness_permits.htm",
+          "site": "National Park Service (Sequoia & Kings Canyon)",
+          "type": "官方页面",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        }
+      ]
+    }
+  ]
+}

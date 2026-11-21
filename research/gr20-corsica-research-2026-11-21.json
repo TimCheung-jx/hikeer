@@ -1,0 +1,237 @@
+{
+  "routes": [
+    {
+      "id": "gr20-corsica",
+      "name": "GR20 科西嘉穿越",
+      "permits": [
+        {
+          "name": "GR20 徒步许可 / PNRC 登记",
+          "mandatory": false,
+          "cost": null,
+          "where": null,
+          "leadTime": null,
+          "note": "PNRC 官方 GR20 页与 FFRandonnée 线路页均未要求徒步 permit、入园费或事前登记；官方只要求山屋/营地夜宿预订，并遵守野营、防火、无人机等规定。",
+          "sourceUrl": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti"
+        },
+        {
+          "name": "山屋/营地夜宿预订（réservation des nuitées）",
+          "mandatory": true,
+          "cost": "bat-flanc 20 €/人；bivouac 12 €/人；1 人帐篷租赁 27 €；2 人（2 bivouacs + tente）39 €；早餐约 10 €、午餐篮约 10 €、晚餐约 20 €",
+          "where": "https://pnr-resa.corsica（PNRC 中央预订平台）",
+          "leadTime": "2026 年平台 1 月 20 日开放；无官方最短提前期；Ortu di u Piobbu、Carrozzu、Usciolu 常很早就满",
+          "note": "PNRC 原文：« Les réservations des NUITÉES dans nos refuges SONT OBLIGATOIRES, BIVOUACS & BAT-FLANCS. » 18:00 前到达才能订晚餐；改期需 48h 前，取消需出发前 2 个月；现金或支票。",
+          "sourceUrl": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti"
+        },
+        {
+          "name": "野营规定（bivouac sauvage）",
+          "mandatory": null,
+          "cost": null,
+          "where": null,
+          "leadTime": null,
+          "note": "PNRC 原文：« Bivouac sauvage interdit (conformément aux arrêtés municipaux en vigueur) (autorisé uniquement à proximité des refuges ou sur les aires prévues) »；FFR 亦称 « tout camping sauvage reste strictement interdit »。即除山屋附近或指定 bivouac 区外禁止野营，且这些区域也须预订。",
+          "sourceUrl": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti"
+        },
+        {
+          "name": "无人机飞行授权",
+          "mandatory": true,
+          "cost": null,
+          "where": null,
+          "leadTime": null,
+          "note": "PNRC 页面称 « L'usage de drones est soumis à autorisation »，未说明申请机构、费用与提前期。",
+          "sourceUrl": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti"
+        }
+      ],
+      "currentStatus": {
+        "verdict": "advisory",
+        "note": "截至 2026-11-21，未检索到生效中的 GR20 封闭公告。最近一次为 2026-11-05 00:00–23:59 全上科西嘉步道（含 GR20）关闭，依据暴雨橙色预警的 arrêté 2B-2026-11-04-00004，已于当日结束（gr20-infos 2026-11-05 报道）；11-04 至 11-06 暴雨后，省政府 11-16 通报救灾，但未宣布步道继续关闭。PNRC 山屋值守至 10-04，之后关闭，路线进入冬季条件（积雪、无补给），故判 advisory 而非 open。",
+        "sourceUrl": "https://www.haute-corse.gouv.fr/Actualites/Les-actions-de-l-Etat-face-aux-intempiries-successives"
+      },
+      "season": {
+        "recommendedMonths": "6月–10月初（山屋开放至10月4日）",
+        "climate": "高山路线，常在 2,000 m 以上；初夏可能残留积雪/雪廊，官方提示需冰镐和轻绳；monGR 称其具明显阿尔卑斯特征（caractère alpin prononcé）。",
+        "rainySeason": "2026-11-04/05 暴雨橙色预警，11-05 上科西嘉所有步道（含 GR20）全天关闭（gr20-infos 2026-11-05 报道）；10-20 亦有一轮暴雨。",
+        "typhoon": null,
+        "bearSeason": null,
+        "note": "官方推荐 6 月至 10 月中；但 PNRC 山屋 2026 年只开到 10 月 4 日，之后无看护与补给。6/15–9/30 森林/maquis 禁火禁烟，6 月中–9 月中 massif 可因火险随时关闭。未查到正式冬季封山令。",
+        "sourceUrl": "https://www.mongr.fr/trouver-prochaine-randonnee/itineraire/gr-20-a-travers-la-montagne-corse"
+      },
+      "intensity": {
+        "start": "Calenzana",
+        "end": "Conca",
+        "distanceKm": 200,
+        "ascentM": null,
+        "descentM": null,
+        "days": 16,
+        "maxAltitudeM": 2607,
+        "note": "monGR/FFRandonnée 官方写 200,00 km、94h55、16 段；维基百科写 179 km，gr20-infos 首页 180 km、分段合计 186 km，距离存在冲突，取 FFR 官方 200 km。官方未给累计爬升/下降；第三方 11,000 m（维基）、12,000 m（gr20-infos）、12,500 m（hikelist）互相冲突，故填 null。最高点 Pointe des Éboulis 2,607 m（维基信息框 + hikelist），PNRC 第 4 段确认主线经过该点但未给海拔；Monte Cinto 2,706 m 不在主线上，只是可选支线。",
+        "sourceUrl": "https://www.mongr.fr/trouver-prochaine-randonnee/itineraire/gr-20-a-travers-la-montagne-corse"
+      },
+      "access": {
+        "nearestCity": "Calvi（科西嘉上科西嘉省；机场至市区 7 km/10 分钟）",
+        "nearestAirport": "Calvi Sainte-Catherine Airport（CLY）",
+        "toTrailhead": "Calvi 市区 → Calenzana：Corsicar/Les Beaux Voyages 公交（时刻表标 « Période scolaire uniquement »，15:45 一班）；Calvi 机场 → Calenzana 出租车约 30 分钟（Calvi Radio Taxis 04 95 65 30 36），机场官网称 14 km/30 分钟。Conca 出口：PNRC 页面列按需 navette 至 Santa Lucia di Porti Vechju / Porti Vechju，电话 04 95 71 46 55。",
+        "fromOsakaKyoto": null,
+        "fromKansaiAirport": null,
+        "airportNote": "Calvi 机场 2026 年有 21 条直飞航线，均为欧洲城市（巴黎 Orly/CDG、马赛、尼斯、里昂、南特、波尔多、里尔、斯特拉斯堡、布鲁塞尔 Charleroi、慕尼黑、苏黎世等），无日本直飞；机场官网未印 IATA 代码，CLY 见 Air Corsica 订票页。",
+        "note": "其他可能机场：Bastia、Ajaccio、Figari（monGR 称航班可达这四地）。火车 CF Corse 连接 Ajaccio–Bastia（经 Vizzavona、Corte）与 Calvi（Balagne 线）。Calenzana 公交仅按校历运行，夏季班次需向 Corsicar 确认。大阪/京都出发无官方联程资料，故 fromOsakaKyoto 与 fromKansaiAirport 填 null。",
+        "sourceUrl": "https://calvi-aeroport.cci.corsica/en/main-distances/"
+      },
+      "logistics": {
+        "lodging": "PNRC 山屋（refuge）体系，16 段；每处约 30 床，另有 bivouac 区和出租帐篷；2026 年有人值守 5 月 16 日–10 月 4 日。",
+        "booking": "必须在 pnr-resa.corsica 预订，含 bat-flanc、bivouac 和帐篷；2026 平台 1 月 20 日开放；改期需 48h 前，取消需出发前 2 个月；餐食现场订，18:00 前到达才能订晚餐。",
+        "supplies": "山屋有小卖部、晚餐/早餐/午餐篮、自来水和淋浴；Ortu di u Piobbu、Asinao 充电收费，其余免费。Vizzavona 有 CF Corse 火车站，是全程中点；官方页面未列具体商店补给。",
+        "luggage": "有：Cinto Transport 提供 GR20 起终点行李运送（非每日随行），06 16 12 49 96，contact@cintotransport.com；FFR 2023-02-04 报道，出发前需确认仍运营。",
+        "camping": "野生 bivouac 禁止（依市政法令），仅山屋附近或指定 bivouac 区允许，且必须预订；6/15–9/30 森林/maquis 禁火禁烟。",
+        "note": "2026 价格：bat-flanc 20 €/人；bivouac 12 €/人；1 人帐篷租赁 27 €；2 人 39 €；早餐约 10 €、午餐篮约 10 €、晚餐约 20 €；官方建议按每天约 50 € 餐费预算。现金或支票。",
+        "sourceUrl": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti"
+      },
+      "safety": {
+        "emergency": "112（欧洲通用，可用卫星）；17（宪兵）；18（消防）；PGHM Corse（山地宪兵）04 95 24 24 00。",
+        "rescue": "PGHM Corse（山地宪兵）04 95 24 24 00；遇险拨 112。",
+        "bear": null,
+        "comms": "手机信号在 Ortu di u Piobbu、Carrozzu、Tighjettu、Ciottulu di i Mori、Manganu、L'Onda、Usciolu、Paliri 附近不可用/不可靠；山屋可充电（两处收费）；112 可用卫星。",
+        "hazards": "Cirque de la Solitude 自 2015-06-10 落石事故后封闭，禁止进入，现走官方改线；Cinto 段（第 4 段 Ascu Stagnu–Tighjettu）有一处近 1,200 m 的爬升、石板/碎石路段和链索；火险期 massif 可关闭；初夏有雪廊；Calenzana 11:00 后禁止出发。",
+        "note": "FFR 称 GR20 常被视为法国/欧洲最难 GR；PNRC 称其具明显阿尔卑斯特征（caractère alpin prononcé）并有多处 passages délicats；需按 PNRC 强制装备清单携带求生毯、头灯、净水装备等。",
+        "sourceUrl": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti"
+      },
+      "sources": [
+        {
+          "title": "GR20 – Fra li monti（PNRC 官方页面）",
+          "url": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti",
+          "site": "pnr.corsica",
+          "type": "景区/管理方",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Réservez vos refuges GR20（PNRC 中央预订平台）",
+          "url": "https://pnr-resa.corsica/index.php",
+          "site": "pnr-resa.corsica",
+          "type": "景区/管理方",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "GR 20 : ouverture des réservations pour la saison 2026",
+          "url": "https://www.ffrandonnee.fr/s-informer/actualites/gr-20-ouverture-des-reservations-pour-la-saison-2026",
+          "site": "ffrandonnee.fr",
+          "type": "官方公告",
+          "publishedAt": "2026-01-30",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "GR 20 à travers la montagne corse（MonGR / FFRandonnée 官方线路页）",
+          "url": "https://www.mongr.fr/trouver-prochaine-randonnee/itineraire/gr-20-a-travers-la-montagne-corse",
+          "site": "mongr.fr",
+          "type": "景区/管理方",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Nouveau : un service de bagagerie sur le GR 20",
+          "url": "https://www.ffrandonnee.fr/s-informer/actualites/nouveau-un-service-de-bagagerie-sur-le-gr-20",
+          "site": "ffrandonnee.fr",
+          "type": "官方公告",
+          "publishedAt": "2023-02-04",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Les actions de l'État face aux intempéries successives",
+          "url": "https://www.haute-corse.gouv.fr/Actualites/Les-actions-de-l-Etat-face-aux-intempiries-successives",
+          "site": "haute-corse.gouv.fr",
+          "type": "官方公告",
+          "publishedAt": "2026-11-16",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "GR20 interdit ce jeudi 5 novembre : la Haute-Corse ferme tous ses sentiers",
+          "url": "https://gr20-infos.com/gr20-interdit-ce-jeudi-5-novembre-la-haute-corse-ferme-tous-ses-sentiers/",
+          "site": "gr20-infos.com",
+          "type": "攻略集合站",
+          "publishedAt": "2026-11-05",
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "GR20 Infos — 攻略与分段数据首页",
+          "url": "https://gr20-infos.com/",
+          "site": "gr20-infos.com",
+          "type": "攻略集合站",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Main distances（Calvi Sainte-Catherine 机场）",
+          "url": "https://calvi-aeroport.cci.corsica/en/main-distances/",
+          "site": "calvi-aeroport.cci.corsica",
+          "type": "景区/管理方",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Destinations 2026（Calvi 机场直飞航线）",
+          "url": "https://calvi-aeroport.cci.corsica/en/destinations/",
+          "site": "calvi-aeroport.cci.corsica",
+          "type": "景区/管理方",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Bus services（Calvi 机场）",
+          "url": "https://calvi-aeroport.cci.corsica/en/bus-services/",
+          "site": "calvi-aeroport.cci.corsica",
+          "type": "景区/管理方",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Taxis（Calvi 机场）",
+          "url": "https://calvi-aeroport.cci.corsica/en/taxis/",
+          "site": "calvi-aeroport.cci.corsica",
+          "type": "景区/管理方",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Nos lignes de bus（Corsicar / Les Beaux Voyages）",
+          "url": "https://lesbeauxvoyages.corsica/nos-lignes-de-bus",
+          "site": "lesbeauxvoyages.corsica",
+          "type": "商业俱乐部",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Le réseau（Train Corse / CF Corse）",
+          "url": "https://www.train-corse.com/fr/le-r%C3%A9seau",
+          "site": "train-corse.com",
+          "type": "景区/管理方",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "GR 20（Wikipédia en français）",
+          "url": "https://fr.wikipedia.org/wiki/GR_20",
+          "site": "fr.wikipedia.org",
+          "type": "攻略集合站",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "GR20 hiking guide（PDF）",
+          "url": "https://hikelist.com/pdf/gr20.pdf",
+          "site": "hikelist.com",
+          "type": "攻略集合站",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        },
+        {
+          "title": "Air Corsica 官网（订票下拉含 CLY=Calvi）",
+          "url": "https://www.aircorsica.com/",
+          "site": "aircorsica.com",
+          "type": "商业俱乐部",
+          "publishedAt": null,
+          "fetchedAt": "2026-11-21"
+        }
+      ]
+    }
+  ]
+}

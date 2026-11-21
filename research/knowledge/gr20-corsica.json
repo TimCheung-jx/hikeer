@@ -1,0 +1,500 @@
+{
+  "id": "gr20-corsica",
+  "name": "GR20 科西嘉穿越",
+  "aliases": [
+    "GR 20",
+    "Fra li Monti",
+    "GR20 Corse",
+    "GR 20 Corse"
+  ],
+  "location": {
+    "province": "法国",
+    "area": "科西嘉岛·Calenzana—Conca",
+    "startPoint": "Calenzana",
+    "endPoint": "Conca",
+    "regionGroup": "欧洲"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "纵贯科西嘉岛的高山长距离步道，16段山屋串联，以花岗岩脊线著称。"
+  },
+  "intensity": {
+    "distanceKm": 179,
+    "totalAscentM": 11000,
+    "totalDescentM": null,
+    "daysMin": 5,
+    "daysMax": 16,
+    "maxAltitudeM": 2607,
+    "difficulty": 5,
+    "difficultyRationale": "官方与攻略站均列为欧洲最难GR之一：179公里、约11,000米爬升，多段2000米以上高山地形与铁链。",
+    "acclimatizationDays": null
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 1520,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Ortu di u Piobbu",
+      "note": "Calenzana—Ortu di u Piobbu，官方6小时30分。"
+    },
+    {
+      "day": 2,
+      "campAltM": 1270,
+      "maxAltM": 2020,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Carrozzu",
+      "note": "经 Bocca di Pisciaghja（2,020米），官方7小时。"
+    },
+    {
+      "day": 3,
+      "campAltM": 1422,
+      "maxAltM": 2010,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Ascu Stagnu",
+      "note": "经 Bocca di Stagnu（2,010米），官方6小时10分。"
+    },
+    {
+      "day": 4,
+      "campAltM": 1683,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": 1200,
+      "campName": "Tighjettu",
+      "note": "官方8小时；Solitude 环谷禁入，走官方绕行，爬升近1,200米并有铁链。"
+    },
+    {
+      "day": 5,
+      "campAltM": 1991,
+      "maxAltM": 1991,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Ciottulu di i Mori",
+      "note": "官方4小时。"
+    },
+    {
+      "day": 6,
+      "campAltM": 1600,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Manganu",
+      "note": "官方8小时，经 Bocca d'Acqua Ciarnente（1,568米）。"
+    },
+    {
+      "day": 7,
+      "campAltM": 1842,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Petra Piana",
+      "note": "官方6小时30分；Brèche de Capitellu 季初需冰爪、绳与冰镐。"
+    },
+    {
+      "day": 8,
+      "campAltM": 1431,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "L'Onda",
+      "note": "官方4小时50分；L'Onda 仅16床（官方），旺季易满。"
+    },
+    {
+      "day": 9,
+      "campAltM": 920,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Vizzavona",
+      "note": "官方6小时05分；Vizzavona 有火车站，是全程中点。"
+    },
+    {
+      "day": 10,
+      "campAltM": 1586,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "E Capanelle",
+      "note": "官方5小时15分。"
+    },
+    {
+      "day": 11,
+      "campAltM": 1820,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Prati",
+      "note": "官方6小时10分。"
+    },
+    {
+      "day": 12,
+      "campAltM": 1750,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Usciolu",
+      "note": "官方5小时45分；7—8月此段可能缺水。"
+    },
+    {
+      "day": 13,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Cuscionu 高原",
+      "note": "官方4小时25分；高原禁止使用登山杖。"
+    },
+    {
+      "day": 14,
+      "campAltM": 1536,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Asinao",
+      "note": "官方4小时15分。"
+    },
+    {
+      "day": 15,
+      "campAltM": 1055,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Paliri",
+      "note": "官方7小时；有 alpine 变线。"
+    },
+    {
+      "day": 16,
+      "campAltM": 280,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Conca",
+      "note": "官方5小时；Conca 可预约接驳至 Porto-Vecchio／Santa Lucia。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      5,
+      10
+    ],
+    "closedMonths": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "note": "PNRC 山屋有人看守期为5月16日—10月4日；6月初与9月初最抢手，7—8月最热且人多；冬季山屋关闭、积雪，不适合按标准行程穿越。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "PNRC 山屋／营地预订（含 bivouac）"
+    ],
+    "how": "在 https://pnr-resa.corsica 预订；2026季预订于1月20日开放；山屋内过夜、bivouac 与 bat-flanc 均强制预订；最晚18:00前抵达山屋才能订晚餐，改期须行山日前48小时。",
+    "requirements": [
+      {
+        "name": "山屋／帐篷位预订",
+        "mandatory": true,
+        "free": false,
+        "cost": "2026年：bat-flanc 20€／人；bivouac 12€／人；帐篷 27—39€",
+        "where": "https://pnr-resa.corsica",
+        "leadTime": "2026-01-20 开放；Ortu di u Piobbu、Carrozzu、Usciolu 最早订满",
+        "materials": [],
+        "ageLimit": null,
+        "note": "餐食、早餐与午餐篮只能到山屋现场订；取消须出发前2个月（见 CGV）。",
+        "sourceUrl": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti"
+      },
+      {
+        "name": "指定区域露营限制",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": null,
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "依市政令野营禁止，只允许山屋附近或指定营地；禁止明火，6月15日—9月30日禁烟禁火。",
+        "sourceUrl": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "2026山屋季已于10月4日结束；11月5日上科西嘉因暴雨发布的一日禁行令（省长令 2B-2026-11-04-00004）已到期；截至2026-11-21未发现长期封山，但冬季山屋关闭、无补给与救援驻点。",
+    "statusSourceUrl": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti",
+    "note": "山屋预订是完成全程的实际准入前提；Cirque de la Solitude 自2015年落石事故后由省长令禁入，必须走官方绕行线。Calenzana 出发在11:00后禁止（防火市政令）。"
+  },
+  "access": {
+    "nearestCity": "Calvi",
+    "nearestAirport": "Calvi 机场",
+    "driveHoursFromCity": 0.25,
+    "selfDriveOk": true,
+    "charterNeeded": false,
+    "note": "Calvi 机场至 Calenzana 12公里、约15分钟车程；巴士约30分钟，出租车约30分钟、35—40€；Bastia 100公里／1小时40分，Ajaccio 170公里／2小时45分；Vizzavona 有火车与 Ajaccio 8号线巴士。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Ortu di u Piobbu",
+        "altitudeM": 1520,
+        "water": "山屋有活水点",
+        "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Carrozzu",
+        "altitudeM": 1270,
+        "water": "山屋有活水点",
+        "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Ascu Stagnu",
+        "altitudeM": 1422,
+        "water": "山屋有活水点",
+        "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Tighjettu",
+        "altitudeM": 1683,
+        "water": "山屋有活水点",
+        "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+        "hasLodge": true
+      },
+      {
+        "day": 5,
+        "name": "Ciottulu di i Mori",
+        "altitudeM": 1991,
+        "water": "山屋有活水点",
+        "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+        "hasLodge": true
+      },
+      {
+        "day": 6,
+        "name": "Manganu",
+        "altitudeM": 1600,
+        "water": "山屋有活水点",
+        "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+        "hasLodge": true
+      },
+      {
+        "day": 7,
+        "name": "Petra Piana",
+        "altitudeM": 1842,
+        "water": "山屋有活水点",
+        "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+        "hasLodge": true
+      },
+      {
+        "day": 8,
+        "name": "L'Onda",
+        "altitudeM": 1431,
+        "water": "山屋有活水点",
+        "condition": "官方仅16床，旺季易满；有 bivouac 区",
+        "hasLodge": true
+      },
+      {
+        "day": 9,
+        "name": "Vizzavona",
+        "altitudeM": 920,
+        "water": null,
+        "condition": "有火车、住宿与补给，是全程中点",
+        "hasLodge": true
+      },
+      {
+        "day": 10,
+        "name": "E Capanelle",
+        "altitudeM": 1586,
+        "water": "山屋有活水点",
+        "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+        "hasLodge": true
+      },
+      {
+        "day": 11,
+        "name": "Prati",
+        "altitudeM": 1820,
+        "water": "山屋有活水点",
+        "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+        "hasLodge": true
+      },
+      {
+        "day": 12,
+        "name": "Usciolu",
+        "altitudeM": 1750,
+        "water": "山屋有活水点；7—8月可能缺水",
+        "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+        "hasLodge": true
+      },
+      {
+        "day": 13,
+        "name": "Cuscionu",
+        "altitudeM": null,
+        "water": null,
+        "condition": "高原住宿点；具体床位与设施未核实",
+        "hasLodge": null
+      },
+      {
+        "day": 14,
+        "name": "Asinao",
+        "altitudeM": 1536,
+        "water": "山屋有活水点",
+        "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+        "hasLodge": true
+      },
+      {
+        "day": 15,
+        "name": "Paliri",
+        "altitudeM": 1055,
+        "water": "山屋有活水点",
+        "condition": "有人看守季有淋浴、干厕、小卖部与餐食；设 bivouac 区",
+        "hasLodge": true
+      },
+      {
+        "day": 16,
+        "name": "Conca",
+        "altitudeM": 280,
+        "water": null,
+        "condition": "村镇终点，可预约接驳车",
+        "hasLodge": null
+      }
+    ],
+    "resupplyPoints": "Ascu Stagnu；Vizzavona",
+    "waterSources": "山屋有活水点；Prati—Usciolu 段7—8月可能缺水，出发前向山屋确认。",
+    "lightPackPossible": null,
+    "note": "山屋与帐篷位必须预订，餐食现场订；野营仅限指定区域；全程需自带睡袋、雨具与急救装备。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Vizzavona（火车／公路）",
+      "Ascu Stagnu（公路）",
+      "Calenzana（公路）",
+      "Conca（预约接驳）"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "112（可经卫星）、17 宪兵、18 消防；PGHM Corse 04 95 24 24 00。 Cirque de la Solitude 自2015年落石事故后禁入，须走官方绕行；Calenzana 11:00后禁止出发（防火令）；6月中—9月中 massif 可因火险临时关闭。",
+    "satelliteRequired": null,
+    "signalCoverage": "Ortu di u Piobbu、Carrozzu、Tighjettu、Ciottulu di i Mori、Manganu、L'Onda、Usciolu、Paliri 附近手机信号缺失或不可靠。"
+  },
+  "experience": {
+    "highlights": [
+      "Lac de Nino 与 pozzines 湿地",
+      "Aiguilles de Bavella 花岗岩尖峰",
+      "Pointe des Éboulis（2,607米）",
+      "Cirque de la Solitude 外围山脊（谷底禁入）"
+    ],
+    "photographySpots": [
+      "Lac de Nino",
+      "Aiguilles de Bavella",
+      "Pointe des Éboulis",
+      "Vizzavona 森林"
+    ],
+    "gearEssential": [
+      "睡袋",
+      "Gore-tex 雨衣",
+      "保暖层",
+      "长裤",
+      "急救包",
+      "求生毯",
+      "登山鞋",
+      "头灯",
+      "过滤水瓶与净水片",
+      "TopoGuide《À travers la Montagne Corse》Ref. 067"
+    ],
+    "suitableFor": [
+      "有阿尔卑斯或长距离重装经验者",
+      "能连续6—8小时日行且可负重者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "GR 20 – Fra li Monti",
+        "url": "https://www.pnr.corsica/fr/randonnees-decouverte/gr-20-fra-li-monti",
+        "site": "Parc naturel régional de Corse",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "GR 20 : ouverture des réservations pour la saison 2026",
+        "url": "https://www.ffrandonnee.fr/s-informer/actualites/gr-20-ouverture-des-reservations-pour-la-saison-2026",
+        "site": "Fédération française de la randonnée pédestre",
+        "type": "官方公告",
+        "publishedAt": "2026-01-30",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Les refuges du GR20",
+        "url": "https://gr20-infos.com/refuges/",
+        "site": "gr20-infos.com",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "GR20 interdit ce jeudi 5 novembre : la Haute-Corse ferme tous ses sentiers",
+        "url": "https://gr20-infos.com/gr20-interdit-ce-jeudi-5-novembre-la-haute-corse-ferme-tous-ses-sentiers/",
+        "site": "gr20-infos.com",
+        "type": "攻略集合站",
+        "publishedAt": "2026-11-05",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Accès au GR20",
+        "url": "https://gr20-infos.com/acces/",
+        "site": "gr20-infos.com",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "GR 20",
+        "url": "https://fr.wikipedia.org/wiki/GR_20",
+        "site": "Wikipédia",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "The GR20 in Corsica, much more than just a hike!",
+        "url": "https://www.france.fr/en/article/gr20-corsica/",
+        "site": "France.fr（法国旅游官方平台）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Le GR20 Corse : conseils pour vous aider à le réaliser",
+        "url": "https://gr20-infos.com/",
+        "site": "gr20-infos.com",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "PNRC 官方确认2026山屋季为5月16日—10月4日，所有山屋与 bivouac 过夜必须经 pnr-resa 预订，野营受市政令严格限制。2026-11-05 上科西嘉因暴雨曾一日禁行全部步道，禁令已到期，未发现持续性封山。全程16段、179公里、约11,000米爬升，属高山级GR，适合有经验且能负重的徒步者。",
+    "crowdLevel": "many",
+    "crowdNote": "年均约15,000人；Ortu di u Piobbu、Carrozzu、Usciolu 最早订满，6月初与9月初最抢手。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "needsReview": false,
+    "fieldConfidence": {}
+  },
+  "windows": []
+}

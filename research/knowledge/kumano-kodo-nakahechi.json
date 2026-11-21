@@ -1,0 +1,342 @@
+{
+  "id": "kumano-kodo-nakahechi",
+  "name": "熊野古道 中边路",
+  "aliases": [
+    "Kumano Kodo",
+    "Kumano Kodo Nakahechi",
+    "熊野古道中辺路",
+    "中辺路",
+    "中边路"
+  ],
+  "location": {
+    "regionGroup": "日本",
+    "province": "日本・和歌山县",
+    "area": "纪伊半岛南部・田边市—新宫市",
+    "startPoint": "泷尻王子（滝尻王子）",
+    "endPoint": "熊野本宫大社"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "熊野三山参拜道最经典的一段：从田边泷尻王子翻越果无山地至熊野本宫大社，官方 38km／爬升 2,110m／标准 4 天"
+  },
+  "intensity": {
+    "distanceKm": 38,
+    "totalAscentM": 2110,
+    "totalDescentM": 2210,
+    "daysMin": 4,
+    "daysMax": 4,
+    "maxAltitudeM": null,
+    "difficulty": 3,
+    "difficultyRationale": "官方数据 38km／爬升 2,110m／4 天，日均不到 10km；海拔低（DEM 实测 100–690m），无高反风险，可全程轻装。难点是路面：官方明确「Most injuries on the Kumano Kodo are from slips and falls on the stone and root-lined trails」。综合判为中等。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [],
+  "season": {
+    "bestMonths": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "okMonths": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      12
+    ],
+    "closedMonths": [],
+    "note": "官方原句「The Nakahechi route is open year-round.」「Spring and fall are popular seasons.」——推荐月份按后者取，全年可走所以其余月份列为可走。夏季官方称「Summers are often hot, humid」，8–9 月台风是主要干扰（JR 可能停运）；冬季 12 月下旬–2 月底可能结冰积雪。"
+  },
+  "permit": {
+    "required": false,
+    "types": [],
+    "how": "无需入山许可，也无入园费。田边市熊野观光局的中边路总览页、两段路线数据页、Tips & Safety 页、FAQ 页、交通页均无 permit／入山許可／入园费条目。",
+    "requirements": [
+      {
+        "name": "入山许可",
+        "mandatory": false,
+        "free": true,
+        "cost": "无",
+        "where": null,
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "官方页面未见任何许可要求。注意：这是「官方未设」的推断，不是官方明文写「不需要」。",
+        "sourceUrl": "https://www.tb-kumano.jp/en/kumano-kodo/tips/"
+      },
+      {
+        "name": "露营限制（仅露营者适用）",
+        "mandatory": true,
+        "free": true,
+        "cost": "无",
+        "where": "仅 Chikatsuyu、Kawayu Onsen、Wataze Onsen、Koguchi 四处有官方营地",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "官方「camping is frowned upon outside of official camping areas」，禁止明火。住民宿者不受此限。",
+        "sourceUrl": "https://www.tb-kumano.jp/en/kumano-kodo/tips/"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "status": "open",
+    "statusNote": "和歌山县官方「熊野古道・各参詣道の通行止めのお知らせ」所列封闭均不在中边路主线：高野参诣道女人道（2026/11/2 熊目击）、高野参诣道黑河道（2026/10/2 熊出没致伤人，全区间）、中边路曼荼罗之道（2026/6/9 土砂崩れ，那智駅～熊野那智大社，改走县道 43 号）、大边路（2026-06-08～2027-04）、小边路（2024/4/3）。观光局 Detours and Closures 页同日核查亦未列主线。熊：观光局 2025-11-25 专文明确「no incidents reported along the … Nakahechi route」。",
+    "statusSourceUrl": "https://www.wakayama-kanko.or.jp/news/detail_16.html",
+    "note": "中边路是日本少有的「无需许可、沿线有住宿、可以轻装走完」的长距离古道。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 8,
+        "fromDay": 1,
+        "toMonth": 9,
+        "toDay": 30
+      },
+      "reason": "台风季：官方设 Typhoon 专节，台风可能致 JR 停运与山道封闭；原话「Typhoons can be unpredictable, and officials are uncertain how the storm will affect the area」",
+      "sourceUrl": "https://www.tb-kumano.jp/en/kumano-kodo/tips/",
+      "scope": "全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 12,
+        "fromDay": 20,
+        "toMonth": 2,
+        "toDay": 28
+      },
+      "reason": "冬季低温：官方提示 12 月下旬–2 月底可能出现结冰与积雪，石阶湿滑风险显著上升",
+      "sourceUrl": "https://www.tb-kumano.jp/en/kumano-kodo/tips/",
+      "scope": "全线"
+    }
+  ],
+  "access": {
+    "nearestCity": "和歌山县田边市（JR 纪伊田边站 Kii-Tanabe）",
+    "nearestAirport": "南纪白滨机场 SHM（国内线）／关西国际机场 KIX（国际）",
+    "driveHoursFromCity": null,
+    "selfDriveOk": null,
+    "charterNeeded": false,
+    "note": "JR 纪伊田边站 2 号巴士站乘往本宫方向巴士至「滝尻」，约 36–38 分钟，票价 ¥970（首班 6:16→6:52，另有 6:38／8:30／8:37／10:25 等）。大阪天王寺→纪伊田边 1h45（特急 Kuroshio），新大阪 2h，京都 2h35。关西机场在日根野换乘南下。南纪白滨机场有羽田每日航班 1h10。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": null,
+        "name": "Chikatsuyu 营地",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": false
+      },
+      {
+        "day": null,
+        "name": "Kawayu Onsen 营地",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": false
+      },
+      {
+        "day": null,
+        "name": "Wataze Onsen 营地",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": false
+      },
+      {
+        "day": null,
+        "name": "Koguchi 营地",
+        "altitudeM": null,
+        "water": null,
+        "condition": null,
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "村落有小商店与自动售货机可买饮料与简单食物，但没有像样的补给城镇。现金必备——官方提醒不少设施与服务商不收信用卡。",
+    "waterSources": "官方明确「Natural water sources along the trail have not been tested.」——不建议直饮山泉，建议每天出发前在住宿处灌满水。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [],
+    "nearestHospital": null,
+    "rescueNote": "官方未提专门的山地救援机构，建议「Buy travel insurance and include emergency evacuation if possible」。紧急电话 119（火警／急救，24 小时，可要求中英韩西葡口译）、110（警察）。官方提示主要受伤原因是石阶与树根路面滑倒，另外夏季需防中暑、有蜱虫叮咬风险。",
+    "satelliteRequired": false,
+    "signalCoverage": null
+  },
+  "experience": {
+    "highlights": [
+      "世界遗产「纪伊山地的灵场与参诣道」的核心路段",
+      "継桜王子与树龄数百年的古杉並木",
+      "果无山地的石阶古道与茶屋遗迹",
+      "高原（Takahara）的云海展望",
+      "发心门王子远眺熊野本宫"
+    ],
+    "photographySpots": [
+      "发心门王子展望台",
+      "熊野本宫大社大鸟居与旧社地大斋原",
+      "高原的晨雾"
+    ],
+    "gearEssential": [
+      "防滑徒步鞋（石阶与树根湿滑是官方点明的主要受伤原因）",
+      "登山杖（石阶下坡对膝盖不友好）",
+      "雨具（官方称「The area has high rainfall」）",
+      "现金（很多店铺与住宿不收卡）"
+    ],
+    "suitableFor": [
+      "想一次走完一条世界遗产古道的人",
+      "第一次长距离徒步、希望沿线有住宿与行李托运的人",
+      "对日本历史与山岳信仰感兴趣的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Kumano Kodo Nakahechi Route（中边路总览）",
+        "url": "https://www.tb-kumano.jp/en/kumano-kodo/",
+        "site": "Tanabe City Kumano Tourism Bureau（田边市熊野观光局）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Nakahechi: Takijiri-oji to Tsugizakura-oji（第一段数据）",
+        "url": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/takijiri-oji-to-tsugizakura-oji/",
+        "site": "Tanabe City Kumano Tourism Bureau",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Nakahechi: Tsugizakura-oji to Kumano Hongu Taisha（第二段数据）",
+        "url": "https://www.tb-kumano.jp/en/kumano-kodo/nakahechi/tsugizakura-oji-to-kumano-hongu-taisha/",
+        "site": "Tanabe City Kumano Tourism Bureau",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Kumano Kodo Tips & Safety（含 Detours and Closures、台风、熊、装备）",
+        "url": "https://www.tb-kumano.jp/en/kumano-kodo/tips/",
+        "site": "Tanabe City Kumano Tourism Bureau",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "FAQs（分段里程与用时口径）",
+        "url": "https://www.tb-kumano.jp/en/faqs/",
+        "site": "Tanabe City Kumano Tourism Bureau",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Getting to Tanabe（交通总览）",
+        "url": "https://www.tb-kumano.jp/en/transport/",
+        "site": "Tanabe City Kumano Tourism Bureau",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Train（大阪／京都→纪伊田边用时）",
+        "url": "https://www.tb-kumano.jp/en/transport/train/",
+        "site": "Tanabe City Kumano Tourism Bureau",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Airplane（南纪白滨／关西机场接驳）",
+        "url": "https://www.tb-kumano.jp/en/transport/airplane/",
+        "site": "Tanabe City Kumano Tourism Bureau",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Bus（路线巴士总览）",
+        "url": "https://www.tb-kumano.jp/en/transport/bus/",
+        "site": "Tanabe City Kumano Tourism Bureau",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Tanabe/Shirahama ⇒ Kumano Hongu Taisha bus timetable（2026-09-19 版时刻表）",
+        "url": "https://www2.tb-kumano.jp/en/transport/pdf/Tanabe-Shirahama-to-Hongu-bus.pdf",
+        "site": "Tanabe City Kumano Tourism Bureau",
+        "type": "景区/管理方",
+        "publishedAt": "2026-09-19",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Model Itineraries（官方 4 天中边路行程）",
+        "url": "https://www.tb-kumano.jp/en/resources/model-itineraries/",
+        "site": "Tanabe City Kumano Tourism Bureau",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Kumano Kodo Nakahechi and Bears（熊专文，2025-11-25）",
+        "url": "https://www.tb-kumano.jp/en/2025/11/25/16153/",
+        "site": "Tanabe City Kumano Tourism Bureau",
+        "type": "景区/管理方",
+        "publishedAt": "2025-11-25",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "熊野古道・各参詣道の通行止めのお知らせ（和歌山县官方封闭公告）",
+        "url": "https://www.wakayama-kanko.or.jp/news/detail_16.html",
+        "site": "和歌山県公式観光サイト（和歌山县观光联盟）",
+        "type": "官方公告",
+        "publishedAt": "2026-10-02",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "ツキノワグマの出没・目撃情報について（田边市，2026-02-27 更新）",
+        "url": "https://www.city.tanabe.lg.jp/soshiki/norinsuisan/1/1/3/2396.html",
+        "site": "田辺市役所",
+        "type": "官方公告",
+        "publishedAt": "2026-02-27",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "お知らせ（中辺路町観光協会・熊野古道館 公告栏）",
+        "url": "https://www.kumano-kodo.jp/",
+        "site": "中辺路町観光協会／熊野古道館",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "南紀白浜空港（机场官网，含 SHM 代码与羽田航班）",
+        "url": "https://www.aikis.or.jp/nanki-shirahama/",
+        "site": "南紀白浜空港",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "中边路是熊野古道里最经典、住宿与补给最完备的一段，也是日本少有的「无需许可、可轻装」长距离古道。官方数据齐全（里程、爬升、4 天模型行程、交通时刻表），但**最高海拔官方未公布**，逐日分解也只有两段区间数据，因此本站的最高海拔留空、不做逐日拆分。",
+    "crowdLevel": "many",
+    "crowdNote": "官方称春秋为热门季节，沿线住宿有限且必须提前预订（原话「just walking up to accommodations is not common in Japan」）。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.maxAltitudeM": "low",
+      "intensity.daysMin": "high",
+      "access.driveHoursFromCity": "low",
+      "logistics.camps": "medium"
+    },
+    "needsReview": false
+  }
+}

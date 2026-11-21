@@ -1,0 +1,306 @@
+{
+  "id": "tongariro-northern-circuit",
+  "name": "汤加里罗北环线",
+  "aliases": [
+    "Tongariro Northern Circuit"
+  ],
+  "location": {
+    "province": "新西兰",
+    "area": "北岛·汤加里罗国家公园（Central North Island）",
+    "startPoint": "Mangatepopo Carpark",
+    "endPoint": "Whakapapa Village",
+    "regionGroup": "大洋洲"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "穿越汤加里罗火山高原，2026/27 因火情改为单程穿越。"
+  },
+  "intensity": {
+    "distanceKm": 35.5,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 3,
+    "daysMax": 4,
+    "maxAltitudeM": 1886,
+    "difficulty": 4,
+    "difficultyRationale": "35.5 km 火山高原穿越，Red Crater 1,886 m，翡翠湖下坡400 m碎石陡降；冬季需冰雪装备。",
+    "acclimatizationDays": null
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 1190,
+      "maxAltM": 1190,
+      "distanceKm": 1.7,
+      "ascentM": null,
+      "campName": "Mangatepopo Hut",
+      "note": "Mangatepopo Carpark→hut 1.7 km（25分钟）；各段相加37.2 km（含此接入段），DOC 公布总长35.5 km"
+    },
+    {
+      "day": 2,
+      "campAltM": 1360,
+      "maxAltM": 1886,
+      "distanceKm": 12,
+      "ascentM": null,
+      "campName": "Oturere Hut",
+      "note": "经 Mangatepopo Saddle、Red Crater（1,886 m）、Emerald Lakes；下坡400 m碎石陡降"
+    },
+    {
+      "day": 3,
+      "campAltM": 1150,
+      "maxAltM": null,
+      "distanceKm": 8.1,
+      "ascentM": null,
+      "campName": "Waihohonu Hut",
+      "note": "Oturere→Waihohonu，火山砾石地，约3小时"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 15.4,
+      "ascentM": null,
+      "campName": null,
+      "note": "经 Tama Saddle/Tama Lakes 至 Whakapapa Village；终点交通需提前安排"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "okMonths": [
+      11,
+      4
+    ],
+    "closedMonths": [],
+    "note": "Great Walks 季 10/23–4/30；5–10 月仍可走但非 Great Walk，需冰爪/冰镐/雪崩三件套，7–10 月雪崩风险最高。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Great Walk 住宿预订（hut/campsite）"
+    ],
+    "how": "2026/27 住期于 2026-05-21 09:30 开放；hut/campsite 全年需预订，热门日期提前售罄。",
+    "requirements": [
+      {
+        "name": "Great Walk 住宿预订",
+        "mandatory": true,
+        "free": true,
+        "cost": "旺季 hut 成人 NZ$44（国际游客 NZ$66）/人/晚；营地 NZ$19（国际游客 NZ$28）",
+        "where": "bookings.doc.govt.nz",
+        "leadTime": "2026-05-21 09:30 开放；全年需预订",
+        "materials": [
+          "行程日期",
+          "人数",
+          "入住时核对预订确认与证件"
+        ],
+        "ageLimit": "5–17 岁儿童半价；0–4 岁免费",
+        "note": "持 TNC hut/campsite 预订无需另订 Tongariro Alpine Crossing；日间穿越者需要。",
+        "sourceUrl": "https://www.doc.govt.nz/tongarironortherncircuit"
+      },
+      {
+        "name": "冬季 alpine 装备与经验",
+        "mandatory": true,
+        "free": false,
+        "cost": null,
+        "where": null,
+        "leadTime": null,
+        "materials": [
+          "冰爪",
+          "冰镐",
+          "雪崩收发器/探杆/雪铲",
+          "PLB",
+          "额外2天食物",
+          "炉具"
+        ],
+        "ageLimit": null,
+        "note": "5–10月非 Great Walk，设施缩减、无 ranger、无燃气；7–10月雪崩风险最高。",
+        "sourceUrl": "https://www.doc.govt.nz/tongarironortherncircuit"
+      }
+    ],
+    "guideRequired": "not_needed",
+    "horseRequired": null,
+    "status": "open",
+    "statusNote": "2026/27 季开放，但 2025 年火情导致 Whakapapa Village–Mangatepopo Hut 段关闭，路线改为 Mangatepopo Carpark→Whakapapa Village 的 35.5 km 单程穿越；Oturere 新 28 床 hut 启用。",
+    "statusSourceUrl": "https://www.doc.govt.nz/tongarironortherncircuit",
+    "note": "2025年火情导致 Whakapapa Village–Mangatepopo Hut 9.4 km 段关闭；2026/27 路线为 Mangatepopo Carpark→Whakapapa Village 的35.5 km 单程“弧线”，非完整环线；Oturere 新28床 hut 于2026年10月启用。对比页仍写43 km 环线，已过时。"
+  },
+  "access": {
+    "nearestCity": "Whakapapa Village / National Park Village",
+    "nearestAirport": null,
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": true,
+    "note": "2026/27 为单程：起点 Mangatepopo Carpark，终点 Whakapapa Village。旺季 Mangatepopo 停车场限停4小时，建议停 Whakapapa Village 并乘 shuttle；Waimarino（National Park Village）火车站/巴士站距 Whakapapa 15 km。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Mangatepopo Hut",
+        "altitudeM": 1190,
+        "water": "hut 内冷水；冬季室内供水关闭，取室外水箱或溪流",
+        "condition": "20床；床垫、旺季燃气烹饪、冲水厕所、ranger；无淋浴/被褥/餐具",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Oturere Hut",
+        "altitudeM": 1360,
+        "water": "hut 内冷水；冬季室内供水关闭，取室外水箱或溪流",
+        "condition": "28床新 hut（2026年10月启用；旧页面仍写26床），另有露营棚；旺季燃气、冲水厕所、ranger",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Waihohonu Hut",
+        "altitudeM": 1150,
+        "water": "hut 内冷水；冬季室内供水关闭，取室外水箱或溪流",
+        "condition": "28床；床垫、木炉、旺季燃气烹饪、冲水厕所、ranger；无淋浴/被褥/餐具",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": null,
+    "waterSources": "hut 与营地有冷水；冬季室内供水可能关闭，取室外水箱或溪流，建议处理后再饮。",
+    "lightPackPossible": true,
+    "note": "3 huts 均有邻近营地；禁止在步道500 m内露营；Oturere 为2026年10月启用的28床新 hut。"
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Mangatepopo Carpark",
+      "Whakapapa Village",
+      "Ketetahi Road（经 Tongariro Alpine Crossing）"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "大部分路段手机信号尚可，Waihohonu Hut 一带无/极弱；携带 PLB，并告知他人行程。 活火山地貌，注意火山喷发与落石；Red Crater 碎石坡易滑；Emerald Lakes→Oturere 有400 m陡降；禁止无人机。",
+    "satelliteRequired": false,
+    "signalCoverage": "大部分路段尚可，Waihohonu Hut 附近无或极弱。"
+  },
+  "experience": {
+    "highlights": [
+      "Emerald Lakes 翡翠湖",
+      "Red Crater（1,886 m）与火山地貌",
+      "Blue Lake",
+      "Tama Lakes",
+      "活跃火山景观与高山草甸"
+    ],
+    "photographySpots": [
+      "Red Crater 俯瞰 Emerald Lakes",
+      "Emerald Lakes 湖畔",
+      "Blue Lake",
+      "Tama Lakes",
+      "Whakapapa 日落"
+    ],
+    "gearEssential": [
+      "防水外套与防水裤",
+      "保暖层",
+      "登山鞋",
+      "头灯与备用电池",
+      "急救包",
+      "餐具与炊具（hut 不提供）",
+      "防晒与墨镜",
+      "PLB/distress beacon",
+      "冬季：冰爪、冰镐、雪崩三件套"
+    ],
+    "suitableFor": [
+      "有 alpine/火山地形经验的强健徒步者",
+      "想体验火山地貌的摄影者",
+      "能每天行走6–8小时的背包客"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Tongariro Northern Circuit",
+        "url": "https://www.doc.govt.nz/tongarironortherncircuit",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Mangatepopo Hut",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/huts/mangatepopo-hut/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Oturere Hut",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/huts/oturere-hut/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Waihohonu Hut",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/huts/waihohonu-hut/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "New hut, updated route for Tongariro Northern Circuit walkers",
+        "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/new-hut-updated-route-for-tongariro-northern-circuit-walkers/",
+        "site": "DOC（新西兰环保部）",
+        "type": "官方公告",
+        "publishedAt": "2026-05-18",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Ready, set, naturing: DOC Great Walk, hut and campsite bookings open from 12 May",
+        "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/ready-set-naturing-doc-great-walk-hut-and-campsite-bookings-open-from-12-may/",
+        "site": "DOC（新西兰环保部）",
+        "type": "官方公告",
+        "publishedAt": "2026-03-26",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Description – Tongariro Alpine Crossing",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/things-to-do/tracks/tongariro-alpine-crossing/description",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Compare Great Walks",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/things-to-do/walking-and-tramping/great-walks/compare-great-walks/",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Tongariro Northern Circuit brochure (PDF)",
+        "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/tongariro-taupo/tongariro-circuit-brochure.pdf",
+        "site": "DOC（新西兰环保部）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Tongariro Alpine Crossing shuttles",
+        "url": "https://www.visitruapehu.com/see-and-do/tongariro-alpine-crossing-shuttles",
+        "site": "Visit Ruapehu（Ruapehu 旅游局）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "2026/27 季恢复 Great Walk 资格，Oturere 新28床 hut 启用；但因2025年火情，Whakapapa Village–Mangatepopo Hut 段关闭，路线改为 Mangatepopo Carpark→Whakapapa Village 的35.5 km 单程穿越，不再完整环线。DOC 对比页仍写43 km 环线，信息滞后，应以主页面和2026-05-18新闻稿为准。冬季需冰爪/冰镐/雪崩装备，7–10月雪崩风险最高。",
+    "crowdLevel": "packed",
+    "crowdNote": "与 Tongariro Alpine Crossing 日间步道重叠，夏季日间人流叠加；2026/27 改为单程后仍为热门路线。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "medium",
+    "needsReview": true,
+    "fieldConfidence": {}
+  },
+  "windows": []
+}
