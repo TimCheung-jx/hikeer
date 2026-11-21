@@ -1,0 +1,1769 @@
+{
+  "id": "west-coast-trail",
+  "name": "西海岸步道",
+  "aliases": [
+    "West Coast Trail",
+    "WCT"
+  ],
+  "location": {
+    "regionGroup": "北美",
+    "province": "加拿大·不列颠哥伦比亚省",
+    "area": "温哥华岛西岸，Pacific Rim National Park Reserve",
+    "startPoint": "Pachena Bay（Bamfield 附近，北端）",
+    "endPoint": "Gordon River（Port Renfrew 附近，南端）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "加拿大最著名的海岸荒野穿越，75 公里梯子、缆车与深泥。"
+  },
+  "intensity": {
+    "distanceKm": 75,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 6,
+    "daysMax": 8,
+    "maxAltitudeM": null,
+    "difficulty": 5,
+    "difficultyRationale": "75 公里内需反复爬梯、拉绳下沟、踩深泥与涉溪，负重 6–8 天；潮汐与天气决定能否通过若干海岸段。每年 60–80 人重伤需撤离，官方定位为高难度荒野路线。",
+    "acclimatizationDays": null
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Thrasher Cove",
+      "note": "南端起步后第一处主要营地；海拔接近海平面，官网未公布具体数值。"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Carmanah 营地",
+      "note": "Carmanah Point 灯塔按 Superintendent Order 关闭，营地仍可使用。"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Tsusiat Falls",
+      "note": "瀑布旁营地，取水方便，是常见的中段休息点。"
+    },
+    {
+      "day": 7,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Michigan Creek",
+      "note": "接近北端 Pachena Bay，最后一段多为林间平路。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8
+    ],
+    "okMonths": [
+      5,
+      6,
+      9
+    ],
+    "closedMonths": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      12
+    ],
+    "note": "步道每年 5/1–9/30 开放且可预订，10/7–4/30 因持续强降雨、风暴、高潮与短日照关闭（10 月前一周仍可能开放）。5–6 月最湿，7–8 月相对稳定但仍有雨。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Backcountry Use Permit",
+      "Orientation"
+    ],
+    "how": "100% 预订制，无 standby。2026 季预订于 2026-02-05 08:00 PT 开放，可订至出发前 2 天；出发前须在三个 Orientation Centre 之一参加简报。Parks Canada 按日限制过夜人数，具体数字未公布。",
+    "guideRequired": "not_needed",
+    "horseRequired": null,
+    "requirements": [
+      {
+        "name": "WCT 过夜许可",
+        "mandatory": true,
+        "free": false,
+        "cost": "$208.50/人（含许可 $184.75 + Orientation $23.75）",
+        "where": "reservation.pc.gc.ca",
+        "leadTime": "2026-02-05 开放；最晚出发前 2 天",
+        "materials": [
+          "许可证",
+          "与许可证一致的证件"
+        ],
+        "ageLimit": "最低 6 岁；不建议 12 岁以下",
+        "note": "团队上限 10 人；取消 ≥21 天可退许可与 orientation（预订费不退）。",
+        "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/visit/tarifs-fees"
+      },
+      {
+        "name": "Orientation 简报",
+        "mandatory": true,
+        "free": false,
+        "cost": "含在 $208.50 内",
+        "where": "Pachena Bay、Gordon River、Nitinaht Village 三个 Orientation Centre",
+        "leadTime": "出发当日",
+        "materials": [
+          "许可证"
+        ],
+        "ageLimit": null,
+        "note": "5/1–10/5 每日 9:00–16:00 开放。",
+        "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/SCO-WCT"
+      },
+      {
+        "name": "Gordon River / Nitinaht Narrows 渡轮",
+        "mandatory": true,
+        "free": false,
+        "cost": "各 $28/人",
+        "where": "现场或预订",
+        "leadTime": null,
+        "materials": [
+          "现金/卡"
+        ],
+        "ageLimit": null,
+        "note": "Gordon River 渡轮 5/1–10/7 每日运行，首班 08:45；Nitinaht 水上的士每日 08:00 出、16:30 回。",
+        "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/visit/tarifs-fees"
+      },
+      {
+        "name": "国家公园门票",
+        "mandatory": true,
+        "free": false,
+        "cost": "另计；Discovery Pass 成人 $83.50/年",
+        "where": "Parks Canada",
+        "leadTime": null,
+        "materials": [
+          "门票/年票"
+        ],
+        "ageLimit": null,
+        "note": "走 WCT 另需有效的 park entry pass。",
+        "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/visit/tarifs-fees"
+      }
+    ],
+    "status": "seasonal_closed",
+    "statusNote": "2026 季（5/1–9/30）已结束；步道按惯例于 10/7–4/30 关闭。2027 季预订开放日期官网未公布。",
+    "statusSourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/SCO-WCT",
+    "note": "三个出入口：Pachena Bay（北）、Balaats’adt / Nitinaht Village（中，可缩短数天）、Gordon River（南）。"
+  },
+  "windows": [
+    {
+      "level": "blocked",
+      "span": {
+        "type": "annual",
+        "fromMonth": 10,
+        "fromDay": 7,
+        "toMonth": 4,
+        "toDay": 30
+      },
+      "reason": "年度关闭：持续强降雨、风暴、高潮与短日照使步道无法安全通行。",
+      "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/SCO-WCT",
+      "scope": "全线"
+    },
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 5,
+        "fromDay": 1,
+        "toMonth": 9,
+        "toDay": 30
+      },
+      "reason": "开放季仅限持许可者进入，100% 预订制、无 standby；须参加 Orientation。",
+      "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/SCO-WCT",
+      "scope": "全线"
+    }
+  ],
+  "geometry": {
+    "quality": "osm_waypoints",
+    "track": [
+      [
+        48.55781,
+        -124.55056
+      ],
+      [
+        48.68219,
+        -124.71004
+      ],
+      [
+        48.58004,
+        -124.6561
+      ],
+      [
+        48.57962,
+        -124.65684
+      ],
+      [
+        48.57948,
+        -124.6588
+      ],
+      [
+        48.58041,
+        -124.66073
+      ],
+      [
+        48.58118,
+        -124.66298
+      ],
+      [
+        48.58161,
+        -124.66529
+      ],
+      [
+        48.58236,
+        -124.66735
+      ],
+      [
+        48.58276,
+        -124.66995
+      ],
+      [
+        48.58304,
+        -124.67188
+      ],
+      [
+        48.58373,
+        -124.67398
+      ],
+      [
+        48.58409,
+        -124.67617
+      ],
+      [
+        48.584,
+        -124.67845
+      ],
+      [
+        48.58508,
+        -124.68003
+      ],
+      [
+        48.58631,
+        -124.68179
+      ],
+      [
+        48.58747,
+        -124.68368
+      ],
+      [
+        48.58868,
+        -124.68624
+      ],
+      [
+        48.58935,
+        -124.68767
+      ],
+      [
+        48.59005,
+        -124.68978
+      ],
+      [
+        48.59045,
+        -124.69194
+      ],
+      [
+        48.5904,
+        -124.69477
+      ],
+      [
+        48.59017,
+        -124.69648
+      ],
+      [
+        48.58979,
+        -124.69853
+      ],
+      [
+        48.59071,
+        -124.70149
+      ],
+      [
+        48.5917,
+        -124.70373
+      ],
+      [
+        48.5922,
+        -124.70515
+      ],
+      [
+        48.59231,
+        -124.70737
+      ],
+      [
+        48.59266,
+        -124.70975
+      ],
+      [
+        48.59322,
+        -124.712
+      ],
+      [
+        48.59343,
+        -124.71402
+      ],
+      [
+        48.59374,
+        -124.7161
+      ],
+      [
+        48.59504,
+        -124.71751
+      ],
+      [
+        48.59547,
+        -124.71952
+      ],
+      [
+        48.5968,
+        -124.72131
+      ],
+      [
+        48.59773,
+        -124.72257
+      ],
+      [
+        48.59811,
+        -124.72491
+      ],
+      [
+        48.59956,
+        -124.72599
+      ],
+      [
+        48.60072,
+        -124.72659
+      ],
+      [
+        48.60225,
+        -124.72773
+      ],
+      [
+        48.6037,
+        -124.72813
+      ],
+      [
+        48.60523,
+        -124.72944
+      ],
+      [
+        48.60629,
+        -124.73077
+      ],
+      [
+        48.60829,
+        -124.73272
+      ],
+      [
+        48.61005,
+        -124.73478
+      ],
+      [
+        48.61051,
+        -124.73546
+      ],
+      [
+        48.61135,
+        -124.7367
+      ],
+      [
+        48.61231,
+        -124.73879
+      ],
+      [
+        48.61272,
+        -124.74072
+      ],
+      [
+        48.61331,
+        -124.74283
+      ],
+      [
+        48.61333,
+        -124.74538
+      ],
+      [
+        48.61246,
+        -124.7471
+      ],
+      [
+        48.61256,
+        -124.74927
+      ],
+      [
+        48.61328,
+        -124.75132
+      ],
+      [
+        48.61399,
+        -124.75335
+      ],
+      [
+        48.6145,
+        -124.7552
+      ],
+      [
+        48.61583,
+        -124.75646
+      ],
+      [
+        48.61692,
+        -124.75764
+      ],
+      [
+        48.61684,
+        -124.75969
+      ],
+      [
+        48.61697,
+        -124.76207
+      ],
+      [
+        48.61832,
+        -124.76329
+      ],
+      [
+        48.61997,
+        -124.76379
+      ],
+      [
+        48.62157,
+        -124.76451
+      ],
+      [
+        48.62377,
+        -124.76595
+      ],
+      [
+        48.62475,
+        -124.76661
+      ],
+      [
+        48.62647,
+        -124.7677
+      ],
+      [
+        48.62734,
+        -124.76815
+      ],
+      [
+        48.6285,
+        -124.76904
+      ],
+      [
+        48.62957,
+        -124.77192
+      ],
+      [
+        48.62997,
+        -124.77403
+      ],
+      [
+        48.63012,
+        -124.77567
+      ],
+      [
+        48.63162,
+        -124.77633
+      ],
+      [
+        48.63298,
+        -124.77761
+      ],
+      [
+        48.63435,
+        -124.77873
+      ],
+      [
+        48.63547,
+        -124.77993
+      ],
+      [
+        48.63631,
+        -124.78151
+      ],
+      [
+        48.63752,
+        -124.78254
+      ],
+      [
+        48.63831,
+        -124.78505
+      ],
+      [
+        48.63854,
+        -124.78745
+      ],
+      [
+        48.63851,
+        -124.78956
+      ],
+      [
+        48.63918,
+        -124.79097
+      ],
+      [
+        48.63985,
+        -124.79318
+      ],
+      [
+        48.64118,
+        -124.79463
+      ],
+      [
+        48.64245,
+        -124.79513
+      ],
+      [
+        48.64358,
+        -124.79801
+      ],
+      [
+        48.64438,
+        -124.79903
+      ],
+      [
+        48.64544,
+        -124.80046
+      ],
+      [
+        48.64709,
+        -124.80207
+      ],
+      [
+        48.64817,
+        -124.80303
+      ],
+      [
+        48.64986,
+        -124.80362
+      ],
+      [
+        48.65127,
+        -124.80372
+      ],
+      [
+        48.65254,
+        -124.80476
+      ],
+      [
+        48.65352,
+        -124.80715
+      ],
+      [
+        48.65413,
+        -124.80839
+      ],
+      [
+        48.65672,
+        -124.81018
+      ],
+      [
+        48.65788,
+        -124.81105
+      ],
+      [
+        48.65875,
+        -124.81155
+      ],
+      [
+        48.65989,
+        -124.81138
+      ],
+      [
+        48.66244,
+        -124.81136
+      ],
+      [
+        48.66297,
+        -124.8118
+      ],
+      [
+        48.66349,
+        -124.81319
+      ],
+      [
+        48.66293,
+        -124.81504
+      ],
+      [
+        48.66333,
+        -124.81729
+      ],
+      [
+        48.66313,
+        -124.8195
+      ],
+      [
+        48.66267,
+        -124.82216
+      ],
+      [
+        48.66219,
+        -124.82352
+      ],
+      [
+        48.6622,
+        -124.82555
+      ],
+      [
+        48.66093,
+        -124.82608
+      ],
+      [
+        48.65993,
+        -124.82799
+      ],
+      [
+        48.65983,
+        -124.83027
+      ],
+      [
+        48.66044,
+        -124.83209
+      ],
+      [
+        48.6613,
+        -124.83379
+      ],
+      [
+        48.66229,
+        -124.83555
+      ],
+      [
+        48.6642,
+        -124.83568
+      ],
+      [
+        48.66494,
+        -124.8371
+      ],
+      [
+        48.66627,
+        -124.83836
+      ],
+      [
+        48.66749,
+        -124.83958
+      ],
+      [
+        48.66834,
+        -124.84152
+      ],
+      [
+        48.66971,
+        -124.84265
+      ],
+      [
+        48.6712,
+        -124.84327
+      ],
+      [
+        48.67234,
+        -124.84475
+      ],
+      [
+        48.67361,
+        -124.84679
+      ],
+      [
+        48.67449,
+        -124.84827
+      ],
+      [
+        48.67523,
+        -124.85019
+      ],
+      [
+        48.67588,
+        -124.85202
+      ],
+      [
+        48.67447,
+        -124.85309
+      ],
+      [
+        48.67321,
+        -124.85373
+      ],
+      [
+        48.67199,
+        -124.85433
+      ],
+      [
+        48.67144,
+        -124.85637
+      ],
+      [
+        48.67072,
+        -124.85873
+      ],
+      [
+        48.67076,
+        -124.86053
+      ],
+      [
+        48.67158,
+        -124.86225
+      ],
+      [
+        48.67266,
+        -124.86392
+      ],
+      [
+        48.67359,
+        -124.86498
+      ],
+      [
+        48.67408,
+        -124.86722
+      ],
+      [
+        48.67522,
+        -124.86807
+      ],
+      [
+        48.67605,
+        -124.86986
+      ],
+      [
+        48.67671,
+        -124.87255
+      ],
+      [
+        48.67691,
+        -124.87437
+      ],
+      [
+        48.67683,
+        -124.87584
+      ],
+      [
+        48.67675,
+        -124.87785
+      ],
+      [
+        48.67748,
+        -124.87927
+      ],
+      [
+        48.67756,
+        -124.88155
+      ],
+      [
+        48.67621,
+        -124.88264
+      ],
+      [
+        48.6762,
+        -124.88501
+      ],
+      [
+        48.67687,
+        -124.88695
+      ],
+      [
+        48.67697,
+        -124.88945
+      ],
+      [
+        48.67666,
+        -124.89232
+      ],
+      [
+        48.67808,
+        -124.89507
+      ],
+      [
+        48.67885,
+        -124.89649
+      ],
+      [
+        48.67944,
+        -124.89759
+      ],
+      [
+        48.68003,
+        -124.89927
+      ],
+      [
+        48.68116,
+        -124.90297
+      ],
+      [
+        48.68127,
+        -124.90395
+      ],
+      [
+        48.68108,
+        -124.90597
+      ],
+      [
+        48.68198,
+        -124.90863
+      ],
+      [
+        48.68228,
+        -124.91
+      ],
+      [
+        48.68348,
+        -124.91312
+      ],
+      [
+        48.68375,
+        -124.91432
+      ],
+      [
+        48.68534,
+        -124.91628
+      ],
+      [
+        48.68644,
+        -124.91794
+      ],
+      [
+        48.68728,
+        -124.92011
+      ],
+      [
+        48.68782,
+        -124.9217
+      ],
+      [
+        48.68899,
+        -124.92427
+      ],
+      [
+        48.68968,
+        -124.92529
+      ],
+      [
+        48.69053,
+        -124.92687
+      ],
+      [
+        48.72303,
+        -125.07366
+      ]
+    ],
+    "waypoints": [
+      {
+        "name": "Camper Bay",
+        "lat": 48.55781,
+        "lon": -124.55056,
+        "altitudeM": 53,
+        "kind": "camp",
+        "day": 2,
+        "osmId": "node/3049680519",
+        "note": "OSM 名称：Camper Bay Camp"
+      },
+      {
+        "name": "Carmanah",
+        "lat": 48.68219,
+        "lon": -124.71004,
+        "altitudeM": 1031,
+        "kind": "camp",
+        "day": 3,
+        "osmId": "node/1648793658",
+        "note": "OSM 名称：Carmanah Mountain"
+      },
+      {
+        "name": "Walbran",
+        "lat": 48.58004,
+        "lon": -124.6561,
+        "altitudeM": 31,
+        "kind": "camp",
+        "day": 4,
+        "osmId": "node/3049694357",
+        "note": "OSM 名称：Walbran Creek Camp"
+      },
+      {
+        "name": "Tsusiat Falls",
+        "lat": 48.69076,
+        "lon": -124.92658,
+        "altitudeM": 15,
+        "kind": "camp",
+        "day": 5,
+        "osmId": "node/1648060675",
+        "note": null
+      },
+      {
+        "name": "Michigan Creek",
+        "lat": 48.72303,
+        "lon": -125.07366,
+        "altitudeM": 31,
+        "kind": "camp",
+        "day": 6,
+        "osmId": "node/1919398466",
+        "note": "OSM 名称：Michigan Creek Camp"
+      }
+    ],
+    "elevation": [
+      {
+        "km": 0,
+        "altM": 53
+      },
+      {
+        "km": 18.1,
+        "altM": 1031
+      },
+      {
+        "km": 30.2,
+        "altM": 31
+      },
+      {
+        "km": 30.2,
+        "altM": 32
+      },
+      {
+        "km": 30.7,
+        "altM": 22
+      },
+      {
+        "km": 31.3,
+        "altM": 50
+      },
+      {
+        "km": 31.8,
+        "altM": 29
+      },
+      {
+        "km": 32.3,
+        "altM": 4
+      },
+      {
+        "km": 32.7,
+        "altM": 0
+      },
+      {
+        "km": 33.2,
+        "altM": 22
+      },
+      {
+        "km": 33.7,
+        "altM": 1
+      },
+      {
+        "km": 34.2,
+        "altM": 20
+      },
+      {
+        "km": 34.8,
+        "altM": 13
+      },
+      {
+        "km": 35.2,
+        "altM": 28
+      },
+      {
+        "km": 35.7,
+        "altM": 53
+      },
+      {
+        "km": 36.2,
+        "altM": 0
+      },
+      {
+        "km": 36.8,
+        "altM": 0
+      },
+      {
+        "km": 37.2,
+        "altM": 0
+      },
+      {
+        "km": 37.6,
+        "altM": 0
+      },
+      {
+        "km": 38.1,
+        "altM": 4
+      },
+      {
+        "km": 38.6,
+        "altM": 87
+      },
+      {
+        "km": 39.1,
+        "altM": 71
+      },
+      {
+        "km": 39.6,
+        "altM": 40
+      },
+      {
+        "km": 40.1,
+        "altM": 0
+      },
+      {
+        "km": 40.6,
+        "altM": 0
+      },
+      {
+        "km": 41.2,
+        "altM": 16
+      },
+      {
+        "km": 41.6,
+        "altM": 8
+      },
+      {
+        "km": 42.1,
+        "altM": 2
+      },
+      {
+        "km": 42.7,
+        "altM": 20
+      },
+      {
+        "km": 43.1,
+        "altM": 43
+      },
+      {
+        "km": 43.7,
+        "altM": 48
+      },
+      {
+        "km": 44.1,
+        "altM": 27
+      },
+      {
+        "km": 44.6,
+        "altM": 6
+      },
+      {
+        "km": 45.1,
+        "altM": 0
+      },
+      {
+        "km": 45.6,
+        "altM": 0
+      },
+      {
+        "km": 46,
+        "altM": 0
+      },
+      {
+        "km": 46.5,
+        "altM": 28
+      },
+      {
+        "km": 47,
+        "altM": 49
+      },
+      {
+        "km": 47.5,
+        "altM": 21
+      },
+      {
+        "km": 48,
+        "altM": 60
+      },
+      {
+        "km": 48.6,
+        "altM": 20
+      },
+      {
+        "km": 49,
+        "altM": 43
+      },
+      {
+        "km": 49.5,
+        "altM": 51
+      },
+      {
+        "km": 50,
+        "altM": 47
+      },
+      {
+        "km": 50.5,
+        "altM": 11
+      },
+      {
+        "km": 51,
+        "altM": 56
+      },
+      {
+        "km": 51.5,
+        "altM": 43
+      },
+      {
+        "km": 52,
+        "altM": 39
+      },
+      {
+        "km": 52.6,
+        "altM": 28
+      },
+      {
+        "km": 53,
+        "altM": 67
+      },
+      {
+        "km": 53.5,
+        "altM": 63
+      },
+      {
+        "km": 54,
+        "altM": 66
+      },
+      {
+        "km": 54.6,
+        "altM": 0
+      },
+      {
+        "km": 55,
+        "altM": 13
+      },
+      {
+        "km": 55.5,
+        "altM": 16
+      },
+      {
+        "km": 56.1,
+        "altM": 37
+      },
+      {
+        "km": 56.4,
+        "altM": 6
+      },
+      {
+        "km": 56.9,
+        "altM": 22
+      },
+      {
+        "km": 57.4,
+        "altM": 6
+      },
+      {
+        "km": 68.8,
+        "altM": 31
+      }
+    ],
+    "attribution": "轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © Open-Meteo / Copernicus DEM + SRTM 30m（opentopodata.org）",
+    "osmIds": [
+      "node/3049680519",
+      "node/1648793658",
+      "node/3049694357",
+      "node/1648060675",
+      "node/1919398466"
+    ],
+    "sources": [],
+    "note": "温哥华岛西海岸步道 75km",
+    "terrain": {
+      "bbox": [
+        48.53459,
+        -125.12551,
+        48.74625,
+        -124.49871
+      ],
+      "nx": 29,
+      "ny": 14,
+      "alts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        51,
+        99,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        59,
+        99,
+        167,
+        188,
+        240,
+        244,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        61,
+        83,
+        140,
+        162,
+        308,
+        269,
+        147,
+        253,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        75,
+        82,
+        110,
+        166,
+        248,
+        327,
+        352,
+        375,
+        603,
+        414,
+        214,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        89,
+        136,
+        170,
+        288,
+        350,
+        294,
+        467,
+        428,
+        583,
+        578,
+        612,
+        548,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        40,
+        106,
+        150,
+        183,
+        533,
+        572,
+        473,
+        180,
+        600,
+        778,
+        536,
+        707,
+        752,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        61,
+        52,
+        189,
+        215,
+        158,
+        750,
+        609,
+        793,
+        482,
+        311,
+        232,
+        703,
+        781,
+        629,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        41,
+        56,
+        5,
+        93,
+        201,
+        724,
+        308,
+        337,
+        794,
+        850,
+        506,
+        319,
+        491,
+        495,
+        805,
+        373,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17,
+        63,
+        52,
+        45,
+        30,
+        322,
+        20,
+        166,
+        785,
+        770,
+        170,
+        526,
+        538,
+        262,
+        620,
+        546,
+        422,
+        430,
+        855,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        59,
+        107,
+        44,
+        120,
+        227,
+        6,
+        6,
+        128,
+        77,
+        285,
+        472,
+        707,
+        299,
+        612,
+        208,
+        530,
+        395,
+        303,
+        712,
+        906,
+        0,
+        0,
+        0,
+        0,
+        0,
+        79,
+        111,
+        104,
+        26,
+        124,
+        144,
+        36,
+        84,
+        215,
+        277,
+        6,
+        110,
+        81,
+        146,
+        359,
+        643,
+        598,
+        323,
+        197,
+        514,
+        468,
+        313,
+        561,
+        543,
+        0,
+        52,
+        69,
+        141,
+        207,
+        169,
+        227,
+        99,
+        35,
+        95,
+        259,
+        85,
+        34,
+        183,
+        306,
+        101,
+        6,
+        65,
+        88,
+        274,
+        585,
+        500,
+        440,
+        498,
+        347,
+        450,
+        825,
+        349,
+        502,
+        38,
+        90,
+        144,
+        248,
+        333,
+        251,
+        573,
+        337,
+        307,
+        41,
+        111,
+        240,
+        291,
+        7,
+        160,
+        178,
+        114,
+        6,
+        71,
+        289,
+        620,
+        614,
+        342,
+        645,
+        299,
+        727,
+        686,
+        510,
+        495
+      ],
+      "source": "Open-Meteo / Copernicus DEM + SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）"
+    }
+  },
+  "access": {
+    "nearestCity": "Port Renfrew / Bamfield, BC",
+    "nearestAirport": "Victoria International Airport (YYJ)",
+    "driveHoursFromCity": 2,
+    "selfDriveOk": true,
+    "charterNeeded": true,
+    "note": "Gordon River 入口距 Victoria 约 2 小时；Bamfield 经 logging road 自 Port Alberni 约 2 小时、自 Duncan 约 2.5 小时。两端接驳需预订 shuttle 或水上飞机，trailhead 停车不设看守。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Thrasher Cove",
+        "altitudeM": null,
+        "water": "溪流，需处理",
+        "condition": "南端首营地，需看潮汐",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Camper Bay",
+        "altitudeM": null,
+        "water": "溪流",
+        "condition": "梯子与缆车密集段之后",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Carmanah 营地",
+        "altitudeM": null,
+        "water": "溪流",
+        "condition": "近 Carmanah Point 灯塔（灯塔关闭）",
+        "hasLodge": false
+      },
+      {
+        "day": 4,
+        "name": "Walbran 营地",
+        "altitudeM": null,
+        "water": "溪流",
+        "condition": "中段，常见泥泞",
+        "hasLodge": false
+      },
+      {
+        "day": 5,
+        "name": "Tsusiat Falls",
+        "altitudeM": null,
+        "water": "瀑布与溪流",
+        "condition": "热门营地，取水方便",
+        "hasLodge": false
+      },
+      {
+        "day": 6,
+        "name": "Michigan Creek",
+        "altitudeM": null,
+        "water": "溪流",
+        "condition": "近北端，最后一段林间平路",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "无中途补给；Pachena Bay 与 Gordon River 有少量装备/食物，Nitinaht Village 有小卖部（季节性）。全程需背负 6–8 天食物。",
+    "waterSources": "溪流与瀑布众多，但部分含单宁呈茶色；全线需过滤或煮沸。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "Pachena Bay（北端，公路）",
+      "Nitinaht Village（中段，公路/水路）",
+      "Gordon River（南端，公路）",
+      "海上撤离（船或直升机，需天气窗口）"
+    ],
+    "nearestHospital": "Victoria General Hospital（重伤后送）",
+    "rescueNote": "每年 60–80 人重伤需撤离；无公路横穿，撤离依赖船或直升机，天气差时延迟。潮汐表与渡口时间必须提前核对。",
+    "satelliteRequired": true,
+    "signalCoverage": "仅极少数位置有信号；Pachena Bay 与 Nitinaht Village trailhead 均无信号"
+  },
+  "experience": {
+    "highlights": [
+      "Carmanah 巨杉与海岸线",
+      "Tsusiat Falls 瀑布营地",
+      "Nitinaht Narrows 独木舟渡口",
+      "100+ 木梯与人力缆车的历史路段"
+    ],
+    "photographySpots": [
+      "Carmanah Point 海崖",
+      "Tsusiat Falls 日落",
+      "Nitinaht Narrows 渡口",
+      "Pachena Bay 潮间带"
+    ],
+    "gearEssential": [
+      "防水袋与防水外套",
+      "登山杖",
+      "潮汐表",
+      "炉具与燃料",
+      "卫星通讯器",
+      "熊喷雾（每组至少 1 罐）"
+    ],
+    "suitableFor": [
+      "有 5 天以上负重海岸/山地经验者",
+      "能接受连续降雨与泥泞的徒步者",
+      "可提前数月规划许可与接驳者"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "West Coast Trail",
+        "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/SCO-WCT",
+        "site": "Parks Canada, Pacific Rim National Park Reserve",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Fees – Pacific Rim National Park Reserve",
+        "url": "https://parks.canada.ca/pn-np/bc/pacificrim/visit/tarifs-fees",
+        "site": "Parks Canada",
+        "type": "景区/管理方",
+        "publishedAt": "2025-12-03",
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Pacific Rim National Park Reserve",
+        "url": "https://parks.canada.ca/pn-np/bc/pacificrim",
+        "site": "Parks Canada",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Activities – Pacific Rim",
+        "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ",
+        "site": "Parks Canada",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Camping – Pacific Rim",
+        "url": "https://parks.canada.ca/pn-np/bc/pacificrim/activ/camping",
+        "site": "Parks Canada",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Parks Canada Reservation Service",
+        "url": "https://reservation.pc.gc.ca/",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "BC Ferries",
+        "url": "https://www.bcferries.com/",
+        "site": "BC Ferries",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Tourism Vancouver Island",
+        "url": "https://www.tourismvancouverisland.com/",
+        "site": "Tourism Vancouver Island",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-21"
+      }
+    ],
+    "reviewSummary": "距离与天数取 Parks Canada 官方：75km、多数人 6–8 天。累计爬升与最高海拔官网未公布（路线贴近海平面，累计升降无官方统计），均留 null。关闭日期官方明确为「10 月 7 日至次年 4 月 30 日」，但 10 月前一周可能仍开放，故 closedMonths 未列 10 月。许可为 100% 预订制、无 standby，2026 季 2/5 开放；Parks Canada 按日限流但未公布具体人数，已在 permit.how 说明。费用为 2025-12-03 更新版。",
+    "crowdLevel": "moderate",
+    "crowdNote": "每日过夜人数受配额限制，夏季许可常提前售罄；步道上人流分散，营地不显拥挤。",
+    "lastVerifiedAt": "2026-11-21",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.distanceKm": "high",
+      "intensity.daysMin": "high",
+      "intensity.totalAscentM": "low",
+      "permit.requirements": "high",
+      "permit.status": "high",
+      "windows": "high"
+    },
+    "needsReview": true
+  }
+}
