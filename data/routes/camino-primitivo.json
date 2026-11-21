@@ -2861,5 +2861,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Camino Primitivo (1433111595)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Camino_Primitivo_%281433111595%29.jpg/1280px-Camino_Primitivo_%281433111595%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_Primitivo_(1433111595).jpg",
+      "author": "José Antonio Gil Martínez from Vigo, Spain",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Camino Primitivo (1439312966)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Camino_Primitivo_%281439312966%29.jpg/1280px-Camino_Primitivo_%281439312966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_Primitivo_(1439312966).jpg",
+      "author": "José Antonio Gil Martínez from Vigo, Spain",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Camino Primitivo, Doriga",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Camino_Primitivo%2C_Doriga.jpg/1280px-Camino_Primitivo%2C_Doriga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_Primitivo,_Doriga.jpg",
+      "author": "Simon Burchell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Camino Primitivo, Lavadoira 02",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Camino_Primitivo%2C_Lavadoira_02.jpg/1280px-Camino_Primitivo%2C_Lavadoira_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_Primitivo,_Lavadoira_02.jpg",
+      "author": "Simon Burchell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Camino de San Salvador, tratto di cammino tra Olloniego e Oviedo 01",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Camino_de_San_Salvador%2C_tratto_di_cammino_tra_Olloniego_e_Oviedo_01.jpg/1280px-Camino_de_San_Salvador%2C_tratto_di_cammino_tra_Olloniego_e_Oviedo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_de_San_Salvador,_tratto_di_cammino_tra_Olloniego_e_Oviedo_01.jpg",
+      "author": "Mongolo1984",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Camino de San Salvador, tratto di cammino tra Olloniego e Oviedo 02",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Camino_de_San_Salvador%2C_tratto_di_cammino_tra_Olloniego_e_Oviedo_02.jpg/1280px-Camino_de_San_Salvador%2C_tratto_di_cammino_tra_Olloniego_e_Oviedo_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_de_San_Salvador,_tratto_di_cammino_tra_Olloniego_e_Oviedo_02.jpg",
+      "author": "Mongolo1984",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

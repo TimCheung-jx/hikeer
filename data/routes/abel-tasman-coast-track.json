@@ -2936,5 +2936,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "View from Abel Tasman Coastal Track down rocky coast near Ratakura Point",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/View_from_Abel_Tasman_Coastal_Track_down_rocky_coast_near_Ratakura_Point.jpg/1280px-View_from_Abel_Tasman_Coastal_Track_down_rocky_coast_near_Ratakura_Point.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:View_from_Abel_Tasman_Coastal_Track_down_rocky_coast_near_Ratakura_Point.jpg",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Viewpoint - Abel Tasman Coast Track",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Viewpoint_-_Abel_Tasman_Coast_Track.jpg/1280px-Viewpoint_-_Abel_Tasman_Coast_Track.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Viewpoint_-_Abel_Tasman_Coast_Track.jpg",
+      "author": "Department of Conservation",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Awaroa Hut - Abel Tasman Coast Track",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Awaroa_Hut_-_Abel_Tasman_Coast_Track.jpg/1280px-Awaroa_Hut_-_Abel_Tasman_Coast_Track.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Awaroa_Hut_-_Abel_Tasman_Coast_Track.jpg",
+      "author": "Department of Conservation",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Macropathus filifer, Abel Tasman Coast Track, Abel Tasman National Park, South Island, New Zealand imported from iNaturalist photo 529650580",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Macropathus_filifer%2C_Abel_Tasman_Coast_Track%2C_Abel_Tasman_National_Park%2C_South_Island%2C_New_Zealand_imported_from_iNaturalist_photo_529650580.jpg/1280px-Macropathus_filifer%2C_Abel_Tasman_Coast_Track%2C_Abel_Tasman_National_Park%2C_South_Island%2C_New_Zealand_imported_from_iNaturalist_photo_529650580.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Macropathus_filifer,_Abel_Tasman_Coast_Track,_Abel_Tasman_National_Park,_South_Island,_New_Zealand_imported_from_iNaturalist_photo_529650580.jpg",
+      "author": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Macropathus filifer, Abel Tasman Coast Track, Abel Tasman National Park, South Island, New Zealand imported from iNaturalist photo 529650579",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Macropathus_filifer%2C_Abel_Tasman_Coast_Track%2C_Abel_Tasman_National_Park%2C_South_Island%2C_New_Zealand_imported_from_iNaturalist_photo_529650579.jpg/1280px-Macropathus_filifer%2C_Abel_Tasman_Coast_Track%2C_Abel_Tasman_National_Park%2C_South_Island%2C_New_Zealand_imported_from_iNaturalist_photo_529650579.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Macropathus_filifer,_Abel_Tasman_Coast_Track,_Abel_Tasman_National_Park,_South_Island,_New_Zealand_imported_from_iNaturalist_photo_529650579.jpg",
+      "author": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Abel tasman sea kayaking",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Abel_tasman_sea_kayaking.jpg/1280px-Abel_tasman_sea_kayaking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Abel_tasman_sea_kayaking.jpg",
+      "author": "Tobias Thierer",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

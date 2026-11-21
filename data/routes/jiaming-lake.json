@@ -1845,5 +1845,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Jiaming lake",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Jiaming_lake.jpg/1280px-Jiaming_lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Jiaming_lake.jpg",
+      "author": "大欣 Dryden",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Jiaming Lake Shelter from above",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Jiaming_Lake_Shelter_from_above.jpg/1280px-Jiaming_Lake_Shelter_from_above.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Jiaming_Lake_Shelter_from_above.jpg",
+      "author": "大欣 Dryden",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Sunrise in Jiaming Lake, Yushan National Park",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Sunrise_in_Jiaming_Lake%2C_Yushan_National_Park.jpg/1280px-Sunrise_in_Jiaming_Lake%2C_Yushan_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_in_Jiaming_Lake,_Yushan_National_Park.jpg",
+      "author": "Awoisoak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Jiaming Lake (229618779)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Jiaming_Lake_%28229618779%29.jpeg/1280px-Jiaming_Lake_%28229618779%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Jiaming_Lake_(229618779).jpeg",
+      "author": "Cho Hsun Lu",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Scenic view of Jiaming Lake Shelter on mountainside under fog on 26 June 2014",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Scenic_view_of_Jiaming_Lake_Shelter_on_mountainside_under_fog_on_26_June_2014.jpg/1280px-Scenic_view_of_Jiaming_Lake_Shelter_on_mountainside_under_fog_on_26_June_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Scenic_view_of_Jiaming_Lake_Shelter_on_mountainside_under_fog_on_26_June_2014.jpg",
+      "author": "Elsie Lin",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "JiamingLake jdtien 03",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/JiamingLake_jdtien_03.jpg/1280px-JiamingLake_jdtien_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:JiamingLake_jdtien_03.jpg",
+      "author": "Tienjd101",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

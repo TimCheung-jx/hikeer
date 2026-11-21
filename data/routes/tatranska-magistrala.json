@@ -2032,5 +2032,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Tatranska magistrala",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Tatranska_magistrala.JPG/1280px-Tatranska_magistrala.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tatranska_magistrala.JPG",
+      "author": "Petr Vilgus",
+      "license": "CC BY 3.0 cz",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/cz/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Tatranská magistrála, Vysoké Tatry 21 Slovakia",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Tatransk%C3%A1_magistr%C3%A1la%2C_Vysok%C3%A9_Tatry_21_Slovakia.jpg/1280px-Tatransk%C3%A1_magistr%C3%A1la%2C_Vysok%C3%A9_Tatry_21_Slovakia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Tatransk%C3%A1_magistr%C3%A1la,_Vysok%C3%A9_Tatry_21_Slovakia.jpg",
+      "author": "Ing.Mgr.Jozef Kotulič",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Biely Váh Tatranská magistrála 2",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Biely_V%C3%A1h_Tatransk%C3%A1_magistr%C3%A1la_2.jpg/1280px-Biely_V%C3%A1h_Tatransk%C3%A1_magistr%C3%A1la_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Biely_V%C3%A1h_Tatransk%C3%A1_magistr%C3%A1la_2.jpg",
+      "author": "MarkBA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Biely Váh Tatranská magistrála 1",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Biely_V%C3%A1h_Tatransk%C3%A1_magistr%C3%A1la_1.jpg/1280px-Biely_V%C3%A1h_Tatransk%C3%A1_magistr%C3%A1la_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Biely_V%C3%A1h_Tatransk%C3%A1_magistr%C3%A1la_1.jpg",
+      "author": "MarkBA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Podtatranská magistrála, pohled na Nízké Tatry, Bobrovec",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Podtatransk%C3%A1_magistr%C3%A1la%2C_pohled_na_N%C3%ADzk%C3%A9_Tatry%2C_Bobrovec.jpg/1280px-Podtatransk%C3%A1_magistr%C3%A1la%2C_pohled_na_N%C3%ADzk%C3%A9_Tatry%2C_Bobrovec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Podtatransk%C3%A1_magistr%C3%A1la,_pohled_na_N%C3%ADzk%C3%A9_Tatry,_Bobrovec.jpg",
+      "author": "Fry72, Karel Frydrýšek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Rozcestník Soušská silnice - Jizerská magistrála, lyžařské směrovky",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Rozcestn%C3%ADk_Sou%C5%A1sk%C3%A1_silnice_-_Jizersk%C3%A1_magistr%C3%A1la%2C_ly%C5%BEa%C5%99sk%C3%A9_sm%C4%9Brovky.jpg/1280px-Rozcestn%C3%ADk_Sou%C5%A1sk%C3%A1_silnice_-_Jizersk%C3%A1_magistr%C3%A1la%2C_ly%C5%BEa%C5%99sk%C3%A9_sm%C4%9Brovky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Rozcestn%C3%ADk_Sou%C5%A1sk%C3%A1_silnice_-_Jizersk%C3%A1_magistr%C3%A1la,_ly%C5%BEa%C5%99sk%C3%A9_sm%C4%9Brovky.jpg",
+      "author": "cs:ŠJů",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

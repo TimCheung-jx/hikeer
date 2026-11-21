@@ -858,5 +858,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Huayhuash trek nature, flower, mountains etc",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Huayhuash_trek_nature%2C_flower%2C_mountains_etc.jpg/1280px-Huayhuash_trek_nature%2C_flower%2C_mountains_etc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Huayhuash_trek_nature,_flower,_mountains_etc.jpg",
+      "author": "Petr Meissner",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Cordillera Huayhuash Alpine Circuit",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Cordillera_Huayhuash_Alpine_Circuit.jpg/1280px-Cordillera_Huayhuash_Alpine_Circuit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cordillera_Huayhuash_Alpine_Circuit.jpg",
+      "author": "Jeremyfrimer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Cordillera Huayhuash",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Cordillera_Huayhuash.jpg/1280px-Cordillera_Huayhuash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cordillera_Huayhuash.jpg",
+      "author": "Walter Beteta Pacheco.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Cordillera Huayhuash from space",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Cordillera_Huayhuash_from_space.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cordillera_Huayhuash_from_space.jpg",
+      "author": "NASA",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "DE LA UNION A LIMA 012 Divisando la Cordillera de Huayhuash",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/DE_LA_UNION_A_LIMA_012_Divisando_la_Cordillera_de_Huayhuash.jpg/1280px-DE_LA_UNION_A_LIMA_012_Divisando_la_Cordillera_de_Huayhuash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:DE_LA_UNION_A_LIMA_012_Divisando_la_Cordillera_de_Huayhuash.jpg",
+      "author": "Walter Beteta Pacheco",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Yerupajá emperador de la Cordillera Huayhuash 02322",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Yerupaj%C3%A1_emperador_de_la_Cordillera_Huayhuash_02322.JPG/1280px-Yerupaj%C3%A1_emperador_de_la_Cordillera_Huayhuash_02322.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Yerupaj%C3%A1_emperador_de_la_Cordillera_Huayhuash_02322.JPG",
+      "author": "Waterloo",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

@@ -2069,5 +2069,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Half Dome--cables",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Half_Dome--cables.jpeg/1280px-Half_Dome--cables.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Half_Dome--cables.jpeg",
+      "author": "Spencer Joplin",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Half Dome cables, from the top looking east at Cloud's Rest and the Pinnacles. - panoramio",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Half_Dome_cables%2C_from_the_top_looking_east_at_Cloud%27s_Rest_and_the_Pinnacles._-_panoramio.jpg/1280px-Half_Dome_cables%2C_from_the_top_looking_east_at_Cloud%27s_Rest_and_the_Pinnacles._-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Half_Dome_cables,_from_the_top_looking_east_at_Cloud%27s_Rest_and_the_Pinnacles._-_panoramio.jpg",
+      "author": "Richard Wood",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Half Dome Cables Down Ascent",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Half_Dome_Cables_Down_Ascent.jpg/1280px-Half_Dome_Cables_Down_Ascent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Half_Dome_Cables_Down_Ascent.jpg",
+      "author": "CADetourDan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Half Dome ropes 2",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Half_Dome_ropes_2.jpg/1280px-Half_Dome_ropes_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Half_Dome_ropes_2.jpg",
+      "author": "Daniel Schwen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Half Dome At Sunset",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Half_Dome_At_Sunset.JPG/1280px-Half_Dome_At_Sunset.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Half_Dome_At_Sunset.JPG",
+      "author": "DeeFabian",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Half Dome Trek 30 (4244996575)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Half_Dome_Trek_30_%284244996575%29.jpg/1280px-Half_Dome_Trek_30_%284244996575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Half_Dome_Trek_30_(4244996575).jpg",
+      "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

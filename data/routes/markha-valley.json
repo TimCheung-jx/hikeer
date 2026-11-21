@@ -2893,5 +2893,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Kongmaru La Pass, Markha Valley trek, Ladakh, India (2018)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Kongmaru_La_Pass%2C_Markha_Valley_trek%2C_Ladakh%2C_India_%282018%29.jpg/1280px-Kongmaru_La_Pass%2C_Markha_Valley_trek%2C_Ladakh%2C_India_%282018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kongmaru_La_Pass,_Markha_Valley_trek,_Ladakh,_India_(2018).jpg",
+      "author": "Chris Hunkeler from Carlsbad, California, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "A lake near Kang Yatze, Markha Valley trek, Ladakh, India (2006)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/A_lake_near_Kang_Yatze%2C_Markha_Valley_trek%2C_Ladakh%2C_India_%282006%29.jpg/1280px-A_lake_near_Kang_Yatze%2C_Markha_Valley_trek%2C_Ladakh%2C_India_%282006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:A_lake_near_Kang_Yatze,_Markha_Valley_trek,_Ladakh,_India_(2006).jpg",
+      "author": "SlartibErtfass der bertige",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Yak at markha valley",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Yak_at_markha_valley.jpg/1280px-Yak_at_markha_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Yak_at_markha_valley.jpg",
+      "author": "Balachandran Chandrasekharan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Markha Valley",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Markha_Valley.JPG/1280px-Markha_Valley.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Markha_Valley.JPG",
+      "author": "SlartibErtfass der bertige",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Markha Valley ",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Markha_Valley_.jpg/1280px-Markha_Valley_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Markha_Valley_.jpg",
+      "author": "Ksuryawanshi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Markha River and Nearby Mountains (48991138922)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Markha_River_and_Nearby_Mountains_%2848991138922%29.jpg/1280px-Markha_River_and_Nearby_Mountains_%2848991138922%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Markha_River_and_Nearby_Mountains_(48991138922).jpg",
+      "author": "Chris Hunkeler from Carlsbad, California, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

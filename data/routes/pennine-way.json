@@ -4044,5 +4044,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Pennine Bridleway National Trail - geograph.org.uk - 3260142",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pennine_Bridleway_National_Trail_-_geograph.org.uk_-_3260142.jpg/1280px-Pennine_Bridleway_National_Trail_-_geograph.org.uk_-_3260142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pennine_Bridleway_National_Trail_-_geograph.org.uk_-_3260142.jpg",
+      "author": "John Sparshatt",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Pennine Bridleway National Trail - geograph.org.uk - 3353484",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Pennine_Bridleway_National_Trail_-_geograph.org.uk_-_3353484.jpg/1280px-Pennine_Bridleway_National_Trail_-_geograph.org.uk_-_3353484.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pennine_Bridleway_National_Trail_-_geograph.org.uk_-_3353484.jpg",
+      "author": "John Sparshatt",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Trans Pennine Trail - National Cycle Network Route 62 - geograph.org.uk - 6427617",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Trans_Pennine_Trail_-_National_Cycle_Network_Route_62_-_geograph.org.uk_-_6427617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Trans_Pennine_Trail_-_National_Cycle_Network_Route_62_-_geograph.org.uk_-_6427617.jpg",
+      "author": "Gerald England",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "The start of the Pennine Way National Trail - geograph.org.uk - 7166703",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/The_start_of_the_Pennine_Way_National_Trail_-_geograph.org.uk_-_7166703.jpg/1280px-The_start_of_the_Pennine_Way_National_Trail_-_geograph.org.uk_-_7166703.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_start_of_the_Pennine_Way_National_Trail_-_geograph.org.uk_-_7166703.jpg",
+      "author": "Dave Kelly",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Pennine Way approaching Torside Dam - geograph.org.uk - 4356624",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Pennine_Way_approaching_Torside_Dam_-_geograph.org.uk_-_4356624.jpg/1280px-Pennine_Way_approaching_Torside_Dam_-_geograph.org.uk_-_4356624.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pennine_Way_approaching_Torside_Dam_-_geograph.org.uk_-_4356624.jpg",
+      "author": "Derek Harper",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Pennine Way approaching Torside Dam - geograph.org.uk - 4356636",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Pennine_Way_approaching_Torside_Dam_-_geograph.org.uk_-_4356636.jpg/1280px-Pennine_Way_approaching_Torside_Dam_-_geograph.org.uk_-_4356636.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pennine_Way_approaching_Torside_Dam_-_geograph.org.uk_-_4356636.jpg",
+      "author": "Derek Harper",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

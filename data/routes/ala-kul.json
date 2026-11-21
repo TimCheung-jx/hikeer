@@ -2877,5 +2877,42 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Trek-ala-kul-lake-3 (50565147958)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Trek-ala-kul-lake-3_%2850565147958%29.jpg/1280px-Trek-ala-kul-lake-3_%2850565147958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-3_(50565147958).jpg",
+      "author": "Bruno Rijsman",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Trek-ala-kul-lake-2 (50565147403)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Trek-ala-kul-lake-2_%2850565147403%29.jpg/1280px-Trek-ala-kul-lake-2_%2850565147403%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-2_(50565147403).jpg",
+      "author": "Bruno Rijsman",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Ala-Kul lake",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ala-Kul_lake.jpg/1280px-Ala-Kul_lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ala-Kul_lake.jpg",
+      "author": "Ekrem Canli",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Evening on Alakol lake",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Evening_on_Alakol_lake.jpg/1280px-Evening_on_Alakol_lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Evening_on_Alakol_lake.jpg",
+      "author": "Ruslanulyaki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

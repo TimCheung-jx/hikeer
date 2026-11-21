@@ -894,5 +894,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "High sierra trail",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/High_sierra_trail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:High_sierra_trail.jpg",
+      "author": "Joe Decruyenaere",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Typical high Sierra terrain along the Forsyth Trail. - panoramio",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Typical_high_Sierra_terrain_along_the_Forsyth_Trail._-_panoramio.jpg/1280px-Typical_high_Sierra_terrain_along_the_Forsyth_Trail._-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Typical_high_Sierra_terrain_along_the_Forsyth_Trail._-_panoramio.jpg",
+      "author": "Richard Wood",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "2012 Partnership of the Year Award, High Sierra Volunteer Trail Crew (20523678386)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2012_Partnership_of_the_Year_Award%2C_High_Sierra_Volunteer_Trail_Crew_%2820523678386%29.png/1280px-2012_Partnership_of_the_Year_Award%2C_High_Sierra_Volunteer_Trail_Crew_%2820523678386%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:2012_Partnership_of_the_Year_Award,_High_Sierra_Volunteer_Trail_Crew_(20523678386).png",
+      "author": "Pacific Southwest Region 5",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Needham Mountain from High Sierra Trail",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Needham_Mountain_from_High_Sierra_Trail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Needham_Mountain_from_High_Sierra_Trail.jpg",
+      "author": "Mitch Barrie",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "High Sierra Trail - Valhalla",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/High_Sierra_Trail_-_Valhalla.jpg/1280px-High_Sierra_Trail_-_Valhalla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:High_Sierra_Trail_-_Valhalla.jpg",
+      "author": "Martin Bravenboer",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Yosemite National Park Trail Routes High Sierra (a712aa9b-c71d-4f68-99cc-17e111ac4886)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Yosemite_National_Park_Trail_Routes_High_Sierra_%28a712aa9b-c71d-4f68-99cc-17e111ac4886%29.tif/lossy-page1-1280px-Yosemite_National_Park_Trail_Routes_High_Sierra_%28a712aa9b-c71d-4f68-99cc-17e111ac4886%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Yosemite_National_Park_Trail_Routes_High_Sierra_(a712aa9b-c71d-4f68-99cc-17e111ac4886).tif",
+      "author": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

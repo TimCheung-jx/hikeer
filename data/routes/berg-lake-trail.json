@@ -1723,5 +1723,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Berg lake trail, Mount Robson Provincial Park, British Columbia",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Berg_lake_trail%2C_Mount_Robson_Provincial_Park%2C_British_Columbia.jpg/1280px-Berg_lake_trail%2C_Mount_Robson_Provincial_Park%2C_British_Columbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Berg_lake_trail,_Mount_Robson_Provincial_Park,_British_Columbia.jpg",
+      "author": "Joli Rumi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Berg Lake, Berg Glacier and Mount Robson",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Berg_Lake%2C_Berg_Glacier_and_Mount_Robson.jpg/1280px-Berg_Lake%2C_Berg_Glacier_and_Mount_Robson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Berg_Lake,_Berg_Glacier_and_Mount_Robson.jpg",
+      "author": "Brian Lang",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Mount Robson, Berg Glacier, and Berg Lake",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Mount_Robson%2C_Berg_Glacier%2C_and_Berg_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mount_Robson,_Berg_Glacier,_and_Berg_Lake.jpg",
+      "author": "Jeffrey Pang from Madison, NJ, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Berg Lake and Mount Robson",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Berg_Lake_and_Mount_Robson.jpg/1280px-Berg_Lake_and_Mount_Robson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Berg_Lake_and_Mount_Robson.jpg",
+      "author": "Zeljko Kozomara",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Berg Lake And Mt Robson (118064361)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Berg_Lake_And_Mt_Robson_%28118064361%29.jpeg/1280px-Berg_Lake_And_Mt_Robson_%28118064361%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Berg_Lake_And_Mt_Robson_(118064361).jpeg",
+      "author": "Matt Scobel",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Mt. Robson from Berg Lake, reflected",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Mt._Robson_from_Berg_Lake%2C_reflected.jpg/1280px-Mt._Robson_from_Berg_Lake%2C_reflected.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mt._Robson_from_Berg_Lake,_reflected.jpg",
+      "author": "BrettA343",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

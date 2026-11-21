@@ -2835,5 +2835,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Trekking Ausangate Circuit - Kampeerplaats Japata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Trekking_Ausangate_Circuit_-_Kampeerplaats_Japata.jpg/1280px-Trekking_Ausangate_Circuit_-_Kampeerplaats_Japata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Trekking_Ausangate_Circuit_-_Kampeerplaats_Japata.jpg",
+      "author": "Ollyfant at nl.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Trekkers camping near a laguna in the majestic cordillera Vilcanota on the Ausangate circuit",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Trekkers_camping_near_a_laguna_in_the_majestic_cordillera_Vilcanota_on_the_Ausangate_circuit.jpg/1280px-Trekkers_camping_near_a_laguna_in_the_majestic_cordillera_Vilcanota_on_the_Ausangate_circuit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Trekkers_camping_near_a_laguna_in_the_majestic_cordillera_Vilcanota_on_the_Ausangate_circuit.jpg",
+      "author": "sergejf",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Blue lagunas of the cordillera Vilcanota on the Ausangate circuit",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Blue_lagunas_of_the_cordillera_Vilcanota_on_the_Ausangate_circuit.jpg/1280px-Blue_lagunas_of_the_cordillera_Vilcanota_on_the_Ausangate_circuit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Blue_lagunas_of_the_cordillera_Vilcanota_on_the_Ausangate_circuit.jpg",
+      "author": "sergejf",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Lake on the Ausangate Trek",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Lake_on_the_Ausangate_Trek.jpg/1280px-Lake_on_the_Ausangate_Trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lake_on_the_Ausangate_Trek.jpg",
+      "author": "Freesolo Adventures",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Ausangate Mountain",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ausangate_Mountain.jpg/1280px-Ausangate_Mountain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ausangate_Mountain.jpg",
+      "author": "ausangateperu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Ausangate in Peruvian Jungle is Live",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Ausangate_in_Peruvian_Jungle_is_Live.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ausangate_in_Peruvian_Jungle_is_Live.jpg",
+      "author": "Pershino",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

@@ -4097,5 +4097,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Lycian-way-waypoint",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Lycian-way-waypoint.jpg/1280px-Lycian-way-waypoint.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Lycian-way-waypoint.jpg",
+      "author": "Paul Roberts",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Ruins lycian way",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ruins_lycian_way.jpg/1280px-Ruins_lycian_way.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ruins_lycian_way.jpg",
+      "author": "Michael Apel",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Cairns Lycian Way",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Cairns_Lycian_Way.jpg/1280px-Cairns_Lycian_Way.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Cairns_Lycian_Way.jpg",
+      "author": "Michael Apel",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Start Point of the Lycian Way - 2014.10 - panoramio",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Start_Point_of_the_Lycian_Way_-_2014.10_-_panoramio.jpg/1280px-Start_Point_of_the_Lycian_Way_-_2014.10_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Start_Point_of_the_Lycian_Way_-_2014.10_-_panoramio.jpg",
+      "author": "rheins",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "View from the lycian way near Ölüdeniz 2021-11-05-2",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/View_from_the_lycian_way_near_%C3%96l%C3%BCdeniz_2021-11-05-2.jpg/1280px-View_from_the_lycian_way_near_%C3%96l%C3%BCdeniz_2021-11-05-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:View_from_the_lycian_way_near_%C3%96l%C3%BCdeniz_2021-11-05-2.jpg",
+      "author": "Alexey Komarov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "View from the lycian way near Kirme 2021-11-05-1",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/View_from_the_lycian_way_near_Kirme_2021-11-05-1.jpg/1280px-View_from_the_lycian_way_near_Kirme_2021-11-05-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:View_from_the_lycian_way_near_Kirme_2021-11-05-1.jpg",
+      "author": "Alexey Komarov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

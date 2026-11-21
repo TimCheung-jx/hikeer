@@ -4264,5 +4264,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Camino del Norte entre Cerdigo e Islares",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Camino_del_Norte_entre_Cerdigo_e_Islares.jpg/1280px-Camino_del_Norte_entre_Cerdigo_e_Islares.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_del_Norte_entre_Cerdigo_e_Islares.jpg",
+      "author": "José Antonio Gil Martínez",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Camino del Norte (4165933481)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Camino_del_Norte_%284165933481%29.jpg/1280px-Camino_del_Norte_%284165933481%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_del_Norte_(4165933481).jpg",
+      "author": "José Antonio Gil Martínez from Vigo, Spain",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Acantilados Primoriu en Toñanes, camino de Santiago por la costa de Cantabria",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Acantilados_Primoriu_en_To%C3%B1anes%2C_camino_de_Santiago_por_la_costa_de_Cantabria.jpg/1280px-Acantilados_Primoriu_en_To%C3%B1anes%2C_camino_de_Santiago_por_la_costa_de_Cantabria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Acantilados_Primoriu_en_To%C3%B1anes,_camino_de_Santiago_por_la_costa_de_Cantabria.jpg",
+      "author": "Hotelpalacion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Inicio de la Colada de la costa y Camino de Algeciras, Tarifa, España, 2015",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Inicio_de_la_Colada_de_la_costa_y_Camino_de_Algeciras%2C_Tarifa%2C_Espa%C3%B1a%2C_2015.JPG/1280px-Inicio_de_la_Colada_de_la_costa_y_Camino_de_Algeciras%2C_Tarifa%2C_Espa%C3%B1a%2C_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Inicio_de_la_Colada_de_la_costa_y_Camino_de_Algeciras,_Tarifa,_Espa%C3%B1a,_2015.JPG",
+      "author": "Benjamín Núñez González",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Camino de la costa, cerca de Aldea Asuncion",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Camino_de_la_costa%2C_cerca_de_Aldea_Asuncion.JPG/1280px-Camino_de_la_costa%2C_cerca_de_Aldea_Asuncion.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Camino_de_la_costa,_cerca_de_Aldea_Asuncion.JPG",
+      "author": "Paulo Echegaray",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Esquina con vivienda tipo pulperia, camino de la costa Aldea Asuncion",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Esquina_con_vivienda_tipo_pulperia%2C_camino_de_la_costa_Aldea_Asuncion.JPG/1280px-Esquina_con_vivienda_tipo_pulperia%2C_camino_de_la_costa_Aldea_Asuncion.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Esquina_con_vivienda_tipo_pulperia,_camino_de_la_costa_Aldea_Asuncion.JPG",
+      "author": "Paulo Echegaray",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

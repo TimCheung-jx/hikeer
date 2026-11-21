@@ -1523,5 +1523,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Peru - Salkantay Trek 165 - Machu Picchu visible above the valley (7344236244)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Peru_-_Salkantay_Trek_165_-_Machu_Picchu_visible_above_the_valley_%287344236244%29.jpg/1280px-Peru_-_Salkantay_Trek_165_-_Machu_Picchu_visible_above_the_valley_%287344236244%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Peru_-_Salkantay_Trek_165_-_Machu_Picchu_visible_above_the_valley_(7344236244).jpg",
+      "author": "McKay Savage from London, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Peru - Salkantay Trek 164 - Machu Picchu visible above the valley (7159025675)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Peru_-_Salkantay_Trek_164_-_Machu_Picchu_visible_above_the_valley_%287159025675%29.jpg/1280px-Peru_-_Salkantay_Trek_164_-_Machu_Picchu_visible_above_the_valley_%287159025675%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Peru_-_Salkantay_Trek_164_-_Machu_Picchu_visible_above_the_valley_(7159025675).jpg",
+      "author": "McKay Savage from London, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Machu Picchu from Salkantay Trek",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Machu_Picchu_from_Salkantay_Trek.jpg/1280px-Machu_Picchu_from_Salkantay_Trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Machu_Picchu_from_Salkantay_Trek.jpg",
+      "author": "Hugo van den Bos",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Machu Picchu from Salkantay Trek close-up",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Machu_Picchu_from_Salkantay_Trek_close-up.jpg/1280px-Machu_Picchu_from_Salkantay_Trek_close-up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Machu_Picchu_from_Salkantay_Trek_close-up.jpg",
+      "author": "Hugo van den Bos",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Salkantay Trek Peru, Peru (Unsplash)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Salkantay_Trek_Peru%2C_Peru_%28Unsplash%29.jpg/1280px-Salkantay_Trek_Peru%2C_Peru_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Salkantay_Trek_Peru,_Peru_(Unsplash).jpg",
+      "author": "Maeghan Smulders maeghansmulders",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Salkantay trek",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Salkantay_trek.jpg/1280px-Salkantay_trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Salkantay_trek.jpg",
+      "author": "Apollo",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

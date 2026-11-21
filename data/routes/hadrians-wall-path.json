@@ -3744,5 +3744,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "The Hadrian's Wall Path leaving Newtown - geograph.org.uk - 3502873",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/The_Hadrian%27s_Wall_Path_leaving_Newtown_-_geograph.org.uk_-_3502873.jpg/1280px-The_Hadrian%27s_Wall_Path_leaving_Newtown_-_geograph.org.uk_-_3502873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Hadrian%27s_Wall_Path_leaving_Newtown_-_geograph.org.uk_-_3502873.jpg",
+      "author": "David Purchase",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "The Hadrian's Wall Path approaching Newtown - geograph.org.uk - 3502884",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/The_Hadrian%27s_Wall_Path_approaching_Newtown_-_geograph.org.uk_-_3502884.jpg/1280px-The_Hadrian%27s_Wall_Path_approaching_Newtown_-_geograph.org.uk_-_3502884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Hadrian%27s_Wall_Path_approaching_Newtown_-_geograph.org.uk_-_3502884.jpg",
+      "author": "David Purchase",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Hadrian's Wall Path approaching Bleatarn Farm - geograph.org.uk - 4115721",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Hadrian%27s_Wall_Path_approaching_Bleatarn_Farm_-_geograph.org.uk_-_4115721.jpg/1280px-Hadrian%27s_Wall_Path_approaching_Bleatarn_Farm_-_geograph.org.uk_-_4115721.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hadrian%27s_Wall_Path_approaching_Bleatarn_Farm_-_geograph.org.uk_-_4115721.jpg",
+      "author": "Anthony Parkes",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Hadrian's Wall Path near Greenfield - geograph.org.uk - 4114367",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Hadrian%27s_Wall_Path_near_Greenfield_-_geograph.org.uk_-_4114367.jpg/1280px-Hadrian%27s_Wall_Path_near_Greenfield_-_geograph.org.uk_-_4114367.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hadrian%27s_Wall_Path_near_Greenfield_-_geograph.org.uk_-_4114367.jpg",
+      "author": "Anthony Parkes",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Ranger's vehicle, Hadrian's Wall Path, Hayton Barn, Lanercost, Cumbria",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Ranger%27s_vehicle%2C_Hadrian%27s_Wall_Path%2C_Hayton_Barn%2C_Lanercost%2C_Cumbria.jpg/1280px-Ranger%27s_vehicle%2C_Hadrian%27s_Wall_Path%2C_Hayton_Barn%2C_Lanercost%2C_Cumbria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ranger%27s_vehicle,_Hadrian%27s_Wall_Path,_Hayton_Barn,_Lanercost,_Cumbria.jpg",
+      "author": "Mertbiol",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Footbridge over Cam Beck, Hadrian's Wall Path, near Walton, Brampton, Cumbria",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Footbridge_over_Cam_Beck%2C_Hadrian%27s_Wall_Path%2C_near_Walton%2C_Brampton%2C_Cumbria.jpg/1280px-Footbridge_over_Cam_Beck%2C_Hadrian%27s_Wall_Path%2C_near_Walton%2C_Brampton%2C_Cumbria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Footbridge_over_Cam_Beck,_Hadrian%27s_Wall_Path,_near_Walton,_Brampton,_Cumbria.jpg",
+      "author": "Mertbiol",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

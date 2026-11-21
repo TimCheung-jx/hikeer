@@ -1345,5 +1345,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Trekkers resting on the way to K2",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Trekkers_resting_on_the_way_to_K2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Trekkers_resting_on_the_way_to_K2.jpg",
+      "author": "Arsalan Majid",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Trekking K2 banner",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Trekking_K2_banner.jpg/1280px-Trekking_K2_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Trekking_K2_banner.jpg",
+      "author": "Molly Tolzmann",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Colorful view of mountaineers camps at Urdukas campsite at Baltoro Glacier",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Colorful_view_of_mountaineers_camps_at_Urdukas_campsite_at_Baltoro_Glacier.JPG/1280px-Colorful_view_of_mountaineers_camps_at_Urdukas_campsite_at_Baltoro_Glacier.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Colorful_view_of_mountaineers_camps_at_Urdukas_campsite_at_Baltoro_Glacier.JPG",
+      "author": "Aapkamajid",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Clear Water - Baltoro Glacier",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Clear_Water_-_Baltoro_Glacier.jpg/1280px-Clear_Water_-_Baltoro_Glacier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Clear_Water_-_Baltoro_Glacier.jpg",
+      "author": "Sallahuddin shah",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Upper Baltoro Glacier",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Upper_Baltoro_Glacier.jpg/1280px-Upper_Baltoro_Glacier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Upper_Baltoro_Glacier.jpg",
+      "author": "Sallahuddin shah",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Mules carrying supplies near Baltoro Glacier",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Mules_carrying_supplies_near_Baltoro_Glacier.png/1280px-Mules_carrying_supplies_near_Baltoro_Glacier.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mules_carrying_supplies_near_Baltoro_Glacier.png",
+      "author": "Arsalan Majid",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

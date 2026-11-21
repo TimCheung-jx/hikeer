@@ -4073,5 +4073,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Footbridge on the South West Coast Path in Cornwall-8920",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Footbridge_on_the_South_West_Coast_Path_in_Cornwall-8920.jpg/1280px-Footbridge_on_the_South_West_Coast_Path_in_Cornwall-8920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Footbridge_on_the_South_West_Coast_Path_in_Cornwall-8920.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "South West Coast Path - geograph.org.uk - 2772907",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/South_West_Coast_Path_-_geograph.org.uk_-_2772907.jpg/1280px-South_West_Coast_Path_-_geograph.org.uk_-_2772907.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:South_West_Coast_Path_-_geograph.org.uk_-_2772907.jpg",
+      "author": "Colin Smith",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "South West Coast Path - Isle of Purbeck - geograph.org.uk - 2988003",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/South_West_Coast_Path_-_Isle_of_Purbeck_-_geograph.org.uk_-_2988003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:South_West_Coast_Path_-_Isle_of_Purbeck_-_geograph.org.uk_-_2988003.jpg",
+      "author": "Philip Halling",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Pedngwinian from the South West Coast Path - geograph.org.uk - 4914268",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Pedngwinian_from_the_South_West_Coast_Path_-_geograph.org.uk_-_4914268.jpg/1280px-Pedngwinian_from_the_South_West_Coast_Path_-_geograph.org.uk_-_4914268.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Pedngwinian_from_the_South_West_Coast_Path_-_geograph.org.uk_-_4914268.jpg",
+      "author": "Christopher Hilton",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Land's End (Cornwall, UK), Coast Path -- 2013 -- 1061",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Land%27s_End_%28Cornwall%2C_UK%29%2C_Coast_Path_--_2013_--_1061.jpg/1280px-Land%27s_End_%28Cornwall%2C_UK%29%2C_Coast_Path_--_2013_--_1061.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Land%27s_End_(Cornwall,_UK),_Coast_Path_--_2013_--_1061.jpg",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Land's End (Cornwall, UK), Coast Path near Sennen Cove -- 2013 -- 1",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Land%27s_End_%28Cornwall%2C_UK%29%2C_Coast_Path_near_Sennen_Cove_--_2013_--_1.jpg/1280px-Land%27s_End_%28Cornwall%2C_UK%29%2C_Coast_Path_near_Sennen_Cove_--_2013_--_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Land%27s_End_(Cornwall,_UK),_Coast_Path_near_Sennen_Cove_--_2013_--_1.jpg",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

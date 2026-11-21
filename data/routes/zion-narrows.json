@@ -777,5 +777,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Zion Narrows",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Zion_Narrows.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Zion_Narrows.jpg",
+      "author": "Jon Sullivan",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Narrows Zion national park",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Narrows_Zion_national_park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Narrows_Zion_national_park.jpg",
+      "author": "Jon Sullivan",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "The Narrows @ Zion (15360221586)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/The_Narrows_%40_Zion_%2815360221586%29.jpg/1280px-The_Narrows_%40_Zion_%2815360221586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Narrows_@_Zion_(15360221586).jpg",
+      "author": "Christopher Michel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "The Narrows @ Zion (15383212195)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/The_Narrows_%40_Zion_%2815383212195%29.jpg/1280px-The_Narrows_%40_Zion_%2815383212195%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Narrows_@_Zion_(15383212195).jpg",
+      "author": "Christopher Michel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Hiking the Narrows in Zion National Park",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Hiking_the_Narrows_in_Zion_National_Park.JPG/1280px-Hiking_the_Narrows_in_Zion_National_Park.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Hiking_the_Narrows_in_Zion_National_Park.JPG",
+      "author": "Sakturner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Zion \"The Narrows\" Stream",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Zion_%22The_Narrows%22_Stream.jpg/1280px-Zion_%22The_Narrows%22_Stream.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Zion_%22The_Narrows%22_Stream.jpg",
+      "author": "Julianibarra",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

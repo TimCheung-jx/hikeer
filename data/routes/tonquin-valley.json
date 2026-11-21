@@ -1724,5 +1724,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Amethyst Lake in the Tonquin Valley, Jasper National Park (19979019501)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Amethyst_Lake_in_the_Tonquin_Valley%2C_Jasper_National_Park_%2819979019501%29.jpg/1280px-Amethyst_Lake_in_the_Tonquin_Valley%2C_Jasper_National_Park_%2819979019501%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Amethyst_Lake_in_the_Tonquin_Valley,_Jasper_National_Park_(19979019501).jpg",
+      "author": "Provincial Archives of Alberta",
+      "license": "No restrictions",
+      "licenseUrl": "https://www.flickr.com/commons/usage/",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Amethyst Lakes & Tonquin Valley Ramparts",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Amethyst_Lakes_%26_Tonquin_Valley_Ramparts.jpg/1280px-Amethyst_Lakes_%26_Tonquin_Valley_Ramparts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Amethyst_Lakes_%26_Tonquin_Valley_Ramparts.jpg",
+      "author": "BrettA343",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Ramparts in Tonquin Valley, Jasper National Park",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Ramparts_in_Tonquin_Valley%2C_Jasper_National_Park.jpg/1280px-Ramparts_in_Tonquin_Valley%2C_Jasper_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Ramparts_in_Tonquin_Valley,_Jasper_National_Park.jpg",
+      "author": "Original uploader was Brilang at en.wikipedia",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Sunrise and cloud shadows on the Tonquin Valley Ramparts",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Sunrise_and_cloud_shadows_on_the_Tonquin_Valley_Ramparts.jpg/1280px-Sunrise_and_cloud_shadows_on_the_Tonquin_Valley_Ramparts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_and_cloud_shadows_on_the_Tonquin_Valley_Ramparts.jpg",
+      "author": "ThartmannWiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "The Ramparts in Tonquin Valley",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/The_Ramparts_in_Tonquin_Valley.jpg/1280px-The_Ramparts_in_Tonquin_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Ramparts_in_Tonquin_Valley.jpg",
+      "author": "ThartmannWiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Horse Packing To The Tonquin Valley (245997691)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Horse_Packing_To_The_Tonquin_Valley_%28245997691%29.jpeg/1280px-Horse_Packing_To_The_Tonquin_Valley_%28245997691%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Horse_Packing_To_The_Tonquin_Valley_(245997691).jpeg",
+      "author": "Gord Schindell",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

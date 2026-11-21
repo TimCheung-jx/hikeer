@@ -2000,5 +2000,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Trail Crest on Mount Whitney trail",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Trail_Crest_on_Mount_Whitney_trail.jpg/1280px-Trail_Crest_on_Mount_Whitney_trail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Trail_Crest_on_Mount_Whitney_trail.jpg",
+      "author": "Sanjoy Ghosh",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Mount Whitney Trail Switchbacks",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mount_Whitney_Trail_Switchbacks.JPG/1280px-Mount_Whitney_Trail_Switchbacks.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mount_Whitney_Trail_Switchbacks.JPG",
+      "author": "Cullen328 ( talk · contribs )",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Mount Whitney Trail Cables",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Mount_Whitney_Trail_Cables.JPG/1280px-Mount_Whitney_Trail_Cables.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mount_Whitney_Trail_Cables.JPG",
+      "author": "Cullen328",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Mount Whitney, east face, from Trail Camp, Sept. 17, 2014 - panoramio",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mount_Whitney%2C_east_face%2C_from_Trail_Camp%2C_Sept._17%2C_2014_-_panoramio.jpg/1280px-Mount_Whitney%2C_east_face%2C_from_Trail_Camp%2C_Sept._17%2C_2014_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mount_Whitney,_east_face,_from_Trail_Camp,_Sept._17,_2014_-_panoramio.jpg",
+      "author": "Mark and Jan Rice",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Thor Peak, Mount Whitney Trail, California",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Thor_Peak%2C_Mount_Whitney_Trail%2C_California.jpg/1280px-Thor_Peak%2C_Mount_Whitney_Trail%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Thor_Peak,_Mount_Whitney_Trail,_California.jpg",
+      "author": "Ken Lund",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Farmington Canal Heritage Trail by Whitney Avenue, Mount Carmel, Hamden, CT (53308793522)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Farmington_Canal_Heritage_Trail_by_Whitney_Avenue%2C_Mount_Carmel%2C_Hamden%2C_CT_%2853308793522%29.jpg/1280px-Farmington_Canal_Heritage_Trail_by_Whitney_Avenue%2C_Mount_Carmel%2C_Hamden%2C_CT_%2853308793522%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Farmington_Canal_Heritage_Trail_by_Whitney_Avenue,_Mount_Carmel,_Hamden,_CT_(53308793522).jpg",
+      "author": "Ethan Long",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

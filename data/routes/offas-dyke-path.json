@@ -3428,5 +3428,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Llwybr Clawdd Offa - Offa's Dyke Path - geograph.org.uk - 3953763",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Llwybr_Clawdd_Offa_-_Offa%27s_Dyke_Path_-_geograph.org.uk_-_3953763.jpg/1280px-Llwybr_Clawdd_Offa_-_Offa%27s_Dyke_Path_-_geograph.org.uk_-_3953763.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Llwybr_Clawdd_Offa_-_Offa%27s_Dyke_Path_-_geograph.org.uk_-_3953763.jpg",
+      "author": "Ian Medcalf",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Llwybr Clawdd Offa - Offa's Dyke Path - geograph.org.uk - 3953793",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Llwybr_Clawdd_Offa_-_Offa%27s_Dyke_Path_-_geograph.org.uk_-_3953793.jpg/1280px-Llwybr_Clawdd_Offa_-_Offa%27s_Dyke_Path_-_geograph.org.uk_-_3953793.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Llwybr_Clawdd_Offa_-_Offa%27s_Dyke_Path_-_geograph.org.uk_-_3953793.jpg",
+      "author": "Ian Medcalf",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Llwybr Clawdd Offa-Offa's Dyke Path at Nant yr Hafod - geograph.org.uk - 6613779",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Llwybr_Clawdd_Offa-Offa%27s_Dyke_Path_at_Nant_yr_Hafod_-_geograph.org.uk_-_6613779.jpg/1280px-Llwybr_Clawdd_Offa-Offa%27s_Dyke_Path_at_Nant_yr_Hafod_-_geograph.org.uk_-_6613779.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Llwybr_Clawdd_Offa-Offa%27s_Dyke_Path_at_Nant_yr_Hafod_-_geograph.org.uk_-_6613779.jpg",
+      "author": "Eirian Evans",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Offa's Dyke Path - geograph.org.uk - 1728215",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Offa%27s_Dyke_Path_-_geograph.org.uk_-_1728215.jpg/1280px-Offa%27s_Dyke_Path_-_geograph.org.uk_-_1728215.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Offa%27s_Dyke_Path_-_geograph.org.uk_-_1728215.jpg",
+      "author": "Shaun Ferguson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Offa's Dyke Path - geograph.org.uk - 1728247",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Offa%27s_Dyke_Path_-_geograph.org.uk_-_1728247.jpg/1280px-Offa%27s_Dyke_Path_-_geograph.org.uk_-_1728247.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Offa%27s_Dyke_Path_-_geograph.org.uk_-_1728247.jpg",
+      "author": "Shaun Ferguson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Footbridge on Offa's Dyke Path - geograph.org.uk - 2985528",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Footbridge_on_Offa%27s_Dyke_Path_-_geograph.org.uk_-_2985528.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Footbridge_on_Offa%27s_Dyke_Path_-_geograph.org.uk_-_2985528.jpg",
+      "author": "Philip Halling",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

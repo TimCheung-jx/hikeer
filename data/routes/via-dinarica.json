@@ -3658,5 +3658,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Kosovo VerticalSigns ViaDinarica NaturKosovo by AlessioPiccioli - 35",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kosovo_VerticalSigns_ViaDinarica_NaturKosovo_by_AlessioPiccioli_-_35.jpg/1280px-Kosovo_VerticalSigns_ViaDinarica_NaturKosovo_by_AlessioPiccioli_-_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kosovo_VerticalSigns_ViaDinarica_NaturKosovo_by_AlessioPiccioli_-_35.jpg",
+      "author": "Alessiopiccioli",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Kosovo PanelSigns ViaDinarica NaturKosovo by AlessioPiccioli - 32",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Kosovo_PanelSigns_ViaDinarica_NaturKosovo_by_AlessioPiccioli_-_32.jpeg/1280px-Kosovo_PanelSigns_ViaDinarica_NaturKosovo_by_AlessioPiccioli_-_32.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kosovo_PanelSigns_ViaDinarica_NaturKosovo_by_AlessioPiccioli_-_32.jpeg",
+      "author": "Alessiopiccioli",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "White Oak Trail 9",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/White_Oak_Trail_9.jpg/1280px-White_Oak_Trail_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:White_Oak_Trail_9.jpg",
+      "author": "Starzoner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "White Oak Trail 13",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/White_Oak_Trail_13.jpg/1280px-White_Oak_Trail_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:White_Oak_Trail_13.jpg",
+      "author": "Starzoner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "White Cliffs Ramblers on the White Cliffs Country Trail - geograph.org.uk - 2272155",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/White_Cliffs_Ramblers_on_the_White_Cliffs_Country_Trail_-_geograph.org.uk_-_2272155.jpg/1280px-White_Cliffs_Ramblers_on_the_White_Cliffs_Country_Trail_-_geograph.org.uk_-_2272155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:White_Cliffs_Ramblers_on_the_White_Cliffs_Country_Trail_-_geograph.org.uk_-_2272155.jpg",
+      "author": "David Anstiss",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "White Cliffs Country Trail - geograph.org.uk - 5815769",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/White_Cliffs_Country_Trail_-_geograph.org.uk_-_5815769.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:White_Cliffs_Country_Trail_-_geograph.org.uk_-_5815769.jpg",
+      "author": "N Chadwick",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

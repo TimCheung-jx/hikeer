@@ -1012,5 +1012,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Dharmasala (Larke Phedi) before Larke Pass (Larkya La), Manaslu Circuit, Nepal",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Dharmasala_%28Larke_Phedi%29_before_Larke_Pass_%28Larkya_La%29%2C_Manaslu_Circuit%2C_Nepal.jpg/1280px-Dharmasala_%28Larke_Phedi%29_before_Larke_Pass_%28Larkya_La%29%2C_Manaslu_Circuit%2C_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Dharmasala_(Larke_Phedi)_before_Larke_Pass_(Larkya_La),_Manaslu_Circuit,_Nepal.jpg",
+      "author": "Sunuwargr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Manaslu circuit trek",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Manaslu_circuit_trek.jpg/1280px-Manaslu_circuit_trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Manaslu_circuit_trek.jpg",
+      "author": "Lukas Kolisko",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Manaslu Circuit Trek- Moon Rise - Mountain High",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Manaslu_Circuit_Trek-_Moon_Rise_-_Mountain_High.jpg/1280px-Manaslu_Circuit_Trek-_Moon_Rise_-_Mountain_High.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Manaslu_Circuit_Trek-_Moon_Rise_-_Mountain_High.jpg",
+      "author": "MITESHSTHA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Manaslu Circuit Trek- Mountain",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Manaslu_Circuit_Trek-_Mountain.jpg/1280px-Manaslu_Circuit_Trek-_Mountain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Manaslu_Circuit_Trek-_Mountain.jpg",
+      "author": "MITESHSTHA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Manaslu Circuit trek, Samagaun",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Manaslu_Circuit_trek%2C_Samagaun.jpg/1280px-Manaslu_Circuit_trek%2C_Samagaun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Manaslu_Circuit_trek,_Samagaun.jpg",
+      "author": "Aashutoshdf5",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "12 Days Manaslu circuit trek",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/12_Days_Manaslu_circuit_trek.jpg/1280px-12_Days_Manaslu_circuit_trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:12_Days_Manaslu_circuit_trek.jpg",
+      "author": "Nepalgram",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

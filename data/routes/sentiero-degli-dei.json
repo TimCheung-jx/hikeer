@@ -1705,5 +1705,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Sentiero degli dei vista",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sentiero_degli_dei_vista.JPG/1280px-Sentiero_degli_dei_vista.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sentiero_degli_dei_vista.JPG",
+      "author": "Jack45",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Sentiero degli Dei 1",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Sentiero_degli_Dei_1.jpg/1280px-Sentiero_degli_Dei_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Sentiero_degli_Dei_1.jpg",
+      "author": "Anila amataj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Foresta sentiero degli dei",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Foresta_sentiero_degli_dei.jpg/1280px-Foresta_sentiero_degli_dei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Foresta_sentiero_degli_dei.jpg",
+      "author": "Stiflele",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Il Sentiero degli dei",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Il_Sentiero_degli_dei.jpg/1280px-Il_Sentiero_degli_dei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Il_Sentiero_degli_dei.jpg",
+      "author": "Stiflele",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Wv Sentiero degli dei banner",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Wv_Sentiero_degli_dei_banner.JPG/1280px-Wv_Sentiero_degli_dei_banner.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Wv_Sentiero_degli_dei_banner.JPG",
+      "author": "Jack45",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "CAI 323-327 Imbocco sentiero del Campanile Segnavia 01",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/CAI_323-327_Imbocco_sentiero_del_Campanile_Segnavia_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:CAI_323-327_Imbocco_sentiero_del_Campanile_Segnavia_01.jpg",
+      "author": "MaurLe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

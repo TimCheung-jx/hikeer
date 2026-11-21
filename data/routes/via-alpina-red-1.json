@@ -4018,5 +4018,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "ViaAlpinaGTA",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/ViaAlpinaGTA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:ViaAlpinaGTA.jpg",
+      "author": "Luca Bergamasco",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Via Alpina a S. Giovanni di Duino",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Via_Alpina_a_S._Giovanni_di_Duino.jpg/1280px-Via_Alpina_a_S._Giovanni_di_Duino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Via_Alpina_a_S._Giovanni_di_Duino.jpg",
+      "author": "Rugars2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Via Alpina in Liechtenstein",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Via_Alpina_in_Liechtenstein.jpg/1280px-Via_Alpina_in_Liechtenstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Via_Alpina_in_Liechtenstein.jpg",
+      "author": "Pakeha",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Borne Via Alpina 2 TMB @ Lac de Combal",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Borne_Via_Alpina_2_TMB_%40_Lac_de_Combal.jpg/1280px-Borne_Via_Alpina_2_TMB_%40_Lac_de_Combal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Borne_Via_Alpina_2_TMB_@_Lac_de_Combal.jpg",
+      "author": "Rémih",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Via Alpina 2 TMB signs @ Lac Chécrouit",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Via_Alpina_2_TMB_signs_%40_Lac_Ch%C3%A9crouit.jpg/1280px-Via_Alpina_2_TMB_signs_%40_Lac_Ch%C3%A9crouit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Via_Alpina_2_TMB_signs_@_Lac_Ch%C3%A9crouit.jpg",
+      "author": "Rémih",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Via Alpina in San Dorligo della Valle Dolina 2026-01-22 01",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Via_Alpina_in_San_Dorligo_della_Valle_Dolina_2026-01-22_01.jpg/1280px-Via_Alpina_in_San_Dorligo_della_Valle_Dolina_2026-01-22_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Via_Alpina_in_San_Dorligo_della_Valle_Dolina_2026-01-22_01.jpg",
+      "author": "Leonhard Lenz",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }
