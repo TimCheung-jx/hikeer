@@ -14,6 +14,17 @@
  *   pnpm tsx scripts/apply-knowledge.ts                # 全部
  *   pnpm tsx scripts/apply-knowledge.ts <id> [...]     # 指定
  *   pnpm tsx scripts/apply-knowledge.ts --check        # 只校验不写
+ *   pnpm tsx scripts/apply-knowledge.ts --create       # 路线文件不存在时新建（见下）
+ *
+ * ── --create 为什么要存在 ──
+ * 加一条新线的顺序本来是「骨架 → 采几何 → 合知识」，但几何采集要排长队、
+ * 失败还要重试，而知识层这时候早就研究好了。为了让两件事能并行，
+ * 允许先合知识层建出文件（几何留默认空值），之后再补采集。
+ * 代价是中途这批路线的 geometry.quality 是 "none"，`pnpm check:data` 会拒，
+ * 所以**必须**在提交前把几何补齐。
+ *
+ * 为防止 --create 造出残缺路线，patch 必须自带 identity 字段，
+ * 否则一个只含 "intensity.maxAltitudeM" 的补丁会在仓库里生成一条空路线。
  */
 
 /**
@@ -65,7 +76,27 @@ const ALLOWED = new Set([
 
 const ARGS = process.argv.slice(2);
 const CHECK = ARGS.includes("--check");
+const CREATE = ARGS.includes("--create");
 const ONLY = ARGS.filter((a) => !a.startsWith("--"));
+
+/** 新建路线时 patch 必须自带的字段：没有它们就不是一条路线，只是一个补丁 */
+const IDENTITY = ["id", "name", "location", "trail", "intensity"];
+
+/** 新建路线时的默认几何 —— 真正的轨迹由 collect-geometry.ts 之后覆盖 */
+function emptyGeometry(): Route["geometry"] {
+  return {
+    quality: "none",
+    track: [],
+    waypoints: [],
+    elevation: [],
+    attribution: null,
+    osmIds: [],
+    sources: [],
+    note: "几何尚未采集。",
+    // terrain 是 nullable 的；给一个 nx/ny = 0 的空网格会被 TerrainSchema 拒（必须是正整数）
+    terrain: null,
+  } as Route["geometry"];
+}
 
 function fail(msg: string): never {
   console.error(`  ✗ ${msg}`);
@@ -93,9 +124,20 @@ function main() {
     }
 
     const routePath = path.join(ROUTES_DIR, `${id}.json`);
-    if (!fs.existsSync(routePath)) fail(`${f}: 找不到 ${routePath}`);
+    const exists = fs.existsSync(routePath);
+    if (!exists && !CREATE) fail(`${f}: 找不到 ${routePath}（要新建请加 --create）`);
 
-    const route = JSON.parse(fs.readFileSync(routePath, "utf8")) as Route;
+    let route: Route;
+    if (exists) {
+      route = JSON.parse(fs.readFileSync(routePath, "utf8")) as Route;
+    } else {
+      const missing = IDENTITY.filter((k) => patch[k] === undefined);
+      if (missing.length > 0) {
+        fail(`${f}: --create 需要 patch 自带 ${missing.join(" / ")}，否则会造出一条残缺路线`);
+      }
+      route = { geometry: emptyGeometry() } as Route;
+      console.log(`  ＋ ${id} 新建（几何待采集）`);
+    }
 
     // 2. 合并：知识层覆盖非几何字段，geometry 原样保留
     const merged = mergeDeep(route, patch) as Route;

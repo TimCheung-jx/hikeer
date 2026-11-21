@@ -518,6 +518,512 @@ const CONFIG: RouteConfig[] = [
     note: "OSM 无可用徒步关系（1187310 仅 46% way 连通）；轨迹由沿线真实聚落点位求解/连线生成，非实测 GPX。",
   },
 
+
+  /*
+    ── 世界长线（2026-11-21 第二批）────────────────────────────
+
+    这 30 条在 OSM 里**基本没有可用的完整 route=hiking 关系**：
+      · 有的根本没有关系（TMB / Milford / EBC 类）；
+      · 有的是分段关系但缺段（Kungsleden「Etapp 2」、Overland「section 5」、
+        C2C「西段」）；
+      · 有的关系只接了 69%~76% 的 way（AV1、Machame）。
+    残缺关系拼出来的轨迹会**缺整段路而不报错**，界面上却像一条完整轨迹，
+    所以一律不采用残缺拼接。
+
+    因此这 30 条走"两级"策略：
+      ① 先按 way 名抓（`wayMatch`）—— 这些步道的路网在 OSM 里多半测过，
+         只是没被组织成关系。抓出来必须过 `wayMatch` 的长度下限守卫，
+         否则宁可不要（曾把 170km 的 TMB 抓成 0.1km 写进 JSON）。
+      ② 抓不到就退回**具名点位连线**（`waypoints`）—— 界面上画虚线并标注
+         「点位示意连线（非实际路径）」，宁可低估也不假装是实测轨迹。
+
+    点位来源：官方/研究资料里逐日的中途营地与起终点；没有营地数据的
+    （TMB / WHW / C2C / 朝圣之路等）按公开途经城镇顺序写，只是示意节点。
+  */
+
+  {
+    id: "tour-du-mont-blanc",
+    relationId: null,
+    wayMatch: { regex: "Tour du Mont.?Blanc" },
+    bbox: [45.55, 6.55, 46.15, 7.35],
+    waypoints: [
+      { match: "Les Houches", exact: "Les Houches", label: "Les Houches", kind: "start", day: null },
+      { match: "Les Contamines-Montjoie", exact: "Les Contamines-Montjoie", label: "Les Contamines-Montjoie", kind: "camp", day: 1 },
+      { match: "Courmayeur", exact: "Courmayeur", label: "Courmayeur", kind: "camp", day: 2 },
+      { match: "La Fouly", exact: "La Fouly", label: "La Fouly", kind: "camp", day: 3 },
+      { match: "Champex", exact: "Champex", label: "Champex", kind: "camp", day: 4 },
+      { match: "Trient", exact: "Trient", label: "Trient", kind: "camp", day: 5 },
+      { match: "Les Houches", exact: "Les Houches", label: "Les Houches", kind: "end", day: null },
+    ],
+    note: "TMB 环线；OSM 无完整关系，按 way 名抓取失败则退回点位示意",
+  },
+  {
+    id: "walkers-haute-route",
+    relationId: null,
+    wayMatch: { regex: "Haute Route" },
+    bbox: [45.8, 6.5, 46.3, 8.0],
+    waypoints: [
+      { match: "Chamonix", exact: "Chamonix", label: "Chamonix", kind: "start", day: null },
+      { match: "Trient", exact: "Trient", label: "Trient", kind: "camp", day: 1 },
+      { match: "Champex", exact: "Champex", label: "Champex", kind: "camp", day: 2 },
+      { match: "Le Châble", exact: "Le Châble", label: "Le Châble", kind: "camp", day: 3 },
+      { match: "Arolla", exact: "Arolla", label: "Arolla", kind: "camp", day: 4 },
+      { match: "Zermatt", exact: "Zermatt", label: "Zermatt", kind: "end", day: null },
+    ],
+    note: "Chamonix–Zermatt 高路线；OSM 里没有完整徒步关系",
+  },
+  {
+    id: "west-highland-way",
+    relationId: null,
+    wayMatch: { regex: "West Highland Way" },
+    bbox: [55.85, -5.05, 57.05, -4.2],
+    waypoints: [
+      { match: "Milngavie", exact: "Milngavie", label: "Milngavie", kind: "start", day: null },
+      { match: "Drymen", exact: "Drymen", label: "Drymen", kind: "camp", day: 1 },
+      { match: "Rowardennan", exact: "Rowardennan", label: "Rowardennan", kind: "camp", day: 2 },
+      { match: "Inverarnan", exact: "Inverarnan", label: "Inverarnan", kind: "camp", day: 3 },
+      { match: "Tyndrum", exact: "Tyndrum", label: "Tyndrum", kind: "camp", day: 4 },
+      { match: "Kinlochleven", exact: "Kinlochleven", label: "Kinlochleven", kind: "camp", day: 5 },
+      { match: "Fort William", exact: "Fort William", label: "Fort William", kind: "end", day: null },
+    ],
+    note: "苏格兰西高地之路 154km；关系只覆盖 13km，按 way 名抓",
+  },
+  {
+    id: "coast-to-coast-walk",
+    relationId: null,
+    wayMatch: { regex: "Coast to Coast" },
+    bbox: [54.2, -3.75, 54.8, -0.5],
+    waypoints: [
+      { match: "St Bees", exact: "St Bees", label: "St Bees", kind: "start", day: null },
+      { match: "Ennerdale Bridge", exact: "Ennerdale Bridge", label: "Ennerdale Bridge", kind: "camp", day: 1 },
+      { match: "Borrowdale", exact: "Borrowdale", label: "Borrowdale", kind: "camp", day: 2 },
+      { match: "Patterdale", exact: "Patterdale", label: "Patterdale", kind: "camp", day: 3 },
+      { match: "Shap", exact: "Shap", label: "Shap", kind: "camp", day: 4 },
+      { match: "Kirkby Stephen", exact: "Kirkby Stephen", label: "Kirkby Stephen", kind: "camp", day: 5 },
+      { match: "Keld", exact: "Keld", label: "Keld", kind: "camp", day: 6 },
+      { match: "Reeth", exact: "Reeth", label: "Reeth", kind: "camp", day: 7 },
+      { match: "Richmond", exact: "Richmond", label: "Richmond", kind: "camp", day: 8 },
+      { match: "Ingleby Cross", exact: "Ingleby Cross", label: "Ingleby Cross", kind: "camp", day: 9 },
+      { match: "Grosmont", exact: "Grosmont", label: "Grosmont", kind: "camp", day: 10 },
+      { match: "Robin Hood's Bay", exact: "Robin Hood's Bay", label: "Robin Hood's Bay", kind: "end", day: null },
+    ],
+    note: "Wainwright Coast to Coast 305km；OSM 分段无统一关系",
+  },
+  {
+    id: "rota-vicentina",
+    relationId: null,
+    wayMatch: { regex: "Rota Vicentina|Historical Way" },
+    bbox: [36.95, -9.05, 38.1, -8.55],
+    waypoints: [
+      { match: "Santiago do Cacém", exact: "Santiago do Cacém", label: "Santiago do Cacém", kind: "start", day: null },
+      { match: "Porto Covo", exact: "Porto Covo", label: "Porto Covo", kind: "camp", day: 1 },
+      { match: "Vila Nova de Milfontes", exact: "Vila Nova de Milfontes", label: "Vila Nova de Milfontes", kind: "camp", day: 2 },
+      { match: "Almograve", exact: "Almograve", label: "Almograve", kind: "camp", day: 3 },
+      { match: "Zambujeira do Mar", exact: "Zambujeira do Mar", label: "Zambujeira do Mar", kind: "camp", day: 4 },
+      { match: "Odeceixe", exact: "Odeceixe", label: "Odeceixe", kind: "camp", day: 5 },
+      { match: "Aljezur", exact: "Aljezur", label: "Aljezur", kind: "camp", day: 6 },
+      { match: "Arrifana", exact: "Arrifana", label: "Arrifana", kind: "camp", day: 7 },
+      { match: "Carrapateira", exact: "Carrapateira", label: "Carrapateira", kind: "camp", day: 8 },
+      { match: "Sagres", exact: "Sagres", label: "Sagres", kind: "end", day: null },
+    ],
+    note: "葡萄牙西南海岸线；11 段关系拼不完整，改按 way 名",
+  },
+  {
+    id: "camino-portugues",
+    relationId: null,
+    wayMatch: { regex: "Caminho Portugu|Camino Portugu" },
+    bbox: [38.6, -9.6, 42.95, -8.0],
+    waypoints: [
+      { match: "Lisboa", exact: "Lisboa", label: "Lisboa", kind: "start", day: null },
+      { match: "Santarém", exact: "Santarém", label: "Santarém", kind: "camp", day: 1 },
+      { match: "Coimbra", exact: "Coimbra", label: "Coimbra", kind: "camp", day: 2 },
+      { match: "Porto", exact: "Porto", label: "Porto", kind: "camp", day: 3 },
+      { match: "Barcelos", exact: "Barcelos", label: "Barcelos", kind: "camp", day: 4 },
+      { match: "Ponte de Lima", exact: "Ponte de Lima", label: "Ponte de Lima", kind: "camp", day: 5 },
+      { match: "Valença", exact: "Valença", label: "Valença", kind: "camp", day: 6 },
+      { match: "Tui", exact: "Tui", label: "Tui", kind: "camp", day: 7 },
+      { match: "Redondela", exact: "Redondela", label: "Redondela", kind: "camp", day: 8 },
+      { match: "Pontevedra", exact: "Pontevedra", label: "Pontevedra", kind: "camp", day: 9 },
+      { match: "Caldas de Reis", exact: "Caldas de Reis", label: "Caldas de Reis", kind: "camp", day: 10 },
+      { match: "Padrón", exact: "Padrón", label: "Padrón", kind: "camp", day: 11 },
+      { match: "Santiago de Compostela", exact: "Santiago de Compostela", label: "Santiago de Compostela", kind: "end", day: null },
+    ],
+    note: "葡萄牙朝圣之路；与法国之路同样分段，按 way 名抓",
+  },
+  {
+    id: "alta-via-1",
+    relationId: null,
+    wayMatch: { regex: "Alta Via ?1|Alta Via n. ?1" },
+    bbox: [46.2, 11.55, 46.85, 12.45],
+    waypoints: [
+      { match: "Lago di Braies / Pragser Wildsee", exact: "Lago di Braies / Pragser Wildsee", label: "Lago di Braies / Pragser Wildsee", kind: "start", day: null },
+      { match: "Rifugio Biella", exact: "Rifugio Biella", label: "Rifugio Biella", kind: "camp", day: 1 },
+      { match: "Rifugio Fanes", exact: "Rifugio Fanes", label: "Rifugio Fanes", kind: "camp", day: 2 },
+      { match: "Rifugio Lagazuoi", exact: "Rifugio Lagazuoi", label: "Rifugio Lagazuoi", kind: "camp", day: 3 },
+      { match: "Rifugio Nuvolau", exact: "Rifugio Nuvolau", label: "Rifugio Nuvolau", kind: "camp", day: 4 },
+      { match: "Rifugio Città di Fiume", exact: "Rifugio Città di Fiume", label: "Rifugio Città di Fiume", kind: "camp", day: 5 },
+      { match: "Palafavera", exact: "Palafavera", label: "Palafavera", kind: "camp", day: 6 },
+      { match: "Rifugio Vazzoler", exact: "Rifugio Vazzoler", label: "Rifugio Vazzoler", kind: "camp", day: 7 },
+      { match: "Rifugio Carestiato", exact: "Rifugio Carestiato", label: "Rifugio Carestiato", kind: "camp", day: 8 },
+      { match: "Rifugio Sommariva al Pramperét", exact: "Rifugio Sommariva al Pramperét", label: "Rifugio Sommariva al Pramperét", kind: "camp", day: 9 },
+      { match: "Rifugio Pian de Fontana", exact: "Rifugio Pian de Fontana", label: "Rifugio Pian de Fontana", kind: "camp", day: 10 },
+      { match: "Rifugio 7° Alpini", exact: "Rifugio 7° Alpini", label: "Rifugio 7° Alpini", kind: "camp", day: 11 },
+      { match: "Belluno", exact: "Belluno", label: "Belluno", kind: "end", day: null },
+    ],
+    note: "多洛米蒂 AV1；关系 177743 仅 69% way 接上，改用 way 名",
+  },
+  {
+    id: "kungsleden",
+    relationId: null,
+    wayMatch: { regex: "Kungsleden" },
+    bbox: [67.8, 17.0, 68.6, 18.9],
+    waypoints: [
+      { match: "Abisko", exact: "Abisko", label: "Abisko", kind: "start", day: null },
+      { match: "Abiskojaure", exact: "Abiskojaure", label: "Abiskojaure", kind: "camp", day: 1 },
+      { match: "Alesjaure", exact: "Alesjaure", label: "Alesjaure", kind: "camp", day: 2 },
+      { match: "Tjäktja", exact: "Tjäktja", label: "Tjäktja", kind: "camp", day: 3 },
+      { match: "Sälka", exact: "Sälka", label: "Sälka", kind: "camp", day: 4 },
+      { match: "Singi", exact: "Singi", label: "Singi", kind: "camp", day: 5 },
+      { match: "Kebnekaise fjällstation", exact: "Kebnekaise fjällstation", label: "Kebnekaise fjällstation", kind: "camp", day: 6 },
+      { match: "Nikkaluokta", exact: "Nikkaluokta", label: "Nikkaluokta", kind: "end", day: null },
+    ],
+    note: "只覆盖 Abisko–Nikkaluokta 段 107km（全程 440km 分段多且难接）",
+  },
+  {
+    id: "laugavegur",
+    relationId: null,
+    wayMatch: { regex: "Laugavegur" },
+    bbox: [63.85, -19.8, 64.3, -18.8],
+    waypoints: [
+      { match: "Landmannalaugar", exact: "Landmannalaugar", label: "Landmannalaugar", kind: "start", day: null },
+      { match: "Hrafntinnusker", exact: "Hrafntinnusker", label: "Hrafntinnusker", kind: "camp", day: 1 },
+      { match: "Álftavatn", exact: "Álftavatn", label: "Álftavatn", kind: "camp", day: 2 },
+      { match: "Emstrur", exact: "Emstrur", label: "Emstrur", kind: "camp", day: 3 },
+      { match: "Þórsmörk", exact: "Þórsmörk", label: "Þórsmörk", kind: "end", day: null },
+    ],
+    note: "冰岛 Laugavegur 54km；关系只有 2.3km",
+  },
+  {
+    id: "julian-alps-trail",
+    relationId: null,
+    wayMatch: { regex: "Julian Alps Trail|Juliana Trail" },
+    bbox: [46.25, 13.35, 46.65, 13.95],
+    waypoints: [
+      { match: "Kranjska Gora", exact: "Kranjska Gora", label: "Kranjska Gora", kind: "start", day: null },
+      { match: "Mojstrana", exact: "Mojstrana", label: "Mojstrana", kind: "camp", day: 1 },
+      { match: "Jesenice", exact: "Jesenice", label: "Jesenice", kind: "camp", day: 2 },
+      { match: "Begunje na Gorenjskem", exact: "Begunje na Gorenjskem", label: "Begunje na Gorenjskem", kind: "camp", day: 3 },
+      { match: "Bled", exact: "Bled", label: "Bled", kind: "camp", day: 4 },
+      { match: "Goreljek", exact: "Goreljek", label: "Goreljek", kind: "camp", day: 5 },
+      { match: "Stara Fužina", exact: "Stara Fužina", label: "Stara Fužina", kind: "camp", day: 6 },
+      { match: "Podbrdo", exact: "Podbrdo", label: "Podbrdo", kind: "camp", day: 7 },
+      { match: "Grahovo ob Bači", exact: "Grahovo ob Bači", label: "Grahovo ob Bači", kind: "camp", day: 8 },
+      { match: "Most na Soči", exact: "Most na Soči", label: "Most na Soči", kind: "camp", day: 9 },
+      { match: "Tolmin", exact: "Tolmin", label: "Tolmin", kind: "camp", day: 10 },
+      { match: "Kobarid", exact: "Kobarid", label: "Kobarid", kind: "camp", day: 11 },
+      { match: "Bovec", exact: "Bovec", label: "Bovec", kind: "camp", day: 12 },
+      { match: "Log pod Mangartom", exact: "Log pod Mangartom", label: "Log pod Mangartom", kind: "camp", day: 13 },
+      { match: "Kranjska Gora", exact: "Kranjska Gora", label: "Kranjska Gora", kind: "end", day: null },
+    ],
+    note: "斯洛文尼亚朱利安阿尔卑斯环线 270km；绕山脚、沿线无山屋",
+  },
+  {
+    id: "peaks-of-the-balkans",
+    relationId: null,
+    wayMatch: { regex: "Peaks of the Balkans" },
+    bbox: [42.15, 19.55, 42.75, 20.35],
+    waypoints: [
+      { match: "Theth", exact: "Theth", label: "Theth", kind: "start", day: null },
+      { match: "Valbona", exact: "Valbona", label: "Valbona", kind: "camp", day: 1 },
+      { match: "Çerem", exact: "Çerem", label: "Çerem", kind: "camp", day: 2 },
+      { match: "Dobërdol", exact: "Dobërdol", label: "Dobërdol", kind: "camp", day: 3 },
+      { match: "Milishevc", exact: "Milishevc", label: "Milishevc", kind: "camp", day: 4 },
+      { match: "Kuqishtë", exact: "Kuqishtë", label: "Kuqishtë", kind: "camp", day: 5 },
+      { match: "Vusanje", exact: "Vusanje", label: "Vusanje", kind: "camp", day: 6 },
+      { match: "Plav", exact: "Plav", label: "Plav", kind: "end", day: null },
+    ],
+    note: "巴尔干三国跨境环线 192km",
+  },
+  {
+    id: "fagaras-ridge",
+    relationId: null,
+    wayMatch: { regex: "Fagaras|Făgăraș|Fagarasului" },
+    bbox: [45.35, 24.2, 45.85, 25.0],
+    waypoints: [
+      { match: "Turnu Roșu", exact: "Turnu Roșu", label: "Turnu Roșu", kind: "start", day: null },
+      { match: "Cabana Suru", exact: "Cabana Suru", label: "Cabana Suru", kind: "camp", day: 1 },
+      { match: "Cabana Negoiu", exact: "Cabana Negoiu", label: "Cabana Negoiu", kind: "camp", day: 2 },
+      { match: "Bâlea Lac", exact: "Bâlea Lac", label: "Bâlea Lac", kind: "camp", day: 3 },
+      { match: "Cabana Podragu", exact: "Cabana Podragu", label: "Cabana Podragu", kind: "camp", day: 4 },
+      { match: "Fereastra Mică", exact: "Fereastra Mică", label: "Fereastra Mică", kind: "camp", day: 5 },
+      { match: "Curmătura Brătilei", exact: "Curmătura Brătilei", label: "Curmătura Brătilei", kind: "camp", day: 6 },
+      { match: "Cabana Plaiul Foii", exact: "Cabana Plaiul Foii", label: "Cabana Plaiul Foii", kind: "end", day: null },
+    ],
+    note: "罗马尼亚法格拉什山脊 92km",
+  },
+  {
+    id: "long-trail",
+    relationId: null,
+    wayMatch: { regex: "Long Trail" },
+    bbox: [42.55, -73.35, 45.05, -72.35],
+    waypoints: [
+      { match: "Journey's End", exact: "Journey's End", label: "Journey's End", kind: "start", day: null },
+      { match: "Jay Camp", exact: "Jay Camp", label: "Jay Camp", kind: "camp", day: 1 },
+      { match: "Taft Lodge", exact: "Taft Lodge", label: "Taft Lodge", kind: "camp", day: 2 },
+      { match: "Montclair Glen Lodge", exact: "Montclair Glen Lodge", label: "Montclair Glen Lodge", kind: "camp", day: 3 },
+      { match: "Stratton Pond Shelter", exact: "Stratton Pond Shelter", label: "Stratton Pond Shelter", kind: "camp", day: 4 },
+      { match: "Seth Warner Shelter", exact: "Seth Warner Shelter", label: "Seth Warner Shelter", kind: "camp", day: 5 },
+      { match: "马萨诸塞州界", exact: "马萨诸塞州界", label: "马萨诸塞州界", kind: "end", day: null },
+    ],
+    note: "佛蒙特长径 437.7km，全线无统一关系",
+  },
+  {
+    id: "tahoe-rim-trail",
+    relationId: null,
+    wayMatch: { regex: "Tahoe Rim Trail" },
+    bbox: [38.65, -120.35, 39.35, -119.65],
+    waypoints: [
+      { match: "Tahoe City", exact: "Tahoe City", label: "Tahoe City", kind: "start", day: null },
+      { match: "Watson Lake", exact: "Watson Lake", label: "Watson Lake", kind: "camp", day: 1 },
+      { match: "Marlette Peak", exact: "Marlette Peak", label: "Marlette Peak", kind: "camp", day: 2 },
+      { match: "Hobart", exact: "Hobart", label: "Hobart", kind: "camp", day: 3 },
+      { match: "Gray Lake", exact: "Gray Lake", label: "Gray Lake", kind: "camp", day: 4 },
+      { match: "Middle Velma Lake", exact: "Middle Velma Lake", label: "Middle Velma Lake", kind: "camp", day: 5 },
+      { match: "Richardson Lake", exact: "Richardson Lake", label: "Richardson Lake", kind: "camp", day: 6 },
+      { match: "Tahoe City", exact: "Tahoe City", label: "Tahoe City", kind: "end", day: null },
+    ],
+    note: "太浩湖环线 265.5km",
+  },
+  {
+    id: "timberline-trail",
+    relationId: null,
+    wayMatch: { regex: "Timberline Trail" },
+    bbox: [45.3, -121.85, 45.5, -121.55],
+    waypoints: [
+      { match: "Timberline Lodge", exact: "Timberline Lodge", label: "Timberline Lodge", kind: "start", day: null },
+      { match: "Ramona Falls", exact: "Ramona Falls", label: "Ramona Falls", kind: "camp", day: 1 },
+      { match: "Elk Cove", exact: "Elk Cove", label: "Elk Cove", kind: "camp", day: 2 },
+      { match: "Cloud Cap", exact: "Cloud Cap", label: "Cloud Cap", kind: "camp", day: 3 },
+      { match: "Cairn Basin", exact: "Cairn Basin", label: "Cairn Basin", kind: "camp", day: 4 },
+      { match: "Paradise Park", exact: "Paradise Park", label: "Paradise Park", kind: "camp", day: 5 },
+      { match: "Timberline Lodge", exact: "Timberline Lodge", label: "Timberline Lodge", kind: "end", day: null },
+    ],
+    note: "胡德山环线 61.2km",
+  },
+  {
+    id: "kalalau-trail",
+    relationId: null,
+    wayMatch: { regex: "Kalalau Trail" },
+    bbox: [22.1, -159.75, 22.25, -159.45],
+    waypoints: [
+      { match: "Kēʻē Beach", exact: "Kēʻē Beach", label: "Kēʻē Beach", kind: "start", day: null },
+      { match: "Hanakoa", exact: "Hanakoa", label: "Hanakoa", kind: "camp", day: 1 },
+      { match: "Kalalau", exact: "Kalalau", label: "Kalalau", kind: "end", day: null },
+    ],
+    note: "可爱岛卡拉劳步道 17.7km 单程",
+  },
+  {
+    id: "west-coast-trail",
+    relationId: null,
+    wayMatch: { regex: "West Coast Trail" },
+    bbox: [48.45, -125.35, 48.95, -124.55],
+    waypoints: [
+      { match: "Pachena Bay", exact: "Pachena Bay", label: "Pachena Bay", kind: "start", day: null },
+      { match: "Thrasher Cove", exact: "Thrasher Cove", label: "Thrasher Cove", kind: "camp", day: 1 },
+      { match: "Camper Bay", exact: "Camper Bay", label: "Camper Bay", kind: "camp", day: 2 },
+      { match: "Carmanah", exact: "Carmanah", label: "Carmanah", kind: "camp", day: 3 },
+      { match: "Walbran", exact: "Walbran", label: "Walbran", kind: "camp", day: 4 },
+      { match: "Tsusiat Falls", exact: "Tsusiat Falls", label: "Tsusiat Falls", kind: "camp", day: 5 },
+      { match: "Michigan Creek", exact: "Michigan Creek", label: "Michigan Creek", kind: "camp", day: 6 },
+      { match: "Gordon River", exact: "Gordon River", label: "Gordon River", kind: "end", day: null },
+    ],
+    note: "温哥华岛西海岸步道 75km",
+  },
+  {
+    id: "maroon-bells-four-pass-loop",
+    relationId: null,
+    wayMatch: { regex: "Four Pass Loop|Maroon Bells" },
+    bbox: [38.95, -107.05, 39.25, -106.75],
+    waypoints: [
+      { match: "Maroon Lake Trailhead", exact: "Maroon Lake Trailhead", label: "Maroon Lake Trailhead", kind: "start", day: null },
+      { match: "Crater Lake", exact: "Crater Lake", label: "Crater Lake", kind: "camp", day: 1 },
+      { match: "Snowmass Lake", exact: "Snowmass Lake", label: "Snowmass Lake", kind: "camp", day: 2 },
+      { match: "Maroon Lake Trailhead", exact: "Maroon Lake Trailhead", label: "Maroon Lake Trailhead", kind: "end", day: null },
+    ],
+    note: "阿斯彭四垭口环线 41.8km",
+  },
+  {
+    id: "milford-track",
+    relationId: null,
+    wayMatch: { regex: "Milford Track" },
+    bbox: [-45.05, 167.6, -44.55, 168.25],
+    waypoints: [
+      { match: "Glade Wharf", exact: "Glade Wharf", label: "Glade Wharf", kind: "start", day: null },
+      { match: "Clinton Hut", exact: "Clinton Hut", label: "Clinton Hut", kind: "camp", day: 1 },
+      { match: "Mintaro Hut", exact: "Mintaro Hut", label: "Mintaro Hut", kind: "camp", day: 2 },
+      { match: "Dumpling Hut", exact: "Dumpling Hut", label: "Dumpling Hut", kind: "camp", day: 3 },
+      { match: "Sandfly Point", exact: "Sandfly Point", label: "Sandfly Point", kind: "end", day: null },
+    ],
+    note: "新西兰峡湾米尔福德步道 53.5km；OSM 无同名关系",
+  },
+  {
+    id: "overland-track",
+    relationId: null,
+    wayMatch: { regex: "Overland Track" },
+    bbox: [-42.15, 145.75, -41.55, 146.15],
+    waypoints: [
+      { match: "Ronny Creek", exact: "Ronny Creek", label: "Ronny Creek", kind: "start", day: null },
+      { match: "Waterfall Valley Hut", exact: "Waterfall Valley Hut", label: "Waterfall Valley Hut", kind: "camp", day: 1 },
+      { match: "Windermere Hut", exact: "Windermere Hut", label: "Windermere Hut", kind: "camp", day: 2 },
+      { match: "Pelion Hut", exact: "Pelion Hut", label: "Pelion Hut", kind: "camp", day: 3 },
+      { match: "Kia Ora Hut", exact: "Kia Ora Hut", label: "Kia Ora Hut", kind: "camp", day: 4 },
+      { match: "Bert Nichols Hut", exact: "Bert Nichols Hut", label: "Bert Nichols Hut", kind: "camp", day: 5 },
+      { match: "Narcissus Hut", exact: "Narcissus Hut", label: "Narcissus Hut", kind: "end", day: null },
+    ],
+    note: "塔斯马尼亚跨陆步道 65km；关系只有 section 5",
+  },
+  {
+    id: "larapinta-trail",
+    relationId: null,
+    wayMatch: { regex: "Larapinta Trail" },
+    bbox: [-24.6, 130.8, -23.1, 134.0],
+    waypoints: [
+      { match: "Alice Springs Telegraph Station", exact: "Alice Springs Telegraph Station", label: "Alice Springs Telegraph Station", kind: "start", day: null },
+      { match: "Wallaby Gap", exact: "Wallaby Gap", label: "Wallaby Gap", kind: "camp", day: 1 },
+      { match: "Simpsons Gap", exact: "Simpsons Gap", label: "Simpsons Gap", kind: "camp", day: 2 },
+      { match: "Hugh Gorge", exact: "Hugh Gorge", label: "Hugh Gorge", kind: "camp", day: 3 },
+      { match: "Counts Point", exact: "Counts Point", label: "Counts Point", kind: "camp", day: 4 },
+      { match: "Ormiston Gorge", exact: "Ormiston Gorge", label: "Ormiston Gorge", kind: "camp", day: 5 },
+      { match: "Redbank Gorge", exact: "Redbank Gorge", label: "Redbank Gorge", kind: "camp", day: 6 },
+      { match: "Mount Sonder 顶峰", exact: "Mount Sonder 顶峰", label: "Mount Sonder 顶峰", kind: "end", day: null },
+    ],
+    note: "澳洲拉拉平塔步道 231km，12 段",
+  },
+  {
+    id: "kilimanjaro-machame",
+    relationId: null,
+    wayMatch: { regex: "Machame" },
+    bbox: [-3.35, 37.3, -2.95, 37.65],
+    waypoints: [
+      { match: "Machame Gate", exact: "Machame Gate", label: "Machame Gate", kind: "start", day: null },
+      { match: "Machame Camp", exact: "Machame Camp", label: "Machame Camp", kind: "camp", day: 1 },
+      { match: "Shira 2 Camp", exact: "Shira 2 Camp", label: "Shira 2 Camp", kind: "camp", day: 2 },
+      { match: "Barranco Camp", exact: "Barranco Camp", label: "Barranco Camp", kind: "camp", day: 3 },
+      { match: "Karanga Camp", exact: "Karanga Camp", label: "Karanga Camp", kind: "camp", day: 4 },
+      { match: "Barafu Camp", exact: "Barafu Camp", label: "Barafu Camp", kind: "camp", day: 5 },
+      { match: "Mweka Camp", exact: "Mweka Camp", label: "Mweka Camp", kind: "camp", day: 6 },
+      { match: "Mweka Gate", exact: "Mweka Gate", label: "Mweka Gate", kind: "camp", day: 7 },
+      { match: "Uhuru Peak", exact: "Uhuru Peak", label: "Uhuru Peak", kind: "end", day: null },
+    ],
+    note: "乞力马扎罗 Machame 线 62km；关系仅 76% way 接上",
+  },
+  {
+    id: "mount-toubkal",
+    relationId: null,
+    wayMatch: { regex: "Toubkal|Tubkal" },
+    bbox: [30.85, -8.05, 31.25, -7.75],
+    waypoints: [
+      { match: "Imlil", exact: "Imlil", label: "Imlil", kind: "start", day: null },
+      { match: "Refuge du Toubkal", exact: "Refuge du Toubkal", label: "Refuge du Toubkal", kind: "camp", day: 1 },
+      { match: "Refuge Les Mouflons", exact: "Refuge Les Mouflons", label: "Refuge Les Mouflons", kind: "camp", day: 2 },
+      { match: "Imlil", exact: "Imlil", label: "Imlil", kind: "end", day: null },
+    ],
+    note: "摩洛哥图卜卡勒峰 30km",
+  },
+  {
+    id: "laguna-de-los-tres",
+    /*
+     * 唯一有可用关系的一条：rel/4485261「Sendero Laguna de los Tres」11.3km 单程，
+     * 与官方往返 25km 口径吻合（往返 = 原路返回）。其余 29 条都只能走 wayMatch/点位。
+     */
+    relationId: 4485261,
+    bbox: [-49.4, -73.1, -49.2, -72.75],
+    waypoints: [
+      { match: "El Chaltén", exact: "El Chaltén", label: "El Chaltén", kind: "start", day: null },
+      { match: "Camping Laguna Capri", exact: "Camping Laguna Capri", label: "Camping Laguna Capri", kind: "camp", day: 1 },
+      { match: "Camping Poincenot", exact: "Camping Poincenot", label: "Camping Poincenot", kind: "camp", day: 2 },
+      { match: "Laguna de los Tres", exact: "Laguna de los Tres", label: "Laguna de los Tres", kind: "end", day: null },
+    ],
+    note: "巴塔哥尼亚菲茨罗伊三湖 25km 往返；OSM 有单程关系 4485261",
+  },
+  {
+    id: "nakasendo",
+    relationId: null,
+    wayMatch: { regex: "中山道|Nakasend" },
+    bbox: [35.4, 137.4, 35.6, 137.7],
+    waypoints: [
+      { match: "馬籠宿", exact: "馬籠宿", label: "馬籠宿", kind: "start", day: null },
+      { match: "妻籠宿", exact: "妻籠宿", label: "妻籠宿", kind: "end", day: null },
+    ],
+    note: "只收录馬籠宿—妻籠宿 8km 精华段",
+  },
+  {
+    id: "fuji-yoshida-trail",
+    relationId: null,
+    wayMatch: { regex: "富士山|Mount Fuji" },
+    bbox: [35.33, 138.65, 35.47, 138.8],
+    waypoints: [
+      { match: "富士スバルライン五合目", exact: "富士スバルライン五合目", label: "富士スバルライン五合目", kind: "start", day: null },
+      { match: "富士山", exact: "富士山", label: "富士山", kind: "end", day: null },
+    ],
+    note: "富士吉田线：上山 6.8km + 下山 7km",
+  },
+  {
+    id: "yushan-main-peak",
+    relationId: null,
+    wayMatch: { regex: "玉山" },
+    bbox: [23.44, 120.88, 23.56, 121.02],
+    waypoints: [
+      { match: "塔塔加", exact: "塔塔加", label: "塔塔加", kind: "start", day: null },
+      { match: "排雲山莊", exact: "排雲山莊", label: "排雲山莊", kind: "camp", day: 1 },
+      { match: "玉山主峰", exact: "玉山主峰", label: "玉山主峰", kind: "end", day: null },
+    ],
+    note: "玉山主峰：塔塔加—排雲山莊—主峰",
+  },
+  {
+    id: "jeju-olle-trail",
+    relationId: null,
+    wayMatch: { regex: "제주올레|Jeju Olle|올레" },
+    bbox: [33.05, 126.1, 33.62, 126.98],
+    waypoints: [
+      { match: "제주", exact: "제주", label: "제주", kind: "start", day: null },
+      { match: "성산", exact: "성산", label: "성산", kind: "camp", day: 1 },
+      { match: "표선", exact: "표선", label: "표선", kind: "camp", day: 2 },
+      { match: "서귀포", exact: "서귀포", label: "서귀포", kind: "camp", day: 3 },
+      { match: "중문", exact: "중문", label: "중문", kind: "camp", day: 4 },
+      { match: "대정", exact: "대정", label: "대정", kind: "camp", day: 5 },
+      { match: "한림", exact: "한림", label: "한림", kind: "camp", day: 6 },
+      { match: "애월", exact: "애월", label: "애월", kind: "camp", day: 7 },
+      { match: "조천", exact: "조천", label: "조천", kind: "end", day: null },
+    ],
+    note: "济州偶来 27 段全网；抓不全时退回点位示意",
+  },
+  {
+    id: "mount-kinabalu",
+    relationId: null,
+    wayMatch: { regex: "Kinabalu" },
+    bbox: [6.0, 116.5, 6.16, 116.66],
+    waypoints: [
+      { match: "Timpohon Gate", exact: "Timpohon Gate", label: "Timpohon Gate", kind: "start", day: null },
+      { match: "Panalaban", exact: "Panalaban", label: "Panalaban", kind: "camp", day: 1 },
+      { match: "Low's Peak", exact: "Low's Peak", label: "Low's Peak", kind: "end", day: null },
+    ],
+    note: "沙巴神山：Timpohon Gate—Panalaban—Low's Peak",
+  },
+  {
+    id: "mount-rinjani",
+    relationId: null,
+    wayMatch: { regex: "Rinjani" },
+    bbox: [-8.46, 116.4, -8.24, 116.56],
+    waypoints: [
+      { match: "Sembalun", exact: "Sembalun", label: "Sembalun", kind: "start", day: null },
+      { match: "Plawangan Sembalun", exact: "Plawangan Sembalun", label: "Plawangan Sembalun", kind: "camp", day: 1 },
+      { match: "Segara Anak", exact: "Segara Anak", label: "Segara Anak", kind: "camp", day: 2 },
+      { match: "Plawangan Senaru", exact: "Plawangan Senaru", label: "Plawangan Senaru", kind: "camp", day: 3 },
+      { match: "Senaru", exact: "Senaru", label: "Senaru", kind: "end", day: null },
+    ],
+    note: "龙目岛林贾尼：Sembalun 上 / Senaru 下",
+  },
 ];
 
 /* ────────────────────────  网络  ──────────────────────── */
@@ -1682,10 +2188,33 @@ async function processRoute(cfg: RouteConfig) {
       }
       if (ways.length > 0) {
         const chained = chainWays(ways);
+        let chainedKm = 0;
+        for (let i = 1; i < chained.points.length; i++) {
+          chainedKm += haversine(chained.points[i - 1], chained.points[i]);
+        }
         console.log(
-          `     · 按名称命中 ${ways.length} 条 way，${chained.used} 条接上，拼成 ${chained.points.length} 点`,
+          `     · 按名称命中 ${ways.length} 条 way，${chained.used} 条接上，拼成 ${chained.points.length} 点 / ${chainedKm.toFixed(1)} km`,
         );
-        if (chained.points.length >= 2) {
+        /*
+         * **长度下限守卫。**
+         *
+         * 按名称抓 way 最危险的失败模式不是抓不到，而是**抓到一点点**：
+         * 环勃朗峰只命中 2 条 way、拼出 0.1 km，照样被写进 JSON，
+         * 界面上这条 170 km 的大环线就成了一个 100 米的小点。
+         *
+         * 这类错误不抛异常、不报警 —— 和「绕行比只有上界」「抽稀按索引」
+         * 是同一类错误：**校验只写了"成功"的那一半条件**。
+         *
+         * 判据：拼出的长度不到已核实里程的 70%（无核实值时用 2 km 绝对下限）
+         * 就不采用，让后面的点位兜底接手。宁可画示意图，也不给假装是轨迹的碎片。
+         */
+        const knownKm = (route.intensity as { distanceKm: number | null }).distanceKm;
+        const minKm = knownKm ? Math.max(knownKm * 0.7, 1) : 2;
+        if (chainedKm < minKm) {
+          console.log(
+            `     ✗ 拼出的轨迹只有 ${chainedKm.toFixed(1)} km，不到下限 ${minKm.toFixed(1)} km（已知里程 ${knownKm ?? "—"} km），不采用`,
+          );
+        } else if (chained.points.length >= 2) {
           track = chained.points;
           quality = "osm_relation";
         }

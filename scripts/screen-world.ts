@@ -27,7 +27,11 @@ const GEO_DIR = path.join(SCREEN_DIR, "world-geom");
 const REPORT = path.join(SCREEN_DIR, "world.json");
 
 const args = process.argv.slice(2);
-const ONLY = args.includes("--only") ? String(args[args.indexOf("--only") + 1]) : null;
+// --only 支持逗号分隔多个子串：扩库时常常只想跑新加的那二三十条，
+// 全量重跑前面的候选纯属浪费时间（虽然查询有缓存，但每条仍要重建几何评估）。
+const ONLY = args.includes("--only")
+  ? String(args[args.indexOf("--only") + 1]).split(",").map((x) => x.trim()).filter(Boolean)
+  : null;
 const REFRESH = args.includes("--refresh");
 
 /* ──────────────────────  候选线路  ────────────────────── */
@@ -236,6 +240,234 @@ const CANDIDATES: Candidate[] = [
     bbox: [41.0, 42.0, 43.5, 46.0],
     expectKm: [100, 700],
   },
+
+  /* ══════════════════  扩库第二轮：目标 50 条以上  ══════════════════
+   *
+   * 这一批的特点是「长线在 OSM 里往往分段」——Camino Francés 那次教训：
+   * 分段号既可能是 ` - 01` 也可能跟在段名后面（`- 03 Logroño a Burgos`），
+   * 而且最后一段还可能用别的语言拼写（加利西亚语 Camiño）。
+   * expectKm 一律按**全程**给，分段拼不起来会被判「勉强」，不会误判成可用。
+   */
+
+  /* ── 西欧 ── */
+  {
+    id: "tour-du-mont-blanc",
+    label: "环勃朗峰",
+    names: ["Tour du Mont Blanc", "Tour du Mont-Blanc", "TMB"],
+    bbox: [45.55, 6.55, 46.15, 7.35],
+    expectKm: [140, 210],
+  },
+  {
+    id: "walkers-haute-route",
+    label: "沃克高路线（夏慕尼—策马特）",
+    names: ["Walker's Haute Route", "Haute Route", "Chamonix Zermatt"],
+    bbox: [45.8, 6.5, 46.3, 8.0],
+    expectKm: [150, 230],
+  },
+  {
+    id: "west-highland-way",
+    label: "西高地之路",
+    names: ["West Highland Way"],
+    bbox: [55.85, -5.05, 57.05, -4.2],
+    expectKm: [130, 180],
+  },
+  {
+    id: "coast-to-coast-walk",
+    label: "海岸到海岸（Wainwright）",
+    names: ["Coast to Coast Walk", "Coast to Coast Path", "Wainwright"],
+    bbox: [54.2, -3.7, 54.8, -0.55],
+    expectKm: [250, 360],
+  },
+  {
+    id: "rota-vicentina",
+    label: "维森蒂娜路线",
+    names: ["Rota Vicentina", "Historical Way", "Fishermen's Trail"],
+    bbox: [36.95, -9.05, 38.1, -8.55],
+    expectKm: [150, 320],
+  },
+  {
+    id: "camino-portugues",
+    label: "葡萄牙朝圣之路",
+    names: ["Camino Portugu", "Caminho Portugu", "Portuguese Way"],
+    bbox: [39.9, -8.95, 42.95, -8.0],
+    expectKm: [200, 320],
+  },
+
+  /* ── 阿尔卑斯 / 北欧 / 东欧 ── */
+  {
+    id: "alta-via-1",
+    label: "多洛米蒂 Alta Via 1",
+    names: ["Alta Via 1", "Alta Via n. 1", "Dolomiti Alta Via"],
+    bbox: [46.2, 11.55, 46.85, 12.45],
+    expectKm: [80, 160],
+  },
+  {
+    id: "kungsleden",
+    label: "国王之路 Kungsleden",
+    names: ["Kungsleden", "King's Trail"],
+    bbox: [65.5, 14.5, 68.6, 20.5],
+    expectKm: [90, 520],
+  },
+  {
+    id: "laugavegur",
+    label: "劳加维格步道",
+    names: ["Laugavegur", "Laugavegurinn"],
+    bbox: [63.85, -19.75, 64.25, -18.85],
+    expectKm: [40, 85],
+  },
+  {
+    id: "julian-alps-trail",
+    label: "朱利安阿尔卑斯步道",
+    names: ["Julian Alps Trail", "Julische Alpen", "Pot slovensko"],
+    bbox: [46.25, 13.35, 46.65, 13.95],
+    expectKm: [60, 320],
+  },
+  {
+    id: "peaks-of-the-balkans",
+    label: "巴尔干之巅步道",
+    names: ["Peaks of the Balkans"],
+    bbox: [42.15, 19.55, 42.75, 20.35],
+    expectKm: [140, 240],
+  },
+  {
+    id: "fagaras-ridge",
+    label: "弗格拉什山脊",
+    names: ["Fagaras", "Făgăraș", "Fogarasi"],
+    bbox: [45.35, 24.2, 45.85, 25.0],
+    expectKm: [55, 120],
+  },
+
+  /* ── 北美 ── */
+  {
+    id: "long-trail",
+    label: "佛蒙特长径",
+    names: ["Long Trail"],
+    bbox: [42.55, -73.35, 45.05, -72.35],
+    expectKm: [350, 520],
+  },
+  {
+    id: "tahoe-rim-trail",
+    label: "太浩湖环湖步道",
+    names: ["Tahoe Rim Trail"],
+    bbox: [38.65, -120.35, 39.35, -119.65],
+    expectKm: [220, 320],
+  },
+  {
+    id: "timberline-trail",
+    label: "木线步道（胡德山）",
+    names: ["Timberline Trail"],
+    bbox: [45.3, -121.85, 45.5, -121.55],
+    expectKm: [50, 85],
+  },
+  {
+    id: "kalalau-trail",
+    label: "卡拉劳步道",
+    names: ["Kalalau Trail"],
+    bbox: [22.1, -159.75, 22.25, -159.45],
+    expectKm: [12, 30],
+  },
+  {
+    id: "west-coast-trail",
+    label: "西海岸步道",
+    names: ["West Coast Trail"],
+    bbox: [48.45, -125.35, 48.95, -124.55],
+    expectKm: [60, 95],
+  },
+  {
+    id: "maroon-bells-four-pass-loop",
+    label: "褐铃山四垭口环线",
+    names: ["Four Pass Loop", "Maroon Bells", "Four Pass"],
+    bbox: [38.95, -107.05, 39.25, -106.75],
+    expectKm: [35, 60],
+  },
+
+  /* ── 亚洲 ── */
+  {
+    id: "nakasendo",
+    label: "中山道（马笼—妻笼）",
+    names: ["Nakasendo", "中山道"],
+    bbox: [35.3, 137.3, 35.75, 137.9],
+    expectKm: [5, 560],
+  },
+  {
+    id: "fuji-yoshida-trail",
+    label: "富士山吉田路线",
+    names: ["Yoshida", "吉田"],
+    bbox: [35.3, 138.6, 35.5, 138.85],
+    expectKm: [8, 30],
+  },
+  {
+    id: "yushan-main-peak",
+    label: "玉山主峰",
+    names: ["Yushan", "玉山"],
+    bbox: [23.4, 120.85, 23.55, 121.0],
+    expectKm: [8, 30],
+  },
+  {
+    id: "jeju-olle-trail",
+    label: "济州偶来小路",
+    names: ["Jeju Olle", "Olle Trail", "올레"],
+    bbox: [33.1, 126.1, 33.65, 127.0],
+    expectKm: [100, 520],
+  },
+  {
+    id: "mount-kinabalu",
+    label: "京那巴鲁山",
+    names: ["Kinabalu"],
+    bbox: [5.95, 116.5, 6.2, 116.85],
+    expectKm: [6, 25],
+  },
+  {
+    id: "mount-rinjani",
+    label: "林贾尼火山",
+    names: ["Rinjani"],
+    bbox: [-8.55, 116.35, -8.2, 116.65],
+    expectKm: [15, 45],
+  },
+
+  /* ── 大洋洲 / 非洲 / 拉美 ── */
+  {
+    id: "milford-track",
+    label: "米尔福德步道",
+    names: ["Milford Track"],
+    bbox: [-45.05, 167.6, -44.55, 168.25],
+    expectKm: [45, 70],
+  },
+  {
+    id: "overland-track",
+    label: "陆上步道",
+    names: ["Overland Track"],
+    bbox: [-42.15, 145.75, -41.55, 146.15],
+    expectKm: [55, 90],
+  },
+  {
+    id: "larapinta-trail",
+    label: "拉拉平塔步道",
+    names: ["Larapinta Trail", "Larapinta"],
+    bbox: [-24.6, 130.8, -23.1, 134.0],
+    expectKm: [150, 280],
+  },
+  {
+    id: "kilimanjaro-machame",
+    label: "乞力马扎罗 Machame 线",
+    names: ["Machame"],
+    bbox: [-3.35, 37.3, -2.95, 37.65],
+    expectKm: [50, 90],
+  },
+  {
+    id: "mount-toubkal",
+    label: "图卜卡勒山",
+    names: ["Toubkal", "Tubkal"],
+    bbox: [30.85, -8.05, 31.25, -7.75],
+    expectKm: [20, 60],
+  },
+  {
+    id: "laguna-de-los-tres",
+    label: "三湖步道（菲茨罗伊）",
+    names: ["Laguna de los Tres", "Laguna de Los Tres", "Fitz Roy"],
+    bbox: [-49.4, -73.1, -49.2, -72.75],
+    expectKm: [18, 50],
+  },
 ];
 
 /* ──────────────────────  Overpass  ────────────────────── */
@@ -429,7 +661,7 @@ async function evaluate(c: Candidate, rel: Found): Promise<Verdict> {
 }
 
 async function main() {
-  const list = ONLY ? CANDIDATES.filter((c) => c.id.includes(ONLY)) : CANDIDATES;
+  const list = ONLY ? CANDIDATES.filter((c) => ONLY.some((o) => c.id.includes(o))) : CANDIDATES;
   console.log(`\n候选 ${list.length} 条世界热门线路\n`);
 
   const out: Verdict[] = [];
