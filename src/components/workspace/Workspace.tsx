@@ -10,6 +10,7 @@ import { Logo } from "@/components/Logo";
 import { SiteFooter } from "@/components/SiteFooter";
 import { GearPanel } from "@/components/workspace/GearPanel";
 import { MapPane, type BaseLayer } from "@/components/workspace/MapPane";
+import { PhotoStrip } from "@/components/workspace/PhotoStrip";
 import { ProfilePane } from "@/components/workspace/ProfilePane";
 import { buildMilestones, buildTrackProfile } from "@/lib/trackmath";
 import type { Route } from "@/lib/schema";
@@ -223,6 +224,12 @@ export function Workspace({
         <div className="space-y-3 p-3 xl:min-h-0 xl:flex-1 xl:overflow-y-auto">
           {riskSlot}
           {kpiSlot}
+
+          {/* 实景照片：放在 KPI 之后、逐日分段之前。
+              做计划的人先看数字（多远、多高、几天），紧接着想确认
+              「这条线到底长什么样」——风景是决定去不去的直接依据，
+              但不能盖过准入判定，所以不放在整栏最顶上。 */}
+          <PhotoStrip photos={route.photos} />
 
           {/* §3.1 逐日分段矩阵 */}
           <section>

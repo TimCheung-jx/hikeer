@@ -438,6 +438,32 @@ export const CampSchema = z.object({
   hasLodge: z.boolean().nullable(),
 });
 
+/**
+ * 实景照片（采集自 Wikimedia Commons）。
+ *
+ * **为什么 author / license / pageUrl 是必填**：Commons 上绝大多数图是 CC 授权，
+ * 「署名」是使用条件而不是礼貌。只存图片 URL 不存作者和许可，等于把许可条款
+ * 丢掉 —— 图一旦在 Commons 上被改名或删除，这几项就再也补不回来了。
+ * 界面上每张图都挂着「作者 · 许可 · 原页」，既是合规，也符合本项目
+ * 「每条信息都能追溯」的规矩。
+ */
+export const PhotoSchema = z.object({
+  /** 文件页标题（已去掉 "File:" 前缀），用作 alt 与简短说明 */
+  title: z.string().min(1),
+  /** 展示用缩略图（800px 宽），直接给 <img src> */
+  thumbUrl: z.string().url(),
+  /** 原图文件页：点进去可以看到完整许可、作者与历史版本 */
+  pageUrl: z.string().url(),
+  /** 作者署名。Commons 上少数图确实没填作者，此时 null，不编一个 */
+  author: z.string().nullable(),
+  /** 许可协议简称，如 "CC BY-SA 4.0"、"Public domain" */
+  license: z.string().min(1),
+  /** 许可协议原文链接，合规展示时应可点 */
+  licenseUrl: z.string().url().nullable(),
+  /** 采集日期。Commons 上的文件会被替换/删除，记下采到的时间便于日后复核 */
+  fetchedAt: IsoDateSchema,
+});
+
 /* ────────────────────────  主 schema：一条路线  ──────────────────────── */
 
 export const RouteSchema = z.object({
@@ -620,6 +646,14 @@ export const RouteSchema = z.object({
     /** 标记为待核实，卡片上会显示 ⚑ */
     needsReview: z.boolean().default(false),
   }),
+
+  /* ── J. 实景照片（独立采集，允许为空） ────────────────────── */
+  /**
+   * 由 `scripts/collect-photos.ts` 从 Wikimedia Commons 采集。
+   * 空数组表示这条路线还没采到可用的实景图 —— 界面会不显示入口，
+   * 而不是显示一个空画廊。
+   */
+  photos: z.array(PhotoSchema).default([]),
 })
   /*
     ── 交叉校验：准入状态的依据必须真的在 sources 里 ──
@@ -648,6 +682,7 @@ export const RouteSchema = z.object({
 export type Route = z.infer<typeof RouteSchema>;
 export type AltitudeDay = z.infer<typeof AltitudeDaySchema>;
 export type Camp = z.infer<typeof CampSchema>;
+export type Photo = z.infer<typeof PhotoSchema>;
 export type Source = z.infer<typeof SourceSchema>;
 export type RegionGroup = z.infer<typeof RegionGroupSchema>;
 export type Confidence = z.infer<typeof ConfidenceSchema>;
