@@ -241,16 +241,36 @@ function Landing({ allRoutes, sp }: { allRoutes: Route[]; sp: SearchParams }) {
   const regionsCovered = new Set(allRoutes.map((r) => r.location.regionGroup)).size;
 
   /*
-    落地页的建议必须**优先给现在能去的线**。
+    落地页的快捷入口。
+    ================
 
-    原先这四条是雨崩 / 冈仁波齐 / 贡嘎 / 虎跳峡 —— 其中三条当前不是「正常开放」。
-    用户点进去第一眼看到「不可进入」，会以为整个库都是这个样子；
-    而这恰好是他要求扩库的原因（"很多路线都是官方禁止进入"）。
-    所以改成 3 条开放 + 1 条经典高原线，兼顾"现在能去"和"这个产品原本擅长什么"。
+    ── 为什么用 id 而不是名字 ——
+    这里原来是 `["麦理浩径", "古蜀道", "武功山", "冈仁波齐"].map(name => find(r => r.name.includes(name)))`。
+    路线库从 15 条扩到 104 条的过程中，「古蜀道」和「武功山」因为采不到可信轨迹被下架，
+    于是这两个 chip **静默消失**了 —— 名字匹配不上就 filter 掉，不报错、不留痕，
+    首屏只剩两个入口，看起来像设计如此。改成按 id 取，下架一条就会当场变成 undefined，
+    在类型上就能发现。
+
+    ── 为什么是这几条 ——
+    首屏这几颗 chip 是用户对「这个库有多大」的第一印象。
+    之前全是国内线，会让人以为这是个川西专项工具；现在按**国家/地区分散**取：
+    法国–意大利–瑞士（环勃朗峰）、西班牙（朝圣之路）、日本（熊野古道）、
+    尼泊尔（EBC）、智利（百内 W 线）、香港（麦理浩径），最后留一条冈仁波齐
+    —— 它是这个站最早的那条线，也是「判定为临时闭园」这件事最该被看见的地方。
   */
-  const samples = ["麦理浩径", "古蜀道", "武功山", "冈仁波齐"]
-    .map((name) => allRoutes.find((r) => r.name.includes(name)))
-    .filter((r): r is Route => Boolean(r));
+  const SAMPLE_CHIPS: { id: string; label: string }[] = [
+    { id: "tour-du-mont-blanc", label: "环勃朗峰" },
+    { id: "camino-frances", label: "朝圣之路" },
+    { id: "kumano-kodo-nakahechi", label: "熊野古道" },
+    { id: "everest-base-camp", label: "EBC" },
+    { id: "torres-del-paine-w", label: "百内 W 线" },
+    { id: "maclehose-trail", label: "麦理浩径" },
+    { id: "kailash-kora", label: "冈仁波齐" },
+  ];
+  const samples = SAMPLE_CHIPS.flatMap(({ id, label }) => {
+    const r = allRoutes.find((x) => x.id === id);
+    return r ? [{ route: r, label }] : [];
+  });
 
   // 信任徽章已移除（用户反馈"像开发说明"），这两个统计量随之不再需要
 
@@ -283,13 +303,14 @@ function Landing({ allRoutes, sp }: { allRoutes: Route[]; sp: SearchParams }) {
 
         {/* 建议：空输入框对不知道怎么用的人是一堵墙 */}
         <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
-          {samples.map((r) => (
+          {samples.map(({ route, label }) => (
             <a
-              key={r.id}
-              href={`/?q=${encodeURIComponent(r.name.slice(0, 4))}`}
+              key={route.id}
+              href={`/?q=${encodeURIComponent(route.name)}`}
+              title={route.name}
               className="rounded-full border border-line bg-card px-3 py-1.5 text-[12.5px] text-ink-soft transition hover:border-ink-faint/40 hover:text-ink"
             >
-              {r.name}
+              {label}
             </a>
           ))}
         </div>
