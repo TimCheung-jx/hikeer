@@ -59,16 +59,18 @@ export default function AboutPage() {
         <h1 className="mt-3 text-[28px] font-bold tracking-tight text-ink">关于 hikeer</h1>
 
         <p className="mt-5 text-[14.5px] leading-[1.9] text-ink-soft">
-          高原徒步最难的一步，往往不是走路，而是出发前那几天：
-          <span className="text-ink">这条线现在到底能不能进？要不要办证？几月开始封山？</span>
-          {" "}答案散在县政府公告、景区公众号、十年游记、别人的 GPX 里，
-          而且互相矛盾 —— 有的说封到 4 月底，有的说 3 月就开了。
+          徒步最难的一步，往往不是走路，而是出发前那几天：
+          <span className="text-ink">
+            这条线现在到底能不能进？要不要提前预约或办证？几月会因为封山、消防期或季风关掉？
+          </span>
+          {" "}答案散在官方公告、景区通知、十年前的游记、别人给的 GPX 里，
+          而且互相矛盾 —— 同一条线，有人写封到 4 月底，有人说 3 月就开了。
         </p>
         <p className="mt-4 text-[14.5px] leading-[1.9] text-ink-soft">
           hikeer 想做的事只有一件：把这些碎片整理成能直接回答上面那几个问题的样子，
           并且<span className="text-ink">每个答案都留着出处</span>。
           点进任意一条路线，你看到的不是一篇介绍，是一份可以核对的判定：
-          总里程多少、第几天翻哪个垭口、现在是什么状态、依据是哪条公告、什么时候核实的。
+          总里程多少、每天走到哪、现在是什么状态、依据是哪条公告、什么时候核实的。
         </p>
 
         <section className="mt-12">
@@ -88,7 +90,7 @@ export default function AboutPage() {
               </div>
             </div>
             <p className="mt-4 text-[13.5px] leading-[1.9] text-ink-soft">
-              自己走高原线的这几年，最耗时间的从来不是体能训练，而是行前反复查「到底能不能走」。
+              这些年自己出去走线，最耗时间的从来不是体能训练，而是行前反复查「到底能不能走」。
               查到的信息要么过期、要么没有出处、要么把「我不知道」写成了「可以走」。
               这个项目就是从这个具体的麻烦里长出来的：
               <span className="text-ink">先给自己做一个顺手的工具，再把它开放出来</span>。

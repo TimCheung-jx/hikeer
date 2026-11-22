@@ -215,15 +215,19 @@ export function riskIndicators(days: AdjustedDay[], altM: number): Risk[] {
         : { key: "snow", label: "降雪 / 能见度", level: "ok", detail: "预报期内无明显降雪信号" },
   );
 
-  /* 大风 —— 垭口的大风会让"能走"变成"走不动" */
+  /*
+   * 大风 —— 山脊、垭口、海岬这类**暴露路段**的大风会让「能走」变成「走不动」。
+   * 标签不写「垭口」：库里已经有麦理浩径这种最高点不到 1000 米的沿海线，
+   * 对它说「垭口段可能无法通过」是在描述一条它没有的地形。
+   */
   risks.push(
     maxWind >= 60
-      ? { key: "wind", label: "大风 / 垭口", level: "critical", detail: `最大风速 ${Math.round(maxWind)} km/h，垭口段可能无法通过` }
+      ? { key: "wind", label: "大风", level: "critical", detail: `最大风速 ${Math.round(maxWind)} km/h，暴露路段可能无法通过` }
       : maxWind >= 40
-        ? { key: "wind", label: "大风 / 垭口", level: "high", detail: `最大风速 ${Math.round(maxWind)} km/h，垭口段行进困难` }
+        ? { key: "wind", label: "大风", level: "high", detail: `最大风速 ${Math.round(maxWind)} km/h，暴露路段行进困难` }
         : maxWind >= 25
-          ? { key: "wind", label: "大风 / 垭口", level: "watch", detail: `最大风速 ${Math.round(maxWind)} km/h` }
-          : { key: "wind", label: "大风 / 垭口", level: "ok", detail: `最大风速 ${Math.round(maxWind)} km/h` },
+          ? { key: "wind", label: "大风", level: "watch", detail: `最大风速 ${Math.round(maxWind)} km/h` }
+          : { key: "wind", label: "大风", level: "ok", detail: `最大风速 ${Math.round(maxWind)} km/h` },
   );
 
   void altM;
