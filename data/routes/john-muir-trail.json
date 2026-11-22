@@ -2684,7 +2684,51 @@
     "driveHoursFromCity": null,
     "selfDriveOk": null,
     "charterNeeded": null,
-    "note": "北端：YARTS Highway 120 East 从 Mammoth Lakes 到 Yosemite Valley；南端：Eastern Sierra Transit 从 Lone Pine 到 Mammoth Lakes。Whitney Portal 与 Yosemite 之间无公共交通。 依据 NPS JMT 页：“There is no public transportation available between Whitney Portal and Yosemite, the southern and northern terminuses of the John Muir Trail. However, Eastern Sierra Transit provides bus service from Lone Pine… to Mammoth Lakes.…"
+    "note": "北端：YARTS Highway 120 East 从 Mammoth Lakes 到 Yosemite Valley；南端：Eastern Sierra Transit 从 Lone Pine 到 Mammoth Lakes。Whitney Portal 与 Yosemite 之间无公共交通。 依据 NPS JMT 页：“There is no public transportation available between Whitney Portal and Yosemite, the southern and northern terminuses of the John Muir Trail. However, Eastern Sierra Transit provides bus service from Lone Pine… to Mammoth Lakes.…",
+    "lodging": [
+      {
+        "name": "Upper Pines Campground",
+        "kind": "营地",
+        "distanceKm": 0.6,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/227298735"
+      },
+      {
+        "name": "Lower Pines Campground",
+        "kind": "营地",
+        "distanceKm": 1.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/227298729"
+      },
+      {
+        "name": "Lounge",
+        "kind": "山屋",
+        "distanceKm": 1.3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/164026484"
+      },
+      {
+        "name": "Trail Camp",
+        "kind": "营地",
+        "distanceKm": 2.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/5222012787"
+      },
+      {
+        "name": "Outpost Camp",
+        "kind": "营地",
+        "distanceKm": 3.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/5246077407"
+      },
+      {
+        "name": "Mount Whitney Trailhead Campground",
+        "kind": "营地",
+        "distanceKm": 4.8,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/7624368497"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

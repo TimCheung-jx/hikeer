@@ -667,7 +667,37 @@
     "driveHoursFromCity": 2.5,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "从龙目机场或Mataram乘车至Sembalun约2.5–3小时；Senaru方向约2.5小时。登山组织者通常含接送。"
+    "note": "从龙目机场或Mataram乘车至Sembalun约2.5–3小时；Senaru方向约2.5小时。登山组织者通常含接送。",
+    "lodging": [
+      {
+        "name": "Pondek bale bayan",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/5728134021"
+      },
+      {
+        "name": "Bukit Senaru Homestay",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/1132703985"
+      },
+      {
+        "name": "sembalun lodge",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/4330437789"
+      },
+      {
+        "name": "Sasag mentagi homestay",
+        "kind": "青旅",
+        "distanceKm": 0.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/5554433025"
+      }
+    ]
   },
   "logistics": {
     "camps": [

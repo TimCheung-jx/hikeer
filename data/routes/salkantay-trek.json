@@ -1364,7 +1364,44 @@
     "driveHoursFromCity": 3,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Cusco→Mollepata 约 3 h（90 km）；返程 Aguas Calientes→Cusco 火车 3.5–4 h（或 Hidroeléctrica 转巴士）。"
+    "note": "Cusco→Mollepata 约 3 h（90 km）；返程 Aguas Calientes→Cusco 火车 3.5–4 h（或 Hidroeléctrica 转巴士）。",
+    "lodging": [
+      {
+        "name": "KB Adventures Glass Cabins",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/11732327156"
+      },
+      {
+        "name": "Soraypampa",
+        "kind": "营地",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/4206119089"
+      },
+      {
+        "name": "Hostel Humantay",
+        "kind": "青旅",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/9859143017"
+      },
+      {
+        "name": "Llactapata Lodge",
+        "kind": "客栈/民宿",
+        "distanceKm": 2.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/7103663716"
+      },
+      {
+        "name": "Llactapata Camping",
+        "kind": "营地",
+        "distanceKm": 2.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/2328776552"
+      }
+    ]
   },
   "logistics": {
     "camps": [

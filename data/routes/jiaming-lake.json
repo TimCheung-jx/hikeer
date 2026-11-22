@@ -1688,7 +1688,37 @@
     "driveHoursFromCity": 3,
     "selfDriveOk": true,
     "charterNeeded": true,
-    "note": "南橫公路台20線154.5K向陽國家森林遊樂區，無大眾運輸，須自駕或租車。西段（梅山—天池—向陽）週二、四不開放，須14:00前完成通行，洽甲仙工務段07-6751014；東段洽關山工務段089-811024。"
+    "note": "南橫公路台20線154.5K向陽國家森林遊樂區，無大眾運輸，須自駕或租車。西段（梅山—天池—向陽）週二、四不開放，須14:00前完成通行，洽甲仙工務段07-6751014；東段洽關山工務段089-811024。",
+    "lodging": [
+      {
+        "name": "向陽營地",
+        "kind": "营地",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/409799835"
+      },
+      {
+        "name": "向陽山屋",
+        "kind": "山屋",
+        "distanceKm": 1.6,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/218954505"
+      },
+      {
+        "name": "足球場營地",
+        "kind": "营地",
+        "distanceKm": 3.9,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/10587733405"
+      },
+      {
+        "name": "嘉明湖避難山屋",
+        "kind": "山屋",
+        "distanceKm": 4.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/218954506"
+      }
+    ]
   },
   "logistics": {
     "camps": [

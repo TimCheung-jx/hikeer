@@ -3572,7 +3572,37 @@
     "driveHoursFromCity": 0.25,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "起点 Wallsend 有 Tyne and Wear Metro（Wallsend 站）；终点 Bowness-on-Solway 需从 Carlisle 乘 93 路巴士（班次少）。中段 Haltwhistle、Hexham 有火车站。"
+    "note": "起点 Wallsend 有 Tyne and Wear Metro（Wallsend 站）；终点 Bowness-on-Solway 需从 Carlisle 乘 93 路巴士（班次少）。中段 Haltwhistle、Hexham 有火车站。",
+    "lodging": [
+      {
+        "name": "Wallsend Guest House & Glamping Pods",
+        "kind": "客栈/民宿",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/10748233144"
+      },
+      {
+        "name": "Corner House Hotel",
+        "kind": "酒店",
+        "distanceKm": 5,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/1475403314"
+      },
+      {
+        "name": "River View Cottages",
+        "kind": "客栈/民宿",
+        "distanceKm": 5,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/1567438965"
+      },
+      {
+        "name": "The Bush Inn",
+        "kind": "营地",
+        "distanceKm": 5.6,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/13026701761"
+      }
+    ]
   },
   "logistics": {
     "camps": [

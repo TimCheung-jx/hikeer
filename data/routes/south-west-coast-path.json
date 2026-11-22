@@ -3885,7 +3885,37 @@
     "driveHoursFromCity": 1,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Minehead 有 First Bus 28 路连接 Taunton（含火车站）；终点 South Haven Point 需从 Poole 乘渡轮/巴士接驳。沿线城镇密集，可分段乘火车（Exeter、Plymouth、Penzance、Truro）。"
+    "note": "Minehead 有 First Bus 28 路连接 Taunton（含火车站）；终点 South Haven Point 需从 Poole 乘渡轮/巴士接驳。沿线城镇密集，可分段乘火车（Exeter、Plymouth、Penzance、Truro）。",
+    "lodging": [
+      {
+        "name": "Eyre Court Hotel",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/471627894"
+      },
+      {
+        "name": "Pebbles",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/11468887367"
+      },
+      {
+        "name": "Beach Hotel",
+        "kind": "酒店",
+        "distanceKm": 0.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/5685500498"
+      },
+      {
+        "name": "Candlelight B and B",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/5712944612"
+      }
+    ]
   },
   "logistics": {
     "camps": [

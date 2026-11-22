@@ -2506,7 +2506,51 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "JNTO：名古屋乘 JR 中央本线至中津川约50分钟，转巴士约25分钟到马笼宿；妻笼宿可乘巴士至 JR 南木曾站。自驾可停马笼宿或妻笼宿停车场，两地间乘巴士返回取车。"
+    "note": "JNTO：名古屋乘 JR 中央本线至中津川约50分钟，转巴士约25分钟到马笼宿；妻笼宿可乘巴士至 JR 南木曾站。自驾可停马笼宿或妻笼宿停车场，两地间乘巴士返回取车。",
+    "lodging": [
+      {
+        "name": "馬籠茶屋",
+        "kind": "酒店",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/4072238504"
+      },
+      {
+        "name": "Fujioto",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/3696729115"
+      },
+      {
+        "name": "万福庵 永昌寺",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/6631665953"
+      },
+      {
+        "name": "Maruya",
+        "kind": "酒店",
+        "distanceKm": 1.4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/4072221722"
+      },
+      {
+        "name": "つたむらや",
+        "kind": "客栈/民宿",
+        "distanceKm": 1.5,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/13011529211"
+      },
+      {
+        "name": "ほしとせせらぎのぐらんぴんぐ（クアリゾート湯舟沢）",
+        "kind": "营地",
+        "distanceKm": 2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/14287123142"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

@@ -3832,7 +3832,23 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "南北端相距约 4 小时车程，多数人安排两端接驳。南端可经 US-7 至 Williamstown 一带，北端经 VT-242/VT-118 至 Journey's End；沿途公路交叉口多，便于分段进出。"
+    "note": "南北端相距约 4 小时车程，多数人安排两端接驳。南端可经 US-7 至 Williamstown 一带，北端经 VT-242/VT-118 至 Journey's End；沿途公路交叉口多，便于分段进出。",
+    "lodging": [
+      {
+        "name": "Old Seth Warner Shelter Site",
+        "kind": "营地",
+        "distanceKm": 3.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/419229746"
+      },
+      {
+        "name": "Maplewoods Campground",
+        "kind": "营地",
+        "distanceKm": 5.5,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/1108835422"
+      }
+    ]
   },
   "logistics": {
     "camps": [

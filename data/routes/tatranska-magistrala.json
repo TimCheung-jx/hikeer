@@ -1855,7 +1855,37 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "起点 Ždiar 有巴士；终点 Podbanské 有巴士与停车场；中途 Štrbské Pleso、Starý Smokovec 为 TEŽ 齿轨铁路车站，可随时下撤或补给。"
+    "note": "起点 Ždiar 有巴士；终点 Podbanské 有巴士与停车场；中途 Štrbské Pleso、Starý Smokovec 为 TEŽ 齿轨铁路车站，可随时下撤或补给。",
+    "lodging": [
+      {
+        "name": "Nebeski",
+        "kind": "客栈/民宿",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/138101139"
+      },
+      {
+        "name": "Tristárska",
+        "kind": "客栈/民宿",
+        "distanceKm": 1.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/8872840826"
+      },
+      {
+        "name": "Privat Monka",
+        "kind": "客栈/民宿",
+        "distanceKm": 3.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/12186226851"
+      },
+      {
+        "name": "Chata Lipták",
+        "kind": "青旅",
+        "distanceKm": 3.8,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/7029697141"
+      }
+    ]
   },
   "logistics": {
     "camps": [

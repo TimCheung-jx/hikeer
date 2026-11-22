@@ -3724,7 +3724,37 @@
     "driveHoursFromCity": null,
     "selfDriveOk": null,
     "charterNeeded": null,
-    "note": "出自 Saint-Jean-Pied-de-Port 旅游局“Comment venir ?”页：“Gare SNCF de Saint-Jean-Pied-de-Port : Liaisons quotidiennes avec la gare de Bayonne”；“Toute l'année, un service de navettes de bus assurant la liaison Saint-Palais/Saint-Jean-Pied-de-Port/Saint-Etienne-de-Baïgorry est proposé par la société Hiruak Bat.”。机场写作“Aéroport international de Bayonne-Anglet-Biarritz”，每日直飞巴黎、里昂、Clermont-Ferrand、伦敦；…"
+    "note": "出自 Saint-Jean-Pied-de-Port 旅游局“Comment venir ?”页：“Gare SNCF de Saint-Jean-Pied-de-Port : Liaisons quotidiennes avec la gare de Bayonne”；“Toute l'année, un service de navettes de bus assurant la liaison Saint-Palais/Saint-Jean-Pied-de-Port/Saint-Etienne-de-Baïgorry est proposé par la société Hiruak Bat.”。机场写作“Aéroport international de Bayonne-Anglet-Biarritz”，每日直飞巴黎、里昂、Clermont-Ferrand、伦敦；…",
+    "lodging": [
+      {
+        "name": "Ultreïa",
+        "kind": "青旅",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/5209321426"
+      },
+      {
+        "name": "Inferniño",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/543787975"
+      },
+      {
+        "name": "Parador Hostal dos Reis Católicos",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/relation/206772"
+      },
+      {
+        "name": "Libredón",
+        "kind": "青旅",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/4225706401"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

@@ -3534,7 +3534,44 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "两端均有铁路与机场；Tui 与 Valença 之间可步行过国际桥。车程未公布。"
+    "note": "两端均有铁路与机场；Tui 与 Valença 之间可步行过国际桥。车程未公布。",
+    "lodging": [
+      {
+        "name": "Pestana Rua Augusta",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/12075681086"
+      },
+      {
+        "name": "A Casa da Torre Branca",
+        "kind": "酒店",
+        "distanceKm": 1.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/1105320947"
+      },
+      {
+        "name": "Hotel Santiago Plaza Affiliated By Meliá",
+        "kind": "酒店",
+        "distanceKm": 1.9,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/192530360"
+      },
+      {
+        "name": "Albergue do Seminario Menor da Asunción",
+        "kind": "青旅",
+        "distanceKm": 2.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/766498721"
+      },
+      {
+        "name": "Pensión Hostal Casa San Nicolás",
+        "kind": "客栈/民宿",
+        "distanceKm": 2.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/13931430878"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

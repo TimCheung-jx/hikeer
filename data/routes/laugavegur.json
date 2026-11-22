@@ -694,7 +694,37 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "无公共交通直达：夏季有从 Reykjavík 出发的高地巴士，Landmannalaugar 需经 F208 等碎石路，必须 4x4；Þórsmörk 端同样只能巴士或包车。车程未核实。"
+    "note": "无公共交通直达：夏季有从 Reykjavík 出发的高地巴士，Landmannalaugar 需经 F208 等碎石路，必须 4x4；Þórsmörk 端同样只能巴士或包车。车程未核实。",
+    "lodging": [
+      {
+        "name": "Landmannalaugar",
+        "kind": "山屋",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/380414047"
+      },
+      {
+        "name": "Þórsmörk Langidalur",
+        "kind": "营地",
+        "distanceKm": 0.4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/839648785"
+      },
+      {
+        "name": "Skagfjörðsskáli",
+        "kind": "山屋",
+        "distanceKm": 0.5,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/27099829"
+      },
+      {
+        "name": "Camping Volcano Huts",
+        "kind": "营地",
+        "distanceKm": 1.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/477368841"
+      }
+    ]
   },
   "logistics": {
     "camps": [

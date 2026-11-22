@@ -2327,7 +2327,44 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Milngavie 有铁路；Fort William 有 ScotRail 与长途巴士，两端可公共交通进出。车程官网未公布。"
+    "note": "Milngavie 有铁路；Fort William 有 ScotRail 与长途巴士，两端可公共交通进出。车程官网未公布。",
+    "lodging": [
+      {
+        "name": "Tailrace Inn",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/905998529"
+      },
+      {
+        "name": "The Lomond",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/12156718065"
+      },
+      {
+        "name": "Allt Na Leven",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/12830442398"
+      },
+      {
+        "name": "Kinlochleven Aire Site",
+        "kind": "营地",
+        "distanceKm": 0.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/1385919965"
+      },
+      {
+        "name": "Best Foot Forward",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.6,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/443593726"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

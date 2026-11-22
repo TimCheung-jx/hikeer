@@ -1697,7 +1697,23 @@
     "driveHoursFromCity": 1.5,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Marrakech→Imlil 约 75 km、1.5 小时（shared taxi 75–90 分钟）；Imlil 有向导、骡队与装备租赁。"
+    "note": "Marrakech→Imlil 约 75 km、1.5 小时（shared taxi 75–90 分钟）；Imlil 有向导、骡队与装备租赁。",
+    "lodging": [
+      {
+        "name": "Hotel Solei Imlil",
+        "kind": "酒店",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/4314487289"
+      },
+      {
+        "name": "Annexe Les Mouflons",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/13662758301"
+      }
+    ]
   },
   "logistics": {
     "camps": [

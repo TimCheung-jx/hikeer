@@ -705,7 +705,8 @@
     "driveHoursFromCity": 1,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Aspen 至 Maroon Lake 约 25 分钟；夏季 8:00–17:00 私家车禁入，须预约停车或从 Aspen Highlands 乘接驳车。Denver 自驾约 3.5–4 小时。"
+    "note": "Aspen 至 Maroon Lake 约 25 分钟；夏季 8:00–17:00 私家车禁入，须预约停车或从 Aspen Highlands 乘接驳车。Denver 自驾约 3.5–4 小时。",
+    "lodging": []
   },
   "logistics": {
     "camps": [

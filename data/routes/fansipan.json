@@ -2462,7 +2462,51 @@
     "driveHoursFromCity": 5,
     "selfDriveOk": false,
     "charterNeeded": true,
-    "note": "하노이에서 사파까지 차로 약 5시간. 사파 시내→케이블카역은 Muong Hoa 산악열차로 6분. 케이블카는 6,292.5m로 기네스 최장 3선식, 두 역 고저차 1,368.93m."
+    "note": "하노이에서 사파까지 차로 약 5시간. 사파 시내→케이블카역은 Muong Hoa 산악열차로 6분. 케이블카는 6,292.5m로 기네스 최장 3선식, 두 역 고저차 1,368.93m.",
+    "lodging": [
+      {
+        "name": "Sin Chai Ecolodge",
+        "kind": "酒店",
+        "distanceKm": 0.4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/12757194905"
+      },
+      {
+        "name": "The Warm Sapa",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.7,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/7171966548"
+      },
+      {
+        "name": "Chapi Homestay",
+        "kind": "青旅",
+        "distanceKm": 0.9,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/741352659"
+      },
+      {
+        "name": "Homestay Ha Lu",
+        "kind": "酒店",
+        "distanceKm": 3.5,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/13086714074"
+      },
+      {
+        "name": "Nha Khach Guest House",
+        "kind": "酒店",
+        "distanceKm": 4.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/13037241616"
+      },
+      {
+        "name": "Trạm nghỉ chân Phan Xi Păng",
+        "kind": "山屋",
+        "distanceKm": 4.5,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/5153580825"
+      }
+    ]
   },
   "logistics": {
     "camps": [

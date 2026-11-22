@@ -709,7 +709,44 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": true,
-    "note": "两端相距约 4–5 小时车程，几乎所有人需要接驳：西端经 CA-198 到 Giant Forest 转 Crescent Meadow 路，东端为 Whitney Portal 路。官方未给车程小时数。"
+    "note": "两端相距约 4–5 小时车程，几乎所有人需要接驳：西端经 CA-198 到 Giant Forest 转 Crescent Meadow 路，东端为 Whitney Portal 路。官方未给车程小时数。",
+    "lodging": [
+      {
+        "name": "Bearpaw Meadow Backpackers Campground",
+        "kind": "营地",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/8728433575"
+      },
+      {
+        "name": "Lone Pine Campground",
+        "kind": "营地",
+        "distanceKm": 0.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/335361747"
+      },
+      {
+        "name": "Whitney Portal Family Campground",
+        "kind": "营地",
+        "distanceKm": 4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/335361784"
+      },
+      {
+        "name": "Ravine Campground",
+        "kind": "营地",
+        "distanceKm": 4.7,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/7624368491"
+      },
+      {
+        "name": "Mehrten Creek",
+        "kind": "营地",
+        "distanceKm": 5.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/11168616554"
+      }
+    ]
   },
   "logistics": {
     "camps": [

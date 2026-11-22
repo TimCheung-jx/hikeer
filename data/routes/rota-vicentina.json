@@ -3183,7 +3183,44 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "官方页面只给 13 段的串联与「可双向行走」，未点名两端具体村镇；协会提供 transport 页面列接驳与行李转运。车程未公布。"
+    "note": "官方页面只给 13 段的串联与「可双向行走」，未点名两端具体村镇；协会提供 transport 页面列接驳与行李转运。车程未公布。",
+    "lodging": [
+      {
+        "name": "Mareta Beach",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/1495724941"
+      },
+      {
+        "name": "Casa da Alda",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/3106422192"
+      },
+      {
+        "name": "Residencial Os Fernandos",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/11389646316"
+      },
+      {
+        "name": "Octant Hotels Santiago",
+        "kind": "酒店",
+        "distanceKm": 0.3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/512965401"
+      },
+      {
+        "name": "Páteo dos Lobos",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.6,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/14200885906"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

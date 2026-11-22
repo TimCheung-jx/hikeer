@@ -3232,7 +3232,51 @@
     "driveHoursFromCity": 0.5,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "机场巴士或租车可达各段起点；多数路段起点与终点都有公交站，适合分段徒步。"
+    "note": "机场巴士或租车可达各段起点；多数路段起点与终点都有公交站，适合分段徒步。",
+    "lodging": [
+      {
+        "name": "해오름민박",
+        "kind": "酒店",
+        "distanceKm": 0.9,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/368729617"
+      },
+      {
+        "name": "머큐어 앰배서더 제주",
+        "kind": "酒店",
+        "distanceKm": 1.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/9265258791"
+      },
+      {
+        "name": "제주코기네",
+        "kind": "青旅",
+        "distanceKm": 1.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/469719746"
+      },
+      {
+        "name": "장수촌 전원펜션",
+        "kind": "客栈/民宿",
+        "distanceKm": 1.4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/368944984"
+      },
+      {
+        "name": "(주)오션그랜드호텔 (Ocean Grand Hotel)",
+        "kind": "酒店",
+        "distanceKm": 1.6,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/368954037"
+      },
+      {
+        "name": "나미송테마민박",
+        "kind": "酒店",
+        "distanceKm": 2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/368729595"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

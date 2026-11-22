@@ -2872,7 +2872,30 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "环线可在 Les Houches、Courmayeur、Champex、Trient 等多点进出；三国之间有大巴与火车接驳。车程官方未公布，留空。"
+    "note": "环线可在 Les Houches、Courmayeur、Champex、Trient 等多点进出；三国之间有大巴与火车接驳。车程官方未公布，留空。",
+    "lodging": [
+      {
+        "name": "Ibis",
+        "kind": "酒店",
+        "distanceKm": 0.9,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/65192522"
+      },
+      {
+        "name": "Ibis styles",
+        "kind": "青旅",
+        "distanceKm": 1.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/12567018803"
+      },
+      {
+        "name": "L'Eterlou 74",
+        "kind": "客栈/民宿",
+        "distanceKm": 1.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/12309722303"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

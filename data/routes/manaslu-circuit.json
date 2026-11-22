@@ -810,7 +810,37 @@
     "driveHoursFromCity": 9.5,
     "selfDriveOk": false,
     "charterNeeded": true,
-    "note": "加德满都—Machhakhola 约 160 km，吉普 9-10 小时，经 Dhading Besi 与 Arughat；雨季常因塌方中断。出山从 Tilije/Dharapani 包吉普回加德满都，约 8-9 小时。"
+    "note": "加德满都—Machhakhola 约 160 km，吉普 9-10 小时，经 Dhading Besi 与 Arughat；雨季常因塌方中断。出山从 Tilije/Dharapani 包吉普回加德满都，约 8-9 小时。",
+    "lodging": [
+      {
+        "name": "Tibetan Hotel",
+        "kind": "酒店",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/12839965719"
+      },
+      {
+        "name": "Himalayan View Hotel, Bhimthang, Manang",
+        "kind": "酒店",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/11884178095"
+      },
+      {
+        "name": "Sushma Hotel & Restaurant",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/10154443317"
+      },
+      {
+        "name": "mont blanc",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/2772174643"
+      }
+    ]
   },
   "logistics": {
     "camps": [

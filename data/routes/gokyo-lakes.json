@@ -740,7 +740,23 @@
     "driveHoursFromCity": null,
     "selfDriveOk": false,
     "charterNeeded": true,
-    "note": "加德满都—Lukla 只能飞（约 35 分钟，Ramechhap 季转场时需 4-5 小时车程再飞），航班极易因云取消，行程应留 1-2 天缓冲。无公路直达 Lukla。"
+    "note": "加德满都—Lukla 只能飞（约 35 分钟，Ramechhap 季转场时需 4-5 小时车程再飞），航班极易因云取消，行程应留 1-2 天缓冲。无公路直达 Lukla。",
+    "lodging": [
+      {
+        "name": "Gokyo Resort",
+        "kind": "客栈/民宿",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/1678311622"
+      },
+      {
+        "name": "Yeti Inn",
+        "kind": "客栈/民宿",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/425189331"
+      }
+    ]
   },
   "logistics": {
     "camps": [

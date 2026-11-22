@@ -2877,7 +2877,44 @@
     "driveHoursFromCity": 1,
     "selfDriveOk": false,
     "charterNeeded": true,
-    "note": "JRO→Moshi 约 45 分钟；Moshi→Machame Gate 约 1 小时。登山者通常由运营商安排接送与山门手续。"
+    "note": "JRO→Moshi 约 45 分钟；Moshi→Machame Gate 约 1 小时。登山者通常由运营商安排接送与山门手续。",
+    "lodging": [
+      {
+        "name": "Karanga Camp",
+        "kind": "营地",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/499682666"
+      },
+      {
+        "name": "Crater Camp",
+        "kind": "营地",
+        "distanceKm": 0.4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/498670438"
+      },
+      {
+        "name": "Arrow glacier camp",
+        "kind": "营地",
+        "distanceKm": 2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/9405140190"
+      },
+      {
+        "name": "Millenium Camp",
+        "kind": "营地",
+        "distanceKm": 3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/499700363"
+      },
+      {
+        "name": "Kosovo Camp",
+        "kind": "营地",
+        "distanceKm": 3.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/499687556"
+      }
+    ]
   },
   "logistics": {
     "camps": [

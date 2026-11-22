@@ -2760,7 +2760,37 @@
     "driveHoursFromCity": null,
     "selfDriveOk": null,
     "charterNeeded": null,
-    "note": "km 82 起点通常由授权旅行社用车送往 Piscacucho；km 104 短程须从 Ollantaytambo 乘火车至 Chachabamba。"
+    "note": "km 82 起点通常由授权旅行社用车送往 Piscacucho；km 104 短程须从 Ollantaytambo 乘火车至 Chachabamba。",
+    "lodging": [
+      {
+        "name": "Camping Municipal",
+        "kind": "营地",
+        "distanceKm": 0.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/46766387"
+      },
+      {
+        "name": "Inca Trail Glamping",
+        "kind": "营地",
+        "distanceKm": 0.5,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/10974220276"
+      },
+      {
+        "name": "Belmond Sanctuary Lodge",
+        "kind": "酒店",
+        "distanceKm": 0.9,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/36115454"
+      },
+      {
+        "name": "Tarayoc",
+        "kind": "营地",
+        "distanceKm": 5.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/4213222789"
+      }
+    ]
   },
   "logistics": {
     "camps": [

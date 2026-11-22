@@ -590,7 +590,44 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Skógar 位于 1 号环岛公路旁，有巴士停靠；Þórsmörk 夏季有高地巴士（从 Hvolsvöllur/Mýrdalur 出发），也可继续走 Laugavegur 到 Landmannalaugar。"
+    "note": "Skógar 位于 1 号环岛公路旁，有巴士停靠；Þórsmörk 夏季有高地巴士（从 Hvolsvöllur/Mýrdalur 出发），也可继续走 Laugavegur 到 Landmannalaugar。",
+    "lodging": [
+      {
+        "name": "Baldvinsskáli",
+        "kind": "山屋",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/481991042"
+      },
+      {
+        "name": "Þórsmörk Langidalur",
+        "kind": "营地",
+        "distanceKm": 0.4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/839648785"
+      },
+      {
+        "name": "Skagfjörðsskáli",
+        "kind": "山屋",
+        "distanceKm": 0.5,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/27099829"
+      },
+      {
+        "name": "Camping Volcano Huts",
+        "kind": "营地",
+        "distanceKm": 1.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/477368841"
+      },
+      {
+        "name": "Fimmvörðuskáli",
+        "kind": "山屋",
+        "distanceKm": 1.3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1721140173"
+      }
+    ]
   },
   "logistics": {
     "camps": [

@@ -628,7 +628,51 @@
     "driveHoursFromCity": 1.5,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "旭川から旭岳ロープウェイまで車で約1時間30分、層雲峡まで約1時間40分。旭岳ロープウェイは姿見駅1,600mまで、往復3,500円（6/1〜10/31）。黒岳ロープウェイは層雲峡駅670mから5合目1,300mまで約7分、リフトで1,520mへ。"
+    "note": "旭川から旭岳ロープウェイまで車で約1時間30分、層雲峡まで約1時間40分。旭岳ロープウェイは姿見駅1,600mまで、往復3,500円（6/1〜10/31）。黒岳ロープウェイは層雲峡駅670mから5合目1,300mまで約7分、リフトで1,520mへ。",
+    "lodging": [
+      {
+        "name": "裏旭野営指定地",
+        "kind": "营地",
+        "distanceKm": 0.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/1092080881"
+      },
+      {
+        "name": "層雲峡野営場",
+        "kind": "营地",
+        "distanceKm": 1.7,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/14286024377"
+      },
+      {
+        "name": "Sounkyo Onsen Yumoto Ginsenkaku",
+        "kind": "酒店",
+        "distanceKm": 1.7,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/4648387589"
+      },
+      {
+        "name": "リゾートペンション山の上",
+        "kind": "客栈/民宿",
+        "distanceKm": 1.8,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/4349448591"
+      },
+      {
+        "name": "旭岳温泉 ホテルベアモンテ",
+        "kind": "酒店",
+        "distanceKm": 4.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/452341703"
+      },
+      {
+        "name": "Art Village Toki",
+        "kind": "青旅",
+        "distanceKm": 4.8,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/2419912697"
+      }
+    ]
   },
   "logistics": {
     "camps": [

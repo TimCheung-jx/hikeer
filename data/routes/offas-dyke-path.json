@@ -3207,7 +3207,51 @@
     "driveHoursFromCity": 0.5,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Chepstow 有火车（Cardiff–Gloucester 线）；Prestatyn 有北威尔士海岸铁路，两端公共交通便利。中途 Knighton、Welshpool、Chirk 有火车站。"
+    "note": "Chepstow 有火车（Cardiff–Gloucester 线）；Prestatyn 有北威尔士海岸铁路，两端公共交通便利。中途 Knighton、Welshpool、Chirk 有火车站。",
+    "lodging": [
+      {
+        "name": "Parkway Hotel",
+        "kind": "酒店",
+        "distanceKm": 1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/10184644622"
+      },
+      {
+        "name": "Somerton House Hotel",
+        "kind": "客栈/民宿",
+        "distanceKm": 1.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1230967761"
+      },
+      {
+        "name": "Tŷ Llew",
+        "kind": "酒店",
+        "distanceKm": 2.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/704274070"
+      },
+      {
+        "name": "Cwrt Henllys",
+        "kind": "酒店",
+        "distanceKm": 2.3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/10795949899"
+      },
+      {
+        "name": "Premier Inn",
+        "kind": "酒店",
+        "distanceKm": 3.6,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1232180792"
+      },
+      {
+        "name": "Ty Helyg",
+        "kind": "客栈/民宿",
+        "distanceKm": 4.6,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/1489428777"
+      }
+    ]
   },
   "logistics": {
     "camps": [

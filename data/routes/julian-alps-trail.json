@@ -2666,7 +2666,23 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Kranjska Gora 有火车（Jesenice 转）与巴士；全线经过 Bled、Bohinjska Bistrica、Tolmin、Kobarid、Bovec 等有公交的村镇，可分段接驳。车程未核实。"
+    "note": "Kranjska Gora 有火车（Jesenice 转）与巴士；全线经过 Bled、Bohinjska Bistrica、Tolmin、Kobarid、Bovec 等有公交的村镇，可分段接驳。车程未核实。",
+    "lodging": [
+      {
+        "name": "Dragan",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/817629554"
+      },
+      {
+        "name": "Hotel Kotnik",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/1248219166"
+      }
+    ]
   },
   "logistics": {
     "camps": [

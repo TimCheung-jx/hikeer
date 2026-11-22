@@ -3838,7 +3838,37 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "St Bees 有 Cumbrian Coast 线铁路站；Robin Hood's Bay 需从 Whitby 转巴士。车程官方未公布。"
+    "note": "St Bees 有 Cumbrian Coast 线铁路站；Robin Hood's Bay 需从 Whitby 转巴士。车程官方未公布。",
+    "lodging": [
+      {
+        "name": "Lulu's Guest House",
+        "kind": "客栈/民宿",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/316057098"
+      },
+      {
+        "name": "Victoria Hotel",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/438266697"
+      },
+      {
+        "name": "Birtley House B&B",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/280838208"
+      },
+      {
+        "name": "Queens Hotel",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1929754993"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

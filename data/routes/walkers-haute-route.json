@@ -2223,7 +2223,30 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Zermatt 禁止私家车，需把车停在 Täsch 换乘穿梭火车（Wikivoyage：约每 20 分钟一班）。Chamonix 与 Zermatt 两端均有铁路接驳；车程官方未公布。"
+    "note": "Zermatt 禁止私家车，需把车停在 Täsch 换乘穿梭火车（Wikivoyage：约每 20 分钟一班）。Chamonix 与 Zermatt 两端均有铁路接驳；车程官方未公布。",
+    "lodging": [
+      {
+        "name": "Le Mazot",
+        "kind": "酒店",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/8931054688"
+      },
+      {
+        "name": "Auberge de jeunesse de Chamonix",
+        "kind": "青旅",
+        "distanceKm": 0.5,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1399742788"
+      },
+      {
+        "name": "Hôtel-Restaurant Aiguille du Midi",
+        "kind": "酒店",
+        "distanceKm": 0.8,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/97319195"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

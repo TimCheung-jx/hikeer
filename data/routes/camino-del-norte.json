@@ -3852,7 +3852,30 @@
     "driveHoursFromCity": 0.5,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Irún 有 Renfe Cercanías 与法国 TER 衔接；全线沿途城镇密集，可随时用 FEVE/ALSA 大巴下撤或跳段，适合分段走。"
+    "note": "Irún 有 Renfe Cercanías 与法国 TER 衔接；全线沿途城镇密集，可随时用 FEVE/ALSA 大巴下撤或跳段，适合分段走。",
+    "lodging": [
+      {
+        "name": "Hostal La Guía",
+        "kind": "青旅",
+        "distanceKm": 0.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/3390892932"
+      },
+      {
+        "name": "Hotel Urdanibia Park",
+        "kind": "酒店",
+        "distanceKm": 1.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/148261202"
+      },
+      {
+        "name": "Palacio San Narciso",
+        "kind": "客栈/民宿",
+        "distanceKm": 1.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/164828346"
+      }
+    ]
   },
   "logistics": {
     "camps": [

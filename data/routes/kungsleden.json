@@ -2971,7 +2971,51 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Stockholm 乘 SJ 夜车可直达 Abisko；Kiruna 机场转火车或巴士约 1.5 小时（Visit Sweden）。Nikkaluokta 端有巴士回 Kiruna。自驾车程未核实。"
+    "note": "Stockholm 乘 SJ 夜车可直达 Abisko；Kiruna 机场转火车或巴士约 1.5 小时（Visit Sweden）。Nikkaluokta 端有巴士回 Kiruna。自驾车程未核实。",
+    "lodging": [
+      {
+        "name": "Kebnekaise fjällstation",
+        "kind": "青旅",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/289248555"
+      },
+      {
+        "name": "Kebnekaise Restaurant",
+        "kind": "山屋",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/1356402043"
+      },
+      {
+        "name": "Abisko Guesthouse",
+        "kind": "青旅",
+        "distanceKm": 0.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/150243102"
+      },
+      {
+        "name": "Abisko Mountain Lodge",
+        "kind": "酒店",
+        "distanceKm": 0.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/2063620774"
+      },
+      {
+        "name": "Abisko turiststation",
+        "kind": "营地",
+        "distanceKm": 1.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/437014430"
+      },
+      {
+        "name": "Tarfala",
+        "kind": "山屋",
+        "distanceKm": 5.7,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/339206155"
+      }
+    ]
   },
   "logistics": {
     "camps": [

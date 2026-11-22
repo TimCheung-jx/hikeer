@@ -1573,7 +1573,37 @@
     "driveHoursFromCity": 8,
     "selfDriveOk": false,
     "charterNeeded": true,
-    "note": "加德满都—Syabrubesi 约 130 km，吉普/巴士 7-9 小时，路况差且雨季常断；多数队伍包吉普。也可先到 Dhunche（NTB 公园总部，距加德满都公路 117 km）住一晚再进谷。"
+    "note": "加德满都—Syabrubesi 约 130 km，吉普/巴士 7-9 小时，路况差且雨季常断；多数队伍包吉普。也可先到 Dhunche（NTB 公园总部，距加德满都公路 117 km）住一晚再进谷。",
+    "lodging": [
+      {
+        "name": "Origin Lama Hotel",
+        "kind": "客栈/民宿",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/5240263319"
+      },
+      {
+        "name": "Hotel Mountain View",
+        "kind": "酒店",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/14295755801"
+      },
+      {
+        "name": "Moonlight Guest House",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/5241885073"
+      },
+      {
+        "name": "Snow Leopard Hotel & Lodge",
+        "kind": "青旅",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/277793956"
+      }
+    ]
   },
   "logistics": {
     "camps": [

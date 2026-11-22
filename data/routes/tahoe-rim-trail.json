@@ -2840,7 +2840,23 @@
     "driveHoursFromCity": 1,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "环线有 10 余个 trailhead（Echo Lakes、Barker Pass、Brockway、Spooner、Kingsbury、Mount Rose 等），可自驾分段进出；无环线公共交通。"
+    "note": "环线有 10 余个 trailhead（Echo Lakes、Barker Pass、Brockway、Spooner、Kingsbury、Mount Rose 等），可自驾分段进出；无环线公共交通。",
+    "lodging": [
+      {
+        "name": "Mother Nature's Inn",
+        "kind": "酒店",
+        "distanceKm": 0.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/9864552093"
+      },
+      {
+        "name": "Base Camp Tahoe City",
+        "kind": "酒店",
+        "distanceKm": 0.8,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/930576337"
+      }
+    ]
   },
   "logistics": {
     "camps": [

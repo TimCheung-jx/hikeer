@@ -1532,7 +1532,30 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": true,
-    "note": "Portal Creek 步道口在 Marmot Road（距 Jasper 约 16 km）；因 Astoria 端封闭，原本的「一头进一头出」需改为原路往返或安排接驳。官方未给车程小时数。"
+    "note": "Portal Creek 步道口在 Marmot Road（距 Jasper 约 16 km）；因 Astoria 端封闭，原本的「一头进一头出」需改为原路往返或安排接驳。官方未给车程小时数。",
+    "lodging": [
+      {
+        "name": "Portal Campground",
+        "kind": "营地",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/9968961619"
+      },
+      {
+        "name": "HI Mount Edith Cavell",
+        "kind": "青旅",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/243722106"
+      },
+      {
+        "name": "Astoria Campground",
+        "kind": "营地",
+        "distanceKm": 5.8,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/9968966944"
+      }
+    ]
   },
   "logistics": {
     "camps": [

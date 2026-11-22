@@ -2743,7 +2743,51 @@
     "driveHoursFromCity": null,
     "selfDriveOk": null,
     "charterNeeded": false,
-    "note": "JR 纪伊田边站 2 号巴士站乘往本宫方向巴士至「滝尻」，约 36–38 分钟，票价 ¥970（首班 6:16→6:52，另有 6:38／8:30／8:37／10:25 等）。大阪天王寺→纪伊田边 1h45（特急 Kuroshio），新大阪 2h，京都 2h35。关西机场在日根野换乘南下。南纪白滨机场有羽田每日航班 1h10。"
+    "note": "JR 纪伊田边站 2 号巴士站乘往本宫方向巴士至「滝尻」，约 36–38 分钟，票价 ¥970（首班 6:16→6:52，另有 6:38／8:30／8:37／10:25 等）。大阪天王寺→纪伊田边 1h45（特急 Kuroshio），新大阪 2h，京都 2h35。关西机场在日根野换乘南下。南纪白滨机场有羽田每日航班 1h10。",
+    "lodging": [
+      {
+        "name": "Kumano Backpackers",
+        "kind": "青旅",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/11807104108"
+      },
+      {
+        "name": "Guesthouse Trailhead",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/14007548801"
+      },
+      {
+        "name": "熊野の郷古道ケ丘",
+        "kind": "营地",
+        "distanceKm": 1.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/14287522830"
+      },
+      {
+        "name": "Sam's camp",
+        "kind": "营地",
+        "distanceKm": 3.3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/14287522827"
+      },
+      {
+        "name": "Nagano Guesthouse",
+        "kind": "客栈/民宿",
+        "distanceKm": 5,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/11299863038"
+      },
+      {
+        "name": "Hibiki Rental House",
+        "kind": "客栈/民宿",
+        "distanceKm": 5.9,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/1244604715"
+      }
+    ]
   },
   "logistics": {
     "camps": [

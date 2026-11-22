@@ -3660,7 +3660,30 @@
     "driveHoursFromCity": null,
     "selfDriveOk": null,
     "charterNeeded": null,
-    "note": "NTB《Annapurna Conservation Area》原文：'From Pokhara, which is 202 km by road or 30 minutes by air from Kathmandu'。NTB 未给 Pokhara 机场 IATA 代码；PKR 为通用代码，官方页未确认；也未给 Pokhara 到 Besisahar 的交通时长。"
+    "note": "NTB《Annapurna Conservation Area》原文：'From Pokhara, which is 202 km by road or 30 minutes by air from Kathmandu'。NTB 未给 Pokhara 机场 IATA 代码；PKR 为通用代码，官方页未确认；也未给 Pokhara 到 Besisahar 的交通时长。",
+    "lodging": [
+      {
+        "name": "Goredaiko Guest House & Restaurant",
+        "kind": "客栈/民宿",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/6970851428"
+      },
+      {
+        "name": "Ambika Hotel",
+        "kind": "酒店",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/6970851421"
+      },
+      {
+        "name": "Hotel Tulsi",
+        "kind": "酒店",
+        "distanceKm": 0.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/340632533"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

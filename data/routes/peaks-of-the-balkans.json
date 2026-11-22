@@ -2683,7 +2683,37 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": true,
-    "note": "环线跨三国，公共交通班次少：通常需接驳车往返 Theth、Valbona、Plav、Kuqishtë。多数人雇当地接驳或参团。车程未核实。"
+    "note": "环线跨三国，公共交通班次少：通常需接驳车往返 Theth、Valbona、Plav、Kuqishtë。多数人雇当地接驳或参团。车程未核实。",
+    "lodging": [
+      {
+        "name": "Cattleya",
+        "kind": "酒店",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/14070447885"
+      },
+      {
+        "name": "'Gurra Family' Guesthouse",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/241407353"
+      },
+      {
+        "name": "Alpine House",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/818320145"
+      },
+      {
+        "name": "Elan",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/14068703063"
+      }
+    ]
   },
   "logistics": {
     "camps": [

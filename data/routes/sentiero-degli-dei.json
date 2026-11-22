@@ -1546,7 +1546,37 @@
     "driveHoursFromCity": null,
     "selfDriveOk": false,
     "charterNeeded": false,
-    "note": "从那不勒斯乘 SITA 巴士到 Agerola（Bomerano）约 2 小时；终点 Nocelle 有巴士下到 Positano，或走 1,700 级台阶下到 Positano 港。自驾停车困难，建议公共交通。"
+    "note": "从那不勒斯乘 SITA 巴士到 Agerola（Bomerano）约 2 小时；终点 Nocelle 有巴士下到 Positano，或走 1,700 级台阶下到 Positano 港。自驾停车困难，建议公共交通。",
+    "lodging": [
+      {
+        "name": "Albergo Poseidon",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/2575732966"
+      },
+      {
+        "name": "Villa Flavio Gioia",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/11235915580"
+      },
+      {
+        "name": "A 2 Passi Dagli Dei",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/4799707833"
+      },
+      {
+        "name": "Il Covo Degli Dei",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/11237794510"
+      }
+    ]
   },
   "logistics": {
     "camps": [

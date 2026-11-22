@@ -1143,7 +1143,37 @@
     "driveHoursFromCity": 8,
     "selfDriveOk": false,
     "charterNeeded": true,
-    "note": "伊斯兰堡—Skardu 航班约 75 分钟但常因天气取消，应留 2 天缓冲；改走公路 18-22 小时（经 Chilas）。Skardu—Askole 只能包吉普，6-10 小时，路况随融雪与塌方变化。"
+    "note": "伊斯兰堡—Skardu 航班约 75 分钟但常因天气取消，应留 2 天缓冲；改走公路 18-22 小时（经 Chilas）。Skardu—Askole 只能包吉普，6-10 小时，路况随融雪与塌方变化。",
+    "lodging": [
+      {
+        "name": "Concordia",
+        "kind": "营地",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1407583985"
+      },
+      {
+        "name": "K2 Base Camp",
+        "kind": "营地",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/4844636351"
+      },
+      {
+        "name": "Broad Peak Base Camp",
+        "kind": "营地",
+        "distanceKm": 3.4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/4844644047"
+      },
+      {
+        "name": "کیمپ 1",
+        "kind": "营地",
+        "distanceKm": 4.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/8333608341"
+      }
+    ]
   },
   "logistics": {
     "camps": [

@@ -659,7 +659,37 @@
     "driveHoursFromCity": 5,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Huaraz→Chiquián 约 2 h 柏油路，Chiquián→Cuartelhuain 约 3 h 土路（4×4 更稳）；返程 Llámac→Huaraz 约 4 h。"
+    "note": "Huaraz→Chiquián 约 2 h 柏油路，Chiquián→Cuartelhuain 约 3 h 土路（4×4 更稳）；返程 Llámac→Huaraz 约 4 h。",
+    "lodging": [
+      {
+        "name": "Carhuacocha",
+        "kind": "营地",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/805890295"
+      },
+      {
+        "name": "Guspha",
+        "kind": "营地",
+        "distanceKm": 4.4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/805870255"
+      },
+      {
+        "name": "(Cp. auxiliar)",
+        "kind": "营地",
+        "distanceKm": 4.8,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/11175868391"
+      },
+      {
+        "name": "Gashpapampa",
+        "kind": "营地",
+        "distanceKm": 5.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/2402941180"
+      }
+    ]
   },
   "logistics": {
     "camps": [

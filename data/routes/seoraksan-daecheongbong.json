@@ -2252,7 +2252,51 @@
     "driveHoursFromCity": 0.5,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "속초에서 오색까지 차로 약 30분. 오색탐방지원센터 주차장에서 출발. 대중교통은 속초→오색 버스."
+    "note": "속초에서 오색까지 차로 약 30분. 오색탐방지원센터 주차장에서 출발. 대중교통은 속초→오색 버스.",
+    "lodging": [
+      {
+        "name": "중청대피소",
+        "kind": "山屋",
+        "distanceKm": 0.5,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/469365031"
+      },
+      {
+        "name": "소청대피소",
+        "kind": "山屋",
+        "distanceKm": 1.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/444209531"
+      },
+      {
+        "name": "설악산 관광호텔",
+        "kind": "酒店",
+        "distanceKm": 2.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/368952478"
+      },
+      {
+        "name": "양폭대피소",
+        "kind": "山屋",
+        "distanceKm": 2.5,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/1516668837"
+      },
+      {
+        "name": "켄싱턴호텔 설악",
+        "kind": "酒店",
+        "distanceKm": 2.9,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/relation/9883152"
+      },
+      {
+        "name": "Hotel Sorak Park",
+        "kind": "酒店",
+        "distanceKm": 4.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/3568840994"
+      }
+    ]
   },
   "logistics": {
     "camps": [

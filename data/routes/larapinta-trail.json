@@ -3481,7 +3481,51 @@
     "driveHoursFromCity": 0.2,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "起点 Telegraph Station 距 Alice Springs 市区约 5 分钟车程；12 段均有公路/4WD 接驳点，可分段走。全程需安排起点与终点接驳。"
+    "note": "起点 Telegraph Station 距 Alice Springs 市区约 5 分钟车程；12 段均有公路/4WD 接驳点，可分段走。全程需安排起点与终点接驳。",
+    "lodging": [
+      {
+        "name": "Redbank Gorge Campground (Larapinta Trail Walkers Only)",
+        "kind": "营地",
+        "distanceKm": 0.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/9803011050"
+      },
+      {
+        "name": "Ridgetop Camping Area - Redbank Gorge",
+        "kind": "营地",
+        "distanceKm": 0.7,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/311976969"
+      },
+      {
+        "name": "Woodland Camping Area - Redbank Gorge",
+        "kind": "营地",
+        "distanceKm": 1.5,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/311976937"
+      },
+      {
+        "name": "Bluegum Lodge",
+        "kind": "酒店",
+        "distanceKm": 2.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/313247463"
+      },
+      {
+        "name": "Molliejay Bed & Breakfast",
+        "kind": "客栈/民宿",
+        "distanceKm": 2.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/2345479271"
+      },
+      {
+        "name": "The Desert Rose Inn",
+        "kind": "酒店",
+        "distanceKm": 2.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/225691555"
+      }
+    ]
   },
   "logistics": {
     "camps": [

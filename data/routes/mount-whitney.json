@@ -1856,7 +1856,44 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Whitney Portal Road 从 Lone Pine 上山约 13 mi；官方未给车程小时数，也未说明该路冬季是否除雪。"
+    "note": "Whitney Portal Road 从 Lone Pine 上山约 13 mi；官方未给车程小时数，也未说明该路冬季是否除雪。",
+    "lodging": [
+      {
+        "name": "Trail Camp",
+        "kind": "营地",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/5222012787"
+      },
+      {
+        "name": "Mount Whitney Trailhead Campground",
+        "kind": "营地",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/7624368497"
+      },
+      {
+        "name": "Whitney Portal Group Campground",
+        "kind": "营地",
+        "distanceKm": 0.6,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/335361785"
+      },
+      {
+        "name": "Outpost Camp",
+        "kind": "营地",
+        "distanceKm": 2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/5246077407"
+      },
+      {
+        "name": "Lone Pine Campground",
+        "kind": "营地",
+        "distanceKm": 5.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/335361747"
+      }
+    ]
   },
   "logistics": {
     "camps": [

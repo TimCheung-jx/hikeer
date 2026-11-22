@@ -2631,7 +2631,51 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "官方给出的距离：Rifugio Auronzo 距 Cortina d'Ampezzo 18 km、距 Auronzo di Cadore 25 km、距 Alta Pusteria 16 km；从 Dobbiaco 有 444 路穿梭巴士直达。"
+    "note": "官方给出的距离：Rifugio Auronzo 距 Cortina d'Ampezzo 18 km、距 Auronzo di Cadore 25 km、距 Alta Pusteria 16 km；从 Dobbiaco 有 444 路穿梭巴士直达。",
+    "lodging": [
+      {
+        "name": "Dreizinnenhütte - Rifugio Antonio Locatelli/Sepp Innerkofler",
+        "kind": "山屋",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/84679331"
+      },
+      {
+        "name": "Rifugio Auronzo",
+        "kind": "山屋",
+        "distanceKm": 0.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/186519265"
+      },
+      {
+        "name": "Langalm",
+        "kind": "山屋",
+        "distanceKm": 1.5,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/118944262"
+      },
+      {
+        "name": "Büllelejochhütte - Rifugio Pian di Cengia",
+        "kind": "山屋",
+        "distanceKm": 2.4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/196574945"
+      },
+      {
+        "name": "Hotel Chalet Antorno",
+        "kind": "酒店",
+        "distanceKm": 3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/200785542"
+      },
+      {
+        "name": "Talschlusshütte Fischleintal - Rifugio Fondovalle Val Fiscalina",
+        "kind": "山屋",
+        "distanceKm": 3.7,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/96096595"
+      }
+    ]
   },
   "logistics": {
     "camps": [

@@ -3830,7 +3830,37 @@
     "driveHoursFromCity": 0.5,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "起点 Hendaye 有 TER 铁路连接 Bayonne/Bordeaux；终点 Banyuls-sur-Mer 有 TER 连接 Perpignan，两端均可公共交通抵达，适合单向穿越。"
+    "note": "起点 Hendaye 有 TER 铁路连接 Bayonne/Bordeaux；终点 Banyuls-sur-Mer 有 TER 连接 Perpignan，两端均可公共交通抵达，适合单向穿越。",
+    "lodging": [
+      {
+        "name": "Clos Saint-André",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/6185893889"
+      },
+      {
+        "name": "Hôtel Casa Dina",
+        "kind": "酒店",
+        "distanceKm": 0.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/4419546590"
+      },
+      {
+        "name": "Sascoenea",
+        "kind": "营地",
+        "distanceKm": 0.8,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/71562544"
+      },
+      {
+        "name": "Bellevue",
+        "kind": "酒店",
+        "distanceKm": 0.9,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1791451560"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

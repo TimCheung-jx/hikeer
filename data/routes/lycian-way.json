@@ -3922,7 +3922,37 @@
     "driveHoursFromCity": 1,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Dalaman→Ölüdeniz 约 1 h；Antalya→Geyikbayırı 约 30 min；两端可乘长途巴士衔接。"
+    "note": "Dalaman→Ölüdeniz 约 1 h；Antalya→Geyikbayırı 约 30 min；两端可乘长途巴士衔接。",
+    "lodging": [
+      {
+        "name": "Lykia World Ölüdeniz",
+        "kind": "酒店",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1366898479"
+      },
+      {
+        "name": "Golden Pension 3",
+        "kind": "酒店",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/1749749380"
+      },
+      {
+        "name": "Pension St. Nicolas",
+        "kind": "客栈/民宿",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/697087660"
+      },
+      {
+        "name": "Oludeniz Resort",
+        "kind": "酒店",
+        "distanceKm": 2.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/124702288"
+      }
+    ]
   },
   "logistics": {
     "camps": [

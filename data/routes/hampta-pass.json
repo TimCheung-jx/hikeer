@@ -674,7 +674,51 @@
     "driveHoursFromCity": 1,
     "selfDriveOk": false,
     "charterNeeded": true,
-    "note": "Manali 到 Jobra 约 22 公里、1 小时，需包吉普或出租；出路 Chatru 在 Chandra 河谷，经 Atal Tunnel（4,114 m）回 Manali 约 156 公里、5-6 小时。德里到 Manali 夜巴 12-14 小时。"
+    "note": "Manali 到 Jobra 约 22 公里、1 小时，需包吉普或出租；出路 Chatru 在 Chandra 河谷，经 Atal Tunnel（4,114 m）回 Manali 约 156 公里、5-6 小时。德里到 Manali 夜巴 12-14 小时。",
+    "lodging": [
+      {
+        "name": "Jobri",
+        "kind": "营地",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1911202610"
+      },
+      {
+        "name": "Chhika",
+        "kind": "营地",
+        "distanceKm": 1.9,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/9345822309"
+      },
+      {
+        "name": "Du Du Thach",
+        "kind": "营地",
+        "distanceKm": 2.6,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/13816784384"
+      },
+      {
+        "name": "Camp Site",
+        "kind": "营地",
+        "distanceKm": 3.3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/9106436432"
+      },
+      {
+        "name": "Soroutoo Camping Site",
+        "kind": "营地",
+        "distanceKm": 3.6,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/6402029686"
+      },
+      {
+        "name": "Shepherd's camp",
+        "kind": "营地",
+        "distanceKm": 4.4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/9730227026"
+      }
+    ]
   },
   "logistics": {
     "camps": [

@@ -2771,7 +2771,51 @@
     "driveHoursFromCity": 1.5,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Timberline Lodge 位于 US-26 转 Timberline Road 尽头，距 Portland 约 1.5 小时；环线另有 Cloud Cap、Ramona Falls、Top Spur 等入口可分段进出。"
+    "note": "Timberline Lodge 位于 US-26 转 Timberline Road 尽头，距 Portland 约 1.5 小时；环线另有 Cloud Cap、Ramona Falls、Top Spur 等入口可分段进出。",
+    "lodging": [
+      {
+        "name": "Alpine",
+        "kind": "营地",
+        "distanceKm": 0.7,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/2400020385"
+      },
+      {
+        "name": "Timberline Lodge",
+        "kind": "酒店",
+        "distanceKm": 1.6,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/149173768"
+      },
+      {
+        "name": "Silcox Hut",
+        "kind": "山屋",
+        "distanceKm": 2.7,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/548667995"
+      },
+      {
+        "name": "Burnt Lake campsite #1",
+        "kind": "营地",
+        "distanceKm": 3.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/11065888266"
+      },
+      {
+        "name": "Lost Creek Campground",
+        "kind": "营地",
+        "distanceKm": 4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/543625072"
+      },
+      {
+        "name": "Lolo Pass Hut",
+        "kind": "山屋",
+        "distanceKm": 4.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/543758718"
+      }
+    ]
   },
   "logistics": {
     "camps": [

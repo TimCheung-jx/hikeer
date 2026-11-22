@@ -3789,7 +3789,44 @@
     "driveHoursFromCity": 0.75,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Edale 有火车（Manchester–Sheffield 线，Hope Valley 站换乘）；Kirk Yetholm 无铁路，需从 Kelso 或 Berwick-upon-Tweed 乘巴士/出租车。"
+    "note": "Edale 有火车（Manchester–Sheffield 线，Hope Valley 站换乘）；Kirk Yetholm 无铁路，需从 Kelso 或 Berwick-upon-Tweed 乘巴士/出租车。",
+    "lodging": [
+      {
+        "name": "Border Hotel",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/387568208"
+      },
+      {
+        "name": "Fieldhead Campsite",
+        "kind": "营地",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/123875232"
+      },
+      {
+        "name": "Friends Of Nature House",
+        "kind": "青旅",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/186363916"
+      },
+      {
+        "name": "Stonecroft B&B",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/262360414"
+      },
+      {
+        "name": "Mill House",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/186290946"
+      }
+    ]
   },
   "logistics": {
     "camps": [

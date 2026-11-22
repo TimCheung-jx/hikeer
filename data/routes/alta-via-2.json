@@ -3064,7 +3064,37 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Bressanone 与 Feltre 均有火车站；终点 Passo Croce d'Aune 有公共交通到 Feltre（官方页面明确）。起点可搭缆车到 Plose 缩短第一段。"
+    "note": "Bressanone 与 Feltre 均有火车站；终点 Passo Croce d'Aune 有公共交通到 Feltre（官方页面明确）。起点可搭缆车到 Plose 缩短第一段。",
+    "lodging": [
+      {
+        "name": "Boutique Hotel Badhaus",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/12056651665"
+      },
+      {
+        "name": "Hotel Goldener Schlüssel",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1929429047"
+      },
+      {
+        "name": "B&B Palazzo Aldovini Mezzanotte",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/1804971447"
+      },
+      {
+        "name": "Hotel Doriguzzi",
+        "kind": "酒店",
+        "distanceKm": 0.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/300997268"
+      }
+    ]
   },
   "logistics": {
     "camps": [

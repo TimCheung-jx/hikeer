@@ -2730,7 +2730,51 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Kepler carpark 距 Te Anau 5 km；旺季有每日 shuttle，也可乘船至 Brod Bay；Rainbow Reach 距 Te Anau 12 km。"
+    "note": "Kepler carpark 距 Te Anau 5 km；旺季有每日 shuttle，也可乘船至 Brod Bay；Rainbow Reach 距 Te Anau 12 km。",
+    "lodging": [
+      {
+        "name": "Cats Whiskers",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/3423217993"
+      },
+      {
+        "name": "Steamers Backpackers",
+        "kind": "青旅",
+        "distanceKm": 0.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/4847308183"
+      },
+      {
+        "name": "Kingsgate Hotel Te Anau",
+        "kind": "酒店",
+        "distanceKm": 0.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/500188027"
+      },
+      {
+        "name": "Te Anau Lakeview Holiday Park & Motels",
+        "kind": "营地",
+        "distanceKm": 0.3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/153503566"
+      },
+      {
+        "name": "Brod Bay Campsite",
+        "kind": "营地",
+        "distanceKm": 4.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/1751642264"
+      },
+      {
+        "name": "Barnyard Backpackers",
+        "kind": "青旅",
+        "distanceKm": 5.8,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/974098872"
+      }
+    ]
   },
   "logistics": {
     "camps": [

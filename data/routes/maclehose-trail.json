@@ -121,7 +121,44 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "①【起终点都在公共交通网络上】起点北潭涌、终点屯门、以及中段的西贡市、沙田、荃湾、大榄隧道一带都是香港公共交通可达的节点；郊野公园内大部分路段禁止私家车进入，自驾的意义只在于「到得了起点／接得回终点」，不能替代步行。②【本库不列具体巴士路线号】渔护署「郊野乐行」的各分段页列有该段起终点建议的巴士／小巴路线，运输署「香港出行易」（hkemobility.gov.hk）可查实时班次；本库未逐一核对 2026 年的路线编号与班次，故不在此抄写，避免给出过期线路。③【未核实】官方未给出「市区到起点」的车程数据，driveHoursFromCity 留空。④【跨境到达】内地／海外出发通常经香港国际机场或各口岸入境后转公共交通；本库未核实任何口岸接驳方案的具体时长。"
+    "note": "①【起终点都在公共交通网络上】起点北潭涌、终点屯门、以及中段的西贡市、沙田、荃湾、大榄隧道一带都是香港公共交通可达的节点；郊野公园内大部分路段禁止私家车进入，自驾的意义只在于「到得了起点／接得回终点」，不能替代步行。②【本库不列具体巴士路线号】渔护署「郊野乐行」的各分段页列有该段起终点建议的巴士／小巴路线，运输署「香港出行易」（hkemobility.gov.hk）可查实时班次；本库未逐一核对 2026 年的路线编号与班次，故不在此抄写，避免给出过期线路。③【未核实】官方未给出「市区到起点」的车程数据，driveHoursFromCity 留空。④【跨境到达】内地／海外出发通常经香港国际机场或各口岸入境后转公共交通；本库未核实任何口岸接驳方案的具体时长。",
+    "lodging": [
+      {
+        "name": "悦品度假酒店 ∙ 屯門 Hotel COZi‧Resort",
+        "kind": "酒店",
+        "distanceKm": 0.6,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/302867507"
+      },
+      {
+        "name": "保良局度假營 Po Leung Kuk Holiday Camp",
+        "kind": "营地",
+        "distanceKm": 0.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/103002062"
+      },
+      {
+        "name": "香港小童群益會白普理營 B.G.C.A. Bradbury Camp",
+        "kind": "营地",
+        "distanceKm": 1.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/103001842"
+      },
+      {
+        "name": "黃金海岸酒店 Gold Coast Hotel",
+        "kind": "酒店",
+        "distanceKm": 2.9,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/100403916"
+      },
+      {
+        "name": "香港善導會陳震夏怡翠軒 Chan Chun Ha Yee Tsui House",
+        "kind": "青旅",
+        "distanceKm": 2.9,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/249299175"
+      }
+    ]
   },
   "logistics": {
     "camps": [

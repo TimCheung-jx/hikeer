@@ -2717,7 +2717,30 @@
     "driveHoursFromCity": 0.5,
     "selfDriveOk": false,
     "charterNeeded": true,
-    "note": "Karakol 市区打车到谷口约 30 分钟、600-800 KGS。比什凯克到 Karakol 的 marshrutka 6-7 小时、500-600 KGS；出山在 Ak-Suu 村可搭 marshrutka 回 Karakol。"
+    "note": "Karakol 市区打车到谷口约 30 分钟、600-800 KGS。比什凯克到 Karakol 的 marshrutka 6-7 小时、500-600 KGS；出山在 Ak-Suu 村可搭 marshrutka 回 Karakol。",
+    "lodging": [
+      {
+        "name": "Hostel Dom",
+        "kind": "青旅",
+        "distanceKm": 0.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/4324769091"
+      },
+      {
+        "name": "Гостиница \"Каракол\"",
+        "kind": "酒店",
+        "distanceKm": 0.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/179915677"
+      },
+      {
+        "name": "Ganbar Guest Houses",
+        "kind": "客栈/民宿",
+        "distanceKm": 3.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/14154051756"
+      }
+    ]
   },
   "logistics": {
     "camps": [

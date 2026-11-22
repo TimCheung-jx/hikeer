@@ -2690,7 +2690,44 @@
     "driveHoursFromCity": 3,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "El Calafate→El Chaltén 220 km、约 3 小时（巴士每日多班）；步道口在镇北，步行可达。"
+    "note": "El Calafate→El Chaltén 220 km、约 3 小时（巴士每日多班）；步道口在镇北，步行可达。",
+    "lodging": [
+      {
+        "name": "Sur Azul",
+        "kind": "青旅",
+        "distanceKm": 0.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/6340319794"
+      },
+      {
+        "name": "Hem Herhu",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/662572311"
+      },
+      {
+        "name": "Campamento Escaladores",
+        "kind": "营地",
+        "distanceKm": 0.7,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/10713150704"
+      },
+      {
+        "name": "Poincenot",
+        "kind": "营地",
+        "distanceKm": 1.9,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/598214616"
+      },
+      {
+        "name": "Campamento de Operadores",
+        "kind": "营地",
+        "distanceKm": 4.8,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/4721486889"
+      }
+    ]
   },
   "logistics": {
     "camps": [

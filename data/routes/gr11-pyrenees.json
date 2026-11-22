@@ -3848,7 +3848,51 @@
     "driveHoursFromCity": 0.5,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "起点 Hondarribia 有公交连接 San Sebastián 与 Irún；终点 Cap de Creus 需从 Cadaqués/Roses 打车或包车进入，公共交通班次少。"
+    "note": "起点 Hondarribia 有公交连接 San Sebastián 与 Irún；终点 Cap de Creus 需从 Cadaqués/Roses 打车或包车进入，公共交通班次少。",
+    "lodging": [
+      {
+        "name": "Camping Faro de Higuer",
+        "kind": "营地",
+        "distanceKm": 0.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/71571646"
+      },
+      {
+        "name": "Higeralde",
+        "kind": "客栈/民宿",
+        "distanceKm": 1.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/164826363"
+      },
+      {
+        "name": "Hôtel Serge Blanco",
+        "kind": "酒店",
+        "distanceKm": 2.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/12065984769"
+      },
+      {
+        "name": "Sokoburu",
+        "kind": "客栈/民宿",
+        "distanceKm": 2.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/12071240369"
+      },
+      {
+        "name": "Calina",
+        "kind": "酒店",
+        "distanceKm": 3.7,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/1881524809"
+      },
+      {
+        "name": "Càmping Cadaqués",
+        "kind": "营地",
+        "distanceKm": 4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/336982167"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

@@ -2850,7 +2850,51 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "起点 Lago di Braies 有公交接驳 Dobbiaco；终点 Belluno 有铁路。威尼斯机场到多洛米蒂的车程本次未从官方页面核实，故留空。"
+    "note": "起点 Lago di Braies 有公交接驳 Dobbiaco；终点 Belluno 有铁路。威尼斯机场到多洛米蒂的车程本次未从官方页面核实，故留空。",
+    "lodging": [
+      {
+        "name": "Rifugio Lagazuoi",
+        "kind": "山屋",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/200336118"
+      },
+      {
+        "name": "Hotel Erice",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/7216730061"
+      },
+      {
+        "name": "Edera",
+        "kind": "酒店",
+        "distanceKm": 1.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/2706984421"
+      },
+      {
+        "name": "Rifugio Col Gallina",
+        "kind": "山屋",
+        "distanceKm": 1.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/200335814"
+      },
+      {
+        "name": "Eden B&B",
+        "kind": "客栈/民宿",
+        "distanceKm": 1.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/8422171274"
+      },
+      {
+        "name": "Punta Sant'anna",
+        "kind": "酒店",
+        "distanceKm": 1.5,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/2415132210"
+      }
+    ]
   },
   "logistics": {
     "camps": [

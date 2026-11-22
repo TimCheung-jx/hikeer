@@ -3845,7 +3845,37 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "起点 Trieste 有铁路与机场，终点 Monaco 可由 Nice 乘区域火车抵达；中途可利用意大利、瑞士、法国的铁路与巴士频繁下撤或分段，适合分段完成。"
+    "note": "起点 Trieste 有铁路与机场，终点 Monaco 可由 Nice 乘区域火车抵达；中途可利用意大利、瑞士、法国的铁路与巴士频繁下撤或分段，适合分段完成。",
+    "lodging": [
+      {
+        "name": "Ferienwohnungen Ameraserstraße",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/4770923883"
+      },
+      {
+        "name": "Hotel Binders",
+        "kind": "酒店",
+        "distanceKm": 0.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/62201276"
+      },
+      {
+        "name": "Hotel & Restaurant Pahor",
+        "kind": "酒店",
+        "distanceKm": 1.6,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/36721861"
+      },
+      {
+        "name": "Villa Fiorita",
+        "kind": "客栈/民宿",
+        "distanceKm": 3.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/3652780945"
+      }
+    ]
   },
   "logistics": {
     "camps": [

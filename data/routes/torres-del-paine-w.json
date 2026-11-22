@@ -2716,7 +2716,44 @@
     "driveHoursFromCity": null,
     "selfDriveOk": null,
     "charterNeeded": null,
-    "note": "Punta Arenas 乘巴士/租车 3 小时（250 km）到 Puerto Natales；再从 Puerto Natales 乘巴士/租车约 2 小时（129 km）到 Laguna Amarga 入口，转穿梭巴士到 Las Torres 起点。 依据 Chile Travel《W Circuit》：“From there, drive or take a bus for 3 hours (250 km) to Puerto Natales”；“Drive 129 km along Route 9 and Y-150 to the Laguna Amarga entrance.…"
+    "note": "Punta Arenas 乘巴士/租车 3 小时（250 km）到 Puerto Natales；再从 Puerto Natales 乘巴士/租车约 2 小时（129 km）到 Laguna Amarga 入口，转穿梭巴士到 Las Torres 起点。 依据 Chile Travel《W Circuit》：“From there, drive or take a bus for 3 hours (250 km) to Puerto Natales”；“Drive 129 km along Route 9 and Y-150 to the Laguna Amarga entrance.…",
+    "lodging": [
+      {
+        "name": "Hotel Las Torres",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/516315486"
+      },
+      {
+        "name": "Refugio Vertice Paine Grande",
+        "kind": "酒店",
+        "distanceKm": 0.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/317917047"
+      },
+      {
+        "name": "Campamento Paine Grande",
+        "kind": "营地",
+        "distanceKm": 0.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/1370042515"
+      },
+      {
+        "name": "Camping Las Torres",
+        "kind": "营地",
+        "distanceKm": 0.6,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/12696899359"
+      },
+      {
+        "name": "Refugio Torre Central",
+        "kind": "青旅",
+        "distanceKm": 1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/619374851"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

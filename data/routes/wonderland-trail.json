@@ -2443,7 +2443,30 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "主要公路入口：SR706（Nisqually/Longmire）、SR410（White River/Sunrise）、SR165（Carbon River/Mowich，当前因 Fairfax Bridge 关闭不可达）；各步道口均需自驾，园内无接驳到全部营地。 ⚠ SR165 Carbon River Fairfax 桥自 2026 年起关闭（行人与车辆均不可通行、无替代路线），Carbon River 与 Mowich Lake 无公路可达。"
+    "note": "主要公路入口：SR706（Nisqually/Longmire）、SR410（White River/Sunrise）、SR165（Carbon River/Mowich，当前因 Fairfax Bridge 关闭不可达）；各步道口均需自驾，园内无接驳到全部营地。 ⚠ SR165 Carbon River Fairfax 桥自 2026 年起关闭（行人与车辆均不可通行、无替代路线），Carbon River 与 Mowich Lake 无公路可达。",
+    "lodging": [
+      {
+        "name": "Tamanos Creek Camp",
+        "kind": "营地",
+        "distanceKm": 2.3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/611706343"
+      },
+      {
+        "name": "White River Campground",
+        "kind": "营地",
+        "distanceKm": 2.8,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/890255276"
+      },
+      {
+        "name": "Summerland Camp",
+        "kind": "营地",
+        "distanceKm": 4.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/890255287"
+      }
+    ]
   },
   "logistics": {
     "camps": [

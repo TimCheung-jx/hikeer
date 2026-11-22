@@ -655,7 +655,23 @@
     "driveHoursFromCity": 2,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "京那巴鲁公园距亚庇约90公里，车程约2小时；可包车、租车或参加含接送的商业行程。"
+    "note": "京那巴鲁公园距亚庇约90公里，车程约2小时；可包车、租车或参加含接送的商业行程。",
+    "lodging": [
+      {
+        "name": "Rock Hostel",
+        "kind": "青旅",
+        "distanceKm": 2.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/154216750"
+      },
+      {
+        "name": "Kinabalu Lodge",
+        "kind": "酒店",
+        "distanceKm": 2.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1667898080"
+      }
+    ]
   },
   "logistics": {
     "camps": [

@@ -2294,7 +2294,44 @@
     "driveHoursFromCity": 1,
     "selfDriveOk": false,
     "charterNeeded": false,
-    "note": "マイカーは立山駅まで。立山駅からケーブルカー・高原バスを乗り継いで室堂ターミナル（2,450m）へ。アルペンルートは全線37.2km、最大高低差1,975m。"
+    "note": "マイカーは立山駅まで。立山駅からケーブルカー・高原バスを乗り継いで室堂ターミナル（2,450m）へ。アルペンルートは全線37.2km、最大高低差1,975m。",
+    "lodging": [
+      {
+        "name": "立山室堂山荘",
+        "kind": "山屋",
+        "distanceKm": 0.6,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/197896242"
+      },
+      {
+        "name": "みくりが池温泉",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.6,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/199362780"
+      },
+      {
+        "name": "雷鳥沢ヒュッテ",
+        "kind": "山屋",
+        "distanceKm": 1.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/436974030"
+      },
+      {
+        "name": "大日平山荘",
+        "kind": "山屋",
+        "distanceKm": 1.8,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/1161593443"
+      },
+      {
+        "name": "弥陀ヶ原ホテル",
+        "kind": "酒店",
+        "distanceKm": 2.6,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/664601638"
+      }
+    ]
   },
   "logistics": {
     "camps": [

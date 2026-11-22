@@ -2863,7 +2863,51 @@
     "driveHoursFromCity": 0.25,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Calvi 机场至 Calenzana 12公里、约15分钟车程；巴士约30分钟，出租车约30分钟、35—40€；Bastia 100公里／1小时40分，Ajaccio 170公里／2小时45分；Vizzavona 有火车与 Ajaccio 8号线巴士。"
+    "note": "Calvi 机场至 Calenzana 12公里、约15分钟车程；巴士约30分钟，出租车约30分钟、35—40€；Bastia 100公里／1小时40分，Ajaccio 170公里／2小时45分；Vizzavona 有火车与 Ajaccio 8号线巴士。",
+    "lodging": [
+      {
+        "name": "Bel horizon",
+        "kind": "酒店",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/7139293435"
+      },
+      {
+        "name": "À l'Ombre du Clocher",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/6431373876"
+      },
+      {
+        "name": "Gite d'Étape La Tonnelle",
+        "kind": "青旅",
+        "distanceKm": 0.4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/222119845"
+      },
+      {
+        "name": "Gîte d'Étape municipal",
+        "kind": "青旅",
+        "distanceKm": 0.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/2409034852"
+      },
+      {
+        "name": "Calenzana Camping/Gite d'étape",
+        "kind": "营地",
+        "distanceKm": 0.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/236843104"
+      },
+      {
+        "name": "E Caselle di Conca",
+        "kind": "客栈/民宿",
+        "distanceKm": 3.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/9455157491"
+      }
+    ]
   },
   "logistics": {
     "camps": [

@@ -2625,7 +2625,51 @@
     "driveHoursFromCity": 0.3,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Oviedo 有 Renfe 与 ALSA 长途车；Lugo 之后与法国之路汇合，公共交通密集，便于分段。"
+    "note": "Oviedo 有 Renfe 与 ALSA 长途车；Lugo 之后与法国之路汇合，公共交通密集，便于分段。",
+    "lodging": [
+      {
+        "name": "Pension Oviedo",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/503459536"
+      },
+      {
+        "name": "AC Hotel Oviedo Forum",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/23670884"
+      },
+      {
+        "name": "Pensión González",
+        "kind": "青旅",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/11512412174"
+      },
+      {
+        "name": "Casa Lula",
+        "kind": "酒店",
+        "distanceKm": 1.6,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/367300749"
+      },
+      {
+        "name": "Molino de Bedures",
+        "kind": "山屋",
+        "distanceKm": 2.8,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/10997002605"
+      },
+      {
+        "name": "Hotel Don Miguel",
+        "kind": "酒店",
+        "distanceKm": 3.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/839243536"
+      }
+    ]
   },
   "logistics": {
     "camps": [

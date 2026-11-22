@@ -2582,7 +2582,30 @@
     "driveHoursFromCity": null,
     "selfDriveOk": null,
     "charterNeeded": null,
-    "note": "NTB《Sagarmatha National Park》原文：'Fly to Lukla which is 30 minutes by air from Kathmandu OR take a bus to Jiri, and trek onward'；NTB《Everest》原文：从 Jiri 步行约多 10 天到 Namche（3,500 m）。NTB 未给 IATA 代码；LUA 为通用代码，官方页未确认。"
+    "note": "NTB《Sagarmatha National Park》原文：'Fly to Lukla which is 30 minutes by air from Kathmandu OR take a bus to Jiri, and trek onward'；NTB《Everest》原文：从 Jiri 步行约多 10 天到 Namche（3,500 m）。NTB 未给 IATA 代码；LUA 为通用代码，官方页未确认。",
+    "lodging": [
+      {
+        "name": "Everest Base Camp",
+        "kind": "营地",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/5225912921"
+      },
+      {
+        "name": "Lama Hotel",
+        "kind": "客栈/民宿",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/11259465786"
+      },
+      {
+        "name": "Everest Inn",
+        "kind": "客栈/民宿",
+        "distanceKm": 2.8,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/1240253801"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

@@ -2547,7 +2547,51 @@
     "driveHoursFromCity": 4,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "臺中→國道→武陵農場約4小時；武陵農場到雪山登山口有接駁（管制時段）。"
+    "note": "臺中→國道→武陵農場約4小時；武陵農場到雪山登山口有接駁（管制時段）。",
+    "lodging": [
+      {
+        "name": "三六九山莊 (施工中)",
+        "kind": "山屋",
+        "distanceKm": 0.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/238470041"
+      },
+      {
+        "name": "臨時營地",
+        "kind": "营地",
+        "distanceKm": 0.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/11335800479"
+      },
+      {
+        "name": "武陵農場露營區",
+        "kind": "营地",
+        "distanceKm": 0.8,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/238820084"
+      },
+      {
+        "name": "七卡山莊",
+        "kind": "山屋",
+        "distanceKm": 1.3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/238820083"
+      },
+      {
+        "name": "雪北山屋",
+        "kind": "山屋",
+        "distanceKm": 2.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/1535803755"
+      },
+      {
+        "name": "雪山山莊舊址營地",
+        "kind": "营地",
+        "distanceKm": 2.5,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/13390375142"
+      }
+    ]
   },
   "logistics": {
     "camps": [

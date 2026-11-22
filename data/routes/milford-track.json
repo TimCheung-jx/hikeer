@@ -2808,7 +2808,37 @@
     "driveHoursFromCity": 2,
     "selfDriveOk": true,
     "charterNeeded": true,
-    "note": "Queenstown→Te Anau 约 2 小时；Te Anau→Te Anau Downs 巴士 30 分钟，再乘船 1 小时 15 分到 Glade Wharf；终点 Sandfly Point 乘船 20 分钟到 Milford Sound，需再接巴士返回 Te Anau/Queenstown。"
+    "note": "Queenstown→Te Anau 约 2 小时；Te Anau→Te Anau Downs 巴士 30 分钟，再乘船 1 小时 15 分到 Glade Wharf；终点 Sandfly Point 乘船 20 分钟到 Milford Sound，需再接巴士返回 Te Anau/Queenstown。",
+    "lodging": [
+      {
+        "name": "Glade House",
+        "kind": "山屋",
+        "distanceKm": 1.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1583602524"
+      },
+      {
+        "name": "Mitre Peak Lodge",
+        "kind": "青旅",
+        "distanceKm": 2.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/3356356382"
+      },
+      {
+        "name": "Milford Sound Lodge",
+        "kind": "酒店",
+        "distanceKm": 2.9,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/116561313"
+      },
+      {
+        "name": "Clinton Hut",
+        "kind": "山屋",
+        "distanceKm": 3.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1583602516"
+      }
+    ]
   },
   "logistics": {
     "camps": [

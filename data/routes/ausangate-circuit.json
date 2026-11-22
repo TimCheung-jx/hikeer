@@ -2668,7 +2668,51 @@
     "driveHoursFromCity": 4,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Cusco→Tinki 约 4 h（经 Urcos、Ocongate）；返程 Pacchanta→Cusco 约 4 h，可包车。"
+    "note": "Cusco→Tinki 约 4 h（经 Urcos、Ocongate）；返程 Pacchanta→Cusco 约 4 h，可包车。",
+    "lodging": [
+      {
+        "name": "Pacchanta Hostal",
+        "kind": "客栈/民宿",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/5151652944"
+      },
+      {
+        "name": "Hostal Yanmarco",
+        "kind": "酒店",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/5821527354"
+      },
+      {
+        "name": "Hospedaje Tinkw pm w",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/6024744385"
+      },
+      {
+        "name": "hostel ausungate",
+        "kind": "青旅",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/4117840278"
+      },
+      {
+        "name": "Hostal l'Ausangate",
+        "kind": "酒店",
+        "distanceKm": 0.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/5821545853"
+      },
+      {
+        "name": "Campamento Pacchanta",
+        "kind": "营地",
+        "distanceKm": 0.5,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/4939448024"
+      }
+    ]
   },
   "logistics": {
     "camps": [

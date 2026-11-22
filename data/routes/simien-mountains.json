@@ -2131,7 +2131,30 @@
     "driveHoursFromCity": 3,
     "selfDriveOk": false,
     "charterNeeded": true,
-    "note": "Gondar→Debark 约 2–3 h（100 km 山路），Debark 办证后继续乘车至 Sankaber（约 1 h）；无公共交通到登山口。"
+    "note": "Gondar→Debark 约 2–3 h（100 km 山路），Debark 办证后继续乘车至 Sankaber（约 1 h）；无公共交通到登山口。",
+    "lodging": [
+      {
+        "name": "Geech",
+        "kind": "营地",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/338890629"
+      },
+      {
+        "name": "Sankaber",
+        "kind": "营地",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/338890632"
+      },
+      {
+        "name": "Muchala camp",
+        "kind": "山屋",
+        "distanceKm": 5.5,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/7634715432"
+      }
+    ]
   },
   "logistics": {
     "camps": [

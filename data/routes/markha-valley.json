@@ -2691,7 +2691,16 @@
     "driveHoursFromCity": 1.5,
     "selfDriveOk": false,
     "charterNeeded": true,
-    "note": "Leh 到 Zingchen 公路尽头约 30 公里、1-1.5 小时，需包车；之后车辆无法通行，只能步行进沟。德里—Leh 航班全部在上午，天气取消率高，行程应留 1 天缓冲。"
+    "note": "Leh 到 Zingchen 公路尽头约 30 公里、1-1.5 小时，需包车；之后车辆无法通行，只能步行进沟。德里—Leh 航班全部在上午，天气取消率高，行程应留 1 天缓冲。",
+    "lodging": [
+      {
+        "name": "Lagangpa Home Stay",
+        "kind": "客栈/民宿",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/13000989684"
+      }
+    ]
   },
   "logistics": {
     "camps": [

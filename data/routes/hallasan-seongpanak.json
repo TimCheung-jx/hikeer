@@ -592,7 +592,16 @@
     "driveHoursFromCity": 0.7,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "제주시에서 성판악탐방지원센터까지 차로 약 40분. 공항에서 렌터카 또는 버스로 성판악 입구까지."
+    "note": "제주시에서 성판악탐방지원센터까지 차로 약 40분. 공항에서 렌터카 또는 버스로 성판악 입구까지.",
+    "lodging": [
+      {
+        "name": "윗세오름2대피소",
+        "kind": "山屋",
+        "distanceKm": 1.7,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/246704413"
+      }
+    ]
   },
   "logistics": {
     "camps": [

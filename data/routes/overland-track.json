@@ -2547,7 +2547,51 @@
     "driveHoursFromCity": 2.5,
     "selfDriveOk": true,
     "charterNeeded": true,
-    "note": "Launceston→Cradle Mountain 约 2.5 小时；Hobart→Lake St Clair 约 2.5 小时。两端相距远，需安排单程接驳；园内须乘 shuttle 到 Ronny Creek。"
+    "note": "Launceston→Cradle Mountain 约 2.5 小时；Hobart→Lake St Clair 约 2.5 小时。两端相距远，需安排单程接驳；园内须乘 shuttle 到 Ronny Creek。",
+    "lodging": [
+      {
+        "name": "Narcissus Hut Campsite",
+        "kind": "营地",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/647751806"
+      },
+      {
+        "name": "Narcissus Hut",
+        "kind": "山屋",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/884007936"
+      },
+      {
+        "name": "Mt Kate House",
+        "kind": "山屋",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/1483453680"
+      },
+      {
+        "name": "Waldheim Cabins",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.6,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/6260453232"
+      },
+      {
+        "name": "BP Lodge",
+        "kind": "客栈/民宿",
+        "distanceKm": 1.8,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/2349983181"
+      },
+      {
+        "name": "Echo Point Campsite",
+        "kind": "营地",
+        "distanceKm": 4.5,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/6753052841"
+      }
+    ]
   },
   "logistics": {
     "camps": [

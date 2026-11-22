@@ -787,7 +787,44 @@
     "driveHoursFromCity": 7,
     "selfDriveOk": false,
     "charterNeeded": true,
-    "note": "Bagdogra 或 NJP 到 Yuksom 约 145 公里、6-7 小时山路（经 Pelling 约 4-5 小时），路况受季风塌方影响；外国游客还需先在入境点办锡金限制区许可。"
+    "note": "Bagdogra 或 NJP 到 Yuksom 约 145 公里、6-7 小时山路（经 Pelling 约 4-5 小时），路况受季风塌方影响；外国游客还需先在入境点办锡金限制区许可。",
+    "lodging": [
+      {
+        "name": "Sachen",
+        "kind": "山屋",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/5521134399"
+      },
+      {
+        "name": "1 Sachen",
+        "kind": "营地",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/5521134403"
+      },
+      {
+        "name": "2 Pedang 3696m",
+        "kind": "山屋",
+        "distanceKm": 5.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/5521133716"
+      },
+      {
+        "name": "Ejam Residency",
+        "kind": "酒店",
+        "distanceKm": 5.3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/5262152223"
+      },
+      {
+        "name": "HMI Base Camp",
+        "kind": "营地",
+        "distanceKm": 5.6,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/12492316719"
+      }
+    ]
   },
   "logistics": {
     "camps": [

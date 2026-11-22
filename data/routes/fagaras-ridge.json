@@ -2078,7 +2078,51 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": true,
-    "note": "西端 Turnu Roșu 站在 Sibiu–Râmnicu Vâlcea 铁路线上，距 Sibiu 约 25 km；东端 Cabana Plaiul Foii 距 Zărnești 约 11 km 公路，Zărnești 有火车/巴士到 Brașov，但 Zărnești–Plaiul Foii 无巴士，需出租车或包车。两端不在同一处，必须安排接驳。"
+    "note": "西端 Turnu Roșu 站在 Sibiu–Râmnicu Vâlcea 铁路线上，距 Sibiu 约 25 km；东端 Cabana Plaiul Foii 距 Zărnești 约 11 km 公路，Zărnești 有火车/巴士到 Brașov，但 Zărnești–Plaiul Foii 无巴士，需出租车或包车。两端不在同一处，必须安排接驳。",
+    "lodging": [
+      {
+        "name": "Curmătura Brătilei",
+        "kind": "营地",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/9951555559"
+      },
+      {
+        "name": "Ioana",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.8,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/1569622988"
+      },
+      {
+        "name": "Cabana Valea Radului",
+        "kind": "山屋",
+        "distanceKm": 2.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/265934837"
+      },
+      {
+        "name": "Motel Ela",
+        "kind": "酒店",
+        "distanceKm": 2.9,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/4706343992"
+      },
+      {
+        "name": "Leonard",
+        "kind": "客栈/民宿",
+        "distanceKm": 3.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/4706343993"
+      },
+      {
+        "name": "Camping Rotarii",
+        "kind": "营地",
+        "distanceKm": 3.3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/13767328901"
+      }
+    ]
   },
   "logistics": {
     "camps": [

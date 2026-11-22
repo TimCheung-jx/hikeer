@@ -637,7 +637,44 @@
     "driveHoursFromCity": 0.6,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "空港・宮之浦港から屋久杉自然館前まで車で約30〜40分。3〜11月は自然館前駐車場（約160台）に停め、バスで荒川登山口へ約40分。12〜2月は規制がなく荒川登山口まで直接乗り入れ可（約20台）。"
+    "note": "空港・宮之浦港から屋久杉自然館前まで車で約30〜40分。3〜11月は自然館前駐車場（約160台）に停め、バスで荒川登山口へ約40分。12〜2月は規制がなく荒川登山口まで直接乗り入れ可（約20台）。",
+    "lodging": [
+      {
+        "name": "高塚小屋",
+        "kind": "山屋",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/2579982415"
+      },
+      {
+        "name": "Shintakatsu",
+        "kind": "山屋",
+        "distanceKm": 1.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/987483126"
+      },
+      {
+        "name": "白谷山荘 (Shiratani-sansō)",
+        "kind": "山屋",
+        "distanceKm": 4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/2579982417"
+      },
+      {
+        "name": "鹿之沢小屋",
+        "kind": "山屋",
+        "distanceKm": 5.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/1764605679"
+      },
+      {
+        "name": "Daichan House",
+        "kind": "酒店",
+        "distanceKm": 5.8,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/13012974281"
+      }
+    ]
   },
   "logistics": {
     "camps": [

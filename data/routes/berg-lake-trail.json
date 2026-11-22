@@ -1540,7 +1540,51 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "步道口在 Mount Robson 公园的 Robson River 一带，紧邻 Yellowhead Highway 16；官方未给车程小时数。"
+    "note": "步道口在 Mount Robson 公园的 Robson River 一带，紧邻 Yellowhead Highway 16；官方未给车程小时数。",
+    "lodging": [
+      {
+        "name": "Kinney Lake Campground",
+        "kind": "营地",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1894927872"
+      },
+      {
+        "name": "Robson Pass Hut",
+        "kind": "山屋",
+        "distanceKm": 0.5,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/13951285277"
+      },
+      {
+        "name": "Rearguard Campground",
+        "kind": "营地",
+        "distanceKm": 1.5,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/3056357718"
+      },
+      {
+        "name": "Berg Lake Campground",
+        "kind": "营地",
+        "distanceKm": 2.4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/3056357732"
+      },
+      {
+        "name": "Cabin",
+        "kind": "山屋",
+        "distanceKm": 2.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/1395092472"
+      },
+      {
+        "name": "Whitehorn Campground",
+        "kind": "营地",
+        "distanceKm": 2.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1894927875"
+      }
+    ]
   },
   "logistics": {
     "camps": [

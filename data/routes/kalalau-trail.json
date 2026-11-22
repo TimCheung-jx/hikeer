@@ -2666,7 +2666,37 @@
     "driveHoursFromCity": 1.5,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "经 Kūhiō Highway 至 Kēʻē Beach；停车须预约且车位极少。也可乘接驳车至 Hāʻena，或由船只送达 Kalalau（需另安排）。"
+    "note": "经 Kūhiō Highway 至 Kēʻē Beach；停车须预约且车位极少。也可乘接驳车至 Hāʻena，或由船只送达 Kalalau（需另安排）。",
+    "lodging": [
+      {
+        "name": "Hanakoa Camping",
+        "kind": "营地",
+        "distanceKm": 0.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/2145424745"
+      },
+      {
+        "name": "Camp Naue",
+        "kind": "营地",
+        "distanceKm": 3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/5541678427"
+      },
+      {
+        "name": "Hanalei Colony Resort",
+        "kind": "酒店",
+        "distanceKm": 3.9,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/142228247"
+      },
+      {
+        "name": "Kalalau Camping",
+        "kind": "营地",
+        "distanceKm": 4.3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/4198386057"
+      }
+    ]
   },
   "logistics": {
     "camps": [

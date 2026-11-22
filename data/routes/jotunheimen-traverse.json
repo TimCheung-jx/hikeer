@@ -1014,7 +1014,44 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Oslo 乘巴士/火车到 Otta 或 Beitostølen，转巴士到 Gjendesheim；终点 Fondsbu 有巴士经 Tyin 回 Oslo/Årdal。Gjende 湖有渡船连接 Gjendesheim–Memurubu–Gjendebu。"
+    "note": "Oslo 乘巴士/火车到 Otta 或 Beitostølen，转巴士到 Gjendesheim；终点 Fondsbu 有巴士经 Tyin 回 Oslo/Årdal。Gjende 湖有渡船连接 Gjendesheim–Memurubu–Gjendebu。",
+    "lodging": [
+      {
+        "name": "Gjendebu",
+        "kind": "山屋",
+        "distanceKm": 0,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/288156091"
+      },
+      {
+        "name": "Memurubu",
+        "kind": "营地",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/285932712"
+      },
+      {
+        "name": "Gjetarhytta",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/4082441665"
+      },
+      {
+        "name": "Steinbua ved Memurubu",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/3708619564"
+      },
+      {
+        "name": "Storådalshytta",
+        "kind": "客栈/民宿",
+        "distanceKm": 4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/4082420267"
+      }
+    ]
   },
   "logistics": {
     "camps": [

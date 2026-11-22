@@ -721,7 +721,51 @@
     "driveHoursFromCity": 3,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "自嘉義經阿里山公路至塔塔加約3小時；或從南投水里經新中橫公路進入。大眾運輸可搭台灣好行阿里山線至阿里山，再轉計程車／包車至塔塔加登山口。"
+    "note": "自嘉義經阿里山公路至塔塔加約3小時；或從南投水里經新中橫公路進入。大眾運輸可搭台灣好行阿里山線至阿里山，再轉計程車／包車至塔塔加登山口。",
+    "lodging": [
+      {
+        "name": "排雲山莊",
+        "kind": "山屋",
+        "distanceKm": 0.4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/409205679"
+      },
+      {
+        "name": "東埔山莊",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.6,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/329111871"
+      },
+      {
+        "name": "圓峰山屋",
+        "kind": "山屋",
+        "distanceKm": 1.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/988488298"
+      },
+      {
+        "name": "荖濃溪營地",
+        "kind": "营地",
+        "distanceKm": 1.4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/7993779585"
+      },
+      {
+        "name": "鹿林山莊",
+        "kind": "酒店",
+        "distanceKm": 2.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/330662006"
+      },
+      {
+        "name": "小營地",
+        "kind": "营地",
+        "distanceKm": 5.9,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/4315772614"
+      }
+    ]
   },
   "logistics": {
     "camps": [

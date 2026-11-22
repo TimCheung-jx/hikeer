@@ -2726,7 +2726,37 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": true,
-    "note": "Routeburn Shelter 距 Glenorchy 25 km（部分碎石路），The Divide 距 Te Anau 85 km；两端相距 325 km，需在两端安排 shuttle 或车辆接驳；勿摸黑行走。"
+    "note": "Routeburn Shelter 距 Glenorchy 25 km（部分碎石路），The Divide 距 Te Anau 85 km；两端相距 325 km，需在两端安排 shuttle 或车辆接驳；勿摸黑行走。",
+    "lodging": [
+      {
+        "name": "Greenstone Saddle Campsite",
+        "kind": "营地",
+        "distanceKm": 1.6,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/293102248"
+      },
+      {
+        "name": "Sylvan Campsite",
+        "kind": "营地",
+        "distanceKm": 2.9,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/907661141"
+      },
+      {
+        "name": "Routeburn Flats Hut",
+        "kind": "山屋",
+        "distanceKm": 5.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/way/324047451"
+      },
+      {
+        "name": "McKellar Lodge",
+        "kind": "山屋",
+        "distanceKm": 5.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/1029544847"
+      }
+    ]
   },
   "logistics": {
     "camps": [

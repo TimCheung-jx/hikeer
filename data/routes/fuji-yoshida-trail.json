@@ -1433,7 +1433,30 @@
     "driveHoursFromCity": 2.5,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "新宿有直达富士スバルライン五合目的高速巴士（约2.5小时）；也可乘富士急行线至河口湖／富士山站转登山巴士。开山期五合目停车管制，建议利用公共交通。"
+    "note": "新宿有直达富士スバルライン五合目的高速巴士（约2.5小时）；也可乘富士急行线至河口湖／富士山站转登山巴士。开山期五合目停车管制，建议利用公共交通。",
+    "lodging": [
+      {
+        "name": "富士急雲上閣",
+        "kind": "客栈/民宿",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/298734856"
+      },
+      {
+        "name": "佐藤小屋",
+        "kind": "客栈/民宿",
+        "distanceKm": 1.5,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/2429748686"
+      },
+      {
+        "name": "花小屋",
+        "kind": "山屋",
+        "distanceKm": 2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/298973133"
+      }
+    ]
   },
   "logistics": {
     "camps": [

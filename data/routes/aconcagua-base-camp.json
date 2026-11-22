@@ -677,7 +677,37 @@
     "driveHoursFromCity": 3,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "门多萨→Horcones 约 3 h（185 km，RP52）；入口停车场 2,950 m，需在此登记。"
+    "note": "门多萨→Horcones 约 3 h（185 km，RP52）；入口停车场 2,950 m，需在此登记。",
+    "lodging": [
+      {
+        "name": "Plaza de Mulas",
+        "kind": "营地",
+        "distanceKm": 4.3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/655930752"
+      },
+      {
+        "name": "Refugio",
+        "kind": "山屋",
+        "distanceKm": 4.4,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/1504745041"
+      },
+      {
+        "name": "Plaza Canada",
+        "kind": "营地",
+        "distanceKm": 5.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/785937031"
+      },
+      {
+        "name": "Nido de Condores",
+        "kind": "营地",
+        "distanceKm": 6,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/656097799"
+      }
+    ]
   },
   "logistics": {
     "camps": [

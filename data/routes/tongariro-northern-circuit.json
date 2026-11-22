@@ -2736,7 +2736,37 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": true,
-    "note": "2026/27 为单程：起点 Mangatepopo Carpark，终点 Whakapapa Village。旺季 Mangatepopo 停车场限停4小时，建议停 Whakapapa Village 并乘 shuttle；Waimarino（National Park Village）火车站/巴士站距 Whakapapa 15 km。"
+    "note": "2026/27 为单程：起点 Mangatepopo Carpark，终点 Whakapapa Village。旺季 Mangatepopo 停车场限停4小时，建议停 Whakapapa Village 并乘 shuttle；Waimarino（National Park Village）火车站/巴士站距 Whakapapa 15 km。",
+    "lodging": [
+      {
+        "name": "Skotel",
+        "kind": "酒店",
+        "distanceKm": 0.3,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/relation/16885644"
+      },
+      {
+        "name": "Whakapapa Holiday Park cabins and lodge",
+        "kind": "山屋",
+        "distanceKm": 0.8,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/9488819953"
+      },
+      {
+        "name": "Ruapehu Lodge",
+        "kind": "客栈/民宿",
+        "distanceKm": 1.2,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/220184993"
+      },
+      {
+        "name": "Alpine Sports Ski Lodge Ruapehu",
+        "kind": "山屋",
+        "distanceKm": 4.5,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/290287671"
+      }
+    ]
   },
   "logistics": {
     "camps": [

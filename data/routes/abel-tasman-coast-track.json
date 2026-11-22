@@ -2776,7 +2776,44 @@
     "driveHoursFromCity": 1.2,
     "selfDriveOk": true,
     "charterNeeded": false,
-    "note": "Nelson→Marahau 约 1 h 10 min（67 km 柏油路）；终点 Wainui Bay 需接驳或原路返回 Marahau（可乘水 taxi）。"
+    "note": "Nelson→Marahau 约 1 h 10 min（67 km 柏油路）；终点 Wainui Bay 需接驳或原路返回 Marahau（可乘水 taxi）。",
+    "lodging": [
+      {
+        "name": "Mārahau Outdoor Education Camp",
+        "kind": "营地",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/996233469"
+      },
+      {
+        "name": "Mārahau Cottage",
+        "kind": "客栈/民宿",
+        "distanceKm": 0.1,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/996233470"
+      },
+      {
+        "name": "Meadowbank Homestead",
+        "kind": "客栈/民宿",
+        "distanceKm": 1.1,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/2715033178"
+      },
+      {
+        "name": "Awaroa Glamping",
+        "kind": "营地",
+        "distanceKm": 1.3,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/5240944031"
+      },
+      {
+        "name": "Awaroa Lodge Resteraunt",
+        "kind": "酒店",
+        "distanceKm": 1.4,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/972317450"
+      }
+    ]
   },
   "logistics": {
     "camps": [

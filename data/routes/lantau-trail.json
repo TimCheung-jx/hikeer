@@ -132,7 +132,23 @@
     "driveHoursFromCity": null,
     "selfDriveOk": null,
     "charterNeeded": false,
-    "note": "①【官方给出的公共交通走法（逐段页原文）】起点：中环港外线 6 号码头乘新渡轮往梅窝码头，或由东涌市中心乘新大屿山巴士 3M 到梅窝码头；第一段终点「南山营地」站可乘 1、2、3M、4 号巴士；第二段终点东涌道「伯公坳」站可乘 3M、11、23 号巴士；第三段终点由昂坪木牌楼经茶园步行至昂坪巴士总站，可乘 2、23 号巴士。②【自驾未核实】大屿山南部的道路管理涉及封闭道路安排，本库未查到适用于本线的官方私家车通行规定原文，故 selfDriveOk 留空（不写成 true，也不臆断为 false）。③【未核实】官方未给出「市区到起点」的车程数据，driveHoursFromCity 留空。④【官方提醒】「郊野乐行」各页均注明交通资讯只供参考，出发前应查运输署及公共运输机构的最新班次（香港出行易 hkemobility.gov.hk）。"
+    "note": "①【官方给出的公共交通走法（逐段页原文）】起点：中环港外线 6 号码头乘新渡轮往梅窝码头，或由东涌市中心乘新大屿山巴士 3M 到梅窝码头；第一段终点「南山营地」站可乘 1、2、3M、4 号巴士；第二段终点东涌道「伯公坳」站可乘 3M、11、23 号巴士；第三段终点由昂坪木牌楼经茶园步行至昂坪巴士总站，可乘 2、23 号巴士。②【自驾未核实】大屿山南部的道路管理涉及封闭道路安排，本库未查到适用于本线的官方私家车通行规定原文，故 selfDriveOk 留空（不写成 true，也不臆断为 false）。③【未核实】官方未给出「市区到起点」的车程数据，driveHoursFromCity 留空。④【官方提醒】「郊野乐行」各页均注明交通资讯只供参考，出发前应查运输署及公共运输机构的最新班次（香港出行易 hkemobility.gov.hk）。",
+    "lodging": [
+      {
+        "name": "銀鑛灣渡假酒店 Silvermine Beach Resort",
+        "kind": "酒店",
+        "distanceKm": 0.5,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/42391121"
+      },
+      {
+        "name": "衞理園 Methodist Retreat Centre",
+        "kind": "营地",
+        "distanceKm": 0.9,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/way/954976435"
+      }
+    ]
   },
   "logistics": {
     "camps": [],

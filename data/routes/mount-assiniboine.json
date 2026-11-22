@@ -1429,7 +1429,44 @@
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": true,
-    "note": "西端 Sunshine Village 距 Banff 约 20 分钟（官方：Sunshine 通道在 Trans-Canada 以西 10 km，私家车只到 Bourgeau 停车场，再走 6 km 到村）；东端 Mount Shark 在 Smith Dorrien 公路旁。两端相距远，需接驳。"
+    "note": "西端 Sunshine Village 距 Banff 约 20 分钟（官方：Sunshine 通道在 Trans-Canada 以西 10 km，私家车只到 Bourgeau 停车场，再走 6 km 到村）；东端 Mount Shark 在 Smith Dorrien 公路旁。两端相距远，需接驳。",
+    "lodging": [
+      {
+        "name": "Og Lake Campground",
+        "kind": "营地",
+        "distanceKm": 0,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/815115283"
+      },
+      {
+        "name": "Lake Magog Campground",
+        "kind": "营地",
+        "distanceKm": 0.7,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/815130880"
+      },
+      {
+        "name": "Wonder Lodge Cook Shelter",
+        "kind": "山屋",
+        "distanceKm": 1.2,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/9002667717"
+      },
+      {
+        "name": "O'Brien Meadows Group",
+        "kind": "营地",
+        "distanceKm": 2.7,
+        "at": "终点",
+        "url": "https://www.openstreetmap.org/node/3967261080"
+      },
+      {
+        "name": "Halfway Lodge",
+        "kind": "山屋",
+        "distanceKm": 5.7,
+        "at": "起点",
+        "url": "https://www.openstreetmap.org/node/3938909481"
+      }
+    ]
   },
   "logistics": {
     "camps": [
