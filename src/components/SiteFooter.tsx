@@ -28,6 +28,8 @@
   渔护署的官方开放数据，统一署 OSM 既错标版权、也抹掉了真正该署名的发布机构。
   逐条的真实出处写在 `geometry.sources` 里，地图上另有专门署名条。
 */
+import Link from "next/link";
+
 const DATA_CREDIT =
   "轨迹与点位 © OpenStreetMap contributors（ODbL）或官方开放数据（香港渔护署 / CSDI，逐条标注） · 地形高程 © Open-Meteo / Copernicus DEM";
 
@@ -46,6 +48,14 @@ export function SiteFooter({ variant = "full" }: { variant?: "full" | "bar" }) {
             >
               hikeer.vip
             </a>
+            {" · "}
+            <Link href="/about" className="transition hover:text-brand">
+              关于
+            </Link>
+            {" · "}
+            <Link href="/contact" className="transition hover:text-brand">
+              联系方式
+            </Link>
           </p>
           <p className="truncate text-right">{DATA_CREDIT} · 底图 © Esri</p>
         </div>
@@ -65,6 +75,14 @@ export function SiteFooter({ variant = "full" }: { variant?: "full" | "bar" }) {
             hikeer.vip
           </a>{" "}
           · 保留所有权利
+        </p>
+        <p className="flex shrink-0 gap-3">
+          <Link href="/about" className="transition hover:text-brand">
+            关于 hikeer
+          </Link>
+          <Link href="/contact" className="transition hover:text-brand">
+            联系方式
+          </Link>
         </p>
         <p>
           {DATA_CREDIT} · 底图 © Esri
