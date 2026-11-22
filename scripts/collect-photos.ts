@@ -311,6 +311,12 @@ const TERM_OVERRIDES: Record<string, string[]> = {
   "gr20-corsica": ["Corsica mountains", "GR 20"],
   "laugavegur": ["Laugavegur", "Landmannalaugar"],
   "fagaras-ridge": ["Fagaras", "Fagaras Mountains"],
+  "aconcagua-base-camp": ["Aconcagua", "Plaza de Mulas"],
+  "daisetsuzan": ["Daisetsuzan", "Asahidake"],
+  "fansipan": ["Fansipan", "Sapa Vietnam"],
+  "fimmvorduhals": ["Fimmvörðuháls", "Thorsmork"],
+  "hallasan-seongpanak": ["Hallasan", "Hallasan National Park"],
+  "yakushima-arakawa": ["Yakushima", "Jomon Sugi"],
 };
 
 function searchTerms(id: string, name: string, aliases: string[]): string[] {

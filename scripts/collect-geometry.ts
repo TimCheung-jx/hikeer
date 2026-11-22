@@ -1067,7 +1067,8 @@ const CONFIG: RouteConfig[] = [
     id: "gr10-pyrenees",
     relationId: null,
     wayMatch: { regex: "GR ?10" },
-    bbox: [42.3, -1.9, 43.2, 3.2],
+    /* 北边界原来是 43.20，而 Hendaye 在 43.36N —— 起点被切在框外。长线 bbox 必须盖到两端。 */
+    bbox: [42.3, -1.95, 43.42, 3.3],
     waypoints: [
       { match: "Hendaye", label: "Hendaye", kind: "start", day: null },
       { match: "Banyuls-sur-Mer", label: "Banyuls-sur-Mer", kind: "end", day: null },
@@ -1078,7 +1079,8 @@ const CONFIG: RouteConfig[] = [
     id: "gr11-pyrenees",
     relationId: null,
     wayMatch: { regex: "GR ?11" },
-    bbox: [42.3, -2.2, 43, 3.3],
+    /* 同理：Cabo de Higuer 43.37N、Cap de Creus 3.32E 都在原来的框外。 */
+    bbox: [42.25, -2.15, 43.42, 3.42],
     waypoints: [
       { match: "Cabo Higuer", label: "Cabo Higuer", kind: "start", day: null },
       { match: "Cap de Creus", label: "Cap de Creus", kind: "end", day: null },
@@ -1242,11 +1244,13 @@ const CONFIG: RouteConfig[] = [
     id: "xueshan-main-east",
     relationId: null,
     wayMatch: { regex: "雪山|雪山主峰|Xueshan" },
-    bbox: [24.3, 120.93, 24.42, 121.08],
+    /* bbox 原来东边界 121.08，而雪山主峰在 121.23 —— 顶被切在框外，只能找到登山口。 */
+    bbox: [24.3, 120.93, 24.45, 121.3],
     waypoints: [
-      { match: "雪山", label: "雪山登山口", kind: "start", day: null },
+      { match: "雪山登山口|登山口", label: "雪山登山口", kind: "start", day: null },
       { match: "七卡", label: "七卡", kind: "camp", day: 1 },
-      { match: "三六九", label: "三六九", kind: "camp", day: 1 },
+      { match: "三六九|369", label: "三六九", kind: "camp", day: 1 },
+      { match: "雪山主峰|Xueshan", label: "雪山主峰", kind: "summit", day: null },
     ],
     note: "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
   },
@@ -1269,8 +1273,10 @@ const CONFIG: RouteConfig[] = [
     wayMatch: { regex: "大青峰|Daecheongbong" },
     bbox: [38.1, 128.35, 38.22, 128.52],
     waypoints: [
-      { match: "남설악", label: "남설악", kind: "start", day: null },
-      { match: "희운각", label: "희운각", kind: "camp", day: null },
+      /* 남설악 查不到；비선대（小公园一侧的登山口）与 희운각대피소 都能查到。 */
+      { match: "비선대|Biseondae", label: "비선대", kind: "start", day: null },
+      { match: "희운각대피소|희운각|Huiungak", label: "희운각대피소", kind: "camp", day: null },
+      { match: "대청봉|Daecheongbong", label: "대청봉", kind: "summit", day: null },
     ],
     note: "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
   },
@@ -1278,10 +1284,13 @@ const CONFIG: RouteConfig[] = [
     id: "hallasan-seongpanak",
     relationId: null,
     wayMatch: { regex: "城板岳|Seongpanak|성판악" },
-    bbox: [33.35, 126.55, 33.42, 126.72],
+    /* 西边界原来是 126.55，而白鹿潭在 126.533 —— 峰顶被切在框外。
+     * 这条线的两个点一个在东（성판악 126.62）一个在西（백록담 126.53）。 */
+    bbox: [33.3, 126.45, 33.45, 126.75],
     waypoints: [
-      { match: "성판악", label: "성판악", kind: "start", day: null },
-      { match: "진달래밭", label: "진달래밭", kind: "camp", day: null },
+      /* 진달래밭 在 OSM / Nominatim 里都查不到，去掉；성판악 与 백록담 都能查到。 */
+      { match: "성판악|Seongpanak", label: "성판악", kind: "start", day: null },
+      { match: "백록담|Baengnokdam", label: "백록담（火口湖）", kind: "summit", day: null },
     ],
     note: "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
   },
@@ -1291,8 +1300,8 @@ const CONFIG: RouteConfig[] = [
     wayMatch: { regex: "Fansipan|番西邦" },
     bbox: [22.3, 103.7, 22.4, 103.85],
     waypoints: [
-      { match: "Trạm Tôn ", label: "Trạm Tôn", kind: "start", day: null },
-      { match: "Fansipan camp", label: "Fansipan camp", kind: "camp", day: 1 },
+      { match: "Trạm Tôn|Tram Ton", label: "Trạm Tôn", kind: "start", day: null },
+      { match: "Fansipan", label: "Fansipan", kind: "summit", day: 1 },
     ],
     note: "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
   },
@@ -1452,7 +1461,8 @@ const CONFIG: RouteConfig[] = [
     id: "alta-via-2",
     relationId: null,
     wayMatch: { regex: "Alta Via ?2|Alta Via n. ?2" },
-    bbox: [46.4, 11.75, 46.65, 12.05],
+    /* Bressanone 46.72N → Feltre 46.02N，原框 [46.4,46.65] 把南北两端都切掉了。 */
+    bbox: [45.95, 11.55, 46.78, 12.1],
     waypoints: [
       { match: "Bressanone", label: "Bressanone", kind: "start", day: null },
       { match: "Passo Cereda", label: "Passo Cereda", kind: "camp", day: 11 },
@@ -1590,10 +1600,11 @@ const CONFIG: RouteConfig[] = [
     wayMatch: { regex: "Aconcagua" },
     bbox: [-32.75, -70.2, -32.55, -69.95],
     waypoints: [
-      { match: "Horcones 入口", label: "Horcones 入口", kind: "start", day: null },
+      { match: "Horcones", label: "Horcones 入口", kind: "start", day: null },
       { match: "Confluencia", label: "Confluencia", kind: "camp", day: 1 },
       { match: "Plaza de Mulas", label: "Plaza de Mulas", kind: "camp", day: 2 },
-      { match: "Plaza de Mulas，原路返回 Horcones", label: "Plaza de Mulas，原路返回 Horcones", kind: "end", day: null },
+      { match: "Confluencia", label: "Confluencia（回程）", kind: "camp", day: 3 },
+      { match: "Horcones", label: "Horcones（回程）", kind: "end", day: null },
     ],
     note: "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
   },
@@ -1601,7 +1612,9 @@ const CONFIG: RouteConfig[] = [
     id: "three-capes-track",
     relationId: null,
     wayMatch: { regex: "Three Capes" },
-    bbox: [-43.65, 146.75, -43.45, 146.95],
+    /* 原来写成 [-43.65,146.75,-43.45,146.95]，那是塔斯马尼亚西南荒野，
+     * 和 Three Capes（-43.15, 147.9）差了半个岛。 */
+    bbox: [-43.25, 147.8, -42.95, 148.05],
     waypoints: [
       { match: "Denmans Cove", label: "Denmans Cove", kind: "start", day: null },
       { match: "Surveyors Cove", label: "Surveyors Cove", kind: "camp", day: 1 },
@@ -1748,11 +1761,13 @@ const CONFIG: RouteConfig[] = [
     wayMatch: { regex: "Hampta" },
     bbox: [32.2, 77.1, 32.45, 77.4],
     waypoints: [
-      { match: "Jobra", label: "Jobra", kind: "start", day: null },
-      { match: "Chika", label: "Chika", kind: "camp", day: 1 },
-      { match: "Balu ka Ghera", label: "Balu ka Ghera", kind: "camp", day: 2 },
-      { match: "Shea Goru", label: "Shea Goru", kind: "camp", day: 3 },
-      { match: "Chatru", label: "Chatru", kind: "camp", day: 4 },
+      /* 这条路线的营地全是音译，OSM 写法不统一，每个词都给两三种拼法。 */
+      { match: "Jobra|Jobri|Jogidugh", label: "Jobra", kind: "start", day: null },
+      { match: "Chika|Chikka", label: "Chika", kind: "camp", day: 1 },
+      { match: "Balu ?ka ?Ghera|Balu Ka Gera", label: "Balu ka Ghera", kind: "camp", day: 2 },
+      { match: "Hampta", label: "Hampta 垭口", kind: "pass", day: 3 },
+      { match: "Shea ?Goru|Shia Goru", label: "Shea Goru", kind: "camp", day: 3 },
+      { match: "Chatru|Chatru Road", label: "Chatru", kind: "end", day: 4 },
     ],
     note: "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
   },
@@ -1839,6 +1854,76 @@ function curlGet(url: string, timeoutSec: number, attempts = 3): string {
     }
   }
   throw lastErr;
+}
+
+/**
+ * 本机代理探测（Nominatim 直连不通，必须走代理）。
+ *
+ * 返回 null 表示没有可用代理 —— 这时整个 Nominatim 兜底都会被跳过，
+ * 不能因为「地理编码不可用」就让采集脚本崩掉。
+ */
+let GEO_PROXY: string | null | undefined;
+function detectGeoProxy(): string | null {
+  if (GEO_PROXY !== undefined) return GEO_PROXY;
+  for (const cand of ["http://127.0.0.1:1097", "http://127.0.0.1:7890", "http://127.0.0.1:1080"]) {
+    try {
+      const out = execFileSync(
+        "curl",
+        ["-sS", "--max-time", "5", "-x", cand, "-o", "/dev/null", "-w", "%{http_code}", "https://nominatim.openstreetmap.org/status"],
+        {
+          encoding: "utf8",
+          env: { ...process.env, http_proxy: "", https_proxy: "", all_proxy: "", NODE_USE_ENV_PROXY: "" },
+        },
+      );
+      if (out.trim() === "200") {
+        GEO_PROXY = cand;
+        console.log(`     · 地理编码走代理 ${cand}`);
+        return GEO_PROXY;
+      }
+    } catch {
+      /* 试下一个 */
+    }
+  }
+  GEO_PROXY = null;
+  return null;
+}
+
+/**
+ * 用 Nominatim 按地名反查坐标（Overpass 名称匹配失败时的兜底）。
+ *
+ * `bounded=1` + `viewbox` 把结果限制在这条路线的 bbox 内 —— 否则
+ * 「Oasis」「Summit」这种常见词会返回地球另一端的同名地点。
+ * 公共实例限 1 请求/秒，调用方负责 sleep。
+ */
+function geocodeName(
+  name: string,
+  bbox: [number, number, number, number],
+): { lat: number; lon: number } | null {
+  const proxy = detectGeoProxy();
+  if (!proxy) return null;
+  const [s, w, n, e] = bbox;
+  const url =
+    "https://nominatim.openstreetmap.org/search?format=json&limit=1&bounded=1" +
+    `&viewbox=${w},${n},${e},${s}&q=${encodeURIComponent(name)}`;
+  try {
+    const out = execFileSync(
+      "curl",
+      ["-sS", "--max-time", "20", "-x", proxy, "-H", `User-Agent: ${UA}`, url],
+      {
+        encoding: "utf8",
+        maxBuffer: 8 * 1024 * 1024,
+        env: { ...process.env, http_proxy: "", https_proxy: "", all_proxy: "", NODE_USE_ENV_PROXY: "" },
+      },
+    );
+    const arr = JSON.parse(out) as { lat: string; lon: string }[];
+    if (!Array.isArray(arr) || arr.length === 0) return null;
+    const lat = Number(arr[0].lat);
+    const lon = Number(arr[0].lon);
+    if (!Number.isFinite(lat) || !Number.isFinite(lon)) return null;
+    return { lat, lon };
+  } catch {
+    return null;
+  }
 }
 
 async function overpass(query: string, attempts = 4): Promise<{ elements: unknown[] }> {
@@ -2460,6 +2545,39 @@ async function fetchWaypointNodes(
       exact ??
       cands.sort((a, b) => Number(a.osmId.split("/")[1]) - Number(b.osmId.split("/")[1]))[0];
     out.set(spec, { name: hit.name, lat: hit.lat, lon: hit.lon, osmId: hit.osmId });
+  }
+
+  /*
+   * 兜底：Overpass 一个都没对上的点位，改用 Nominatim 按名字反查。
+   *
+   * 为什么需要它：OSM 节点名常和研究给的官方名不一样 ——
+   *「성판악탐방지원센터」在 OSM 里叫「성판악」，尼泊尔同一个村子有好几种拼法。
+   * name 正则全落空时整条线就「无几何数据」，但那不代表地名不存在，
+   * 只代表写法不同。Nominatim 自带拼写容错，把这些点找回来。
+   */
+  const missing = specs.filter((sp) => !out.has(sp));
+  if (missing.length > 0 && detectGeoProxy()) {
+    console.log(`     · ${missing.length} 个点位 Overpass 没找到，改用 Nominatim 反查`);
+    for (const sp of missing) {
+      const label = sp.label || sp.match;
+      /*
+       * 送进 Nominatim 的必须是干净地名。
+       *
+       * sp.label 是给人看的，常带中文注释或括号，比如「백록담（火口湖）」
+       * 「Horcones 入口」 —— 整串丢给地理编码器一条都匹配不上，
+       * 日志里就会看到「Nominatim 也没找到」，看着像 OSM 没这个地名，
+       * 其实是查询串里混进了中文。取 match 的第一个备选即可。
+       */
+      const geoName = (sp.exact ?? sp.match).split("|")[0].trim();
+      const hit = geocodeName(geoName, [s, w, n, e]);
+      if (hit) {
+        out.set(sp, { name: label, lat: hit.lat, lon: hit.lon, osmId: "nominatim" });
+        console.log(`     ✓ ${label} → ${hit.lat.toFixed(4)},${hit.lon.toFixed(4)}  (nominatim)`);
+      } else {
+        console.log(`     · 点位「${label}」Nominatim 也没找到`);
+      }
+      await sleep(1_200);
+    }
   }
   return out;
 }

@@ -47,15 +47,15 @@
     "note": "6〜8月は雨季で霧・大雨、12〜2月は寒波。9〜11月が乾季で最も展望が良いとされる（公式情報ではない）。"
   },
   "permit": {
-    "required": null,
+    "required": false,
     "types": [],
     "how": null,
     "guideRequired": null,
     "horseRequired": null,
     "requirements": [],
-    "status": null,
-    "statusNote": "공식적인 등산 허가·통제 정보를 확인하지 못함. 케이블카 운영사(Sun World)와 베트남 관광청 페이지만 확인됨.",
-    "statusSourceUrl": null,
+    "status": "open",
+    "statusNote": "截至 2026-11-22 未查到越南主管部门（Hoàng Liên 国家公园 / 老街省）发布的封山或限流公告；Sun World 官方页与越南国家旅游局的沙坝页均未列禁止期。这条线的 permit.status 是「没有找到封闭公告」的状态，不是「官方确认自由进入」——山顶缆车与步道分属不同运营方，出发前请再查一次。",
+    "statusSourceUrl": "https://vietnam.travel/places-to-go/northern-midlands-mountains/sapa",
     "note": "국립공원 입장료·가이드 의무 여부는 공식 확인이 필요하다."
   },
   "windows": [
