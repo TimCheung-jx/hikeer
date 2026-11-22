@@ -1,0 +1,1648 @@
+{
+  "id": "mount-assiniboine",
+  "name": "加拿大 阿西尼博因山",
+  "aliases": [
+    "Mount Assiniboine",
+    "Assiniboine Provincial Park",
+    "Nub Peak",
+    "Magog Lake"
+  ],
+  "location": {
+    "regionGroup": "北美",
+    "province": "加拿大·不列颠哥伦比亚省 / 阿尔伯塔省",
+    "area": "Mount Assiniboine 省立公园：Sunshine Village（Banff）→ Citadel Pass → Magog Lake → Wonder Pass → Mount Shark",
+    "startPoint": "Sunshine Village Ski Area（Banff National Park）",
+    "endPoint": "Mount Shark / Spray Reservoir Trailhead"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "加拿大落基「北美马特洪峰」：经 Citadel Pass 进、Wonder Pass 出的 53.5 km 穿越。"
+  },
+  "intensity": {
+    "distanceKm": 53.5,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 4,
+    "daysMax": 5,
+    "maxAltitudeM": 2408,
+    "difficulty": 4,
+    "difficultyRationale": "官方给 Sunshine Village→Magog 27 km / 约 8 h、爬升 488 m、最高 2,408 m；Wonder Pass 线到 Mount Shark 为 22 km + 4.5 km、爬升 700 m、最高 2,378 m。两天各 8 小时以上负重行进，无公路、无补给，天气窗口短。",
+    "acclimatizationDays": 0
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": 2408,
+      "distanceKm": 21.4,
+      "ascentM": 488,
+      "campName": "Og Lake",
+      "note": "Sunshine Village→Magog 官方 27 km，减去 Lodge→Og Lake 5.6 km 得 21.4 km（派生值）；当日经 Citadel Pass，最高 2,408 m。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 5.6,
+      "ascentM": null,
+      "campName": "Magog Lake",
+      "note": "官方 Lodge→Og Lake 5.6 km；下午可轻装登 Nub Peak 或走到 Assiniboine Lodge。"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": 2378,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Magog Lake（第二晚）",
+      "note": "留一天给 Nub Peak、Gog Lake、Wonder Pass 观景点等日行支线；官方未给这些支线里程（Lodge→Wonder Pass 观景点 5.6 km）。"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": 2378,
+      "distanceKm": 26.5,
+      "ascentM": 700,
+      "campName": "出山（Mount Shark）",
+      "note": "Magog→Wonder Pass→Mount Shark：官方 4.5 km 到 Wonder Pass 线 + 22 km 到 Mount Shark，爬升 700 m、最高 2,378 m。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      7,
+      8,
+      9
+    ],
+    "okMonths": [
+      6,
+      10
+    ],
+    "closedMonths": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "note": "无公路进入，冬季只能滑雪进或乘直升机；Magog 营地全年须预订，旺季（夏）建议提前 4 个月。官方未给封山日期，但 11 月–5 月为雪季。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "BC Parks 营地预订",
+      "Banff 国家公园荒野许可（如在 Banff 侧过夜）"
+    ],
+    "how": "BC 侧营地（Magog、Og Lake、Porcupine）在 BC Parks 预订系统订位，可提前 4 个月、07:00 PT 开订，最晚到达日 17:00 PT；Magog 全年须预订。Naiset Huts/Hind Hut 只能经 Assiniboine Lodge 电话预订（403-678-2883）。若在 Banff 侧（Bryant Creek、Marvel Lake）过夜，另需 Banff 荒野许可。",
+    "guideRequired": "not_needed",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "BC Parks 营地预订（Magog / Og Lake / Porcupine）",
+        "mandatory": true,
+        "free": false,
+        "cost": "$10/人/夜",
+        "where": "BC Parks 预订系统 camping.bcparks.ca 或电话 1-800-689-9025",
+        "leadTime": "可提前 4 个月，07:00 PT 开订（例：7/25 入住→4/25 订）；Magog 全年须预订",
+        "materials": [
+          "BC Parks 账号",
+          "入住日期与营位",
+          "组内人数"
+        ],
+        "ageLimit": null,
+        "note": "Magog 40 营位、Og Lake 10、Porcupine 10；单园每年最多 14 夜；到达日 17:00 PT 前须抵达。",
+        "sourceUrl": "https://bcparks.ca/reservations/backcountry-camping/reservations/"
+      },
+      {
+        "name": "Banff 国家公园荒野许可（Banff 侧过夜）",
+        "mandatory": false,
+        "free": false,
+        "cost": "$15/人/夜",
+        "where": "Parks Canada 预订系统 / Banff 与 Lake Louise 游客中心 / 电话 403-762-1556",
+        "leadTime": "按 Parks Canada 预订窗口",
+        "materials": [
+          "国家公园门票",
+          "行程与营地",
+          "熊罐（随机露营）"
+        ],
+        "ageLimit": null,
+        "note": "仅当在 Banff 侧过夜时需要（本线营地均在 BC 侧，通常不需）：4/1–11/15 随机露营强制 IGBC 认证熊罐；指定营地有熊柜/吊杆；每营地最多连住 3 晚。",
+        "sourceUrl": "https://parks.canada.ca/pn-np/ab/banff/activ/arrierepays-backcountry"
+      },
+      {
+        "name": "直升机进出（可选）",
+        "mandatory": false,
+        "free": false,
+        "cost": null,
+        "where": "Mount Assiniboine Lodge 直升机服务",
+        "leadTime": "每周三、五、日飞行，旺季长周末可能调整",
+        "materials": [
+          "有效营地预订（飞入核心区的前提）"
+        ],
+        "ageLimit": null,
+        "note": "官方：飞入核心区必须有有效营地预订；预订经 Assiniboine Lodge。",
+        "sourceUrl": "https://bcparks.ca/mount-assiniboine-park/"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，BC Parks 公园页与徒步页未列全园封闭；营地按季开放并须预订。冬季进入为滑雪或直升机。",
+    "statusSourceUrl": "https://bcparks.ca/mount-assiniboine-park/",
+    "note": "公园内无公路，进出只有步道与直升机两条路；旺季营地与 Naiset Huts 都很紧张。"
+  },
+  "windows": [
+    {
+      "level": "restricted",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 15,
+        "toMonth": 9,
+        "toDay": 30
+      },
+      "reason": "旺季营地必须提前预订（Magog 全年须预订），可提前 4 个月、07:00 PT 开订；无预订不得在核心区扎营。",
+      "sourceUrl": "https://bcparks.ca/reservations/backcountry-camping/reservations/",
+      "scope": "Magog / Og Lake / Porcupine 营地"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 11,
+        "fromDay": 1,
+        "toMonth": 5,
+        "toDay": 31
+      },
+      "reason": "雪季：步道被雪覆盖，常规徒步不可行，只能滑雪进入或乘直升机；Naiset Huts 冬季按整栋预订（$150–240/晚）。",
+      "sourceUrl": "https://bcparks.ca/mount-assiniboine-park/",
+      "scope": "全线"
+    }
+  ],
+  "geometry": {
+    "quality": "osm_routed",
+    "track": [
+      [
+        50.95169,
+        -115.63487
+      ],
+      [
+        50.95075,
+        -115.63524
+      ],
+      [
+        50.9502,
+        -115.63553
+      ],
+      [
+        50.94951,
+        -115.6356
+      ],
+      [
+        50.94873,
+        -115.6363
+      ],
+      [
+        50.94795,
+        -115.63655
+      ],
+      [
+        50.94724,
+        -115.63659
+      ],
+      [
+        50.94666,
+        -115.63635
+      ],
+      [
+        50.94559,
+        -115.63616
+      ],
+      [
+        50.94476,
+        -115.63643
+      ],
+      [
+        50.94449,
+        -115.63633
+      ],
+      [
+        50.94394,
+        -115.63658
+      ],
+      [
+        50.94293,
+        -115.63618
+      ],
+      [
+        50.94268,
+        -115.63563
+      ],
+      [
+        50.94188,
+        -115.63505
+      ],
+      [
+        50.94153,
+        -115.63493
+      ],
+      [
+        50.94034,
+        -115.63392
+      ],
+      [
+        50.93967,
+        -115.63351
+      ],
+      [
+        50.93938,
+        -115.63305
+      ],
+      [
+        50.93851,
+        -115.63244
+      ],
+      [
+        50.93754,
+        -115.63227
+      ],
+      [
+        50.93628,
+        -115.63273
+      ],
+      [
+        50.93543,
+        -115.63233
+      ],
+      [
+        50.93478,
+        -115.63218
+      ],
+      [
+        50.93407,
+        -115.6316
+      ],
+      [
+        50.93337,
+        -115.63042
+      ],
+      [
+        50.93309,
+        -115.63035
+      ],
+      [
+        50.93249,
+        -115.63057
+      ],
+      [
+        50.9318,
+        -115.63046
+      ],
+      [
+        50.93096,
+        -115.63008
+      ],
+      [
+        50.92948,
+        -115.63037
+      ],
+      [
+        50.92884,
+        -115.63076
+      ],
+      [
+        50.92781,
+        -115.6309
+      ],
+      [
+        50.92712,
+        -115.63086
+      ],
+      [
+        50.92618,
+        -115.63039
+      ],
+      [
+        50.92482,
+        -115.63015
+      ],
+      [
+        50.92281,
+        -115.62927
+      ],
+      [
+        50.922,
+        -115.62785
+      ],
+      [
+        50.92182,
+        -115.62695
+      ],
+      [
+        50.92137,
+        -115.62586
+      ],
+      [
+        50.92094,
+        -115.6254
+      ],
+      [
+        50.92074,
+        -115.62533
+      ],
+      [
+        50.92031,
+        -115.62458
+      ],
+      [
+        50.91992,
+        -115.62414
+      ],
+      [
+        50.91947,
+        -115.62398
+      ],
+      [
+        50.91906,
+        -115.62383
+      ],
+      [
+        50.91857,
+        -115.62377
+      ],
+      [
+        50.9179,
+        -115.62383
+      ],
+      [
+        50.9176,
+        -115.62375
+      ],
+      [
+        50.91705,
+        -115.62425
+      ],
+      [
+        50.91684,
+        -115.62438
+      ],
+      [
+        50.91638,
+        -115.62525
+      ],
+      [
+        50.91589,
+        -115.62584
+      ],
+      [
+        50.91491,
+        -115.62538
+      ],
+      [
+        50.91448,
+        -115.62577
+      ],
+      [
+        50.91382,
+        -115.62707
+      ],
+      [
+        50.91307,
+        -115.62799
+      ],
+      [
+        50.9129,
+        -115.62761
+      ],
+      [
+        50.91261,
+        -115.62706
+      ],
+      [
+        50.91248,
+        -115.62658
+      ],
+      [
+        50.91216,
+        -115.62591
+      ],
+      [
+        50.91211,
+        -115.62562
+      ],
+      [
+        50.91206,
+        -115.62493
+      ],
+      [
+        50.91193,
+        -115.62462
+      ],
+      [
+        50.91164,
+        -115.6242
+      ],
+      [
+        50.91153,
+        -115.62359
+      ],
+      [
+        50.91126,
+        -115.62232
+      ],
+      [
+        50.91108,
+        -115.62204
+      ],
+      [
+        50.91081,
+        -115.62149
+      ],
+      [
+        50.91067,
+        -115.62127
+      ],
+      [
+        50.91043,
+        -115.62093
+      ],
+      [
+        50.91022,
+        -115.62082
+      ],
+      [
+        50.90997,
+        -115.62044
+      ],
+      [
+        50.90989,
+        -115.62058
+      ],
+      [
+        50.90956,
+        -115.62062
+      ],
+      [
+        50.90832,
+        -115.62313
+      ],
+      [
+        50.90833,
+        -115.62468
+      ],
+      [
+        50.90852,
+        -115.62597
+      ],
+      [
+        50.90855,
+        -115.62632
+      ],
+      [
+        50.90845,
+        -115.62672
+      ],
+      [
+        50.90828,
+        -115.6271
+      ],
+      [
+        50.90807,
+        -115.62851
+      ],
+      [
+        50.90786,
+        -115.63012
+      ],
+      [
+        50.90781,
+        -115.63054
+      ],
+      [
+        50.90788,
+        -115.63153
+      ],
+      [
+        50.90772,
+        -115.63194
+      ],
+      [
+        50.90738,
+        -115.63228
+      ],
+      [
+        50.90719,
+        -115.63267
+      ],
+      [
+        50.90702,
+        -115.63296
+      ],
+      [
+        50.90696,
+        -115.6332
+      ],
+      [
+        50.90657,
+        -115.63387
+      ],
+      [
+        50.90639,
+        -115.63425
+      ],
+      [
+        50.90625,
+        -115.63438
+      ],
+      [
+        50.90584,
+        -115.63489
+      ],
+      [
+        50.90568,
+        -115.6351
+      ],
+      [
+        50.90539,
+        -115.63584
+      ],
+      [
+        50.90539,
+        -115.63584
+      ]
+    ],
+    "waypoints": [
+      {
+        "name": "Og Lake",
+        "lat": 50.95166,
+        "lon": -115.6347,
+        "altitudeM": 2063,
+        "kind": "camp",
+        "day": 1,
+        "osmId": "node/815115283",
+        "note": "OSM 名称：Og Lake Campground"
+      },
+      {
+        "name": "Magog Lake",
+        "lat": 50.90082,
+        "lon": -115.63143,
+        "altitudeM": 2134,
+        "kind": "camp",
+        "day": 2,
+        "osmId": "nominatim",
+        "note": null
+      }
+    ],
+    "elevation": [
+      {
+        "km": 0,
+        "altM": 2063
+      },
+      {
+        "km": 0.1,
+        "altM": 2075
+      },
+      {
+        "km": 0.2,
+        "altM": 2075
+      },
+      {
+        "km": 0.2,
+        "altM": 2066
+      },
+      {
+        "km": 0.3,
+        "altM": 2072
+      },
+      {
+        "km": 0.4,
+        "altM": 2071
+      },
+      {
+        "km": 0.5,
+        "altM": 2071
+      },
+      {
+        "km": 0.6,
+        "altM": 2071
+      },
+      {
+        "km": 0.7,
+        "altM": 2061
+      },
+      {
+        "km": 0.8,
+        "altM": 2066
+      },
+      {
+        "km": 0.8,
+        "altM": 2066
+      },
+      {
+        "km": 0.9,
+        "altM": 2072
+      },
+      {
+        "km": 1,
+        "altM": 2064
+      },
+      {
+        "km": 1.1,
+        "altM": 2064
+      },
+      {
+        "km": 1.2,
+        "altM": 2076
+      },
+      {
+        "km": 1.2,
+        "altM": 2075
+      },
+      {
+        "km": 1.3,
+        "altM": 2086
+      },
+      {
+        "km": 1.4,
+        "altM": 2086
+      },
+      {
+        "km": 1.5,
+        "altM": 2086
+      },
+      {
+        "km": 1.6,
+        "altM": 2087
+      },
+      {
+        "km": 1.7,
+        "altM": 2082
+      },
+      {
+        "km": 1.8,
+        "altM": 2094
+      },
+      {
+        "km": 1.9,
+        "altM": 2083
+      },
+      {
+        "km": 2,
+        "altM": 2088
+      },
+      {
+        "km": 2.1,
+        "altM": 2093
+      },
+      {
+        "km": 2.2,
+        "altM": 2083
+      },
+      {
+        "km": 2.2,
+        "altM": 2091
+      },
+      {
+        "km": 2.3,
+        "altM": 2093
+      },
+      {
+        "km": 2.4,
+        "altM": 2093
+      },
+      {
+        "km": 2.5,
+        "altM": 2097
+      },
+      {
+        "km": 2.6,
+        "altM": 2102
+      },
+      {
+        "km": 2.7,
+        "altM": 2098
+      },
+      {
+        "km": 2.8,
+        "altM": 2093
+      },
+      {
+        "km": 2.9,
+        "altM": 2097
+      },
+      {
+        "km": 3,
+        "altM": 2104
+      },
+      {
+        "km": 3.2,
+        "altM": 2107
+      },
+      {
+        "km": 3.4,
+        "altM": 2102
+      },
+      {
+        "km": 3.5,
+        "altM": 2099
+      },
+      {
+        "km": 3.6,
+        "altM": 2099
+      },
+      {
+        "km": 3.7,
+        "altM": 2102
+      },
+      {
+        "km": 3.8,
+        "altM": 2102
+      },
+      {
+        "km": 3.8,
+        "altM": 2112
+      },
+      {
+        "km": 3.8,
+        "altM": 2106
+      },
+      {
+        "km": 3.9,
+        "altM": 2123
+      },
+      {
+        "km": 3.9,
+        "altM": 2123
+      },
+      {
+        "km": 4,
+        "altM": 2147
+      },
+      {
+        "km": 4,
+        "altM": 2147
+      },
+      {
+        "km": 4.1,
+        "altM": 2153
+      },
+      {
+        "km": 4.2,
+        "altM": 2131
+      },
+      {
+        "km": 4.2,
+        "altM": 2140
+      },
+      {
+        "km": 4.3,
+        "altM": 2140
+      },
+      {
+        "km": 4.3,
+        "altM": 2153
+      },
+      {
+        "km": 4.4,
+        "altM": 2153
+      },
+      {
+        "km": 4.5,
+        "altM": 2159
+      },
+      {
+        "km": 4.6,
+        "altM": 2159
+      },
+      {
+        "km": 4.7,
+        "altM": 2167
+      },
+      {
+        "km": 4.8,
+        "altM": 2175
+      },
+      {
+        "km": 4.8,
+        "altM": 2175
+      },
+      {
+        "km": 4.9,
+        "altM": 2174
+      },
+      {
+        "km": 4.9,
+        "altM": 2173
+      },
+      {
+        "km": 5,
+        "altM": 2172
+      },
+      {
+        "km": 5,
+        "altM": 2172
+      },
+      {
+        "km": 5,
+        "altM": 2177
+      },
+      {
+        "km": 5.1,
+        "altM": 2177
+      },
+      {
+        "km": 5.1,
+        "altM": 2176
+      },
+      {
+        "km": 5.2,
+        "altM": 2178
+      },
+      {
+        "km": 5.2,
+        "altM": 2174
+      },
+      {
+        "km": 5.3,
+        "altM": 2174
+      },
+      {
+        "km": 5.3,
+        "altM": 2172
+      },
+      {
+        "km": 5.3,
+        "altM": 2172
+      },
+      {
+        "km": 5.4,
+        "altM": 2174
+      },
+      {
+        "km": 5.4,
+        "altM": 2174
+      },
+      {
+        "km": 5.4,
+        "altM": 2171
+      },
+      {
+        "km": 5.5,
+        "altM": 2171
+      },
+      {
+        "km": 5.5,
+        "altM": 2171
+      },
+      {
+        "km": 5.7,
+        "altM": 2149
+      },
+      {
+        "km": 5.8,
+        "altM": 2152
+      },
+      {
+        "km": 5.9,
+        "altM": 2154
+      },
+      {
+        "km": 5.9,
+        "altM": 2156
+      },
+      {
+        "km": 6,
+        "altM": 2156
+      },
+      {
+        "km": 6,
+        "altM": 2144
+      },
+      {
+        "km": 6.1,
+        "altM": 2147
+      },
+      {
+        "km": 6.2,
+        "altM": 2155
+      },
+      {
+        "km": 6.3,
+        "altM": 2155
+      },
+      {
+        "km": 6.3,
+        "altM": 2169
+      },
+      {
+        "km": 6.4,
+        "altM": 2169
+      },
+      {
+        "km": 6.4,
+        "altM": 2163
+      },
+      {
+        "km": 6.4,
+        "altM": 2180
+      },
+      {
+        "km": 6.5,
+        "altM": 2180
+      },
+      {
+        "km": 6.5,
+        "altM": 2180
+      },
+      {
+        "km": 6.5,
+        "altM": 2180
+      },
+      {
+        "km": 6.6,
+        "altM": 2180
+      },
+      {
+        "km": 6.6,
+        "altM": 2180
+      },
+      {
+        "km": 6.7,
+        "altM": 2180
+      },
+      {
+        "km": 6.7,
+        "altM": 2177
+      },
+      {
+        "km": 6.7,
+        "altM": 2177
+      },
+      {
+        "km": 6.7,
+        "altM": 2177
+      }
+    ],
+    "attribution": "轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © Open-Meteo / Copernicus DEM",
+    "osmIds": [
+      "node/815115283",
+      "nominatim"
+    ],
+    "sources": [],
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "terrain": {
+      "bbox": [
+        50.89168,
+        -115.64788,
+        50.96539,
+        -115.60915
+      ],
+      "nx": 12,
+      "ny": 35,
+      "alts": [
+        2238,
+        2178,
+        2149,
+        2180,
+        2196,
+        2255,
+        2333,
+        2410,
+        2516,
+        2623,
+        2501,
+        2414,
+        2271,
+        2156,
+        2138,
+        2136,
+        2161,
+        2212,
+        2331,
+        2410,
+        2582,
+        2676,
+        2546,
+        2339,
+        2313,
+        2167,
+        2139,
+        2134,
+        2133,
+        2178,
+        2225,
+        2393,
+        2562,
+        2506,
+        2366,
+        2230,
+        2330,
+        2169,
+        2135,
+        2134,
+        2134,
+        2159,
+        2168,
+        2297,
+        2398,
+        2360,
+        2263,
+        2223,
+        2353,
+        2209,
+        2140,
+        2143,
+        2135,
+        2134,
+        2134,
+        2196,
+        2242,
+        2249,
+        2238,
+        2226,
+        2363,
+        2238,
+        2192,
+        2167,
+        2168,
+        2134,
+        2134,
+        2135,
+        2184,
+        2218,
+        2219,
+        2241,
+        2350,
+        2229,
+        2199,
+        2176,
+        2171,
+        2134,
+        2134,
+        2136,
+        2162,
+        2202,
+        2204,
+        2227,
+        2255,
+        2225,
+        2229,
+        2208,
+        2191,
+        2145,
+        2135,
+        2143,
+        2158,
+        2182,
+        2191,
+        2222,
+        2221,
+        2230,
+        2246,
+        2220,
+        2198,
+        2171,
+        2156,
+        2152,
+        2166,
+        2182,
+        2203,
+        2221,
+        2229,
+        2272,
+        2266,
+        2207,
+        2187,
+        2179,
+        2172,
+        2178,
+        2180,
+        2196,
+        2206,
+        2226,
+        2309,
+        2310,
+        2279,
+        2244,
+        2215,
+        2181,
+        2167,
+        2155,
+        2163,
+        2179,
+        2208,
+        2222,
+        2362,
+        2322,
+        2313,
+        2275,
+        2243,
+        2207,
+        2167,
+        2136,
+        2155,
+        2200,
+        2209,
+        2204,
+        2386,
+        2392,
+        2362,
+        2297,
+        2273,
+        2204,
+        2150,
+        2131,
+        2174,
+        2180,
+        2167,
+        2155,
+        2472,
+        2457,
+        2392,
+        2312,
+        2273,
+        2164,
+        2118,
+        2114,
+        2149,
+        2185,
+        2171,
+        2146,
+        2415,
+        2367,
+        2331,
+        2326,
+        2247,
+        2120,
+        2099,
+        2111,
+        2117,
+        2145,
+        2146,
+        2161,
+        2364,
+        2354,
+        2318,
+        2328,
+        2231,
+        2107,
+        2097,
+        2097,
+        2102,
+        2131,
+        2149,
+        2178,
+        2382,
+        2374,
+        2318,
+        2307,
+        2216,
+        2104,
+        2090,
+        2101,
+        2114,
+        2143,
+        2159,
+        2166,
+        2453,
+        2427,
+        2336,
+        2289,
+        2190,
+        2098,
+        2110,
+        2114,
+        2137,
+        2130,
+        2153,
+        2166,
+        2567,
+        2478,
+        2318,
+        2256,
+        2180,
+        2101,
+        2104,
+        2110,
+        2114,
+        2128,
+        2137,
+        2188,
+        2462,
+        2354,
+        2285,
+        2232,
+        2153,
+        2091,
+        2082,
+        2103,
+        2119,
+        2132,
+        2159,
+        2224,
+        2359,
+        2290,
+        2267,
+        2175,
+        2115,
+        2081,
+        2092,
+        2110,
+        2132,
+        2153,
+        2197,
+        2258,
+        2288,
+        2279,
+        2261,
+        2134,
+        2121,
+        2085,
+        2150,
+        2140,
+        2151,
+        2184,
+        2227,
+        2291,
+        2275,
+        2262,
+        2185,
+        2133,
+        2125,
+        2135,
+        2174,
+        2172,
+        2184,
+        2234,
+        2282,
+        2382,
+        2231,
+        2221,
+        2148,
+        2087,
+        2075,
+        2131,
+        2202,
+        2208,
+        2218,
+        2273,
+        2329,
+        2437,
+        2184,
+        2187,
+        2090,
+        2072,
+        2064,
+        2082,
+        2223,
+        2250,
+        2259,
+        2325,
+        2405,
+        2450,
+        2177,
+        2151,
+        2102,
+        2068,
+        2068,
+        2051,
+        2214,
+        2268,
+        2291,
+        2326,
+        2364,
+        2466,
+        2195,
+        2151,
+        2111,
+        2071,
+        2043,
+        2035,
+        2141,
+        2295,
+        2295,
+        2304,
+        2307,
+        2388,
+        2238,
+        2195,
+        2126,
+        2088,
+        2052,
+        2064,
+        2146,
+        2273,
+        2291,
+        2337,
+        2338,
+        2321,
+        2239,
+        2218,
+        2147,
+        2106,
+        2063,
+        2080,
+        2188,
+        2296,
+        2310,
+        2369,
+        2370,
+        2369,
+        2233,
+        2206,
+        2196,
+        2120,
+        2066,
+        2099,
+        2229,
+        2381,
+        2442,
+        2477,
+        2483,
+        2486,
+        2208,
+        2218,
+        2185,
+        2144,
+        2103,
+        2112,
+        2227,
+        2373,
+        2500,
+        2627,
+        2649,
+        2657,
+        2184,
+        2209,
+        2195,
+        2117,
+        2097,
+        2088,
+        2221,
+        2356,
+        2507,
+        2647,
+        2750,
+        2748,
+        2150,
+        2152,
+        2107,
+        2061,
+        2080,
+        2129,
+        2228,
+        2355,
+        2551,
+        2634,
+        2554,
+        2453,
+        2115,
+        2064,
+        2045,
+        2064,
+        2100,
+        2183,
+        2285,
+        2407,
+        2582,
+        2497,
+        2415,
+        2408,
+        2021,
+        2031,
+        2046,
+        2108,
+        2168,
+        2271,
+        2373,
+        2508,
+        2439,
+        2394,
+        2361,
+        2344
+      ],
+      "source": "Open-Meteo / Copernicus DEM（地形高程，不含植被与建筑）"
+    }
+  },
+  "access": {
+    "nearestCity": "Banff, AB / Canmore, AB",
+    "nearestAirport": "Calgary International Airport (YYC)",
+    "driveHoursFromCity": null,
+    "selfDriveOk": true,
+    "charterNeeded": true,
+    "note": "西端 Sunshine Village 距 Banff 约 20 分钟（官方：Sunshine 通道在 Trans-Canada 以西 10 km，私家车只到 Bourgeau 停车场，再走 6 km 到村）；东端 Mount Shark 在 Smith Dorrien 公路旁。两端相距远，需接驳。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Og Lake",
+        "altitudeM": null,
+        "water": "取 Og 湖水，须过滤/煮沸",
+        "condition": "10 营位、1 旱厕、金属熊箱+吊食、无自来水龙头、中央炊事区",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "Magog Lake",
+        "altitudeM": null,
+        "water": "3 个水龙头（煮沸后饮用）",
+        "condition": "40 营位、4 旱厕、熊箱+吊食、2023 年新建半封闭炊事棚、禁火",
+        "hasLodge": false
+      },
+      {
+        "day": 3,
+        "name": "Magog Lake（第二晚）",
+        "altitudeM": null,
+        "water": "同上",
+        "condition": "同上；可改住 Naiset Huts（由 Assiniboine Lodge 运营，冬季 $30/人/夜）",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "出山（Mount Shark）",
+        "altitudeM": null,
+        "water": "沿途溪水，需处理",
+        "condition": "当日 26.5 km 翻 Wonder Pass 出山",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "无任何补给点；Assiniboine Lodge 只提供住宿与餐饮（住客），不对外补给。食物须一次背足 4–5 天。",
+    "waterSources": "Og Lake、Magog Lake（水龙头需煮沸）、Wonder Pass 沿线溪流；官方对 Magog 与 Og Lake 均标注 boil water。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "经 Assiniboine Pass 下撤至 Mount Shark / Spray Reservoir（21 km + 4 km）",
+      "经 Wonder Pass 下撤至 Mount Shark（22 km + 4.5 km）",
+      "乘直升机撤离（Assiniboine Lodge 每周三、五、日航班）"
+    ],
+    "nearestHospital": "Banff Mineral Springs Hospital, Banff, AB",
+    "rescueNote": "园内无公路，救援依赖直升机或步道进入，响应以小时到天计；无手机信号。",
+    "satelliteRequired": true,
+    "signalCoverage": "全程基本无信号，Lodge 附近偶有"
+  },
+  "experience": {
+    "highlights": [
+      "Assiniboine 峰（3,618 m）的「北美马特洪峰」金字塔造型",
+      "Magog Lake 与 Sunburst Lake 的倒影",
+      "Nub Peak 360° 视野",
+      "Citadel Pass 的高山草甸"
+    ],
+    "photographySpots": [
+      "Nub Peak 望 Assiniboine 与 Magog Lake",
+      "Sunburst Lake 日出",
+      "Wonder Pass 观景点",
+      "Citadel Pass 草甸"
+    ],
+    "gearEssential": [
+      "熊罐或按营地规定的储粮方式",
+      "4–5 天食物",
+      "净水器",
+      "防风防雨外层",
+      "登山杖"
+    ],
+    "suitableFor": [
+      "有 4 天以上负重徒步经验者",
+      "想看不列颠哥伦比亚省落基山标志性山峰的人",
+      "能接受无信号、无补给的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Mount Assiniboine Park - BC Parks",
+        "url": "https://bcparks.ca/mount-assiniboine-park/",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Mount Assiniboine Park: Hiking - BC Parks",
+        "url": "https://bcparks.ca/mount-assiniboine-park/hiking/",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry camping reservations - BC Parks",
+        "url": "https://bcparks.ca/reservations/backcountry-camping/reservations/",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Mount Assiniboine Provincial Park: Campgrounds, Huts & Shelters",
+        "url": "https://nrs.objectstore.gov.bc.ca/kuwyyf/mount_assiniboine_campground_report_e6a84762a3.pdf",
+        "site": "BC Parks",
+        "type": "官方公告",
+        "publishedAt": "2024-02-14",
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Backcountry camping - Banff National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/banff/activ/arrierepays-backcountry",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Fees - Banff National Park",
+        "url": "https://parks.canada.ca/pn-np/ab/banff/visit/tarifs-fees",
+        "site": "Parks Canada",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Assiniboine Lodge",
+        "url": "https://assiniboinelodge.com/",
+        "site": "Assiniboine Lodge",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "PNOA's Epic Mount Assiniboine Backpacking Adventure (September 9–14, 2025)",
+        "url": "https://pnoa.ca/pnoas-epic-mount-assiniboine-backpacking-adventure-september-9-14-2025/",
+        "site": "PNOA",
+        "type": "个人游记",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "里程为官方分段值相加：Sunshine Village→Magog 27 km + Magog→Wonder Pass 线 4.5 km + Wonder Pass 线→Mount Shark 22 km = 53.5 km（派生值，官方未给整条穿越的总里程）。最高点取 Sunshine 线官方 max 2,408 m（Wonder Pass 线为 2,378 m）。营地海拔官方未给（仅有营地设施表），故 camps[].altitudeM 全部为 null；第 1 天里程 21.4 km 为 27−5.6 的派生值。Assiniboine 峰 3,618 m 是官方公园页数值，但不在本线路上（需另攀或日行至山脚）。",
+    "crowdLevel": "many",
+    "crowdNote": "Magog Lake 是最热门营地，夏季周末与长周末提前 4 个月即被订满；Naiset Huts 与 Lodge 需更早。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "high",
+    "fieldConfidence": {
+      "intensity.distanceKm": "medium",
+      "intensity.maxAltitudeM": "high",
+      "permit.requirements": "high",
+      "logistics.camps": "high",
+      "altitudeProfile": "medium",
+      "season.bestMonths": "medium"
+    },
+    "needsReview": true
+  },
+  "photos": [
+    {
+      "title": "Wonder Peak from Mount Assiniboine Provincial Park",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Wonder_Peak_from_Mount_Assiniboine_Provincial_Park.jpg/1280px-Wonder_Peak_from_Mount_Assiniboine_Provincial_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Wonder_Peak_from_Mount_Assiniboine_Provincial_Park.jpg",
+      "author": "Kurt Stegmüller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Rock Isle Lake, Mount Assiniboine Provincial Park, Kootenays, Canada",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Rock_Isle_Lake%2C_Mount_Assiniboine_Provincial_Park%2C_Kootenays%2C_Canada.jpg/1280px-Rock_Isle_Lake%2C_Mount_Assiniboine_Provincial_Park%2C_Kootenays%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Rock_Isle_Lake,_Mount_Assiniboine_Provincial_Park,_Kootenays,_Canada.jpg",
+      "author": "BenHWilson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Mount Assiniboine peak with Lake Magog And Sunburst Lake in front",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Mount_Assiniboine_peak_with_Lake_Magog_And_Sunburst_Lake_in_front.jpg/1280px-Mount_Assiniboine_peak_with_Lake_Magog_And_Sunburst_Lake_in_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mount_Assiniboine_peak_with_Lake_Magog_And_Sunburst_Lake_in_front.jpg",
+      "author": "UraniumPickle",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Marvel Lake in Mount Assiniboine Provincial Park",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Marvel_Lake_in_Mount_Assiniboine_Provincial_Park.jpg/1280px-Marvel_Lake_in_Mount_Assiniboine_Provincial_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Marvel_Lake_in_Mount_Assiniboine_Provincial_Park.jpg",
+      "author": "Edna Winti",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Gloria Lake in Mount Assiniboine Provincial Park",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Gloria_Lake_in_Mount_Assiniboine_Provincial_Park.jpg/1280px-Gloria_Lake_in_Mount_Assiniboine_Provincial_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Gloria_Lake_in_Mount_Assiniboine_Provincial_Park.jpg",
+      "author": "Edna Winti",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Mount Assiniboine Provincial Park Lodge",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Mount_Assiniboine_Provincial_Park_Lodge.jpg/1280px-Mount_Assiniboine_Provincial_Park_Lodge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mount_Assiniboine_Provincial_Park_Lodge.jpg",
+      "author": "Kurt Stegmüller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
+}

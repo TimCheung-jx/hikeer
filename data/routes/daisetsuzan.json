@@ -792,5 +792,42 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Asahidake, Daisetsuzan Volcanic Group - Asahidake6039",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Asahidake%2C_Daisetsuzan_Volcanic_Group_-_Asahidake6039.jpg/1280px-Asahidake%2C_Daisetsuzan_Volcanic_Group_-_Asahidake6039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Asahidake,_Daisetsuzan_Volcanic_Group_-_Asahidake6039.jpg",
+      "author": "lumoplank",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Asahidake, Daisetsuzan Volcanic Group - Asahidake6036",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Asahidake%2C_Daisetsuzan_Volcanic_Group_-_Asahidake6036.jpg/1280px-Asahidake%2C_Daisetsuzan_Volcanic_Group_-_Asahidake6036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Asahidake,_Daisetsuzan_Volcanic_Group_-_Asahidake6036.jpg",
+      "author": "lumoplank",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Daisetsuzan Volcanic Group seen from Woody Life, April 2023 03",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Daisetsuzan_Volcanic_Group_seen_from_Woody_Life%2C_April_2023_03.jpg/1280px-Daisetsuzan_Volcanic_Group_seen_from_Woody_Life%2C_April_2023_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Daisetsuzan_Volcanic_Group_seen_from_Woody_Life,_April_2023_03.jpg",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Daisetsuzan Volcanic Group seen from Woody Life, April 2023 02",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Daisetsuzan_Volcanic_Group_seen_from_Woody_Life%2C_April_2023_02.jpg/1280px-Daisetsuzan_Volcanic_Group_seen_from_Woody_Life%2C_April_2023_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Daisetsuzan_Volcanic_Group_seen_from_Woody_Life,_April_2023_02.jpg",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }

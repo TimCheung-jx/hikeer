@@ -1,0 +1,1816 @@
+{
+  "id": "langtang-valley",
+  "name": "朗塘谷 Langtang Valley",
+  "aliases": [
+    "Langtang Trek",
+    "Langtang Valley Trek",
+    "朗塘谷徒步",
+    "Langtang National Park Trek"
+  ],
+  "location": {
+    "regionGroup": "南亚",
+    "province": "巴格马蒂省 Bagmati Province",
+    "area": "Rasuwa 区 · Langtang 国家公园（Dhunche–Syabrubesi–Kyanjin Gompa）",
+    "startPoint": "Syabrubesi",
+    "endPoint": "Syabrubesi"
+  },
+  "trail": {
+    "type": "往返",
+    "summary": "加德满都北上 8 小时车程，Langtang 谷地往返，Kyanjin Ri 俯瞰 7,000 米级群峰"
+  },
+  "intensity": {
+    "distanceKm": 77,
+    "totalAscentM": null,
+    "totalDescentM": null,
+    "daysMin": 8,
+    "daysMax": 12,
+    "maxAltitudeM": 4773,
+    "difficulty": 3,
+    "difficultyRationale": "8 天版本含 2 个车日，实际徒步 5-6 天，日均 5-7 小时、爬升 500-800 米。最高住宿点 Kyanjin Gompa 3,865 米，行程把适应日放在 Kyanjin，单日最大爬升出现在 Kyanjin Ri 侧线（约 900 米）。难点不在技术地形，而在 3,000 米以上连续过夜与谷底湿滑石阶。",
+    "acclimatizationDays": 1
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 1503,
+      "maxAltM": 1503,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Syabrubesi",
+      "note": "加德满都—Syabrubesi 约 130 km 盘山路，7-9 小时"
+    },
+    {
+      "day": 2,
+      "campAltM": 2470,
+      "maxAltM": 2470,
+      "distanceKm": 11,
+      "ascentM": 967,
+      "campName": "Lama Hotel",
+      "note": "经 Rimche（2,400 m），5 小时"
+    },
+    {
+      "day": 3,
+      "campAltM": 3430,
+      "maxAltM": 3430,
+      "distanceKm": 15,
+      "ascentM": 960,
+      "campName": "Langtang Village",
+      "note": "经 Ghoda Tabela（3,030 m）军检查站登记，6 小时"
+    },
+    {
+      "day": 4,
+      "campAltM": 3865,
+      "maxAltM": 3865,
+      "distanceKm": 7,
+      "ascentM": 435,
+      "campName": "Kyanjin Gompa",
+      "note": "2-3 小时短日，为次日观景蓄力；页面另处写 3,830 m"
+    },
+    {
+      "day": 5,
+      "campAltM": 3865,
+      "maxAltM": 4773,
+      "distanceKm": 10,
+      "ascentM": 908,
+      "campName": "Kyanjin Gompa",
+      "note": "适应日：Kyanjin Ri 4,773 m 或 Tserko Ri 侧线，4 小时"
+    },
+    {
+      "day": 6,
+      "campAltM": 2470,
+      "maxAltM": 3865,
+      "distanceKm": 21.5,
+      "ascentM": 200,
+      "campName": "Lama Hotel",
+      "note": "长下撤日，6-7 小时"
+    },
+    {
+      "day": 7,
+      "campAltM": 1503,
+      "maxAltM": 2470,
+      "distanceKm": 11,
+      "ascentM": 100,
+      "campName": "Syabrubesi",
+      "note": "回到公路起点"
+    },
+    {
+      "day": 8,
+      "campAltM": 1350,
+      "maxAltM": 1503,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "加德满都",
+      "note": "7-9 小时车程返城"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      10,
+      11,
+      3,
+      4,
+      5
+    ],
+    "okMonths": [
+      9,
+      12,
+      1,
+      2,
+      6
+    ],
+    "closedMonths": [],
+    "note": "NTB 官方口径：最佳为 10-11 月与 3-5 月（高海拔处偏冷），6-9 月为季风期，12-2 月为雪季。季风期并非禁止进入，但滑坡、塌方与蚂蟥风险显著上升；1-2 月 Kyanjin 以上常积雪，茶馆部分歇业。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "Langtang 国家公园门票",
+      "TIMS 卡"
+    ],
+    "how": "两步：①在加德满都 Tourist Service Center（Bhrikutimandap）或 Dhunche/Syabrubesi 入口买 Langtang 国家公园门票；②通过注册旅行社办 Revised TIMS 卡（2023-03-31 起新版，必须由持证向导与注册旅行社签发，线上付费）。两项都要查护照原件与照片。",
+    "guideRequired": "required",
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "Langtang 国家公园门票",
+        "mandatory": true,
+        "free": false,
+        "cost": "外国人 NPR 3,000/人；SAARC 国民 NPR 1,500；尼泊尔人 NPR 100；10 岁以下免费",
+        "where": "加德满都 Tourist Service Center（Bhrikutimandap）或 Dhunche、Syabrubesi 公园入口",
+        "leadTime": "现场办理，立等可取",
+        "materials": [
+          "护照原件",
+          "护照复印件",
+          "证件照"
+        ],
+        "ageLimit": "10 岁以下免费",
+        "note": "NTB 公园费页与 NTB Langtang 页对尼泊尔人票价口径不一致（100 vs 25），以公园费页为准。",
+        "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees"
+      },
+      {
+        "name": "TIMS 卡（Trekkers' Information Management System）",
+        "mandatory": true,
+        "free": false,
+        "cost": "非 SAARC 国民 NPR 2,000/人；SAARC 国民 NPR 1,000/人",
+        "where": "由注册徒步旅行社在 TIMS 系统线上签发；NTB 服务中心亦可办理",
+        "leadTime": "通常 1 个工作日，需先确定向导与行程",
+        "materials": [
+          "护照原件",
+          "护照复印件",
+          "证件照",
+          "旅行社行程单",
+          "保险单（部分旅行社要求）"
+        ],
+        "ageLimit": null,
+        "note": "Revised TIMS 自 2023-03-31 生效。NTB 受管路线清单明确列出 Langtang Trek，因此无 TIMS 无法通过 Dhunche 检查站。",
+        "sourceUrl": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card"
+      }
+    ],
+    "status": "open",
+    "statusNote": "截至 2026-11-22，NTB 旅行公告页没有针对 Langtang/Rasuwa 的封闭或限制通告；最近一条是 2026-10-29 的强降雨预警（气旋 Arnab），已过期。2026-11 为官方最佳季，道路与茶馆正常运营。",
+    "statusSourceUrl": "https://ntb.gov.np/en/travel-updates1",
+    "note": "朗塘不属于限制区（restricted area），不需要特别许可，但 TIMS 与门票缺一不可；Dhunche、Ghoda Tabela 设有军/警检查站会查证件。"
+  },
+  "windows": [
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 6,
+        "fromDay": 15,
+        "toMonth": 9,
+        "toDay": 15
+      },
+      "reason": "季风期强降雨，Rasuwa 公路与谷内步道多处滑坡、塌方，NTB 把 6-9 月列为 monsoon 季",
+      "sourceUrl": "https://ntb.gov.np/en/langtang",
+      "scope": "加德满都—Syabrubesi 公路及谷内步道全线"
+    },
+    {
+      "level": "advisory",
+      "span": {
+        "type": "annual",
+        "fromMonth": 12,
+        "fromDay": 15,
+        "toMonth": 2,
+        "toDay": 28
+      },
+      "reason": "Kyanjin 以上积雪，茶馆部分歇业，NTB 将 12-2 月标注为雪季",
+      "sourceUrl": "https://ntb.gov.np/en/langtang",
+      "scope": "Langtang Village 以上至高海拔侧线"
+    }
+  ],
+  "geometry": {
+    "quality": "osm_waypoints",
+    "track": [
+      [
+        28.16154,
+        85.42981
+      ],
+      [
+        28.21567,
+        85.50689
+      ],
+      [
+        28.2156,
+        85.50712
+      ],
+      [
+        28.21595,
+        85.50772
+      ],
+      [
+        28.21598,
+        85.5078
+      ],
+      [
+        28.21593,
+        85.50818
+      ],
+      [
+        28.21599,
+        85.50857
+      ],
+      [
+        28.21579,
+        85.5089
+      ],
+      [
+        28.21567,
+        85.50921
+      ],
+      [
+        28.21535,
+        85.50944
+      ],
+      [
+        28.21532,
+        85.50978
+      ],
+      [
+        28.21573,
+        85.51019
+      ],
+      [
+        28.21595,
+        85.51035
+      ],
+      [
+        28.21601,
+        85.51069
+      ],
+      [
+        28.21592,
+        85.51124
+      ],
+      [
+        28.21586,
+        85.51148
+      ],
+      [
+        28.2162,
+        85.51192
+      ],
+      [
+        28.21631,
+        85.512
+      ],
+      [
+        28.21647,
+        85.51239
+      ],
+      [
+        28.21642,
+        85.51288
+      ],
+      [
+        28.2165,
+        85.51332
+      ],
+      [
+        28.21645,
+        85.51355
+      ],
+      [
+        28.21626,
+        85.5139
+      ],
+      [
+        28.21608,
+        85.51422
+      ],
+      [
+        28.21604,
+        85.51464
+      ],
+      [
+        28.21595,
+        85.51505
+      ],
+      [
+        28.21591,
+        85.51558
+      ],
+      [
+        28.21588,
+        85.51585
+      ],
+      [
+        28.21586,
+        85.51629
+      ],
+      [
+        28.21582,
+        85.5167
+      ],
+      [
+        28.21593,
+        85.51703
+      ],
+      [
+        28.21565,
+        85.51732
+      ],
+      [
+        28.21544,
+        85.51758
+      ],
+      [
+        28.21532,
+        85.51803
+      ],
+      [
+        28.2154,
+        85.51827
+      ],
+      [
+        28.21541,
+        85.51867
+      ],
+      [
+        28.21543,
+        85.5192
+      ],
+      [
+        28.2154,
+        85.51962
+      ],
+      [
+        28.21544,
+        85.51998
+      ],
+      [
+        28.21561,
+        85.52036
+      ],
+      [
+        28.21573,
+        85.52066
+      ],
+      [
+        28.21578,
+        85.52113
+      ],
+      [
+        28.2158,
+        85.52164
+      ],
+      [
+        28.21578,
+        85.52189
+      ],
+      [
+        28.21585,
+        85.52228
+      ],
+      [
+        28.21564,
+        85.52255
+      ],
+      [
+        28.21546,
+        85.52294
+      ],
+      [
+        28.21539,
+        85.52342
+      ],
+      [
+        28.21539,
+        85.52375
+      ],
+      [
+        28.21547,
+        85.5243
+      ],
+      [
+        28.21545,
+        85.52453
+      ],
+      [
+        28.21554,
+        85.52495
+      ],
+      [
+        28.21552,
+        85.52537
+      ],
+      [
+        28.21546,
+        85.52576
+      ],
+      [
+        28.21543,
+        85.52619
+      ],
+      [
+        28.21537,
+        85.52663
+      ],
+      [
+        28.21527,
+        85.52702
+      ],
+      [
+        28.21509,
+        85.52741
+      ],
+      [
+        28.21488,
+        85.52772
+      ],
+      [
+        28.21466,
+        85.52813
+      ],
+      [
+        28.21449,
+        85.52832
+      ],
+      [
+        28.21424,
+        85.52882
+      ],
+      [
+        28.21405,
+        85.52899
+      ],
+      [
+        28.21357,
+        85.5298
+      ],
+      [
+        28.21338,
+        85.53023
+      ],
+      [
+        28.2132,
+        85.53044
+      ],
+      [
+        28.21292,
+        85.53087
+      ],
+      [
+        28.2128,
+        85.53114
+      ],
+      [
+        28.21267,
+        85.53151
+      ],
+      [
+        28.21262,
+        85.53201
+      ],
+      [
+        28.21251,
+        85.53247
+      ],
+      [
+        28.21245,
+        85.53268
+      ],
+      [
+        28.21231,
+        85.53323
+      ],
+      [
+        28.21218,
+        85.53363
+      ],
+      [
+        28.21205,
+        85.53405
+      ],
+      [
+        28.21201,
+        85.5342
+      ],
+      [
+        28.21181,
+        85.53468
+      ],
+      [
+        28.21161,
+        85.53496
+      ],
+      [
+        28.21146,
+        85.53532
+      ],
+      [
+        28.21142,
+        85.53574
+      ],
+      [
+        28.21127,
+        85.53602
+      ],
+      [
+        28.21119,
+        85.5365
+      ],
+      [
+        28.21105,
+        85.53681
+      ],
+      [
+        28.21085,
+        85.53722
+      ],
+      [
+        28.2108,
+        85.53754
+      ],
+      [
+        28.2106,
+        85.53799
+      ],
+      [
+        28.21051,
+        85.53834
+      ],
+      [
+        28.21015,
+        85.53923
+      ],
+      [
+        28.20984,
+        85.53972
+      ],
+      [
+        28.2098,
+        85.53999
+      ],
+      [
+        28.2098,
+        85.5405
+      ],
+      [
+        28.20974,
+        85.54067
+      ],
+      [
+        28.20967,
+        85.54099
+      ],
+      [
+        28.20959,
+        85.54168
+      ],
+      [
+        28.20955,
+        85.54183
+      ],
+      [
+        28.20951,
+        85.54224
+      ],
+      [
+        28.20969,
+        85.54312
+      ],
+      [
+        28.20996,
+        85.54372
+      ],
+      [
+        28.21006,
+        85.54406
+      ],
+      [
+        28.21005,
+        85.54419
+      ],
+      [
+        28.21006,
+        85.545
+      ],
+      [
+        28.21003,
+        85.54541
+      ],
+      [
+        28.21,
+        85.54584
+      ],
+      [
+        28.20994,
+        85.54625
+      ],
+      [
+        28.20992,
+        85.54671
+      ],
+      [
+        28.20993,
+        85.54707
+      ],
+      [
+        28.20999,
+        85.54749
+      ],
+      [
+        28.20999,
+        85.54793
+      ],
+      [
+        28.21001,
+        85.54832
+      ],
+      [
+        28.20989,
+        85.54875
+      ],
+      [
+        28.20998,
+        85.54904
+      ],
+      [
+        28.21008,
+        85.54954
+      ],
+      [
+        28.21016,
+        85.54994
+      ],
+      [
+        28.21033,
+        85.5503
+      ],
+      [
+        28.2104,
+        85.55059
+      ],
+      [
+        28.21061,
+        85.55111
+      ],
+      [
+        28.21061,
+        85.55141
+      ],
+      [
+        28.21056,
+        85.55194
+      ],
+      [
+        28.21062,
+        85.55217
+      ],
+      [
+        28.21059,
+        85.55269
+      ],
+      [
+        28.21072,
+        85.55318
+      ],
+      [
+        28.21066,
+        85.55335
+      ],
+      [
+        28.21065,
+        85.55397
+      ],
+      [
+        28.21063,
+        85.55437
+      ],
+      [
+        28.21068,
+        85.55466
+      ],
+      [
+        28.21068,
+        85.55508
+      ],
+      [
+        28.21075,
+        85.55545
+      ],
+      [
+        28.21081,
+        85.55584
+      ],
+      [
+        28.21049,
+        85.55634
+      ],
+      [
+        28.21042,
+        85.55666
+      ],
+      [
+        28.21035,
+        85.55695
+      ],
+      [
+        28.2106,
+        85.55718
+      ],
+      [
+        28.21049,
+        85.55748
+      ],
+      [
+        28.21081,
+        85.55775
+      ],
+      [
+        28.21099,
+        85.5581
+      ],
+      [
+        28.21123,
+        85.55818
+      ],
+      [
+        28.21101,
+        85.55864
+      ],
+      [
+        28.2111,
+        85.55894
+      ],
+      [
+        28.21129,
+        85.5593
+      ],
+      [
+        28.21153,
+        85.55958
+      ],
+      [
+        28.21173,
+        85.55989
+      ],
+      [
+        28.21197,
+        85.56013
+      ],
+      [
+        28.21229,
+        85.56037
+      ],
+      [
+        28.21261,
+        85.56052
+      ],
+      [
+        28.21284,
+        85.56086
+      ],
+      [
+        28.21296,
+        85.56127
+      ],
+      [
+        28.21301,
+        85.56166
+      ],
+      [
+        28.213,
+        85.5622
+      ],
+      [
+        28.21276,
+        85.56297
+      ],
+      [
+        28.21266,
+        85.56333
+      ],
+      [
+        28.21232,
+        85.56357
+      ],
+      [
+        28.21201,
+        85.56376
+      ],
+      [
+        28.21199,
+        85.56395
+      ],
+      [
+        28.21225,
+        85.56423
+      ],
+      [
+        28.21236,
+        85.56463
+      ],
+      [
+        28.2125,
+        85.565
+      ],
+      [
+        28.21261,
+        85.5655
+      ],
+      [
+        28.21258,
+        85.56574
+      ],
+      [
+        28.21249,
+        85.56607
+      ],
+      [
+        28.2121,
+        85.56619
+      ],
+      [
+        28.21204,
+        85.56676
+      ],
+      [
+        28.21211,
+        85.56674
+      ]
+    ],
+    "waypoints": [
+      {
+        "name": "Lama Hotel",
+        "lat": 28.16154,
+        "lon": 85.42981,
+        "altitudeM": 2507,
+        "kind": "camp",
+        "day": 2,
+        "osmId": "node/5240263319",
+        "note": "OSM 名称：Origin Lama Hotel"
+      },
+      {
+        "name": "Langtang Village",
+        "lat": 28.21567,
+        "lon": 85.50689,
+        "altitudeM": 3427,
+        "kind": "camp",
+        "day": 3,
+        "osmId": "nominatim",
+        "note": null
+      },
+      {
+        "name": "Kyanjin Gompa",
+        "lat": 28.21239,
+        "lon": 85.56659,
+        "altitudeM": 3852,
+        "kind": "camp",
+        "day": 4,
+        "osmId": "nominatim",
+        "note": null
+      }
+    ],
+    "elevation": [
+      {
+        "km": 0,
+        "altM": 2507
+      },
+      {
+        "km": 9.7,
+        "altM": 3427
+      },
+      {
+        "km": 9.7,
+        "altM": 3427
+      },
+      {
+        "km": 9.8,
+        "altM": 3441
+      },
+      {
+        "km": 9.9,
+        "altM": 3450
+      },
+      {
+        "km": 10.1,
+        "altM": 3450
+      },
+      {
+        "km": 10.2,
+        "altM": 3456
+      },
+      {
+        "km": 10.3,
+        "altM": 3468
+      },
+      {
+        "km": 10.4,
+        "altM": 3491
+      },
+      {
+        "km": 10.5,
+        "altM": 3511
+      },
+      {
+        "km": 10.6,
+        "altM": 3547
+      },
+      {
+        "km": 10.8,
+        "altM": 3559
+      },
+      {
+        "km": 10.9,
+        "altM": 3528
+      },
+      {
+        "km": 11,
+        "altM": 3539
+      },
+      {
+        "km": 11.1,
+        "altM": 3542
+      },
+      {
+        "km": 11.2,
+        "altM": 3541
+      },
+      {
+        "km": 11.4,
+        "altM": 3547
+      },
+      {
+        "km": 11.5,
+        "altM": 3552
+      },
+      {
+        "km": 11.6,
+        "altM": 3556
+      },
+      {
+        "km": 11.7,
+        "altM": 3554
+      },
+      {
+        "km": 11.8,
+        "altM": 3554
+      },
+      {
+        "km": 12,
+        "altM": 3556
+      },
+      {
+        "km": 12.1,
+        "altM": 3565
+      },
+      {
+        "km": 12.3,
+        "altM": 3570
+      },
+      {
+        "km": 12.3,
+        "altM": 3570
+      },
+      {
+        "km": 12.4,
+        "altM": 3581
+      },
+      {
+        "km": 12.5,
+        "altM": 3591
+      },
+      {
+        "km": 12.7,
+        "altM": 3601
+      },
+      {
+        "km": 12.8,
+        "altM": 3611
+      },
+      {
+        "km": 12.9,
+        "altM": 3605
+      },
+      {
+        "km": 13,
+        "altM": 3645
+      },
+      {
+        "km": 13.1,
+        "altM": 3624
+      },
+      {
+        "km": 13.3,
+        "altM": 3635
+      },
+      {
+        "km": 13.4,
+        "altM": 3618
+      },
+      {
+        "km": 13.5,
+        "altM": 3636
+      },
+      {
+        "km": 13.6,
+        "altM": 3646
+      },
+      {
+        "km": 13.8,
+        "altM": 3647
+      },
+      {
+        "km": 13.8,
+        "altM": 3683
+      },
+      {
+        "km": 14,
+        "altM": 3687
+      },
+      {
+        "km": 14.1,
+        "altM": 3654
+      },
+      {
+        "km": 14.2,
+        "altM": 3703
+      },
+      {
+        "km": 14.3,
+        "altM": 3720
+      },
+      {
+        "km": 14.4,
+        "altM": 3722
+      },
+      {
+        "km": 14.5,
+        "altM": 3717
+      },
+      {
+        "km": 14.7,
+        "altM": 3713
+      },
+      {
+        "km": 14.8,
+        "altM": 3717
+      },
+      {
+        "km": 14.9,
+        "altM": 3724
+      },
+      {
+        "km": 15,
+        "altM": 3733
+      },
+      {
+        "km": 15.1,
+        "altM": 3742
+      },
+      {
+        "km": 15.3,
+        "altM": 3760
+      },
+      {
+        "km": 15.4,
+        "altM": 3776
+      },
+      {
+        "km": 15.5,
+        "altM": 3782
+      },
+      {
+        "km": 15.6,
+        "altM": 3802
+      },
+      {
+        "km": 15.7,
+        "altM": 3840
+      },
+      {
+        "km": 15.9,
+        "altM": 3848
+      },
+      {
+        "km": 16,
+        "altM": 3831
+      },
+      {
+        "km": 16.1,
+        "altM": 3831
+      },
+      {
+        "km": 16.2,
+        "altM": 3858
+      },
+      {
+        "km": 16.3,
+        "altM": 3852
+      },
+      {
+        "km": 16.4,
+        "altM": 3857
+      }
+    ],
+    "attribution": "轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © Open-Meteo / Copernicus DEM",
+    "osmIds": [
+      "node/5240263319",
+      "nominatim",
+      "nominatim"
+    ],
+    "sources": [],
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "terrain": {
+      "bbox": [
+        28.14714,
+        85.40885,
+        28.23089,
+        85.58772
+      ],
+      "nx": 28,
+      "ny": 15,
+      "alts": [
+        2822,
+        3001,
+        3179,
+        2977,
+        3401,
+        3454,
+        3574,
+        3824,
+        4032,
+        4585,
+        4979,
+        5239,
+        5185,
+        5172,
+        5071,
+        5306,
+        5391,
+        5182,
+        5167,
+        5192,
+        5438,
+        5199,
+        5029,
+        4888,
+        4789,
+        4834,
+        4980,
+        5171,
+        2292,
+        2623,
+        2729,
+        2968,
+        2961,
+        3406,
+        3951,
+        4216,
+        4253,
+        4522,
+        4650,
+        4893,
+        4949,
+        5093,
+        5158,
+        5565,
+        5615,
+        5588,
+        5531,
+        5476,
+        5299,
+        4927,
+        4903,
+        4929,
+        5009,
+        5181,
+        5193,
+        5348,
+        2494,
+        2462,
+        2515,
+        2497,
+        2836,
+        3498,
+        3702,
+        3795,
+        4094,
+        4169,
+        4380,
+        4730,
+        5027,
+        5338,
+        5671,
+        5714,
+        5452,
+        5584,
+        5625,
+        5442,
+        5324,
+        5131,
+        5237,
+        5010,
+        5211,
+        5558,
+        5335,
+        5315,
+        3075,
+        3064,
+        3155,
+        2879,
+        2605,
+        2883,
+        3430,
+        3817,
+        3862,
+        4135,
+        4678,
+        5070,
+        5105,
+        5424,
+        5427,
+        5462,
+        5315,
+        5122,
+        5153,
+        5537,
+        5486,
+        5472,
+        5333,
+        5236,
+        4989,
+        5120,
+        5197,
+        5012,
+        3505,
+        3624,
+        3634,
+        3398,
+        2840,
+        3048,
+        3660,
+        4121,
+        4424,
+        4642,
+        4830,
+        4877,
+        5402,
+        5403,
+        5388,
+        5198,
+        5083,
+        5047,
+        5016,
+        5397,
+        5304,
+        5550,
+        5425,
+        5004,
+        4863,
+        5056,
+        4992,
+        4851,
+        3739,
+        4088,
+        3952,
+        3454,
+        3000,
+        2833,
+        3414,
+        3982,
+        4546,
+        4478,
+        4532,
+        4954,
+        4914,
+        5050,
+        5027,
+        5259,
+        5106,
+        4906,
+        4835,
+        5188,
+        5009,
+        5028,
+        5004,
+        5078,
+        4877,
+        4718,
+        4755,
+        4656,
+        4138,
+        4286,
+        4026,
+        3670,
+        3237,
+        2825,
+        3181,
+        3836,
+        4037,
+        4349,
+        4369,
+        4742,
+        4610,
+        4742,
+        4953,
+        5075,
+        4967,
+        4958,
+        4773,
+        5091,
+        4862,
+        4755,
+        4936,
+        4835,
+        4544,
+        4315,
+        4306,
+        4568,
+        4281,
+        4498,
+        4253,
+        4017,
+        3552,
+        3126,
+        2924,
+        3441,
+        3704,
+        4028,
+        4308,
+        4560,
+        4331,
+        4393,
+        4646,
+        4829,
+        4725,
+        4689,
+        4569,
+        4827,
+        4618,
+        4584,
+        4733,
+        4519,
+        4291,
+        4328,
+        4047,
+        4067,
+        4153,
+        4340,
+        4558,
+        4222,
+        3788,
+        3549,
+        3195,
+        3001,
+        3191,
+        3653,
+        3878,
+        4094,
+        3907,
+        4038,
+        4350,
+        4719,
+        4491,
+        4242,
+        4331,
+        4471,
+        4387,
+        4197,
+        4421,
+        4336,
+        4157,
+        4077,
+        3874,
+        3836,
+        4232,
+        4156,
+        4417,
+        4484,
+        4300,
+        3793,
+        3630,
+        3376,
+        3048,
+        3171,
+        3429,
+        3596,
+        3565,
+        4016,
+        4144,
+        4296,
+        4297,
+        3917,
+        4010,
+        4229,
+        4106,
+        3860,
+        4015,
+        3939,
+        4002,
+        3814,
+        3819,
+        3928,
+        3890,
+        4095,
+        4444,
+        4707,
+        4587,
+        4268,
+        4255,
+        3771,
+        3591,
+        3290,
+        3169,
+        3124,
+        3296,
+        3523,
+        3817,
+        3829,
+        3878,
+        3693,
+        3992,
+        3816,
+        3661,
+        3686,
+        3731,
+        3766,
+        3802,
+        3864,
+        4009,
+        4191,
+        3588,
+        4058,
+        4293,
+        4635,
+        4743,
+        4627,
+        4425,
+        4334,
+        4083,
+        3923,
+        3777,
+        3480,
+        3327,
+        3300,
+        3296,
+        3398,
+        3419,
+        3492,
+        3552,
+        3629,
+        3786,
+        3863,
+        3901,
+        3840,
+        3885,
+        4098,
+        4128,
+        4310,
+        3588,
+        3856,
+        4448,
+        4494,
+        4767,
+        5159,
+        4865,
+        4567,
+        4538,
+        4258,
+        4133,
+        4102,
+        3895,
+        3723,
+        3512,
+        3594,
+        3758,
+        3718,
+        3879,
+        4097,
+        4181,
+        4428,
+        4275,
+        4003,
+        4004,
+        4303,
+        4374,
+        4295,
+        3647,
+        4119,
+        4171,
+        4463,
+        4849,
+        4948,
+        5133,
+        4962,
+        4988,
+        4824,
+        4553,
+        4657,
+        4662,
+        4413,
+        4154,
+        4321,
+        4421,
+        4358,
+        4576,
+        4611,
+        4823,
+        4990,
+        4365,
+        4064,
+        4036,
+        4457,
+        4460,
+        4653,
+        3417,
+        3830,
+        3861,
+        4320,
+        4785,
+        4728,
+        4873,
+        5290,
+        5293,
+        5095,
+        4961,
+        5021,
+        4931,
+        4687,
+        4491,
+        4951,
+        4922,
+        4827,
+        4938,
+        5298,
+        4963,
+        4683,
+        4484,
+        4127,
+        4161,
+        4269,
+        4446,
+        4580
+      ],
+      "source": "Open-Meteo / Copernicus DEM（地形高程，不含植被与建筑）"
+    }
+  },
+  "access": {
+    "nearestCity": "加德满都 Kathmandu",
+    "nearestAirport": "特里布万国际机场（KTM）",
+    "driveHoursFromCity": 8,
+    "selfDriveOk": false,
+    "charterNeeded": true,
+    "note": "加德满都—Syabrubesi 约 130 km，吉普/巴士 7-9 小时，路况差且雨季常断；多数队伍包吉普。也可先到 Dhunche（NTB 公园总部，距加德满都公路 117 km）住一晚再进谷。"
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "Syabrubesi",
+        "altitudeM": 1503,
+        "water": "客栈自来水，建议过滤",
+        "condition": "公路尽头村镇，茶馆与商店密集，海拔最低",
+        "hasLodge": true
+      },
+      {
+        "day": 2,
+        "name": "Lama Hotel",
+        "altitudeM": 2470,
+        "water": "溪水与客栈供水",
+        "condition": "林间茶馆群，床位有限，旺季需早到",
+        "hasLodge": true
+      },
+      {
+        "day": 3,
+        "name": "Langtang Village",
+        "altitudeM": 3430,
+        "water": "村内水龙头，需过滤",
+        "condition": "2015 年地震后重建村落，茶馆较新但夜间冷",
+        "hasLodge": true
+      },
+      {
+        "day": 4,
+        "name": "Kyanjin Gompa",
+        "altitudeM": 3865,
+        "water": "冰川融水溪流，必须过滤",
+        "condition": "谷底尽头寺院村，茶馆 6-8 家，风口夜间体感低",
+        "hasLodge": true
+      },
+      {
+        "day": 5,
+        "name": "Kyanjin Gompa（适应日）",
+        "altitudeM": 3865,
+        "water": "同上",
+        "condition": "同日往返 Kyanjin Ri / Tserko Ri，不留宿变更",
+        "hasLodge": true
+      },
+      {
+        "day": 6,
+        "name": "Lama Hotel",
+        "altitudeM": 2470,
+        "water": "溪水与客栈供水",
+        "condition": "下撤长日，回到林带后明显转暖",
+        "hasLodge": true
+      },
+      {
+        "day": 7,
+        "name": "Syabrubesi",
+        "altitudeM": 1503,
+        "water": "客栈自来水",
+        "condition": "回到公路，可洗热水澡",
+        "hasLodge": true
+      }
+    ],
+    "resupplyPoints": "Syabrubesi（最全，可买气罐与干粮）、Rimche、Lama Hotel、Ghoda Tabela、Langtang Village、Kyanjin Gompa 均有茶馆与简易小卖部；Kyanjin 以上无补给。",
+    "waterSources": "全线沿 Langtang Khola 与支流取水，村落有水龙头；3,000 米以上建议全部过滤或煮沸，牧场下游不宜直饮。",
+    "lightPackPossible": true
+  },
+  "safety": {
+    "escapeRoutes": [
+      "全程原路返回：Kyanjin Gompa → Langtang Village → Lama Hotel → Syabrubesi",
+      "高海拔不适可就近下撤至 Lama Hotel（2,470 m）或 Syabrubesi（1,503 m），落差 1,400-2,400 m",
+      "Syabrubesi 有公路，可随时搭吉普/巴士回加德满都"
+    ],
+    "nearestHospital": null,
+    "rescueNote": "谷内无直升机常驻点，重伤需先下撤到 Syabrubesi 或 Dhunche 再转加德满都；救援直升机须从加德满都调机，天气窗口常受限。旅行保险需覆盖 4,000 米以上直升机救援。",
+    "satelliteRequired": false,
+    "signalCoverage": "Syabrubesi、Lama Hotel、Langtang Village 有 Ncell/NTC 弱信号，Kyanjin Gompa 以上基本无信号。"
+  },
+  "experience": {
+    "highlights": [
+      "Kyanjin Ri（4,773 m）360° 看 Langtang Lirung 与喜马拉雅中段群峰",
+      "Kyanjin Gompa 藏传寺院与牦牛奶酪作坊",
+      "2015 年地震后重建的 Langtang Village，是理解尼泊尔山地社区的一课",
+      "谷地海拔从 1,500 米到 3,900 米，垂直植被带完整"
+    ],
+    "photographySpots": [
+      "Kyanjin Ri 日出（Langtang Lirung 日照金山）",
+      "Langtang Village 经幡与梯田",
+      "Rimche 竹林与吊桥",
+      "Ghoda Tabela 废弃军营与河谷"
+    ],
+    "gearEssential": [
+      "-10℃ 睡袋（茶馆被子不足）",
+      "登山杖",
+      "防水徒步鞋",
+      "净水器/滤水片",
+      "头灯",
+      "保暖中层与硬壳"
+    ],
+    "suitableFor": [
+      "有 3-4 天徒步经验的高原新手",
+      "想避开 EBC 人流的摄影者",
+      "8-12 天假期的上班族"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "Nepal Tourism Board — Park Entry Fees",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/park-entry-fees",
+        "site": "Nepal Tourism Board",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Nepal Tourism Board — TIMS Card",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card",
+        "site": "Nepal Tourism Board",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Nepal Tourism Board — Langtang",
+        "url": "https://ntb.gov.np/en/langtang",
+        "site": "Nepal Tourism Board",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Nepal Tourism Board — Trekking Permit",
+        "url": "https://ntb.gov.np/en/plan-your-trip/before-you-come/trekking-permit",
+        "site": "Nepal Tourism Board",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Department of National Parks and Wildlife Conservation",
+        "url": "https://dnpwc.gov.np/",
+        "site": "DNPWC",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Nepal Tourism Board — Travel Updates",
+        "url": "https://ntb.gov.np/en/travel-updates1",
+        "site": "Nepal Tourism Board",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "TAAN — TIMS Overview",
+        "url": "https://www.taan.org.np/page/tims-overview",
+        "site": "Trekking Agencies' Association of Nepal",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Langtang Trek 8 Days — Itinerary & Cost",
+        "url": "https://goodkarmatrekking.com/packages/langtang-trek-8-days/",
+        "site": "Good Karma Trekking",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-22"
+      }
+    ],
+    "reviewSummary": "里程与逐日海拔只有一个商业行程页可核（77 km / 47.8 miles、Kyanjin Ri 4,773 m），其余来源只覆盖许可与季节，因此里程置信度中等。该页把 Tserko Ri 写成 5,450 m，与通行数据（约 4,984 m）相差近 500 m，属明显错误，未采用。NTB Langtang 页的尼泊尔人票价（25）与公园费页（100）冲突，采用公园费页。",
+    "crowdLevel": "moderate",
+    "crowdNote": "10-11 月与 3-5 月茶馆入住率约六到八成，Kyanjin Gompa 床位最紧张；比 EBC 安静，但已不是冷门线。",
+    "lastVerifiedAt": "2026-11-22",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low",
+      "permit.requirements": "medium",
+      "safety.nearestHospital": "low",
+      "logistics.camps": "medium"
+    },
+    "needsReview": true
+  },
+  "photos": [
+    {
+      "title": "Langtang-Kyanjin Valley Trekking, Langtang National Park, Rasuwa, Nepal",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Langtang-Kyanjin_Valley_Trekking%2C_Langtang_National_Park%2C_Rasuwa%2C_Nepal.jpg/1280px-Langtang-Kyanjin_Valley_Trekking%2C_Langtang_National_Park%2C_Rasuwa%2C_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Langtang-Kyanjin_Valley_Trekking,_Langtang_National_Park,_Rasuwa,_Nepal.jpg",
+      "author": "pnepalensis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Langtang national Park Trek",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Langtang_national_Park_Trek.jpg/1280px-Langtang_national_Park_Trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Langtang_national_Park_Trek.jpg",
+      "author": "Anuppanthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Trekking trail of Langtang valley",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Trekking_trail_of_Langtang_valley.jpg/1280px-Trekking_trail_of_Langtang_valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Trekking_trail_of_Langtang_valley.jpg",
+      "author": "Santosh Yonjan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Smiling mountains at Kyanjing Gompa, Langtang valley trek Nepal",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Smiling_mountains_at_Kyanjing_Gompa%2C_Langtang_valley_trek_Nepal.jpg/1280px-Smiling_mountains_at_Kyanjing_Gompa%2C_Langtang_valley_trek_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Smiling_mountains_at_Kyanjing_Gompa,_Langtang_valley_trek_Nepal.jpg",
+      "author": "Shivagautam1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Valley of Langtang National Park Nepal",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Valley_of_Langtang_National_Park_Nepal.jpg/1280px-Valley_of_Langtang_National_Park_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Valley_of_Langtang_National_Park_Nepal.jpg",
+      "author": "Santosh Yonjan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "20111028 nepal-langtang-trek ZH9193",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/20111028_nepal-langtang-trek_ZH9193.jpg/1280px-20111028_nepal-langtang-trek_ZH9193.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:20111028_nepal-langtang-trek_ZH9193.jpg",
+      "author": "Zhushman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
+}

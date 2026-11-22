@@ -785,5 +785,60 @@
     },
     "needsReview": true
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Forest in Yakushima 06",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Forest_in_Yakushima_06.jpg/1280px-Forest_in_Yakushima_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Forest_in_Yakushima_06.jpg",
+      "author": "Σ64",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Forest in Yakushima 15",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Forest_in_Yakushima_15.jpg/1280px-Forest_in_Yakushima_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Forest_in_Yakushima_15.jpg",
+      "author": "Σ64",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Yakushima from Ferry Amami 20121116",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Yakushima_from_Ferry_Amami_20121116.jpg/1280px-Yakushima_from_Ferry_Amami_20121116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Yakushima_from_Ferry_Amami_20121116.jpg",
+      "author": "tsuda from Tsushima, Aichi, Japan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Kayak paddle and road bridge in Yakushima, Japan 2015 (23304785645)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Kayak_paddle_and_road_bridge_in_Yakushima%2C_Japan_2015_%2823304785645%29.jpg/1280px-Kayak_paddle_and_road_bridge_in_Yakushima%2C_Japan_2015_%2823304785645%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kayak_paddle_and_road_bridge_in_Yakushima,_Japan_2015_(23304785645).jpg",
+      "author": "jillllybean",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Small round stone in gravel next to sparse grassy area in Yakushima, Japan 2015 (22937015129)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Small_round_stone_in_gravel_next_to_sparse_grassy_area_in_Yakushima%2C_Japan_2015_%2822937015129%29.jpg/1280px-Small_round_stone_in_gravel_next_to_sparse_grassy_area_in_Yakushima%2C_Japan_2015_%2822937015129%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Small_round_stone_in_gravel_next_to_sparse_grassy_area_in_Yakushima,_Japan_2015_(22937015129).jpg",
+      "author": "jillllybean",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Yakushima, Japan (Unsplash)",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Yakushima%2C_Japan_%28Unsplash%29.jpg/1280px-Yakushima%2C_Japan_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Yakushima,_Japan_(Unsplash).jpg",
+      "author": "SHNYA KOSAKA _shinya",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "fetchedAt": "2026-11-22"
+    }
+  ]
 }
