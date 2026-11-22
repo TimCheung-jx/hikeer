@@ -345,7 +345,31 @@ export default async function PrintPage({
             <span className="text-ink-faint">最近城市：</span>
             <span className="text-ink-soft">{route.access.nearestCity ?? "未核实"}</span>
           </div>
+          <div>
+            <span className="text-ink-faint">最近机场：</span>
+            <span className="text-ink-soft">{route.access.nearestAirport ?? "未核实"}</span>
+          </div>
         </div>
+
+        {/*
+          纸面上最该保留的两块：怎么到登山口、前一晚能住哪。
+          山里没信号，手机上的页面打不开，这两行是这份纸真正被用上的地方。
+        */}
+        {route.access.note && (
+          <p className="mt-1.5 text-[10px] leading-snug text-ink-soft">
+            <span className="text-ink-faint">地面交通：</span>
+            {route.access.note}
+          </p>
+        )}
+        {route.access.lodging.length > 0 && (
+          <p className="mt-1 text-[10px] leading-snug text-ink-soft">
+            <span className="text-ink-faint">起终点附近可住（OSM 标注，无价格与评价）：</span>
+            {route.access.lodging
+              .slice(0, 4)
+              .map((l) => `${l.at} ${l.distanceKm.toFixed(1)}km ${l.name}（${l.kind}）`)
+              .join("；")}
+          </p>
+        )}
       </section>
 
       {/* ── 来源 ── */}

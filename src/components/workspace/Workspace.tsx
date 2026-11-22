@@ -287,6 +287,98 @@ export function Workspace({
           {/* §3.4 准入 */}
           {policySlot}
 
+          {/* §3.7 到达与住宿 —
+              放在准入之后、装备之前：先把「能不能进」说清楚，再讲怎么去、住哪。
+              这个位置也是用户排行程时的自然顺序：定下能去 → 查机票 → 订前一晚的房。 */}
+          <section>
+            <SectionTitle
+              title="到达与住宿"
+              hint={route.access.lodging.length > 0 ? `${route.access.lodging.length} 个可住点` : undefined}
+            />
+            <div className="rounded-lg border border-line bg-white p-3.5 shadow-[var(--shadow-card)]">
+              <div className="grid grid-cols-2 gap-x-4 gap-y-2 sm:grid-cols-3">
+                {[
+                  { k: "最近机场", v: route.access.nearestAirport },
+                  { k: "最近城市", v: route.access.nearestCity },
+                  {
+                    k: "进城车程",
+                    v:
+                      route.access.driveHoursFromCity === null
+                        ? null
+                        : `${route.access.driveHoursFromCity} 小时`,
+                  },
+                  {
+                    k: "可自驾",
+                    v:
+                      route.access.selfDriveOk === null
+                        ? null
+                        : route.access.selfDriveOk
+                          ? "可以"
+                          : "不可以",
+                  },
+                  {
+                    k: "需包车",
+                    v:
+                      route.access.charterNeeded === null
+                        ? null
+                        : route.access.charterNeeded
+                          ? "需要"
+                          : "不需要",
+                  },
+                ].map((f) => (
+                  <div key={f.k} className="min-w-0">
+                    <div className="text-[11px] tracking-wide text-ink-faint">{f.k}</div>
+                    <div className="mt-0.5 truncate text-[12.5px] text-ink-soft" title={f.v ?? ""}>
+                      {f.v ?? <span className="italic text-ink-faint/80">未核实</span>}
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              {/*
+                地面交通的真实说法放这里，而不是塞进上面的键值格。
+                研究收上来的是「JR 纪伊田边站 2 号站台 6:16 发车、¥970」这种句子，
+                压成一个「有巴士」的标签等于把最有用的信息扔掉。
+              */}
+              {route.access.note && (
+                <p className="mt-3 border-t border-line-soft pt-2.5 text-[12.5px] leading-relaxed text-ink-soft">
+                  {route.access.note}
+                </p>
+              )}
+
+              {route.access.lodging.length > 0 && (
+                <div className="mt-3 border-t border-line-soft pt-2.5">
+                  <div className="flex items-baseline justify-between gap-2">
+                    <p className="text-[11.5px] font-medium text-ink-faint">起终点附近可住</p>
+                    <p className="text-[10.5px] text-ink-faint/80">OSM 标注 · 无价格与评价</p>
+                  </div>
+                  <ul className="mt-1.5 space-y-1">
+                    {route.access.lodging.map((l) => (
+                      <li key={`${l.name}-${l.at}-${l.url}`} className="flex items-baseline gap-2 text-[12px]">
+                        <span className="w-8 shrink-0 text-[10.5px] text-ink-faint">{l.at}</span>
+                        <span className="w-14 shrink-0 text-right font-mono tabular-nums text-[11px] text-ink-faint">
+                          {l.distanceKm.toFixed(1)}km
+                        </span>
+                        <span className="shrink-0 rounded border border-line px-1 text-[10.5px] text-ink-faint">
+                          {l.kind}
+                        </span>
+                        <a
+                          href={l.url}
+                          target="_blank"
+                          rel="noreferrer noopener"
+                          className="min-w-0 truncate text-ink-soft underline-offset-2 hover:text-brand hover:underline"
+                          title={`在 OpenStreetMap 上查看「${l.name}」`}
+                        >
+                          {l.name}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+          </section>
+
           {/* §3.6 装备 */}
           <section>
             <SectionTitle title="装备准备度" hint={`${route.experience.gearEssential.length} 项`} />

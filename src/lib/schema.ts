@@ -466,6 +466,31 @@ export const PhotoSchema = z.object({
 
 /* ────────────────────────  主 schema：一条路线  ──────────────────────── */
 
+/**
+ * 起点/终点附近的可住点
+ * ----------------------
+ *
+ * 采集口径见 `scripts/collect-lodging.ts`：OSM 里 `tourism=alpine_hut|hostel|
+ * guest_house|hotel|camp_site` 且**有名字**的对象，按到起点/终点的直线距离取最近的几个。
+ *
+ * ⚠ 刻意不带的东西：价格、评分、预订链接、推荐语。
+ * OSM 里这些字段要么没有、要么过期得比我们更新它还快；
+ * 编一个价格出来是最容易让用户踩坑的假信息（「agoda 上写 200，到店 400」）。
+ * 预订请自己查 —— 我们只负责告诉你「这附近有 14 家可住」。
+ */
+const LodgingSchema = z.object({
+  name: z.string(),
+  /** 统一到五类，源数据里 tourism 的值有十几种 */
+  kind: z.enum(["山屋", "客栈/民宿", "酒店", "青旅", "营地"]),
+  /** 到对应端点的直线距离（公里）。只是排序依据，不是步行距离 */
+  distanceKm: z.number().nonnegative(),
+  /** 这个点靠近哪一端 */
+  at: z.enum(["起点", "终点"]),
+  /** OSM 对象页，用于核对 */
+  url: z.string().url(),
+});
+export type Lodging = z.infer<typeof LodgingSchema>;
+
 export const RouteSchema = z.object({
   /* ── A. 基础识别 ────────────────────────────────────────────── */
   /** 稳定标识，用于文件名与 URL。一旦发布不要再改 */
@@ -592,7 +617,8 @@ export const RouteSchema = z.object({
     terrain: null,
   }),
 
-  /* ── E. 进山交通 ────────────────────────────────────────────── */
+  
+/* ── E. 进山交通与起点住宿 ──────────────────────────────────── */
   access: z.object({
     nearestCity: z.string().nullable(),
     nearestAirport: z.string().nullable(),
@@ -600,7 +626,21 @@ export const RouteSchema = z.object({
     driveHoursFromCity: z.number().nonnegative().nullable(),
     selfDriveOk: z.boolean().nullable(),
     charterNeeded: z.boolean().nullable(),
+    /**
+     * 地面交通的具体说法（哪趟车、多久、多少钱、末班几点）。
+     * 这是人工核过的文字，不是关键词拼装 —— 「有火车」和「有 18:40 的末班车」
+     * 对行程安排是不同的信息。
+     */
     note: z.string().nullable(),
+    /**
+     * 起点/终点附近标注过的可住点。
+     *
+     * 数据来自 OpenStreetMap 的 `tourism=*` 对象，**不是推荐榜单**：
+     * 它回答的是「这个登山口附近有什么」，不回答「哪家好」。
+     * 所以不排序、不打分、不写价格，只给名字、类型、距离和可核对的 OSM 链接。
+     * 排序按距离 —— 唯一不带主观判断的排序依据。
+     */
+    lodging: z.array(LodgingSchema).default([]),
   }),
 
   /* ── F. 营地与补给 ──────────────────────────────────────────── */
