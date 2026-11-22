@@ -5,6 +5,7 @@ import { CompareBar } from "@/components/CompareBar";
 import { Logo } from "@/components/Logo";
 import { OmniSearch } from "@/components/OmniSearch";
 import { HeroBackdrop } from "@/components/HeroBackdrop";
+import { SearchLog } from "@/components/SearchLog";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { RegionPills } from "@/components/RegionPills";
@@ -184,8 +185,15 @@ export default async function Page({
           </p>
         </div>
 
+        {/*
+          搜索记录上报：只在有查询词时记。
+          存的是「谁在找什么线、找没找到」，不是「谁在找」—— 见 src/lib/search-log.ts。
+          没找到的那些词，就是下一条该补的路线清单。
+        */}
+        {q && <SearchLog q={q} hits={routes.length} />}
+
         {routes.length === 0 ? (
-          <EmptyResult />
+          <EmptyResult query={q} />
         ) : (
           <div className="grid items-start gap-4 sm:grid-cols-2 xl:grid-cols-3">
             {routes.map((route) => {
@@ -383,7 +391,7 @@ function SearchBox({ sp }: { sp: SearchParams }) {
 
 /* ────────────────────────  空状态  ──────────────────────── */
 
-function EmptyResult() {
+function EmptyResult({ query }: { query?: string }) {
   const suggestions = [
     { label: "取消全部筛选", href: "/?browse=1" },
     { label: "只看 4-7 天", href: "/?browse=1&days=mid" },
@@ -391,9 +399,13 @@ function EmptyResult() {
   ];
   return (
     <div className="rounded-2xl border border-dashed border-line px-6 py-14 text-center">
-      <p className="text-[15px] text-ink-soft">这个组合下没有路线</p>
+      <p className="text-[15px] text-ink-soft">
+        {query ? `库里还没有「${query}」` : "这个组合下没有路线"}
+      </p>
       <p className="mt-1.5 text-[12.5px] text-ink-faint">
-        试试放宽一个条件 —— 又长又开放的线本来就不多
+        {query
+          ? "已经把这个需求记下来了 —— 攒够同类需求会优先收录，到时候直接搜得到。"
+          : "试试放宽一个条件 —— 又长又开放的线本来就不多"}
       </p>
       <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
         {suggestions.map((s) => (

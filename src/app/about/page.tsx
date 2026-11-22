@@ -123,6 +123,20 @@ export default function AboutPage() {
           </p>
         </section>
 
+        <section className="mt-12">
+          <h2 className="text-[13px] font-semibold tracking-[0.12em] text-ink-faint uppercase">
+            关于你的搜索记录
+          </h2>
+          <p className="mt-3 text-[12.5px] leading-[1.85] text-ink-soft">
+            你在搜索框里输入、但库里没有的词会被记下来，用来决定下一条补哪条路线。
+            <span className="text-ink">
+              只记录查询词、搜到几条、时间
+            </span>
+            ，不记录 IP、账号、设备或任何能指到某个人的信息 —— 这个站不需要知道是谁在找，
+            只需要知道大家在找什么。
+          </p>
+        </section>
+
         <p className="mt-12 text-[12.5px] leading-[1.85] text-ink-faint">
           数据来源与许可（OpenStreetMap、Copernicus DEM、Wikimedia Commons）逐条标注在页脚与每条路线的「来源与时效」里。
           发现写错的地方，欢迎{" "}
