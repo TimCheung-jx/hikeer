@@ -17,8 +17,8 @@
   },
   "intensity": {
     "distanceKm": 231.1,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 4451,
+    "totalDescentM": 4456,
     "daysMin": 12,
     "daysMax": 24,
     "maxAltitudeM": 1380,
@@ -3100,7 +3100,7 @@
       "node/311977044"
     ],
     "sources": [],
-    "note": "澳洲拉拉平塔步道 231km，12 段",
+    "note": "澳洲拉拉平塔步道 231km，12 段（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         -23.81384,
@@ -3690,12 +3690,15 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "官网 nt.gov.au 被 Cloudflare 拦截（HTTP 403），引用 web.archive.org 快照。官方只公布「over 230 km」与 12 段里程（24.7/26.2/13.6/17.9/14.9/28.9/12.8/13.0/28.9/8.9/26.3/15.0），231.1 km 为分段相加。天数 12–24 按官方「每段 1–2 天」推算，商业团常见 12–16 天，故给 12–24。Mt Sonder 1,380 m 取自 Wikipedia，NT 页面未标海拔；夏季高温另引 BOM Alice Springs 气候均值作背景。",
+    "reviewSummary": "官网 nt.gov.au 被 Cloudflare 拦截（HTTP 403），引用 web.archive.org 快照。官方只公布「over 230 km」与 12 段里程（24.7/26.2/13.6/17.9/14.9/28.9/12.8/13.0/28.9/8.9/26.3/15.0），231.1 km 为分段相加。天数 12–24 按官方「每段 1–2 天」推算，商业团常见 12–16 天，故给 12–24。Mt Sonder 1,380 m 取自 Wikipedia，NT 页面未标海拔；夏季高温另引 BOM Alice Springs 气候均值作背景。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "moderate",
     "crowdNote": "全程人少；Simpsons Gap、Standley Chasm、Ormiston Gorge 等日间景点人多，长线段常见独行/小队。",
     "lastVerifiedAt": "2026-11-21",
     "confidence": "medium",
-    "fieldConfidence": {},
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low"
+    },
     "needsReview": true
   },
   "photos": [

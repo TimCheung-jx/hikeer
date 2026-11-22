@@ -17,8 +17,8 @@
   },
   "intensity": {
     "distanceKm": 33.1,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 1359,
+    "totalDescentM": 1422,
     "daysMin": 2,
     "daysMax": 4,
     "maxAltitudeM": 1255,
@@ -2285,7 +2285,7 @@
       "relation/1385139"
     ],
     "sources": [],
-    "note": "OSM 关系「GW - 06 Routeburn Track」60/60 条 way 全连通，体检长度 31.5 km（DOC 公布 32 km）。",
+    "note": "OSM 关系「GW - 06 Routeburn Track」60/60 条 way 全连通，体检长度 31.5 km（DOC 公布 32 km）。（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         -44.84396,
@@ -2914,12 +2914,15 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "DOC 2026/27 季正常开放；旺季 hut/campsite 必须预订，三间 hut 共118床、两处营地。33.1 km、最高点 Harris Saddle 1,255 m，典型3天2晚；与 Milford Track 的单向、禁露营、船接驳模式不同。主要风险为陡峭湿滑、渡河与雪崩；全线无手机信号，5–10月设施缩减。",
+    "reviewSummary": "DOC 2026/27 季正常开放；旺季 hut/campsite 必须预订，三间 hut 共118床、两处营地。33.1 km、最高点 Harris Saddle 1,255 m，典型3天2晚；与 Milford Track 的单向、禁露营、船接驳模式不同。主要风险为陡峭湿滑、渡河与雪崩；全线无手机信号，5–10月设施缩减。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "DOC 称2025/26夏季 Milford、Abel Tasman 入住率约95%、Kepler 约91%；Routeburn 未单独公布，旺季床位仍需开放日抢订。",
     "lastVerifiedAt": "2026-11-21",
     "confidence": "high",
-    "fieldConfidence": {},
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low"
+    },
     "needsReview": false
   },
   "photos": [

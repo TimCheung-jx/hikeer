@@ -17,8 +17,8 @@
   },
   "intensity": {
     "distanceKm": 53.5,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 1795,
+    "totalDescentM": 1916,
     "daysMin": 4,
     "daysMax": 4,
     "maxAltitudeM": 1154,
@@ -2367,7 +2367,7 @@
       "node/1583770698"
     ],
     "sources": [],
-    "note": "新西兰峡湾米尔福德步道 53.5km；OSM 无同名关系",
+    "note": "新西兰峡湾米尔福德步道 53.5km；OSM 无同名关系（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         -44.96193,
@@ -2987,12 +2987,15 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "DOC 2026/27 季（2026-11-01–2027-04-30）正常开放，三晚 hut 必须预订；53.5 km 为 DOC 四天里程（5+17.5+13+18）相加，官方未给单一总里程。DOC 页面在非旺季一处模板文字称仍须预订、另一处 Bookings 段称不需预订，采信后者并在此记录冲突。旺季价格为 NZ$106/国际游客 NZ$152，2026-05-12 开放预订。",
+    "reviewSummary": "DOC 2026/27 季（2026-11-01–2027-04-30）正常开放，三晚 hut 必须预订；53.5 km 为 DOC 四天里程（5+17.5+13+18）相加，官方未给单一总里程。DOC 页面在非旺季一处模板文字称仍须预订、另一处 Bookings 段称不需预订，采信后者并在此记录冲突。旺季价格为 NZ$106/国际游客 NZ$152，2026-05-12 开放预订。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "packed",
     "crowdNote": "DOC 称 Milford 是入住率最高的 Great Walk 之一（2025/26 夏约 95%），旺季床位开放日即被抢订。",
     "lastVerifiedAt": "2026-11-21",
     "confidence": "high",
-    "fieldConfidence": {},
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low"
+    },
     "needsReview": true
   },
   "photos": [

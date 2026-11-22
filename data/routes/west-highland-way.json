@@ -2480,10 +2480,7 @@
     "crowdNote": "官方称每年逾 45,000 人走完；5 月最热门，需提前订住宿。",
     "lastVerifiedAt": "2026-11-21",
     "confidence": "high",
-    "fieldConfidence": {
-      "intensity.totalAscentM": "low",
-      "intensity.maxAltitudeM": "low"
-    },
+    "fieldConfidence": {},
     "needsReview": true
   },
   "photos": [

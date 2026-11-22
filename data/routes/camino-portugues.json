@@ -3694,8 +3694,7 @@
     "lastVerifiedAt": "2026-11-21",
     "confidence": "medium",
     "fieldConfidence": {
-      "intensity.distanceKm": "medium",
-      "intensity.maxAltitudeM": "low"
+      "intensity.distanceKm": "medium"
     },
     "needsReview": true
   },

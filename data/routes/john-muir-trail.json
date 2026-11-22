@@ -19,8 +19,8 @@
   },
   "intensity": {
     "distanceKm": 340,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 15228,
+    "totalDescentM": 12002,
     "daysMin": 18,
     "daysMax": 25,
     "maxAltitudeM": 4421,
@@ -2249,7 +2249,7 @@
       "relation/1244828"
     ],
     "sources": [],
-    "note": "OSM 关系「John Muir Trail」94/94 条 way 全连通，体检长度 335.8 km（公认约 340 km）。",
+    "note": "OSM 关系「John Muir Trail」94/94 条 way 全连通，体检长度 335.8 km（公认约 340 km）。（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         36.44491,
@@ -2850,13 +2850,14 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "NPS 与 SEKI 官方数据：211 mi（约 340 km）、最高点惠特尼峰 4,421 m、南向一张 Yosemite wilderness permit 即可全线，强制熊罐、全程露营无山屋。累计爬升官方未给。",
+    "reviewSummary": "NPS 与 SEKI 官方数据：211 mi（约 340 km）、最高点惠特尼峰 4,421 m、南向一张 Yosemite wilderness permit 即可全线，强制熊罐、全程露营无山屋。累计爬升官方未给。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "南向许可 60% 靠提前 24 周抽签、40% 靠提前 7 天；Donohue Pass 出口每天仅 45 人。",
     "lastVerifiedAt": "2026-11-21",
     "confidence": "high",
     "fieldConfidence": {
-      "intensity.totalAscentM": "low"
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": false
   },

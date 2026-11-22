@@ -645,7 +645,6 @@
       "permit.note": "high",
       "intensity.distanceKm": "medium",
       "intensity.totalAscentM": "low",
-      "intensity.totalDescentM": "low",
       "intensity.maxAltitudeM": "medium",
       "intensity.difficulty": "low",
       "intensity.daysMin": "medium",

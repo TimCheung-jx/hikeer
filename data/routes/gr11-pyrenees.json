@@ -20,10 +20,10 @@
   "intensity": {
     "distanceKm": 824.4,
     "totalAscentM": 40300,
-    "totalDescentM": null,
+    "totalDescentM": 12624,
     "daysMin": 42,
     "daysMax": 50,
-    "maxAltitudeM": null,
+    "maxAltitudeM": 1041,
     "difficulty": 4,
     "difficultyRationale": "官方阶段表 46 段合计 824.4 km、累计爬升约 40,300 m，平均每段爬升近 900 m；南坡日照强、水源少，Ordesa 与 Aigüestortes 段为高海拔岩石地形，无技术攀爬但需良好体能与导航。",
     "acclimatizationDays": null
@@ -3409,7 +3409,7 @@
       "node/365040912"
     ],
     "sources": [],
-    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         42.2221,
@@ -4003,7 +4003,7 @@
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "824.4 km 与 40,300 m 爬升来自 Hiking Tours 对 Travesía Pirenaica 46 段阶段表的汇总（商业来源），Cicerone 的 850 km 与 Editorial Alpina 的 43 段划分与之不一致，因此 confidence 记 low。西班牙官方没有单一 GR11 总里程页面：MITECO 只给国家公园规则，FEEC 的 GR11 页面实际解析到 GR11.10 变线段且里程字段为空。最高海拔未核到官方数字，留 null。逐日营地与海拔分解待采集。",
+    "reviewSummary": "824.4 km 与 40,300 m 爬升来自 Hiking Tours 对 Travesía Pirenaica 46 段阶段表的汇总（商业来源），Cicerone 的 850 km 与 Editorial Alpina 的 43 段划分与之不一致，因此 confidence 记 low。西班牙官方没有单一 GR11 总里程页面：MITECO 只给国家公园规则，FEEC 的 GR11 页面实际解析到 GR11.10 变线段且里程字段为空。最高海拔未核到官方数字，留 null。逐日营地与海拔分解待采集。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "few",
     "crowdNote": "比法国侧 GR10 冷清得多，Ordesa 与 Aigüestortes 段夏季有日归游客，长段常整日遇不到人。",
     "lastVerifiedAt": "2026-11-22",
@@ -4013,7 +4013,9 @@
       "intensity.totalAscentM": "low",
       "intensity.daysMin": "low",
       "intensity.daysMax": "low",
-      "logistics.camps": "low"
+      "logistics.camps": "low",
+      "intensity.totalDescentM": "low",
+      "intensity.maxAltitudeM": "low"
     },
     "needsReview": true
   },

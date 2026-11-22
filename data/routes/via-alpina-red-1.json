@@ -20,8 +20,8 @@
   },
   "intensity": {
     "distanceKm": 2000,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 35862,
+    "totalDescentM": 35183,
     "daysMin": 116,
     "daysMax": 150,
     "maxAltitudeM": 3000,
@@ -3416,7 +3416,7 @@
       "node/1984022204"
     ],
     "sources": [],
-    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         45.67491,
@@ -4032,7 +4032,7 @@
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "官方（via-alpina.org）给出的核心数字是：约 2000 km、116 段、8 国、Trieste→Monaco、最高点接近 3000 m，并明确自 2024 年起只维护红线主线；2022 年 CIPRA 改线后，列支敦士登 Sücka 至瑞士 Lenk 段改走绿线。官方没有公布全线累计爬升和标准天数，因此 totalAscentM 与 daysMin/daysMax 只能按段数推算：116 段对应至少 116 天，含休息日按 150 天上限，已在 difficultyRationale 标注为推算值。FAQ 明确全线无冰川横渡、不需要攀岩装备（无雪时），但有暴露路段。",
+    "reviewSummary": "官方（via-alpina.org）给出的核心数字是：约 2000 km、116 段、8 国、Trieste→Monaco、最高点接近 3000 m，并明确自 2024 年起只维护红线主线；2022 年 CIPRA 改线后，列支敦士登 Sücka 至瑞士 Lenk 段改走绿线。官方没有公布全线累计爬升和标准天数，因此 totalAscentM 与 daysMin/daysMax 只能按段数推算：116 段对应至少 116 天，含休息日按 150 天上限，已在 difficultyRationale 标注为推算值。FAQ 明确全线无冰川横渡、不需要攀岩装备（无雪时），但有暴露路段。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "moderate",
     "crowdNote": "分段热度差异极大：意/斯段与瑞士段夏季山屋常满，法国 Mercantour 段与奥地利段相对清静；7–8 月为欧洲假期高峰。",
     "lastVerifiedAt": "2026-11-22",
@@ -4044,7 +4044,9 @@
       "daysMax": "low",
       "totalAscentM": "low",
       "startPoint": "high",
-      "endPoint": "high"
+      "endPoint": "high",
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": true
   },

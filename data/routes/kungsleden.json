@@ -21,11 +21,11 @@
   },
   "intensity": {
     "distanceKm": 107,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 4771,
+    "totalDescentM": 4477,
     "daysMin": 5,
     "daysMax": 7,
-    "maxAltitudeM": null,
+    "maxAltitudeM": 1863,
     "difficulty": 3,
     "difficultyRationale": "★ 口径：distanceKm 与天数取 Abisko–Nikkaluokta 段的官方口径（107 km / 5–7 天），不是全线 450 km（约一个月、分 5 段）——本条目只覆盖最热门的一段，全长已在 trail.summary 与 reviewSummary 标明。地形平缓、无技术路段，沼泽木板路与碎石谷道为主，主要难点是负重与天气：日行 15–20 km、连续 5–7 天，遇雨雪时路面泥泞。官方未给该段最高点，Tjäktja 垭口（约 1,150 m）为常被提到的最高点，但本次未能从官方页面核实该数字，故 maxAltitudeM 留 null。",
     "acclimatizationDays": 0
@@ -2530,7 +2530,7 @@
       "node/289248555"
     ],
     "sources": [],
-    "note": "只覆盖 Abisko–Nikkaluokta 段 107km（全程 440km 分段多且难接）",
+    "note": "只覆盖 Abisko–Nikkaluokta 段 107km（全程 440km 分段多且难接）（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         67.79233,
@@ -3200,7 +3200,7 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "★ 口径说明：Kungsleden 全长「more than 450 kilometres」（Visit Sweden，约 450 km，分 5 段，全程约一个月）；本条目取最热门的 Abisko–Nikkaluokta 段，官方口径 107 km / 5–7 天（Visit Sweden 与 STF 页面标题一致），故 distanceKm=107、daysMin=5、daysMax=7，不代表全线。用户 brief 的「全长约 440 km」与官方「450 km 以上」不符，本文以 Visit Sweden 为准并在 trail.summary 中写明全长。爬升、最高点、逐日里程均未从官方页面取得（STF 正文由 JS 渲染），故留 null，不用游记数字补。",
+    "reviewSummary": "★ 口径说明：Kungsleden 全长「more than 450 kilometres」（Visit Sweden，约 450 km，分 5 段，全程约一个月）；本条目取最热门的 Abisko–Nikkaluokta 段，官方口径 107 km / 5–7 天（Visit Sweden 与 STF 页面标题一致），故 distanceKm=107、daysMin=5、daysMax=7，不代表全线。用户 brief 的「全长约 440 km」与官方「450 km 以上」不符，本文以 Visit Sweden 为准并在 trail.summary 中写明全长。爬升、最高点、逐日里程均未从官方页面取得（STF 正文由 JS 渲染），故留 null，不用游记数字补。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "7–8 月 Abisko–Nikkaluokta 段是全线最挤的一段，山屋常满；6 月与 9 月人少但天气更不稳。",
     "lastVerifiedAt": "2026-11-21",
@@ -3210,7 +3210,8 @@
       "intensity.maxAltitudeM": "low",
       "altitudeProfile": "low",
       "season.bestMonths": "medium",
-      "windows": "medium"
+      "windows": "medium",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": true
   },

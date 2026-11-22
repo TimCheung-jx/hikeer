@@ -1034,8 +1034,6 @@
     "confidence": "medium",
     "fieldConfidence": {
       "intensity.distanceKm": "medium",
-      "intensity.totalAscentM": "low",
-      "intensity.totalDescentM": "low",
       "intensity.maxAltitudeM": "medium",
       "permit.requirements": "high",
       "logistics.camps": "medium"

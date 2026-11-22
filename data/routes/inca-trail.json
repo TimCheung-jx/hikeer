@@ -20,8 +20,8 @@
   },
   "intensity": {
     "distanceKm": 43,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 3233,
+    "totalDescentM": 3866,
     "daysMin": 2,
     "daysMax": 5,
     "maxAltitudeM": 4215,
@@ -2314,7 +2314,7 @@
       "relation/15703494"
     ],
     "sources": [],
-    "note": "OSM 关系「Camino Inca a Machu Picchu」57/57 条 way 全连通，体检长度 40.2 km（秘鲁官方口径 43 km 含支线）。",
+    "note": "OSM 关系「Camino Inca a Machu Picchu」57/57 条 way 全连通，体检长度 40.2 km（秘鲁官方口径 43 km 含支线）。（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         -13.28294,
@@ -2950,12 +2950,15 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "秘鲁文化部与 SERNANP 官方文件确认：经典线每日500人、必须由与 SERNANP 签约的旅行社组织并配官方向导、门票实名且经 tuboleto 预订；2026-03-01 已重开，2月为年度维护关闭。43公里、最高4,215米等强度数据来自商业行程，官方页面未公布里程与海拔，相关数值应保留误差。",
+    "reviewSummary": "秘鲁文化部与 SERNANP 官方文件确认：经典线每日500人、必须由与 SERNANP 签约的旅行社组织并配官方向导、门票实名且经 tuboleto 预订；2026-03-01 已重开，2月为年度维护关闭。43公里、最高4,215米等强度数据来自商业行程，官方页面未公布里程与海拔，相关数值应保留误差。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "每日500人上限（含向导与后勤），旱季常提前数月售罄。",
     "lastVerifiedAt": "2026-11-21",
     "confidence": "medium",
-    "fieldConfidence": {},
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low"
+    },
     "needsReview": true
   },
   "photos": [

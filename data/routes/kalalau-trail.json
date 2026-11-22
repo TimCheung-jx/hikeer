@@ -22,7 +22,7 @@
     "totalDescentM": 244,
     "daysMin": 1,
     "daysMax": 2,
-    "maxAltitudeM": null,
+    "maxAltitudeM": 227,
     "difficulty": 4,
     "difficultyRationale": "单程 11 英里，官方累计爬升约 800 英尺，但路径狭窄、紧贴悬崖，红土湿滑；需多次渡溪，全程无补给、无水源、无信号。夏季湿热，负重后难度显著上升。",
     "acclimatizationDays": 0
@@ -2225,7 +2225,7 @@
       "node/583196385"
     ],
     "sources": [],
-    "note": "可爱岛卡拉劳步道 17.7km 单程",
+    "note": "可爱岛卡拉劳步道 17.7km 单程（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         22.17656,
@@ -2832,7 +2832,7 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "官方把步道写作「22 miles round trip」（单程 11 英里），本条目按单程 17.7km 记录并注明往返 22 英里。许可体系容易混淆：走到 Hanakāpīʻai 只需 Hāʻena 入园/停车预约；越过 Hanakāpīʻai 必须有 Nāpali 露营许可，且许可只发 Kalalau（可顺带在 Hanakoa 扎营）。费用与限流以 DLNR 2026 年公告为准；2026-05-13 公告正文把年份误写成 2025，但页面标题与发布日期均为 2026，已在 note 中标注。最高海拔官网未公布，留 null。",
+    "reviewSummary": "官方把步道写作「22 miles round trip」（单程 11 英里），本条目按单程 17.7km 记录并注明往返 22 英里。许可体系容易混淆：走到 Hanakāpīʻai 只需 Hāʻena 入园/停车预约；越过 Hanakāpīʻai 必须有 Nāpali 露营许可，且许可只发 Kalalau（可顺带在 Hanakoa 扎营）。费用与限流以 DLNR 2026 年公告为准；2026-05-13 公告正文把年份误写成 2025，但页面标题与发布日期均为 2026，已在 note 中标注。最高海拔官网未公布，留 null。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "Kalalau 营地常态 60 人/晚，夏季增开 20 人/晚；Hanakāpīʻai 日间游客多，越往里越清静。",
     "lastVerifiedAt": "2026-11-21",

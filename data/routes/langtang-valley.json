@@ -1779,8 +1779,6 @@
     "lastVerifiedAt": "2026-11-22",
     "confidence": "medium",
     "fieldConfidence": {
-      "intensity.totalAscentM": "low",
-      "intensity.totalDescentM": "low",
       "permit.requirements": "medium",
       "safety.nearestHospital": "low",
       "logistics.camps": "medium"

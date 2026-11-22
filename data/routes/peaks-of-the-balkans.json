@@ -2898,7 +2898,6 @@
       "intensity.distanceKm": "low",
       "intensity.daysMin": "low",
       "intensity.daysMax": "low",
-      "intensity.maxAltitudeM": "low",
       "season": "low",
       "windows": "low",
       "altitudeProfile": "low",

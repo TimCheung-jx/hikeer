@@ -20,8 +20,8 @@
   },
   "intensity": {
     "distanceKm": 437.7,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 6342,
+    "totalDescentM": 5740,
     "daysMin": 20,
     "daysMax": 30,
     "maxAltitudeM": 1339,
@@ -3411,7 +3411,7 @@
       "node/11033507953"
     ],
     "sources": [],
-    "note": "佛蒙特长径 437.7km，全线无统一关系",
+    "note": "佛蒙特长径 437.7km，全线无统一关系（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         42.61893,
@@ -4004,7 +4004,7 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "距离取 GMC 官方 272 英里（437.7km）。天数存在官方内部差异：thru-hiking 页写平均 21–25 天，FAQ 写 20–30 天，本条目取 20–30 天并保留区间。庇护所数量官网两处分别写 70 与 72，本条目未写具体数字。mud season 官方只给「融雪至阵亡将士纪念日约 6 周」，无固定日期，window 中的 4/15–5/21 是按 2026 年 GMC 5/22 开季推算的近似值，已在 reason 中说明。累计爬升与营地海拔官网未公布，均留 null；altitudeProfile 的日程为示意节点。",
+    "reviewSummary": "距离取 GMC 官方 272 英里（437.7km）。天数存在官方内部差异：thru-hiking 页写平均 21–25 天，FAQ 写 20–30 天，本条目取 20–30 天并保留区间。庇护所数量官网两处分别写 70 与 72，本条目未写具体数字。mud season 官方只给「融雪至阵亡将士纪念日约 6 周」，无固定日期，window 中的 4/15–5/21 是按 2026 年 GMC 5/22 开季推算的近似值，已在 reason 中说明。累计爬升与营地海拔官网未公布，均留 null；altitudeProfile 的日程为示意节点。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "moderate",
     "crowdNote": "每年约 300 人完成全线；南段与 AT 重合，7–8 月庇护所较挤，北段相对清静。",
     "lastVerifiedAt": "2026-11-21",
@@ -4016,7 +4016,8 @@
       "season.bestMonths": "high",
       "permit.status": "high",
       "windows": "medium",
-      "altitudeProfile": "low"
+      "altitudeProfile": "low",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": true
   },

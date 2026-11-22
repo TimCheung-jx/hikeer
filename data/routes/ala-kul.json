@@ -21,8 +21,8 @@
   },
   "intensity": {
     "distanceKm": 50,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 2375,
+    "totalDescentM": 2338,
     "daysMin": 3,
     "daysMax": 4,
     "maxAltitudeM": 3900,
@@ -2278,7 +2278,7 @@
       "node/297338991"
     ],
     "sources": [],
-    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         42.35334,
@@ -2887,7 +2887,7 @@
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "官方侧只有旅游部与国家门户，两个站点都没有 Ala-Kul 的路线页或费率表，因此许可金额只能引旅行指南。门票存在 250 KGS（2023 年游记、Caravanistan）与约 500 KGS（2026 年指南）两个口径，票价可能已上调，未查到官方公告。里程 45-55 km，取中值附近的 50 km 并在 note 说明区间；天数 3 天为主流，4 天适合加湖边营地。湖面高度 3,532 m（商业行程）与 3,560 m（两家指南）并存，垭口 3,860 m 与 3,900 m 并存，本库取 3,900 m 为最高点。",
+    "reviewSummary": "官方侧只有旅游部与国家门户，两个站点都没有 Ala-Kul 的路线页或费率表，因此许可金额只能引旅行指南。门票存在 250 KGS（2023 年游记、Caravanistan）与约 500 KGS（2026 年指南）两个口径，票价可能已上调，未查到官方公告。里程 45-55 km，取中值附近的 50 km 并在 note 说明区间；天数 3 天为主流，4 天适合加湖边营地。湖面高度 3,532 m（商业行程）与 3,560 m（两家指南）并存，垭口 3,860 m 与 3,900 m 并存，本库取 3,900 m 为最高点。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "moderate",
     "crowdNote": "7-8 月周末垭口与湖边每天数十人，Sirota 营地会同时有几支队伍；比吉尔吉斯其他线热闹，但远不到尼泊尔主线的人流。",
     "lastVerifiedAt": "2026-11-22",
@@ -2896,7 +2896,9 @@
       "intensity.distanceKm": "medium",
       "intensity.maxAltitudeM": "medium",
       "permit.requirements": "low",
-      "logistics.camps": "medium"
+      "logistics.camps": "medium",
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": true
   },

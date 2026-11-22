@@ -2422,7 +2422,7 @@
       "relation/12484370"
     ],
     "sources": [],
-    "note": "OSM 关系「GR 20 Principale」161/161 条 way 全连通，体检长度 183.6 km（公认约 180 km）。",
+    "note": "OSM 关系「GR 20 Principale」161/161 条 way 全连通，体检长度 183.6 km（公认约 180 km）。（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         41.66291,
@@ -3249,7 +3249,7 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "PNRC 官方确认 2026 山屋季为 5 月 16 日—10 月 4 日，所有山屋与 bivouac 过夜必须经 pnr-resa 预订，野营受市政令严格限制。2026-11-05 上科西嘉因暴雨曾一日禁行全部步道，禁令已到期，未发现持续性封山。全程 16 段、官网 monGR/FFRandonnée 写 200.0 km（维基 179 km、gr20-infos 180/186 km 与之冲突，本页取官方口径）；最高点 Pointe des Éboulis 2,607 m（Monte Cinto 2,706 m 不在主线）。累计爬升官方无数据，页面显示的 11,000 m 取自第三方（维基），仅作量级参考。",
+    "reviewSummary": "PNRC 官方确认 2026 山屋季为 5 月 16 日—10 月 4 日，所有山屋与 bivouac 过夜必须经 pnr-resa 预订，野营受市政令严格限制。2026-11-05 上科西嘉因暴雨曾一日禁行全部步道，禁令已到期，未发现持续性封山。全程 16 段、官网 monGR/FFRandonnée 写 200.0 km（维基 179 km、gr20-infos 180/186 km 与之冲突，本页取官方口径）；最高点 Pointe des Éboulis 2,607 m（Monte Cinto 2,706 m 不在主线）。累计爬升官方无数据，页面显示的 11,000 m 取自第三方（维基），仅作量级参考。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "年均约15,000人；Ortu di u Piobbu、Carrozzu、Usciolu 最早订满，6月初与9月初最抢手。",
     "lastVerifiedAt": "2026-11-21",

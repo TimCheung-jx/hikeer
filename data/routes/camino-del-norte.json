@@ -19,11 +19,11 @@
   },
   "intensity": {
     "distanceKm": 820.9,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 15593,
+    "totalDescentM": 15541,
     "daysMin": 34,
     "daysMax": 40,
-    "maxAltitudeM": null,
+    "maxAltitudeM": 498,
     "difficulty": 3,
     "difficultyRationale": "按 Gronze 分段逐段相加约 821 km（Irún→Arzúa 782.2 km + 并入法国之路后 38.7 km）；日爬升多为 200-500 m，路基以柏油、土路与海岸台阶为主。难在连续性与天气，不在技术难度。",
     "acclimatizationDays": 0
@@ -3471,7 +3471,7 @@
       "node/283471163"
     ],
     "sources": [],
-    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         43.23459,
@@ -4274,7 +4274,7 @@
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "总里程并非官方数字：Gronze 的分段表逐段相加为 782.2 km（Irún→Arzúa），并入法国之路后 Arzúa→Santiago 为 38.7 km，合计 820.9 km；Xunta 只公布加利西亚境内段。累计爬升与最高海拔没有可靠来源，留 null（全程最高点约在 Basque 丘陵段，未核到官方数值）。逐日海拔分解待采集，camps 采用 Gronze 阶段终点，仅作地图点位，非官方营地。",
+    "reviewSummary": "总里程并非官方数字：Gronze 的分段表逐段相加为 782.2 km（Irún→Arzúa），并入法国之路后 Arzúa→Santiago 为 38.7 km，合计 820.9 km；Xunta 只公布加利西亚境内段。累计爬升与最高海拔没有可靠来源，留 null（全程最高点约在 Basque 丘陵段，未核到官方数值）。逐日海拔分解待采集，camps 采用 Gronze 阶段终点，仅作地图点位，非官方营地。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "夏季（7-8 月）与圣年人流量大，公立 albergue 常在午后满员；春秋相对舒适。",
     "lastVerifiedAt": "2026-11-22",
@@ -4283,7 +4283,8 @@
       "intensity.distanceKm": "medium",
       "intensity.totalAscentM": "low",
       "intensity.maxAltitudeM": "low",
-      "logistics.camps": "medium"
+      "logistics.camps": "medium",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": true
   },

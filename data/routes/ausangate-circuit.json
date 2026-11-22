@@ -19,8 +19,8 @@
   },
   "intensity": {
     "distanceKm": 70,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 1417,
+    "totalDescentM": 916,
     "daysMin": 5,
     "daysMax": 6,
     "maxAltitudeM": 5190,
@@ -2231,7 +2231,7 @@
       "node/4199040297"
     ],
     "sources": [],
-    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         -13.82514,
@@ -2866,7 +2866,7 @@
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "官方仅有 PROMPERÚ 介绍与 MINCETUR 门户，无许可/价目；70 km、5 天、Palomani 5,190 m 来自南美运营商地图页，社区票价来自 2026 年商业指南，需现场复核。",
+    "reviewSummary": "官方仅有 PROMPERÚ 介绍与 MINCETUR 门户，无许可/价目；70 km、5 天、Palomani 5,190 m 来自南美运营商地图页，社区票价来自 2026 年商业指南，需现场复核。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "moderate",
     "crowdNote": "彩虹山一日游极挤（每日数千人），但环线其余路段人少；旱季 Pacchanta 温泉周末本地人多。",
     "lastVerifiedAt": "2026-11-22",
@@ -2875,7 +2875,9 @@
       "distanceKm": "medium",
       "maxAltitudeM": "medium",
       "permitFees": "low",
-      "campAltitudes": "medium"
+      "campAltitudes": "medium",
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": true
   },

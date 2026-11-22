@@ -20,11 +20,11 @@
   },
   "intensity": {
     "distanceKm": 305.7,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 7569,
+    "totalDescentM": 7470,
     "daysMin": 12,
     "daysMax": 16,
-    "maxAltitudeM": null,
+    "maxAltitudeM": 814,
     "difficulty": 4,
     "difficultyRationale": "190 英里（305.7 km），横穿三个国家公园，湖区与北约克沼泽段天气暴露、导航要求高；Wainwright 原书分 12 段（约 12–14 天），商业行程多为 13–19 晚。累计爬升与最高海拔官方未公布，故为 null。",
     "acclimatizationDays": 0
@@ -3497,7 +3497,7 @@
       "node/31477678"
     ],
     "sources": [],
-    "note": "Wainwright Coast to Coast 305km；OSM 分段无统一关系",
+    "note": "Wainwright Coast to Coast 305km；OSM 分段无统一关系（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         54.35105,
@@ -3977,7 +3977,7 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "里程取 gov.uk 2026-03-26 公告的 190 英里（305.7 km）；BBC 同日报道数字一致（本库未收录 BBC，因来源类型枚举无「媒体」一栏）。天数无官方数字：Wainwright 原书为 12 段，Contours 全线产品为 13–19 晚（含休息日），故取 12–16 天并在此说明来源性质。累计爬升与最高海拔官方未公布，留 null。nationaltrail.co.uk 的官方页面被 JS/WAF 保护、机器不可读，仅作为官方入口收录，其内容未用于任何数字。",
+    "reviewSummary": "里程取 gov.uk 2026-03-26 公告的 190 英里（305.7 km）；BBC 同日报道数字一致（本库未收录 BBC，因来源类型枚举无「媒体」一栏）。天数无官方数字：Wainwright 原书为 12 段，Contours 全线产品为 13–19 晚（含休息日），故取 12–16 天并在此说明来源性质。累计爬升与最高海拔官方未公布，留 null。nationaltrail.co.uk 的官方页面被 JS/WAF 保护、机器不可读，仅作为官方入口收录，其内容未用于任何数字。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "2025 年约 6,000 人走完（Natural England 访客调查，经 gov.uk 公告引用）；2026 年升格国家步道后预计继续增长。",
     "lastVerifiedAt": "2026-11-21",
@@ -3985,7 +3985,9 @@
     "fieldConfidence": {
       "intensity.daysMin": "low",
       "intensity.daysMax": "low",
-      "intensity.totalAscentM": "low"
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low",
+      "intensity.maxAltitudeM": "low"
     },
     "needsReview": true
   },

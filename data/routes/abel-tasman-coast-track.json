@@ -18,11 +18,11 @@
   },
   "intensity": {
     "distanceKm": 60,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 1432,
+    "totalDescentM": 1440,
     "daysMin": 3,
     "daysMax": 5,
-    "maxAltitudeM": null,
+    "maxAltitudeM": 157,
     "difficulty": 2,
     "difficultyRationale": "60 km 海岸线，日行 4–6 h，路径为修整步道与沙滩；难点是 Awaroa 潮汐窗口、负重与夏季高温，无技术地形。",
     "acclimatizationDays": 0
@@ -2335,7 +2335,7 @@
       "node/320743907"
     ],
     "sources": [],
-    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         -41.02688,
@@ -2960,7 +2960,7 @@
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "DOC 官方确认 60 km、3–5 天、4 山屋 + 18 营地、全年预订与费用；逐日里程与潮汐窗口为官方原文；山屋海拔 DOC 未公布，留 null。",
+    "reviewSummary": "DOC 官方确认 60 km、3–5 天、4 山屋 + 18 营地、全年预订与费用；逐日里程与潮汐窗口为官方原文；山屋海拔 DOC 未公布，留 null。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "新西兰最热门 Great Walk 之一，旺季每日数百人分散在 4 个山屋与营地。",
     "lastVerifiedAt": "2026-11-22",
@@ -2969,7 +2969,10 @@
       "distanceKm": "high",
       "permitFees": "high",
       "season": "high",
-      "campAltitudes": "low"
+      "campAltitudes": "low",
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low",
+      "intensity.maxAltitudeM": "low"
     },
     "needsReview": true
   },

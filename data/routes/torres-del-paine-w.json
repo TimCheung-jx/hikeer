@@ -20,8 +20,8 @@
   },
   "intensity": {
     "distanceKm": 72.1,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 2689,
+    "totalDescentM": 2723,
     "daysMin": 4,
     "daysMax": 5,
     "maxAltitudeM": 870,
@@ -2263,7 +2263,7 @@
       "relation/2203617"
     ],
     "sources": [],
-    "note": "OSM 关系「La Ruta del W」188/188 条 way 全连通，体检长度 72.1 km（CONAF 口径 W 线约 71 km）。",
+    "note": "OSM 关系「La Ruta del W」188/188 条 way 全连通，体检长度 72.1 km（CONAF 口径 W 线约 71 km）。（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         -51.09174,
@@ -2859,7 +2859,7 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "园方 2026-2027 季公报确认旺季（9/16–2027/4/30）可独立徒步、仅 Pingo-Zapata 步道关闭。W 线总里程与累计爬升官网均未公布 —— 里程 72.1 km 是本站沿 OSM 关系自采轨迹的实测值（CONAF 口径约 71 km），故标为低置信。住宿必须经 Las Torres 与 Vértice 两家特许经营商预订，无确认预订不得进山。 官方未公布最高海拔；页面显示值取自 OSM 轨迹的 DEM 采样最高点（约 870 m），Mirador Británico 一带为该线最高处。",
+    "reviewSummary": "园方 2026-2027 季公报确认旺季（9/16–2027/4/30）可独立徒步、仅 Pingo-Zapata 步道关闭。W 线总里程与累计爬升官网均未公布 —— 里程 72.1 km 是本站沿 OSM 关系自采轨迹的实测值（CONAF 口径约 71 km），故标为低置信。住宿必须经 Las Torres 与 Vértice 两家特许经营商预订，无确认预订不得进山。 官方未公布最高海拔；页面显示值取自 OSM 轨迹的 DEM 采样最高点（约 870 m），Mirador Británico 一带为该线最高处。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "旺季山屋与营地容量有限，热门日期需提前数月预订；无预订者不得进山。",
     "lastVerifiedAt": "2026-11-21",
@@ -2867,7 +2867,8 @@
     "fieldConfidence": {
       "intensity.distanceKm": "low",
       "intensity.totalAscentM": "low",
-      "intensity.maxAltitudeM": "low"
+      "intensity.maxAltitudeM": "low",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": false
   },

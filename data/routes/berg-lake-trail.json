@@ -1761,7 +1761,6 @@
       "intensity.distanceKm": "high",
       "logistics.camps": "high",
       "permit.requirements": "high",
-      "intensity.totalAscentM": "low",
       "intensity.maxAltitudeM": "medium",
       "permit.requirements.cost": "low"
     },

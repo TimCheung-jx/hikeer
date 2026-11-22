@@ -368,8 +368,6 @@
     "confidence": "medium",
     "fieldConfidence": {
       "provenance.crowdLevel": "low",
-      "intensity.totalAscentM": "low",
-      "intensity.totalDescentM": "low",
       "intensity.maxAltitudeM": "low",
       "safety.signalCoverage": "low",
       "safety.nearestHospital": "low",

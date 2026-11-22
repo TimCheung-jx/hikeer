@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { Logo } from "@/components/Logo";
-import { availabilityFor, VERDICT_META } from "@/lib/availability";
+import { availabilityFor, VERDICT_META , daysNeededFor } from "@/lib/availability";
 import { getRouteById } from "@/lib/db";
 import { altShort, metres, permitSummary, shortDate, UNKNOWN } from "@/lib/display";
 import { GUIDE_LABEL, PERMIT_STATUS_LABEL } from "@/lib/schema";
@@ -40,7 +40,7 @@ export default async function PrintPage({
   const raw = Array.isArray(sp.start) ? sp.start[0] : sp.start;
   const startISO = raw && /^\d{4}-\d{2}-\d{2}$/.test(raw) ? raw : null;
 
-  const daysNeeded = route.intensity.daysMax ?? route.intensity.daysMin ?? 3;
+  const daysNeeded = daysNeededFor(route);
   const availability = startISO ? availabilityFor(route, startISO, daysNeeded) : null;
   const summary = permitSummary(route);
   const g = route.geometry;

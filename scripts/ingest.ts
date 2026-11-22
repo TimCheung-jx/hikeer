@@ -64,6 +64,8 @@ function main() {
       die((e as Error).message);
     }
 
+    for (const w of result.warnings) console.warn(`\n  ${c.yellow("⚠")} ${w}\n`);
+
     if (result.errors.length > 0) {
       console.error(c.red(`✗ ${result.errors.length} 个文件未通过校验：\n`));
       for (const e of result.errors) console.error(`  ${e}\n`);
@@ -92,11 +94,15 @@ function main() {
     if (outcome.fatal) {
       die(outcome.fatal);
     }
+    for (const w of outcome.warnings) console.warn(`\n  ${c.yellow("⚠")} ${w}\n`);
     console.error(c.red(`✗ ${outcome.errors.length} 个文件未通过校验：\n`));
     for (const e of outcome.errors) console.error(`  ${e}\n`);
     console.error(c.yellow("  库未被改动。修好上述问题后重新运行 pnpm ingest。\n"));
     process.exit(1);
   }
+
+  // 告警：不阻断写库，但需要人看一眼（目前只有「几何长度与里程/天数对不上」一类）
+  for (const w of outcome.warnings) console.warn(`\n  ${c.yellow("⚠")} ${w}\n`);
 
   // 报告用的是这一次真正写进库的路线，不再读一遍盘
   const valid = outcome.routes;

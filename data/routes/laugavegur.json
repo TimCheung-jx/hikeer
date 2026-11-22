@@ -875,7 +875,6 @@
     "lastVerifiedAt": "2026-11-21",
     "confidence": "high",
     "fieldConfidence": {
-      "intensity.totalAscentM": "low",
       "intensity.maxAltitudeM": "medium",
       "altitudeProfile.distanceKm": "medium",
       "access.driveHoursFromCity": "low"

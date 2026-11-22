@@ -849,7 +849,6 @@
     "confidence": "medium",
     "fieldConfidence": {
       "intensity.distanceKm": "low",
-      "intensity.totalAscentM": "low",
       "altitudeProfile": "medium",
       "access.driveHoursFromCity": "low",
       "safety.nearestHospital": "low"

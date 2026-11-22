@@ -19,11 +19,11 @@
   },
   "intensity": {
     "distanceKm": 431,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 7512,
+    "totalDescentM": 7616,
     "daysMin": 16,
     "daysMax": 19,
-    "maxAltitudeM": null,
+    "maxAltitudeM": 631,
     "difficulty": 4,
     "difficultyRationale": "官方口径 268 英里（431 km）、16-19 天，且指出 Dufton–Alston 段单日爬升超过 3,000 英尺（1,000 m）为全线最难段；大量泥炭沼泽与裸露山脊，天气恶劣时导航难度高。官方未公布全线累计爬升与最高海拔。",
     "acclimatizationDays": 0
@@ -3448,7 +3448,7 @@
       "node/320616835"
     ],
     "sources": [],
-    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         53.18252,
@@ -4069,7 +4069,7 @@
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "431 km 与 16-19 天取自 GOV.UK 国家步道页面（2026-06-24）；官方未公布累计爬升与最高海拔，只给「Dufton–Alston 段单日爬升超过 3,000 英尺」这一条，因此 totalAscentM/maxAltitudeM 留 null。camps 为官方 16 个分段的终点，天数即分段序号，用于生成地图点位，不代表唯一合法过夜点（多数段内还有农庄/B&B）。GOV.UK 明确 Greg's Hut 是 Dufton–Garrigill 段唯一避难点。",
+    "reviewSummary": "431 km 与 16-19 天取自 GOV.UK 国家步道页面（2026-06-24）；官方未公布累计爬升与最高海拔，只给「Dufton–Alston 段单日爬升超过 3,000 英尺」这一条，因此 totalAscentM/maxAltitudeM 留 null。camps 为官方 16 个分段的终点，天数即分段序号，用于生成地图点位，不代表唯一合法过夜点（多数段内还有农庄/B&B）。GOV.UK 明确 Greg's Hut 是 Dufton–Garrigill 段唯一避难点。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "moderate",
     "crowdNote": "夏季（5-9 月）与周末人流较多，Dufton 与 Malham 段最明显；冬季几乎无人。",
     "lastVerifiedAt": "2026-11-22",
@@ -4077,7 +4077,8 @@
     "fieldConfidence": {
       "intensity.totalAscentM": "low",
       "intensity.maxAltitudeM": "low",
-      "logistics.camps": "medium"
+      "logistics.camps": "medium",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": true
   },

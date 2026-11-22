@@ -20,11 +20,11 @@
   },
   "intensity": {
     "distanceKm": 2000,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 36685,
+    "totalDescentM": 35783,
     "daysMin": 120,
     "daysMax": 160,
-    "maxAltitudeM": null,
+    "maxAltitudeM": 2180,
     "difficulty": 5,
     "difficultyRationale": "官方称全线「近 2000 km」「超过 120 段」，横跨 8 国、跨越迪纳拉山脉与 Sharr 山脉的高山与喀斯特地形，补给稀疏、部分段落需自行辨路；按每日一段计至少 120 天，含休息与天气窗口按 160 天上限（推算值）。",
     "acclimatizationDays": null
@@ -3461,7 +3461,7 @@
       "node/502595625"
     ],
     "sources": [],
-    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": null
   },
   "access": {
@@ -3686,7 +3686,7 @@
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "官方口径：白线纵贯迪纳拉山脉与 Sharr 山脉，「nearly 2000km」「more than 120 stages」，覆盖斯洛文尼亚、克罗地亚、波黑、黑山、科索沃、塞尔维亚、阿尔巴尼亚、北马其顿 8 国，分白/绿/蓝三种变体；官网还列出 2014 Outside「Best New Trail」、2015 Paste、2017 National Geographic Traveler「Best of the World」等荣誉。官方没有公布全线累计爬升、最高点与标准天数，因此 totalAscentM/maxAltitudeM 留空；daysMin 由「超过 120 段」取 120，daysMax 160 为含休息的推算。起点 Postojna 与终点 Valbona 是白线最常见的口径，但官网未见逐字确认，标为低置信。",
+    "reviewSummary": "官方口径：白线纵贯迪纳拉山脉与 Sharr 山脉，「nearly 2000km」「more than 120 stages」，覆盖斯洛文尼亚、克罗地亚、波黑、黑山、科索沃、塞尔维亚、阿尔巴尼亚、北马其顿 8 国，分白/绿/蓝三种变体；官网还列出 2014 Outside「Best New Trail」、2015 Paste、2017 National Geographic Traveler「Best of the World」等荣誉。官方没有公布全线累计爬升、最高点与标准天数，因此 totalAscentM/maxAltitudeM 留空；daysMin 由「超过 120 段」取 120，daysMax 160 为含休息的推算。起点 Postojna 与终点 Valbona 是白线最常见的口径，但官网未见逐字确认，标为低置信。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "few",
     "crowdNote": "整体人流稀少，波黑 Prenj、黑山 Durmitor、阿尔巴尼亚 Prokletije 高段常整天遇不到人；Sarajevo、Mostar、Žabljak 等节点城市游客较多。",
     "lastVerifiedAt": "2026-11-22",
@@ -3698,7 +3698,10 @@
       "maxAltitudeM": "low",
       "totalAscentM": "low",
       "startPoint": "low",
-      "endPoint": "low"
+      "endPoint": "low",
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low",
+      "intensity.maxAltitudeM": "low"
     },
     "needsReview": true
   },

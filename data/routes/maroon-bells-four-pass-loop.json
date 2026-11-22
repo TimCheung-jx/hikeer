@@ -852,7 +852,6 @@
     "confidence": "high",
     "fieldConfidence": {
       "intensity.distanceKm": "high",
-      "intensity.totalAscentM": "low",
       "intensity.maxAltitudeM": "high",
       "permit.requirements": "high",
       "windows": "medium"

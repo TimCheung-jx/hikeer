@@ -20,10 +20,10 @@
   "intensity": {
     "distanceKm": 900,
     "totalAscentM": 55071,
-    "totalDescentM": null,
+    "totalDescentM": 10478,
     "daysMin": 45,
     "daysMax": 60,
-    "maxAltitudeM": null,
+    "maxAltitudeM": 898,
     "difficulty": 4,
     "difficultyRationale": "全程约 900 km、累计爬升 5 万米以上，需连续翻越 2,000 m 级垭口；路线成熟但补给点稀疏，雪季需冰雪装备。无技术攀爬。",
     "acclimatizationDays": null
@@ -3409,7 +3409,7 @@
       "node/26695122"
     ],
     "sources": [],
-    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         42.39729,
@@ -3980,7 +3980,7 @@
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "里程 900 km、累计爬升 55,071 m 来自 GR-Infos 的汇总页，非官方公布；同一页面给出的最高点（2,732 m）与正文提到的 Fourcat 山屋（2,445 m）互相矛盾，因此最高海拔与累计下降留 null。FFRandonnée 官方 GR10 页面在本次抓取中返回 403（CloudFront 拦截），只能作为机构级来源标注，未能读取正文。逐日营地与每日海拔分解尚未核到，camps 与 altitudeProfile 留空，待后续采集。",
+    "reviewSummary": "里程 900 km、累计爬升 55,071 m 来自 GR-Infos 的汇总页，非官方公布；同一页面给出的最高点（2,732 m）与正文提到的 Fourcat 山屋（2,445 m）互相矛盾，因此最高海拔与累计下降留 null。FFRandonnée 官方 GR10 页面在本次抓取中返回 403（CloudFront 拦截），只能作为机构级来源标注，未能读取正文。逐日营地与每日海拔分解尚未核到，camps 与 altitudeProfile 留空，待后续采集。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "moderate",
     "crowdNote": "法国本土最热门的长距离步道之一，7-8 月山屋与热门冰斗段人流明显；5-6 月与 9 月相对清静。",
     "lastVerifiedAt": "2026-11-22",
@@ -3991,7 +3991,9 @@
       "intensity.daysMin": "low",
       "intensity.daysMax": "low",
       "logistics.camps": "low",
-      "season.bestMonths": "medium"
+      "season.bestMonths": "medium",
+      "intensity.totalDescentM": "low",
+      "intensity.maxAltitudeM": "low"
     },
     "needsReview": true
   },

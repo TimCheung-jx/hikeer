@@ -923,7 +923,6 @@
     "fieldConfidence": {
       "intensity.distanceKm": "high",
       "intensity.daysMin": "high",
-      "intensity.totalAscentM": "low",
       "permit.status": "high",
       "permit.requirements": "high",
       "season.bestMonths": "medium",

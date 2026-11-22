@@ -141,6 +141,8 @@ export interface ValidationResult {
   valid: Route[];
   /** 每个元素是一段完整的、可直接打印的错误说明 */
   errors: string[];
+  /** 不阻断收录、但需要人看一眼的问题（目前只有「几何长度与声明里程/天数对不上」一类） */
+  warnings: string[];
   files: string[];
 }
 
@@ -169,6 +171,8 @@ export function readAndValidate(onlyIds: string[] = []): ValidationResult {
 
   const valid: Route[] = [];
   const errors: string[] = [];
+  /** 不阻断收录、但需要人看一眼的问题。目前只有一类：几何长度与声明里程/天数对不上。 */
+  const warnings: string[] = [];
   const seenIds = new Map<string, string>();
 
   for (const file of files) {
@@ -212,6 +216,56 @@ export function readAndValidate(onlyIds: string[] = []): ValidationResult {
       continue;
     }
 
+    /*
+      ── 几何完整性告警（不阻断，只提示）──
+
+      为什么会需要这一条：几何可能只采到整条线的一小段，而**画出来是一条完整的线**，
+      界面上看不出来。实测有 13 条路线是这样（如 camino-primitivo 只采到 58 km，
+      而这条朝圣线约 320 km）—— 地图上是一条线，实际缺了大半。
+
+      判据用「天数 × 合理日行里程」的宽区间（日行 6–45 km 都算可能）：
+      算出来的几何长度落在这个区间之外，说明几何不完整，而不是这条线特别短。
+      不设为硬错误，因为修它要重新采集几何（很慢），而路线本身的知识层是对的，
+      拒收整条路线反而让用户查不到它。
+    */
+    if (["osm_relation", "osm_routed", "official_gis"].includes(route.geometry.quality)) {
+      const elevKm =
+        route.geometry.elevation.length > 0
+          ? route.geometry.elevation[route.geometry.elevation.length - 1].km
+          : null;
+      /*
+        往返线的「声明里程」通常是往返合计，而轨迹只画了单程 ——
+        直接比会把所有折返路线都误报成几何不完整。这里把声明值折半再比。
+      */
+      const claimed =
+        route.intensity.distanceKm === null
+          ? null
+          : route.trail.type === "往返"
+            ? route.intensity.distanceKm / 2
+            : route.intensity.distanceKm;
+      if (elevKm !== null && claimed !== null && (elevKm < claimed * 0.6 || elevKm > claimed * 1.6)) {
+        warnings.push(
+          `${file}\n    几何长度 ${elevKm.toFixed(1)} km 与声明里程 ${claimed} km 差得多，地图可能不完整。` +
+            `\n    复核：pnpm tsx scripts/collect-geometry.ts ${route.id}（dry-run）`,
+        );
+      } else if (elevKm !== null && claimed === null) {
+        const dMin = route.intensity.daysMin;
+        const dMax = route.intensity.daysMax;
+        if (dMin !== null || dMax !== null) {
+          const lo = (dMin ?? dMax ?? 1) * 6;
+          const hi = (dMax ?? dMin ?? 1) * 45;
+          if (elevKm < lo || elevKm > hi) {
+            warnings.push(
+              `${file}\n    几何长度 ${elevKm.toFixed(1)} km 与 {@dMin}–{dMax} 天不符（合理区间 ${Math.round(lo)}–${Math.round(hi)} km），地图可能不完整。`.replace(
+                "{@dMin}",
+                String(dMin ?? dMax),
+              ).replace("{dMax}", String(dMax ?? dMin)),
+            );
+          }
+        }
+      }
+    }
+
     // 文件名必须等于 id。否则 git 历史、URL、报错信息三处对不上。
     if (path.basename(file, ".json") !== route.id) {
       errors.push(`${file}\n    文件名必须与 id 一致，但 id = "${route.id}"`);
@@ -228,7 +282,7 @@ export function readAndValidate(onlyIds: string[] = []): ValidationResult {
     valid.push(route);
   }
 
-  return { valid, errors, files };
+  return { valid, errors, warnings, files };
 }
 
 /* ────────────────────────  写库  ──────────────────────── */
@@ -283,6 +337,8 @@ export interface IngestOutcome {
   written: number;
   /** 校验错误（ok=false 时非空） */
   errors: string[];
+  /** 不阻断收录、但需要人看一眼的问题 */
+  warnings: string[];
   /** 运行时异常（例如磁盘只读） */
   fatal: string | null;
   /** 校验通过的路线。报告要用，**不要再读一遍盘** */
@@ -302,12 +358,13 @@ export function ingestAll(onlyIds: string[] = []): IngestOutcome {
   const snapshot = sourceSnapshot();
 
   try {
-    const { valid, errors } = readAndValidate(onlyIds);
+    const { valid, errors, warnings } = readAndValidate(onlyIds);
     if (errors.length > 0) {
       return {
         ok: false,
         written: 0,
         errors,
+        warnings,
         fatal: null,
         routes: [],
         snapshot,
@@ -319,6 +376,7 @@ export function ingestAll(onlyIds: string[] = []): IngestOutcome {
       ok: true,
       written: valid.length,
       errors: [],
+      warnings,
       fatal: null,
       routes: valid,
       snapshot,
@@ -329,6 +387,7 @@ export function ingestAll(onlyIds: string[] = []): IngestOutcome {
       ok: false,
       written: 0,
       errors: [],
+      warnings: [],
       fatal: (e as Error).message,
       routes: [],
       snapshot,

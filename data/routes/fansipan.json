@@ -19,9 +19,9 @@
     "summary": "Sa Pa からインドシナ最高峰3,143mへ、山頂はケーブルカーでも到達可能"
   },
   "intensity": {
-    "distanceKm": null,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "distanceKm": 10.4,
+    "totalAscentM": 336,
+    "totalDescentM": 411,
     "daysMin": 1,
     "daysMax": 2,
     "maxAltitudeM": 3143,
@@ -2016,7 +2016,7 @@
       "node/991996459"
     ],
     "sources": [],
-    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         22.31869,
@@ -2631,7 +2631,7 @@
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "공식 소스는 케이블카 운영사(Sun World)와 베트남 관광청 페이지뿐이다. 도보 코스의 거리·누적 상승고도·입장료·가이드 의무는 확인하지 못해 모두 null. 2,800m 야영지는 투어 상품 설명에 근거한 것으로 신뢰도 low.",
+    "reviewSummary": "공식 소스는 케이블카 운영사(Sun World)와 베트남 관광청 페이지뿐이다. 도보 코스의 거리·누적 상승고도·입장료·가이드 의무는 확인하지 못해 모두 null. 2,800m 야영지는 투어 상품 설명에 근거한 것으로 신뢰도 low. 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "케이블카는 주말·연휴에 대기가 길다. 도보 코스는 비교적 한산.",
     "lastVerifiedAt": "2026-11-22",
@@ -2642,7 +2642,8 @@
       "logistics.camps": "low",
       "permit.required": "low",
       "permit.status": "low",
-      "location.startPoint": "low"
+      "location.startPoint": "low",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": true
   },

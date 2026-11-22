@@ -12,7 +12,7 @@ import { RegionPills } from "@/components/RegionPills";
 import { RouteCard } from "@/components/RouteCard";
 import { TripBar } from "@/components/TripBar";
 import { fetchWeather, weatherAnchor, type WeatherDay } from "@/components/WeatherStrip";
-import { availabilityFor, type Availability } from "@/lib/availability";
+import { availabilityFor, type Availability , daysNeededFor } from "@/lib/availability";
 import { countReportsByRoute } from "@/lib/community/db";
 import { getAllRoutes, getMeta, getRouteById, queryRoutes } from "@/lib/db";
 import { computeFacets } from "@/lib/facets";
@@ -77,7 +77,7 @@ export default async function Page({
     return Number.isInteger(n) && n >= 1 ? Math.min(n, MAX_TRIP_DAYS) : null;
   })();
 
-  const spanFor = (r: Route) => tripSpan(sp, r.intensity.daysMax ?? r.intensity.daysMin ?? 3);
+  const spanFor = (r: Route) => tripSpan(sp, daysNeededFor(r));
 
   const availabilityById = new Map<string, Availability>();
   if (startISO) {

@@ -17,8 +17,8 @@
   },
   "intensity": {
     "distanceKm": 60.1,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 2001,
+    "totalDescentM": 1978,
     "daysMin": 3,
     "daysMax": 4,
     "maxAltitudeM": 1472,
@@ -2295,7 +2295,7 @@
       "relation/1385141"
     ],
     "sources": [],
-    "note": "OSM 关系「GW - 08 Kepler Track」26/27 条 way 连通，体检长度 61.7 km（DOC 公布 60 km）。",
+    "note": "OSM 关系「GW - 08 Kepler Track」26/27 条 way 连通，体检长度 61.7 km（DOC 公布 60 km）。（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         -45.51255,
@@ -2917,12 +2917,15 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "DOC 2026/27 季（10/27–4/30）开放；60.1 km 环线、典型4天3晚，三间 hut 共144床、两处营地。限流通过强制预订与床位/营地容量实现，DOC 称2025/26夏季入住率约91%。alpine 段暴露、无可靠水源，冬季雪崩频繁。",
+    "reviewSummary": "DOC 2026/27 季（10/27–4/30）开放；60.1 km 环线、典型4天3晚，三间 hut 共144床、两处营地。限流通过强制预订与床位/营地容量实现，DOC 称2025/26夏季入住率约91%。alpine 段暴露、无可靠水源，冬季雪崩频繁。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "DOC 公布2025/26夏季 Kepler 入住率约91%；12月第一个周六的 Kepler Challenge 期间步道拥挤。",
     "lastVerifiedAt": "2026-11-21",
     "confidence": "high",
-    "fieldConfidence": {},
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low"
+    },
     "needsReview": false
   },
   "photos": [

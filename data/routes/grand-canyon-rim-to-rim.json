@@ -814,7 +814,6 @@
       "permit.status": "high",
       "windows": "high",
       "intensity.distanceKm": "medium",
-      "intensity.maxAltitudeM": "low",
       "logistics.waterSources": "high",
       "altitudeProfile": "low"
     },

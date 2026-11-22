@@ -787,7 +787,6 @@
       "permit.requirements": "high",
       "permit.status": "high",
       "windows": "high",
-      "intensity.maxAltitudeM": "low",
       "altitudeProfile": "low",
       "logistics.camps": "low"
     },

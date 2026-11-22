@@ -594,6 +594,37 @@ export interface RecommendedWindow {
  *
  * ⚠ `unknown` 不算能走。把它算进去等于用"我们不知道"冒充"没问题"。
  */
+/**
+ * 判定一条路线「需要一个多长的窗口」。
+ *
+ * ── 为什么需要这个函数 ──
+ * 原来三个页面各自写 `daysMax ?? daysMin ?? 3`，那个 3 是个凭空数字：
+ * 一条 340 km 的长线如果天数没核实到，会被按「3 天」去判，
+ * 于是任何 3 天的好天气窗口都会被推荐给它 —— 比不推荐更糟，
+ * 因为它看起来像系统已经算过了。
+ *
+ * 现在的兜底顺序：
+ *   ① 官方/来源给出的天数上限（最保守，能装下慢的队伍）
+ *   ② 天数下限
+ *   ③ 按里程与难度估：难度越高日行进越短（爬升和路况吃掉的不是距离）
+ *   ④ 什么都不知道时取 1 —— 这是唯一不假设任何行程长度的取值
+ *
+ * 收拢成一处，是因为它现在出现在路线页、打印页、列表页三处，
+ * 三处各写一遍迟早会算出不同的窗口长度（这个项目为「同一份事实抄两遍」
+ * 付过代价，见 docs/PRD.md §9 ②）。
+ */
+export function daysNeededFor(route: Route): number {
+  const { daysMax, daysMin, distanceKm, difficulty } = route.intensity;
+  if (daysMax !== null) return daysMax;
+  if (daysMin !== null) return daysMin;
+  if (distanceKm !== null && distanceKm > 0) {
+    // 日均里程：难度 1–2 的长线多是平缓步道，3 中等，4–5 是高原/技术段
+    const kmPerDay = difficulty === null ? 18 : difficulty >= 4 ? 12 : difficulty >= 3 ? 16 : 22;
+    return Math.max(1, Math.round(distanceKm / kmPerDay));
+  }
+  return 1;
+}
+
 export function recommendedWindows(
   route: Route,
   fromISO: string,

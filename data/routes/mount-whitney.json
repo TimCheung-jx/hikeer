@@ -2030,7 +2030,6 @@
     "fieldConfidence": {
       "intensity.distanceKm": "high",
       "intensity.maxAltitudeM": "high",
-      "intensity.totalAscentM": "low",
       "permit.requirements": "high",
       "altitudeProfile": "medium",
       "season.bestMonths": "medium"

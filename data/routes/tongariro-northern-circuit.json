@@ -17,8 +17,8 @@
   },
   "intensity": {
     "distanceKm": 35.5,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 1389,
+    "totalDescentM": 1387,
     "daysMin": 3,
     "daysMax": 4,
     "maxAltitudeM": 1886,
@@ -2301,7 +2301,7 @@
       "relation/173345"
     ],
     "sources": [],
-    "note": "OSM 关系「GW - 02 Tongariro Northern Circuit」57/57 条 way 全连通，折线 44.6 km —— 这是 2025 年火情**之前**的完整环线形状。火情后 Whakapapa Village–Mangatepopo Hut 9.4 km 段关闭，官方现行路线是 Mangatepopo Carpark→Whakapapa Village 的 35.5 km 单程（里程按现行口径标注）。地图上仍保留完整环线，其中西段（Whakapapa 一侧）目前不可通行。",
+    "note": "OSM 关系「GW - 02 Tongariro Northern Circuit」57/57 条 way 全连通，折线 44.6 km —— 这是 2025 年火情**之前**的完整环线形状。火情后 Whakapapa Village–Mangatepopo Hut 9.4 km 段关闭，官方现行路线是 Mangatepopo Carpark→Whakapapa Village 的 35.5 km 单程（里程按现行口径标注）。地图上仍保留完整环线，其中西段（Whakapapa 一侧）目前不可通行。（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         -39.22871,
@@ -2925,12 +2925,15 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "2026/27 季恢复 Great Walk 资格，Oturere 新28床 hut 启用；但因2025年火情，Whakapapa Village–Mangatepopo Hut 段关闭，路线改为 Mangatepopo Carpark→Whakapapa Village 的35.5 km 单程穿越，不再完整环线。DOC 对比页仍写43 km 环线，信息滞后，应以主页面和2026-05-18新闻稿为准。冬季需冰爪/冰镐/雪崩装备，7–10月雪崩风险最高。",
+    "reviewSummary": "2026/27 季恢复 Great Walk 资格，Oturere 新28床 hut 启用；但因2025年火情，Whakapapa Village–Mangatepopo Hut 段关闭，路线改为 Mangatepopo Carpark→Whakapapa Village 的35.5 km 单程穿越，不再完整环线。DOC 对比页仍写43 km 环线，信息滞后，应以主页面和2026-05-18新闻稿为准。冬季需冰爪/冰镐/雪崩装备，7–10月雪崩风险最高。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "packed",
     "crowdNote": "与 Tongariro Alpine Crossing 日间步道重叠，夏季日间人流叠加；2026/27 改为单程后仍为热门路线。",
     "lastVerifiedAt": "2026-11-21",
     "confidence": "medium",
-    "fieldConfidence": {},
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low"
+    },
     "needsReview": true
   },
   "photos": [

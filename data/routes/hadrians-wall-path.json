@@ -19,8 +19,8 @@
   },
   "intensity": {
     "distanceKm": 135,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 1898,
+    "totalDescentM": 1914,
     "daysMin": 6,
     "daysMax": 7,
     "maxAltitudeM": 345,
@@ -3191,7 +3191,7 @@
       "node/29278026"
     ],
     "sources": [],
-    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         54.87058,
@@ -3763,14 +3763,15 @@
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "135 km、6-7 天、最高点 345 m 均取自 GOV.UK 国家步道页面（2026-06-24），官方还给出 6 个分段的英里/公里数，camps 即按此分段（6 天版）。潮汐淹没段（Dykesfield–Drumburgh、Port Carlisle–Bowness-on-Solway）官方明确列出，但未给固定日期区间，因此没有写进 windows，只在 season.note 与 permit.note 说明。Trail Passport 7 处印章为复活节至 10 月开放。累计爬升官方未公布，留 null。",
+    "reviewSummary": "135 km、6-7 天、最高点 345 m 均取自 GOV.UK 国家步道页面（2026-06-24），官方还给出 6 个分段的英里/公里数，camps 即按此分段（6 天版）。潮汐淹没段（Dykesfield–Drumburgh、Port Carlisle–Bowness-on-Solway）官方明确列出，但未给固定日期区间，因此没有写进 windows，只在 season.note 与 permit.note 说明。Trail Passport 7 处印章为复活节至 10 月开放。累计爬升官方未公布，留 null。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "英国最热门的国家步道之一，7-8 月与周末长城段人流密集，B&B 需提前数月订。",
     "lastVerifiedAt": "2026-11-22",
     "confidence": "high",
     "fieldConfidence": {
       "intensity.totalAscentM": "low",
-      "logistics.camps": "medium"
+      "logistics.camps": "medium",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": true
   },

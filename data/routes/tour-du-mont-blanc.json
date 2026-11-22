@@ -3010,7 +3010,6 @@
     "lastVerifiedAt": "2026-11-21",
     "confidence": "high",
     "fieldConfidence": {
-      "intensity.totalDescentM": "low",
       "access.driveHoursFromCity": "low"
     },
     "needsReview": true

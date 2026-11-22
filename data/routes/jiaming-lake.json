@@ -1869,7 +1869,6 @@
     "lastVerifiedAt": "2026-11-22",
     "confidence": "medium",
     "fieldConfidence": {
-      "intensity.distanceKm": "low",
       "logistics.camps": "low",
       "safety.signalCoverage": "low"
     },

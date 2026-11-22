@@ -19,8 +19,8 @@
   },
   "intensity": {
     "distanceKm": 285,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 3077,
+    "totalDescentM": 3096,
     "daysMin": 12,
     "daysMax": 16,
     "maxAltitudeM": 700,
@@ -2866,7 +2866,7 @@
       "node/29750244"
     ],
     "sources": [],
-    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         51.53715,
@@ -3461,14 +3461,15 @@
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "285 km、约两周、最高点 700 m（Hatterrall Ridge）均取自 GOV.UK 国家步道页面（2026-06-24，Natural England 与 Natural Resources Wales 联合发布），官方还给出 12 个分段的英里/公里数，camps 即按此分段。累计爬升官方未公布，留 null。官方列出 Chirk 附近的 Pontcysyllte 渡槽替代路线。「秋冬季漫滩积水」这条时间窗是对官方「flood-prone」提示的季节化表达，具体封路以现场通告为准。",
+    "reviewSummary": "285 km、约两周、最高点 700 m（Hatterrall Ridge）均取自 GOV.UK 国家步道页面（2026-06-24，Natural England 与 Natural Resources Wales 联合发布），官方还给出 12 个分段的英里/公里数，camps 即按此分段。累计爬升官方未公布，留 null。官方列出 Chirk 附近的 Pontcysyllte 渡槽替代路线。「秋冬季漫滩积水」这条时间窗是对官方「flood-prone」提示的季节化表达，具体封路以现场通告为准。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "few",
     "crowdNote": "整体清静，Hay-on-Wye 与 Llangollen 段夏季游客较多；冬季几乎无人。",
     "lastVerifiedAt": "2026-11-22",
     "confidence": "high",
     "fieldConfidence": {
       "intensity.totalAscentM": "low",
-      "windows.0.span": "low"
+      "windows.0.span": "low",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": true
   },

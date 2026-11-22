@@ -19,8 +19,8 @@
   },
   "intensity": {
     "distanceKm": 780,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 15042,
+    "totalDescentM": 15034,
     "daysMin": 30,
     "daysMax": 35,
     "maxAltitudeM": 1492,
@@ -3383,7 +3383,7 @@
       "relation/2163559"
     ],
     "sources": [],
-    "note": "6 段 OSM 关系拼接；缺号 02/05 只是编号缺失，路线在 Logroño、León 等城镇连续相接。",
+    "note": "6 段 OSM 关系拼接；缺号 02/05 只是编号缺失，路线在 Logroño、León 等城镇连续相接。（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         42.17599,
@@ -3896,7 +3896,7 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "里程为推算值：官方页写 930 km / 约 32 段，同页把 Aragón 支线（150 km）单列，扣除得主线约 780 km；页面另一处写「after another 800 kilometres」，与推算值接近但非原文数字。累计爬升与最高海拔官方无数据。全线徒步无需许可证：Credencial 是教会护照（朝圣者办公室原文「The Credencial does not generate any rights to the pilgrim」），用于住教会庇护所与申请 Compostela；Compostela 需同一路线连续步行 ≥100 km 且最后一段走进 Santiago 大教堂。 全线最高海拔官方未公布；1,492 m 取本项目沿 OSM 关系轨迹的 DEM 采样最高点，与剖面一致，属低置信推算。",
+    "reviewSummary": "里程为推算值：官方页写 930 km / 约 32 段，同页把 Aragón 支线（150 km）单列，扣除得主线约 780 km；页面另一处写「after another 800 kilometres」，与推算值接近但非原文数字。累计爬升与最高海拔官方无数据。全线徒步无需许可证：Credencial 是教会护照（朝圣者办公室原文「The Credencial does not generate any rights to the pilgrim」），用于住教会庇护所与申请 Compostela；Compostela 需同一路线连续步行 ≥100 km 且最后一段走进 Santiago 大教堂。 全线最高海拔官方未公布；1,492 m 取本项目沿 OSM 关系轨迹的 DEM 采样最高点，与剖面一致，属低置信推算。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "夏季与 Jacobeo 圣年（2027）人最多；公立庇护所先到先得，旺季需早起抢床位。",
     "lastVerifiedAt": "2026-11-21",
@@ -3906,7 +3906,9 @@
       "intensity.daysMin": "low",
       "intensity.daysMax": "low",
       "season.bestMonths": "low",
-      "intensity.maxAltitudeM": "low"
+      "intensity.maxAltitudeM": "low",
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": false
   },

@@ -6,12 +6,7 @@ import { fetchWeather, weatherAnchor } from "@/components/WeatherStrip";
 import { CommunitySection } from "@/components/community/CommunitySection";
 import { Workspace } from "@/components/workspace/Workspace";
 import { KpiGrid, RiskBanner, SourcesCard } from "@/components/workspace/panels";
-import {
-  OPEN_ENDED_TRUST_DAYS,
-  availabilityFor,
-  daysSinceVerification,
-  recommendedWindows,
-} from "@/lib/availability";
+import { OPEN_ENDED_TRUST_DAYS, availabilityFor, daysSinceVerification, recommendedWindows, daysNeededFor } from "@/lib/availability";
 import { buildCommunityView } from "@/lib/community/view";
 import { getRouteById } from "@/lib/db";
 import { permitSummary, shortDate } from "@/lib/display";
@@ -48,7 +43,7 @@ export default async function RouteWorkspacePage({
   const rawStart = Array.isArray(sp.start) ? sp.start[0] : sp.start;
   const startISO = rawStart && /^\d{4}-\d{2}-\d{2}$/.test(rawStart) ? rawStart : null;
 
-  const daysNeeded = route.intensity.daysMax ?? route.intensity.daysMin ?? 3;
+  const daysNeeded = daysNeededFor(route);
 
   /* ── 出发日判定与推荐窗口 ── */
   const availability = startISO ? availabilityFor(route, startISO, daysNeeded) : null;

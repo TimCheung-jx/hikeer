@@ -2760,8 +2760,6 @@
     "lastVerifiedAt": "2026-11-21",
     "confidence": "medium",
     "fieldConfidence": {
-      "intensity.distanceKm": "low",
-      "intensity.totalAscentM": "low",
       "permit.requirements": "medium"
     },
     "needsReview": true

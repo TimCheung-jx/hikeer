@@ -2725,7 +2725,6 @@
     "lastVerifiedAt": "2026-11-22",
     "confidence": "medium",
     "fieldConfidence": {
-      "intensity.totalAscentM": "low",
       "intensity.distanceKm": "medium",
       "access.driveHoursFromCity": "low",
       "permit.requirements": "low"

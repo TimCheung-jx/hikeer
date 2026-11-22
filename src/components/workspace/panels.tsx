@@ -133,11 +133,31 @@ export function RiskBanner({
 export function KpiGrid({ route }: { route: Route }) {
   const { intensity } = route;
 
-  const kpis: { label: string; value: string; unit?: string; tag?: { text: string; tone: string } }[] = [
+  /**
+   * 这个数字是不是「估出来的」。
+   *
+   * `provenance.fieldConfidence` 里标 low 的字段，一直只存在于 JSON 里 ——
+   * 界面上看不出来。但里程、爬升、最高海拔这三个数现在有一部分是
+   * 由几何沿轨迹取 DEM 派生出来的（见 scripts/derive-metrics.ts），
+   * 和一个从官方公告上抄下来的数字长得一模一样。
+   * 数字越像，越要说清楚它是怎么来的。
+   */
+  const estimated = (field: string) => route.provenance.fieldConfidence?.[field] === "low";
+  const ESTIMATE_TITLE =
+    "这个数字不是来源直接公布的原值，而是由几何数据估算或来自第三方口径。具体依据见「来源与时效」。";
+
+  const kpis: {
+    label: string;
+    value: string;
+    unit?: string;
+    from: string;
+    tag?: { text: string; tone: string };
+  }[] = [
     {
       label: "总里程",
       value: intensity.distanceKm === null ? "—" : `${intensity.distanceKm}`,
       unit: "km",
+      from: "intensity.distanceKm",
     },
     {
       label: "推荐耗时",
@@ -146,16 +166,19 @@ export function KpiGrid({ route }: { route: Route }) {
           ? `${intensity.daysMin} – ${intensity.daysMax}`
           : "—",
       unit: "天",
+      from: "intensity.daysMax",
     },
     {
       label: "累计爬升",
       value: intensity.totalAscentM === null ? "—" : `+${intensity.totalAscentM.toLocaleString()}`,
       unit: "m",
+      from: "intensity.totalAscentM",
     },
     {
       label: "最高海拔",
       value: intensity.maxAltitudeM === null ? "—" : intensity.maxAltitudeM.toLocaleString(),
       unit: "m",
+      from: "intensity.maxAltitudeM",
       tag:
         intensity.maxAltitudeM !== null && intensity.maxAltitudeM >= 5000
           ? { text: "极高海拔 · 需防高反", tone: "bg-danger-soft text-danger" }
@@ -172,7 +195,17 @@ export function KpiGrid({ route }: { route: Route }) {
           key={k.label}
           className="rounded-lg border border-line bg-white px-3 py-2.5 shadow-[var(--shadow-card)]"
         >
-          <div className="text-[12px] text-ink-faint">{k.label}</div>
+          <div className="flex items-center gap-1 text-[12px] text-ink-faint">
+            <span>{k.label}</span>
+            {estimated(k.from) && k.value !== "—" && (
+              <span
+                title={ESTIMATE_TITLE}
+                className="cursor-help rounded bg-line-soft px-1 py-px text-[9.5px] font-medium leading-[1.4] text-ink-faint"
+              >
+                估算
+              </span>
+            )}
+          </div>
           <div className="mt-1 flex items-baseline gap-1">
             <span className="font-mono text-[24px] font-bold leading-none tracking-tight tabular-nums text-ink">
               {k.value}

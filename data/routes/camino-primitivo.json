@@ -2898,7 +2898,6 @@
     "lastVerifiedAt": "2026-11-22",
     "confidence": "medium",
     "fieldConfidence": {
-      "intensity.distanceKm": "low",
       "intensity.daysMin": "medium",
       "intensity.daysMax": "medium",
       "logistics.camps": "medium"

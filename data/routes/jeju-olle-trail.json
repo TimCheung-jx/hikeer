@@ -20,11 +20,11 @@
   },
   "intensity": {
     "distanceKm": 437,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 1761,
+    "totalDescentM": 1971,
     "daysMin": 25,
     "daysMax": 30,
-    "maxAltitudeM": null,
+    "maxAltitudeM": 210,
     "difficulty": 2,
     "difficultyRationale": "全程437公里、27段，多为海岸步道、村道与丘陵小径，单日爬升不大；主要挑战是连续多日的行程安排、天气与住宿，而非技术难度。",
     "acclimatizationDays": 0
@@ -3223,7 +3223,7 @@
       "node/368645257"
     ],
     "sources": [],
-    "note": "济州偶来 27 段全网；抓不全时退回点位示意",
+    "note": "济州偶来 27 段全网；抓不全时退回点位示意（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": null
   },
   "access": {
@@ -3388,7 +3388,7 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "官方旧口径为425km／26条路线（VisitJeju，页面日期2021-04-09）；2026年新增楸子岛18-2号路线后，KCTV与攻略站均称437km／27条（21条主环线＋6条支线）。本条目采用437km／27段。全程天数25–30天为按437km、日均约16km推算，非官方规定，已在 note 注明。 另：官方逐段里程表27段相加约402.8km，与公布的437km不一致；437取官方公布的全网络总里程，差额可能来自支线/绕行未计入逐段表。",
+    "reviewSummary": "官方旧口径为425km／26条路线（VisitJeju，页面日期2021-04-09）；2026年新增楸子岛18-2号路线后，KCTV与攻略站均称437km／27条（21条主环线＋6条支线）。本条目采用437km／27段。全程天数25–30天为按437km、日均约16km推算，非官方规定，已在 note 注明。 另：官方逐段里程表27段相加约402.8km，与公布的437km不一致；437取官方公布的全网络总里程，差额可能来自支线/绕行未计入逐段表。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "moderate",
     "crowdNote": "偶来小路整体不拥挤，第1段与城山日出峰附近较热门；离岛支线人少。",
     "lastVerifiedAt": "2026-11-21",
@@ -3398,7 +3398,10 @@
       "intensity.daysMin": "low",
       "intensity.daysMax": "low",
       "season.bestMonths": "low",
-      "safety.nearestHospital": "low"
+      "safety.nearestHospital": "low",
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low",
+      "intensity.maxAltitudeM": "low"
     },
     "needsReview": true
   },

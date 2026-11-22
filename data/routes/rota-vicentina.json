@@ -21,11 +21,11 @@
   },
   "intensity": {
     "distanceKm": 263,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 1585,
+    "totalDescentM": 1737,
     "daysMin": 13,
     "daysMax": 13,
-    "maxAltitudeM": null,
+    "maxAltitudeM": 213,
     "difficulty": 3,
     "difficultyRationale": "官方：Historical Way 13 段共 263 km，单日最长 33 km（Odemira–Sabóia），总体难度标为 easy；但 Fishermen's Trail 13 段 226.5 km 标为 somewhat difficult（沙地占 60–70%、悬崖边缘 erosion、恐高者不宜）。累计爬升与最高海拔官网未公布，故为 null。",
     "acclimatizationDays": 0
@@ -2802,7 +2802,7 @@
       "node/143908278"
     ],
     "sources": [],
-    "note": "葡萄牙西南海岸线；11 段关系拼不完整，改按 way 名",
+    "note": "葡萄牙西南海岸线；11 段关系拼不完整，改按 way 名（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         36.91686,
@@ -3328,14 +3328,16 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "任务书的「约 230 km」对应的是 Fishermen's Trail（官方 226.5 km / 13 段），不是 Historical Way（官方 263 km / 13 段）。本库的 distanceKm 取 Historical Way 263 km（GR 11 主线），并在 aliases 中保留两条支线名；若按渔夫小径走则为 226.5 km，两者的单日强度也不同（easy vs somewhat difficult）。天数取官方 13 段 = 13 天；商业行程常加休息日，但官方无 14 天口径，故 daysMin=daysMax=13。季节：官方只给「9 月—6 月」窗口、未排序，bestMonths 按纪律留空。累计爬升、最高海拔、起终点村镇官网均未公布。",
+    "reviewSummary": "任务书的「约 230 km」对应的是 Fishermen's Trail（官方 226.5 km / 13 段），不是 Historical Way（官方 263 km / 13 段）。本库的 distanceKm 取 Historical Way 263 km（GR 11 主线），并在 aliases 中保留两条支线名；若按渔夫小径走则为 226.5 km，两者的单日强度也不同（easy vs somewhat difficult）。天数取官方 13 段 = 13 天；商业行程常加休息日，但官方无 14 天口径，故 daysMin=daysMax=13。季节：官方只给「9 月—6 月」窗口、未排序，bestMonths 按纪律留空。累计爬升、最高海拔、起终点村镇官网均未公布。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "moderate",
     "crowdNote": "官方对 Fishermen's Trail 设单团 15 人上限；春季与秋季为徒步季，夏季基本无人长距离徒步。",
     "lastVerifiedAt": "2026-11-21",
     "confidence": "high",
     "fieldConfidence": {
       "intensity.maxAltitudeM": "low",
-      "location.startPoint": "low"
+      "location.startPoint": "low",
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": true
   },
