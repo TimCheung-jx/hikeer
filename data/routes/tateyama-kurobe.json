@@ -19,9 +19,9 @@
     "summary": "室堂2,450mから雄山・大汝山・富士ノ折立を巡り雷鳥沢へ下る日帰り周回"
   },
   "intensity": {
-    "distanceKm": null,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "distanceKm": 12.3,
+    "totalAscentM": 51,
+    "totalDescentM": 849,
     "daysMin": 1,
     "daysMax": 1,
     "maxAltitudeM": 3015,
@@ -1853,7 +1853,7 @@
       "way/1323017297"
     ],
     "sources": [],
-    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         36.55357,
@@ -2458,7 +2458,7 @@
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "距離・累積標高は公式に公表がなくnull。所要3時間40分は室堂〜雄山の公式値で、三山周回全体の時間ではない。周回形状（雷鳥沢経由）はYAMAPの活動記録に基づく。",
+    "reviewSummary": "距離・累積標高は公式に公表がなくnull。所要3時間40分は室堂〜雄山の公式値で、三山周回全体の時間ではない。周回形状（雷鳥沢経由）はYAMAPの活動記録に基づく。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "7〜9月の週末は室堂・雄山が混雑。紅葉期の10月上旬も多い。",
     "lastVerifiedAt": "2026-11-22",
@@ -2467,7 +2467,8 @@
       "intensity.distanceKm": "low",
       "intensity.totalAscentM": "low",
       "permit.guideRequired": "low",
-      "logistics.camps": "low"
+      "logistics.camps": "low",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": true
   },

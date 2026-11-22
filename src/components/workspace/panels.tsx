@@ -232,6 +232,30 @@ export function KpiGrid({ route }: { route: Route }) {
  * **哪条信息是新的、哪条可能已经过期**。所以每条来源都标出抓取日期，
  * 并把超过 180 天的单独提示。
  */
+/**
+ * 字段路径 → 给人看的名字。
+ *
+ * `fieldConfidence` 里存的是 `intensity.totalAscentM` 这种路径，
+ * 直接铺到界面上没人看得懂；但「哪些字段我们没把握」这件事本身很重要 ——
+ * 它是这个站唯一诚实的自我评价渠道。
+ */
+const FIELD_LABEL: Record<string, string> = {
+  "intensity.distanceKm": "里程",
+  "intensity.totalAscentM": "累计爬升",
+  "intensity.totalDescentM": "累计下降",
+  "intensity.maxAltitudeM": "最高海拔",
+  "intensity.daysMin": "最少天数",
+  "intensity.daysMax": "最多天数",
+  "intensity.difficulty": "难度",
+  "permit.status": "准入状态",
+  "permit.requirements": "许可要求",
+  "season.bestMonths": "最佳月份",
+  "logistics.camps": "逐日营地",
+  "logistics.lightPackPossible": "能否轻装",
+  "access.lodging": "起终点住宿",
+  "safety.signalCoverage": "信号覆盖",
+};
+
 export function SourcesCard({ route }: { route: Route }) {
   const { provenance } = route;
   const staleAfterDays = 180;
@@ -278,6 +302,25 @@ export function SourcesCard({ route }: { route: Route }) {
         排序依据见 SourceList 的注释：按原文发布时间，不是抓取时间。
       */}
       <SourceList sources={provenance.sources} collapsedAfter={3} />
+
+      {/*
+        低置信字段清单。
+        这些字段的值来自估算、第三方口径或我们的推断，不是官方原文 ——
+        以前它们只存在于 JSON 里，界面上看不出来。
+        不罗列全部字段，只列「我们明确知道自己没把握」的那部分。
+      */}
+      {(() => {
+        const low = Object.entries(provenance.fieldConfidence ?? {})
+          .filter(([, v]) => v === "low")
+          .map(([k]) => FIELD_LABEL[k] ?? k);
+        if (low.length === 0) return null;
+        return (
+          <p className="mb-2 rounded-md bg-line-soft px-2.5 py-1.5 text-[11.5px] leading-relaxed text-ink-soft">
+            <b className="font-medium">置信度低：</b>
+            {low.join("、")} —— 这些值来自估算或第三方口径，不是来源直接公布的原值。
+          </p>
+        );
+      })()}
 
       <div className="mt-3 space-y-1.5 border-t border-line-soft pt-2.5 text-[11.5px] leading-relaxed text-ink-faint">
         {staleCount > 0 && (

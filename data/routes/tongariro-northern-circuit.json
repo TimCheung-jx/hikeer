@@ -2301,7 +2301,7 @@
       "relation/173345"
     ],
     "sources": [],
-    "note": "OSM 关系「GW - 02 Tongariro Northern Circuit」57/57 条 way 全连通，折线 44.6 km —— 这是 2025 年火情**之前**的完整环线形状。火情后 Whakapapa Village–Mangatepopo Hut 9.4 km 段关闭，官方现行路线是 Mangatepopo Carpark→Whakapapa Village 的 35.5 km 单程（里程按现行口径标注）。地图上仍保留完整环线，其中西段（Whakapapa 一侧）目前不可通行。（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
+    "note": "OSM 关系「GW - 02 Tongariro Northern Circuit」57/57 条 way 全连通，折线 44.6 km —— 这是 2025 年火情**之前**的完整环线形状。火情后 Whakapapa Village–Mangatepopo Hut 9.4 km 段关闭，官方现行路线是 Mangatepopo Carpark→Whakapapa Village 的 35.5 km 单程（里程按现行口径标注）。地图上仍保留完整环线，其中西段（Whakapapa 一侧）目前不可通行。（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生） 注意：这条轨迹是按途经点求解出来的（45 km），比本页里程 36 km 长 26%。差别来自 OSM 上这条长线没有被整理成连续轨迹，求解器走的是最短可通行路网 —— 轨迹看走向可以，不要拿它当实测里程。",
     "terrain": {
       "bbox": [
         -39.22871,

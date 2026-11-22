@@ -225,6 +225,29 @@ export function Workspace({
           {riskSlot}
           {kpiSlot}
 
+          {/*
+            长距离路线的单位提醒。
+
+            用「天」当规划单位，对 20 天以内的线是对的；但 Via Alpina 是 116–150 天、
+            GR10 是 45–60 天 —— 这类线几乎没人一次走完，都是分段走。
+            界面上的「推荐耗时」「出发日窗口」全部按全程算，不说清楚会让人
+            误以为这站不切实际（或者真的想请三个月假）。
+
+            正式的分段模型（sections[]）需要逐段里程与宿营点，属于后续工作；
+            在那之前先如实说明「这里的口径是全程」，而不是把它藏起来。
+          */}
+          {route.intensity.daysMin !== null && route.intensity.daysMin >= 20 && (
+            <p className="rounded-lg border border-line bg-white/60 px-3 py-2 text-[11.5px] leading-relaxed text-ink-faint shadow-[var(--shadow-card)]">
+              <b className="font-medium text-ink-soft">长距离路线：</b>
+              全程 {route.intensity.daysMin}
+              {route.intensity.daysMax !== null && route.intensity.daysMax !== route.intensity.daysMin
+                ? `–${route.intensity.daysMax}`
+                : ""}{" "}
+              天。这里的天数与推荐窗口都按<b className="font-medium text-ink-soft">全程</b>计算 ——
+              多数人是分段走的，按你实际要走的区间重新估天数更准。
+            </p>
+          )}
+
           {/* 实景照片：放在 KPI 之后、逐日分段之前。
               做计划的人先看数字（多远、多高、几天），紧接着想确认
               「这条线到底长什么样」——风景是决定去不去的直接依据，

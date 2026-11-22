@@ -234,16 +234,23 @@ export function readAndValidate(onlyIds: string[] = []): ValidationResult {
           ? route.geometry.elevation[route.geometry.elevation.length - 1].km
           : null;
       /*
-        往返线的「声明里程」通常是往返合计，而轨迹只画了单程 ——
-        直接比会把所有折返路线都误报成几何不完整。这里把声明值折半再比。
+        往返线的「声明里程」通常是往返合计，而轨迹可能只画了单程 ——
+        直接比会把所有折返路线误报成几何不完整。
+        处理办法：单程、往返两种口径都算合理，只要命中其中一个就不告警。
       */
-      const claimed =
-        route.intensity.distanceKm === null
+      const claimedAll = route.intensity.distanceKm;
+      const claimedCandidates =
+        claimedAll === null
           ? null
           : route.trail.type === "往返"
-            ? route.intensity.distanceKm / 2
-            : route.intensity.distanceKm;
-      if (elevKm !== null && claimed !== null && (elevKm < claimed * 0.6 || elevKm > claimed * 1.6)) {
+            ? [claimedAll, claimedAll / 2]
+            : [claimedAll];
+      const fitsClaim =
+        claimedCandidates === null ||
+        claimedCandidates.some((c) => elevKm === null || (elevKm >= c * 0.6 && elevKm <= c * 1.6));
+      const claimed = claimedAll;
+
+      if (elevKm !== null && claimedCandidates !== null && !fitsClaim) {
         warnings.push(
           `${file}\n    几何长度 ${elevKm.toFixed(1)} km 与声明里程 ${claimed} km 差得多，地图可能不完整。` +
             `\n    复核：pnpm tsx scripts/collect-geometry.ts ${route.id}（dry-run）`,

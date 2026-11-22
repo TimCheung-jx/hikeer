@@ -19,8 +19,8 @@
   },
   "intensity": {
     "distanceKm": 62,
-    "totalAscentM": null,
-    "totalDescentM": null,
+    "totalAscentM": 4201,
+    "totalDescentM": 3079,
     "daysMin": 7,
     "daysMax": 8,
     "maxAltitudeM": 5895,
@@ -2436,7 +2436,7 @@
       "node/32059197"
     ],
     "sources": [],
-    "note": "乞力马扎罗 Machame 线 62km；关系仅 76% way 接上",
+    "note": "乞力马扎罗 Machame 线 62km；关系仅 76% way 接上 注意：这条轨迹是按途经点求解出来的（41 km），比本页里程 62 km 短 33%。差别来自 OSM 上这条长线没有被整理成连续轨迹，求解器走的是最短可通行路网 —— 轨迹看走向可以，不要拿它当实测里程。（里程/爬升/最高海拔由 DEM 沿轨迹 100 m 重采样派生）",
     "terrain": {
       "bbox": [
         -3.24042,
@@ -3081,12 +3081,15 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "TANAPA 公园页确认 Kibo 5,895 m、公园面积 1,712 km²、1973 gazetted/1987 UNESCO；费用来自 TANAPA 官网仍挂出的 2023/24 费率表（页面标 Valid until June 2024），非 2026 年新价，实际以运营商报价为准。Machame 62 km/7 天、营地海拔来自运营商行程，TANAPA 未公布逐日里程。持证向导要求由 TANAPA 许可制度与运营商说明支撑，官网无单独条文页。",
+    "reviewSummary": "TANAPA 公园页确认 Kibo 5,895 m、公园面积 1,712 km²、1973 gazetted/1987 UNESCO；费用来自 TANAPA 官网仍挂出的 2023/24 费率表（页面标 Valid until June 2024），非 2026 年新价，实际以运营商报价为准。Machame 62 km/7 天、营地海拔来自运营商行程，TANAPA 未公布逐日里程。持证向导要求由 TANAPA 许可制度与运营商说明支撑，官网无单独条文页。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
     "crowdLevel": "many",
     "crowdNote": "Machame 是最热门路线之一，旺季山门与 Barafu 营地拥挤；每日登山者数百人。",
     "lastVerifiedAt": "2026-11-21",
     "confidence": "high",
-    "fieldConfidence": {},
+    "fieldConfidence": {
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low"
+    },
     "needsReview": true
   },
   "photos": [

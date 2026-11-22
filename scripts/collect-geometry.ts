@@ -1865,11 +1865,22 @@ function curlGet(url: string, timeoutSec: number, attempts = 3): string {
 let GEO_PROXY: string | null | undefined;
 function detectGeoProxy(): string | null {
   if (GEO_PROXY !== undefined) return GEO_PROXY;
-  for (const cand of ["http://127.0.0.1:1097", "http://127.0.0.1:7890", "http://127.0.0.1:1080"]) {
+  /*
+   * 先试直连，再试代理。
+   *
+   * 早先的版本只试代理，于是「直连通了、代理没开」的时候整个地理编码兜底被跳过，
+   * 点位一个都解析不出来，日志还只有一行「Overpass 没找到」——
+   * 看起来像 OSM 里没有这个地名，实际是我们自己没去查。
+   * 返回 "" 表示直连可用（走不到代理分支）。
+   */
+  for (const cand of ["", "http://127.0.0.1:1097", "http://127.0.0.1:7890", "http://127.0.0.1:1080"]) {
     try {
+      const args = ["-sS", "--max-time", "5"];
+      if (cand) args.push("-x", cand);
+      args.push("-o", "/dev/null", "-w", "%{http_code}", "https://nominatim.openstreetmap.org/status");
       const out = execFileSync(
         "curl",
-        ["-sS", "--max-time", "5", "-x", cand, "-o", "/dev/null", "-w", "%{http_code}", "https://nominatim.openstreetmap.org/status"],
+        args,
         {
           encoding: "utf8",
           env: { ...process.env, http_proxy: "", https_proxy: "", all_proxy: "", NODE_USE_ENV_PROXY: "" },
@@ -1877,7 +1888,7 @@ function detectGeoProxy(): string | null {
       );
       if (out.trim() === "200") {
         GEO_PROXY = cand;
-        console.log(`     · 地理编码走代理 ${cand}`);
+        console.log(`     · 地理编码${cand ? `走代理 ${cand}` : "直连可用"}`);
         return GEO_PROXY;
       }
     } catch {
@@ -1900,30 +1911,68 @@ function geocodeName(
   bbox: [number, number, number, number],
 ): { lat: number; lon: number } | null {
   const proxy = detectGeoProxy();
-  if (!proxy) return null;
+  if (proxy === null) return null;
+  const proxyArgs = proxy ? ["-x", proxy] : [];
   const [s, w, n, e] = bbox;
-  const url =
-    "https://nominatim.openstreetmap.org/search?format=json&limit=1&bounded=1" +
+
+  /*
+   * 两段式查询。
+   *
+   * 第一段 `bounded=1` + `viewbox`：严格限制在这条路线的 bbox 内，
+   * 用来挡掉「Oasis」「Summit」这种全世界都有的名字。
+   *
+   * 但 bbox 是我们自己写的、经常写小了 —— 实测 Gjendesheim 在 8.81E，
+   * 而 jotunheimen 的 bbox 东界只到 8.75，`bounded=1` 于是返回空数组，
+   * 日志却只写「Nominatim 也没找到」，看起来像 OSM 里没这个地方。
+   * 所以第二段去掉 bounded 再查一次，然后**自己校验坐标**：
+   * 结果必须落在 bbox 向外扩 150 km 的范围内，否则宁可不要。
+   * 150 km 足够容下一个写小的 bbox，又不足以跨国家撞到同名地。
+   */
+  const cLat = (s + n) / 2;
+  const cLon = (w + e) / 2;
+  const nearEnough = (lat: number, lon: number) => {
+    const dLat = Math.abs(lat - cLat) * 111;
+    const dLon = Math.abs(lon - cLon) * 111 * Math.cos((cLat * Math.PI) / 180);
+    return Math.hypot(dLat, dLon) <= 150;
+  };
+
+  const buildUrl = (bounded: boolean) =>
+    "https://nominatim.openstreetmap.org/search?format=json&limit=1" +
+    (bounded ? "&bounded=1" : "") +
     `&viewbox=${w},${n},${e},${s}&q=${encodeURIComponent(name)}`;
-  try {
-    const out = execFileSync(
-      "curl",
-      ["-sS", "--max-time", "20", "-x", proxy, "-H", `User-Agent: ${UA}`, url],
-      {
-        encoding: "utf8",
-        maxBuffer: 8 * 1024 * 1024,
-        env: { ...process.env, http_proxy: "", https_proxy: "", all_proxy: "", NODE_USE_ENV_PROXY: "" },
-      },
-    );
-    const arr = JSON.parse(out) as { lat: string; lon: string }[];
-    if (!Array.isArray(arr) || arr.length === 0) return null;
-    const lat = Number(arr[0].lat);
-    const lon = Number(arr[0].lon);
-    if (!Number.isFinite(lat) || !Number.isFinite(lon)) return null;
-    return { lat, lon };
-  } catch {
-    return null;
+
+  const query = (url: string): { lat: number; lon: number } | null => {
+    try {
+      const out = execFileSync(
+        "curl",
+        ["-sS", "--max-time", "20", ...proxyArgs, "-H", `User-Agent: ${UA}`, url],
+        {
+          encoding: "utf8",
+          maxBuffer: 8 * 1024 * 1024,
+          env: { ...process.env, http_proxy: "", https_proxy: "", all_proxy: "", NODE_USE_ENV_PROXY: "" },
+        },
+      );
+      const arr = JSON.parse(out) as { lat: string; lon: string }[];
+      if (!Array.isArray(arr) || arr.length === 0) return null;
+      const lat = Number(arr[0].lat);
+      const lon = Number(arr[0].lon);
+      if (!Number.isFinite(lat) || !Number.isFinite(lon)) return null;
+      return { lat, lon };
+    } catch {
+      return null;
+    }
+  };
+
+  const hit = query(buildUrl(true));
+  if (hit) return hit;
+
+  // bbox 内没有 → 去掉 bounded 再查，但坐标必须离 bbox 中心 150 km 以内
+  const loose = query(buildUrl(false));
+  if (loose && nearEnough(loose.lat, loose.lon)) {
+    console.log(`     · 「${name}」不在 bbox 内，按 150 km 容差采用 ${loose.lat.toFixed(4)},${loose.lon.toFixed(4)}（bbox 可能写小了）`);
+    return loose;
   }
+  return null;
 }
 
 async function overpass(query: string, attempts = 4): Promise<{ elements: unknown[] }> {

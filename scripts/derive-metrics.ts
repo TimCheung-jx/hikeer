@@ -315,12 +315,34 @@ async function deriveOne(id: string): Promise<Outcome | null> {
   const distKm =
     elevation.length > 0 ? Math.round(elevation[elevation.length - 1].km * 10) / 10 : null;
 
-  // 几何完整性闸门：算出来的里程要落在「天数能解释的通」的区间里
+  /*
+   * 几何完整性闸门。
+   *
+   * 判据分两种，优先用更可靠的那个：
+   * ① 路线已经声明了里程 → 直接比比例，落在 0.6–1.6 之外就是几何不对；
+   * ② 没有声明里程 → 用「天数 × 合理日行里程」反推区间。
+   *
+   * 用声明里程做判据比用天数强得多：Kilimanjaro 的 41.4 km 对 7 天是
+   * 5.9 km/天，天数的宽区间会放过它（高原上这完全可能），
+   * 而它和声明的 62 km 比例是 0.67 —— 说明轨迹只覆盖了大半，可接受。
+   */
+  const claimedKm = typeof raw.intensity?.distanceKm === "number" ? raw.intensity.distanceKm : null;
   const band = plausibleDistanceBand(
     raw.intensity?.daysMin ?? null,
     raw.intensity?.daysMax ?? null,
   );
-  if (distKm !== null && band !== null && (distKm < band[0] || distKm > band[1])) {
+  const ratioBad =
+    distKm !== null && claimedKm !== null && claimedKm > 0
+      ? distKm / claimedKm < 0.6 || distKm / claimedKm > 1.6
+      : false;
+  const bandBad =
+    distKm !== null && claimedKm === null && band !== null && (distKm < band[0] || distKm > band[1]);
+  if (ratioBad || bandBad) {
+    const why =
+      claimedKm !== null
+        ? `与声明里程 ${Math.round(claimedKm)} km 差得多（比例 ${(distKm! / claimedKm).toFixed(2)}）`
+        : `与 ${raw.intensity?.daysMin}–${raw.intensity?.daysMax} 天不符（合理区间 ${Math.round(band![0])}–${Math.round(band![1])} km）`;
+    void why;
     return {
       id,
       distanceKm: null,
@@ -328,7 +350,7 @@ async function deriveOne(id: string): Promise<Outcome | null> {
       descent: null,
       maxAlt: null,
       samples: 0,
-      rejected: `几何只有 ${distKm} km，与 ${raw.intensity?.daysMin}–${raw.intensity?.daysMax} 天不符（合理区间 ${Math.round(band[0])}–${Math.round(band[1])} km），判定为几何不完整，不派生`,
+      rejected: `几何只有 ${distKm} km，${why}，判定为几何不完整，不派生`,
     };
   }
 

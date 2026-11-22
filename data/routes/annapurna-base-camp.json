@@ -2679,7 +2679,7 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "强度四项（距离、累计爬升、建议天数、最高海拔）官方全部没有：NTB 的 annapurna-base-camp 专页返回 404，《Annapurna Conservation Area》页只给季节、交通与 ACAP 费用。本站只保留编者给的 7–11 天，其余留空。轨迹为沿线真实聚落点位求解 + 直线连接，且 DEM 沿直线采样会削平峰谷，故不据此填最高海拔。向导要求：2023-03-31 修订版 TIMS 要求 ABC 必须持证向导 + 注册旅行社（与 NTB《Trekking in Nepal》旧文冲突，采用 TIMS 页）。 ABC 营地海拔通行资料约 4,130 m；本项目 DEM 采样得 4,082 m（SRTM/Copernicus 在陡峭谷地系统偏低约 50 m），KPI 取 4,130，剖面取采样值。",
+    "reviewSummary": "强度四项（距离、累计爬升、建议天数、最高海拔）官方全部没有：NTB 的 annapurna-base-camp 专页返回 404，《Annapurna Conservation Area》页只给季节、交通与 ACAP 费用。本站只保留编者给的 7–11 天，其余留空。轨迹为沿线真实聚落点位求解 + 直线连接，且 DEM 沿直线采样会削平峰谷，故不据此填最高海拔。向导要求：2023-03-31 修订版 TIMS 要求 ABC 必须持证向导 + 注册旅行社（与 NTB《Trekking in Nepal》旧文冲突，采用 TIMS 页）。 ABC 营地海拔通行资料约 4,130 m；本项目 DEM 采样得 4,082 m（SRTM/Copernicus 在陡峭谷地系统偏低约 50 m），KPI 取 4,130，剖面取采样值。 轻装判断：全线茶屋密集，热食与床位充足；重装仅指自带帐篷与炉具。",
     "crowdLevel": "many",
     "crowdNote": "10–11 月与 3–5 月旺季，Chhomrong 至 ABC 的客栈床位紧张；ABC 本身床位有限，常在下午就被占满。",
     "lastVerifiedAt": "2026-11-21",
@@ -2687,7 +2687,8 @@
     "fieldConfidence": {
       "intensity.maxAltitudeM": "low",
       "intensity.daysMin": "low",
-      "intensity.daysMax": "low"
+      "intensity.daysMax": "low",
+      "logistics.lightPackPossible": "medium"
     },
     "needsReview": true
   },

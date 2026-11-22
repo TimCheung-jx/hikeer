@@ -3689,7 +3689,7 @@
     "camps": [],
     "resupplyPoints": null,
     "waterSources": null,
-    "lightPackPossible": false
+    "lightPackPossible": true
   },
   "safety": {
     "escapeRoutes": [],
@@ -3848,7 +3848,7 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "强度四项官方全部没有：NTB 的 annapurna-circuit 专页返回 404，《Annapurna Conservation Area》页未给距离、爬升、天数与最高海拔；HRA 只给 Thorong Phedi 4,550 m（垭口下方），未给 Thorong La 垭口海拔，故最高海拔也留空。本站只保留编者给的 12–18 天。轨迹为沿线真实聚落点位求解 + 直线连接（OSM 关系 1187310 仅 46% way 连通），地图标注「虚线 = 点位示意连线」。主线不需限制区许可；绕 Nar/Phu 侧线需另办 Manang 限制区许可。 最高点为陀龙垭口 Thorong La，5,416 m 取自 OSM 节点 node/1345507422 的 ele 标签；本项目 DEM 采样得 5,412 m，两者一致。",
+    "reviewSummary": "强度四项官方全部没有：NTB 的 annapurna-circuit 专页返回 404，《Annapurna Conservation Area》页未给距离、爬升、天数与最高海拔；HRA 只给 Thorong Phedi 4,550 m（垭口下方），未给 Thorong La 垭口海拔，故最高海拔也留空。本站只保留编者给的 12–18 天。轨迹为沿线真实聚落点位求解 + 直线连接（OSM 关系 1187310 仅 46% way 连通），地图标注「虚线 = 点位示意连线」。主线不需限制区许可；绕 Nar/Phu 侧线需另办 Manang 限制区许可。 最高点为陀龙垭口 Thorong La，5,416 m 取自 OSM 节点 node/1345507422 的 ele 标签；本项目 DEM 采样得 5,412 m，两者一致。 轻装判断：环线茶屋密集（含 Thorong La 两侧客栈），可轻装；重装仅指自带帐篷与炉具。",
     "crowdLevel": "moderate",
     "crowdNote": "10–11 月与 3–5 月为主季；翻垭口前一晚 Thorong Phedi / High Camp 床位紧张，需早到。",
     "lastVerifiedAt": "2026-11-21",
@@ -3856,7 +3856,8 @@
     "fieldConfidence": {
       "intensity.maxAltitudeM": "low",
       "intensity.daysMin": "low",
-      "intensity.daysMax": "low"
+      "intensity.daysMax": "low",
+      "logistics.lightPackPossible": "medium"
     },
     "needsReview": true
   },

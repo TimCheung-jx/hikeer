@@ -2582,15 +2582,8 @@
     "driveHoursFromCity": null,
     "selfDriveOk": null,
     "charterNeeded": null,
-    "note": "NTB《Sagarmatha National Park》原文：'Fly to Lukla which is 30 minutes by air from Kathmandu OR take a bus to Jiri, and trek onward'；NTB《Everest》原文：从 Jiri 步行约多 10 天到 Namche（3,500 m）。NTB 未给 IATA 代码；LUA 为通用代码，官方页未确认。",
+    "note": "NTB《Sagarmatha National Park》原文：'Fly to Lukla which is 30 minutes by air from Kathmandu OR take a bus to Jiri, and trek onward'；NTB《Everest》原文：从 Jiri 步行约多 10 天到 Namche（3,500 m）。NTB 未给 IATA 代码；LUA 为通用代码，官方页未确认。 注：珠峰大本营本身不是徒步者的住宿点——那里只有登山队营地，需要登山许可，徒步者最后一晚住戈拉克谢普（Gorak Shep）。",
     "lodging": [
-      {
-        "name": "Everest Base Camp",
-        "kind": "营地",
-        "distanceKm": 0,
-        "at": "终点",
-        "url": "https://www.openstreetmap.org/node/5225912921"
-      },
       {
         "name": "Lama Hotel",
         "kind": "客栈/民宿",
@@ -2754,13 +2747,15 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "NTB 原文给出两项官方数字：天数（The two-week trek）与 EBC 海拔 5,350 m；全程距离与累计爬升官方无数据，故留空。轨迹为沿线真实聚落点位求解 + 直线连接（OSM 无可用完整徒步关系），地图标注「虚线 = 点位示意连线」。向导要求官方文档自相矛盾：NTB《Trekking in Nepal》仍写可独自徒步，但 2023-03-31 修订版 TIMS 要求 EBC/ABC/AC 必须持证向导 + 注册旅行社 —— 本站采用修订版 TIMS 页，标为「强制向导」。Khumbu 乡镇费金额取自 Kantipur 报道（官网抓取失败）。",
+    "reviewSummary": "NTB 原文给出两项官方数字：天数（The two-week trek）与 EBC 海拔 5,350 m；全程距离与累计爬升官方无数据，故留空。轨迹为沿线真实聚落点位求解 + 直线连接（OSM 无可用完整徒步关系），地图标注「虚线 = 点位示意连线」。向导要求官方文档自相矛盾：NTB《Trekking in Nepal》仍写可独自徒步，但 2023-03-31 修订版 TIMS 要求 EBC/ABC/AC 必须持证向导 + 注册旅行社 —— 本站采用修订版 TIMS 页，标为「强制向导」。Khumbu 乡镇费金额取自 Kantipur 报道（官网抓取失败）。 轻装判断：全线茶屋（teahouse）密集，可只带随身装备与睡袋内胆；重装仅指自带帐篷与炉具。",
     "crowdLevel": "many",
     "crowdNote": "10–11 月与 3–5 月是旺季，Namche 以上客栈与 Lukla 航班都紧张；Lukla 航班受天气影响常连续取消。",
     "lastVerifiedAt": "2026-11-21",
     "confidence": "medium",
     "fieldConfidence": {
-      "permit.requirements": "medium"
+      "permit.requirements": "medium",
+      "access.lodging": "medium",
+      "logistics.lightPackPossible": "medium"
     },
     "needsReview": true
   },
