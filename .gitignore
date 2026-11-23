@@ -59,3 +59,6 @@ docs/screenshots/status-basis/
 # （知识层本身在 research/knowledge/<id>.json，已进仓库）
 data/routes-pending/
 research/.tmp/
+
+# GPX 下载/转投影的中间产物（可复现，不入库）
+data/gpx/_work/

@@ -98,6 +98,35 @@ function resample(track: [number, number][], stepM: number): [number, number][] 
 }
 
 /**
+ * 把轨迹按「大跳跃」切成若干连续段。
+ *
+ * ── 为什么必须切 ──
+ * 外部导入的 GPX 常常由多个互不相连的 `<trkseg>` 拼成（Via Alpina 40 段、
+ * GR10 2 段、GR11 4 段）。拼成一个数组之后，段与段之间的直线连接会变成
+ * 轨迹的一部分 —— 采样器沿着这条并不存在的直线取高程，
+ * 于是平地上凭空出现上万米爬升（实测 Via Alpina 算出 ↑339,887 m / 2,575 km，
+ * 相当于每公里爬 132 m，阿尔卑斯也没有这个地形）。
+ *
+ * 判据用 5 km：真实步道上两个相邻采样点不可能隔 5 km，
+ * 隔了就是分段断裂。切段后每段内部照常采样，段与段之间不累计高程差。
+ */
+const BREAK_M = 5_000;
+
+function splitByGaps(track: [number, number][]): [number, number][][] {
+  const runs: [number, number][][] = [];
+  let cur: [number, number][] = [];
+  for (let i = 0; i < track.length; i++) {
+    if (i > 0 && haversine(track[i - 1], track[i]) > BREAK_M) {
+      if (cur.length >= 2) runs.push(cur);
+      cur = [];
+    }
+    cur.push(track[i]);
+  }
+  if (cur.length >= 2) runs.push(cur);
+  return runs;
+}
+
+/**
  * 带阈值的爬升/下降累加。
  *
  * ── 为什么不能直接累加 ──
@@ -374,14 +403,23 @@ async function deriveOne(id: string): Promise<Outcome | null> {
   let samples = 0;
 
   if (needAscent || needDescent || needMax) {
-    const pts = resample(track, SAMPLE_M);
-    samples = pts.length;
-    const ele = await fetchDem(pts);
-    const gain = filterGain(ele);
-    if (needAscent) ascent = gain.ascent;
-    if (needDescent) descent = gain.descent;
+    const runs = splitByGaps(track);
+    let asc = 0;
+    let desc = 0;
+    let demMax = -Infinity;
+    for (const run of runs) {
+      const pts = resample(run, SAMPLE_M);
+      samples += pts.length;
+      const ele = await fetchDem(pts);
+      // 每段单独滤波：段与段之间不累计高程差
+      const gain = filterGain(ele);
+      asc += gain.ascent;
+      desc += gain.descent;
+      demMax = Math.max(demMax, ...ele);
+    }
+    if (needAscent) ascent = asc;
+    if (needDescent) descent = desc;
     if (needMax) {
-      const demMax = Math.max(...ele);
       const trackMax = elevation.reduce((m, e) => Math.max(m, e.altM), -Infinity);
       maxAlt = Math.round(Math.max(demMax, Number.isFinite(trackMax) ? trackMax : -Infinity));
     }

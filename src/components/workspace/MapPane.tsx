@@ -546,9 +546,9 @@ export function MapPane({
         它的开放许可本来就以"注明出处"为前提。
         OSM 来源不用重复：Leaflet 的 attribution 控件已经署了 OpenStreetMap。
       */}
-      {geometry.quality === "official_gis" && (
-        <div className="pointer-events-none absolute bottom-2.5 left-1/2 z-[400] -translate-x-1/2 whitespace-nowrap rounded bg-white/85 px-2 py-0.5 text-[10px] text-ink-faint shadow-sm backdrop-blur">
-          轨迹 © 漁農自然護理署 / 空間數據共享平台 CSDI（香港政府開放數據）
+      {geometry.quality === "official_gis" && geometry.attribution && (
+        <div className="pointer-events-none absolute bottom-2.5 left-1/2 z-[400] max-w-[92%] -translate-x-1/2 truncate rounded bg-white/85 px-2 py-0.5 text-[10px] text-ink-faint shadow-sm backdrop-blur">
+          {geometry.attribution}
         </div>
       )}
 
