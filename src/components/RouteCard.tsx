@@ -260,18 +260,25 @@ export function RouteCard({
         </div>
 
         {/* 底部操作 */}
-        <div className="mt-2.5 flex items-center justify-between">
-          <span className="flex items-center gap-2.5 text-ann text-ink-faint">
+        {/*
+          窄屏（390px）上这一行原来会挤坏：左边一串短信息按文本节点断行，
+          变成「可信度 / 高 / · / 8 / 源」竖着排队；右边两个胶囊按钮被挤到
+          容器外，「工作台」只露一半。改法：整行允许换行，左边按条目 wrap，
+          右边按钮 shrink-0 永不压缩；空间不足时按钮整体落到下一行右对齐。
+        */}
+        <div className="mt-2.5 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+          <span className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 text-ann text-ink-faint">
             <span
               className="inline-block h-1.5 w-1.5 rounded-full"
               style={{ background: confidenceScale[provenance.confidence] }}
             />
-            {t("confidence")}{" "}
-            {confidenceLabel(provenance.confidence, locale)}
-            <span className="font-mono tabular-nums">
-                          {t(provenance.sources.length === 1 ? "sourceOne" : "sources", {
-              n: String(provenance.sources.length),
-            })}
+            <span className="whitespace-nowrap">
+              {t("confidence")} {confidenceLabel(provenance.confidence, locale)}
+            </span>
+            <span className="whitespace-nowrap font-mono tabular-nums">
+              {t(provenance.sources.length === 1 ? "sourceOne" : "sources", {
+                n: String(provenance.sources.length),
+              })}
             </span>
             {/*
               「可信度」是抓取当时的判断，不是永久属性 —— 必须把它的年龄一起露出来。
@@ -282,7 +289,9 @@ export function RouteCard({
               把年龄放在这里，降级就有了可见的原因。
             */}
             <VerifyAge lastVerifiedAt={provenance.lastVerifiedAt} t={t} />
-            {provenance.needsReview && <span className="text-warn-ink">{t("needsReview")}</span>}
+            {provenance.needsReview && (
+              <span className="whitespace-nowrap text-warn-ink">{t("needsReview")}</span>
+            )}
             {!isOpen && geometry.quality === "none" && <span>{t("noTrack")}</span>}
 
             {/*
@@ -303,13 +312,13 @@ export function RouteCard({
             )}
           </span>
 
-          <span className="flex items-center gap-2">
+          <span className="ml-auto flex shrink-0 items-center gap-2">
             {compareDisabled && !inCompare ? (
               <span className="text-ann text-ink-faint">{t("compareFull")}</span>
             ) : (
               <Link
                 href={compareHref}
-                className={`relative z-[2] rounded-full px-2.5 py-1 text-ann font-medium transition ${
+                className={`relative z-[2] whitespace-nowrap rounded-full px-2.5 py-1 text-ann font-medium transition ${
                   inCompare ? "bg-brand text-white" : "bg-brand-soft text-brand hover:bg-brand/15"
                 }`}
               >
@@ -319,7 +328,7 @@ export function RouteCard({
             <Link
               href={openHref}
               prefetch={false}
-              className="relative z-[2] rounded-full bg-brand px-2.5 py-1 text-ann font-medium text-white transition hover:bg-brand/90"
+              className="relative z-[2] whitespace-nowrap rounded-full bg-brand px-2.5 py-1 text-ann font-medium text-white transition hover:bg-brand/90"
             >
               {t("workspace")}
             </Link>
