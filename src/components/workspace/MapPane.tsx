@@ -164,6 +164,9 @@ const COPY = copy({
     qualityWaypoints: "点位示意连线（非实际路径）",
     qualityNone: "无轨迹数据",
 
+    nameDetailsExpand: "展开图源与里程",
+    nameDetailsCollapse: "收起图源与里程",
+
     trackGap: "图示轨迹 {track} · 官方 {official}",
     trackGapTitle:
       "轨迹是等距抽稀到 400 点的简化折线，弦长会比真实路线短；KPI 里的总里程仍用官方/声明值。",
@@ -209,6 +212,9 @@ const COPY = copy({
     qualityOsmRouted: "Routed along surveyed trails",
     qualityWaypoints: "Waypoint sketch (not a real path)",
     qualityNone: "No track data",
+
+    nameDetailsExpand: "Show source and distance",
+    nameDetailsCollapse: "Hide source and distance",
 
     trackGap: "Mapped track {track} · official {official}",
     trackGapTitle:
@@ -351,6 +357,8 @@ export function MapPane({
   const [fallbackSrc, setFallbackSrc] = useState<TileSource | null>(null);
   /** 署名默认收起 —— 常驻一条署名会吃掉 10–15% 的地图高度，还换行不齐 */
   const [attrOpen, setAttrOpen] = useState(false);
+  /** 移动端名牌下的三行细节默认收起（地图太矮，见名牌处注释） */
+  const [nameOpen, setNameOpen] = useState(false);
 
   /**
    * 当前生效的底图源：从候选链里挑第一个没失败过的。
@@ -740,25 +748,34 @@ export function MapPane({
    * 而地图容器默认不创建层叠上下文 —— 它们会逃到根层叠上下文，
    * 盖住 sticky 头栏（z-30）和 TripBar（z-10）。
    */
+  const layerSwitcher = (
+    <div className="flex overflow-hidden rounded-lg border border-line bg-card/95 shadow-card backdrop-blur">
+      {(Object.keys(SOURCES) as BaseLayer[]).map((k) => (
+        <button
+          key={k}
+          type="button"
+          onClick={() => onLayerChange(k)}
+          className={`px-2 py-1 text-ann font-medium transition sm:px-2.5 sm:py-1.5 sm:text-aux ${
+            layer === k ? "bg-brand text-white" : "text-ink-faint hover:bg-paper hover:text-ink"
+          }`}
+        >
+          {t(LAYER_KEY[k])}
+        </button>
+      ))}
+    </div>
+  );
+
   return (
     <div className="relative isolate h-full w-full overflow-hidden rounded-lg border border-line bg-card">
       <div ref={holder} className="h-full w-full" />
 
-      {/* 图层切换 */}
-      <div className="absolute right-2.5 top-2.5 z-[400] flex overflow-hidden rounded-lg border border-line bg-card/95 shadow-card backdrop-blur">
-        {(Object.keys(SOURCES) as BaseLayer[]).map((k) => (
-          <button
-            key={k}
-            type="button"
-            onClick={() => onLayerChange(k)}
-            className={`px-2.5 py-1.5 text-aux font-medium transition ${
-              layer === k ? "bg-brand text-white" : "text-ink-faint hover:bg-paper hover:text-ink"
-            }`}
-          >
-            {t(LAYER_KEY[k])}
-          </button>
-        ))}
-      </div>
+      {/*
+        图层切换。
+        桌面放在右上角；移动端不能放右上 —— 390px 宽时它和左上角名牌必然重叠，
+        实测名牌被压掉一截、最小的那个图层按钮被完全盖住。
+        移动端于是把它挪进左上角那一列（名牌下方），按钮也更紧凑。
+      */}
+      <div className="absolute right-2.5 top-2.5 z-[400] hidden sm:block">{layerSwitcher}</div>
 
       {/*
         左上：路线名 + 几何来源 + 缩放按钮，**同一个纵向 flex 列**。
@@ -770,12 +787,41 @@ export function MapPane({
 
         宽度上限留出右上角图层切换器的位置（约 177px），否则长路线名会压过去。
       */}
-      <div className="pointer-events-none absolute left-2.5 top-2.5 z-[400] flex max-w-[calc(100%-13rem)] flex-col items-start gap-1.5">
+      <div className="pointer-events-none absolute left-2.5 top-2.5 z-[400] flex max-w-[calc(100%-9rem)] flex-col items-start gap-1.5 sm:max-w-[calc(100%-13rem)]">
         <div
           data-map-overlay="name"
-          className="rounded-lg border border-line bg-card/95 px-2.5 py-1.5 shadow-card backdrop-blur"
+          className="pointer-events-auto rounded-lg border border-line bg-card/95 px-2.5 py-1.5 shadow-card backdrop-blur sm:pointer-events-none"
         >
-          <div className="truncate text-body font-semibold text-ink">{routeName}</div>
+          {/*
+            移动端默认只显示路线名：地图高度只有 46vh，名字下面那三行（图源、
+            里程口径、断点）会把地图吃掉五分之一。
+            想看细节点右侧小箭头，展开后各行的含义与桌面端完全一致。
+          */}
+          <div className="flex items-start gap-1.5">
+            <div className="min-w-0 truncate text-body font-semibold text-ink">{routeName}</div>
+            <button
+              type="button"
+              onClick={() => setNameOpen((v) => !v)}
+              aria-expanded={nameOpen}
+              aria-label={nameOpen ? t("nameDetailsCollapse") : t("nameDetailsExpand")}
+              title={nameOpen ? t("nameDetailsCollapse") : t("nameDetailsExpand")}
+              className="-mr-1 -mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md text-ink-faint transition hover:bg-paper hover:text-ink sm:hidden"
+            >
+              <svg
+                aria-hidden
+                viewBox="0 0 16 16"
+                className={`h-3 w-3 transition-transform ${nameOpen ? "rotate-180" : ""}`}
+                fill="none"
+                stroke="currentColor"
+                strokeWidth={1.6}
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <path d="M4 6l4 4 4-4" />
+              </svg>
+            </button>
+          </div>
+          <div className={nameOpen ? "block" : "hidden sm:block"}>
           <div className="text-ann text-ink-faint">
             {/*
               ⚠ 最后一档必须区分「点位示意」与「完全没有轨迹」。
@@ -807,7 +853,10 @@ export function MapPane({
               {t("breakNote", { n: breakCount })}
             </div>
           )}
+          </div>
         </div>
+
+        <div className="pointer-events-auto sm:hidden">{layerSwitcher}</div>
 
         {/* 只有地图就绪后按钮才有意义 */}
         {mapReady && (

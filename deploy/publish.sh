@@ -97,7 +97,7 @@ echo "  本机 127.0.0.1:4321 → HTTP $code"
 [[ "$code" == "200" ]] || { journalctl -u hikeer -n 30 --no-pager; exit 1; }
 echo "  进程：$(systemctl show -p MainPID --value hikeer)  $(systemctl show -p ActiveState --value hikeer)"
 echo "  内存：$(systemctl show -p MemoryCurrent --value hikeer | awk '{printf "%d MB", $1/1024/1024}')"
-echo "  数据：$(cd /srv/hikeer && du -sh data | cut -f1)  routes=$(ls data/routes/*.json | wc -l | tr -d ' ') 条"
+echo "  数据：$(du -sh /srv/hikeer/data | cut -f1)  routes=$(ls /srv/hikeer/data/routes/*.json 2>/dev/null | wc -l | tr -d ' ') 条"
 REMOTE
 ok "应用 200"
 
