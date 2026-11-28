@@ -20,13 +20,13 @@
   },
   "intensity": {
     "distanceKm": 25,
-    "totalAscentM": 1000,
+    "totalAscentM": null,
     "totalDescentM": null,
     "daysMin": 1,
     "daysMax": 2,
     "maxAltitudeM": null,
     "difficulty": 3,
-    "difficultyRationale": "FÍ 官方给 25 km、累计爬升约 1,000 m、1–2 天；Skógar→Baldvinsskáli 12 km/4–5 h/+1,000 m，Baldvinsskáli→Þórsmörk 13 km/4–6 h。垭口一带为火山岩与雪原，天气突变快，且官方目前警示部分路段因冰川退缩已不可通行。",
+    "difficultyRationale": "FÍ 官方给 25 km、1–2 天，且只公布单边累计爬升约 1,000 m（Skógar→Baldvinsskáli 12 km/4–5 h/+1,000 m；Baldvinsskáli→Þórsmörk 13 km/4–6 h，后半段以陡降为主，官方原文只点出最后 steep final descent into Strákagil），未公布累计下降；为避免单边字段被误读为完整剖面，totalAscentM / totalDescentM 两侧均留空。垭口一带为火山岩与雪原，天气突变快，且官方目前警示部分路段因冰川退缩已不可通行。",
     "acclimatizationDays": 0
   },
   "altitudeProfile": [
@@ -45,7 +45,7 @@
       "maxAltM": null,
       "distanceKm": 13,
       "ascentM": null,
-      "campName": "Þórsmörk（Básar）",
+      "campName": "Þórsmörk (Básar)",
       "note": "Baldvinsskáli → Magni/Móði 火山口 → Þórsmörk，官方 13 km、4–6 h。"
     }
   ],
@@ -586,7 +586,7 @@
   },
   "access": {
     "nearestCity": "Reykjavík（雷克雅未克）",
-    "nearestAirport": "Keflavík（KEF）",
+    "nearestAirport": "Keflavík (KEF)",
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
@@ -633,7 +633,7 @@
     "camps": [
       {
         "day": 1,
-        "name": "Skógar（Skógafoss）",
+        "name": "Skógar (Skógafoss)",
         "altitudeM": null,
         "water": "村内有饮水与补给",
         "condition": "起点，露营地与旅馆",
@@ -657,7 +657,7 @@
       },
       {
         "day": 2,
-        "name": "Þórsmörk（Básar）",
+        "name": "Þórsmörk (Básar)",
         "altitudeM": null,
         "water": "营地有水源",
         "condition": "终点，露营地/山屋，巴士可达",
@@ -711,7 +711,7 @@
       {
         "title": "Fimmvörðuháls — FÍ 官方路线页",
         "url": "https://www.fi.is/en/hiking-trails/trails/fimmvorduhals",
-        "site": "fi.is（Ferðafélag Íslands）",
+        "site": "fi.is (Ferðafélag Íslands)",
         "type": "景区/管理方",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -719,7 +719,7 @@
       {
         "title": "Fimmvörðuháls / Baldvinsskáli — FÍ 山屋页（含警示）",
         "url": "https://www.fi.is/en/mountain-huts/all-mountain-huts/fimmvorduhals-baldvinsskali",
-        "site": "fi.is（Ferðafélag Íslands）",
+        "site": "fi.is (Ferðafélag Íslands)",
         "type": "景区/管理方",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -727,7 +727,7 @@
       {
         "title": "Þórsmörk and Fimmvörðuháls — FÍ 官方区域页",
         "url": "https://www.fi.is/en/hiking-trails/thorsmork-and-fimmvorduhals",
-        "site": "fi.is（Ferðafélag Íslands）",
+        "site": "fi.is (Ferðafélag Íslands)",
         "type": "景区/管理方",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -735,7 +735,7 @@
       {
         "title": "FÍ hiking trails — 官方步道总览",
         "url": "https://www.fi.is/en/hiking-trails",
-        "site": "fi.is（Ferðafélag Íslands）",
+        "site": "fi.is (Ferðafélag Íslands)",
         "type": "景区/管理方",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -767,20 +767,19 @@
       {
         "title": "Iceland Met Office — 冰岛气象局",
         "url": "https://en.vedur.is/",
-        "site": "vedur.is（Icelandic Met Office）",
+        "site": "vedur.is (Icelandic Met Office)",
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "FÍ 官方给出：25 km、累计爬升约 1,000 m、1–2 天，Skógar→Baldvinsskáli 12 km/4–5 h/+1,000 m、→Þórsmörk 13 km/4–6 h，起点 Skógafoss，最佳期 7 月初–9 月初，山屋 16 床、17,000 ISK、无自来水。最关键的官方信息是警示：冰川退缩形成新沟槽/裂隙，Baldvinsskáli–Fimmvörðuhálsskáli 段「部分已不可通行」，FÍ/Útivist/Dagrenning 建议目前不要前往。因此 permit.status 仍为 open（无正式封线），但在 windows 中以 restricted 标出该段，并在 statusNote 引述警示。官方未给垭口海拔，maxAltitudeM 留空。",
+    "reviewSummary": "FÍ 官方给出：25 km、累计爬升约 1,000 m、1–2 天，Skógar→Baldvinsskáli 12 km/4–5 h/+1,000 m、→Þórsmörk 13 km/4–6 h，起点 Skógafoss，最佳期 7 月初–9 月初，山屋 16 床、17,000 ISK、无自来水。最关键的官方信息是警示：冰川退缩形成新沟槽/裂隙，Baldvinsskáli–Fimmvörðuhálsskáli 段「部分已不可通行」，FÍ/Útivist/Dagrenning 建议目前不要前往。因此 permit.status 仍为 open（无正式封线），但在 windows 中以 restricted 标出该段，并在 statusNote 引述警示。官方未给垭口海拔，maxAltitudeM 留空。 累计升降：FÍ 官方页与 en.wikipedia（22 km、1,000 m of climbing）都只给单边爬升，未给累计下降；本线为 Skógar→Þórsmörk 单程穿越，官方未公布终点/起点海拔细节，无法据来源配对推导。按「不编造、不单边」原则，2026-11-25 起 totalAscentM 与 totalDescentM 均置 null，原 1,000 m 仅在上文与 difficultyRationale 中作为官方单边说明保留。",
     "crowdLevel": "many",
     "crowdNote": "7–8 月晴天为高峰，Skógafoss 到垭口前段人流密集；Baldvinsskáli 床位需早订。",
-    "lastVerifiedAt": "2026-11-22",
+    "lastVerifiedAt": "2026-11-25",
     "confidence": "medium",
     "fieldConfidence": {
       "distanceKm": "high",
-      "totalAscentM": "high",
       "maxAltitudeM": "low",
       "permit.status": "medium",
       "access": "medium"

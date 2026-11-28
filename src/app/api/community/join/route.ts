@@ -31,16 +31,16 @@ export async function POST(req: Request) {
   try {
     payload = await req.json();
   } catch {
-    return jsonError("请求格式不对。", 400);
+    return jsonError({ key: "badRequest" }, 400);
   }
 
   const name = typeof payload.name === "string" ? normalizeName(payload.name) : null;
-  if (!name) return jsonError("昵称不能为空，最多 24 个字，且不能含控制字符。", 400);
+  if (!name) return jsonError({ key: "nicknameInvalid" }, 400);
 
   const code = typeof payload.inviteCode === "string" ? payload.inviteCode.trim() : "";
   if (!verifyInviteCode(code)) {
     // 刻意不区分"码错"和"码空" —— 不给出任何可用于爆破的区分信息
-    return jsonError("邀请码不对。", 403);
+    return jsonError({ key: "inviteInvalid" }, 403);
   }
 
   const { token, id } = issueToken(name);

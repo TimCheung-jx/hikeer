@@ -1,5 +1,7 @@
 import type { Route } from "@/lib/schema";
 import type { WeatherDay } from "@/components/WeatherStrip";
+import { copy, pickCopy } from "@/i18n/copy";
+import type { Locale } from "@/i18n/config";
 
 /**
  * 多海拔天气与风险推算
@@ -26,6 +28,87 @@ import type { WeatherDay } from "@/components/WeatherStrip";
  */
 export const LAPSE_RATE_PER_KM = 6.0;
 
+/**
+ * 高度层、指标名与指标结论的文案。
+ *
+ * 这些字符串以前写死在函数里，英文页会整段漏出来 —— 现在按 locale 取。
+ * 数字用 `{n}` 占位，交给 `interpolate` 填；数值本身不做本地化（℃ / km/h 两边一样）。
+ */
+const COPY = copy({
+  zh: {
+    bandStart: "起点",
+    bandHighCamp: "最高营地",
+    bandHighPoint: "全线最高点",
+    bandSummit: "顶峰",
+    bandPass: "最高点（垭口）",
+
+    riskChill: "风寒 / 失温",
+    riskIce: "结冰 / 路面",
+    riskSnow: "降雪 / 能见度",
+    riskWind: "大风",
+
+    riskChillCritical: "最低体感 {n}℃，暴露超过 30 分钟即有冻伤风险",
+    riskChillHigh: "最低体感 {n}℃，需全程防风层 + 面罩手套",
+    riskChillWatch: "最低体感 {n}℃，注意防风",
+    riskChillOk: "最低体感 {n}℃",
+
+    riskIceCritical: "{n} 天有降水且气温过零，冰爪是必需装备而非可选",
+    riskIceHigh: "{n} 天可能出现降水后结冰，建议携带冰爪",
+    riskIceWatch: "最低 {n}℃，清晨阴面可能有暗冰",
+    riskIceOk: "最低 {n}℃，结冰可能性低",
+
+    riskSnowHigh: "{n} 天可能全天降雪，垭口能见度与路径识别会受影响",
+    riskSnowWatch: "{n} 天可能降雪",
+    riskSnowOk: "预报期内无明显降雪信号",
+
+    riskWindCritical: "最大风速 {n} km/h，暴露路段可能无法通过",
+    riskWindHigh: "最大风速 {n} km/h，暴露路段行进困难",
+    riskWindWatch: "最大风速 {n} km/h",
+    riskWindOk: "最大风速 {n} km/h",
+
+    levelOk: "低",
+    levelWatch: "留意",
+    levelHigh: "高",
+    levelCritical: "极高",
+  },
+  en: {
+    bandStart: "Start",
+    bandHighCamp: "Highest camp",
+    bandHighPoint: "Route high point",
+    bandSummit: "Summit",
+    bandPass: "High point (pass)",
+
+    riskChill: "Wind chill / hypothermia",
+    riskIce: "Ice / trail surface",
+    riskSnow: "Snowfall / visibility",
+    riskWind: "High wind",
+
+    riskChillCritical: "Wind chill down to {n}°C; more than 30 minutes of exposure risks frostbite",
+    riskChillHigh: "Wind chill down to {n}°C; wear a windproof layer plus a face mask and gloves throughout",
+    riskChillWatch: "Wind chill down to {n}°C; watch the wind",
+    riskChillOk: "Wind chill down to {n}°C",
+
+    riskIceCritical: "Precipitation with sub-zero temperatures on {n} days; crampons are required, not optional",
+    riskIceHigh: "Ice may form after precipitation on {n} days; bring crampons",
+    riskIceWatch: "Lows of {n}°C; hidden ice possible on shaded slopes in the morning",
+    riskIceOk: "Lows of {n}°C; ice is unlikely",
+
+    riskSnowHigh: "Snow possible all day on {n} days; visibility and route-finding on passes will suffer",
+    riskSnowWatch: "Snow possible on {n} days",
+    riskSnowOk: "No clear snowfall signal in the forecast period",
+
+    riskWindCritical: "Peak wind {n} km/h; exposed sections may be impassable",
+    riskWindHigh: "Peak wind {n} km/h; travel on exposed sections is difficult",
+    riskWindWatch: "Peak wind {n} km/h",
+    riskWindOk: "Peak wind {n} km/h",
+
+    levelOk: "Low",
+    levelWatch: "Watch",
+    levelHigh: "High",
+    levelCritical: "Extreme",
+  },
+});
+
 export type BandKind = "start" | "camp" | "pass";
 
 export interface AltitudeBand {
@@ -43,7 +126,8 @@ export interface AltitudeBand {
  * 最多三层：起点 / 最高的营地 / 最高点（垭口或顶峰）。再多就成了噪音 ——
  * 用户要的是"我这一天会在哪几个高度待着"，不是一份高程表。
  */
-export function altitudeBands(route: Route): AltitudeBand[] {
+export function altitudeBands(route: Route, locale: Locale): AltitudeBand[] {
+  const t = pickCopy(locale, COPY);
   const bands: AltitudeBand[] = [];
 
   const profile = route.altitudeProfile;
@@ -52,7 +136,7 @@ export function altitudeBands(route: Route): AltitudeBand[] {
     if (first.campAltM !== null) {
       bands.push({
         key: "start",
-        label: "起点",
+        label: t("bandStart"),
         altM: first.campAltM,
         kind: "start",
         place: first.campName,
@@ -69,7 +153,7 @@ export function altitudeBands(route: Route): AltitudeBand[] {
     if (campAlt !== bands[0]?.altM) {
       bands.push({
         key: "highcamp",
-        label: "最高营地",
+        label: t("bandHighCamp"),
         altM: campAlt,
         kind: "camp",
         place: camps[0].campName,
@@ -92,7 +176,7 @@ export function altitudeBands(route: Route): AltitudeBand[] {
        * （终点是营地）和圣地亚哥朝圣之路（最高点是铁十字架）也被标成「垭口」——
        * 一个查得到的地方被我们改了个性质，比留空更糟。
        */
-      label: !pass ? "全线最高点" : pass.kind === "summit" ? "顶峰" : "最高点（垭口）",
+      label: !pass ? t("bandHighPoint") : pass.kind === "summit" ? t("bandSummit") : t("bandPass"),
       altM: maxAlt,
       kind: "pass",
       place: pass?.name ?? null,
@@ -159,12 +243,16 @@ export interface Risk {
   detail: string;
 }
 
-export const RISK_LABEL: Record<RiskLevel, string> = {
-  ok: "低",
-  watch: "留意",
-  high: "高",
-  critical: "极高",
-};
+export function riskLevelLabel(level: RiskLevel, locale: Locale): string {
+  const t = pickCopy(locale, COPY);
+  return level === "ok"
+    ? t("levelOk")
+    : level === "watch"
+      ? t("levelWatch")
+      : level === "high"
+        ? t("levelHigh")
+        : t("levelCritical");
+}
 
 /**
  * 从天气 + 高度推出几个会实际改变决策的风险指标。
@@ -173,8 +261,11 @@ export const RISK_LABEL: Record<RiskLevel, string> = {
  * 它们的用途是"出发前该不该多带一件"，不是"要不要出发"。
  * 界面上必须带这个限定 —— 把推算的风险指标说成权威结论，是拿人命开玩笑。
  */
-export function riskIndicators(days: AdjustedDay[], altM: number): Risk[] {
+export function riskIndicators(days: AdjustedDay[], altM: number, locale: Locale): Risk[] {
   if (days.length === 0) return [];
+
+  const t = pickCopy(locale, COPY);
+  const n = (v: number) => String(Math.round(v));
 
   const risks: Risk[] = [];
   const minT = Math.min(...days.map((d) => d.tMinAdj));
@@ -186,33 +277,33 @@ export function riskIndicators(days: AdjustedDay[], altM: number): Risk[] {
   /* 风寒 —— 高原上真正让人失温的是风，不是绝对温度 */
   risks.push(
     minChill <= -30
-      ? { key: "chill", label: "风寒 / 失温", level: "critical", detail: `最低体感 ${Math.round(minChill)}℃，暴露超过 30 分钟即有冻伤风险` }
+      ? { key: "chill", label: t("riskChill"), level: "critical", detail: t("riskChillCritical", { n: n(minChill) }) }
       : minChill <= -20
-        ? { key: "chill", label: "风寒 / 失温", level: "high", detail: `最低体感 ${Math.round(minChill)}℃，需全程防风层 + 面罩手套` }
+        ? { key: "chill", label: t("riskChill"), level: "high", detail: t("riskChillHigh", { n: n(minChill) }) }
         : minChill <= -10
-          ? { key: "chill", label: "风寒 / 失温", level: "watch", detail: `最低体感 ${Math.round(minChill)}℃，注意防风` }
-          : { key: "chill", label: "风寒 / 失温", level: "ok", detail: `最低体感 ${Math.round(minChill)}℃` },
+          ? { key: "chill", label: t("riskChill"), level: "watch", detail: t("riskChillWatch", { n: n(minChill) }) }
+          : { key: "chill", label: t("riskChill"), level: "ok", detail: t("riskChillOk", { n: n(minChill) }) },
   );
 
   /* 结冰 —— 有降水 + 气温过零，路面和碎石坡会变成冰面 */
   risks.push(
     wetFreezingDays >= 3
-      ? { key: "ice", label: "结冰 / 路面", level: "critical", detail: `${wetFreezingDays} 天有降水且气温过零，冰爪是必需装备而非可选` }
+      ? { key: "ice", label: t("riskIce"), level: "critical", detail: t("riskIceCritical", { n: wetFreezingDays }) }
       : wetFreezingDays >= 1
-        ? { key: "ice", label: "结冰 / 路面", level: "high", detail: `${wetFreezingDays} 天可能出现降水后结冰，建议携带冰爪` }
+        ? { key: "ice", label: t("riskIce"), level: "high", detail: t("riskIceHigh", { n: wetFreezingDays }) }
         : minT <= -5
-          ? { key: "ice", label: "结冰 / 路面", level: "watch", detail: `最低 ${Math.round(minT)}℃，清晨阴面可能有暗冰` }
-          : { key: "ice", label: "结冰 / 路面", level: "ok", detail: `最低 ${Math.round(minT)}℃，结冰可能性低` },
+          ? { key: "ice", label: t("riskIce"), level: "watch", detail: t("riskIceWatch", { n: n(minT) }) }
+          : { key: "ice", label: t("riskIce"), level: "ok", detail: t("riskIceOk", { n: n(minT) }) },
   );
 
   /* 降雪 —— 降水 + 低温 */
   const snowDays = days.filter((d) => d.precip >= 1 && d.tMaxAdj <= 0).length;
   risks.push(
     snowDays >= 3
-      ? { key: "snow", label: "降雪 / 能见度", level: "high", detail: `${snowDays} 天可能全天降雪，垭口能见度与路径识别会受影响` }
+      ? { key: "snow", label: t("riskSnow"), level: "high", detail: t("riskSnowHigh", { n: snowDays }) }
       : snowDays >= 1
-        ? { key: "snow", label: "降雪 / 能见度", level: "watch", detail: `${snowDays} 天可能降雪` }
-        : { key: "snow", label: "降雪 / 能见度", level: "ok", detail: "预报期内无明显降雪信号" },
+        ? { key: "snow", label: t("riskSnow"), level: "watch", detail: t("riskSnowWatch", { n: snowDays }) }
+        : { key: "snow", label: t("riskSnow"), level: "ok", detail: t("riskSnowOk") },
   );
 
   /*
@@ -222,12 +313,12 @@ export function riskIndicators(days: AdjustedDay[], altM: number): Risk[] {
    */
   risks.push(
     maxWind >= 60
-      ? { key: "wind", label: "大风", level: "critical", detail: `最大风速 ${Math.round(maxWind)} km/h，暴露路段可能无法通过` }
+      ? { key: "wind", label: t("riskWind"), level: "critical", detail: t("riskWindCritical", { n: n(maxWind) }) }
       : maxWind >= 40
-        ? { key: "wind", label: "大风", level: "high", detail: `最大风速 ${Math.round(maxWind)} km/h，暴露路段行进困难` }
+        ? { key: "wind", label: t("riskWind"), level: "high", detail: t("riskWindHigh", { n: n(maxWind) }) }
         : maxWind >= 25
-          ? { key: "wind", label: "大风", level: "watch", detail: `最大风速 ${Math.round(maxWind)} km/h` }
-          : { key: "wind", label: "大风", level: "ok", detail: `最大风速 ${Math.round(maxWind)} km/h` },
+          ? { key: "wind", label: t("riskWind"), level: "watch", detail: t("riskWindWatch", { n: n(maxWind) }) }
+          : { key: "wind", label: t("riskWind"), level: "ok", detail: t("riskWindOk", { n: n(maxWind) }) },
   );
 
   void altM;

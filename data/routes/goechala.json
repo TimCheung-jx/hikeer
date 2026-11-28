@@ -782,8 +782,8 @@
     }
   },
   "access": {
-    "nearestCity": "Siliguri / New Jalpaiguri（NJP）",
-    "nearestAirport": "Bagdogra（IXB）",
+    "nearestCity": "Siliguri / New Jalpaiguri (NJP)",
+    "nearestAirport": "Bagdogra (IXB)",
     "driveHoursFromCity": 7,
     "selfDriveOk": false,
     "charterNeeded": true,

@@ -10,8 +10,8 @@
     "regionGroup": "北美",
     "province": "美国·亚利桑那州",
     "area": "大峡谷国家公园：北缘 North Kaibab Trailhead → 科罗拉多河 → 南缘 Bright Angel Trailhead",
-    "startPoint": "North Kaibab Trailhead（North Rim）",
-    "endPoint": "Bright Angel Trailhead（Grand Canyon Village, South Rim）"
+    "startPoint": "North Kaibab Trailhead (North Rim)",
+    "endPoint": "Bright Angel Trailhead (Grand Canyon Village, South Rim)"
   },
   "trail": {
     "type": "穿越",
@@ -44,7 +44,7 @@
       "maxAltM": null,
       "distanceKm": 15,
       "ascentM": null,
-      "campName": "South Rim（Bright Angel Trailhead）",
+      "campName": "South Rim (Bright Angel Trailhead)",
       "note": "Bright Angel 9.3 mi 上升至南缘；Havasupai Gardens 有全年水点。"
     }
   ],
@@ -77,7 +77,7 @@
         "mandatory": null,
         "free": false,
         "cost": "$10/许可或抽签申请（不退）+ 谷底区 $15/人/夜（谷上区 $4/人/夜）",
-        "where": "Recreation.gov（Grand Canyon National Park Backcountry Permits）",
+        "where": "Recreation.gov (Grand Canyon National Park Backcountry Permits)",
         "leadTime": "抽签：目标月前 4 个月 1 日截止（1/1 申 5 月），为期两周；未中签者次月 1 日抢余位",
         "materials": [
           "Recreation.gov 账号",
@@ -93,7 +93,7 @@
         "mandatory": false,
         "free": false,
         "cost": null,
-        "where": "Grand Canyon National Park Lodges（Xanterra）",
+        "where": "Grand Canyon National Park Lodges (Xanterra)",
         "leadTime": "需提前很久参加 Phantom Ranch 住宿抽签",
         "materials": [],
         "ageLimit": null,

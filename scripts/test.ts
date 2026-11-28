@@ -548,6 +548,32 @@ describe("可用性判定", () => {
     assert.equal(availabilityFor(r, "2026-10-19", 3).verdict, "open", "区间不重叠时不应误伤");
   });
 
+  it("禁行日不能被同一行程里的未知日盖住（真实反例：长穿毕 2027-04-27）", () => {
+    /*
+      真实反例：长坪沟—毕棚沟 2027-04-27 出发走 5 天，前 4 天逐日「不可进入」、
+      最后 1 天「未知」。旧代码取 LEVEL 最大值（unknown=4 > blocked=3），
+      整段被输出成「无法判断」—— 等于把库里的禁令藏起来。
+    */
+    const raw = fs.readFileSync(
+      path.join(process.cwd(), "data/routes/changpinggou-bipenggou-traverse.json"),
+      "utf8",
+    );
+    const r = RouteSchema.parse(JSON.parse(raw));
+    const a = availabilityFor(r, "2027-04-27", 5);
+    assert.equal(a.perDay.filter((d) => d.verdict === "blocked").length, 4);
+    assert.equal(a.perDay.at(-1)?.verdict, "unknown");
+    assert.equal(a.verdict, "blocked", "已知禁行应压过未知");
+    assert.ok(
+      a.reasons.some((x) => x.includes("未知")),
+      "未知的那几天仍要如实说明，不能假装都核实过",
+    );
+  });
+
+  it("整段都没有已知状态时才判「无法判断」", () => {
+    const r = availRoute("av-all-unknown", null);
+    assert.equal(availabilityFor(r, "2026-10-20", 3).verdict, "unknown");
+  });
+
   it("会说明被覆盖了几天、从哪天起", () => {
     const r = availRoute("av-count", "open", [dates("2026-10-22", "2026-10-23", "blocked")]);
     const a = availabilityFor(r, "2026-10-20", 5);

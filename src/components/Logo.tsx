@@ -34,9 +34,14 @@ interface Props {
   /** 是否包在 Link 里回到首页。顶栏里要，落地页首屏不要 */
   href?: string | null;
   className?: string;
+  /**
+   * 链接的无障碍名称。默认只有品牌名（语言中性）；
+   * 顶栏传「hikeer 首页 / hikeer home」，屏幕阅读器才知道这是回首页。
+   */
+  label?: string;
 }
 
-export function Logo({ size = "sm", href = "/", className }: Props) {
+export function Logo({ size = "sm", href = "/", className, label = "hikeer" }: Props) {
   const h = SIZES[size];
   const w = Math.round(h * RATIO);
 
@@ -56,7 +61,7 @@ export function Logo({ size = "sm", href = "/", className }: Props) {
   if (!href) return img;
 
   return (
-    <Link href={href} aria-label="hikeer 首页" className="inline-flex shrink-0 items-center">
+    <Link href={href} aria-label={label} className="inline-flex shrink-0 items-center">
       {img}
     </Link>
   );

@@ -1,4 +1,7 @@
+import { mapColors } from "@/lib/palette";
 import type { Waypoint } from "@/lib/schema";
+import { copy, pickCopy } from "@/i18n/copy";
+import type { Locale } from "@/i18n/config";
 
 /**
  * 地形剖面图
@@ -27,7 +30,56 @@ interface Props {
    * 所以沿它采样出来的剖面要明确标注"未必等于实际徒步路径"。
    */
   quality?: "official_gis" | "osm_relation" | "osm_routed" | "osm_waypoints" | "none";
+  locale: Locale;
 }
+
+const COPY = copy({
+  zh: {
+    ariaSpark: "地形剖面，最高 {hi} 米，最低 {lo} 米",
+    ariaFull: "地形剖面",
+    sampled: "沿轨迹 {n} 点地形采样（Copernicus DEM），最高 {hi}m、最低 {lo}m。",
+    official: "这是**官方开放数据**里的测绘轨迹（带官方逐段里程），可信度高于 OSM。",
+    relation: "这是实测轨迹沿线的真实地形。",
+    routedA: "几何是沿 OSM 实测山径求解的路径，地形采样据此而来；",
+    routedB: '"走哪条山径"是求解结果',
+    routedC: "，实际路线可能包含未测绘的野径段，里程与爬升以你的实际轨迹为准。",
+    waypointsA: " 注意：轨迹是点位之间的直线连线，不是实际路径",
+    waypointsB:
+      '—— 丘陵地段两者接近，但绕过山脊的弯道会被"拉直"，剖面会偏高。它反映的是这一带的地形量级，不等于当日真实爬升。',
+    terrainNote: " 这是地形高程，与手填营地海拔可能有几十米出入。",
+    noTerrain: "暂无地形数据",
+    noTerrainBody: "既没有 DEM 采样，也没有逐日海拔",
+    dailyAria: "逐日海拔剖面",
+    dailyLabel: "逐日海拔（非地形采样）",
+    dailyNote:
+      "这条线还没有 DEM 地形采样，上图按逐日营地 / 当日最高点绘制 —— 看起来会比真实地形平整。",
+    dayShort: "D{n}",
+  },
+  en: {
+    ariaSpark: "Terrain profile, high {hi} m, low {lo} m",
+    ariaFull: "Terrain profile",
+    sampled:
+      "Terrain sampled at {n} points along the track (Copernicus DEM), high {hi} m, low {lo} m.",
+    official:
+      "This is a surveyed track from **official open data** (with official segment distances), more trustworthy than OSM.",
+    relation: "This is the real terrain along a surveyed track.",
+    routedA: "Geometry is a path solved along surveyed OSM trails, and the terrain sampling follows it; ",
+    routedB: "which trail gets taken is a solver result",
+    routedC:
+      ", so the real route may include unsurveyed sections. Use your own track for distance and ascent.",
+    waypointsA: " Note: the track is straight lines between waypoints, not a real path",
+    waypointsB:
+      ' — close on rolling ground, but switchbacks around ridges get "straightened", so the profile reads high. It reflects the terrain here, not your actual climbing.',
+    terrainNote: " This is terrain elevation; hand-entered camp elevations may differ by tens of metres.",
+    noTerrain: "No terrain data",
+    noTerrainBody: "No DEM samples and no day-by-day elevations",
+    dailyAria: "Day-by-day elevation profile",
+    dailyLabel: "Day-by-day elevations (not terrain-sampled)",
+    dailyNote:
+      "This route has no DEM terrain sampling yet; the chart above uses camp and daily high points, so it looks flatter than the real terrain.",
+    dayShort: "D{n}",
+  },
+});
 
 const SPARK = { w: 320, h: 64, padY: 6 };
 const FULL = { w: 620, h: 190, padTop: 26, padRight: 14, padBottom: 26, padLeft: 40 };
@@ -39,12 +91,14 @@ export function ElevationChart({
   variant = "spark",
   className,
   quality,
+  locale,
 }: Props) {
+  const t = pickCopy(locale, COPY);
   const hasDem = elevation.length >= 8;
 
   /* ── 兜底：用逐日数据画阶梯线，并标注这不是地形采样 ── */
   if (!hasDem) {
-    return <DailyFallback days={dailyFallback} variant={variant} className={className} />;
+    return <DailyFallback days={dailyFallback} variant={variant} className={className} locale={locale} />;
   }
 
   const alts = elevation.map((e) => e.altM);
@@ -69,7 +123,7 @@ export function ElevationChart({
         preserveAspectRatio="none"
         className={`h-16 w-full ${className ?? ""}`}
         role="img"
-        aria-label={`地形剖面，最高 ${hi} 米，最低 ${lo} 米`}
+        aria-label={t("ariaSpark", { hi, lo })}
       >
         <path d={area} fill="var(--color-alt-fill)" />
         <path
@@ -118,7 +172,7 @@ export function ElevationChart({
 
   return (
     <div className={className}>
-      <svg viewBox={`0 0 ${w} ${h}`} className="w-full" role="img" aria-label="地形剖面">
+      <svg viewBox={`0 0 ${w} ${h}`} className="w-full" role="img" aria-label={t("ariaFull")}>
         {/* 网格与海拔刻度 */}
         {ticks.map((v) => (
           <g key={v}>
@@ -127,7 +181,7 @@ export function ElevationChart({
               x={padLeft - 6}
               y={y(v) + 3.5}
               textAnchor="end"
-              fontSize={9}
+              fontSize={11}
               fill="var(--color-ink-faint)"
               fontFamily="var(--font-mono)"
             >
@@ -145,7 +199,7 @@ export function ElevationChart({
           x={x(elevation[peakIdx].km)}
           y={y(hi) - 8}
           textAnchor="middle"
-          fontSize={10}
+          fontSize={11}
           fontWeight={600}
           fill="var(--color-brand)"
           fontFamily="var(--font-mono)"
@@ -161,7 +215,7 @@ export function ElevationChart({
             x={x(v)}
             y={h - padBottom + 14}
             textAnchor={v === 0 ? "start" : "middle"}
-            fontSize={9}
+            fontSize={11}
             fill="var(--color-ink-faint)"
             fontFamily="var(--font-mono)"
           >
@@ -172,7 +226,7 @@ export function ElevationChart({
 
       {/* 点位表：在下面用文字列出，比在图上堆标签清楚 */}
       {waypoints.filter(inRange).length > 0 && (
-        <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-ink-faint">
+        <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-ann text-ink-faint">
           {waypoints
             .filter(inRange)
             .slice(0, 8)
@@ -182,7 +236,13 @@ export function ElevationChart({
                   className="inline-block h-1.5 w-1.5 rounded-full"
                   style={{
                     background:
-                      w.kind === "summit" ? "#c0392b" : w.kind === "pass" ? "#c2620a" : w.kind === "camp" ? "#7a5c1e" : "#2f6fed",
+                      w.kind === "summit"
+                        ? mapColors.summit
+                        : w.kind === "pass"
+                          ? mapColors.pass
+                          : w.kind === "camp"
+                            ? mapColors.camp
+                            : mapColors.other,
                   }}
                 />
                 {w.name}
@@ -194,29 +254,25 @@ export function ElevationChart({
         </div>
       )}
 
-      <p className="mt-2 text-[11px] leading-relaxed text-ink-faint">
-        沿轨迹 {elevation.length} 点地形采样（Copernicus DEM），最高 {hi}m、最低 {lo}m。
+      <p className="mt-2 text-ann text-ink-faint">
+        {t("sampled", { n: elevation.length, hi, lo })}
         {quality === "official_gis" ? (
-          "这是**官方开放数据**里的测绘轨迹（带官方逐段里程），可信度高于 OSM。"
+          t("official")
         ) : quality === "osm_relation" ? (
-          "这是实测轨迹沿线的真实地形。"
+          t("relation")
         ) : quality === "osm_routed" ? (
           <>
-            {" "}
-            几何是沿 OSM 实测山径求解的路径，地形采样据此而来；
-            <span className="text-warn">但"走哪条山径"是求解结果</span>
-            ，实际路线可能包含未测绘的野径段，里程与爬升以你的实际轨迹为准。
+            {t("routedA")}
+            <span className="text-warn-ink">{t("routedB")}</span>
+            {t("routedC")}
           </>
         ) : quality === "osm_waypoints" ? (
           <>
-            <span className="text-warn">
-              {" "}
-              注意：轨迹是点位之间的直线连线，不是实际路径
-            </span>
-            —— 丘陵地段两者接近，但绕过山脊的弯道会被"拉直"，剖面会偏高。它反映的是这一带的地形量级，不等于当日真实爬升。
+            <span className="text-warn-ink">{t("waypointsA")}</span>
+            {t("waypointsB")}
           </>
         ) : (
-          " 这是地形高程，与手填营地海拔可能有几十米出入。"
+          t("terrainNote")
         )}
       </p>
     </div>
@@ -229,22 +285,25 @@ function DailyFallback({
   days,
   variant,
   className,
+  locale,
 }: {
   days: Props["dailyFallback"];
   variant: "spark" | "full";
   className?: string;
+  locale: Locale;
 }) {
+  const t = pickCopy(locale, COPY);
   const pts = (days ?? []).filter((d) => d.campAltM !== null || d.maxAltM !== null);
   if (pts.length < 2) {
     return (
       variant === "spark" ? (
         <div className={`flex h-16 w-full items-center justify-center rounded-md border border-dashed border-line ${className ?? ""}`}>
-          <span className="text-[11px] text-ink-faint">暂无地形数据</span>
+          <span className="text-ann text-ink-faint">{t("noTerrain")}</span>
         </div>
       ) : (
         <div className={`flex h-40 w-full flex-col items-center justify-center gap-1 rounded-lg border border-dashed border-line ${className ?? ""}`}>
-          <span className="text-sm text-ink-soft">暂无地形数据</span>
-          <span className="text-xs text-ink-faint">既没有 DEM 采样，也没有逐日海拔</span>
+          <span className="text-sub text-ink-soft">{t("noTerrain")}</span>
+          <span className="text-aux text-ink-faint">{t("noTerrainBody")}</span>
         </div>
       )
     );
@@ -293,9 +352,9 @@ function DailyFallback({
 
   return (
     <div className={className}>
-      <svg viewBox={`0 0 ${w} ${h}`} className="w-full" role="img" aria-label="逐日海拔剖面">
-        <text x={padLeft} y={14} fontSize={10} fill="var(--color-ink-faint)">
-          逐日海拔（非地形采样）
+      <svg viewBox={`0 0 ${w} ${h}`} className="w-full" role="img" aria-label={t("dailyAria")}>
+        <text x={padLeft} y={14} fontSize={11} fill="var(--color-ink-faint)">
+          {t("dailyLabel")}
         </text>
         <path d={`${line} L${w - padLeft},${h} L${padLeft},${h} Z`} fill="var(--color-alt-fill)" />
         <path d={line} fill="none" stroke="var(--color-alt)" strokeWidth={1.6} strokeLinejoin="round" />
@@ -305,16 +364,14 @@ function DailyFallback({
             x={padLeft + i * stepX}
             y={h - 4}
             textAnchor="middle"
-            fontSize={9}
+            fontSize={11}
             fill="var(--color-ink-faint)"
           >
-            D{d.day}
+            {t("dayShort", { n: d.day })}
           </text>
         ))}
       </svg>
-      <p className="mt-2 text-[11px] leading-relaxed text-ink-faint">
-        这条线还没有 DEM 地形采样，上图按逐日营地 / 当日最高点绘制 —— 看起来会比真实地形平整。
-      </p>
+      <p className="mt-2 text-ann text-ink-faint">{t("dailyNote")}</p>
     </div>
   );
 }

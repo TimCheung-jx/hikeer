@@ -3458,7 +3458,7 @@
   },
   "access": {
     "nearestCity": "Sarajevo（波黑，线路中枢）/ Ljubljana（北端）/ Tirana（南端）",
-    "nearestAirport": "Sarajevo（SJJ）；Ljubljana（LJU）；Tirana（TIA）",
+    "nearestAirport": "Sarajevo (SJJ); Ljubljana (LJU); Tirana (TIA)",
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
@@ -3616,7 +3616,7 @@
       {
         "title": "Via Dinarica — 官网首页",
         "url": "https://www.via-dinarica.org/",
-        "site": "via-dinarica.org（Via Dinarica Alliance）",
+        "site": "via-dinarica.org (Via Dinarica Alliance)",
         "type": "景区/管理方",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -3624,7 +3624,7 @@
       {
         "title": "The Via Dinarica — 官方介绍",
         "url": "https://www.via-dinarica.org/via-dinarica-alliance/the-via-dinarica/",
-        "site": "via-dinarica.org（Via Dinarica Alliance）",
+        "site": "via-dinarica.org (Via Dinarica Alliance)",
         "type": "景区/管理方",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -3632,7 +3632,7 @@
       {
         "title": "Via Dinarica — Countries",
         "url": "https://www.via-dinarica.org/countries/",
-        "site": "via-dinarica.org（Via Dinarica Alliance）",
+        "site": "via-dinarica.org (Via Dinarica Alliance)",
         "type": "景区/管理方",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -3640,7 +3640,7 @@
       {
         "title": "Via Dinarica — 官方行程/商业段",
         "url": "https://www.via-dinarica.org/tours/",
-        "site": "via-dinarica.org（Via Dinarica Alliance）",
+        "site": "via-dinarica.org (Via Dinarica Alliance)",
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"

@@ -2127,7 +2127,7 @@
   },
   "access": {
     "nearestCity": "Gondar",
-    "nearestAirport": "Gonder/Atse Tewodros Airport（GDQ）",
+    "nearestAirport": "Gonder/Atse Tewodros Airport (GDQ)",
     "driveHoursFromCity": 3,
     "selfDriveOk": false,
     "charterNeeded": true,
@@ -2201,7 +2201,7 @@
       "Chenek→Debark 公路（车辆可直达）",
       "Sankaber→Debark 公路（约 1 h 车程）"
     ],
-    "nearestHospital": "Gondar：University of Gondar Comprehensive Specialized Hospital",
+    "nearestHospital": "Gondar: University of Gondar Comprehensive Specialized Hospital",
     "rescueNote": "无直升机救援；最近医院 Gondar（3–4 h 车程）。scout 携步枪防狮尾狒/豹，但主要风险是高反与失温。 高原反应（3,900 m）、夜间低温与崖缘坠落是主要风险；勿单独离开 scout。",
     "satelliteRequired": true,
     "signalCoverage": "Sankaber 有微弱信号，Geech 以上基本无信号。"

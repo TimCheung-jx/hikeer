@@ -673,7 +673,7 @@
   },
   "access": {
     "nearestCity": "Mendoza",
-    "nearestAirport": "Aeropuerto Internacional El Plumerillo（MDZ）",
+    "nearestAirport": "Aeropuerto Internacional El Plumerillo (MDZ)",
     "driveHoursFromCity": 3,
     "selfDriveOk": true,
     "charterNeeded": false,
@@ -737,7 +737,7 @@
       "原路返回 Horcones（24.5 km）",
       "Plaza de Mulas 医疗站评估后直升机后撤（保险覆盖）"
     ],
-    "nearestHospital": "Mendoza：Hospital Central",
+    "nearestHospital": "Mendoza: Hospital Central",
     "rescueNote": "Plaza de Mulas 有公园医疗站与直升机坪；后送需保险授权，最近医院门多萨（3 h 车程）。 主要风险为高反、脱水与 Horcones 谷强风；不要在大本营过夜后直接冲顶。",
     "satelliteRequired": false,
     "signalCoverage": "Horcones 入口有信号，Confluencia 断续，Plaza de Mulas 无。"

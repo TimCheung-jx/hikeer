@@ -2819,7 +2819,7 @@
   },
   "access": {
     "nearestCity": "Cusco",
-    "nearestAirport": "Aeropuerto Internacional Alejandro Velasco Astete（CUZ）",
+    "nearestAirport": "Aeropuerto Internacional Alejandro Velasco Astete (CUZ)",
     "driveHoursFromCity": 4,
     "selfDriveOk": true,
     "charterNeeded": false,
@@ -2922,7 +2922,7 @@
       "Phinaya→Sicuani 公路（约 2 h）",
       "原路返回 Tinki（约 1 天）"
     ],
-    "nearestHospital": "Cusco：Hospital Regional de Cusco",
+    "nearestHospital": "Cusco: Hospital Regional de Cusco",
     "rescueNote": "无直升机常态救援；Phinaya/Pacchanta 可叫车下撤，最近医院在 Cusco（3–4 h）。 最高点 5,190 m 且第 3 天即达，高反风险高；午后雷暴常见，建议 6 点前出发。",
     "satelliteRequired": false,
     "signalCoverage": "Phinaya、Pacchanta 有信号，Palomani 与 Ccampa 垭口无信号。"

@@ -15,7 +15,14 @@
  *   ① 界面上标明这一点；
  *   ② 归不进任何关键词的一律放进"建议"，不放进"必需" ——
  *      把可带可不带的东西说成"必需"，会让人对清单失去信任。
+ *
+ * 注：本文件带 `i18n-allow-bilingual` 标记 —— `SAFETY_KEYWORDS` 是**匹配中文
+ * 数据**的关键词表（不是界面文案），`check-ui-i18n` 的规则会把它误判成漏翻；
+ * 界面文案仍然走下面的 `GEAR_COPY`。
  */
+
+import { copy, pickCopy } from "@/i18n/copy";
+import type { Locale } from "@/i18n/config";
 
 export type GearLevel = "safety" | "recommended";
 
@@ -59,7 +66,31 @@ export function classifyGear(items: string[]): GearItem[] {
   });
 }
 
-export const GEAR_LEVEL_META: Record<GearLevel, { title: string; hint: string }> = {
-  safety: { title: "核心安全装备", hint: "不带会有实际风险" },
-  recommended: { title: "辅助与消耗品", hint: "影响舒适度与效率" },
-};
+/**
+ * 分级标题与说明。文案跟着语言走 —— 这两个标题会出现在界面和「复制清单」的
+ * 纯文本里，英文页复制出来也得是英文。
+ */
+const GEAR_COPY = copy({
+  zh: {
+    safetyTitle: "核心安全装备",
+    safetyHint: "不带会有实际风险",
+    recommendedTitle: "辅助与消耗品",
+    recommendedHint: "影响舒适度与效率",
+  },
+  en: {
+    safetyTitle: "Core safety gear",
+    safetyHint: "Leaving it behind carries real risk",
+    recommendedTitle: "Support gear & consumables",
+    recommendedHint: "Affects comfort and efficiency",
+  },
+});
+
+export function gearLevelMeta(
+  level: GearLevel,
+  locale: Locale,
+): { title: string; hint: string } {
+  const t = pickCopy(locale, GEAR_COPY);
+  return level === "safety"
+    ? { title: t("safetyTitle"), hint: t("safetyHint") }
+    : { title: t("recommendedTitle"), hint: t("recommendedHint") };
+}

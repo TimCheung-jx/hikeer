@@ -36,7 +36,7 @@
       "distanceKm": 4,
       "ascentM": null,
       "campName": "Surveyors Cove",
-      "note": "Denmans Cove→Surveyors，1.5–2 h"
+      "note": "Denmans Cove→Surveyors, 1.5–2 h"
     },
     {
       "day": 2,
@@ -2644,7 +2644,7 @@
   },
   "access": {
     "nearestCity": "Hobart",
-    "nearestAirport": "Hobart International Airport（HBA）",
+    "nearestAirport": "Hobart International Airport (HBA)",
     "driveHoursFromCity": 1.5,
     "selfDriveOk": true,
     "charterNeeded": false,
@@ -2724,7 +2724,7 @@
       "Retakunna→Cape Pillar 岔路返回山屋",
       "山屋应急无线电联系 Parks 护林员"
     ],
-    "nearestHospital": "Hobart：Royal Hobart Hospital",
+    "nearestHospital": "Hobart: Royal Hobart Hospital",
     "rescueNote": "Parks 护林员驻山屋，紧急情况用山屋无线电；海崖段直升机或船后送，最近医院 Hobart（1.5–2 h）。 主要风险为暴露海崖的强风、湿滑木栈道与失温；Cape Pillar/The Blade 段勿靠近无护栏崖边。",
     "satelliteRequired": false,
     "signalCoverage": "大部分路段无手机信号；Cape Hauy、Fortescue Bay 与 Port Arthur 断续有信号。"

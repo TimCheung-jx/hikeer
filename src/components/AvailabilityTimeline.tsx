@@ -1,4 +1,7 @@
-import { availabilityFor, verdictOnDate, VERDICT_HEX, VERDICT_META } from "@/lib/availability";
+import { intlLocale, type Locale } from "@/i18n/config";
+import { copy, pickCopy } from "@/i18n/copy";
+import { availabilityFor, verdictOnDate, verdictMeta, VERDICT_HEX } from "@/lib/availability";
+import { palette, withAlpha } from "@/lib/palette";
 import type { Route } from "@/lib/schema";
 
 /**
@@ -15,14 +18,43 @@ import type { Route } from "@/lib/schema";
  * 同一个日期在三个地方给出不同颜色，是这类功能最丢人的 bug。
  */
 
+const COPY = copy({
+  zh: {
+    monthLabel: "{m} 月",
+    trip: "你的行程",
+    noteBase: "每格一天，鼠标悬停可看当天依据。",
+    noteNoWindows:
+      "这条线没有结构化的时段数据，整条轴只反映准入性质，不代表按日核实的结论。",
+    noteWithWindows:
+      "共 {n} 条时段约束参与判定。「无法判断」不等于「可以进」——它表示相关记录已过期或缺失。",
+  },
+  en: {
+    monthLabel: "{m}",
+    trip: "Your trip",
+    noteBase: "One cell per day; hover to see what that day is based on.",
+    noteNoWindows:
+      "This route has no structured season data, so the axis only reflects the nature of its access rules — it is not a day-by-day verified verdict.",
+    noteWithWindows:
+      "{n} season constraints feed this check. “Cannot determine” does not mean “open” — it means the relevant records are outdated or missing.",
+  },
+});
+
 interface Props {
   route: Route;
   /** 用户的出发日，用于在时间轴上标出行程 */
   startISO: string | null;
   days: number;
+  /** 月份标签/图例/说明按语言走；调用方（页面）从 params.locale 取 */
+  locale: Locale;
 }
 
-const MONTH_LABEL = (m: number) => `${m} 月`;
+/** 月份短名：zh-CN → "6月"，en-US → "Jun" */
+function monthTag(m: number, locale: Locale): string {
+  return new Intl.DateTimeFormat(intlLocale(locale), {
+    month: "short",
+    timeZone: "UTC",
+  }).format(new Date(Date.UTC(2024, m - 1, 1)));
+}
 
 function pad2(n: number): string {
   return n < 10 ? `0${n}` : String(n);
@@ -49,7 +81,8 @@ function enumerateMonths(fromISO: string, n: number) {
   return out;
 }
 
-export function AvailabilityTimeline({ route, startISO, days }: Props) {
+export function AvailabilityTimeline({ route, startISO, days, locale }: Props) {
+  const t = pickCopy(locale, COPY);
   const base = startISO ?? new Date().toISOString().slice(0, 10);
   // 从出发日所在的「上一个月」开始，给一点来龙去脉；共 12 个月
   const anchorY = Number(base.slice(0, 4));
@@ -57,14 +90,14 @@ export function AvailabilityTimeline({ route, startISO, days }: Props) {
   const firstMonth = anchorM === 1 ? { y: anchorY - 1, m: 12 } : { y: anchorY, m: anchorM - 1 };
   const months = enumerateMonths(`${firstMonth.y}-${pad2(firstMonth.m)}-01`, 12);
 
-  const trip = startISO ? availabilityFor(route, startISO, days) : null;
+  const trip = startISO ? availabilityFor(route, startISO, days, locale) : null;
   const tripDates = new Set(trip?.perDay.map((d) => d.date) ?? []);
 
   const verdictCache = new Map<string, ReturnType<typeof verdictOnDate>>();
   const verdictAt = (iso: string) => {
     let v = verdictCache.get(iso);
     if (!v) {
-      v = verdictOnDate(route, iso);
+      v = verdictOnDate(route, iso, locale);
       verdictCache.set(iso, v);
     }
     return v;
@@ -75,14 +108,16 @@ export function AvailabilityTimeline({ route, startISO, days }: Props) {
       <div className="space-y-[3px]">
         {months.map((mo) => (
           <div key={mo.key} className="flex items-center gap-2">
-            <span className="w-10 shrink-0 font-mono text-[10px] tabular-nums text-ink-faint">
+            <span className="w-10 shrink-0 font-mono text-ann tabular-nums text-ink-faint">
               {mo.month === 1 || mo === months[0] ? `${String(mo.year).slice(2)}·` : ""}
-              {MONTH_LABEL(mo.month)}
+              {locale === "zh"
+                ? t("monthLabel", { m: String(mo.month) })
+                : monthTag(mo.month, locale)}
             </span>
             <div className="flex flex-1 gap-[1px]">
               {mo.days.map((iso) => {
                 const v = verdictAt(iso);
-                const meta = VERDICT_META[v.verdict];
+                const meta = verdictMeta(v.verdict, locale);
                 const inTrip = tripDates.has(iso);
                 const title =
                   `${iso} · ${meta.label}` +
@@ -94,7 +129,9 @@ export function AvailabilityTimeline({ route, startISO, days }: Props) {
                     className="h-3 flex-1 rounded-[2px]"
                     style={{
                       background: VERDICT_HEX[meta.tone],
-                      boxShadow: inTrip ? "inset 0 0 0 1.5px rgba(28,28,26,0.85)" : undefined,
+                      boxShadow: inTrip
+                        ? `inset 0 0 0 1.5px ${withAlpha(palette.ink, 0.85)}`
+                        : undefined,
                     }}
                     title={title}
                   />
@@ -106,29 +143,29 @@ export function AvailabilityTimeline({ route, startISO, days }: Props) {
       </div>
 
       {/* 图例 */}
-      <div className="mt-3 flex flex-wrap items-center gap-x-3.5 gap-y-1 text-[10.5px] text-ink-faint">
+      <div className="mt-3 flex flex-wrap items-center gap-x-3.5 gap-y-1 text-ann text-ink-faint">
         {(["open", "advisory", "restricted", "blocked", "unknown"] as const).map((k) => (
           <span key={k} className="inline-flex items-center gap-1.5">
             <span
               className="inline-block h-2.5 w-2.5 rounded-[2px]"
-              style={{ background: VERDICT_HEX[VERDICT_META[k].tone] }}
+              style={{ background: VERDICT_HEX[verdictMeta(k, locale).tone] }}
             />
-            {VERDICT_META[k].label}
+            {verdictMeta(k, locale).label}
           </span>
         ))}
         {trip && (
           <span className="inline-flex items-center gap-1.5">
             <span className="inline-block h-2.5 w-2.5 rounded-[2px] bg-ink" />
-            你的行程
+            {t("trip")}
           </span>
         )}
       </div>
 
-      <p className="mt-2 text-[11px] leading-relaxed text-ink-faint">
-        每格一天，鼠标悬停可看当天依据。
+      <p className="mt-2 text-ann text-ink-faint">
+        {t("noteBase")}
         {route.windows.length === 0
-          ? "这条线没有结构化的时段数据，整条轴只反映准入性质，不代表按日核实的结论。"
-          : `共 ${route.windows.length} 条时段约束参与判定。「无法判断」不等于「可以进」——它表示相关记录已过期或缺失。`}
+          ? t("noteNoWindows")
+          : t("noteWithWindows", { n: String(route.windows.length) })}
       </p>
     </div>
   );

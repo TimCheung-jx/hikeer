@@ -34,6 +34,9 @@
  * 也不能让一张结构不明的图带着未知的元数据进库。
  */
 
+import { DEFAULT_LOCALE, type Locale } from "@/i18n/config";
+
+import { message, messageFor, type MessageSpec } from "./messages";
 import { PHOTO_EXT, type PhotoMime } from "./schema";
 
 export type StripResult =
@@ -90,19 +93,19 @@ export function isHeic(buf: Buffer): boolean {
  * （YCCK/CMYK 的图丢了它会解错色），两者都不含 GPS。
  * 其余 APP1..APP13、APP15 与 COM 全部丢弃。
  */
-function stripJpeg(buf: Buffer): { buf: Buffer; removed: string[] } | { error: string } {
+function stripJpeg(buf: Buffer): { buf: Buffer; removed: string[] } | { error: MessageSpec } {
   const out: Buffer[] = [buf.subarray(0, 2)];
   const removed: string[] = [];
   let i = 2;
 
   // EOI 之后（有些相机追加缩略图或第二个图）一律丢弃。
   while (i < buf.length) {
-    if (buf[i] !== 0xff) return { error: `JPEG 结构异常：偏移 ${i} 处不是 marker` };
+    if (buf[i] !== 0xff) return { error: { key: "jpegBadMarker", vars: { offset: i } } };
 
     // 允许 0xFF 填充字节
     let j = i;
     while (j < buf.length && buf[j] === 0xff) j++;
-    if (j >= buf.length) return { error: "JPEG 在 marker 处意外结束" };
+    if (j >= buf.length) return { error: { key: "jpegMarkerEnded" } };
     const marker = buf[j];
 
     // 独立 marker，没有长度字段（TEM / RSTn）
@@ -126,11 +129,11 @@ function stripJpeg(buf: Buffer): { buf: Buffer; removed: string[] } | { error: s
       break;
     }
 
-    if (j + 3 > buf.length) return { error: "JPEG 段长度字段被截断" };
+    if (j + 3 > buf.length) return { error: { key: "jpegLengthTruncated" } };
     const len = buf.readUInt16BE(j + 1);
-    if (len < 2) return { error: `JPEG 段长度非法（${len}）` };
+    if (len < 2) return { error: { key: "jpegBadLength", vars: { len } } };
     const segEnd = j + 1 + len;
-    if (segEnd > buf.length) return { error: "JPEG 段超出文件末尾" };
+    if (segEnd > buf.length) return { error: { key: "jpegSegmentPastEof" } };
 
     const isApp = marker >= 0xe0 && marker <= 0xef;
     const drop = (isApp && marker !== 0xe0 && marker !== 0xee) || marker === 0xfe;
@@ -144,7 +147,7 @@ function stripJpeg(buf: Buffer): { buf: Buffer; removed: string[] } | { error: s
 
   // 必须见到 SOS，否则不是一张可解码的图
   if (!out.some((b) => b.length > 1 && b[0] === 0xff && b[1] === 0xda)) {
-    return { error: "JPEG 缺少图像数据段（SOS）" };
+    return { error: { key: "jpegNoSos" } };
   }
   return { buf: Buffer.concat(out), removed };
 }
@@ -154,7 +157,7 @@ function stripJpeg(buf: Buffer): { buf: Buffer; removed: string[] } | { error: s
 /** 只丢辅助块（首字母小写 = ancillary），关键块一个都不动。 */
 const PNG_DROP = new Set(["eXIf", "tEXt", "iTXt", "zTXt"]);
 
-function stripPng(buf: Buffer): { buf: Buffer; removed: string[] } | { error: string } {
+function stripPng(buf: Buffer): { buf: Buffer; removed: string[] } | { error: MessageSpec } {
   const out: Buffer[] = [buf.subarray(0, 8)];
   const removed: string[] = [];
   let i = 8;
@@ -166,7 +169,7 @@ function stripPng(buf: Buffer): { buf: Buffer; removed: string[] } | { error: st
     const total = 12 + len;
     // 长度字段是攻击面：一个 0xFFFFFFFF 就能让分配炸掉
     if (len > buf.length || i + total > buf.length) {
-      return { error: `PNG 块 "${type}" 长度超出文件` };
+      return { error: { key: "pngChunkPastEof", vars: { type } } };
     }
     if (type === "IHDR") sawIhdr = true;
 
@@ -179,13 +182,13 @@ function stripPng(buf: Buffer): { buf: Buffer; removed: string[] } | { error: st
     if (type === "IEND") break;
   }
 
-  if (!sawIhdr) return { error: "PNG 缺少 IHDR" };
+  if (!sawIhdr) return { error: { key: "pngNoIhdr" } };
   return { buf: Buffer.concat(out), removed };
 }
 
 /* ────────────────────────  WebP  ──────────────────────── */
 
-function stripWebp(buf: Buffer): { buf: Buffer; removed: string[] } | { error: string } {
+function stripWebp(buf: Buffer): { buf: Buffer; removed: string[] } | { error: MessageSpec } {
   const chunks: Buffer[] = [];
   const removed: string[] = [];
   let i = 12;
@@ -194,7 +197,7 @@ function stripWebp(buf: Buffer): { buf: Buffer; removed: string[] } | { error: s
     const fourcc = buf.toString("latin1", i, i + 4);
     const size = buf.readUInt32LE(i + 4);
     const end = i + 8 + size;
-    if (end > buf.length) return { error: `WebP 块 "${fourcc}" 长度超出文件` };
+    if (end > buf.length) return { error: { key: "webpChunkPastEof", vars: { fourcc } } };
 
     if (fourcc === "EXIF" || fourcc === "XMP ") {
       removed.push(fourcc.trim());
@@ -205,7 +208,7 @@ function stripWebp(buf: Buffer): { buf: Buffer; removed: string[] } | { error: s
     i = end + (size % 2);
   }
 
-  if (chunks.length === 0) return { error: "WebP 没有任何有效块" };
+  if (chunks.length === 0) return { error: { key: "webpNoChunks" } };
 
   // RIFF 头部的长度字段必须跟着改，否则文件损坏
   const body = Buffer.concat(chunks);
@@ -223,38 +226,45 @@ export interface StripOptions {
   maxBytes: number;
 }
 
-export function stripMetadata(buf: Buffer, opts: StripOptions): StripResult {
-  if (buf.length === 0) return { ok: false, reason: "空文件" };
+export function stripMetadata(
+  buf: Buffer,
+  opts: StripOptions,
+  locale: Locale = DEFAULT_LOCALE,
+): StripResult {
+  if (buf.length === 0) return { ok: false, reason: message(locale, "photoEmpty") };
   if (buf.length > opts.maxBytes) {
     const mb = (opts.maxBytes / 1024 / 1024).toFixed(0);
-    return { ok: false, reason: `图片超过 ${mb}MB 上限，请压缩后再传` };
+    return { ok: false, reason: message(locale, "photoTooLarge", { mb }) };
   }
 
   if (isHeic(buf)) {
     return {
       ok: false,
-      reason:
-        "不支持 HEIC。iPhone 请在「设置 → 相机 → 格式」选「兼容性最佳」，" +
-        "或直接把照片截图后上传 —— 我们无法可靠地剥离 HEIC 里的位置信息，所以宁可拒收。",
+      reason: message(locale, "photoHeicUnsupported"),
     };
   }
 
   const mime = sniffMime(buf);
-  if (!mime) return { ok: false, reason: "只支持 JPEG / PNG / WebP" };
+  if (!mime) return { ok: false, reason: message(locale, "photoUnsupportedMime") };
 
   // 确认没丢掉图像本身：剥离后重新嗅探一次，类型必须不变
   const result =
     mime === "image/jpeg" ? stripJpeg(buf) : mime === "image/png" ? stripPng(buf) : stripWebp(buf);
 
-  if ("error" in result) return { ok: false, reason: `图片解析失败：${result.error}` };
+  if ("error" in result) {
+    return {
+      ok: false,
+      reason: message(locale, "photoParseFailed", { detail: messageFor(locale, result.error) }),
+    };
+  }
 
   const again = sniffMime(result.buf);
   if (again !== mime) {
-    return { ok: false, reason: "剥离元数据后图片结构损坏，已拒收" };
+    return { ok: false, reason: message(locale, "photoCorruptAfterStrip") };
   }
   // 剥离只会变小，变大说明解析逻辑有问题
   if (result.buf.length > buf.length) {
-    return { ok: false, reason: "内部错误：剥离后体积反而变大" };
+    return { ok: false, reason: message(locale, "photoGrewAfterStrip") };
   }
 
   return { ok: true, buf: result.buf, mime, removed: result.removed };

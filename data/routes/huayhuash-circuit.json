@@ -655,7 +655,7 @@
   },
   "access": {
     "nearestCity": "Huaraz",
-    "nearestAirport": "Aeropuerto Germán Arias Graziani（ATA，Anta/Huaraz）",
+    "nearestAirport": "Aeropuerto Germán Arias Graziani (ATA, Anta/Huaraz)",
     "driveHoursFromCity": 5,
     "selfDriveOk": true,
     "charterNeeded": false,
@@ -776,7 +776,7 @@
       "Huayllapa→Cajatambo 公路（约 3 h）",
       "Matachan→Llámac 公路（约 2 h）"
     ],
-    "nearestHospital": "Huaraz：Hospital Regional Eleazar Guzmán Barrón",
+    "nearestHospital": "Huaraz: Hospital Regional Eleazar Guzmán Barrón",
     "rescueNote": "无常态直升机救援；商业团配卫星电话与骡队下撤，最近医院在 Huaraz（车程 3–5 h）。 主要风险为高原反应、失温与垭口碎石滑坠；午后天气突变常见，建议天亮前出发。",
     "satelliteRequired": false,
     "signalCoverage": "Llámac、Huayllapa 有 3G，垭口与营地基本无信号。"

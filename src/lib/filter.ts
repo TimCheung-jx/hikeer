@@ -16,21 +16,28 @@
  *    否则 SQLite 就退化成一个 JSON 文件读取器，白引入了。
  */
 
+// i18n-allow-bilingual：本文件只保留筛选契约（范围/阈值/月份格式），展示文案在组件层 copy()。
+
+import type { Locale } from "../i18n/config";
 import { REGION_GROUPS, type Confidence, type CrowdLevel, type RegionGroup } from "./schema";
 
 /* ────────────────────────  天数分段  ──────────────────────── */
 
+/**
+ * 只保留区间，**不带展示文案** —— 「3天以内」这类用户可见标签属于界面，
+ * 放在 `ChipBar` 的 copy() 里跟着语言走。这里加 label 会让 lib 变成文案仓库。
+ */
 export const DAY_BUCKETS = {
-  short: { label: "3天以内", min: 1, max: 3 },
-  mid: { label: "4-7天", min: 4, max: 7 },
-  long: { label: "8天以上", min: 8, max: 999 },
+  short: { min: 1, max: 3 },
+  mid: { min: 4, max: 7 },
+  long: { min: 8, max: 999 },
 } as const;
 
 export type DayBucket = keyof typeof DAY_BUCKETS;
 
 export const ALTITUDE_STEPS = {
-  "4000": { label: "海拔 4000+", min: 4000 },
-  "5000": { label: "海拔 5000+", min: 5000 },
+  "4000": { min: 4000 },
+  "5000": { min: 5000 },
 } as const;
 
 export type AltitudeStep = keyof typeof ALTITUDE_STEPS;
@@ -39,11 +46,13 @@ export type AltitudeStep = keyof typeof ALTITUDE_STEPS;
  * 「门槛」chip。前两个是硬门槛（决定能不能去），
  * lightpack 其实是后勤（决定要背多少），但用户心智里都是"这条线对我什么要求"，
  * 所以放同一行。
+ *
+ * 同样只留 key：展示文案（含 hint）在 `ChipBar` 的 copy() 里。
  */
 export const NEED_CHIPS = {
-  guide: { label: "需向导", hint: "强制要求向导或协作" },
-  permit: { label: "需边防证", hint: "需要边防证等许可" },
-  lightpack: { label: "可轻装", hint: "有马帮或客栈，可少背" },
+  guide: {},
+  permit: {},
+  lightpack: {},
 } as const;
 
 export type NeedChip = keyof typeof NEED_CHIPS;
@@ -294,20 +303,49 @@ export function maskToMonths(mask: number): number[] {
   return out;
 }
 
-/** 把月份数组压成「6-10月」这样的展示文本 */
-export function formatMonths(months: number[]): string {
-  if (months.length === 0) return "—";
+/** 英文月份缩写。与 `availability.ts` / `display.ts` 的同类数组保持一致的 BCP 47 习惯。 */
+const MONTHS_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+/** 连续的月份压成区间：[1,2,5,6] → [[1,2],[5,6]] */
+function monthRuns(months: number[]): [number, number][] {
   const sorted = [...months].sort((a, b) => a - b);
-  const runs: string[] = [];
+  const runs: [number, number][] = [];
   let start = sorted[0];
   let prev = sorted[0];
   for (let i = 1; i <= sorted.length; i++) {
     const cur = sorted[i];
     if (cur !== prev + 1) {
-      runs.push(start === prev ? `${start}` : `${start}-${prev}`);
+      runs.push([start, prev]);
       start = cur;
     }
     prev = cur;
   }
-  return `${runs.join(",")}月`;
+  return runs;
+}
+
+/**
+ * 把月份数组压成展示文本。
+ *
+ * zh：`6-10月` / `1,3,5月` —— 与旧 `formatMonths` 完全一致（脚本测试依赖这个格式）。
+ * en：`Jun–Oct` / `Jan, Mar, May`
+ */
+export function monthsLabel(months: number[], locale: Locale): string {
+  if (months.length === 0) return "—";
+  const runs = monthRuns(months);
+  if (locale === "zh") {
+    return `${runs.map(([a, b]) => (a === b ? `${a}` : `${a}-${b}`)).join(",")}月`;
+  }
+  return runs
+    .map(([a, b]) => (a === b ? MONTHS_EN[a - 1] : `${MONTHS_EN[a - 1]}–${MONTHS_EN[b - 1]}`))
+    .join(", ");
+}
+
+/**
+ * @deprecated 用 `monthsLabel(months, locale)`。
+ *
+ * 保留是因为 `scripts/test.ts:215-217` 直接 import 它断言中文格式；
+ * scripts/** 不可改，而 tsconfig 把 scripts 也纳入 tsc。行为与旧实现完全一致。
+ */
+export function formatMonths(months: number[]): string {
+  return monthsLabel(months, "zh");
 }

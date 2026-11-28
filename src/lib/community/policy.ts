@@ -1,3 +1,5 @@
+// i18n-allow-bilingual：档位理由按语言并排写在 REASON_I18N 里（库层不是 copy() 结构）。
+
 /**
  * 可见性策略：照片与报告能公开到什么程度
  * ====================================
@@ -23,6 +25,7 @@
  */
 
 import type { PermitStatus } from "@/lib/schema";
+import type { Locale } from "@/i18n/config";
 import { VISIBILITY_RANK, type Visibility } from "./schema";
 
 export type ContentTier = "open" | "managed" | "restricted";
@@ -40,13 +43,12 @@ export interface TierPolicy {
   reason: string;
 }
 
-const POLICIES: Record<ContentTier, Omit<TierPolicy, "tier">> = {
+const POLICIES: Record<ContentTier, Omit<TierPolicy, "tier" | "reason">> = {
   open: {
     reportDefault: "public",
     reportCeiling: "public",
     photoDefault: "public",
     photoCeiling: "public",
-    reason: "这条线正常开放，实测默认公开（照片仍会剥离位置信息）",
   },
   managed: {
     reportDefault: "public",
@@ -55,14 +57,28 @@ const POLICIES: Record<ContentTier, Omit<TierPolicy, "tier">> = {
     // 一张公开的营地照比一句"我进去了"透露的信息多得多。
     photoDefault: "circle",
     photoCeiling: "circle",
-    reason: "这条线需要手续或报备，照片默认只给同好可见",
   },
   restricted: {
     reportDefault: "circle",
     reportCeiling: "circle",
     photoDefault: "private",
     photoCeiling: "private",
-    reason: "这条线当前不可进入 —— 内容默认不公开，避免留下带坐标的公开记录",
+  },
+};
+
+/** 给用户看的那句解释。档位是事实，这句话负责说明"为什么默认是这个"。 */
+const REASON_I18N: Record<ContentTier, Record<Locale, string>> = {
+  open: {
+    zh: "这条线正常开放，实测默认公开（照片仍会剥离位置信息）",
+    en: "This route is open; field reports default to public (photos still have location data stripped)",
+  },
+  managed: {
+    zh: "这条线需要手续或报备，照片默认只给同好可见",
+    en: "This route needs permits or filing, so photos default to members-only",
+  },
+  restricted: {
+    zh: "这条线当前不可进入 —— 内容默认不公开，避免留下带坐标的公开记录",
+    en: "This route is currently closed to entry — content defaults to non-public so no public record with coordinates is left behind",
   },
 };
 
@@ -88,9 +104,9 @@ export function tierFor(permitStatus: PermitStatus | null): ContentTier {
   }
 }
 
-export function policyFor(permitStatus: PermitStatus | null): TierPolicy {
+export function policyFor(permitStatus: PermitStatus | null, locale: Locale = "zh"): TierPolicy {
   const tier = tierFor(permitStatus);
-  return { tier, ...POLICIES[tier] };
+  return { tier, ...POLICIES[tier], reason: REASON_I18N[tier][locale] };
 }
 
 /** 把用户选的可见性压到上限之内。越权时降级，不报错也不放行。 */

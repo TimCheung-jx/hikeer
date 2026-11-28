@@ -10,7 +10,7 @@
   "location": {
     "regionGroup": "东南亚",
     "province": "Lào Cai",
-    "area": "Sa Pa／Hoàng Liên National Park",
+    "area": "Sa Pa / Hoàng Liên National Park",
     "startPoint": "Trạm Tôn 登山口（Fansipan Trailhead）",
     "endPoint": "Trạm Tôn 登山口（Fansipan Trailhead）"
   },
@@ -2458,7 +2458,7 @@
   },
   "access": {
     "nearestCity": "Sa Pa",
-    "nearestAirport": "Noi Bai 국제공항（Hanoi）",
+    "nearestAirport": "Noi Bai 국제공항 (Hanoi)",
     "driveHoursFromCity": 5,
     "selfDriveOk": false,
     "charterNeeded": true,
@@ -2567,7 +2567,7 @@
         "fetchedAt": "2026-11-22"
       },
       {
-        "title": "Fansipan（Sun World）",
+        "title": "Fansipan (Sun World)",
         "url": "https://sunworld.vn/ko/fansipan",
         "site": "Sun World",
         "type": "景区/管理方",
@@ -2607,7 +2607,7 @@
         "fetchedAt": "2026-11-22"
       },
       {
-        "title": "Sapa（Wikivoyage）",
+        "title": "Sapa (Wikivoyage)",
         "url": "https://en.wikivoyage.org/wiki/Sapa",
         "site": "Wikivoyage",
         "type": "攻略集合站",
@@ -2615,7 +2615,7 @@
         "fetchedAt": "2026-11-22"
       },
       {
-        "title": "Sapa（Lonely Planet）",
+        "title": "Sapa (Lonely Planet)",
         "url": "https://www.lonelyplanet.com/vietnam/northern-vietnam/sapa",
         "site": "Lonely Planet",
         "type": "攻略集合站",
@@ -2623,7 +2623,7 @@
         "fetchedAt": "2026-11-22"
       },
       {
-        "title": "베트남 관광청（Vietnam.travel）",
+        "title": "베트남 관광청 (Vietnam.travel)",
         "url": "https://vietnam.travel/",
         "site": "Vietnam National Authority of Tourism",
         "type": "官方公告",

@@ -3848,7 +3848,7 @@
       },
       {
         "day": 3,
-        "name": "Calder Valley（Hebden Bridge）",
+        "name": "Calder Valley (Hebden Bridge)",
         "altitudeM": null,
         "water": null,
         "condition": "官方分段终点（11 mi）",
@@ -4005,7 +4005,7 @@
   "provenance": {
     "sources": [
       {
-        "title": "Pennine Way National Trail — GOV.UK（Defra/Natural England）",
+        "title": "Pennine Way National Trail — GOV.UK (Defra/Natural England)",
         "url": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/pennine-way-national-trail",
         "site": "gov.uk（英国政府）",
         "type": "官方公告",

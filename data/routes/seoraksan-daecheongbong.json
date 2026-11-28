@@ -10,9 +10,9 @@
   "location": {
     "regionGroup": "韩国",
     "province": "강원특별자치도",
-    "area": "양양군 서면 오색리／속초시",
-    "startPoint": "남설악탐방지원센터（오색탐방지원센터, Osaek）",
-    "endPoint": "남설악탐방지원센터（오색탐방지원센터, Osaek）"
+    "area": "양양군 서면 오색리 / 속초시",
+    "startPoint": "남설악탐방지원센터 (오색탐방지원센터, Osaek)",
+    "endPoint": "남설악탐방지원센터 (오색탐방지원센터, Osaek)"
   },
   "trail": {
     "type": "往返",
@@ -2388,7 +2388,7 @@
         "fetchedAt": "2026-11-22"
       },
       {
-        "title": "설악산에 오르다（속초시 관광）",
+        "title": "설악산에 오르다 (속초시 관광)",
         "url": "https://www.sokcho.go.kr/ct/tour/recommend/theme/seoraksan",
         "site": "속초시",
         "type": "官方公告",

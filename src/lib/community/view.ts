@@ -11,6 +11,7 @@
  */
 
 import type { Route } from "@/lib/schema";
+import type { Locale } from "@/i18n/config";
 import { listComments, listReports } from "./db";
 import type { CommunityDTO, DiffItemDTO, ReportDTO } from "./dto";
 import { communityEnabled, currentAuthor } from "./identity";
@@ -25,8 +26,8 @@ export type { CommunityDTO, CommentDTO, DiffItemDTO, PhotoDTO, ReportDTO } from 
  * `route` 必须由调用方传入（而不是按 id 再查一次）——
  * 对账要用它、可见性档位要用它，多查一次就多一处可能不一致的来源。
  */
-export async function buildCommunityView(route: Route): Promise<CommunityDTO> {
-  const policy = policyFor(route.permit.status);
+export async function buildCommunityView(route: Route, locale: Locale = "zh"): Promise<CommunityDTO> {
+  const policy = policyFor(route.permit.status, locale);
   const enabled = communityEnabled();
   const viewer = await currentAuthor();
   const viewerId = viewer?.id ?? null;
@@ -69,7 +70,7 @@ export async function buildCommunityView(route: Route): Promise<CommunityDTO> {
         isMine: c.authorId === viewerId,
       }));
 
-    const rec = reconcile(route, r);
+    const rec = reconcile(route, r, locale);
 
     return {
       id: r.id,

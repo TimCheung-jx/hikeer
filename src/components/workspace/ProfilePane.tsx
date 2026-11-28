@@ -2,13 +2,12 @@
 
 import { useCallback, useMemo, useRef } from "react";
 
-import {
-  SLOPE_COLOR,
-  SLOPE_LABEL,
-  slopeBand,
-  type Milestone,
-  type TrackPoint,
-} from "@/lib/trackmath";
+import { altShort, km } from "@/lib/display";
+import { mapColors, palette } from "@/lib/palette";
+import type { ProfileQuality } from "@/lib/schema";
+import { SLOPE_COLOR, slopeBand, slopeLabel, type SlopeBand, type Milestone, type TrackPoint } from "@/lib/trackmath";
+import { copy } from "@/i18n/copy";
+import { useCopy, useLocale } from "@/i18n/client";
 
 /**
  * 海拔剖面（左栏下 35%）
@@ -26,6 +25,41 @@ import {
  * 眼睛扫一眼带子就知道哪几段是硬爬升。
  */
 
+const COPY = copy({
+  zh: {
+    trackNote: "图示轨迹弦长 {track} · 剖面按官方里程 {official} 等比拉伸",
+    emptyNoProfile: "无可用剖面（未附地形数据）",
+    emptyNoDem: "没有 DEM 采样，无法绘制地形剖面",
+    slope: "坡度",
+    slopeHint: "每格一天，颜色表示该段的陡缓",
+    schematicBadge: "示意剖面 · 非实测地形",
+    schematicPoints: "（{n} 个高程点）",
+    schematicTitle: "剖面由点位高程或简化轨迹生成，不是实测地形，不能据此判断最高点",
+    sparseBadge: "点位估算剖面 · {n} 个高程点",
+    sparseTitle: "只有 {n} 个高程采样点，沿点位连线采集",
+    ariaSchematic: "示意地形剖面，可拖动联动地图",
+    ariaSurveyed: "地形剖面，可拖动联动地图",
+  },
+  en: {
+    trackNote:
+      "Mapped track chord {track} · profile stretched to the official {official} distance",
+    emptyNoProfile: "No usable profile (no terrain data attached)",
+    emptyNoDem: "No DEM samples, so a terrain profile can't be drawn",
+    slope: "Slope",
+    slopeHint: "One cell per day; colour shows how steep that stretch is",
+    schematicBadge: "Schematic profile · not surveyed terrain",
+    schematicPoints: " ({n} elevation points)",
+    schematicTitle:
+      "This profile is generated from waypoint elevations or a simplified track — not surveyed terrain, so don't read the high point off it",
+    sparseBadge: "Waypoint-estimated profile · {n} elevation points",
+    sparseTitle: "Only {n} elevation samples, taken along the waypoint line",
+    ariaSchematic: "Schematic terrain profile, draggable to move the map",
+    ariaSurveyed: "Terrain profile, draggable to move the map",
+  },
+});
+
+const SLOPE_BANDS: SlopeBand[] = ["flat", "gentle", "steep", "very_steep"];
+
 const W = 1000;
 const H = 240;
 const PAD_TOP = 28;
@@ -39,6 +73,16 @@ interface Props {
   activeKm: number | null;
   activeDay: number | null;
   dayRanges: { day: number; from: number; to: number }[];
+  /**
+   * 剖面质量（geometry.profileQuality）。
+   * surveyed = 实测地形；schematic = 示意（点位连线/简化轨迹）；none = 无可用剖面。
+   * 字段缺失按 schematic 兜底 —— 宁可说「示意」，也不能把示意当实测地形宣称。
+   */
+  quality?: ProfileQuality | null;
+  /** 官方/声明里程，用来解释剖面轴被拉伸到哪条尺子上 */
+  distanceKm?: number | null;
+  /** 简化轨迹弦长；与官方里程相差 >8% 时在图上注明 */
+  trackLengthKm?: number | null;
   onHover: (km: number | null) => void;
 }
 
@@ -48,9 +92,30 @@ export function ProfilePane({
   activeKm,
   activeDay,
   dayRanges,
+  quality,
+  distanceKm,
+  trackLengthKm,
   onHover,
 }: Props) {
+  const t = useCopy(COPY);
+  const locale = useLocale();
   const svgRef = useRef<SVGSVGElement>(null);
+
+  /*
+   * 字段缺失一律按 schematic 兜底：新契约还没回填到的路线（data 里目前没有
+   * profileQuality）不能让 UI 继续把它当实测地形画 —— 那是质检报告 1.7 的原话。
+   */
+  const effectiveQuality: ProfileQuality =
+    quality === "surveyed" || quality === "none" ? quality : "schematic";
+  const schematic = effectiveQuality === "schematic";
+
+  /* 图示轨迹比官方里程短 >8% 时，把「图上画的是哪条尺子」说清楚，而不是把两个数揉成一个 */
+  const trackNote = (() => {
+    if (distanceKm === null || distanceKm === undefined || distanceKm <= 0) return null;
+    if (trackLengthKm === null || trackLengthKm === undefined) return null;
+    if (Math.abs(trackLengthKm - distanceKm) / distanceKm <= 0.08) return null;
+    return t("trackNote", { track: km(trackLengthKm), official: km(distanceKm) });
+  })();
 
   const geom = useMemo(() => {
     const pts = profile.filter((p) => p.ele !== null);
@@ -97,15 +162,17 @@ export function ProfilePane({
     /*
      * ⚠ 刻度循环**必须带容差**，否则会触发水合失败。
      *
-     * `total` 是浮点计算的结果（`trackTotal × (routeTotal / trackTotal)`），
-     * 数学上恰好等于路线里程，浮点上不一定。实测雨崩：
+     * 接入新契约之后，`total` 就是里程轴本身（distanceKm / profileKm / 逐日合计 /
+     * 轨迹弦长 之一），由 buildTrackProfile 把轨迹一次性等比拉伸到轴上：
+     * `total = trackTotal × (axisKm / trackTotal)`，数学上恰好等于轴长，
+     * 浮点上仍可能差最后几位。实测雨崩：
      *
      *     服务端 total = 50
      *     客户端 total = 49.99999999999999
      *
      * 原因是 **Node 和 Chrome 的 V8 对 `Math.sin/cos` 的实现有末位差异**
-     * （ECMAScript 不要求这些函数正确舍入），haversine 累加 400 个点后
-     * 把这点差异放大到 1e-14 量级。
+     * （ECMAScript 不要求这些函数正确舍入），服务端/客户端累加出的
+     * `trackTotal` 末位不同，乘回同一个 axisKm 后仍留下 1e-14 量级残差。
      *
      * 后果不是"少一个刻度"这么简单：`50 <= total` 在服务端为真、客户端为假，
      * 两边 SVG 元素数量不同，**React 判定 hydration 失败并重绘整棵子树**。
@@ -157,10 +224,26 @@ export function ProfilePane({
     [geom, onHover],
   );
 
-  if (!geom) {
+  /*
+   * 没有剖面可画时，不画地形面积图，也不编造「最高点」。
+   * "none" 与「剖面点不够」都落到这里：只给点位高程，或明说无可用剖面。
+   */
+  if (!geom || effectiveQuality === "none") {
+    const points = milestones.filter((m) => m.ele !== null);
     return (
-      <div className="flex h-full items-center justify-center rounded-lg border border-dashed border-line bg-white">
-        <span className="text-[12.5px] text-ink-faint">没有 DEM 采样，无法绘制地形剖面</span>
+      <div className="flex h-full flex-col items-center justify-center gap-2 rounded-lg border border-dashed border-line bg-card px-3 py-2 text-center">
+        <span className="text-body text-ink-faint">
+          {effectiveQuality === "none" ? t("emptyNoProfile") : t("emptyNoDem")}
+        </span>
+        {points.length > 0 && (
+          <ul className="flex max-w-full flex-wrap justify-center gap-x-3 gap-y-1 text-ann text-ink-soft">
+            {points.slice(0, 8).map((m) => (
+              <li key={`${m.name}-${m.dist}`} className="whitespace-nowrap">
+                {m.name.replace(/[（(].*?[)）]/g, "").slice(0, 9)} {altShort(m.ele!)}
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
     );
   }
@@ -190,31 +273,38 @@ export function ProfilePane({
         无论怎么调位置都会在某个屏幕尺寸下撞上。用 flex 分行才是根治。
       */}
       <div className="mb-1 flex shrink-0 flex-wrap items-center justify-between gap-x-3 gap-y-1">
-        <span className="text-[11px] font-medium text-ink-faint">
-          坡度
-          <span className="ml-1.5 font-normal text-ink-faint/80">
-            每格一天，颜色表示该段的陡缓
-          </span>
-          {geom.sparse && (
+        <span className="text-ann font-medium text-ink-faint">
+          {t("slope")}
+          <span className="ml-1.5 font-normal text-ink-faint/80">{t("slopeHint")}</span>
+          {schematic ? (
             <span
-              className="ml-2 rounded-[3px] bg-warn/10 px-1.5 py-[1px] font-normal text-warn"
-              title={`只有 ${geom.pts.length} 个高程采样点，是沿点位连线采的，不是实测剖面`}
+              className="ml-2 rounded-[2px] bg-warn-soft px-1.5 py-px font-normal text-warn-ink"
+              title={t("schematicTitle")}
             >
-              点位估算剖面 · {geom.pts.length} 个高程点
+              {t("schematicBadge")}
+              {geom.sparse ? t("schematicPoints", { n: geom.pts.length }) : ""}
             </span>
-          )}
+          ) : geom.sparse ? (
+            <span
+              className="ml-2 rounded-[2px] bg-warn-soft px-1.5 py-px font-normal text-warn-ink"
+              title={t("sparseTitle", { n: geom.pts.length })}
+            >
+              {t("sparseBadge", { n: geom.pts.length })}
+            </span>
+          ) : null}
         </span>
-        <div className="flex items-center gap-2.5 text-[10px] text-ink-faint">
-          {(Object.keys(SLOPE_LABEL) as (keyof typeof SLOPE_LABEL)[]).map((k) => (
+        <div className="flex items-center gap-2.5 text-ann text-ink-faint">
+          {SLOPE_BANDS.map((k) => (
             <span key={k} className="inline-flex items-center gap-1">
               <span
-                className="inline-block h-2 w-2.5 rounded-[1px]"
+                className="inline-block h-2 w-2.5 rounded-[2px]"
                 style={{ background: SLOPE_COLOR[k] }}
               />
-              {SLOPE_LABEL[k]}
+              {slopeLabel(k, locale)}
             </span>
           ))}
         </div>
+        {trackNote && <span className="w-full text-ann text-ink-faint">{trackNote}</span>}
       </div>
 
       <div className="relative min-h-0 flex-1">
@@ -226,25 +316,25 @@ export function ProfilePane({
         onMouseMove={(e) => scrub(e.clientX)}
         onMouseLeave={() => onHover(null)}
         role="img"
-        aria-label="地形剖面，可拖动联动地图"
+        aria-label={schematic ? t("ariaSchematic") : t("ariaSurveyed")}
       >
         <defs>
           <linearGradient id="hikeer-elev" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#2563eb" stopOpacity="0.28" />
-            <stop offset="100%" stopColor="#2563eb" stopOpacity="0.02" />
+            <stop offset="0%" stopColor={palette.brand} stopOpacity="0.28" />
+            <stop offset="100%" stopColor={palette.brand} stopOpacity="0.02" />
           </linearGradient>
         </defs>
 
         {/* 海拔网格 */}
         {ticks.map((v) => (
           <g key={v}>
-            <line x1={PAD_LEFT} x2={W - PAD_RIGHT} y1={y(v)} y2={y(v)} stroke="#e2e8f0" strokeWidth={1} />
+            <line x1={PAD_LEFT} x2={W - PAD_RIGHT} y1={y(v)} y2={y(v)} stroke={palette.line} strokeWidth={1} />
             <text
               x={PAD_LEFT - 7}
               y={y(v) + 3.5}
               textAnchor="end"
-              fontSize={10}
-              fill="#64748b"
+              fontSize={11}
+              fill={palette.inkFaint}
               fontFamily="var(--font-mono)"
             >
               {v}
@@ -263,7 +353,7 @@ export function ProfilePane({
                 y={PAD_TOP - 6}
                 width={Math.max(Math.round((x(r.to) - x(r.from)) * 100) / 100, 1.5)}
                 height={innerH + 12}
-                fill="#2563eb"
+                fill={palette.brand}
                 opacity={0.1}
               />
             );
@@ -271,7 +361,7 @@ export function ProfilePane({
 
         {/* 渐变面积 + 曲线 */}
         <path d={area} fill="url(#hikeer-elev)" />
-        <path d={line} fill="none" stroke="#2563eb" strokeWidth={2} strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+        <path d={line} fill="none" stroke={palette.brand} strokeWidth={2} strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
 
         {/* 坡度热力带 */}
         {pts.map((p, i) => {
@@ -306,8 +396,8 @@ export function ProfilePane({
             x={x(v)}
             y={H - 12}
             textAnchor={v === 0 ? "start" : "middle"}
-            fontSize={10}
-            fill="#64748b"
+            fontSize={11}
+            fill={palette.inkFaint}
             fontFamily="var(--font-mono)"
           >
             {v}km
@@ -351,11 +441,11 @@ export function ProfilePane({
                 x2={cx}
                 y1={cy}
                 y2={cy + (above ? -22 : 22)}
-                stroke="#94a3b8"
+                stroke={palette.inkFaint}
                 strokeWidth={1}
                 strokeDasharray="2 2"
               />
-              <circle cx={cx} cy={cy} r={4} fill="#ffffff" stroke="#2563eb" strokeWidth={2} />
+              <circle cx={cx} cy={cy} r={4} fill={palette.card} stroke={palette.brand} strokeWidth={2} />
               {/*
                 两端的里程碑要改锚点：居中会让半个标签跑到画布外被裁掉，
                 而首尾两个里程碑（"洛绒牛场""卡斯村"）正好都贴着端点。
@@ -364,8 +454,8 @@ export function ProfilePane({
                 x={cx}
                 y={cy + (above ? -26 : 34)}
                 textAnchor={cx < 70 ? "start" : cx > W - 70 ? "end" : "middle"}
-                fontSize={10}
-                fill="#334155"
+                fontSize={11}
+                fill={palette.inkSoft}
                 fontWeight={500}
               >
                 {m.name.replace(/[（(].*?[)）]/g, "").slice(0, 9)}
@@ -374,18 +464,26 @@ export function ProfilePane({
           );
         })}
 
-        {/* 最高点标注 */}
-        <circle cx={x(pts.reduce((m, p) => (p.ele! > m.ele! ? p : m), pts[0]).dist)} cy={y(geom.hi)} r={4} fill="#dc2626" />
-        <text
-          x={x(pts.reduce((m, p) => (p.ele! > m.ele! ? p : m), pts[0]).dist) + 8}
-          y={y(geom.hi) + 4}
-          fontSize={11}
-          fontWeight={600}
-          fill="#dc2626"
-          fontFamily="var(--font-mono)"
-        >
-          {geom.hi}m
-        </text>
+        {/*
+          最高点标注只在实测剖面出现。
+          示意剖面（点位连线 / 简化轨迹）采样稀疏，标出来的「最高点」只是
+          采样点的最大值，不是地形峰顶 —— 质检报告 1.4 的 34/104 就是这么来的。
+        */}
+        {!schematic && (
+          <>
+            <circle cx={x(pts.reduce((m, p) => (p.ele! > m.ele! ? p : m), pts[0]).dist)} cy={y(geom.hi)} r={4} fill={palette.danger} />
+            <text
+              x={x(pts.reduce((m, p) => (p.ele! > m.ele! ? p : m), pts[0]).dist) + 8}
+              y={y(geom.hi) + 4}
+              fontSize={11}
+              fontWeight={600}
+              fill={palette.danger}
+              fontFamily="var(--font-mono)"
+            >
+              {geom.hi}m
+            </text>
+          </>
+        )}
 
         {/* 游标 */}
         {activeKm !== null && (
@@ -394,7 +492,7 @@ export function ProfilePane({
             x2={x(activeKm)}
             y1={PAD_TOP - 6}
             y2={bandY + bandH}
-            stroke="#dc2626"
+            stroke={mapColors.cursor}
             strokeWidth={1.5}
           />
         )}
@@ -404,10 +502,10 @@ export function ProfilePane({
       {activePoint && activeKm !== null && (
         <div
           /* 夹在 6%~94%：贴边时居中的浮层会溢出容器 */
-          className="pointer-events-none absolute top-1 z-10 -translate-x-1/2 whitespace-nowrap rounded-lg border border-line bg-white px-2.5 py-1.5 shadow-[var(--shadow-card-lift)]"
+          className="pointer-events-none absolute top-1 z-10 -translate-x-1/2 whitespace-nowrap rounded-lg border border-line bg-card px-2.5 py-1.5 shadow-card-lift"
           style={{ left: `${Math.min(94, Math.max(6, (x(activeKm) / W) * 100))}%` }}
         >
-          <div className="flex items-baseline gap-2.5 font-mono text-[11.5px] tabular-nums">
+          <div className="flex items-baseline gap-2.5 font-mono text-aux tabular-nums">
             <span className="font-semibold text-ink">{activeKm.toFixed(1)} km</span>
             {activePoint.ele !== null && (
               <span className="text-ink-soft">{Math.round(activePoint.ele)} m</span>

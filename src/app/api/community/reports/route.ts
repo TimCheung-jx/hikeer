@@ -21,6 +21,7 @@ import { jsonError, requireAuthor } from "@/lib/community/api";
 import { addReport, reportsInLastDay, UPLOADS_DIR, type NewPhotoInput } from "@/lib/community/db";
 import { screenContent } from "@/lib/community/moderation";
 import { stripMetadata } from "@/lib/community/photos";
+import { message, requestLocale, validationMessage } from "@/lib/community/messages";
 import { clampVisibility, policyFor } from "@/lib/community/policy";
 import { LIMITS, ReportInputSchema } from "@/lib/community/schema";
 
@@ -40,6 +41,7 @@ function optionalText(form: FormData, key: string): string | null {
 }
 
 export async function POST(req: Request) {
+  const locale = await requestLocale();
   const auth = await requireAuthor();
   if (!auth.ok) return auth.res;
 
@@ -47,17 +49,17 @@ export async function POST(req: Request) {
   try {
     form = await req.formData();
   } catch {
-    return jsonError("请求格式不对，应为 multipart/form-data。", 400);
+    return jsonError({ key: "badRequestMultipart" }, 400);
   }
 
   const routeId = String(form.get("routeId") ?? "").trim();
   const route = getRouteById(routeId);
-  if (!route) return jsonError(`没有这条路线：${routeId}`, 404);
+  if (!route) return jsonError({ key: "routeNotFound", vars: { id: routeId } }, 404);
 
   /* ── 限流 ── */
   const recent = reportsInLastDay(auth.author.id);
   if (recent >= LIMITS.reportsPerDay) {
-    return jsonError(`一天最多发 ${LIMITS.reportsPerDay} 条实测，请明天再来。`, 429);
+    return jsonError({ key: "dailyReportLimit", vars: { n: LIMITS.reportsPerDay } }, 429);
   }
 
   /* ── 校验 ── */
@@ -76,7 +78,7 @@ export async function POST(req: Request) {
   });
   if (!parsed.success) {
     const first = parsed.error.issues[0];
-    return jsonError(first?.message ?? "填写有误。", 400, {
+    return jsonError(validationMessage(locale, first?.message), 400, {
       field: first?.path.join("."),
     });
   }
@@ -94,16 +96,22 @@ export async function POST(req: Request) {
     .filter((f) => f.size > 0);
 
   if (files.length > LIMITS.photosPerReport) {
-    return jsonError(`一条实测最多 ${LIMITS.photosPerReport} 张照片。`, 400);
+    return jsonError({ key: "tooManyPhotos", vars: { n: LIMITS.photosPerReport } }, 400);
   }
 
   const photos: NewPhotoInput[] = [];
   for (const file of files) {
     const buf = Buffer.from(await file.arrayBuffer());
-    const stripped = stripMetadata(buf, { maxBytes: LIMITS.photoBytes });
+    const stripped = stripMetadata(buf, { maxBytes: LIMITS.photoBytes }, locale);
     if (!stripped.ok) {
       // 报错里带上文件名，用户才知道是哪一张被拒了
-      return jsonError(`${file.name || "照片"}：${stripped.reason}`, 400);
+      return jsonError(
+        {
+          key: "photoRejected",
+          vars: { name: file.name || message(locale, "photoFallbackName"), reason: stripped.reason },
+        },
+        400,
+      );
     }
     photos.push({ buf: stripped.buf, mime: stripped.mime, strippedSegments: stripped.removed });
   }

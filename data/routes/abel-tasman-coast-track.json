@@ -8,7 +8,7 @@
   "location": {
     "regionGroup": "大洋洲",
     "province": "新西兰·塔斯曼",
-    "area": "Abel Tasman National Park（Nelson Tasman）",
+    "area": "Abel Tasman National Park (Nelson Tasman)",
     "startPoint": "Marahau",
     "endPoint": "Wainui Bay"
   },
@@ -2695,7 +2695,7 @@
   },
   "access": {
     "nearestCity": "Nelson",
-    "nearestAirport": "Nelson Airport（NSN）",
+    "nearestAirport": "Nelson Airport (NSN)",
     "driveHoursFromCity": 1.2,
     "selfDriveOk": true,
     "charterNeeded": false,
@@ -2784,7 +2784,7 @@
       "Awaroa→Tōtaranui 水 taxi",
       "Whariwharangi→Wainui Bay 公路"
     ],
-    "nearestHospital": "Nelson：Nelson Hospital",
+    "nearestHospital": "Nelson: Nelson Hospital",
     "rescueNote": "海岸警卫队与 DOC 护林员可响应；紧急情况用 PLB 或拨 111，水 taxi 可协助撤离。 Awaroa Inlet 只能在白天、低潮前 1.5 h 至低潮后 2 h 通过，误潮需等 12 h；沙蝇与晒伤常见。",
     "satelliteRequired": false,
     "signalCoverage": "Marahau、Anchorage、Bark Bay 有信号；Awaroa 以北断续，Whariwharangi 基本无。"

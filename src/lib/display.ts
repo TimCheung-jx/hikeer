@@ -9,6 +9,11 @@
  * 绝不能返回 "0" / "-" / "" 让人误读成"没有风险"。
  */
 
+// i18n-allow-bilingual：本文件的双语格式函数直接按 locale 分支返回，不走组件层 copy()。
+
+import { intlLocale, type Locale } from "@/i18n/config";
+import { confidenceScale, difficultyScale, palette } from "@/lib/palette";
+
 /** 统一的未知符号。用 — 而不是 0，也不是空白。 */
 export const UNKNOWN = "—";
 
@@ -35,39 +40,52 @@ export function altShort(v: number | null): string {
   return `${Math.round(v).toLocaleString("en-US")}m`;
 }
 
-export function days(min: number | null, max: number | null): string {
+/**
+ * 天数区间。
+ *
+ * 英文要区分单复数（"1 day" / "5 days"），所以不能简单换个量词 ——
+ * 这也是为什么这类函数必须知道语言，而不是让调用方自己拼。
+ */
+export function days(min: number | null, max: number | null, locale: Locale): string {
   if (min === null && max === null) return UNKNOWN;
-  if (min !== null && max !== null) return min === max ? `${min} 天` : `${min}-${max} 天`;
-  return `${min ?? max} 天`;
+  if (min !== null && max !== null) {
+    return min === max ? dayCount(min, locale) : `${min}–${max} ${dayUnit(max, locale)}`;
+  }
+  return dayCount((min ?? max) as number, locale);
+}
+
+function dayUnit(n: number, locale: Locale): string {
+  if (locale === "zh") return "天";
+  return n === 1 ? "day" : "days";
+}
+
+function dayCount(n: number, locale: Locale): string {
+  return locale === "zh" ? `${n} 天` : `${n} ${dayUnit(n, locale)}`;
 }
 
 /* ────────────────────────  难度  ──────────────────────── */
 
-/** 难度色阶：绿 → 黄 → 橙 → 红。null 用中性灰，不占用任何"危险"色。 */
+/**
+ * 难度色阶：绿 → 黄绿 → 琥珀 → 橙 → 红。null 用中性灰，不占用任何"危险"色。
+ *
+ * 颜色统一从 palette 取（和 globals.css 的 @theme 同值），
+ * 这样圆点、色条、svg 三处引用的是同一套值，不会出现"同一难度两种绿"。
+ */
 export function difficultyColor(d: number | null): string {
-  switch (d) {
-    case 1:
-      return "#3f9142";
-    case 2:
-      return "#7aa83f";
-    case 3:
-      return "#d4a017";
-    case 4:
-      return "#d97706";
-    case 5:
-      return "#c0392b";
-    default:
-      return "var(--color-ink-faint)";
-  }
+  if (d === null || d < 1 || d > 5) return palette.inkFaint;
+  return difficultyScale[Math.round(d) - 1];
 }
 
-export const DIFFICULTY_LABEL: Record<number, string> = {
-  1: "轻松",
-  2: "较轻松",
-  3: "中等",
-  4: "偏难",
-  5: "很难",
+const DIFFICULTY_LABEL: Record<Locale, Record<number, string>> = {
+  zh: { 1: "轻松", 2: "较轻松", 3: "中等", 4: "偏难", 5: "很难" },
+  en: { 1: "Easy", 2: "Moderate", 3: "Intermediate", 4: "Hard", 5: "Very hard" },
 };
+
+/** 难度名。数字先夹到 1–5，越界/缺失返回 `null`，由调用方决定怎么显示。 */
+export function difficultyLabel(d: number | null, locale: Locale): string | null {
+  if (d === null || d < 1 || d > 5) return null;
+  return DIFFICULTY_LABEL[locale][Math.round(d)];
+}
 
 /* ────────────────────────  人流量  ──────────────────────── */
 
@@ -88,14 +106,9 @@ export function crowdDots(level: string | null): number {
 /* ────────────────────────  可信度  ──────────────────────── */
 
 export function confidenceColor(level: string): string {
-  switch (level) {
-    case "high":
-      return "#3f9142";
-    case "medium":
-      return "#d4a017";
-    default:
-      return "#c0392b";
-  }
+  if (level === "high") return confidenceScale.high;
+  if (level === "medium") return confidenceScale.medium;
+  return confidenceScale.low;
 }
 
 /* ────────────────────────  日期  ──────────────────────── */
@@ -114,7 +127,12 @@ export function shortDate(iso: string | null): string {
  * 用户明确要求：**不要把公告全文堆在卡片上**，说明哪几个月官方封闭即可，
  * 原文给个链接。所以这里只输出"什么时候、什么性质"，理由和依据都不进来。
  */
-export function compactWindow(span: {
+const MONTHS_EN = [
+  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+];
+
+type Span = {
   type: "annual" | "dates";
   fromMonth?: number;
   fromDay?: number;
@@ -122,7 +140,11 @@ export function compactWindow(span: {
   toDay?: number;
   from?: string;
   to?: string | null;
-}): string {
+};
+
+export function compactWindow(span: Span, locale: Locale): string {
+  if (locale === "en") return compactWindowEn(span);
+
   const m = (n: number) => `${n}月`;
   if (span.type === "annual") {
     const fm = span.fromMonth!;
@@ -141,6 +163,23 @@ export function compactWindow(span: {
   return `${fm}–${tm}`;
 }
 
+function compactWindowEn(span: Span): string {
+  const md = (month: number, day: number) => `${MONTHS_EN[month - 1]} ${day}`;
+  if (span.type === "annual") {
+    const fm = span.fromMonth!;
+    const tm = span.toMonth!;
+    const fd = span.fromDay === 1 ? "" : ` ${span.fromDay}`;
+    const td = span.toDay === 1 ? "" : ` ${span.toDay}`;
+    const cross = fm > tm;
+    return `${MONTHS_EN[fm - 1]}${fd} – ${cross ? "next year " : ""}${MONTHS_EN[tm - 1]}${td}`;
+  }
+  const from = span.from ?? "";
+  const start = md(Number(from.slice(5, 7)), Number(from.slice(8, 10)));
+  if (span.to === null || span.to === undefined) return `from ${start} (end not announced)`;
+  const to = span.to;
+  return `${start} – ${md(Number(to.slice(5, 7)), Number(to.slice(8, 10)))}`;
+}
+
 /**
  * 卡片上的准入摘要行：一句话说清"现在能不能去、什么时候不行、依据在哪"。
  *
@@ -153,8 +192,8 @@ export function permitSummary(route: {
     types: string[];
     guideRequired: string | null;
   };
-  windows: { level: string; span: Parameters<typeof compactWindow>[0]; sourceUrl: string | null }[];
-}): { tone: "ok" | "warn" | "danger" | "unknown"; text: string; link: string | null } {
+  windows: { level: string; span: Span; sourceUrl: string | null }[];
+}, locale: Locale): { tone: "ok" | "warn" | "danger" | "unknown"; text: string; link: string | null } {
   const s = route.permit.status;
 
   // 最严的时段：优先展示"不可进入"的窗口，因为那才是一票否决的信息
@@ -162,30 +201,51 @@ export function permitSummary(route: {
   const restricted = route.windows.filter((w) => w.level === "restricted");
   const key = blocked[0] ?? restricted[0];
 
+  const zh = locale === "zh";
   if (s === "forbidden") {
-    return { tone: "danger", text: "官方禁止进入", link: blocked[0]?.sourceUrl ?? null };
+    return {
+      tone: "danger",
+      text: zh ? "官方禁止进入" : "Entry prohibited",
+      link: blocked[0]?.sourceUrl ?? null,
+    };
   }
   if (s === "temp_closed") {
-    return { tone: "danger", text: key ? `闭园 ${compactWindow(key.span)}` : "临时闭园", link: key?.sourceUrl ?? null };
+    return {
+      tone: "danger",
+      text: key
+        ? zh
+          ? `闭园 ${compactWindow(key.span, locale)}`
+          : `Closed ${compactWindow(key.span, locale)}`
+        : zh
+          ? "临时闭园"
+          : "Temporarily closed",
+      link: key?.sourceUrl ?? null,
+    };
   }
   if (blocked.length > 0) {
-    return { tone: "danger", text: `${compactWindow(blocked[0].span)} 封山`, link: blocked[0].sourceUrl };
+    return {
+      tone: "danger",
+      text: zh
+        ? `${compactWindow(blocked[0].span, locale)} 封山`
+        : `Closed ${compactWindow(blocked[0].span, locale)}`,
+      link: blocked[0].sourceUrl,
+    };
   }
   if (s === "seasonal_closed") {
-    return { tone: "warn", text: "季节性封山", link: null };
+    return { tone: "warn", text: zh ? "季节性封山" : "Seasonally closed", link: null };
   }
   if (s === "managed" || restricted.length > 0) {
-    const what = route.permit.types[0] ?? "需报备/审批";
+    const what = route.permit.types[0] ?? (zh ? "需报备/审批" : "permit required");
     return {
       tone: "warn",
-      text: `需手续 · ${what}`,
+      text: zh ? `需手续 · ${what}` : `Permit required · ${what}`,
       link: restricted[0]?.sourceUrl ?? null,
     };
   }
   if (s === "open") {
-    return { tone: "ok", text: "正常开放", link: null };
+    return { tone: "ok", text: zh ? "正常开放" : "Open", link: null };
   }
-  return { tone: "unknown", text: "准入状态未核实", link: null };
+  return { tone: "unknown", text: zh ? "准入状态未核实" : "Access unverified", link: null };
 }
 
 
@@ -198,10 +258,21 @@ export function permitSummary(route: {
  *
  * 只在服务端组件里用（服务端时区即本机时区），因此不存在 hydration 不一致。
  */
-export function shortDateTime(iso: string | null): string {
+export function shortDateTime(iso: string | null, locale: Locale): string {
   if (!iso) return UNKNOWN;
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return UNKNOWN;
+
+  if (locale === "en") {
+    return new Intl.DateTimeFormat(intlLocale(locale), {
+      month: "short",
+      day: "numeric",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: false,
+    }).format(d);
+  }
 
   const p = (n: number) => String(n).padStart(2, "0");
   return (

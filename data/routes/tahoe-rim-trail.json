@@ -82,7 +82,7 @@
     "required": true,
     "types": [
       "Desolation Wilderness 过夜许可",
-      "TRT Thru-Hike Overnight Permit（Zone 46）"
+      "TRT Thru-Hike Overnight Permit (Zone 46)"
     ],
     "how": "全线仅 Desolation Wilderness 需许可。日间许可免费、各入口自填；过夜须在 recreation.gov（permit 233261）提前申请，可提前 6 个月。2026-03-20 起新增 TRT Thru-Hike 专属 Zone 46，走完整环线者须选此区。",
     "guideRequired": "not_needed",
@@ -93,7 +93,7 @@
         "mandatory": true,
         "free": false,
         "cost": "成人第 1 晚 $5、第 2–14 晚每晚 $10；预订费 $6；≤12 岁免费",
-        "where": "recreation.gov，permit 233261",
+        "where": "recreation.gov, permit 233261",
         "leadTime": "提前 6 个月",
         "materials": [
           "许可证打印件",
@@ -104,7 +104,7 @@
         "sourceUrl": "https://www.recreation.gov/permits/233261"
       },
       {
-        "name": "TRT Thru-Hike Overnight Permit（Zone 46）",
+        "name": "TRT Thru-Hike Overnight Permit (Zone 46)",
         "mandatory": true,
         "free": false,
         "cost": "含于 Desolation 许可费用",
@@ -4192,12 +4192,12 @@
   },
   "safety": {
     "escapeRoutes": [
-      "Echo Lake / Echo Summit（US-50）",
+      "Echo Lake / Echo Summit (US-50)",
       "Barker Pass（Tahoe City 以北）",
-      "Brockway Summit（CA-267）",
-      "Spooner Summit（US-50）",
-      "Kingsbury Grade（NV-207）",
-      "Mount Rose Summit（NV-431）"
+      "Brockway Summit (CA-267)",
+      "Spooner Summit (US-50)",
+      "Kingsbury Grade (NV-207)",
+      "Mount Rose Summit (NV-431)"
     ],
     "nearestHospital": "Barton Memorial Hospital, South Lake Tahoe",
     "rescueNote": "沿线多处与公路相交，撤离相对容易；主要风险为高海拔雷暴、雪场残雪与东岸缺水。手机信号在荒野段大片不可靠。",

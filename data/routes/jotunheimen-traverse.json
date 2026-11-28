@@ -12,7 +12,7 @@
     "province": "挪威·内陆郡（Innlandet）",
     "area": "Gjendesheim → Fondsbu（Eidsbugarden），经 Memurubu、Gjendebu、Torfinnsbu",
     "startPoint": "Gjendesheim",
-    "endPoint": "Fondsbu（Eidsbugarden）"
+    "endPoint": "Fondsbu (Eidsbugarden)"
   },
   "trail": {
     "type": "穿越",
@@ -20,13 +20,13 @@
   },
   "intensity": {
     "distanceKm": 59,
-    "totalAscentM": 3209,
+    "totalAscentM": null,
     "totalDescentM": null,
     "daysMin": 4,
     "daysMax": 4,
     "maxAltitudeM": null,
     "difficulty": 4,
-    "difficultyRationale": "DNT 官方将其定为 Red/Challenging：59 km、4 天、累计爬升 3,209 m，第 1 天翻越 Besseggen 山脊（暴露、需手脚并用），第 2 天经 Bukkelægeret 铁链段；每日 10–22 km，需山屋住宿与渡船接驳安排。",
+    "difficultyRationale": "DNT 官方将其定为 Red/Challenging：59 km、4 天；官方页只公布「Elevation profile: 3 209 elevation metres in total」（单边累计爬升），未公布累计下降，故 totalAscentM / totalDescentM 均留空，爬升数字仅在 reviewSummary 中作为官方单边说明保留。第 1 天翻越 Besseggen 山脊（暴露、需手脚并用），第 2 天经 Bukkelægeret 铁链段；每日 10–22 km，需山屋住宿与渡船接驳安排。",
     "acclimatizationDays": 0
   },
   "altitudeProfile": [
@@ -63,7 +63,7 @@
       "maxAltM": null,
       "distanceKm": 22,
       "ascentM": null,
-      "campName": "Fondsbu（Eidsbugarden）",
+      "campName": "Fondsbu (Eidsbugarden)",
       "note": "Torfinnsbu→Fondsbu，官方 22 km，最长一天，终点有巴士/船。"
     }
   ],
@@ -1515,7 +1515,7 @@
   },
   "access": {
     "nearestCity": "Oslo（奥斯陆）/ Otta / Beitostølen",
-    "nearestAirport": "Oslo Gardermoen（OSL）",
+    "nearestAirport": "Oslo Gardermoen (OSL)",
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
@@ -1594,7 +1594,7 @@
       },
       {
         "day": 4,
-        "name": "Fondsbu（Eidsbugarden）",
+        "name": "Fondsbu (Eidsbugarden)",
         "altitudeM": null,
         "water": "山屋有饮水",
         "condition": "终点 DNT 山屋，有巴士",
@@ -1648,7 +1648,7 @@
       {
         "title": "Jotunheimen — The Historical Hiking Route（DNT 官方）",
         "url": "https://www.dnt.no/en/About-DNT/english/tour-suggestions/summer/historic-trail-jotunheimen/",
-        "site": "dnt.no（Den Norske Turistforening）",
+        "site": "dnt.no (Den Norske Turistforening)",
         "type": "景区/管理方",
         "publishedAt": "2025-02-26",
         "fetchedAt": "2026-11-22"
@@ -1656,7 +1656,7 @@
       {
         "title": "Cabin-to-cabin in Jotunheimen（DNT 官方）",
         "url": "https://www.dnt.no/en/Trips/Hiking-areas/Jotunheimen/Hiking-Routes-in-Jotunheimen/Cabin-to-cabin-in-Jotunheimen/",
-        "site": "dnt.no（Den Norske Turistforening）",
+        "site": "dnt.no (Den Norske Turistforening)",
         "type": "景区/管理方",
         "publishedAt": "2025-02-26",
         "fetchedAt": "2026-11-22"
@@ -1664,7 +1664,7 @@
       {
         "title": "Besseggen — DNT 官方路线页",
         "url": "https://www.dnt.no/hytter/betjente/gjendesheim/besseggen/",
-        "site": "dnt.no（Den Norske Turistforening）",
+        "site": "dnt.no (Den Norske Turistforening)",
         "type": "景区/管理方",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -1672,7 +1672,7 @@
       {
         "title": "MASSIV Jotunheimen（DNT 官方，另一条线）",
         "url": "https://www.dnt.no/en/About-DNT/english/tour-suggestions/summer/massiv-jotunheimen/",
-        "site": "dnt.no（Den Norske Turistforening）",
+        "site": "dnt.no (Den Norske Turistforening)",
         "type": "景区/管理方",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -1680,7 +1680,7 @@
       {
         "title": "Jotunheimen — 官方目的地站",
         "url": "https://jotunheimen.com/",
-        "site": "jotunheimen.com（Jotunheimen Travel）",
+        "site": "jotunheimen.com (Jotunheimen Travel)",
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -1688,7 +1688,7 @@
       {
         "title": "Trekking in Jotunheimen — 商业行程",
         "url": "https://jotunheimen.com/trekking/",
-        "site": "jotunheimen.com（Jotunheimen Travel）",
+        "site": "jotunheimen.com (Jotunheimen Travel)",
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -1718,14 +1718,13 @@
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "DNT 官方「Historic Trail Jotunheimen」给出：59 km、4 天、累计爬升 3,209 m、季节 6–10 月、Red/Challenging，分段为 Gjendesheim→Memurubu 13 km（+800 m，Besseggen 山脊）、→Gjendebu 10 km（Bukkelægeret 铁链）、→Torfinnsbu 15 km、→Fondsbu 22 km，终点 Eidsbugarden 有巴士。DNT 的 Besseggen 单页另给约 14 km、约 1,100 m 爬升、6–8 小时，与 13 km/+800 m 的口径略有出入，本条目以历史路线页的分段数字为准。官方未公布全线最高点，maxAltitudeM 留空（Besseggen 1,743 m 一说未在官方页面确认）。jotunheimen.com 为商业运营方（Jotunheimen Travel），其 6–8 天套餐不计入官方数字。",
+    "reviewSummary": "DNT 官方「Historic Trail Jotunheimen」给出：59 km、4 天、累计爬升 3,209 m、季节 6–10 月、Red/Challenging，分段为 Gjendesheim→Memurubu 13 km（+800 m，Besseggen 山脊）、→Gjendebu 10 km（Bukkelægeret 铁链）、→Torfinnsbu 15 km、→Fondsbu 22 km，终点 Eidsbugarden 有巴士。DNT 的 Besseggen 单页另给约 14 km、约 1,100 m 爬升、6–8 小时，与 13 km/+800 m 的口径略有出入，本条目以历史路线页的分段数字为准。官方未公布全线最高点，maxAltitudeM 留空（Besseggen 1,743 m 一说未在官方页面确认）。jotunheimen.com 为商业运营方（Jotunheimen Travel），其 6–8 天套餐不计入官方数字。 累计升降：DNT 官方页整段原文为「Length and duration: 59 km | 4 days | One way, from A-B」「Elevation profile: 3 209 elevation metres in total.」——只给单边累计爬升，无累计下降；分腿 Gjendesheim–Memurubu 13 km、Memurubu–Gjendebu 10 km、Gjendebu–Torfinnsbu 15 km、Torfinnsbu–Fondsbu 22 km 也不含下降数字。按「不编造、不单边」原则，2026-11-25 起 totalAscentM 与 totalDescentM 均置 null，3,209 m 仅作为官方单边说明保留。",
     "crowdLevel": "many",
     "crowdNote": "Besseggen 是挪威最热门的山脊徒步，7–8 月晴天单日数百人；Memurubu 山屋与渡船需提前数月预订。",
-    "lastVerifiedAt": "2026-11-22",
+    "lastVerifiedAt": "2026-11-25",
     "confidence": "high",
     "fieldConfidence": {
       "distanceKm": "high",
-      "totalAscentM": "high",
       "daysMin": "high",
       "daysMax": "high",
       "maxAltitudeM": "low",

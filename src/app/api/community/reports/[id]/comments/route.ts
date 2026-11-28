@@ -15,6 +15,7 @@ import { NextResponse } from "next/server";
 
 import { getRouteById } from "@/lib/db";
 import { jsonError, requireAuthor } from "@/lib/community/api";
+import { requestLocale, validationMessage } from "@/lib/community/messages";
 import { addComment, getReport } from "@/lib/community/db";
 import { screenContent } from "@/lib/community/moderation";
 import { canView } from "@/lib/community/policy";
@@ -28,17 +29,17 @@ export async function POST(req: Request, ctx: { params: Promise<{ id: string }> 
 
   const { id } = await ctx.params;
   const report = getReport(id);
-  if (!report) return jsonError("没有这条实测。", 404);
+  if (!report) return jsonError({ key: "reportNotFound" }, 404);
 
   if (!canView(report.visibility, report, auth.author.id, report.status)) {
-    return jsonError("没有这条实测的访问权限。", 403);
+    return jsonError({ key: "reportForbidden" }, 403);
   }
 
   let payload: { body?: unknown };
   try {
     payload = await req.json();
   } catch {
-    return jsonError("请求格式不对。", 400);
+    return jsonError({ key: "badRequest" }, 400);
   }
 
   const parsed = CommentInputSchema.safeParse({
@@ -46,15 +47,14 @@ export async function POST(req: Request, ctx: { params: Promise<{ id: string }> 
     body: typeof payload.body === "string" ? payload.body : "",
   });
   if (!parsed.success) {
-    return jsonError(parsed.error.issues[0]?.message ?? "填写有误。", 400);
+    return jsonError(validationMessage(await requestLocale(), parsed.error.issues[0]?.message), 400);
   }
 
   const route = getRouteById(report.routeId);
   const verdict = screenContent(parsed.data.body, route?.name ?? "", route?.permit.status ?? null);
   if (verdict.flagged) {
     return jsonError(
-      `这条回复被拦下了（${verdict.hits.join("；")}）。` +
-        `受管控或禁入的线路上，组织活动、留联系方式这类内容不能发 —— 换个说法再试。`,
+      { key: "commentBlocked", vars: { hits: verdict.hits.join("; ") } },
       422,
     );
   }

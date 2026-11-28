@@ -11,7 +11,7 @@
     "province": "美国·犹他州",
     "area": "锡安国家公园：Chamberlain's Ranch → 维尔京河峡谷 → Temple of Sinawava",
     "startPoint": "Chamberlain's Ranch（Zion Narrows 上端）",
-    "endPoint": "Temple of Sinawava（Zion Canyon Shuttle Stop 9）"
+    "endPoint": "Temple of Sinawava (Zion Canyon Shuttle Stop 9)"
   },
   "trail": {
     "type": "穿越",
@@ -664,7 +664,7 @@
         "day": 1,
         "name": "Narrows 指定营地（12 个，位于峡谷中点一带）",
         "altitudeM": null,
-        "water": "河水不可直饮（蓝藻毒素），需过滤+化学处理或自带",
+        "water": "维尔京河及支流的水不要喝：蓝藻毒素无法用常规户外过滤或消毒去除。请自带全程饮水；若计划途中补水，出发前向公园确认泉眼出水情况，只在泉眼取水并按公园指引处理",
         "condition": "仅限指定营地，须 Overnight 许可；无任何设施",
         "hasLodge": false
       }

@@ -21,7 +21,7 @@
   "intensity": {
     "distanceKm": 170,
     "totalAscentM": 10000,
-    "totalDescentM": null,
+    "totalDescentM": 10000,
     "daysMin": 7,
     "daysMax": 12,
     "maxAltitudeM": 2600,
@@ -2909,7 +2909,7 @@
       "Champex、Trient、Argentière 有公路/巴士",
       "瑞士段可经 Orsières/Le Châble 巴士撤离"
     ],
-    "nearestHospital": "Chamonix（Hôpitaux du Pays du Mont-Blanc）；Courmayeur（Ospedale Regionale）",
+    "nearestHospital": "Chamonix (Hôpitaux du Pays du Mont-Blanc); Courmayeur (Ospedale Regionale)",
     "rescueNote": "三国山区救援电话均为 112。官方 FAQ 点名 Les Contamines–Les Chapieux–Courmayeur 段为通讯盲区。",
     "satelliteRequired": false,
     "signalCoverage": "山谷村庄有 4G；高山段多处无信号，官方点名 Les Contamines–Les Chapieux–Courmayeur 一段。"
@@ -2942,7 +2942,7 @@
       {
         "title": "Tour du Mont Blanc — 官方总览（170 km / 10,000 m / 10 天）",
         "url": "https://www.autourdumontblanc.com/en/",
-        "site": "autourdumontblanc.com（Fondazione Montagna Sicura）",
+        "site": "autourdumontblanc.com (Fondazione Montagna Sicura)",
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
@@ -2950,7 +2950,7 @@
       {
         "title": "Tour du Mont Blanc — 官方技术数据页（里程/爬升/最高点/难度）",
         "url": "https://www.autourdumontblanc.com/en/routes/all-routes/tour-du-mont-blanc",
-        "site": "autourdumontblanc.com（Fondazione Montagna Sicura）",
+        "site": "autourdumontblanc.com (Fondazione Montagna Sicura)",
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
@@ -2958,7 +2958,7 @@
       {
         "title": "Bivouac — 法国/意大利/瑞士三国露营与 bivouac 规定",
         "url": "https://www.autourdumontblanc.com/en/accomodations/bivouac",
-        "site": "autourdumontblanc.com（Fondazione Montagna Sicura）",
+        "site": "autourdumontblanc.com (Fondazione Montagna Sicura)",
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
@@ -2966,7 +2966,7 @@
       {
         "title": "Trails conditions（最近更新 2022-06-12，已过期，仅作历史参考）",
         "url": "https://www.autourdumontblanc.com/en/information/trails-conditions",
-        "site": "autourdumontblanc.com（Fondazione Montagna Sicura）",
+        "site": "autourdumontblanc.com (Fondazione Montagna Sicura)",
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
@@ -2982,7 +2982,7 @@
       {
         "title": "Le Tour du Mont Blanc — 季节、残雪与拥挤度",
         "url": "https://www.chamoniarde.com/en/your-activities/tour-du-mont-blanc",
-        "site": "chamoniarde.com（La Chamoniarde / Société des Guides de Chamonix）",
+        "site": "chamoniarde.com (La Chamoniarde / Société des Guides de Chamonix)",
         "type": "景区/管理方",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
@@ -2990,7 +2990,7 @@
       {
         "title": "Chamonix 旅游局官网（进出山口与交通）",
         "url": "https://en.chamonix.com/",
-        "site": "en.chamonix.com（Office de tourisme de Chamonix）",
+        "site": "en.chamonix.com (Office de tourisme de Chamonix)",
         "type": "景区/管理方",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
@@ -3004,13 +3004,14 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "里程与爬升取官方技术页（170 km / 10,000 m / 最高 2,600 m / Difficult）；天数取山屋协会 FAQ「7–12 天」（La Chamoniarde 另称平均 8–10 天，属口径差异而非冲突）。冲突点：官方技术页写最高海拔 2,600 m 但未点名地点，而线路上最常被引用的高点 Grand Col Ferret 为 2,537 m——本库取官方 2,600 m 并在此说明。另有 168 km 一说（La Chamoniarde），相差 2 km，采用官方 170 km。下行爬升官方未单列，故 totalDescentM 为 null。status=open 依据官网首页：仅瑞士段落石改线，无全线封闭。",
+    "reviewSummary": "里程与爬升取官方技术页（170 km / 10,000 m / 最高 2,600 m / Difficult）；天数取山屋协会 FAQ「7–12 天」（La Chamoniarde 另称平均 8–10 天，属口径差异而非冲突）。冲突点：官方技术页写最高海拔 2,600 m 但未点名地点，而线路上最常被引用的高点 Grand Col Ferret 为 2,537 m——本库取官方 2,600 m 并在此说明。另有 168 km 一说（La Chamoniarde），相差 2 km，采用官方 170 km。官方技术页只给「Difference in altitude 10,000 m」且写明出发与抵达为同一地点（Les Houches 出发的环线）；环线口径下累计下降必然等于累计上升，故 totalDescentM 与 totalAscentM 同取 10,000 m（fc medium）。status=open 依据官网首页：仅瑞士段落石改线，无全线封闭。",
     "crowdLevel": "many",
     "crowdNote": "官方与 La Chamoniarde 均指出 7 月中—8 月中为最拥挤时段，山屋床位紧张。",
-    "lastVerifiedAt": "2026-11-21",
+    "lastVerifiedAt": "2026-11-25",
     "confidence": "high",
     "fieldConfidence": {
-      "access.driveHoursFromCity": "low"
+      "access.driveHoursFromCity": "low",
+      "intensity.totalDescentM": "medium"
     },
     "needsReview": true
   },

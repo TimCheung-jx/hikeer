@@ -34,7 +34,27 @@
  *    去回答一个关于七月的提问。
  */
 
+// i18n-allow-bilingual：本文件用 t(locale, zh, en) 并排生成双语句子，不走组件层 copy()。
+
+import type { Locale } from "@/i18n/config";
+import { palette } from "@/lib/palette";
+
 import type { PermitStatus, Route, TimeSpan, TimeWindow, WindowLevel } from "./schema";
+
+/* ────────────────────────  本地化  ──────────────────────── */
+
+/**
+ * 文案本地化。
+ *
+ * 这个文件生成的是**用户直接读的句子**（判定 headline、依据、无法判断的原因），
+ * 所以 locale 必须一路传进来，不能留给组件去拼 —— 组件并不知道这些句子里
+ * 哪一段是日期、哪一段是引用、哪一段是公告原文。
+ */
+const MONTHS_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+function t(locale: Locale, zh: string, en: string): string {
+  return locale === "zh" ? zh : en;
+}
 
 /* ────────────────────────  判定等级  ──────────────────────── */
 
@@ -281,7 +301,7 @@ export interface DayVerdict {
  *
  *   ③ unknown 状态：准入未核实，或季节性闭园但完全没有时段数据
  */
-export function verdictOnDate(route: Route, iso: string): DayVerdict {
+export function verdictOnDate(route: Route, iso: string, locale: Locale = "zh"): DayVerdict {
   const hits: TimeWindow[] = [];
   const staleHits: TimeWindow[] = [];
   for (const w of route.windows) {
@@ -303,8 +323,16 @@ export function verdictOnDate(route: Route, iso: string): DayVerdict {
       staleHits,
       unknownReason:
         route.permit.status === "temp_closed"
-          ? "这条线当前处于临时闭园状态，但我们没有可结构化的时段数据，无法判断你选的日期"
-          : "这条线有季节性封山，但我们没有可结构化的时段数据，无法判断你选的日期",
+          ? t(
+              locale,
+              "这条线当前处于临时闭园状态，但我们没有可结构化的时段数据，无法判断你选的日期",
+              "This route is temporarily closed, but we have no structured date data, so we cannot judge the dates you picked.",
+            )
+          : t(
+              locale,
+              "这条线有季节性封山，但我们没有可结构化的时段数据，无法判断你选的日期",
+              "This route has a closed season, but we have no structured date data, so we cannot judge the dates you picked.",
+            ),
     };
   }
 
@@ -324,10 +352,15 @@ export function verdictOnDate(route: Route, iso: string): DayVerdict {
       verdict: "unknown",
       hits,
       staleHits,
-      unknownReason:
+      unknownReason: t(
+        locale,
         `这条线在最后一次核实（${ref}）时仍处于关闭或管控状态，` +
-        `那次核实距你的出发日已有 ${gap} 天（超过 ${OPEN_ENDED_TRUST_DAYS} 天），` +
-        `我们无法判断是否已经恢复开放`,
+          `那次核实距你的出发日已有 ${gap} 天（超过 ${OPEN_ENDED_TRUST_DAYS} 天），` +
+          `我们无法判断是否已经恢复开放`,
+        `At the last verification (${ref}) this route was still closed or restricted. ` +
+          `That was ${gap} days before your start date (over ${OPEN_ENDED_TRUST_DAYS} days), ` +
+          `so we cannot tell whether access has resumed.`,
+      ),
     };
   }
 
@@ -347,10 +380,15 @@ export function verdictOnDate(route: Route, iso: string): DayVerdict {
       verdict: "unknown",
       hits,
       staleHits,
-      unknownReason:
+      unknownReason: t(
+        locale,
         `这条线最后一次核实「正常开放」是在 ${ref}，` +
-        `距你的出发日已有 ${gap} 天（超过 ${OPEN_ENDED_TRUST_DAYS} 天）。` +
-        `开放状态可能已经变化，我们不知道它现在是否仍然开放`,
+          `距你的出发日已有 ${gap} 天（超过 ${OPEN_ENDED_TRUST_DAYS} 天）。` +
+          `开放状态可能已经变化，我们不知道它现在是否仍然开放`,
+        `“Open” was last verified on ${ref}, ${gap} days before your start date ` +
+          `(over ${OPEN_ENDED_TRUST_DAYS} days). The status may have changed since, ` +
+          `and we do not know whether it is still open.`,
+      ),
     };
   }
 
@@ -359,7 +397,10 @@ export function verdictOnDate(route: Route, iso: string): DayVerdict {
     verdict: NUM_TO_VERDICT[definite],
     hits,
     staleHits,
-    unknownReason: base === LEVEL.unknown ? "这条线的准入状态尚未核实" : null,
+    unknownReason:
+      base === LEVEL.unknown
+        ? t(locale, "这条线的准入状态尚未核实", "The access status of this route has not been verified.")
+        : null,
   };
 }
 
@@ -420,14 +461,25 @@ export function availabilityFor(
   route: Route,
   startISO: string,
   days: number,
+  locale: Locale = "zh",
 ): Availability {
   const n = Math.max(1, Math.min(Math.round(days) || 1, 60));
   const to = addDays(startISO, n - 1);
   const dates = Array.from({ length: n }, (_, i) => addDays(startISO, i));
-  const perDay = dates.map((d) => verdictOnDate(route, d));
+  const perDay = dates.map((d) => verdictOnDate(route, d, locale));
 
-  const worstNum = perDay.reduce((m, d) => Math.max(m, LEVEL[d.verdict]), 0);
-  const verdict = NUM_TO_VERDICT[worstNum];
+  /*
+    逐日聚合：**已知的禁行优先于未知**。
+
+    这里曾经直接取 LEVEL 的最大值，而 unknown(4) 排在 blocked(3) 之后 ——
+    于是「4 天明确禁行 + 1 天状态未知」会被判成「无法判断」，
+    等于把库里的禁令藏了起来。从决策上讲：只要有一天已知进不去，
+    整段行程就该改期；未知只降低置信度（会在理由里如实说明），不推翻结论。
+  */
+  const unknownDays = perDay.filter((d) => d.verdict === "unknown").map((d) => d.date);
+  const knownDays = perDay.filter((d) => d.verdict !== "unknown");
+  const worstNum = knownDays.reduce((m, d) => Math.max(m, LEVEL[d.verdict]), -1);
+  const verdict: Verdict = worstNum === -1 ? "unknown" : NUM_TO_VERDICT[worstNum];
 
   const hits = aggregate(perDay, (d) => d.hits);
   const staleHits = aggregate(perDay, (d) => d.staleHits);
@@ -438,6 +490,8 @@ export function availabilityFor(
     from: startISO,
     to,
     n,
+    locale,
+    unknownDays,
   });
 
   return {
@@ -456,7 +510,10 @@ export function availabilityFor(
 
 /* ────────────────────────  文案  ──────────────────────── */
 
-function fmt(iso: string): string {
+function fmt(iso: string, locale: Locale): string {
+  if (locale === "en") {
+    return `${MONTHS_EN[Number(iso.slice(5, 7)) - 1]} ${Number(iso.slice(8, 10))}`;
+  }
   return `${Number(iso.slice(5, 7))} 月 ${Number(iso.slice(8, 10))} 日`;
 }
 
@@ -467,17 +524,28 @@ function fmt(iso: string): string {
  * 的一次性封山，渲染成「10 月 21 日 — 7 月 2 日」看起来**完全像一个跨年年度时段**，
  * 用户会以为每年都这样封。年份不是装饰，它区分的是"一次性事件"和"年度制度"。
  */
-function fmtFull(iso: string): string {
-  return `${iso.slice(0, 4)} 年 ${fmt(iso)}`;
+function fmtFull(iso: string, locale: Locale): string {
+  if (locale === "en") return `${fmt(iso, locale)}, ${iso.slice(0, 4)}`;
+  return `${iso.slice(0, 4)} 年 ${fmt(iso, locale)}`;
 }
 
-function spanText(span: TimeSpan): string {
+function spanText(span: TimeSpan, locale: Locale): string {
   if (span.type === "annual") {
-    return `每年 ${span.fromMonth} 月 ${span.fromDay} 日起至 ${span.toMonth} 月 ${span.toDay} 日`;
+    return t(
+      locale,
+      `每年 ${span.fromMonth} 月 ${span.fromDay} 日起至 ${span.toMonth} 月 ${span.toDay} 日`,
+      `every year from ${MONTHS_EN[span.fromMonth! - 1]} ${span.fromDay} to ${MONTHS_EN[span.toMonth! - 1]} ${span.toDay}`,
+    );
   }
-  if (span.to === null) return `${fmtFull(span.from)} 起，恢复时间未公告`;
-  if (span.from === span.to) return fmtFull(span.from);
-  return `${fmtFull(span.from)} — ${fmtFull(span.to)}`;
+  if (span.to === null) {
+    return t(
+      locale,
+      `${fmtFull(span.from!, locale)} 起，恢复时间未公告`,
+      `from ${fmtFull(span.from!, locale)} (reopening not announced)`,
+    );
+  }
+  if (span.from === span.to) return fmtFull(span.from!, locale);
+  return `${fmtFull(span.from!, locale)} — ${fmtFull(span.to, locale)}`;
 }
 
 function explain(
@@ -486,9 +554,13 @@ function explain(
   hits: WindowHit[],
   staleHits: WindowHit[],
   unknownReason: string | null,
-  trip: { from: string; to: string; n: number },
+  trip: { from: string; to: string; n: number; locale: Locale; unknownDays?: string[] },
 ): { headline: string; reasons: string[] } {
-  const range = trip.n === 1 ? fmt(trip.from) : `${fmt(trip.from)} — ${fmt(trip.to)}`;
+  const locale = trip.locale;
+  const range =
+    trip.n === 1
+      ? fmt(trip.from, locale)
+      : `${fmt(trip.from, locale)} — ${fmt(trip.to, locale)}`;
   const reasons: string[] = [];
 
   if (verdict === "unknown") {
@@ -496,26 +568,87 @@ function explain(
     if (unknownReason) out.push(unknownReason);
     for (const h of staleHits) {
       out.push(
-        `相关记录：「${spanText(h.window.span)}」—— ${h.window.reason}（核实于 ${route.provenance.lastVerifiedAt}）`,
+        t(
+          locale,
+          `相关记录：「${spanText(h.window.span, locale)}」—— ${h.window.reason}（核实于 ${route.provenance.lastVerifiedAt}）`,
+          `Related record: "${spanText(h.window.span, locale)}" — ${h.window.reason} (verified ${route.provenance.lastVerifiedAt})`,
+        ),
       );
     }
-    out.push("这不等于「没问题」——请向官方确认后再定行程。");
-    return { headline: `${range} 无法判断`, reasons: out };
+    out.push(
+      t(
+        locale,
+        "这不等于「没问题」——请向官方确认后再定行程。",
+        "This does not mean the route is fine — confirm with the official source before booking.",
+      ),
+    );
+    return { headline: t(locale, `${range} 无法判断`, `${range}: cannot determine`), reasons: out };
   }
 
   for (const h of hits) {
     const w = h.window;
     const covered =
       h.coveredDays === trip.n
-        ? "整个行程"
-        : `行程中的 ${h.coveredDays} 天（${fmt(h.coveredFrom)} 起）`;
-    reasons.push(`${covered}落在「${spanText(w.span)}」内：${w.reason}`);
+        ? t(locale, "整个行程", "The whole trip")
+        : t(
+            locale,
+            `行程中的 ${h.coveredDays} 天（${fmt(h.coveredFrom, locale)} 起）`,
+            `${h.coveredDays} day(s) of the trip (from ${fmt(h.coveredFrom, locale)})`,
+          );
+    reasons.push(
+      t(
+        locale,
+        `${covered}落在「${spanText(w.span, locale)}」内：${w.reason}`,
+        `${covered} falls within "${spanText(w.span, locale)}": ${w.reason}`,
+      ),
+    );
+  }
+
+  // 已有明确结论时，仍要如实交代「另有一些天状态未知」——
+  // 否则用户会以为整段行程都被核实过了。
+  const unknownDays = trip.unknownDays ?? [];
+  if (unknownDays.length > 0) {
+    const sep = locale === "zh" ? "、" : ", ";
+    const shown = unknownDays
+      .slice(0, 3)
+      .map((d) => fmt(d, locale))
+      .join(sep);
+    const more = unknownDays.length > 3 ? (locale === "zh" ? " 等" : ", …") : "";
+    reasons.push(
+      t(
+        locale,
+        `另有 ${unknownDays.length} 天（${shown}${more}）的准入状态未知，那几天仍需按官方信息单独确认。`,
+        `${unknownDays.length} other day(s) are unknown (${shown}${more}); those still need to be confirmed separately with the official source.`,
+      ),
+    );
   }
 
   if (verdict === "blocked") {
+    /* 法律禁令与「这段时间封山」是两件事：前者整条线任何时候都不能走，
+       写「这段日期」会让人以为换个日子就行。 */
+    if (route.permit.status === "forbidden") {
+      return {
+        headline: t(locale, "这条线路禁止进入（与日期无关）", "This route is closed to entry (regardless of dates)"),
+        reasons: [
+          ...reasons,
+          t(
+            locale,
+            "官方通告把整条线路列为禁止进入，不是季节性封山：换日期也不改变结论，旧游记里的走法不代表现在允许。",
+            "The official notice closes the whole route to entry — this is not a seasonal closure, so changing dates does not help, and older trip reports do not mean it is allowed now.",
+          ),
+        ],
+      };
+    }
     return {
-      headline: "这段日期不可进入",
-      reasons: [...reasons, "即使只有部分日期冲突，也应调整行程 —— 进山后再遇闭园是最糟的情况。"],
+      headline: t(locale, "这段日期不可进入", "These dates are not accessible"),
+      reasons: [
+        ...reasons,
+        t(
+          locale,
+          "即使只有部分日期冲突，也应调整行程 —— 进山后再遇闭园是最糟的情况。",
+          "Even a partial overlap means the trip should be moved — walking in and finding the gate closed is the worst case.",
+        ),
+      ],
     };
   }
 
@@ -523,27 +656,51 @@ function explain(
     if (reasons.length === 0) {
       reasons.push(
         route.permit.status === "managed"
-          ? "这条线属于行政管控：需要报备/审批或持证向导，不是买票就能进。"
-          : "这条线需要额外手续才能进入。",
+          ? t(
+              locale,
+              "这条线属于行政管控：需要报备/审批或持证向导，不是买票就能进。",
+              "This route is under administrative control: it needs registration/approval or a licensed guide — a ticket alone is not enough.",
+            )
+          : t(locale, "这条线需要额外手续才能进入。", "This route requires extra paperwork to enter."),
       );
     }
-    if (route.permit.how) reasons.push(`手续：${route.permit.how}`);
-    return { headline: `${range} 可以进，但要先办手续`, reasons };
+    if (route.permit.how) {
+      reasons.push(t(locale, `手续：${route.permit.how}`, `Permit: ${route.permit.how}`));
+    }
+    return {
+      headline: t(locale, `${range} 可以进，但要先办手续`, `${range}: accessible, with a permit`),
+      reasons,
+    };
   }
 
   if (verdict === "advisory") {
-    return { headline: `${range} 可以进，但有明确风险`, reasons };
+    return {
+      headline: t(locale, `${range} 可以进，但有明确风险`, `${range}: accessible, with known hazards`),
+      reasons,
+    };
   }
 
   // open：还要说明"这个结论的把握有多大"
   const notes: string[] = [...reasons];
   if (route.windows.length === 0) {
-    notes.push("⚠ 这条线没有结构化的时段数据，「可进入」仅表示我们没查到冲突，不代表已验证。");
+    notes.push(
+      t(
+        locale,
+        "⚠ 这条线没有结构化的时段数据，「可进入」仅表示我们没查到冲突，不代表已验证。",
+        "⚠ This route has no structured season data. “Accessible” only means we found no conflicting closure — it is not verified.",
+      ),
+    );
   }
   if (route.permit.types.length === 0 && route.permit.required !== true) {
-    notes.push("官方无特殊准入要求，按正常流程进入即可。");
+    notes.push(
+      t(
+        locale,
+        "官方无特殊准入要求，按正常流程进入即可。",
+        "No special access requirement is published; enter as you normally would.",
+      ),
+    );
   }
-  return { headline: `${range} 可以进入`, reasons: notes };
+  return { headline: t(locale, `${range} 可以进入`, `${range}: accessible`), reasons: notes };
 }
 
 /* ────────────────────────  展示元数据  ──────────────────────── */
@@ -556,20 +713,42 @@ export interface VerdictMeta {
   tone: "ok" | "advisory" | "restricted" | "danger" | "unknown";
 }
 
-export const VERDICT_META: Record<Verdict, VerdictMeta> = {
-  open: { label: "可以进入", short: "可进", icon: "✓", tone: "ok" },
-  advisory: { label: "可进 · 有风险", short: "有风险", icon: "⚠", tone: "advisory" },
-  restricted: { label: "可进 · 需手续", short: "需手续", icon: "▣", tone: "restricted" },
-  blocked: { label: "不可进入", short: "不可进", icon: "⛔", tone: "danger" },
-  unknown: { label: "无法判断", short: "未知", icon: "?", tone: "unknown" },
+const VERDICT_META_I18N: Record<Locale, Record<Verdict, VerdictMeta>> = {
+  zh: {
+    open: { label: "可以进入", short: "可进", icon: "✓", tone: "ok" },
+    advisory: { label: "可进 · 有风险", short: "有风险", icon: "⚠", tone: "advisory" },
+    restricted: { label: "可进 · 需手续", short: "需手续", icon: "▣", tone: "restricted" },
+    blocked: { label: "不可进入", short: "不可进", icon: "⛔", tone: "danger" },
+    unknown: { label: "无法判断", short: "未知", icon: "?", tone: "unknown" },
+  },
+  en: {
+    open: { label: "Accessible", short: "Open", icon: "✓", tone: "ok" },
+    advisory: { label: "Accessible · hazards", short: "Hazards", icon: "⚠", tone: "advisory" },
+    restricted: { label: "Accessible · permit needed", short: "Permit needed", icon: "▣", tone: "restricted" },
+    blocked: { label: "Not accessible", short: "Closed", icon: "⛔", tone: "danger" },
+    unknown: { label: "Cannot determine", short: "Unknown", icon: "?", tone: "unknown" },
+  },
 };
 
+export function verdictMeta(verdict: Verdict, locale: Locale): VerdictMeta {
+  return VERDICT_META_I18N[locale][verdict];
+}
+
+/** @deprecated 用 `verdictMeta(verdict, locale)`；保留到所有调用方迁移完。 */
+export const VERDICT_META: Record<Verdict, VerdictMeta> = VERDICT_META_I18N.zh;
+
+/**
+ * 五态对应的填充色（逐日色带 / 图例 / 时间轴共用）。
+ *
+ * 只用于**填充与圆点**，不要拿去当文字色 —— 文字一律走 globals.css 的
+ * `*-ink` 令牌（对比度达标）。这里的值是 palette 的 JS 版，与 @theme 同源。
+ */
 export const VERDICT_HEX: Record<VerdictMeta["tone"], string> = {
-  ok: "#3f9142",
-  advisory: "#d4a017",
-  restricted: "#c2620a",
-  danger: "#b3261e",
-  unknown: "#c9c6be",
+  ok: palette.ok,
+  advisory: palette.warn,
+  restricted: palette.advisory,
+  danger: palette.danger,
+  unknown: palette.line,
 };
 
 /* ────────────────────────  推荐窗口  ──────────────────────── */
@@ -629,6 +808,7 @@ export function recommendedWindows(
   route: Route,
   fromISO: string,
   daysNeeded: number,
+  locale: Locale = "zh",
   count = 3,
   horizonDays = 730,
 ): RecommendedWindow[] {
@@ -641,7 +821,7 @@ export function recommendedWindows(
 
   for (let i = 0; i < horizonDays; i++) {
     const iso = addDays(fromISO, i);
-    const v = verdictOnDate(route, iso).verdict;
+    const v = verdictOnDate(route, iso, locale).verdict;
 
     if (WALKABLE.includes(v)) {
       if (runStart === null) {

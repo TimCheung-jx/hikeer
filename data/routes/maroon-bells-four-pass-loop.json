@@ -9,7 +9,7 @@
   "location": {
     "regionGroup": "北美",
     "province": "美国·科罗拉多州",
-    "area": "Maroon Bells–Snowmass Wilderness，White River National Forest",
+    "area": "Maroon Bells–Snowmass Wilderness, White River National Forest",
     "startPoint": "Maroon Lake Trailhead",
     "endPoint": "Maroon Lake Trailhead（环线闭合）"
   },
@@ -85,7 +85,7 @@
         "mandatory": true,
         "free": false,
         "cost": "5/1–10/31 每人每晚 $10；预订费 $6",
-        "where": "recreation.gov，permit 4675333",
+        "where": "recreation.gov, permit 4675333",
         "leadTime": "2027 季放票：2/15（4–7 月）、6/15（8–11 月）、10/15（12 月–次年 3 月）08:00 MT",
         "materials": [
           "许可证",

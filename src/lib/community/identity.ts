@@ -74,7 +74,10 @@ function sign(payload: string, key: string): string {
 
 export function issueToken(name: string): Author & { token: string } {
   const key = inviteCode();
-  if (!key) throw new Error("交流功能未启用（缺少 HIKEER_INVITE_CODE）");
+  // 开发者断言：API 层（join / reports / comments）都先查 communityEnabled()，
+  // 走不到这里；即便走到，抛出的也是服务端错误（用户只看到 500），不是界面文案，
+  // 所以用英文写，避免在英文页的日志里留下中文。
+  if (!key) throw new Error("Community features are disabled (HIKEER_INVITE_CODE is missing)");
 
   const name64 = Buffer.from(name, "utf8").toString("base64url");
   const id = crypto.randomBytes(12).toString("base64url");

@@ -11,7 +11,7 @@
     "regionGroup": "欧洲",
     "province": "意大利·坎帕尼亚（Salerno 省，Amalfi 海岸）",
     "area": "Agerola（Bomerano）→ Positano（Nocelle），沿 Lattari 山崖",
-    "startPoint": "Bomerano（Agerola）",
+    "startPoint": "Bomerano (Agerola)",
     "endPoint": "Nocelle（Positano 上村）"
   },
   "trail": {
@@ -1542,7 +1542,7 @@
   },
   "access": {
     "nearestCity": "Naples（那不勒斯）/ Amalfi / Positano",
-    "nearestAirport": "Naples International（NAP）",
+    "nearestAirport": "Naples International (NAP)",
     "driveHoursFromCity": null,
     "selfDriveOk": false,
     "charterNeeded": false,
@@ -1582,7 +1582,7 @@
     "camps": [
       {
         "day": 1,
-        "name": "Bomerano（Agerola）",
+        "name": "Bomerano (Agerola)",
         "altitudeM": null,
         "water": "村内有饮水点",
         "condition": "起点，巴士可达，有民宿与餐馆",
@@ -1698,7 +1698,7 @@
       {
         "title": "CAI Campania — 意大利登山俱乐部坎帕尼亚分会",
         "url": "https://www.caicampania.it/",
-        "site": "caicampania.it（CAI）",
+        "site": "caicampania.it (CAI)",
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"

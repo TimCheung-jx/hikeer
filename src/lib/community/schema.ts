@@ -14,9 +14,12 @@
  *      必须长得不一样 —— 否则 §2 那道闸门在视觉上就白做了。
  */
 
+// i18n-allow-bilingual：本文件是交流层数据契约，枚举中文值是数据、双语在 entryOutcomeLabel 等函数里并排给。
+
 import { z } from "zod";
 
 import { isValidISODate } from "@/lib/availability";
+import type { Locale } from "@/i18n/config";
 import { CROWD_LEVELS } from "@/lib/schema";
 
 /* ────────────────────────  枚举  ──────────────────────── */
@@ -39,14 +42,33 @@ export const ENTRY_OUTCOMES = [
 export const EntryOutcomeSchema = z.enum(ENTRY_OUTCOMES);
 export type EntryOutcome = z.infer<typeof EntryOutcomeSchema>;
 
-export const ENTRY_OUTCOME_LABEL: Record<EntryOutcome, string> = {
-  ticketed: "买票正常进入",
-  permitted: "办手续后进入",
-  guided: "跟团队/向导进入",
-  slipped: "未办手续进入",
-  turned_back: "被劝返，没能进入",
-  aborted: "进山后中止",
+/** 进入方式的中英名。键集与 ENTRY_OUTCOMES 一一对应，漏一个会编译报错。 */
+const ENTRY_OUTCOME_LABEL_I18N: Record<Locale, Record<EntryOutcome, string>> = {
+  zh: {
+    ticketed: "买票正常进入",
+    permitted: "办手续后进入",
+    guided: "跟团队/向导进入",
+    slipped: "未办手续进入",
+    turned_back: "被劝返，没能进入",
+    aborted: "进山后中止",
+  },
+  en: {
+    ticketed: "Entered on a ticket",
+    permitted: "Entered after permits/filing",
+    guided: "Entered with a guide or group",
+    slipped: "Entered without permits",
+    turned_back: "Turned back at the entrance",
+    aborted: "Aborted after entering",
+  },
 };
+
+/** @deprecated 中文常量；界面走 `entryOutcomeLabel(value, locale)`。 */
+export const ENTRY_OUTCOME_LABEL: Record<EntryOutcome, string> = ENTRY_OUTCOME_LABEL_I18N.zh;
+
+/** 用户可见的「这次实际怎么进去的」。 */
+export function entryOutcomeLabel(outcome: EntryOutcome, locale: Locale): string {
+  return ENTRY_OUTCOME_LABEL_I18N[locale][outcome] ?? ENTRY_OUTCOME_LABEL_I18N.zh[outcome];
+}
 
 /** 只有这几种算「真的走完了」，才参与里程/天数对账。 */
 export const COMPLETED_OUTCOMES: readonly EntryOutcome[] = [
@@ -60,11 +82,27 @@ export const VISIBILITIES = ["public", "circle", "private"] as const;
 export const VisibilitySchema = z.enum(VISIBILITIES);
 export type Visibility = z.infer<typeof VisibilitySchema>;
 
-export const VISIBILITY_LABEL: Record<Visibility, string> = {
-  public: "公开",
-  circle: "仅同好可见",
-  private: "仅自己可见",
+/** 可见范围的中英名。 */
+const VISIBILITY_LABEL_I18N: Record<Locale, Record<Visibility, string>> = {
+  zh: {
+    public: "公开",
+    circle: "仅同好可见",
+    private: "仅自己可见",
+  },
+  en: {
+    public: "Public",
+    circle: "Visible to members",
+    private: "Only me",
+  },
 };
+
+/** @deprecated 中文常量；界面走 `visibilityLabel(value, locale)`。 */
+export const VISIBILITY_LABEL: Record<Visibility, string> = VISIBILITY_LABEL_I18N.zh;
+
+/** 用户可见的可见范围名。 */
+export function visibilityLabel(visibility: Visibility, locale: Locale): string {
+  return VISIBILITY_LABEL_I18N[locale][visibility] ?? VISIBILITY_LABEL_I18N.zh[visibility];
+}
 
 /** 越小越公开。用于「用户只能改得更私密，不能越过路线上限」的判定。 */
 export const VISIBILITY_RANK: Record<Visibility, number> = {
@@ -113,7 +151,7 @@ export const LIMITS = {
  */
 const ISODate = z
   .string()
-  .refine(isValidISODate, { message: "日期必须是合法的 YYYY-MM-DD" });
+  .refine(isValidISODate, { message: "validateDate" });
 
 /**
  * 昵称。刻意不叫「用户名」—— 它不是账号，只是一枚署名。
@@ -122,11 +160,11 @@ const ISODate = z
 const Nickname = z
   .string()
   .trim()
-  .min(1, "请填一个昵称")
-  .max(LIMITS.nicknameChars, `昵称最多 ${LIMITS.nicknameChars} 个字`)
+  .min(1, "validateNicknameRequired")
+  .max(LIMITS.nicknameChars, "validateNicknameTooLong")
   // eslint-disable-next-line no-control-regex
   .refine((s) => !/[\u0000-\u001f\u007f\u200b-\u200f\u2028\u2029\ufeff]/.test(s), {
-    message: "昵称里不能有控制字符或零宽字符",
+    message: "validateNicknameControl",
   });
 
 /* ────────────────────────  实测报告  ──────────────────────── */
@@ -153,11 +191,11 @@ export const ReportInputSchema = z
     visibility: VisibilitySchema,
   })
   .refine((r) => r.endDate >= r.startDate, {
-    message: "结束日期不能早于出发日期",
+    message: "validateEndBeforeStart",
     path: ["endDate"],
   })
   .refine((r) => r.endDate <= new Date().toISOString().slice(0, 10), {
-    message: "实测只记录已经走完的行程 —— 结束日期不能在将来",
+    message: "validateEndInFuture",
     path: ["endDate"],
   });
 

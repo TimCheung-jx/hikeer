@@ -1,3 +1,5 @@
+"use client";
+
 /**
  * 页脚
  * ====
@@ -17,29 +19,61 @@
  *         页脚要是藏在右栏滚动内容的底部，截图里就永远看不到它，
  *         而那恰恰是最需要带上域名和署名的场景。所以做成常驻的底栏。
  *
- * ⚠ 年份用 `new Date()`。这**在服务端组件里是安全的** ——
- * App Router 不会在客户端重新执行服务端组件，不存在两端渲染不一致的问题。
+ * 客户端组件的理由与 SiteHeader 相同：文案要跟着 `LocaleProvider` 的语言走。
  */
 
-/*
-  归属文案必须覆盖两种轨迹来源（v1.7）。
-
-  原先只写 "© OpenStreetMap contributors" —— 香港两条线的轨迹其实来自
-  渔护署的官方开放数据，统一署 OSM 既错标版权、也抹掉了真正该署名的发布机构。
-  逐条的真实出处写在 `geometry.sources` 里，地图上另有专门署名条。
-*/
 import Link from "next/link";
 
-const DATA_CREDIT =
-  "轨迹与点位 © OpenStreetMap contributors（ODbL）或官方开放数据（香港渔护署 / CSDI，逐条标注） · 地形高程 © Open-Meteo / Copernicus DEM";
+import { useCopy, useHref } from "@/i18n/client";
+import { copy } from "@/i18n/copy";
+
+const COPY = copy({
+  zh: {
+    rights: "保留所有权利",
+    about: "关于 hikeer",
+    contact: "联系方式",
+    aboutShort: "关于",
+    contactShort: "联系方式",
+    credit:
+      "轨迹与点位 © OpenStreetMap contributors（ODbL）或官方开放数据（香港渔护署 / CSDI，逐条标注） · 地形高程 © Open-Meteo / Copernicus DEM",
+    basemapBefore: "底图 © OpenTopoMap（",
+    basemapAfter: "）· 地图数据 © OpenStreetMap contributors",
+  },
+  en: {
+    rights: "All rights reserved",
+    about: "About hikeer",
+    contact: "Contact",
+    aboutShort: "About",
+    contactShort: "Contact",
+    credit:
+      "Tracks & waypoints © OpenStreetMap contributors (ODbL) or official open data (HK AFCD / CSDI, itemized per route) · Elevation © Open-Meteo / Copernicus DEM",
+    basemapBefore: "Basemap © OpenTopoMap (",
+    basemapAfter: ") · Map data © OpenStreetMap contributors",
+  },
+});
 
 export function SiteFooter({ variant = "full" }: { variant?: "full" | "bar" }) {
+  const t = useCopy(COPY);
+  const href = useHref();
   const year = new Date().getFullYear();
+
+  /*
+    许可证名「CC-BY-SA」里的连字符是 CSS 允许的断行点，页脚在 1280px 宽时会被
+    劈成 "CC-" / "BY-SA）" 两行。用 nowrap 包住这段让换行落在括号前，
+    文字本身保持 ASCII —— 有人要复制署名时不会被不可见字符坑到。
+  */
+  const basemap = (
+    <>
+      {t("basemapBefore")}
+      <span className="whitespace-nowrap">CC-BY-SA</span>
+      {t("basemapAfter")}
+    </>
+  );
 
   if (variant === "bar") {
     return (
-      <footer className="shrink-0 border-t border-line bg-white px-5 py-1.5">
-        <div className="flex items-center justify-between gap-4 text-[10.5px] text-ink-faint">
+      <footer className="shrink-0 border-t border-line bg-card px-5 safe-bottom-tight pt-1.5">
+        <div className="flex items-center justify-between gap-4 text-ann text-ink-faint">
           <p className="shrink-0">
             © {year}{" "}
             <a
@@ -49,43 +83,52 @@ export function SiteFooter({ variant = "full" }: { variant?: "full" | "bar" }) {
               hikeer.vip
             </a>
             {" · "}
-            <Link href="/about" className="transition hover:text-brand">
-              关于
+            <Link href={href("/about")} className="transition hover:text-brand">
+              {t("aboutShort")}
             </Link>
             {" · "}
-            <Link href="/contact" className="transition hover:text-brand">
-              联系方式
+            <Link href={href("/contact")} className="transition hover:text-brand">
+              {t("contactShort")}
             </Link>
           </p>
-          <p className="truncate text-right">{DATA_CREDIT} · 底图 © Esri</p>
+          <p className="truncate text-right">
+            {t("credit")} · {basemap}
+          </p>
         </div>
       </footer>
     );
   }
 
+  /*
+    ── 为什么是「左一栏 / 右一栏」而不是三栏并排 ──
+    三栏时中间那对链接（About / Contact）自己占一栏，英文版的署名又长到必须换行，
+    于是三块各按自己的行高居中：版权落在第一行、署名从第二行开始，
+    窄一点的窗口里看起来就是两行字挤在一起。改成两栏、按基线对齐、
+    署名限宽右对齐 —— 换行只发生在它自己那一栏里，不会和左边那行错位。
+  */
   return (
-    <footer className="border-t border-line/60 px-5 py-4 sm:px-8">
-      <div className="mx-auto flex max-w-[1320px] flex-col items-center justify-between gap-2 text-center text-[11px] leading-relaxed text-ink-faint sm:flex-row sm:text-left">
-        <p className="shrink-0">
-          © {year}{" "}
-          <a
-            href="https://hikeer.vip"
-            className="font-medium text-ink-soft transition hover:text-brand"
-          >
-            hikeer.vip
-          </a>{" "}
-          · 保留所有权利
-        </p>
-        <p className="flex shrink-0 gap-3">
-          <Link href="/about" className="transition hover:text-brand">
-            关于 hikeer
+    <footer className="border-t border-line/60 px-5 safe-bottom pt-4 sm:px-8">
+      <div className="mx-auto flex max-w-[1320px] flex-col items-center gap-1.5 text-center text-ann leading-relaxed text-ink-faint sm:flex-row sm:items-baseline sm:justify-between sm:gap-6 sm:text-left">
+        <p className="flex shrink-0 flex-wrap items-center justify-center gap-x-3 gap-y-1">
+          <span>
+            © {year}{" "}
+            <a
+              href="https://hikeer.vip"
+              className="font-medium text-ink-soft transition hover:text-brand"
+            >
+              hikeer.vip
+            </a>{" "}
+            · {t("rights")}
+          </span>
+          <Link href={href("/about")} className="transition hover:text-brand">
+            {t("about")}
           </Link>
-          <Link href="/contact" className="transition hover:text-brand">
-            联系方式
+          <Link href={href("/contact")} className="transition hover:text-brand">
+            {t("contact")}
           </Link>
         </p>
-        <p>
-          {DATA_CREDIT} · 底图 © Esri
+        <p className="sm:max-w-[64%] sm:text-right">
+          {t("credit")} · {basemap}
         </p>
       </div>
     </footer>

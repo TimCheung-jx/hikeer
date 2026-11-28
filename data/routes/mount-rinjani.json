@@ -662,7 +662,7 @@
     }
   },
   "access": {
-    "nearestCity": "Mataram／Sembalun",
+    "nearestCity": "Mataram / Sembalun",
     "nearestAirport": "龙目国际机场（LOP）",
     "driveHoursFromCity": 2.5,
     "selfDriveOk": true,

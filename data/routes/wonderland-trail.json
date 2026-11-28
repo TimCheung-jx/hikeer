@@ -2565,9 +2565,9 @@
   },
   "safety": {
     "escapeRoutes": [
-      "Longmire（SR706）",
-      "White River（SR410）",
-      "Sunrise（SR410）",
+      "Longmire (SR706)",
+      "White River (SR410)",
+      "Sunrise (SR410)",
       "Mowich Lake（SR165，当前道路关闭）",
       "Carbon River（当前不可达）"
     ],

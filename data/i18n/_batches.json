@@ -1,0 +1,190 @@
+{
+ "totalChars": 440845,
+ "totalKeys": 10824,
+ "batches": [
+  {
+   "batch": 1,
+   "chars": 44624,
+   "keys": 1184,
+   "count": 11,
+   "routes": [
+    "cangshan-yudai-trail",
+    "julian-alps-trail",
+    "kailash-kora",
+    "kalalau-trail",
+    "mount-assiniboine",
+    "offas-dyke-path",
+    "pennine-way",
+    "sentiero-degli-dei",
+    "tonquin-valley",
+    "via-alpina-red-1",
+    "xueshan-main-east"
+   ]
+  },
+  {
+   "batch": 2,
+   "chars": 44623,
+   "keys": 1147,
+   "count": 11,
+   "routes": [
+    "camino-frances",
+    "goechala",
+    "gokyo-lakes",
+    "gr20-corsica",
+    "lycian-way",
+    "qizanggou",
+    "rota-vicentina",
+    "routeburn-track",
+    "salkantay-trek",
+    "three-capes-track",
+    "zion-narrows"
+   ]
+  },
+  {
+   "batch": 3,
+   "chars": 44446,
+   "keys": 1013,
+   "count": 9,
+   "routes": [
+    "aconcagua-base-camp",
+    "ala-kul",
+    "daisetsuzan",
+    "hadrians-wall-path",
+    "half-dome",
+    "markha-valley",
+    "milford-track",
+    "west-coast-trail",
+    "yala-xueshan-traverse"
+   ]
+  },
+  {
+   "batch": 4,
+   "chars": 44403,
+   "keys": 1186,
+   "count": 11,
+   "routes": [
+    "alta-via-1",
+    "annapurna-base-camp",
+    "annapurna-circuit",
+    "changpinggou-bipenggou-traverse",
+    "gr11-pyrenees",
+    "huayhuash-circuit",
+    "kungsleden",
+    "simien-mountains",
+    "tateyama-kurobe",
+    "tour-du-mont-blanc",
+    "wonderland-trail"
+   ]
+  },
+  {
+   "batch": 5,
+   "chars": 44350,
+   "keys": 1127,
+   "count": 11,
+   "routes": [
+    "berg-lake-trail",
+    "camino-portugues",
+    "fagaras-ridge",
+    "jotunheimen-traverse",
+    "kumano-kodo-nakahechi",
+    "laguna-de-los-tres",
+    "mount-rinjani",
+    "mount-toubkal",
+    "nakasendo",
+    "via-dinarica",
+    "wusun-gudao"
+   ]
+  },
+  {
+   "batch": 6,
+   "chars": 44045,
+   "keys": 1146,
+   "count": 11,
+   "routes": [
+    "baima-xueshan-traverse",
+    "coast-to-coast-walk",
+    "hampta-pass",
+    "high-sierra-trail",
+    "jiaming-lake",
+    "lantau-trail",
+    "larapinta-trail",
+    "peaks-of-the-balkans",
+    "timberline-trail",
+    "torres-del-paine-w",
+    "yakushima-arakawa"
+   ]
+  },
+  {
+   "batch": 7,
+   "chars": 43932,
+   "keys": 1076,
+   "count": 11,
+   "routes": [
+    "ausangate-circuit",
+    "camino-primitivo",
+    "fansipan",
+    "fuji-yoshida-trail",
+    "grand-canyon-rim-to-rim",
+    "john-muir-trail",
+    "langtang-valley",
+    "maclehose-trail",
+    "tahoe-rim-trail",
+    "walkers-haute-route",
+    "yubeng"
+   ]
+  },
+  {
+   "batch": 8,
+   "chars": 43564,
+   "keys": 1097,
+   "count": 12,
+   "routes": [
+    "alta-via-2",
+    "everest-base-camp",
+    "hallasan-seongpanak",
+    "mount-kinabalu",
+    "mount-whitney",
+    "seoraksan-daecheongbong",
+    "tatranska-magistrala",
+    "tiger-leaping-high-trail",
+    "tongariro-northern-circuit",
+    "tre-cime-di-lavaredo",
+    "west-highland-way",
+    "yushan-main-peak"
+   ]
+  },
+  {
+   "batch": 9,
+   "chars": 43452,
+   "keys": 739,
+   "count": 7,
+   "routes": [
+    "camino-del-norte",
+    "fimmvorduhals",
+    "jeju-olle-trail",
+    "long-trail",
+    "maroon-bells-four-pass-loop",
+    "siguniang-dafeng",
+    "south-west-coast-path"
+   ]
+  },
+  {
+   "batch": 10,
+   "chars": 43406,
+   "keys": 1109,
+   "count": 10,
+   "routes": [
+    "abel-tasman-coast-track",
+    "gr10-pyrenees",
+    "inca-trail",
+    "k2-base-camp",
+    "kepler-track",
+    "kilimanjaro-machame",
+    "laugavegur",
+    "manaslu-circuit",
+    "overland-track",
+    "wutai-loop"
+   ]
+  }
+ ]
+}

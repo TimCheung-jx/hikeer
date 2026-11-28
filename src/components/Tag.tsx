@@ -22,9 +22,9 @@ import type { ReactNode } from "react";
 export type TagTone = "danger" | "warn" | "ok" | "brand" | "muted" | "unknown";
 
 const TONE: Record<TagTone, string> = {
-  danger: "bg-danger-soft text-danger",
-  warn: "bg-warn-soft text-warn",
-  ok: "bg-ok-soft text-ok",
+  danger: "bg-danger-soft text-danger-ink",
+  warn: "bg-warn-soft text-warn-ink",
+  ok: "bg-ok-soft text-ok-ink",
   brand: "bg-brand-soft text-brand",
   muted: "bg-paper text-ink-soft",
   // 虚线边框是刻意的：它让「未核实」一眼区别于实心的中性标签
@@ -46,8 +46,8 @@ export function Tag({ tone = "muted", children, title, icon, dense = false }: Ta
   return (
     <span
       title={title}
-      className={`inline-flex shrink-0 items-center gap-0.5 rounded font-medium ${TONE[tone]} ${
-        dense ? "px-1 py-0 text-[10px]" : "px-1.5 py-0.5 text-[11px]"
+      className={`inline-flex shrink-0 items-center gap-0.5 rounded-full font-medium ${TONE[tone]} ${
+        dense ? "px-1 py-0 text-ann" : "px-1.5 py-0.5 text-ann"
       }`}
     >
       {icon && <span aria-hidden>{icon}</span>}
@@ -67,21 +67,27 @@ export function Metric({
   value,
   /** 未核实时的呈现。传 null 的 value 会自动走这个分支 */
   strong = false,
+  /**
+   * 「未核实」的文案由调用方传入 —— 这个组件是共享的，不能自己写死一种语言。
+   * 必传：漏传会在 typecheck 阶段报错，而不是悄悄回退到某一种语言。
+   */
+  emptyLabel,
 }: {
   label: string;
   value: ReactNode;
   strong?: boolean;
+  emptyLabel: string;
 }) {
   const empty = value === null || value === undefined || value === "";
   return (
     <div className="min-w-0">
-      <div className="text-[10px] tracking-wide text-ink-faint">{label}</div>
+      <div className="text-ann tracking-wide text-ink-faint">{label}</div>
       <div
         className={`mt-0.5 truncate font-mono tabular-nums ${
-          strong ? "text-[14px] font-semibold text-ink" : "text-[12.5px] text-ink-soft"
+          strong ? "text-sub font-semibold text-ink" : "text-body text-ink-soft"
         }`}
       >
-        {empty ? <span className="font-sans italic text-ink-faint/80">未核实</span> : value}
+        {empty ? <span className="font-sans italic text-ink-faint/80">{emptyLabel}</span> : value}
       </div>
     </div>
   );
@@ -105,7 +111,7 @@ export function Disclosure({
 }) {
   return (
     <details className={className}>
-      <summary className="cursor-pointer list-none text-[11.5px] font-medium text-ink-faint transition hover:text-ink-soft [&::-webkit-details-marker]:hidden">
+      <summary className="cursor-pointer list-none text-aux font-medium text-ink-faint transition hover:text-ink-soft [&::-webkit-details-marker]:hidden">
         {summary} <span aria-hidden>▾</span>
       </summary>
       <div className="mt-2">{children}</div>

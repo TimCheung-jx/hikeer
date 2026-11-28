@@ -3192,7 +3192,7 @@
   },
   "access": {
     "nearestCity": "Trieste（起点）/ Nice（终点侧，铁路与机场枢纽）",
-    "nearestAirport": "Trieste（TRS）；Nice（NCE）",
+    "nearestAirport": "Trieste (TRS); Nice (NCE)",
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
@@ -3256,7 +3256,7 @@
       },
       {
         "day": null,
-        "name": "Refuge de Nice（Mercantour）",
+        "name": "Refuge de Nice (Mercantour)",
         "altitudeM": null,
         "water": null,
         "condition": "官方提到的重新汇入红线节点，山屋",

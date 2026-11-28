@@ -9,9 +9,9 @@
   "location": {
     "regionGroup": "非洲",
     "province": "坦桑尼亚·乞力马扎罗区",
-    "area": "Kilimanjaro National Park（Machame Gate / Moshi）",
-    "startPoint": "Machame Gate（1,640 m）",
-    "endPoint": "Mweka Gate（1,640 m）"
+    "area": "Kilimanjaro National Park (Machame Gate / Moshi)",
+    "startPoint": "Machame Gate (1,640 m)",
+    "endPoint": "Mweka Gate (1,640 m)"
   },
   "trail": {
     "type": "穿越",
@@ -3059,7 +3059,7 @@
       {
         "title": "Machame Route – 7-day Kilimanjaro guide",
         "url": "https://mountkilimanjaroclimb.com/routes/machame/",
-        "site": "Mount Kilimanjaro Climb（Bobby Tours）",
+        "site": "Mount Kilimanjaro Climb (Bobby Tours)",
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
@@ -3067,7 +3067,7 @@
       {
         "title": "Can you climb Kilimanjaro without a guide? No — TANAPA",
         "url": "https://mountkilimanjaroclimb.com/blog/can-you-climb-kilimanjaro-without-guide/",
-        "site": "Mount Kilimanjaro Climb（Bobby Tours）",
+        "site": "Mount Kilimanjaro Climb (Bobby Tours)",
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"

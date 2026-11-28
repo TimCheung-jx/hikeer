@@ -17,44 +17,116 @@
   /* 数字用等宽：里程 / 爬升 / 海拔要能对齐、能比较 */
   --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
 
-  /* ── v2.0 设计令牌（按产品规范 §4 Design System Tokens）──
-     底色 slate-50、卡片纯白、1px slate-200 描边。
-     从暖纸色改成中性灰蓝，是为了高密度仪表盘：白卡片 + 细描边能让
-     大量数字和标签在同一屏里保持层次，暖色调在密集排布下会糊成一片。 */
-  --color-paper: #f8fafc; /* slate-50  页面底色 */
+  /*
+   * 展示字体：宋体。
+   *
+   * 首屏那句「循此苦旅，以达繁星。」是这个产品唯一抒情的地方。
+   * 黑体把它读成 banner，宋体才读得像一本路书的扉页 —— 而"路书"
+   * 正是 PRD §5.7 给这个产品的定位。全站只在这一处用。
+   *
+   * 不引中文 webfont：一个字符集的子集动辄几 MB，而这条标题的差异
+   * 只在大字号下才看得出来，不值得用首屏时间换。系统字体按平台降级，
+   * 宋体 / 思源宋体 / SimSun 都是衬线，气质一致。
+   */
+  --font-display:
+    "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", serif;
+
+  /* ── v2.3 设计令牌：高山草甸 ──
+     v2.0 是 slate 中性灰蓝（"很素"），v2.2 试过赭石土林（暖纸 + 陶土红，
+     用户反馈"颜色太沉"）。v2.3 换成草甸绿：纸是带一点绿的米白、字是深墨绿、
+     强调色是松林绿（#2f6b4f），状态色同族。仍是只换值，版式与字号不动。 */
+  --color-paper: #f6f7f2; /* 草甸 · 纸色（米白带一点绿） */
   --color-card: #ffffff; /* 卡片面 */
-  --color-line: #e2e8f0; /* slate-200 描边 */
-  --color-line-soft: #f1f5f9; /* slate-100 分隔线 */
+  --color-line: #e2e6da; /* 描边（灰绿） */
+  --color-line-soft: #eef1e7; /* 分隔线 */
 
-  --color-ink: #0f172a; /* slate-900 主文字 */
-  --color-ink-soft: #334155; /* slate-700 正文数据 */
-  --color-ink-faint: #64748b; /* slate-500 说明与标注 */
+  --color-ink: #16241c; /* 主文字（深墨绿，15.0:1 on paper） */
+  --color-ink-soft: #33453a; /* 正文数据（9.5:1） */
+  --color-ink-faint: #5f7165; /* 说明与标注（4.83:1 on paper） */
 
-  /* 品牌 / 轨迹主色：Alpine Blue */
-  --color-brand: #2563eb;
-  --color-brand-soft: #eff6ff;
+  /* 品牌 / 轨迹主色：松林绿 */
+  --color-brand: #2f6b4f;
+  --color-brand-soft: #e9f2eb;
 
-  /* 警示：Amber Flame */
-  --color-warn: #d97706;
-  --color-warn-soft: #fffbeb;
+  /* 警示：琥珀。实心底 + 白字 4.5:1，所以比原设计 #b87718 压深一档 */
+  --color-warn: #a8681a;
+  --color-warn-soft: #fdf3e2;
 
-  /* 危险：Crimson Alert。只留给「现在就是去不了」 */
-  --color-danger: #dc2626;
-  --color-danger-soft: #fef2f2;
+  /* 危险：砖红。只留给「现在就是去不了」 */
+  --color-danger: #b23a2c;
+  --color-danger-soft: #fceceb;
 
-  /* 安全：Emerald Forest */
-  --color-ok: #059669;
-  --color-ok-soft: #ecfdf5;
+  /* 安全：草甸绿 */
+  --color-ok: #2f7d57;
+  --color-ok-soft: #eaf4ee;
 
   /* 「可进但有风险」单独一色。它和「需手续」是两件事：
      前者是自然条件（雨季落石），后者是行政门槛（要办通行证）。
      用同一种琥珀会让用户分不清该防天气还是该跑手续。 */
-  --color-advisory: #a16207;
-  --color-advisory-soft: #fefce8;
+  --color-advisory: #8f6c1c;
+  --color-advisory-soft: #fbf5df;
+
+  /*
+   * ── 文字专用色（v2.1）──
+   *
+   * 上面那组是**填充色**：色块底、状态点、图表面积。
+   * 它们当文字色用会不达标 —— 实测对比度（白底）：
+   *   warn #d97706 → 3.19、ok #059669 → 3.77、danger #dc2626 → 4.83（勉强）
+   * 而这些颜色恰恰大量用在 11–12px 的小字上（状态标签、可信度），
+   * WCAG AA 对正文要求 4.5:1，小字尤其不能将就。
+   *
+   * 所以文字一律用 *-ink 这一组（同色相、加暗），
+   * 填充/边框继续用上面那组。两者不要混用：
+   *   bg-warn-soft + text-warn-ink   ✅
+   *   bg-warn-soft + text-warn       ❌ 3.07:1
+   */
+  --color-warn-ink: #8a5510; /* on warn-soft 5.6:1 · on white 6.2:1 */
+  --color-ok-ink: #1f6042; /* on ok-soft 6.7:1 · on white 7.5:1 */
+  --color-danger-ink: #8f2b1f; /* on danger-soft 7.2:1 · on white 8.3:1 */
+  --color-advisory-ink: #6b4f10; /* on advisory-soft 7.0:1 · on white 7.6:1 */
+
+  /*
+   * ── 字号阶梯（v2.1）──
+   *
+   * 质检报告实测全站有 21 种字号（9 → 52px），11px 一种就出现 75 次。
+   * 这不是"精细"，是**没有体系**：读者分不清 11 和 11.5 的区别，
+   * 但会感觉到整页"字都在飘"。
+   *
+   * 收敛成 9 个具名档位（对应报告的 7 档语义：标注/辅助/正文/小标题/
+   * 卡片标题/小节/大数字/大标题），档内差 ≥2px 才看得出层次。
+   * 只允许用这 9 个类名，禁止再写 text-[12.5px] 这类任意值。
+   *
+   *   text-ann      11px  标注：单位、图例、角标、证据行
+   *   text-aux      12px  辅助：说明、次要信息、表格头
+   *   text-body     13px  正文·默认：段落、列表、按钮
+   *   text-sub      15px  小标题：分组标题、卡片副标题
+   *   text-h        18px  卡片标题：路线名、区块名（用 h 不用 card：--color-card 已占用同名）
+   *   text-title    24px  小节：页面内区块大标题
+   *   text-kpi      28px  数据：KPI 大数字
+   *   text-display  40px  大标题：页面主标题 / 首屏
+   *
+   * 正文最小 13px（移动端 15px，见下方 media query）。
+   */
+  --text-ann: 11px;
+  --text-ann--line-height: 1.5;
+  --text-aux: 12px;
+  --text-aux--line-height: 1.55;
+  --text-body: 13px;
+  --text-body--line-height: 1.65;
+  --text-sub: 15px;
+  --text-sub--line-height: 1.5;
+  --text-h: 18px;
+  --text-h--line-height: 1.4;
+  --text-title: 24px;
+  --text-title--line-height: 1.3;
+  --text-kpi: 28px;
+  --text-kpi--line-height: 1.15;
+  --text-display: 40px;
+  --text-display--line-height: 1.15;
 
   /* 海拔剖面 */
-  --color-alt: #64748b;
-  --color-alt-fill: #e2e8f0;
+  --color-alt: #7c8a7f;
+  --color-alt-fill: #dfe5da;
 
   /* 规范 §4 指定的卡片阴影 */
   --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.05);
@@ -64,6 +136,47 @@
 html {
   /* 锚点跳转平滑，chips 切换时不跳动 */
   scroll-behavior: smooth;
+  /*
+   * 双击不缩放：移动端点 chip / 链接时，浏览器会等 300ms 判断是不是双击，
+   * 那 300ms 就是"点了没反应"的体感来源。pinch 缩放不受影响。
+   */
+  touch-action: manipulation;
+  /* iOS 横屏时不自动放大字号（否则整页排版会变形） */
+  -webkit-text-size-adjust: 100%;
+}
+
+/* 平滑滚动对前庭敏感的人是眩晕源，降级成瞬时跳转 */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/*
+ * ── 刘海屏安全区 ──
+ *
+ * 为什么不写成 Tailwind 任意值（`pt-[max(0.75rem,env(safe-area-inset-top))]`）：
+ * 生成的选择器要把 `.` `(` `,` 全部转义成 `\\.` `\\(` `\\,`，Turbopack 的 CSS
+ * 解析器在这类「带转义的任意值」上会吐控制字符（报 `Unexpected token
+ * Delim('\u{2}')`），整个 globals.css 编译失败 —— 而 globals.css 挂了就是
+ * **全站 500**。这类值一律写成普通 CSS 类，编译期不经过选择器转义。
+ *
+ * 无层（unlayered）优先级高于 @layer utilities 里的 Tailwind 工具类，
+ * 所以用到这几个类的元素上不要再叠 pb-* / pt-*，会覆盖不掉。
+ */
+.safe-top {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+.safe-bottom {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+/* 工作台底栏更矮，留 6px 起 */
+.safe-bottom-tight {
+  padding-bottom: max(0.375rem, env(safe-area-inset-bottom));
+}
+/* 跳转主内容链接浮在顶栏之上时的 top */
+.safe-float-top {
+  top: max(1rem, env(safe-area-inset-top));
 }
 
 body {
@@ -124,13 +237,71 @@ body {
   animation: expand-in 0.24s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+/* ────────────────────────  首屏入场  ──────────────────────── */
+
+/*
+ * 落地页只做**一次**编排：标题 → 副标题 → 搜索框 → 示例 → 次级动作 → 安全说明，
+ * 依次浮起 10px。没有循环动效，没有视差 —— 首屏看完就结束。
+ *
+ * 为什么要动：空页面上一次出现六块内容，读者的眼睛不知道先落在哪；
+ * 0.5 秒的错峰把阅读顺序说清楚了，代价是首帧之后不再有动效。
+ *
+ * 为什么用 keyframes 而不是 transition：服务端渲染的首帧就要是起点，
+ * 否则会先画一遍终态再跳回去。`both` 保证延迟期间停在起点，不会闪。
+ *
+ * 降级：prefers-reduced-motion 时只保留透明度淡入，去掉位移。
+ */
+@keyframes landing-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes landing-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.landing-rise {
+  animation: landing-rise 0.52s cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+.landing-rise:nth-child(2) {
+  animation-delay: 45ms;
+}
+.landing-rise:nth-child(3) {
+  animation-delay: 90ms;
+}
+.landing-rise:nth-child(4) {
+  animation-delay: 135ms;
+}
+.landing-rise:nth-child(5) {
+  animation-delay: 180ms;
+}
+.landing-rise:nth-child(6) {
+  animation-delay: 225ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  .landing-rise,
+  .landing-rise:nth-child(n) {
+    animation: landing-fade 0.2s ease both;
+    animation-delay: 0ms;
+  }
+}
+
 /* Leaflet 的 tooltip 默认样式太"网页"，压一下让它像地图标注 */
 .hikeer-tip {
-  background: rgba(255, 255, 255, 0.94);
-  border: 1px solid #e9e6df;
+  background: color-mix(in srgb, var(--color-card) 94%, transparent);
+  border: 1px solid var(--color-line);
   border-radius: 6px;
-  box-shadow: 0 2px 8px rgba(28, 28, 26, 0.12);
-  color: #1c1c1a;
+  box-shadow: var(--shadow-card-lift);
+  color: var(--color-ink);
   font-size: 11px;
   padding: 2px 6px;
 }
@@ -140,7 +311,37 @@ body {
 /* Leaflet 容器必须有高度，否则地图不显示 */
 .leaflet-container {
   font-family: var(--font-sans);
-  background: #f2f0ea;
+  background: var(--color-paper);
+}
+
+/*
+ * Leaflet 自带样式表一律不跟随我们的令牌：#0078a8 的链接色、#333 的署名文字
+ * 会作为"第 N 套色系"漏到页面上（实测一个列表页里 312 个链接是 #0078a8）。
+ * 这里把它们压回语义令牌 —— 地图是第三方组件，但它的字色应该是我们的字色。
+ */
+.leaflet-container a {
+  color: var(--color-brand);
+}
+.leaflet-container .leaflet-control-attribution {
+  background: color-mix(in srgb, var(--color-card) 92%, transparent);
+  color: var(--color-ink-faint);
+  font-size: var(--text-ann);
+  padding: 0 4px;
+}
+.leaflet-container .leaflet-control-attribution a {
+  color: var(--color-ink-soft);
+  text-decoration: none;
+}
+.leaflet-container .leaflet-control-attribution a:hover {
+  color: var(--color-brand);
+  text-decoration: underline;
+}
+.leaflet-container .leaflet-bar a {
+  color: var(--color-ink-soft);
+}
+.leaflet-container .leaflet-bar a:hover {
+  background: var(--color-paper);
+  color: var(--color-ink);
 }
 
 
@@ -184,5 +385,18 @@ body {
 
 /* 地图上的"当前位置"游标。描边让它从一堆 POI 圆点里跳出来 */
 .hikeer-cursor {
-  filter: drop-shadow(0 0 3px rgba(47, 111, 237, 0.55));
+  filter: drop-shadow(0 0 3px rgb(37 99 235 / 0.55));
+}
+
+/* ────────────────────────  移动端字号下限  ──────────────────────── */
+
+/*
+ * 报告要求「正文不小于 13px，移动端不小于 14px」。
+ * 小屏上 13px 的中文在阳光下确实难读，所以窄屏把正文档抬到 14px。
+ * 其余档位不动：11px 的标注在手机上仍是标注，抬了会挤乱信息密度。
+ */
+@media (max-width: 640px) {
+  :root {
+    --text-body: 14px;
+  }
 }

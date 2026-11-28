@@ -1,0 +1,333 @@
+{
+  "id": "meri-east-slope-north",
+  "name": "梅里东坡·斯农冰川环线（北段）",
+  "aliases": [
+    "梅里东坡北段",
+    "斯农冰川环线",
+    "梅里东坡完整线（北半）",
+    "Meili East Slope North"
+  ],
+  "location": {
+    "regionGroup": "云南",
+    "province": "云南省",
+    "area": "迪庆藏族自治州·德钦县·云岭乡·梅里雪山国家公园东侧（明永—斯农冰川—扭巴）",
+    "startPoint": "明永村（可自驾/包车到村口；也可从雨崩方向翻南宗垭口连走完整线）",
+    "endPoint": "扭巴村（需接驳返回，或原路折返明永）"
+  },
+  "trail": {
+    "type": "穿越",
+    "summary": "明永村上山脊，经明永山脊、斯农冰川营地上到扭巴山脊，从扭巴村出山；前两天无水需背水。"
+  },
+  "intensity": {
+    "distanceKm": 36,
+    "totalAscentM": 3200,
+    "totalDescentM": 3100,
+    "daysMin": 3,
+    "daysMax": 4,
+    "maxAltitudeM": 4200,
+    "difficulty": 5,
+    "difficultyRationale": "强度高，理由有三：①累计爬升 3,200m、里程 36km，连续三天都在 3,500m 以上山脊，第 1 天就要从 2,300m 拔到约 3,900m；②前两天没有水源，需要背两天的水（约 3–4L），负重直接加到最难走的两天；③下斯农冰川山谷的下降段陡且碎石多，雨后更难。海拔与负重把门槛抬到 5 分：不比南段短，且更难补给。",
+    "acclimatizationDays": 1
+  },
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 3900,
+      "maxAltM": 4000,
+      "distanceKm": 12,
+      "ascentM": 1600,
+      "campName": "明永山脊营地",
+      "note": "明永村（约 2,300m）起步即上脊，宿明永山脊营地；当天没有水源，水要从村里背上去。"
+    },
+    {
+      "day": 2,
+      "campAltM": 4000,
+      "maxAltM": 4200,
+      "distanceKm": 14,
+      "ascentM": 1000,
+      "campName": "斯农冰川营地",
+      "note": "沿主脊北上，翻上斯农冰川上方的山脊；营地前没有水源，继续背水。全程最高点在这一天。"
+    },
+    {
+      "day": 3,
+      "campAltM": 2260,
+      "maxAltM": 3900,
+      "distanceKm": 10,
+      "ascentM": 600,
+      "campName": "扭巴村",
+      "note": "下斯农冰川山谷（碎石陡坡），经扭巴山脊营地到扭巴村出山；出山后需接驳返回明永或德钦。"
+    }
+  ],
+  "season": {
+    "bestMonths": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "okMonths": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "closedMonths": [
+      1,
+      2,
+      7,
+      8
+    ],
+    "note": "与南段同一片东坡：春季（4–5 月）杜鹃与残雪、秋季（10–11 月）能见度最好；7–8 月雨季云雾多、落石与蚂蟥风险高，1–2 月山脊积雪结冰。以上只是气候口径，不改变这条线禁止进入的事实。"
+  },
+  "permit": {
+    "required": true,
+    "types": [
+      "景区门票",
+      "禁止进入通告"
+    ],
+    "how": "明永冰川景区售票处购门票；但整条梅里东坡（含北段）自 2026-04-30 起被官方列为禁止进入的未开发区域，门票不等于允许走这条线。",
+    "guideRequired": null,
+    "horseRequired": false,
+    "requirements": [
+      {
+        "name": "明永冰川景区门票",
+        "mandatory": true,
+        "free": false,
+        "cost": "以景区现场价为准（2026 年口径约 55 元/人，另有观光车费）",
+        "where": "明永冰川景区售票处",
+        "leadTime": "现场购买",
+        "materials": [],
+        "ageLimit": null,
+        "note": "门票只覆盖景区开放区域，不包含东坡山脊线路。",
+        "sourceUrl": "https://www.deqin.gov.cn/"
+      },
+      {
+        "name": "禁止进入通告（梅里东坡/梅里之眼）",
+        "mandatory": true,
+        "free": true,
+        "cost": null,
+        "where": "德钦梅里雪山国家公园",
+        "leadTime": null,
+        "materials": [],
+        "ageLimit": null,
+        "note": "2026-04-30 通告把「虫草线路和梅里东坡（梅里之眼）」等未开发开放区域列为禁止进入；违反者依《旅游法》第八十二条承担救援费用与风险。",
+        "sourceUrl": "https://cbgc.scol.com.cn/news/7553710"
+      }
+    ],
+    "status": "forbidden",
+    "statusNote": "2026-04-30 德钦梅里雪山国家公园通告把整条梅里东坡（含南、北段）列入禁止进入，截至 2026-11-28 未见恢复公告。",
+    "note": "北段与南段同属一个通告范围。即便有旧游记或商业队伍走通过，也不代表现在允许进入。",
+    "statusSourceUrl": "https://cbgc.scol.com.cn/news/7553710"
+  },
+  "windows": [],
+  "access": {
+    "nearestCity": "德钦（升平镇）",
+    "nearestAirport": "迪庆香格里拉机场（DIG）",
+    "driveHoursFromCity": 1.5,
+    "selfDriveOk": true,
+    "charterNeeded": null,
+    "note": "【进山链条】香格里拉机场→德钦（飞来寺）约 3.5–4 小时；德钦→明永村约 1.5 小时（自驾或包车）。出山在扭巴村，需要提前安排接驳回明永或德钦（约 1–1.5 小时）。\n【注意】这里只写交通怎么走，不代表现在允许走这条线。",
+    "lodging": []
+  },
+  "logistics": {
+    "camps": [
+      {
+        "day": 1,
+        "name": "明永山脊营地",
+        "altitudeM": 3900,
+        "water": "无水源：当天用水需从明永村背上山脊。",
+        "condition": "山脊草甸，可扎 4–5 顶；直面卡瓦格博东坡与明永冰川，风大。",
+        "hasLodge": false
+      },
+      {
+        "day": 2,
+        "name": "斯农冰川营地",
+        "altitudeM": 4000,
+        "water": "营地附近有溪流可取水（此行第一个可靠水源）。",
+        "condition": "草地与矮林，避风；是全程最舒服的一晚。",
+        "hasLodge": false
+      }
+    ],
+    "resupplyPoints": "全程无补给；明永村、斯农村、扭巴村可以补给，山脊上没有任何补给点。",
+    "waterSources": "前两天没有水源，需背水；斯农冰川营地附近与南主牧场一带是可靠取水点（北段主要靠斯农冰川营地）。",
+    "lightPackPossible": false
+  },
+  "safety": {
+    "escapeRoutes": [
+      "第 1 天可原路退回明永村",
+      "明永山脊营地可沿明永冰川侧谷下切回明永村",
+      "第 2 天可放弃北上，沿山脊撤回明永",
+      "到扭巴山脊后可直接下扭巴村出山（最近的下撤点）"
+    ],
+    "nearestHospital": "德钦县人民医院（约 2.5 小时车程）",
+    "rescueNote": "山脊无公路，救援靠徒步进入，最快也要数小时；禁止进入状态下救援难度与费用都由自己承担（通告已写明）。",
+    "satelliteRequired": null,
+    "signalCoverage": "作者称全程有手机信号（低置信，山脊背阴面与冰川谷可能无信号）。"
+  },
+  "experience": {
+    "highlights": [
+      "明永山脊正面直视卡瓦格博东坡与明永冰川",
+      "斯农冰川营地：草地、森林与冰川同框",
+      "扭巴山脊俯瞰斯农冰川的冰舌与冰碛湖",
+      "东坡特有的高山杜鹃与流石滩地貌"
+    ],
+    "photographySpots": [
+      "明永山脊营地（卡瓦格博东坡日出）",
+      "斯农冰川观景脊（冰川全景）",
+      "扭巴山脊（冰川末端与村庄同框）"
+    ],
+    "gearEssential": [
+      "0°C 至 -5°C 睡袋（按季节）",
+      "防风硬壳与保暖层",
+      "冰爪与雪套（冬春）",
+      "炉具与气罐（全线无补给）",
+      "净水器或消毒药片（南主牧场取水）",
+      "头灯与备用电池",
+      "卫星通讯设备（可选；无信号段有风险）",
+      "现金（明永村、雨崩村部分只收现金）"
+    ],
+    "suitableFor": [
+      "有 3 天以上高海拔重装经验、能背两天水的徒步者",
+      "能接受无路标、无补给、碎石陡坡的路线",
+      "明确知道这条线目前禁止进入、并愿意承担后果的人"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "title": "梅里东坡路线简介（荒野孤月）",
+        "url": "https://www.2bulu.com/community/gotohuatinfo.htm?id=Ffqi7C7tTdCDIKuwVKiijg%3D%3D",
+        "site": "两步路",
+        "type": "个人游记",
+        "publishedAt": "2025-03-21",
+        "fetchedAt": "2026-11-28"
+      },
+      {
+        "title": "德钦梅里雪山国家公园再发通告：梅里东坡（梅里之眼）等线路禁止进入",
+        "url": "https://cbgc.scol.com.cn/news/7553710",
+        "site": "川观新闻",
+        "type": "官方公告",
+        "publishedAt": "2026-05-01",
+        "fetchedAt": "2026-11-28"
+      },
+      {
+        "title": "关于禁止进入梅里雪山国家公园未开发开放区域的通告",
+        "url": "https://www.deqin.gov.cn/zfxxgk_deqin/fdzdgknr/tzgg/202604/20260410_239871.html",
+        "site": "德钦县人民政府",
+        "type": "官方公告",
+        "publishedAt": "2026-04-30",
+        "fetchedAt": "2026-11-28"
+      }
+    ],
+    "reviewSummary": "三个方面。①几何：斯农冰川环线的山脊段在 OSM 上没有任何测绘 —— 该区域只测绘到明永、斯农、扭巴三个村之间的山径与冰川路（最高约 3,100m），所以本页只用三个村做点位示意，不画连线、不做剖面，避免让直线被误读成线路；36km / +3,200m / −3,100m 采用 2bulu 作者口径，标为低置信。②强度：前两天无水源、需背两天水，第 1 天从 2,300m 拔到约 3,900m，最大日强度与南段相当或更高。③走法：习惯称「环线」，但实际是按明永进、扭巴出的穿越走（数据里的 type 记为穿越），出山后需接驳返回明永或德钦。④准入：与南段同属 2026-04-30 通告的「梅里东坡（梅里之眼）」禁止进入范围，因此判定恒为「禁止进入」，与日期无关；页面上的营地、水源、装备信息只是资料，不构成可以出发的暗示。",
+    "crowdLevel": "few",
+    "crowdNote": "比南段更冷门：只有少量商业队伍与本地向导走过，山脊上通常整天见不到人。",
+    "lastVerifiedAt": "2026-11-28",
+    "confidence": "medium",
+    "fieldConfidence": {
+      "permit": "high",
+      "permit.status": "high",
+      "permit.statusNote": "high",
+      "permit.requirements": "high",
+      "intensity.distanceKm": "low",
+      "intensity.totalAscentM": "low",
+      "intensity.totalDescentM": "low",
+      "intensity.maxAltitudeM": "low",
+      "intensity.difficulty": "low",
+      "intensity.daysMin": "low",
+      "intensity.daysMax": "low",
+      "altitudeProfile": "low",
+      "season.bestMonths": "low",
+      "season.okMonths": "low",
+      "season.closedMonths": "low",
+      "season.note": "low",
+      "access.nearestCity": "medium",
+      "access.nearestAirport": "medium",
+      "access.driveHoursFromCity": "low",
+      "access.selfDriveOk": "medium",
+      "access.note": "low",
+      "logistics.camps": "low",
+      "logistics.resupplyPoints": "medium",
+      "logistics.waterSources": "low",
+      "logistics.lightPackPossible": "medium",
+      "safety.escapeRoutes": "low",
+      "safety.rescueNote": "medium",
+      "safety.signalCoverage": "low",
+      "provenance.crowdLevel": "low",
+      "provenance.reviewSummary": "medium"
+    },
+    "needsReview": true
+  },
+  "geometry": {
+    "quality": "osm_waypoints",
+    "track": [
+      [
+        28.4716339,
+        98.7880003
+      ],
+      [
+        28.4863861,
+        98.8004824
+      ],
+      [
+        28.5253918,
+        98.7930499
+      ]
+    ],
+    "waypoints": [
+      {
+        "name": "明永村（徒步起点）",
+        "lat": 28.4716339,
+        "lon": 98.7880003,
+        "altitudeM": 2292,
+        "kind": "start",
+        "day": 1,
+        "osmId": "node/564620587",
+        "note": "可自驾/包车到达；东坡山脊从这里起步。"
+      },
+      {
+        "name": "斯农村（补给点）",
+        "lat": 28.4863861,
+        "lon": 98.8004824,
+        "altitudeM": 2324,
+        "kind": "poi",
+        "day": 2,
+        "osmId": "node/3163970786",
+        "note": "村里可补给；山脊路线在村北侧，不进村。"
+      },
+      {
+        "name": "扭巴村（徒步终点）",
+        "lat": 28.5253918,
+        "lon": 98.7930499,
+        "altitudeM": 2137,
+        "kind": "end",
+        "day": 3,
+        "osmId": "node/3163971302",
+        "note": "出山口，需要接驳返回明永或德钦。"
+      }
+    ],
+    "elevation": [],
+    "lengthKm": 0,
+    "rawLengthKm": 0,
+    "profileKm": null,
+    "coverage": null,
+    "profileQuality": null,
+    "profileMaxAltM": null,
+    "profileConsistent": null,
+    "breaks": [
+      1,
+      2
+    ],
+    "attribution": "© OpenStreetMap contributors（ODbL）",
+    "osmIds": [
+      "node/564620587",
+      "node/3163970786",
+      "node/3163971302"
+    ],
+    "sources": [],
+    "note": "OSM 没有测绘斯农冰川环线的山脊段：该区域只测绘到明永、斯农、扭巴三个村之间的山径与冰川路（DEM 最高约 3,100 m）。因此几何里只有三个真实点位、不连线（breaks 把三个点各自断开）——任何连线都会被误读成实际走法。36km / +3,200 m / −3,100 m 来自 2bulu 作者口径，属引用数字，不由几何派生。",
+    "terrain": null
+  },
+  "photos": [],
+  "updatedAt": "2026-11-28"
+}

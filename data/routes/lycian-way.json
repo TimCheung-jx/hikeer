@@ -10,8 +10,8 @@
     "regionGroup": "中东",
     "province": "土耳其·安塔利亚/穆拉",
     "area": "Teke 半岛 Lycian 海岸（Fethiye—Antalya）",
-    "startPoint": "Ölüdeniz（Fethiye）",
-    "endPoint": "Geyikbayırı（Konyaaltı, Antalya）"
+    "startPoint": "Ölüdeniz (Fethiye)",
+    "endPoint": "Geyikbayırı (Konyaaltı, Antalya)"
   },
   "trail": {
     "type": "穿越",
@@ -3918,7 +3918,7 @@
   },
   "access": {
     "nearestCity": "Fethiye（西端）/ Antalya（东端）",
-    "nearestAirport": "Dalaman（DLM）/ Antalya（AYT）",
+    "nearestAirport": "Dalaman (DLM)/ Antalya (AYT)",
     "driveHoursFromCity": 1,
     "selfDriveOk": true,
     "charterNeeded": false,
@@ -4016,7 +4016,7 @@
       "Kalkan→Kaş 沿海公路（D400）",
       "任何村庄→D400 主干道搭车"
     ],
-    "nearestHospital": "Fethiye：Devlet Hastanesi；Kaş：Kaş Devlet Hastanesi；Antalya：Şehir Hastanesi",
+    "nearestHospital": "Fethiye: Devlet Hastanesi; Kaş: Kaş Devlet Hastanesi; Antalya: Şehir Hastanesi",
     "rescueNote": "沿线村庄与公路密集，可搭车撤离；东段山区信号差，建议结伴并带 PLB。 2026-11 出现商贩涂假红白标记诱导徒步者的事件，务必用官方 GPX 与地图核对；夏季中暑与缺水是主要风险。",
     "satelliteRequired": false,
     "signalCoverage": "西段村庄信号良好，山脊与东段峡谷断续无信号。"

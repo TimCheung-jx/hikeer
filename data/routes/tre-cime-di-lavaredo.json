@@ -1405,8 +1405,8 @@
     }
   },
   "access": {
-    "nearestCity": "Cortina d'Ampezzo（18 km）/ Auronzo di Cadore（25 km）",
-    "nearestAirport": "Venice Marco Polo（VCE）/ Treviso（TSF）/ Innsbruck（INN）",
+    "nearestCity": "Cortina d'Ampezzo (18 km)/ Auronzo di Cadore (25 km)",
+    "nearestAirport": "Venice Marco Polo (VCE)/ Treviso (TSF)/ Innsbruck (INN)",
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
@@ -1460,7 +1460,7 @@
     "camps": [
       {
         "day": 1,
-        "name": "Rifugio Auronzo（2,333 m）",
+        "name": "Rifugio Auronzo (2,333 m)",
         "altitudeM": 2333,
         "water": "山屋有饮水与餐食",
         "condition": "收费公路终点、环线起点，99 个床位",
@@ -1476,7 +1476,7 @@
       },
       {
         "day": 1,
-        "name": "Rifugio Locatelli（Drei Zinnen Hütte）",
+        "name": "Rifugio Locatelli (Drei Zinnen Hütte)",
         "altitudeM": null,
         "water": "山屋有饮水与餐食",
         "condition": "环线西侧山屋，观三峰北壁最佳位置",
@@ -1568,7 +1568,7 @@
       {
         "title": "Dolomiti UNESCO — 世界遗产官方站",
         "url": "https://www.dolomitiunesco.info/",
-        "site": "dolomitiunesco.info（Dolomiti UNESCO Foundation）",
+        "site": "dolomitiunesco.info (Dolomiti UNESCO Foundation)",
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -1584,7 +1584,7 @@
       {
         "title": "Club Alpino Italiano — 意大利登山俱乐部",
         "url": "https://www.cai.it/",
-        "site": "cai.it（CAI）",
+        "site": "cai.it (CAI)",
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"

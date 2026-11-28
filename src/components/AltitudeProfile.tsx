@@ -1,5 +1,8 @@
 import { UNKNOWN } from "@/lib/display";
+import { palette } from "@/lib/palette";
 import type { AltitudeDay } from "@/lib/schema";
+import { copy, pickCopy } from "@/i18n/copy";
+import type { Locale } from "@/i18n/config";
 
 /**
  * 海拔剖面
@@ -16,6 +19,23 @@ import type { AltitudeDay } from "@/lib/schema";
  * 一条编出来的漂亮曲线比空白危险得多。
  */
 
+const COPY = copy({
+  zh: {
+    ariaSpark: "海拔剖面，最高 {alt} 米，共 {n} 天",
+    ariaFull: "海拔剖面，共 {n} 天",
+    pending: "海拔剖面待核实",
+    pendingKnown: "已知最高海拔 {alt}m，但逐日数据尚未核到",
+    pendingUnknown: "逐日海拔尚未核到",
+  },
+  en: {
+    ariaSpark: "Elevation profile, high point {alt} m, {n} days",
+    ariaFull: "Elevation profile, {n} days",
+    pending: "Elevation profile pending verification",
+    pendingKnown: "Highest known elevation {alt} m, but day-by-day data is not verified yet",
+    pendingUnknown: "Day-by-day elevations not verified yet",
+  },
+});
+
 const SPARK = { w: 240, h: 56, padY: 6 };
 const FULL = { w: 560, h: 170, padTop: 22, padBottom: 26, padX: 34 };
 
@@ -23,6 +43,7 @@ interface Props {
   profile: AltitudeDay[];
   maxAltitudeM: number | null;
   variant?: "spark" | "full";
+  locale: Locale;
 }
 
 /** 取每日的代表性高点与睡眠点 */
@@ -53,12 +74,13 @@ function extent(values: number[]): [number, number] {
   return [lo - air, hi + air];
 }
 
-export function AltitudeProfile({ profile, maxAltitudeM, variant = "spark" }: Props) {
+export function AltitudeProfile({ profile, maxAltitudeM, variant = "spark", locale }: Props) {
+  const t = pickCopy(locale, COPY);
   const { days, peak, camp } = series(profile);
 
   /* ── 数据不足：画虚线 + 明确说明，不编造曲线 ── */
   if (days.length < 2) {
-    return <NoProfile variant={variant} maxAltitudeM={maxAltitudeM} />;
+    return <NoProfile variant={variant} maxAltitudeM={maxAltitudeM} locale={locale} />;
   }
 
   const [lo, hi] = extent(peak);
@@ -83,7 +105,7 @@ export function AltitudeProfile({ profile, maxAltitudeM, variant = "spark" }: Pr
         preserveAspectRatio="none"
         className="h-14 w-full"
         role="img"
-        aria-label={`海拔剖面，最高 ${maxAltitudeM ?? UNKNOWN} 米，共 ${n} 天`}
+        aria-label={t("ariaSpark", { alt: maxAltitudeM ?? UNKNOWN, n })}
       >
         <path d={area} fill="var(--color-alt-fill)" />
         <path
@@ -95,7 +117,7 @@ export function AltitudeProfile({ profile, maxAltitudeM, variant = "spark" }: Pr
           vectorEffect="non-scaling-stroke"
         />
         {campPts.map((p, i) => (
-          <circle key={i} cx={p.cx} cy={p.cy} r={2} fill="#fff" stroke="var(--color-alt)" strokeWidth={1.2} vectorEffect="non-scaling-stroke" />
+          <circle key={i} cx={p.cx} cy={p.cy} r={2} fill={palette.card} stroke="var(--color-alt)" strokeWidth={1.2} vectorEffect="non-scaling-stroke" />
         ))}
       </svg>
     );
@@ -125,7 +147,7 @@ export function AltitudeProfile({ profile, maxAltitudeM, variant = "spark" }: Pr
   const peakIdx = peak.indexOf(Math.max(...peak));
 
   return (
-    <svg viewBox={`0 0 ${w} ${h}`} className="w-full" role="img" aria-label={`海拔剖面，共 ${n} 天`}>
+    <svg viewBox={`0 0 ${w} ${h}`} className="w-full" role="img" aria-label={t("ariaFull", { n })}>
       {/* 海拔刻度 + 横向网格 */}
       {ticks.map((v) => (
         <g key={v}>
@@ -141,7 +163,7 @@ export function AltitudeProfile({ profile, maxAltitudeM, variant = "spark" }: Pr
             x={padX - 6}
             y={y(v) + 3.5}
             textAnchor="end"
-            fontSize={9}
+            fontSize={11}
             fill="var(--color-ink-faint)"
             fontFamily="var(--font-mono)"
           >
@@ -162,15 +184,14 @@ export function AltitudeProfile({ profile, maxAltitudeM, variant = "spark" }: Pr
         <path
           d={campLine}
           fill="none"
-          stroke="#fff"
+          stroke={palette.card}
           strokeWidth={2}
           strokeLinejoin="round"
-          strokeDasharray="1 0"
           opacity={0.9}
         />
       )}
       {campSegs.map((p, i) => (
-        <circle key={i} cx={p.x} cy={p.y} r={3} fill="#fff" stroke="var(--color-alt)" strokeWidth={1.5} />
+        <circle key={i} cx={p.x} cy={p.y} r={3} fill={palette.card} stroke="var(--color-alt)" strokeWidth={1.5} />
       ))}
 
       {/* 最高点标注 */}
@@ -179,7 +200,7 @@ export function AltitudeProfile({ profile, maxAltitudeM, variant = "spark" }: Pr
         x={x(peakIdx)}
         y={y(peak[peakIdx]) - 9}
         textAnchor="middle"
-        fontSize={10}
+        fontSize={11}
         fontWeight={600}
         fill="var(--color-brand)"
         fontFamily="var(--font-mono)"
@@ -194,7 +215,7 @@ export function AltitudeProfile({ profile, maxAltitudeM, variant = "spark" }: Pr
           x={x(i)}
           y={h - padBottom + 15}
           textAnchor="middle"
-          fontSize={9.5}
+          fontSize={11}
           fill="var(--color-ink-faint)"
         >
           D{d}
@@ -205,21 +226,30 @@ export function AltitudeProfile({ profile, maxAltitudeM, variant = "spark" }: Pr
 }
 
 /** 没有剖面数据时的诚实画法 */
-function NoProfile({ variant, maxAltitudeM }: { variant: "spark" | "full"; maxAltitudeM: number | null }) {
+function NoProfile({
+  variant,
+  maxAltitudeM,
+  locale,
+}: {
+  variant: "spark" | "full";
+  maxAltitudeM: number | null;
+  locale: Locale;
+}) {
+  const t = pickCopy(locale, COPY);
   if (variant === "spark") {
     return (
       <div className="flex h-14 w-full items-center justify-center rounded-md border border-dashed border-line">
-        <span className="text-[11px] text-ink-faint">海拔剖面待核实</span>
+        <span className="text-ann text-ink-faint">{t("pending")}</span>
       </div>
     );
   }
   return (
     <div className="flex h-40 w-full flex-col items-center justify-center gap-1 rounded-lg border border-dashed border-line">
-      <span className="text-sm text-ink-soft">海拔剖面待核实</span>
-      <span className="text-xs text-ink-faint">
+      <span className="text-body text-ink-soft">{t("pending")}</span>
+      <span className="text-aux text-ink-faint">
         {maxAltitudeM !== null
-          ? `已知最高海拔 ${maxAltitudeM.toLocaleString("en-US")}m，但逐日数据尚未核到`
-          : "逐日海拔尚未核到"}
+          ? t("pendingKnown", { alt: maxAltitudeM.toLocaleString("en-US") })
+          : t("pendingUnknown")}
       </span>
     </div>
   );

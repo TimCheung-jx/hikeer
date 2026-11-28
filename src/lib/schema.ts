@@ -26,7 +26,11 @@
  *     distanceKm / maxAltitudeM / driveHoursFromCity —— 避免"78 是公里还是英里"的歧义。
  */
 
+// i18n-allow-bilingual：本文件是数据契约层，地区/状态等中文是数据值，双语在 regionGroupLabel 等函数里并排给。
+
 import { z } from "zod";
+
+import type { Locale } from "@/i18n/config";
 
 /* ────────────────────────────  基础枚举  ──────────────────────────── */
 
@@ -73,8 +77,62 @@ export const REGION_GROUPS = [
 ] as const;
 export const RegionGroupSchema = z.enum(REGION_GROUPS);
 
+/**
+ * 地区英文名。**顺序必须与 `REGION_GROUPS` 一一对应** ——
+ * 组名本身是过滤用的数据值（URL 参数、data/i18n 的键），不能直接当译文键
+ * （key 里带中文会被 check-ui-i18n 判违规），所以用同序数组映射。
+ */
+const REGION_GROUP_EN = [
+  "West Sichuan",
+  "Yunnan",
+  "Tibet",
+  "South China",
+  "North China",
+  "East China",
+  "Northwest China",
+  "North Sichuan",
+  "Japan",
+  "South Korea",
+  "Taiwan",
+  "Southeast Asia",
+  "South Asia",
+  "Middle East",
+  "Europe",
+  "Oceania",
+  "North America",
+  "South America",
+  "Africa",
+  "Other",
+] as const;
+
+// 长度必须相等：以后加地区时忘了补英文名，这里会编译报错
+type _RegionGroupLenMatches =
+  (typeof REGION_GROUP_EN)["length"] extends (typeof REGION_GROUPS)["length"] ? true : never;
+const _regionGroupLenCheck: _RegionGroupLenMatches = true;
+void _regionGroupLenCheck;
+
+export function regionGroupLabel(group: RegionGroup, locale: Locale): string {
+  if (locale === "zh") return group;
+  const i = REGION_GROUPS.indexOf(group);
+  return REGION_GROUP_EN[i] ?? group;
+}
+
 export const TRAIL_TYPES = ["环线", "穿越", "往返", "多点进出"] as const;
 export const TrailTypeSchema = z.enum(TRAIL_TYPES);
+
+/** trail type 的英文名，顺序与 `TRAIL_TYPES` 一一对应。 */
+const TRAIL_TYPE_EN = ["Loop", "Traverse", "Out-and-back", "Multi-entry"] as const;
+
+type _TrailTypeLenMatches =
+  (typeof TRAIL_TYPE_EN)["length"] extends (typeof TRAIL_TYPES)["length"] ? true : never;
+const _trailTypeLenCheck: _TrailTypeLenMatches = true;
+void _trailTypeLenCheck;
+
+export function trailTypeLabel(type: z.infer<typeof TrailTypeSchema>, locale: Locale): string {
+  if (locale === "zh") return type;
+  const i = TRAIL_TYPES.indexOf(type);
+  return TRAIL_TYPE_EN[i] ?? type;
+}
 
 /** 1-5 难度。1=新手可走，5=需要技术经验与充分适应。 */
 export const DifficultySchema = z.number().int().min(1).max(5);
@@ -221,11 +279,18 @@ export type WindowLevel = z.infer<typeof WindowLevelSchema>;
 export type TimeSpan = z.infer<typeof TimeSpanSchema>;
 export type TimeWindow = z.infer<typeof TimeWindowSchema>;
 
-export const WINDOW_LEVEL_LABEL: Record<WindowLevel, string> = {
-  blocked: "不可进入",
-  restricted: "需额外手续",
-  advisory: "有明确风险",
+const WINDOW_LEVEL_LABEL_I18N: Record<Locale, Record<WindowLevel, string>> = {
+  zh: { blocked: "不可进入", restricted: "需额外手续", advisory: "有明确风险" },
+  en: { blocked: "Entry prohibited", restricted: "Extra permit required", advisory: "Known hazard" },
 };
+
+/** 时间约束的性质。locale 必传：这是用户可见文案，不能只在组件里拼。 */
+export function windowLevelLabel(level: WindowLevel, locale: Locale): string {
+  return WINDOW_LEVEL_LABEL_I18N[locale][level];
+}
+
+/** @deprecated 用 `windowLevelLabel(level, locale)`；保留到所有调用方迁移完。 */
+export const WINDOW_LEVEL_LABEL: Record<WindowLevel, string> = WINDOW_LEVEL_LABEL_I18N.zh;
 
 /**
  * 准入要求（v1.5）
@@ -301,6 +366,17 @@ export const GEOMETRY_QUALITIES = [
 export const GeometryQualitySchema = z.enum(GEOMETRY_QUALITIES);
 export type GeometryQuality = z.infer<typeof GeometryQualitySchema>;
 
+/**
+ * 剖面可信度（v2.1）。
+ *
+ * 为什么要单独一个字段而不是从 quality 推：同一份几何可能"来源可信但只覆盖半条线"
+ * （例如只测绘了 EBC 最后一段）。可信度是 quality × coverage × 高程点数的函数，
+ * 落到数据里，UI 就不用各自推一套。
+ */
+export const PROFILE_QUALITIES = ["surveyed", "schematic", "none"] as const;
+export const ProfileQualitySchema = z.enum(PROFILE_QUALITIES);
+export type ProfileQuality = z.infer<typeof ProfileQualitySchema>;
+
 export const WAYPOINT_KINDS = [
   "start",
   "end",
@@ -359,6 +435,53 @@ export const GeometrySchema = z.object({
   waypoints: z.array(WaypointSchema).default([]),
   /** 沿轨迹的等距高程采样，用于绘制真实地形剖面 */
   elevation: z.array(z.object({ km: z.number(), altM: z.number() })).default([]),
+
+  /*
+   * ── 几何长度台账（v2.1，质检报告 §1.1/1.2 的闭环）──
+   *
+   * 一条路线现在有三个"长度"：声明里程、原始折线长度、简化轨迹弦长。
+   * 它们本来就该不同 —— 声明里程是官方口径，原始折线是真实走向的估计，
+   * 简化轨迹是**画图与导出能承受的点数**下的弦长。以前页面把三者混着用，
+   * 于是地图、剖面、GPX 各说各话。现在把三者都存下来，UI 按场景各取所需：
+   *
+   *   lengthKm      简化轨迹（track ≤400 点）的弦长 —— 地图/GPX 实际长度
+   *   rawLengthKm   原始折线累计长度 —— 判断"轨迹覆盖了路线多少"的分母分子
+   *   profileKm     剖面 x 轴终点 = distanceKm ?? rawLengthKm
+   *                 （elevation[].km 已按此轴等比缩放，所以剖面与里程轴闭合）
+   *   coverage      rawLengthKm / distanceKm，<1 说明几何只覆盖了一段
+   *
+   * 全部可为 null：老数据没算过时 UI 走降级路径，不能因为缺字段报错。
+   */
+  lengthKm: z.number().nonnegative().nullable().default(null),
+  rawLengthKm: z.number().nonnegative().nullable().default(null),
+  profileKm: z.number().nonnegative().nullable().default(null),
+  coverage: z.number().nonnegative().nullable().default(null),
+
+  /**
+   * 剖面的可信度（v2.1）：
+   *   surveyed    受信几何 + 覆盖 ≥85% + 高程点 ≥20 —— 剖面可当实测地形看
+   *   schematic   有高程点但几何是示意/不完整 —— 只能当"示意剖面"，不得宣称地形峰值
+   *   none        高程点 <4 —— 不画地形，只列已知点位
+   */
+  profileQuality: ProfileQualitySchema.nullable().default(null),
+  /** 剖面最高点（沿轨迹的 DEM/文件高程最大值），与 intensity.maxAltitudeM 对照 */
+  profileMaxAltM: z.number().nullable().default(null),
+  /** |profileMaxAltM − intensity.maxAltitudeM| ≤ 80m 时为 true */
+  profileConsistent: z.boolean().nullable().default(null),
+
+  /*
+   * ── 折线断点（v2.1）──
+   *
+   * `track` 是从 OSM/GPX 拼出来的折线，个别路线的分片顺序是错的，
+   * 于是会出现"从比利牛斯西端一步跳到地中海边"这类 400km 的直线跳跃
+   * （实测 GR11 432km、Via Alpina 270km、西南海岸步道 61km）。
+   *
+   * 这些点**不是路**，画成实线就是在编一条不存在的路。数组里存的是
+   * 断点后一个点在 `track` 中的下标 —— 地图据此把折线拆成多段绘制（断开，
+   * 不连线），弦长统计也不再把这些跳跃算进里程。
+   */
+  breaks: z.array(z.number().int().nonnegative()).nullable().default(null),
+
   /** 数据来源与许可，必须显示在地图上 */
   attribution: z.string().nullable(),
   /** OSM 对象标识，用于回溯 */
@@ -615,6 +738,14 @@ export const RouteSchema = z.object({
     sources: [],
     note: null,
     terrain: null,
+    lengthKm: null,
+    rawLengthKm: null,
+    profileKm: null,
+    coverage: null,
+    profileQuality: null,
+    profileMaxAltM: null,
+    profileConsistent: null,
+    breaks: null,
   }),
 
   
@@ -731,33 +862,67 @@ export type PermitStatus = z.infer<typeof PermitStatusSchema>;
 
 /* ────────────────────────────  展示辅助  ──────────────────────────── */
 
-export const CROWD_LABEL: Record<CrowdLevel, string> = {
-  none: "无人",
-  few: "少",
-  moderate: "中等",
-  many: "多",
-  packed: "爆满",
+const CROWD_LABEL_I18N: Record<Locale, Record<CrowdLevel, string>> = {
+  zh: { none: "无人", few: "少", moderate: "中等", many: "多", packed: "爆满" },
+  en: { none: "Empty", few: "Quiet", moderate: "Moderate", many: "Busy", packed: "Packed" },
 };
 
-export const CONFIDENCE_LABEL: Record<Confidence, string> = {
-  high: "高",
-  medium: "中",
-  low: "低",
+export function crowdLabel(level: CrowdLevel, locale: Locale): string {
+  return CROWD_LABEL_I18N[locale][level];
+}
+
+/** @deprecated 用 `crowdLabel(level, locale)`。 */
+export const CROWD_LABEL: Record<CrowdLevel, string> = CROWD_LABEL_I18N.zh;
+
+const CONFIDENCE_LABEL_I18N: Record<Locale, Record<Confidence, string>> = {
+  zh: { high: "高", medium: "中", low: "低" },
+  en: { high: "High", medium: "Medium", low: "Low" },
 };
 
-export const GUIDE_LABEL: Record<z.infer<typeof GuideRequirementSchema>, string> = {
-  required: "强制向导",
-  recommended: "建议向导",
-  not_needed: "无需向导",
+export function confidenceLabel(level: Confidence, locale: Locale): string {
+  return CONFIDENCE_LABEL_I18N[locale][level];
+}
+
+/** @deprecated 用 `confidenceLabel(level, locale)`。 */
+export const CONFIDENCE_LABEL: Record<Confidence, string> = CONFIDENCE_LABEL_I18N.zh;
+
+type GuideRequirement = z.infer<typeof GuideRequirementSchema>;
+
+const GUIDE_LABEL_I18N: Record<Locale, Record<GuideRequirement, string>> = {
+  zh: { required: "强制向导", recommended: "建议向导", not_needed: "无需向导" },
+  en: { required: "Guide required", recommended: "Guide recommended", not_needed: "No guide needed" },
 };
 
-export const PERMIT_STATUS_LABEL: Record<PermitStatus, string> = {
-  open: "正常开放",
-  seasonal_closed: "季节性封山",
-  temp_closed: "临时闭园",
-  managed: "行政管控",
-  forbidden: "禁止进入",
+export function guideLabel(value: GuideRequirement, locale: Locale): string {
+  return GUIDE_LABEL_I18N[locale][value];
+}
+
+/** @deprecated 用 `guideLabel(value, locale)`。 */
+export const GUIDE_LABEL: Record<GuideRequirement, string> = GUIDE_LABEL_I18N.zh;
+
+const PERMIT_STATUS_LABEL_I18N: Record<Locale, Record<PermitStatus, string>> = {
+  zh: {
+    open: "正常开放",
+    seasonal_closed: "季节性封山",
+    temp_closed: "临时闭园",
+    managed: "行政管控",
+    forbidden: "禁止进入",
+  },
+  en: {
+    open: "Open",
+    seasonal_closed: "Seasonally closed",
+    temp_closed: "Temporarily closed",
+    managed: "Managed access",
+    forbidden: "Entry prohibited",
+  },
 };
+
+export function permitStatusLabel(status: PermitStatus, locale: Locale): string {
+  return PERMIT_STATUS_LABEL_I18N[locale][status];
+}
+
+/** @deprecated 用 `permitStatusLabel(status, locale)`。 */
+export const PERMIT_STATUS_LABEL: Record<PermitStatus, string> = PERMIT_STATUS_LABEL_I18N.zh;
 
 /**
  * 状态的严重度，决定卡片上用哪种颜色。
@@ -792,13 +957,27 @@ export function statusNeedsAttention(s: PermitStatus | null): boolean {
  * 一条路线的"硬门槛"标签。卡片上以 ⚠ 高亮显示，
  * 因为它决定的是"我能不能去"，而不是"我想不想去"。
  */
-export function hardGates(route: Route): string[] {
+/**
+ * 硬门槛标签（"这条线必须办什么"）。
+ *
+ * 两个来源：`permit.types` 是数据（已由 localizeRoute 翻好，原样透传），
+ * 下面四条是**由布尔字段推导出的规则** —— 规则文案在代码里，所以必须本地化。
+ */
+export function hardGates(route: Route, locale: Locale = "zh"): string[] {
   const gates: string[] = [];
   const { permit } = route;
   if (permit.types.length > 0) gates.push(...permit.types);
-  if (permit.required === true && permit.types.length === 0) gates.push("需许可");
-  if (permit.guideRequired === "required") gates.push("需向导");
-  if (permit.horseRequired === true) gates.push("需马帮");
-  if (route.safety.satelliteRequired === true) gates.push("需卫星通讯");
+  if (permit.required === true && permit.types.length === 0) {
+    gates.push(locale === "zh" ? "需许可" : "Permit required");
+  }
+  if (permit.guideRequired === "required") {
+    gates.push(locale === "zh" ? "需向导" : "Guide required");
+  }
+  if (permit.horseRequired === true) {
+    gates.push(locale === "zh" ? "需马帮" : "Packhorse required");
+  }
+  if (route.safety.satelliteRequired === true) {
+    gates.push(locale === "zh" ? "需卫星通讯" : "Satellite messenger required");
+  }
   return gates;
 }

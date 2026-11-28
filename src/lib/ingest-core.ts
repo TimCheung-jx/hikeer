@@ -33,6 +33,7 @@ import {
   openWritable,
   toRow,
 } from "./db";
+import { deriveGeometryMetrics } from "./geometry-metrics";
 import { RouteSchema, type Route } from "./schema";
 
 /** 索引里记录的"这份索引是从哪一版源数据构建的" */
@@ -286,7 +287,19 @@ export function readAndValidate(onlyIds: string[] = []): ValidationResult {
     }
     seenIds.set(route.id, file);
 
-    valid.push(route);
+    /*
+      派生几何结论值后再入索引。
+
+      注意：**JSON 文件不被改写**，派生结果只进 `hikeer.db` 的 doc 列。
+      权威数据源仍是 data/routes/*.json，删库重建应永远回到同一状态。
+
+      放在这里而不是读取时再算：只有一处实现，页面、CI、GPX 导出拿到的
+      都是同一组结论值，不会各自歧义（详见 src/lib/geometry-metrics.ts 文件头）。
+    */
+    valid.push({
+      ...route,
+      geometry: deriveGeometryMetrics(route.geometry, route.intensity),
+    });
   }
 
   return { valid, errors, warnings, files };

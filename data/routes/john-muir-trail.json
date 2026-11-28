@@ -10,7 +10,7 @@
     "regionGroup": "北美",
     "province": "美国",
     "area": "加利福尼亚州·内华达山脉（Yosemite 谷—Whitney 峰）",
-    "startPoint": "Happy Isles（Yosemite Valley）",
+    "startPoint": "Happy Isles (Yosemite Valley)",
     "endPoint": "Whitney Portal（Mount Whitney 西侧）"
   },
   "trail": {
@@ -51,7 +51,7 @@
         "mandatory": true,
         "free": true,
         "cost": "抽签申请费 US$10/次；中签后另付 US$5/人（NPS 页面列明的费用）。",
-        "where": "Recreation.gov（Yosemite Wilderness Permits）",
+        "where": "Recreation.gov (Yosemite Wilderness Permits)",
         "leadTime": "60% 配额提前 24 周每周抽签（周日至周六申请、周一公布、周四 23:59 前接受并付款）；40% 提前 7 天 07:00 PDT 先到先得；抽签季 11 月中旬至 5 月上旬，仅覆盖 5–10 月行程。",
         "materials": [],
         "ageLimit": null,
@@ -63,7 +63,7 @@
         "mandatory": true,
         "free": null,
         "cost": "预订费 US$6/单；Whitney Zone US$15/人；其他区域 US$5/人。",
-        "where": "Recreation.gov（Inyo National Forest Wilderness Permits）",
+        "where": "Recreation.gov (Inyo National Forest Wilderness Permits)",
         "leadTime": "60% 提前 6 个月每天 07:00 PST 释放；40% 提前 2 周同日释放；许可全年必需。",
         "materials": [],
         "ageLimit": null,

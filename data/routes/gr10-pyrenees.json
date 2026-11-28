@@ -3826,7 +3826,7 @@
   },
   "access": {
     "nearestCity": "Bayonne（巴约讷）",
-    "nearestAirport": "Biarritz Pays Basque（BIQ）",
+    "nearestAirport": "Biarritz Pays Basque (BIQ)",
     "driveHoursFromCity": 0.5,
     "selfDriveOk": true,
     "charterNeeded": false,

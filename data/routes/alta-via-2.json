@@ -20,13 +20,13 @@
   },
   "intensity": {
     "distanceKm": 185,
-    "totalAscentM": 11000,
-    "totalDescentM": null,
+    "totalAscentM": 11300,
+    "totalDescentM": 11200,
     "daysMin": 13,
     "daysMax": 15,
-    "maxAltitudeM": null,
+    "maxAltitudeM": 2932,
     "difficulty": 5,
-    "difficultyRationale": "官方口径 13 段、185 km、累计爬升超过 11,000 m，最后 3 段（Passo Cereda–Passo Croce d'Aune）两段为 EE 级（需经验丰富的徒步者），含装备路段与长距离碎石坡；因此定为 5 级。官方未给出全线最高点，maxAltitudeM 留空。",
+    "difficultyRationale": "官方技术数据（dolomiti.it 多洛米蒂官方旅游门户）：13 天、180 km、累计爬升 11,300 m、累计下降 11,200 m、最高点 Passo delle Farangole 2,932 m（最低点 Feltre 324 m）、总行走时间约 80 小时，难度 easy to demanding；最长单日上升 1,150 m（第 7 段 Passo San Pellegrino→Rifugio Mulaz）、最长单日下降 1,550 m（第 8 段 Rifugio Rosetta→Rifugio Treviso）；最后 3 段（Passo Cereda–Passo Croce d'Aune）中有两段为 EE 级（需经验丰富的徒步者），含装备路段与长距离碎石坡，因此定为 5 级。里程沿用国家公园口径 185 km（该门户写 180 km，相差 5 km 属分段起终点口径差异，见 reviewSummary）。",
     "acclimatizationDays": 1
   },
   "altitudeProfile": [
@@ -36,7 +36,7 @@
       "maxAltM": 2067,
       "distanceKm": null,
       "ascentM": 1200,
-      "campName": "Rifugio Bruno Boz（1,718 m）",
+      "campName": "Rifugio Bruno Boz (1,718 m)",
       "note": "官方公园段第 1 天：Passo Cereda（1,369 m）→ Passo Comedon（2,067 m）→ Bivacco Feltre/Walter Bodo（1,930 m）→ Rifugio Boz；EE 级，含装备路段，约 6.5–7 小时。"
     },
     {
@@ -54,7 +54,7 @@
       "maxAltM": null,
       "distanceKm": null,
       "ascentM": 0,
-      "campName": "Passo Croce d'Aune（1,011 m）",
+      "campName": "Passo Croce d'Aune (1,011 m)",
       "note": "官方公园段第 3 天：Dal Piaz 沿军用公路下降约 980 m 至 Passo Croce d'Aune，再乘公共交通到 Feltre；E 级，约 2 小时。"
     }
   ],
@@ -3060,7 +3060,7 @@
   },
   "access": {
     "nearestCity": "Bressanone（起点）/ Feltre（终点）",
-    "nearestAirport": "Venice（VCE）/ Verona（VRN）/ Innsbruck（INN）",
+    "nearestAirport": "Venice (VCE)/ Verona (VRN)/ Innsbruck (INN)",
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
@@ -3100,7 +3100,7 @@
     "camps": [
       {
         "day": 11,
-        "name": "Passo Cereda（1,369 m）",
+        "name": "Passo Cereda (1,369 m)",
         "altitudeM": 1369,
         "water": "山口有水源",
         "condition": "公园段起点，公路可达",
@@ -3108,7 +3108,7 @@
       },
       {
         "day": 11,
-        "name": "Bivacco Feltre / Walter Bodo（1,930 m）",
+        "name": "Bivacco Feltre / Walter Bodo (1,930 m)",
         "altitudeM": 1930,
         "water": null,
         "condition": "无人值守备用棚屋（bivacco），仅紧急使用",
@@ -3116,7 +3116,7 @@
       },
       {
         "day": 11,
-        "name": "Rifugio Bruno Boz（1,718 m）",
+        "name": "Rifugio Bruno Boz (1,718 m)",
         "altitudeM": 1718,
         "water": "山屋有饮水",
         "condition": "公园段第 1 晚住宿，需预订",
@@ -3124,7 +3124,7 @@
       },
       {
         "day": 12,
-        "name": "Passo Pietena（2,094 m）",
+        "name": "Passo Pietena (2,094 m)",
         "altitudeM": 2094,
         "water": null,
         "condition": "公园段最高点附近，暴露山脊",
@@ -3140,7 +3140,7 @@
       },
       {
         "day": 13,
-        "name": "Passo Croce d'Aune（1,011 m）",
+        "name": "Passo Croce d'Aune (1,011 m)",
         "altitudeM": 1011,
         "water": "山口有水源",
         "condition": "公园段终点，有公共交通到 Feltre",
@@ -3225,7 +3225,7 @@
       {
         "title": "Dolomiti UNESCO — 世界遗产官方站",
         "url": "https://www.dolomitiunesco.info/",
-        "site": "dolomitiunesco.info（Dolomiti UNESCO Foundation）",
+        "site": "dolomitiunesco.info (Dolomiti UNESCO Foundation)",
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -3241,7 +3241,7 @@
       {
         "title": "Club Alpino Italiano — 意大利登山俱乐部",
         "url": "https://www.cai.it/",
-        "site": "cai.it（CAI）",
+        "site": "cai.it (CAI)",
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -3253,20 +3253,29 @@
         "type": "景区/管理方",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Alta Via 2 of the Dolomites — 官方技术数据（Bressanone—Feltre；13 天/180 km/↑11,300 m/↓11,200 m/最高 2,932 m）",
+        "url": "https://www.dolomiti.it/en/itineraries/alpine-paths-of-the-dolomites/high-route-2",
+        "site": "dolomiti.it（多洛米蒂官方旅游门户）",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-11-25"
       }
     ],
-    "reviewSummary": "官方（Dolomiti Bellunesi 国家公园）给出的 AV2 口径为：Bressanone→Feltre、13 段、185 km、累计爬升超过 11,000 m、推荐 6–9 月；并详细描述穿越公园的最后 3 段（Passo Cereda 1,369 m → Passo Croce d'Aune 1,011 m），含 Passo Comedon 2,067 m、Bivacco Feltre 1,930 m、Passo Pietena 2,094 m 等节点与每日 EE/E 难度。官方没有给出全线最高点，且前 10 段没有逐日数据，因此 maxAltitudeM 留空、altitudeProfile 只填公园段第 11–13 天并注明来源段号。网络上常见的「最高点 2,994 m」等说法未获官方页面支持，不采用。",
+    "reviewSummary": "官方（Dolomiti Bellunesi 国家公园）给出的 AV2 口径为：Bressanone→Feltre、13 段、185 km、累计爬升超过 11,000 m、推荐 6–9 月；并详细描述穿越公园的最后 3 段（Passo Cereda 1,369 m → Passo Croce d'Aune 1,011 m），含 Passo Comedon 2,067 m、Bivacco Feltre 1,930 m、Passo Pietena 2,094 m 等节点与每日 EE/E 难度。官方没有给出全线最高点，且前 10 段没有逐日数据，因此 maxAltitudeM 留空、altitudeProfile 只填公园段第 11–13 天并注明来源段号。网络上常见的「最高点 2,994 m」等说法未获官方页面支持，不采用。 2026-11-25 复核补充：官方旅游门户 dolomiti.it 的技术数据页给出全线配对数据——13 天、180 km、累计爬升 11,300 m、累计下降 11,200 m、最高点 Passo delle Farangole 2,932 m、总行走时间约 80 小时、难度 easy to demanding、最长单日上升 1,150 m（第 7 段）、最长单日下降 1,550 m（第 8 段）。本库据此填写 totalAscentM / totalDescentM / maxAltitudeM（国家公园页只写「累计爬升超过 11,000 m」、无下降与最高点）；该页 180 km 与地公园 185 km 相差 5 km，属分段起终口径差异，里程仍沿用国家公园口径。",
     "crowdLevel": "moderate",
     "crowdNote": "7–8 月山屋需提前数月预订；公园段（Vette Feltrine）相对人少。",
-    "lastVerifiedAt": "2026-11-22",
+    "lastVerifiedAt": "2026-11-25",
     "confidence": "medium",
     "fieldConfidence": {
       "distanceKm": "high",
       "totalAscentM": "medium",
-      "maxAltitudeM": "low",
+      "maxAltitudeM": "medium",
       "daysMin": "high",
       "daysMax": "medium",
-      "altitudeProfile": "medium"
+      "altitudeProfile": "medium",
+      "totalDescentM": "medium"
     },
     "needsReview": true
   },

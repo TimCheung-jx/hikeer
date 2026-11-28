@@ -1,19 +1,26 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 
 import { DayItinerary } from "@/components/DayItinerary";
 import { WeatherPanel } from "@/components/WeatherPanel";
 import type { WeatherDay, WeatherSource } from "@/components/WeatherStrip";
 import { Logo } from "@/components/Logo";
 import { SiteFooter } from "@/components/SiteFooter";
+import { AccessCard } from "@/components/workspace/AccessCard";
 import { GearPanel } from "@/components/workspace/GearPanel";
+import { SeasonCard } from "@/components/workspace/panels";
+import { SectionHead } from "@/components/workspace/SectionHead";
 import { MapPane, type BaseLayer } from "@/components/workspace/MapPane";
 import { PhotoStrip } from "@/components/workspace/PhotoStrip";
 import { ProfilePane } from "@/components/workspace/ProfilePane";
-import { buildMilestones, buildTrackProfile } from "@/lib/trackmath";
-import type { Route } from "@/lib/schema";
+import { classifyGear } from "@/lib/gear";
+import { buildMilestones, buildTrackProfile, routeAxisKm } from "@/lib/trackmath";
+import { regionGroupLabel, type Route } from "@/lib/schema";
+import { LocaleSwitch } from "@/components/LocaleSwitch";
+import { copy } from "@/i18n/copy";
+import { useCopy, useHref, useLocale } from "@/i18n/client";
 
 /**
  * 双栏决策工作台
@@ -56,6 +63,95 @@ interface Props {
   communitySlot?: ReactNode;
 }
 
+const COPY = copy({
+  zh: {
+    searchPlaceholder: "搜路线或地区…",
+    searchAria: "搜索路线",
+    startDate: "出发日",
+    judge: "判定",
+    clearStart: "清除出发日",
+    exportGpx: "导出 GPX",
+    printPdf: "打印 PDF",
+
+    longRouteLabel: "长距离路线：",
+    longRouteA: "全程 {range} 天。这里的天数与推荐窗口都按",
+    longRouteB: "全程",
+    longRouteC: "计算 —— 多数人是分段走的，按你实际要走的区间重新估天数更准。",
+
+    daysTitle: "逐日行程",
+    daysMeta: "点一行，地图与剖面同时高亮",
+    clearHighlight: "取消高亮",
+
+    weatherTitle: "天气与风险",
+    weatherPoint: "预报点 {label}",
+    weatherUnavailable: "暂时取不到",
+    weatherNoCoord: "无坐标",
+    weatherError: "天气数据源暂时没有响应，刷新页面或稍后再试。路线本身的数据不受影响。",
+    weatherNoCoordBody: "这条线还没有坐标数据，无法取天气。",
+
+    gearTitle: "装备准备度",
+    gearMeta: "共 {n} 项，其中安全底线 {safety} 项",
+
+    paneIndexAria: "右栏索引",
+
+    "pane.verdict": "判定",
+    "pane.stats": "关键数字",
+    "pane.season": "季节",
+    "pane.photos": "实景",
+    "pane.days": "逐日行程",
+    "pane.weather": "天气",
+    "pane.permit": "准入",
+    "pane.access": "交通",
+    "pane.gear": "装备",
+    "pane.community": "实测",
+    "pane.sources": "来源",
+  },
+  en: {
+    searchPlaceholder: "Search routes or regions…",
+    searchAria: "Search routes",
+    startDate: "Start date",
+    judge: "Verdict",
+    clearStart: "Clear start date",
+    exportGpx: "Export GPX",
+    printPdf: "Print PDF",
+
+    longRouteLabel: "Long route: ",
+    longRouteA: "The full route takes {range} days. Day counts and recommended windows here are worked out for the",
+    longRouteB: "whole route",
+    longRouteC:
+      " — most people walk it in sections, so re-estimate for the stretch you'll actually do.",
+
+    daysTitle: "Day by day",
+    daysMeta: "Click a day to highlight it on the map and profile",
+    clearHighlight: "Clear highlight",
+
+    weatherTitle: "Weather & risk",
+    weatherPoint: "Forecast point {label}",
+    weatherUnavailable: "Unavailable",
+    weatherNoCoord: "No coordinates",
+    weatherError:
+      "The weather data source isn't responding right now — refresh or try again later. The route data itself is unaffected.",
+    weatherNoCoordBody: "This route has no coordinates yet, so we can't fetch weather.",
+
+    gearTitle: "Gear readiness",
+    gearMeta: "{n} items, {safety} of them core safety",
+
+    paneIndexAria: "Panel index",
+
+    "pane.verdict": "Verdict",
+    "pane.stats": "Numbers",
+    "pane.season": "Seasons",
+    "pane.photos": "Photos",
+    "pane.days": "Days",
+    "pane.weather": "Weather",
+    "pane.permit": "Permits",
+    "pane.access": "Access",
+    "pane.gear": "Gear",
+    "pane.community": "Reports",
+    "pane.sources": "Sources",
+  },
+});
+
 export function Workspace({
   route,
   startISO,
@@ -69,29 +165,78 @@ export function Workspace({
   sourcesSlot,
   communitySlot,
 }: Props) {
+  const t = useCopy(COPY);
+  const locale = useLocale();
+  const href = useHref();
+
   const [activeKm, setActiveKm] = useState<number | null>(null);
   const [activeDay, setActiveDay] = useState<number | null>(null);
   const [layer, setLayer] = useState<BaseLayer>("topo");
 
+  /**
+   * 唯一里程轴：官方/声明里程 > 剖面终点 > 逐日合计 > 轨迹弦长。
+   *
+   * 地图游标、剖面 x 轴、逐日高亮、读数角标全部用这一条轴上的 km，
+   * 不再各自从 geometry 推一遍 —— 否则 GR20 会出现「KPI 200km /
+   * 剖面止 183.6km / track 149.7km」三套尺子打架。
+   */
+  const axisKm = useMemo(
+    () => routeAxisKm(route.geometry, route.altitudeProfile, route.intensity.distanceKm),
+    [route.geometry, route.altitudeProfile, route.intensity.distanceKm],
+  );
+
   const profile = useMemo(
-    () => buildTrackProfile(route.geometry, route.altitudeProfile),
-    [route.geometry, route.altitudeProfile],
+    () => buildTrackProfile(route.geometry, route.altitudeProfile, route.intensity.distanceKm),
+    [route.geometry, route.altitudeProfile, route.intensity.distanceKm],
   );
   const milestones = useMemo(
     () => buildMilestones(route.geometry.waypoints, profile, route.altitudeProfile),
     [route.geometry.waypoints, profile, route.altitudeProfile],
   );
 
+  /**
+   * 逐日区间与轴对齐。
+   *
+   * buildTrackProfile 内部在「逐日里程合计 ≠ 轴长」时会把每一天等比拉伸到轴上，
+   * 这里用同一条规则（>0.05km 才缩放），否则剖面里高亮的日区间会与地形曲线错位。
+   */
   const dayRanges = useMemo(() => {
     let acc = 0;
-    return route.altitudeProfile
+    const ranges = route.altitudeProfile
       .filter((d) => d.distanceKm !== null)
       .map((d) => {
         const from = acc;
         acc += d.distanceKm ?? 0;
         return { day: d.day, from, to: acc };
       });
-  }, [route.altitudeProfile]);
+    if (ranges.length > 0 && axisKm > 0 && Math.abs(axisKm - acc) > 0.05) {
+      const k = axisKm / acc;
+      return ranges.map((r) => ({ day: r.day, from: r.from * k, to: r.to * k }));
+    }
+    return ranges;
+  }, [route.altitudeProfile, axisKm]);
+
+  /*
+   * 装备这一块的 meta 需要知道"安全底线有几项"。
+   * classifyGear 是纯函数（按关键词把装备分成 safety / recommended），
+   * 在这里算一次，而不是让 GearPanel 再往上抛一个回调。
+   */
+  const safetyGearCount = useMemo(
+    () => classifyGear(route.experience.gearEssential).filter((g) => g.level === "safety").length,
+    [route.experience.gearEssential],
+  );
+
+  /*
+   * 吸顶索引的条目。只列真实存在的块 —— 没有实景照片的线不出现「实景」。
+   */
+  const paneItems = useMemo(
+    () =>
+      PANE_ITEMS.filter((it) => it.id !== "sec-photos" || route.photos.length > 0).map((it) => ({
+        id: it.id,
+        label: t(it.labelKey),
+      })),
+    [route.photos.length, t],
+  );
 
   const activeEle = useMemo(() => {
     if (activeKm === null || profile.length === 0) return null;
@@ -126,63 +271,77 @@ export function Workspace({
        * 移动端改回**正常文档流 + 整页滚动**：地图 → 剖面 → 内容依次排下去，
        * 手指滑动就是滚页面，不存在"有的冻结有的滑动"。
        */
-      <div className="flex min-h-screen flex-col bg-paper xl:h-screen xl:overflow-hidden">
+    <div className="flex min-h-screen flex-col bg-paper xl:h-screen xl:overflow-hidden">
       {/* ─────────── 全局顶栏（规范 §2） ─────────── */}
-      <header className="shrink-0 border-b border-line bg-white">
-        <div className="flex items-center gap-3 px-5 py-2.5">
+      <header className="shrink-0 border-b border-line bg-card">
+        {/*
+          窄屏这一条会换行：屏宽 390 时 Logo + 出发日 + 判定 已经占满一行，
+          「导出 GPX / 打印 PDF」落到第二行右侧。搜索框在 sm 以下隐藏 ——
+          手机上换一条线用返回列表，比在顶栏里挤一个输入框更顺手。
+        */}
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 px-3 py-2 sm:px-5 sm:py-2.5">
           <Logo size="sm" />
 
-          <span className="hidden shrink-0 truncate text-[13px] text-ink-faint lg:inline">
-            {route.location.regionGroup} · {route.name}
+          <span className="hidden shrink-0 truncate text-body text-ink-faint lg:inline">
+            {regionGroupLabel(route.location.regionGroup, locale)} · {route.name}
           </span>
 
-          <form action="/" method="get" className="ml-2 min-w-0 flex-1">
+          <form action={href("/")} method="get" className="hidden min-w-0 flex-1 sm:block sm:ml-2">
             <input
               type="search"
               name="q"
-              placeholder="搜路线或地区…"
-              aria-label="搜索路线"
-              className="w-full max-w-[320px] rounded-md border border-line bg-paper px-3 py-1.5 text-[13px] text-ink placeholder:text-ink-faint focus:border-brand focus:bg-white focus:outline-none"
+              placeholder={t("searchPlaceholder")}
+              aria-label={t("searchAria")}
+              className="w-full max-w-[320px] rounded-md border border-line bg-paper px-3 py-1.5 text-body text-ink placeholder:text-ink-faint focus:border-brand focus:bg-card focus:outline-none"
             />
           </form>
 
-          <form action={`/route/${route.id}`} method="get" className="flex shrink-0 items-center gap-1.5">
-            <label className="flex items-center gap-1.5 text-[12px] text-ink-faint">
-              出发日
+          <form
+            action={href(`/route/${route.id}`)}
+            method="get"
+            className="flex shrink-0 items-center gap-1.5"
+          >
+            <label className="flex items-center gap-1.5 text-aux text-ink-faint">
+              {t("startDate")}
               <input
                 type="date"
                 name="start"
                 defaultValue={startISO ?? ""}
-                className="rounded-md border border-line bg-paper px-2 py-1.5 font-mono text-[12px] tabular-nums text-ink focus:border-brand focus:bg-white focus:outline-none"
+                className="rounded-md border border-line bg-paper px-2 py-1.5 font-mono text-aux tabular-nums text-ink focus:border-brand focus:bg-card focus:outline-none"
               />
             </label>
             <button
               type="submit"
-              className="rounded-md bg-ink px-2.5 py-1.5 text-[12px] font-medium text-white transition hover:bg-ink/90"
+              className="rounded-md bg-ink px-2.5 py-1.5 text-aux font-medium text-white transition hover:bg-ink/90"
             >
-              判定
+              {t("judge")}
             </button>
           </form>
 
           <div className="ml-auto flex shrink-0 items-center gap-1.5">
             <Link
-              href={`/route/${route.id}`}
-              className="hidden text-[12px] text-ink-faint transition hover:text-ink xl:inline"
+              href={href(`/route/${route.id}`)}
+              className="hidden text-aux text-ink-faint transition hover:text-ink xl:inline"
             >
-              清除出发日
+              {t("clearStart")}
             </Link>
             <a
               href={`/api/routes/${route.id}/gpx`}
-              className="rounded-md border border-line px-2.5 py-1.5 text-[12px] font-medium text-ink-soft transition hover:border-brand/40 hover:text-brand"
+              className="rounded-md border border-line px-2.5 py-1.5 text-aux font-medium text-ink-soft transition hover:border-brand/40 hover:text-brand"
             >
-              导出 GPX
+              {t("exportGpx")}
             </a>
             <Link
-              href={`/print/${route.id}${startISO ? `?start=${startISO}` : ""}`}
-              className="rounded-md border border-line px-2.5 py-1.5 text-[12px] font-medium text-ink-soft transition hover:border-brand/40 hover:text-brand"
+              href={href(`/print/${route.id}${startISO ? `?start=${startISO}` : ""}`)}
+              className="rounded-md border border-line px-2.5 py-1.5 text-aux font-medium text-ink-soft transition hover:border-brand/40 hover:text-brand"
             >
-              打印 PDF
+              {t("printPdf")}
             </Link>
+            {/*
+              工作台是独立页面壳（不属于 SiteHeader），所以语言切换要在这里再放一次。
+              否则从搜索结果直接落到某条路线的人找不到切语言的地方。
+            */}
+            <LocaleSwitch />
           </div>
         </div>
       </header>
@@ -202,6 +361,7 @@ export function Workspace({
               onLayerChange={setLayer}
               activeEle={activeEle}
               routeName={route.name}
+              distanceKm={route.intensity.distanceKm}
             />
           </div>
           <div className="h-[26vh] min-h-[190px] shrink-0 xl:h-auto xl:min-h-0 xl:flex-[35]">
@@ -211,6 +371,9 @@ export function Workspace({
               activeKm={activeKm}
               activeDay={activeDay}
               dayRanges={dayRanges}
+              quality={route.geometry.profileQuality}
+              distanceKm={route.intensity.distanceKm}
+              trackLengthKm={route.geometry.lengthKm}
               onHover={setActiveKm}
             />
           </div>
@@ -221,202 +384,153 @@ export function Workspace({
             右栏：内部滚动**只在 xl**。
             移动端交给整页滚动 —— 否则又变成"上面的固定、下面的在小框里滚"。
           */}
-        <div className="space-y-3 p-3 xl:min-h-0 xl:flex-1 xl:overflow-y-auto">
-          {riskSlot}
-          {kpiSlot}
-
+        <div className="xl:min-h-0 xl:flex-1 xl:overflow-y-auto">
           {/*
-            长距离路线的单位提醒。
+            吸顶索引。
 
-            用「天」当规划单位，对 20 天以内的线是对的；但 Via Alpina 是 116–150 天、
-            GR10 是 45–60 天 —— 这类线几乎没人一次走完，都是分段走。
-            界面上的「推荐耗时」「出发日窗口」全部按全程算，不说清楚会让人
-            误以为这站不切实际（或者真的想请三个月假）。
-
-            正式的分段模型（sections[]）需要逐段里程与宿营点，属于后续工作；
-            在那之前先如实说明「这里的口径是全程」，而不是把它藏起来。
+            右栏改版后仍然有十块内容（2200px 左右），"想单独看装备"还是要滚。
+            这条索引把十块折成一行可点的 chip，并随滚动高亮当前所在区块 ——
+            它是"这一栏有多长"的地图，而不是又一个装饰条。
+            只列真实存在的块：没有实景照片的线不出现「实景」。
           */}
-          {route.intensity.daysMin !== null && route.intensity.daysMin >= 20 && (
-            <p className="rounded-lg border border-line bg-white/60 px-3 py-2 text-[11.5px] leading-relaxed text-ink-faint shadow-[var(--shadow-card)]">
-              <b className="font-medium text-ink-soft">长距离路线：</b>
-              全程 {route.intensity.daysMin}
-              {route.intensity.daysMax !== null && route.intensity.daysMax !== route.intensity.daysMin
-                ? `–${route.intensity.daysMax}`
-                : ""}{" "}
-              天。这里的天数与推荐窗口都按<b className="font-medium text-ink-soft">全程</b>计算 ——
-              多数人是分段走的，按你实际要走的区间重新估天数更准。
-            </p>
-          )}
+          <PaneIndex items={paneItems} />
 
-          {/* 实景照片：放在 KPI 之后、逐日分段之前。
-              做计划的人先看数字（多远、多高、几天），紧接着想确认
-              「这条线到底长什么样」——风景是决定去不去的直接依据，
-              但不能盖过准入判定，所以不放在整栏最顶上。 */}
-          <PhotoStrip photos={route.photos} />
+          <div className="space-y-2.5 p-3">
+            {riskSlot}
+            {kpiSlot}
+            <SeasonCard route={route} locale={locale} />
 
-          {/* §3.1 逐日分段矩阵 */}
-          <section>
-            <SectionTitle
-              title="逐日分段"
-              hint={
-                activeDay === null
-                  ? "点一天，地图与剖面同时高亮该段"
-                  : `D${activeDay} 已高亮 · 其余段淡出`
-              }
-              action={
-                activeDay !== null ? (
-                  <button
-                    type="button"
-                    onClick={() => setActiveDay(null)}
-                    className="text-[11.5px] text-brand hover:underline"
-                  >
-                    取消
-                  </button>
-                ) : undefined
-              }
-            />
-            <DayItinerary
-              days={route.altitudeProfile}
-              camps={route.logistics.camps}
-              routeMaxAlt={route.intensity.maxAltitudeM}
-              activeDay={activeDay}
-              onSelect={selectDay}
-            />
-          </section>
+            {/*
+              长距离路线的单位提醒。
 
-          {/* §3.5 多海拔微气候 */}
-          <section>
-            <SectionTitle
-              title="多海拔微气候"
-              hint={weather ? undefined : weatherHasCoord ? "暂时取不到" : "无坐标"}
-            />
-            {weather ? (
-              <WeatherPanel
-                route={route}
-                days={weather.days}
-                refAltM={weather.demElevation}
-                refLabel={weatherLabel}
-                source={weather.source}
-              />
-            ) : (
-              <p className="rounded-lg border border-dashed border-line bg-white px-3 py-2.5 text-[12.5px] text-ink-faint">
-                {weatherHasCoord
-                  ? "天气数据源暂时没有响应，刷新页面或稍后再试。路线本身的数据不受影响。"
-                  : "这条线还没有坐标数据，无法取天气。"}
+              用「天」当规划单位，对 20 天以内的线是对的；但 Via Alpina 是 116–150 天、
+              GR10 是 45–60 天 —— 这类线几乎没人一次走完，都是分段走。
+              界面上的「推荐耗时」「出发日窗口」全部按全程算，不说清楚会让人
+              误以为这站不切实际（或者真的想请三个月假）。
+            */}
+            {route.intensity.daysMin !== null && route.intensity.daysMin >= 20 && (
+              <p className="rounded-lg border border-line bg-card/60 px-3 py-2 text-aux text-ink-faint shadow-card">
+                <b className="font-medium text-ink-soft">{t("longRouteLabel")}</b>
+                {t("longRouteA", {
+                  range: `${route.intensity.daysMin}${
+                    route.intensity.daysMax !== null &&
+                    route.intensity.daysMax !== route.intensity.daysMin
+                      ? `–${route.intensity.daysMax}`
+                      : ""
+                  }`,
+                })}
+                <b className="font-medium text-ink-soft">{t("longRouteB")}</b>
+                {t("longRouteC")}
               </p>
             )}
-          </section>
 
-          {/* §3.4 准入 */}
-          {policySlot}
+            {/* 实景：放在数字之后、行程之前。
+                做计划的人先看数字（多远、多高、几天），紧接着想确认
+                「这条线到底长什么样」——风景是决定去不去的直接依据，
+                但不能盖过准入判定，所以不在整栏最顶上。 */}
+            <PhotoStrip photos={route.photos} />
 
-          {/* §3.7 到达与住宿 —
-              放在准入之后、装备之前：先把「能不能进」说清楚，再讲怎么去、住哪。
-              这个位置也是用户排行程时的自然顺序：定下能去 → 查机票 → 订前一晚的房。 */}
-          <section>
-            <SectionTitle
-              title="到达与住宿"
-              hint={route.access.lodging.length > 0 ? `${route.access.lodging.length} 个可住点` : undefined}
-            />
-            <div className="rounded-lg border border-line bg-white p-3.5 shadow-[var(--shadow-card)]">
-              <div className="grid grid-cols-2 gap-x-4 gap-y-2 sm:grid-cols-3">
-                {[
-                  { k: "最近机场", v: route.access.nearestAirport },
-                  { k: "最近城市", v: route.access.nearestCity },
-                  {
-                    k: "进城车程",
-                    v:
-                      route.access.driveHoursFromCity === null
-                        ? null
-                        : `${route.access.driveHoursFromCity} 小时`,
-                  },
-                  {
-                    k: "可自驾",
-                    v:
-                      route.access.selfDriveOk === null
-                        ? null
-                        : route.access.selfDriveOk
-                          ? "可以"
-                          : "不可以",
-                  },
-                  {
-                    k: "需包车",
-                    v:
-                      route.access.charterNeeded === null
-                        ? null
-                        : route.access.charterNeeded
-                          ? "需要"
-                          : "不需要",
-                  },
-                ].map((f) => (
-                  <div key={f.k} className="min-w-0">
-                    <div className="text-[11px] tracking-wide text-ink-faint">{f.k}</div>
-                    <div className="mt-0.5 truncate text-[12.5px] text-ink-soft" title={f.v ?? ""}>
-                      {f.v ?? <span className="italic text-ink-faint/80">未核实</span>}
-                    </div>
-                  </div>
-                ))}
-              </div>
+            {/* §3.1 每天走多少 */}
+            <section
+              id="sec-days"
+              className="scroll-mt-12 rounded-lg border border-line bg-card p-3.5 shadow-card"
+            >
+              <SectionHead
+                icon="route"
+                title={t("daysTitle")}
+                meta={activeDay === null ? t("daysMeta") : undefined}
+                action={
+                  activeDay !== null ? (
+                    <button
+                      type="button"
+                      onClick={() => setActiveDay(null)}
+                      className="text-ann text-brand hover:underline"
+                    >
+                      {t("clearHighlight")}
+                    </button>
+                  ) : undefined
+                }
+              />
+              <DayItinerary
+                days={route.altitudeProfile}
+                camps={route.logistics.camps}
+                routeMaxAlt={route.intensity.maxAltitudeM}
+                activeDay={activeDay}
+                onSelect={selectDay}
+                profile={profile}
+                dayRanges={dayRanges}
+              />
+            </section>
 
-              {/*
-                地面交通的真实说法放这里，而不是塞进上面的键值格。
-                研究收上来的是「JR 纪伊田边站 2 号站台 6:16 发车、¥970」这种句子，
-                压成一个「有巴士」的标签等于把最有用的信息扔掉。
-              */}
-              {route.access.note && (
-                <p className="mt-3 border-t border-line-soft pt-2.5 text-[12.5px] leading-relaxed text-ink-soft">
-                  {route.access.note}
+            {/* §3.5 那几天天气 */}
+            <section
+              id="sec-weather"
+              className="scroll-mt-12 rounded-lg border border-line bg-card p-3.5 shadow-card"
+            >
+              <SectionHead
+                icon="weather"
+                title={t("weatherTitle")}
+                meta={
+                  weather
+                    ? t("weatherPoint", { label: weatherLabel })
+                    : weatherHasCoord
+                      ? t("weatherUnavailable")
+                      : t("weatherNoCoord")
+                }
+              />
+              {weather ? (
+                <WeatherPanel
+                  route={route}
+                  days={weather.days}
+                  refAltM={weather.demElevation}
+                  refLabel={weatherLabel}
+                  source={weather.source}
+                  tripStartISO={startISO}
+                />
+              ) : (
+                <p className="rounded-lg border border-dashed border-line bg-paper px-3 py-2.5 text-body text-ink-faint">
+                  {weatherHasCoord ? t("weatherError") : t("weatherNoCoordBody")}
                 </p>
               )}
+            </section>
 
-              {route.access.lodging.length > 0 && (
-                <div className="mt-3 border-t border-line-soft pt-2.5">
-                  <div className="flex items-baseline justify-between gap-2">
-                    <p className="text-[11.5px] font-medium text-ink-faint">起终点附近可住</p>
-                    <p className="text-[10.5px] text-ink-faint/80">OSM 标注 · 无价格与评价</p>
-                  </div>
-                  <ul className="mt-1.5 space-y-1">
-                    {route.access.lodging.map((l) => (
-                      <li key={`${l.name}-${l.at}-${l.url}`} className="flex items-baseline gap-2 text-[12px]">
-                        <span className="w-8 shrink-0 text-[10.5px] text-ink-faint">{l.at}</span>
-                        <span className="w-14 shrink-0 text-right font-mono tabular-nums text-[11px] text-ink-faint">
-                          {l.distanceKm.toFixed(1)}km
-                        </span>
-                        <span className="shrink-0 rounded border border-line px-1 text-[10.5px] text-ink-faint">
-                          {l.kind}
-                        </span>
-                        <a
-                          href={l.url}
-                          target="_blank"
-                          rel="noreferrer noopener"
-                          className="min-w-0 truncate text-ink-soft underline-offset-2 hover:text-brand hover:underline"
-                          title={`在 OpenStreetMap 上查看「${l.name}」`}
-                        >
-                          {l.name}
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-            </div>
-          </section>
+            {/* §3.4 要办什么手续 */}
+            {policySlot}
 
-          {/* §3.6 装备 */}
-          <section>
-            <SectionTitle title="装备准备度" hint={`${route.experience.gearEssential.length} 项`} />
-            <GearPanel routeId={route.id} routeName={route.name} items={route.experience.gearEssential} />
-          </section>
+            {/* §3.7 怎么去·住哪 */}
+            <AccessCard route={route} locale={locale} />
 
-          {/*
-            实测 —— **必须**排在有出处的硬情报之后。
-            若提到「准入与许可」上面，读者会先读到"我 10 月 15 号进去了"、
-            后读到"这条线当前禁止进入"；顺序反过来，结论就反过来了。
-          */}
-          {communitySlot}
+            {/* §3.6 要带什么 */}
+            <section
+              id="sec-gear"
+              className="scroll-mt-12 rounded-lg border border-line bg-card p-3.5 shadow-card"
+            >
+              <SectionHead
+                icon="gear"
+                title={t("gearTitle")}
+                meta={t("gearMeta", {
+                  n: route.experience.gearEssential.length,
+                  safety: safetyGearCount,
+                })}
+              />
+              <GearPanel
+                bare
+                routeId={route.id}
+                routeName={route.name}
+                items={route.experience.gearEssential}
+              />
+            </section>
 
-          {/* §3.7 来源 */}
-          {sourcesSlot}
+            {/*
+              实测 —— **必须**排在有出处的硬情报之后。
+              若提到「要办什么手续」上面，读者会先读到"我 10 月 15 号进去了"、
+              后读到"这条线当前禁止进入"；顺序反过来，结论就反过来了。
+            */}
+            {communitySlot}
+
+            {/* §3.7 这些信息可靠吗（默认收起） */}
+            {sourcesSlot}
+          </div>
         </div>
       </div>
 
@@ -430,22 +544,228 @@ export function Workspace({
   );
 }
 
-function SectionTitle({
-  title,
-  hint,
-  action,
-}: {
-  title: string;
-  hint?: string;
-  action?: ReactNode;
-}) {
+/* ────────────────────  吸顶索引  ──────────────────── */
+
+/**
+ * 右栏的区块清单。id 与各区块上的 `id` / `scroll-mt-12` 一一对应。
+ * 顺序 = 阅读顺序：先"能不能去"，最后才是"这些信息可靠吗"。
+ * 标签存的是文案键，渲染时才按当前语言取。
+ */
+const PANE_ITEMS: { id: string; labelKey: string }[] = [
+  { id: "sec-verdict", labelKey: "pane.verdict" },
+  { id: "sec-stats", labelKey: "pane.stats" },
+  { id: "sec-season", labelKey: "pane.season" },
+  { id: "sec-photos", labelKey: "pane.photos" },
+  { id: "sec-days", labelKey: "pane.days" },
+  { id: "sec-weather", labelKey: "pane.weather" },
+  { id: "sec-permit", labelKey: "pane.permit" },
+  { id: "sec-access", labelKey: "pane.access" },
+  { id: "sec-gear", labelKey: "pane.gear" },
+  { id: "sec-community", labelKey: "pane.community" },
+  { id: "sec-sources", labelKey: "pane.sources" },
+];
+
+/**
+ * 吸顶索引
+ * ========
+ *
+ * 两个细节值得说明：
+ *
+ * ① **高亮用 IntersectionObserver 而不是滚动监听算 offsetTop**。
+ *    右栏在 xl 是内部滚动容器、在移动端是整页滚动，两种滚动方式都成立；
+ *    监听 scroll 再比位置既要在两种容器间切换，又每帧触发一次 layout。
+ *
+ * ② **跳转用 scrollIntoView**。它会滚最近的滚动祖先 —— 正好就是我们想要的行为
+ *    （xl 滚右栏、移动端滚整页），不需要知道当前是哪一种。
+ *    `scroll-mt-12` 是给吸顶条自己留的高度，否则跳过去标题会被压住。
+ */
+/**
+ * 从某个元素往上找真正滚动的那一层。
+ * xl 上是右栏自己滚（`xl:overflow-y-auto`），移动端是整页滚（文档），
+ * 所以要按实际计算出来的 overflow 找，而不是写死某一个容器。
+ */
+function findScrollParent(from: HTMLElement | null): HTMLElement | null {
+  let el = from?.parentElement ?? null;
+  while (el && el !== document.body) {
+    const oy = getComputedStyle(el).overflowY;
+    if ((oy === "auto" || oy === "scroll") && el.scrollHeight > el.clientHeight + 1) return el;
+    el = el.parentElement;
+  }
+  return null;
+}
+
+function PaneIndex({ items }: { items: { id: string; label: string }[] }) {
+  const t = useCopy(COPY);
+  const [active, setActive] = useState<string | null>(null);
+  const stickyRef = useRef<HTMLDivElement | null>(null);
+  const navRef = useRef<HTMLElement | null>(null);
+  const itemsKey = items.map((it) => it.id).join(",");
+  /*
+    点击后的一小段"锁定"。
+    滚到底时最后两三块的顶边永远越不过读数线（没有更多内容可滚了），
+    按几何只能算出一块 —— 点「装备」会亮成「交通」。所以点击后锁住用户点的那块，
+    等平滑滚动结束再放开；期间用户手动滚动会立刻解锁（见 update）。
+  */
+  const lockRef = useRef<{ id: string; until: number } | null>(null);
+
+  /*
+    高亮为什么不用 IntersectionObserver 了
+    --------------------------------------
+    用 IO 时 root 默认是视口，而右栏在 xl 是内部滚动容器：吸顶条（34px）和容器顶部
+    都落在视口上沿那一小段里，于是「关键数字」会在滚动后仍被判为压线，而点「季节」
+    跳过去时第一个命中的还是上一块 —— 点季节高亮数字，就是这个问题。
+
+    现在直接按"区块顶边是否越过读数线"算：读数线 = 容器视口顶部 + 吸顶条高度 + 4px。
+    取最后一个越过这条线的区块，正好是"当前正在读的那一块"，跳转后也必然命中目标。
+  */
+  useEffect(() => {
+    if (items.length === 0) return;
+    const stickyEl = stickyRef.current;
+    const container = findScrollParent(navRef.current);
+
+    const readLine = () => {
+      const stickyH = stickyEl?.offsetHeight ?? 0;
+      const top = container ? container.getBoundingClientRect().top : 0;
+      return top + stickyH + 4;
+    };
+
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const lock = lockRef.current;
+      if (lock) {
+        if (Date.now() < lock.until) {
+          setActive((prev) => (prev === lock.id ? prev : lock.id));
+          return;
+        }
+        lockRef.current = null;
+      }
+
+      const y = readLine();
+      let current = items[0].id;
+      for (const it of items) {
+        const el = document.getElementById(it.id);
+        if (!el) continue;
+        // 允许 1px 误差：小数像素、边框舍入都会让"刚好对齐"变成 0.5 之差
+        if (el.getBoundingClientRect().top - 1 <= y) current = it.id;
+      }
+
+      // 滚到底时最后几块的顶边永远越不过读数线，按"最靠下且还看得见"取，
+      // 否则停在底部高亮会一直卡在倒数第三块上。
+      const atBottom = container
+        ? container.scrollTop + container.clientHeight >= container.scrollHeight - 2
+        : window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      if (atBottom) {
+        const bottomEdge = container
+          ? container.getBoundingClientRect().bottom
+          : window.innerHeight;
+        for (const it of items) {
+          const el = document.getElementById(it.id);
+          if (!el) continue;
+          if (el.getBoundingClientRect().top < bottomEdge - 24) current = it.id;
+        }
+      }
+
+      setActive((prev) => (prev === current ? prev : current));
+    };
+    const schedule = () => {
+      // 平滑滚动是程序触发的，不该打断点击锁定；手动滚动（滚轮/触摸）才解锁
+      if (frame === 0) frame = requestAnimationFrame(update);
+    };
+
+    update();
+    const target: HTMLElement | Window = container ?? window;
+    target.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
+    return () => {
+      target.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+      if (frame !== 0) cancelAnimationFrame(frame);
+    };
+  }, [itemsKey, items]);
+
+  /*
+    跳转为什么要自己算 scrollTop
+    ----------------------------
+    `scrollIntoView` 只保证区块顶边到"滚动容器上沿"，但上沿被吸顶条压着 34px，
+    于是每次跳过去都少一截（标题被盖住、还露出上一块的尾巴）。
+    这里显式把区块顶边挪到"吸顶条下沿 + 4px"，xl 滚右栏、移动端滚整页，都准。
+  */
+  const jumpTo = (id: string) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const stickyH = stickyRef.current?.offsetHeight ?? 0;
+    const container = findScrollParent(navRef.current);
+    lockRef.current = { id, until: Date.now() + 900 };
+    setActive(id);
+    if (container) {
+      const delta = el.getBoundingClientRect().top - container.getBoundingClientRect().top - stickyH - 4;
+      container.scrollTo({ top: container.scrollTop + delta, behavior: "smooth" });
+    } else {
+      const delta = el.getBoundingClientRect().top - stickyH - 4;
+      window.scrollTo({ top: window.scrollY + delta, behavior: "smooth" });
+    }
+  };
+
+  /*
+    英文标签比中文长（汉字一两个字符，英文一个词），648px 的右栏放不下 11 个 chip。
+    所以这里允许横向滚动，并在**真的滚得动**时才画右侧渐隐 + 一个箭头 ——
+    否则用户会以为「来源」那一块不存在。中文版宽度够，不出现这个提示。
+  */
+  const [overflowing, setOverflowing] = useState(false);
+
+  useEffect(() => {
+    const el = navRef.current;
+    if (!el) return;
+    const check = () => setOverflowing(el.scrollWidth - el.clientWidth > 2);
+    check();
+    const ro = new ResizeObserver(check);
+    ro.observe(el);
+    el.addEventListener("scroll", check, { passive: true });
+    return () => {
+      ro.disconnect();
+      el.removeEventListener("scroll", check);
+    };
+  }, [items]);
+
   return (
-    <div className="mb-2 flex flex-wrap items-baseline justify-between gap-2">
-      <h2 className="text-[13px] font-semibold uppercase tracking-wide text-ink-faint">{title}</h2>
-      <span className="flex items-center gap-2 text-[11.5px] text-ink-faint">
-        {hint}
-        {action}
-      </span>
+    <div ref={stickyRef} className="sticky top-0 z-10 border-b border-line-soft bg-paper/95 px-3 py-1.5 backdrop-blur">
+      <div className="relative">
+      <nav
+        ref={navRef}
+        aria-label={t("paneIndexAria")}
+        className="flex gap-0.5 overflow-x-auto pr-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      >
+        {items.map((it) => {
+          const on = active === it.id;
+          return (
+            <button
+              key={it.id}
+              type="button"
+              onClick={() => jumpTo(it.id)}
+              aria-current={on ? "true" : undefined}
+              className={`shrink-0 rounded-full px-1.5 py-1 text-ann transition ${
+                on
+                  ? "bg-ink font-medium text-white"
+                  : "text-ink-faint hover:bg-card hover:text-ink"
+              }`}
+            >
+              {it.label}
+            </button>
+          );
+        })}
+      </nav>
+      {overflowing && (
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-y-0 right-0 flex w-10 items-center justify-end bg-gradient-to-l from-paper to-transparent pr-0.5 text-ink-faint"
+        >
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="m9 18 6-6-6-6" />
+          </svg>
+        </div>
+      )}
+      </div>
     </div>
   );
 }

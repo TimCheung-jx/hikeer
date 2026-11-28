@@ -2687,7 +2687,7 @@
   },
   "access": {
     "nearestCity": "Leh",
-    "nearestAirport": "Kushok Bakula Rimpochee Airport（Leh，IXL）",
+    "nearestAirport": "Kushok Bakula Rimpochee Airport (Leh, IXL)",
     "driveHoursFromCity": 1.5,
     "selfDriveOk": false,
     "charterNeeded": true,

@@ -1,7 +1,9 @@
 import Link from "next/link";
 
+import { withLocale, type Locale } from "@/i18n/config";
+import { copy, pickCopy } from "@/i18n/copy";
 import type { Facets } from "@/lib/facets";
-import { REGION_GROUPS, type RegionGroup } from "@/lib/schema";
+import { REGION_GROUPS, regionGroupLabel, type RegionGroup } from "@/lib/schema";
 import { clearHref, toggleHref, type SearchParams } from "@/lib/urls";
 
 /**
@@ -15,24 +17,32 @@ import { clearHref, toggleHref, type SearchParams } from "@/lib/urls";
  * 所以它是清掉 region，而不是选一个叫"全部"的地区。
  */
 
+const COPY = copy({
+  zh: { regionAria: "地区", all: "全部" },
+  en: { regionAria: "Region", all: "All" },
+});
+
 interface Props {
   sp: SearchParams;
   facets: Facets;
+  /** 界面文案按语言走；页面从 params.locale 取 */
+  locale: Locale;
 }
 
-export function RegionPills({ sp, facets }: Props) {
+export function RegionPills({ sp, facets, locale }: Props) {
+  const t = pickCopy(locale, COPY);
   const raw = sp.region;
   const active = new Set(raw === undefined ? [] : Array.isArray(raw) ? raw : [raw]);
   const isAll = active.size === 0;
 
   return (
-    <nav className="flex flex-wrap items-center gap-1" aria-label="地区">
+    <nav className="flex flex-wrap items-center gap-1" aria-label={t("regionAria")}>
       <Link
-        href={clearHref(sp, "region")}
+        href={withLocale(locale, clearHref(sp, "region"))}
         className={pill(isAll)}
         aria-current={isAll ? "page" : undefined}
       >
-        全部
+        {t("all")}
         <Count n={facets.total} active={isAll} />
       </Link>
 
@@ -55,11 +65,11 @@ export function RegionPills({ sp, facets }: Props) {
         return (
           <Link
             key={r}
-            href={toggleHref(sp, "region", r)}
+            href={withLocale(locale, toggleHref(sp, "region", r))}
             className={pill(on)}
             aria-pressed={on}
           >
-            {r}
+            {regionGroupLabel(r as RegionGroup, locale)}
             <Count n={n} active={on} />
           </Link>
         );
@@ -70,7 +80,7 @@ export function RegionPills({ sp, facets }: Props) {
 
 function pill(on: boolean, disabled = false): string {
   const base =
-    "inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px] font-medium transition select-none";
+    "inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-body font-medium transition select-none";
   if (disabled) return `${base} cursor-not-allowed text-ink-faint/50`;
   if (on) return `${base} bg-ink text-white`;
   return `${base} text-ink-soft hover:bg-line-soft`;
@@ -79,7 +89,7 @@ function pill(on: boolean, disabled = false): string {
 function Count({ n, active }: { n: number; active: boolean }) {
   return (
     <span
-      className={`font-mono text-[11px] tabular-nums ${active ? "text-white/60" : "text-ink-faint"}`}
+      className={`font-mono text-ann tabular-nums ${active ? "text-white/60" : "text-ink-faint"}`}
     >
       {n}
     </span>

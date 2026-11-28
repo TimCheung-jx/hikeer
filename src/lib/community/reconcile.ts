@@ -22,9 +22,12 @@
  *    绝不因为用户填了值就把它当成已核实。
  */
 
-import { availabilityFor, VERDICT_META, type Verdict } from "@/lib/availability";
-import { CROWD_LABEL, type Route } from "@/lib/schema";
-import { COMPLETED_OUTCOMES, ENTRY_OUTCOME_LABEL, type ReportView } from "./schema";
+import { availabilityFor, verdictMeta, type Verdict } from "@/lib/availability";
+import { crowdLabel, type Route } from "@/lib/schema";
+import { days as fmtDays, km } from "@/lib/display";
+import { copy, pickCopy, type Translator } from "@/i18n/copy";
+import type { Locale } from "@/i18n/config";
+import { COMPLETED_OUTCOMES, entryOutcomeLabel, type ReportView } from "./schema";
 
 export type DiffKind =
   /** 实测与库一致 */
@@ -59,6 +62,104 @@ export interface ReconcileResult {
   hasConflict: boolean;
 }
 
+/* 对账文案。这里是**服务端**组装、下发给客户端的字符串，所以中文英文都在这一份表里。 */
+const COPY = copy({
+  zh: {
+    labelEntry: "实际准入",
+    labelDays: "天数",
+    labelDistance: "里程",
+    labelMaxAltitude: "实测最高点",
+    labelCrowd: "人流量",
+
+    entryNotCompleted: "这次没走成，因此不参与准入对账。",
+    entryActualSpan: "{outcome}（{date} 起 {days}）",
+    entryBlocked:
+      "库里的时间约束判定这 {days} 里存在不可进入的时段，而这次实际进去了。**这不代表用户是错的** —— 官方状态可能已经变了，也可能是执行口径与公告不一致。已标记该线待重新核实。",
+    entryUnknown:
+      '库里对这段日期本身就判断不了（{reason}），因此谈不上"一致"或"不一致"。',
+    entryMatch: "实际进入方式与库里的准入状态不矛盾。",
+    noBasis: "无依据",
+
+    daysNoIntel: "库里没有天数数据，这条实测可以作为一种口径记下来。",
+    daysMore:
+      "实测比库里多 {delta} 天。天数直接影响“我请几天假”，偏差 ≥1 天就该复核 —— 但**不自动改库里的值**。",
+    daysFewer:
+      "实测比库里少 {delta} 天。天数直接影响“我请几天假”，偏差 ≥1 天就该复核 —— 但**不自动改库里的值**。",
+    daysMatch: "落在库里给出的区间内。",
+
+    distanceMissing: "这次没填实测里程。",
+    distanceNoIntel: "库里没有里程数据，无法对账 —— 实测值作为补充口径保留。",
+    distanceMismatch:
+      "相差 {pct}。设备与轨迹口径不同会带来差异，超过 {tol}% 值得复核，但**不取平均** —— 平均值是任何来源都没有的数。",
+    distanceMatch: "相差 {pct}，在正常口径差内。",
+
+    altitudeMissing: "这次没填实测最高点。",
+    altitudeNoIntel: "库里没有最高海拔数据，实测值作为补充口径保留。",
+    altitudeMismatch:
+      "相差 {delta} m（{direction}）。同一座垭口在不同来源里差几十米是常态（卓玛拉 5630/5648/5650），**两个口径都保留，不调和**。",
+    altitudeHigher: "实测偏高",
+    altitudeLower: "实测偏低",
+    altitudeMatch: "相差 {delta} m，在正常口径差内。",
+
+    crowdMissing: "这次没填人流量。",
+    crowdNoIntel: "库里人流量未核实，实测值作为补充口径保留。",
+    crowdMismatch:
+      "实测{crowd}，库里记的是{intel}。人流量直接决定营地与马帮要不要预订，是最容易过期的一类信息，值得复核。",
+    crowdMatch: "与库里一致。",
+
+    notApplicable: "这次没走完（被劝返或中止），不与库里的完整行程数据对账。",
+  },
+  en: {
+    labelEntry: "Access observed",
+    labelDays: "Days",
+    labelDistance: "Distance",
+    labelMaxAltitude: "Max elevation observed",
+    labelCrowd: "Crowd level",
+
+    entryNotCompleted: "This trip did not go through, so it is not reconciled against access status.",
+    entryActualSpan: "{outcome} (from {date}, {days})",
+    entryBlocked:
+      "The library's time constraints mark part of these {days} as closed, yet this trip went in. **That does not mean the user is wrong** — the official status may have changed, or enforcement may not match the notice. This route has been flagged for re-verification.",
+    entryUnknown:
+      "The library cannot judge these dates at all ({reason}), so neither “match” nor “mismatch” applies.",
+    entryMatch: "The way this trip entered does not contradict the library's access status.",
+    noBasis: "no basis",
+
+    daysNoIntel: "The library has no day count — this report is kept as one more data point.",
+    daysMore:
+      "That is {delta} day(s) more than the library. The day count decides how much leave someone books, so a gap of 1 day or more is worth re-checking — but **the stored value is not changed automatically**.",
+    daysFewer:
+      "That is {delta} day(s) fewer than the library. The day count decides how much leave someone books, so a gap of 1 day or more is worth re-checking — but **the stored value is not changed automatically**.",
+    daysMatch: "Falls within the range given in the library.",
+
+    distanceMissing: "No measured distance was entered.",
+    distanceNoIntel:
+      "The library has no distance, so there is nothing to reconcile — the observed value is kept as another data point.",
+    distanceMismatch:
+      "A {pct} difference. Device and track conventions differ; above {tol}% is worth re-checking, but **we do not average** — an average is a number no source actually reports.",
+    distanceMatch: "A {pct} difference, within normal variation.",
+
+    altitudeMissing: "No observed max elevation was entered.",
+    altitudeNoIntel:
+      "The library has no max elevation, so the observed value is kept as another data point.",
+    altitudeMismatch:
+      "A {delta} m difference ({direction}). A few dozen metres between sources for the same pass is normal (Dolma La 5630/5648/5650); **both figures are kept, not reconciled**.",
+    altitudeHigher: "observed higher",
+    altitudeLower: "observed lower",
+    altitudeMatch: "A {delta} m difference, within normal variation.",
+
+    crowdMissing: "No crowd level was entered.",
+    crowdNoIntel:
+      "The library's crowd level is unverified; the observed value is kept as another data point.",
+    crowdMismatch:
+      "Observed “{crowd}”, while the library records “{intel}”. Crowd level decides whether campsites and pack animals need booking, and it is one of the fastest-aging facts, so it is worth re-checking.",
+    crowdMatch: "Consistent with the library.",
+
+    notApplicable:
+      "This trip was not completed (turned back or aborted), so it is not reconciled against the full-itinerary data.",
+  },
+});
+
 /** 里程容差：GPS 表与 OSM 轨迹的差异到这个量级是正常的。 */
 const DISTANCE_TOLERANCE = 0.1;
 
@@ -77,36 +178,39 @@ function pct(a: number, b: number): string {
  * 另写一份判断就会出现"实测页说能进、卡片说不能进"这种自相矛盾，
  * 而这个项目已经为"同一份事实两份实现"付过代价（docs/PRD.md §9 ②）。
  */
-function entryDiff(route: Route, report: ReportView): DiffItem {
+function entryDiff(route: Route, report: ReportView, locale: Locale, t: Translator): DiffItem {
   const completed = COMPLETED_OUTCOMES.includes(report.entryOutcome);
+  const outcome = entryOutcomeLabel(report.entryOutcome, locale);
 
   if (!completed) {
     // 被劝返/中止 —— 不存在"进去了"这个事实，不需要和封禁期对账。
     return {
       key: "entry",
-      label: "实际准入",
+      label: t("labelEntry"),
       kind: "unknown",
-      actual: ENTRY_OUTCOME_LABEL[report.entryOutcome],
+      actual: outcome,
       intel: null,
-      note: "这次没走成，因此不参与准入对账。",
+      note: t("entryNotCompleted"),
       triggerReview: false,
     };
   }
 
-  const avail = availabilityFor(route, report.startDate, report.daysActual);
-  const meta = VERDICT_META[avail.verdict];
+  const avail = availabilityFor(route, report.startDate, report.daysActual, locale);
+  const meta = verdictMeta(avail.verdict, locale);
+  const daysText = fmtDays(report.daysActual, report.daysActual, locale);
 
   if (avail.verdict === "blocked") {
     return {
       key: "entry",
-      label: "实际准入",
+      label: t("labelEntry"),
       kind: "conflict",
-      actual: `${ENTRY_OUTCOME_LABEL[report.entryOutcome]}（${report.startDate} 起 ${report.daysActual} 天）`,
+      actual: t("entryActualSpan", {
+        outcome,
+        date: report.startDate,
+        days: daysText,
+      }),
       intel: `${meta.icon} ${meta.label}`,
-      note:
-        `库里的时间约束判定这 ${report.daysActual} 天里存在不可进入的时段，` +
-        `而这次实际进去了。**这不代表用户是错的** —— 官方状态可能已经变了，` +
-        `也可能是执行口径与公告不一致。已标记该线待重新核实。`,
+      note: t("entryBlocked", { days: daysText }),
       triggerReview: true,
     };
   }
@@ -114,96 +218,95 @@ function entryDiff(route: Route, report: ReportView): DiffItem {
   if (avail.verdict === "unknown") {
     return {
       key: "entry",
-      label: "实际准入",
+      label: t("labelEntry"),
       kind: "unknown",
-      actual: ENTRY_OUTCOME_LABEL[report.entryOutcome],
+      actual: outcome,
       intel: `${meta.icon} ${meta.label}`,
-      note: `库里对这段日期本身就判断不了（${avail.unknownReason ?? "无依据"}），因此谈不上"一致"或"不一致"。`,
+      note: t("entryUnknown", { reason: avail.unknownReason ?? t("noBasis") }),
       triggerReview: false,
     };
   }
 
   return {
     key: "entry",
-    label: "实际准入",
+    label: t("labelEntry"),
     kind: "match",
-    actual: ENTRY_OUTCOME_LABEL[report.entryOutcome],
+    actual: outcome,
     intel: `${meta.icon} ${meta.label}`,
-    note: "实际进入方式与库里的准入状态不矛盾。",
+    note: t("entryMatch"),
     triggerReview: false,
   };
 }
 
-function daysDiff(route: Route, report: ReportView): DiffItem {
+function daysDiff(route: Route, report: ReportView, locale: Locale, t: Translator): DiffItem {
   const min = route.intensity.daysMin;
   const max = route.intensity.daysMax;
   const actual = report.daysActual;
+  const actualText = fmtDays(actual, actual, locale);
 
   if (min === null && max === null) {
     return {
       key: "days",
-      label: "天数",
+      label: t("labelDays"),
       kind: "unknown",
-      actual: `${actual} 天`,
+      actual: actualText,
       intel: null,
-      note: "库里没有天数数据，这条实测可以作为一种口径记下来。",
+      note: t("daysNoIntel"),
       triggerReview: false,
     };
   }
 
   const lo = min ?? max!;
   const hi = max ?? min!;
-  const intelText = lo === hi ? `${lo} 天` : `${lo}–${hi} 天`;
+  const intelText = fmtDays(lo, hi, locale);
 
   if (actual < lo || actual > hi) {
     const delta = actual < lo ? lo - actual : actual - hi;
     return {
       key: "days",
-      label: "天数",
+      label: t("labelDays"),
       kind: "mismatch",
-      actual: `${actual} 天`,
+      actual: actualText,
       intel: intelText,
-      note:
-        `实测比库里${actual < lo ? "少" : "多"} ${delta} 天。` +
-        `天数直接影响"我请几天假"，偏差 ≥1 天就该复核 —— 但**不自动改库里的值**。`,
+      note: t(actual < lo ? "daysFewer" : "daysMore", { delta }),
       triggerReview: true,
     };
   }
 
   return {
     key: "days",
-    label: "天数",
+    label: t("labelDays"),
     kind: "match",
-    actual: `${actual} 天`,
+    actual: actualText,
     intel: intelText,
-    note: "落在库里给出的区间内。",
+    note: t("daysMatch"),
     triggerReview: false,
   };
 }
 
-function distanceDiff(route: Route, report: ReportView): DiffItem {
+function distanceDiff(route: Route, report: ReportView, locale: Locale, t: Translator): DiffItem {
   const intel = route.intensity.distanceKm;
   const actual = report.distanceActualKm;
 
   if (actual === null) {
     return {
       key: "distance",
-      label: "里程",
+      label: t("labelDistance"),
       kind: "unknown",
       actual: null,
-      intel: intel === null ? null : `${intel} km`,
-      note: "这次没填实测里程。",
+      intel: intel === null ? null : km(intel),
+      note: t("distanceMissing"),
       triggerReview: false,
     };
   }
   if (intel === null) {
     return {
       key: "distance",
-      label: "里程",
+      label: t("labelDistance"),
       kind: "unknown",
-      actual: `${actual} km`,
+      actual: km(actual),
       intel: null,
-      note: "库里没有里程数据，无法对账 —— 实测值作为补充口径保留。",
+      note: t("distanceNoIntel"),
       triggerReview: false,
     };
   }
@@ -212,52 +315,52 @@ function distanceDiff(route: Route, report: ReportView): DiffItem {
   if (diff > DISTANCE_TOLERANCE) {
     return {
       key: "distance",
-      label: "里程",
+      label: t("labelDistance"),
       kind: "mismatch",
-      actual: `${actual} km`,
-      intel: `${intel} km`,
-      note:
-        `相差 ${pct(actual, intel)}。设备与轨迹口径不同会带来差异，` +
-        `超过 ${DISTANCE_TOLERANCE * 100}% 值得复核，但**不取平均** —— ` +
-        `平均值是任何来源都没有的数。`,
+      actual: km(actual),
+      intel: km(intel),
+      note: t("distanceMismatch", {
+        pct: pct(actual, intel),
+        tol: DISTANCE_TOLERANCE * 100,
+      }),
       triggerReview: true,
     };
   }
 
   return {
     key: "distance",
-    label: "里程",
+    label: t("labelDistance"),
     kind: "match",
-    actual: `${actual} km`,
-    intel: `${intel} km`,
-    note: `相差 ${pct(actual, intel)}，在正常口径差内。`,
+    actual: km(actual),
+    intel: km(intel),
+    note: t("distanceMatch", { pct: pct(actual, intel) }),
     triggerReview: false,
   };
 }
 
-function altitudeDiff(route: Route, report: ReportView): DiffItem {
+function altitudeDiff(route: Route, report: ReportView, locale: Locale, t: Translator): DiffItem {
   const intel = route.intensity.maxAltitudeM;
   const actual = report.maxAltitudeActualM;
 
   if (actual === null) {
     return {
       key: "maxAltitude",
-      label: "实测最高点",
+      label: t("labelMaxAltitude"),
       kind: "unknown",
       actual: null,
       intel: intel === null ? null : `${intel} m`,
-      note: "这次没填实测最高点。",
+      note: t("altitudeMissing"),
       triggerReview: false,
     };
   }
   if (intel === null) {
     return {
       key: "maxAltitude",
-      label: "实测最高点",
+      label: t("labelMaxAltitude"),
       kind: "unknown",
       actual: `${actual} m`,
       intel: null,
-      note: "库里没有最高海拔数据，实测值作为补充口径保留。",
+      note: t("altitudeNoIntel"),
       triggerReview: false,
     };
   }
@@ -266,14 +369,14 @@ function altitudeDiff(route: Route, report: ReportView): DiffItem {
   if (Math.abs(delta) > ALTITUDE_TOLERANCE_M) {
     return {
       key: "maxAltitude",
-      label: "实测最高点",
+      label: t("labelMaxAltitude"),
       kind: "mismatch",
       actual: `${actual} m`,
       intel: `${intel} m`,
-      note:
-        `相差 ${Math.abs(delta)} m（${delta > 0 ? "实测偏高" : "实测偏低"}）。` +
-        `同一座垭口在不同来源里差几十米是常态（卓玛拉 5630/5648/5650），` +
-        `**两个口径都保留，不调和**。`,
+      note: t("altitudeMismatch", {
+        delta: Math.abs(delta),
+        direction: t(delta > 0 ? "altitudeHigher" : "altitudeLower"),
+      }),
       // 海拔口径分歧不改变任何人的行程决策，不去打扰复核者
       triggerReview: false,
     };
@@ -281,38 +384,38 @@ function altitudeDiff(route: Route, report: ReportView): DiffItem {
 
   return {
     key: "maxAltitude",
-    label: "实测最高点",
+    label: t("labelMaxAltitude"),
     kind: "match",
     actual: `${actual} m`,
     intel: `${intel} m`,
-    note: `相差 ${Math.abs(delta)} m，在正常口径差内。`,
+    note: t("altitudeMatch", { delta: Math.abs(delta) }),
     triggerReview: false,
   };
 }
 
-function crowdDiff(route: Route, report: ReportView): DiffItem {
+function crowdDiff(route: Route, report: ReportView, locale: Locale, t: Translator): DiffItem {
   const intel = route.provenance.crowdLevel;
   const actual = report.crowdObserved;
 
   if (actual === null) {
     return {
       key: "crowd",
-      label: "人流量",
+      label: t("labelCrowd"),
       kind: "unknown",
       actual: null,
-      intel: intel === null ? null : CROWD_LABEL[intel],
-      note: "这次没填人流量。",
+      intel: intel === null ? null : crowdLabel(intel, locale),
+      note: t("crowdMissing"),
       triggerReview: false,
     };
   }
   if (intel === null) {
     return {
       key: "crowd",
-      label: "人流量",
+      label: t("labelCrowd"),
       kind: "unknown",
-      actual: CROWD_LABEL[actual],
+      actual: crowdLabel(actual, locale),
       intel: null,
-      note: "库里人流量未核实，实测值作为补充口径保留。",
+      note: t("crowdNoIntel"),
       triggerReview: false,
     };
   }
@@ -320,24 +423,25 @@ function crowdDiff(route: Route, report: ReportView): DiffItem {
   if (intel !== actual) {
     return {
       key: "crowd",
-      label: "人流量",
+      label: t("labelCrowd"),
       kind: "mismatch",
-      actual: CROWD_LABEL[actual],
-      intel: CROWD_LABEL[intel],
-      note:
-        `实测${CROWD_LABEL[actual]}，库里记的是${CROWD_LABEL[intel]}。` +
-        `人流量直接决定营地与马帮要不要预订，是最容易过期的一类信息，值得复核。`,
+      actual: crowdLabel(actual, locale),
+      intel: crowdLabel(intel, locale),
+      note: t("crowdMismatch", {
+        crowd: crowdLabel(actual, locale),
+        intel: crowdLabel(intel, locale),
+      }),
       triggerReview: true,
     };
   }
 
   return {
     key: "crowd",
-    label: "人流量",
+    label: t("labelCrowd"),
     kind: "match",
-    actual: CROWD_LABEL[actual],
-    intel: CROWD_LABEL[intel],
-    note: "与库里一致。",
+    actual: crowdLabel(actual, locale),
+    intel: crowdLabel(intel, locale),
+    note: t("crowdMatch"),
     triggerReview: false,
   };
 }
@@ -354,45 +458,67 @@ function crowdDiff(route: Route, report: ReportView): DiffItem {
  * 天数、里程、最高点、人流量这四项描述的都是"完整走完一趟"，
  * 没走完就没有可比的量。此时正确的结果是"无从对账"，而不是"不一致"。
  */
-const NOT_APPLICABLE_NOTE = "这次没走完（被劝返或中止），不与库里的完整行程数据对账。";
-
 function notApplicable(
   key: DiffItem["key"],
   label: string,
   actual: string | null,
   intel: string | null,
+  t: Translator,
 ): DiffItem {
-  return { key, label, kind: "unknown", actual, intel, note: NOT_APPLICABLE_NOTE, triggerReview: false };
+  return {
+    key,
+    label,
+    kind: "unknown",
+    actual,
+    intel,
+    note: t("notApplicable"),
+    triggerReview: false,
+  };
 }
 
 /** 把一条实测和它所属路线的情报对一遍账。 */
-export function reconcile(route: Route, report: ReportView): ReconcileResult {
+export function reconcile(route: Route, report: ReportView, locale: Locale = "zh"): ReconcileResult {
+  const t = pickCopy(locale, COPY);
   const completed = COMPLETED_OUTCOMES.includes(report.entryOutcome);
 
   const items: DiffItem[] = completed
     ? [
-        entryDiff(route, report),
-        daysDiff(route, report),
-        distanceDiff(route, report),
-        altitudeDiff(route, report),
-        crowdDiff(route, report),
+        entryDiff(route, report, locale, t),
+        daysDiff(route, report, locale, t),
+        distanceDiff(route, report, locale, t),
+        altitudeDiff(route, report, locale, t),
+        crowdDiff(route, report, locale, t),
       ]
     : [
-        entryDiff(route, report),
-        notApplicable("days", "天数", `${report.daysActual} 天`, null),
+        entryDiff(route, report, locale, t),
+        notApplicable(
+          "days",
+          t("labelDays"),
+          fmtDays(report.daysActual, report.daysActual, locale),
+          null,
+          t,
+        ),
         notApplicable(
           "distance",
-          "里程",
-          report.distanceActualKm === null ? null : `${report.distanceActualKm} km`,
+          t("labelDistance"),
+          report.distanceActualKm === null ? null : km(report.distanceActualKm),
           null,
+          t,
         ),
         notApplicable(
           "maxAltitude",
-          "实测最高点",
+          t("labelMaxAltitude"),
           report.maxAltitudeActualM === null ? null : `${report.maxAltitudeActualM} m`,
           null,
+          t,
         ),
-        notApplicable("crowd", "人流量", report.crowdObserved ? CROWD_LABEL[report.crowdObserved] : null, null),
+        notApplicable(
+          "crowd",
+          t("labelCrowd"),
+          report.crowdObserved ? crowdLabel(report.crowdObserved, locale) : null,
+          null,
+          t,
+        ),
       ];
 
   return {

@@ -72,7 +72,7 @@
       "maxAltM": null,
       "distanceKm": 21.4,
       "ascentM": null,
-      "campName": "Goreljek（Pokljuka）",
+      "campName": "Goreljek (Pokljuka)",
       "note": "Bled→Goreljek，上到 Pokljuka 高原"
     },
     {
@@ -2728,7 +2728,7 @@
       },
       {
         "day": 6,
-        "name": "Goreljek（Pokljuka）",
+        "name": "Goreljek (Pokljuka)",
         "altitudeM": null,
         "water": "自来水",
         "condition": "高原上的旅馆/民宿（数量少，需早订）",

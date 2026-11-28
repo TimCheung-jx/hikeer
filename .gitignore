@@ -62,3 +62,19 @@ research/.tmp/
 
 # GPX 下载/转投影的中间产物（可复现，不入库）
 data/gpx/_work/
+
+# 本地 agent 技能包与工具配置（与本项目代码无关）
+.agents/
+.claude/
+skills-lock.json
+
+# 视频制作工程与成片（体积大，单独分发）
+video/
+hikeer-intro-60s.mp4
+
+# 过程截图与设计稿：可随时重新生成。
+# 入库的只有 README 用图（docs/screenshots/readme/）与编号的正式文档图。
+docs/design/**/*.png
+docs/screenshots/en/
+docs/screenshots/zh/
+docs/screenshots/qa/

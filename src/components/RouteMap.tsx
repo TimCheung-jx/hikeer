@@ -1,9 +1,12 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import { disposeMap, resetLeafletContainer } from "@/lib/leaflet-lifecycle";
+import { mapColors } from "@/lib/palette";
 import type { Geometry } from "@/lib/schema";
+import { copy } from "@/i18n/copy";
+import { useCopy } from "@/i18n/client";
 
 // CSS 静态导入没问题；Leaflet 的 JS 必须动态导入，
 // 因为它在模块加载期会碰 window，服务端预渲染时会炸。
@@ -24,11 +27,59 @@ import "leaflet/dist/leaflet.css";
  * ── 轨迹可信度必须画出来 ──
  *
  *   osm_relation   实线 —— 别人真实测绘走过的路径
- *   osm_waypoints  虚线 —— 由真实点位连成的**示意线**，没有真实路径的弯曲
+ *   osm_waypoints  实线 + 文案「点位示意连线（非实际路径）」—— 由真实点位连成的示意线
  *
  * 这条区分是硬要求：把示意图渲染得像真实轨迹，会让人以为我们掌握了精确路径。
- * 虚线 + 图例说明，成本很低，但它决定了用户会不会拿着这张图进山。
+ * 以前用虚线区分，但 1.5px 蓝虚线在等高线底图上几乎看不见（质检报告 2.6）——
+ * 改成白 halo + 3px 实线保证可见，可信度改由图例文字承担。
  */
+
+const COPY = copy({
+  zh: {
+    attribution:
+      '底图 © <a href="https://www.esri.com/">Esri</a>（World Topo Map）· 轨迹 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    attrPanelA: "底图 © ",
+    attrPanelB: "（World Topo Map）· 轨迹 © ",
+    attrPanelC: " contributors",
+    startPoint: "起点",
+    endPoint: "终点",
+    legendSurveyed: "实线 = 测绘轨迹",
+    legendRouted: "实线 = 沿山径求解",
+    legendWaypoints: "实线 = 点位示意连线（非实际路径）",
+    legendTrack: "实线 = 轨迹",
+    breakNote: "· {n} 处断点未连线",
+    breakNoteTitle:
+      "OSM 数据分片顺序错乱造成的拼接跳跃；断点两边不是路，地图上按段绘制、不连线。",
+    attrCollapse: "收起地图署名",
+    attrExpand: "展开地图署名与版权",
+    attrTitle: "地图署名与版权",
+    tileError: "底图瓦片加载失败（网络受限）—— 轨迹仍按真实坐标绘制",
+    emptyTitle: "暂无轨迹",
+    emptyBody: "我们没能在 OpenStreetMap 里找到这条线的轨迹或可用的具名点位",
+  },
+  en: {
+    attribution:
+      'Basemap © <a href="https://www.esri.com/">Esri</a> (World Topo Map) · Track © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    attrPanelA: "Basemap © ",
+    attrPanelB: " (World Topo Map) · Track © ",
+    attrPanelC: " contributors",
+    startPoint: "Start",
+    endPoint: "End",
+    legendSurveyed: "Solid line = surveyed track",
+    legendRouted: "Solid line = routed along trails",
+    legendWaypoints: "Solid line = waypoint sketch (not a real path)",
+    legendTrack: "Solid line = track",
+    breakNote: "· {n} gaps not connected",
+    breakNoteTitle:
+      "Spliced jumps from out-of-order OSM data; there is no path between the ends, so the map draws segments separately.",
+    attrCollapse: "Hide map attribution",
+    attrExpand: "Show map attribution and credits",
+    attrTitle: "Map attribution & credits",
+    tileError: "Basemap tiles failed to load (network restricted) — the track is still drawn from real coordinates",
+    emptyTitle: "No track yet",
+    emptyBody: "We couldn't find a track or usable named waypoints for this route in OpenStreetMap",
+  },
+});
 
 interface Props {
   geometry: Geometry;
@@ -48,8 +99,15 @@ export function RouteMap({
   showLabels = false,
   interactive = false,
 }: Props) {
+  const t = useCopy(COPY);
   const holder = useRef<HTMLDivElement>(null);
   const mapRef = useRef<import("leaflet").Map | null>(null);
+  /** 署名默认收起（常驻署名会占掉卡片地图的高度），点「©」展开 */
+  const [attrOpen, setAttrOpen] = useState(false);
+  /** 瓦片失败的提示改成 React 状态渲染，避免直接 appendChild 到 DOM 后随组件卸载失控 */
+  const [tileError, setTileError] = useState(false);
+  /** 轨迹断点数（OSM 分片拼接跳跃），>0 时在图例里注明「未连线」 */
+  const breakCount = geometry.breaks?.length ?? 0;
 
   useEffect(() => {
     if (!holder.current) return;
@@ -68,6 +126,26 @@ export function RouteMap({
 
       const latlngs = geometry.track.map(([lat, lon]) => [lat, lon] as [number, number]);
 
+      /*
+       * 断点：geometry.breaks 是「后一个点在 track 里的下标」。
+       * 那些点之间不是路，是 OSM 分片顺序错乱造成的拼接跳跃（GR11 有一处
+       * 一步 432km 跳到地中海边）。分段画，断点之间不连线 ——
+       * 连起来就是替数据编一条不存在的路。
+       */
+      const breakSet = new Set(geometry.breaks ?? []);
+      const segments: [number, number][][] = [];
+      {
+        let cur: [number, number][] = [];
+        latlngs.forEach((pt, i) => {
+          if (breakSet.has(i) && cur.length > 0) {
+            segments.push(cur);
+            cur = [];
+          }
+          cur.push(pt);
+        });
+        if (cur.length > 0) segments.push(cur);
+      }
+
       map = L.map(holder.current, {
         zoomControl: interactive,
         attributionControl: true,
@@ -79,68 +157,89 @@ export function RouteMap({
         touchZoom: interactive,
       });
 
+      /*
+       * 署名收进右下角「©」按钮：先隐藏 Leaflet 自带的 attribution 控件，
+       * 展开时显示我们自己渲染的面板（内容与这里保持一致）。
+       */
+      const attrControl = map.attributionControl?.getContainer?.();
+      if (attrControl) attrControl.style.display = "none";
+
       const tiles = L.tileLayer(
         "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}",
         {
           maxZoom: 16,
-          attribution:
-            '底图 © <a href="https://www.esri.com/">Esri</a>（World Topo Map）· 轨迹 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+          attribution: t("attribution"),
         },
       ).addTo(map);
 
-      // 瓦片加载失败时明确告诉用户"是底图没加载出来"，而不是让人以为这条线没有轨迹
+      /*
+       * 瓦片加载失败时明确告诉用户"是底图没加载出来"，而不是让人以为这条线没有轨迹；
+       * 同时把失败的瓦片图藏掉（露出容器 paper 底色），避免一格一格的空洞灰块。
+       */
+      setTileError(false);
       let tileErrors = 0;
-      tiles.on("tileerror", () => {
+      tiles.on("tileerror", (e: { tile?: HTMLImageElement }) => {
+        if (e.tile) e.tile.style.visibility = "hidden";
         tileErrors += 1;
-        if (tileErrors === 3 && holder.current) {
-          const warn = document.createElement("div");
-          warn.className =
-            "pointer-events-none absolute inset-x-0 bottom-0 z-[400] bg-warn-soft/95 px-2 py-1 text-center text-[10.5px] text-warn";
-          warn.textContent = "底图瓦片加载失败（网络受限）—— 轨迹仍按真实坐标绘制";
-          holder.current.parentElement?.appendChild(warn);
-        }
+        if (tileErrors === 3) setTileError(true);
       });
 
-      // 轨迹
-      L.polyline(latlngs, {
-        color: "#b3261e",
-        weight: 3,
-        opacity: 0.9,
-        /*
-         * 只有"点位直线连线"才画虚线。
-         * osm_routed 的几何是沿真实山径求解出来的，线本身是真的，
-         * 不确定的是"选哪条山径"——那件事由图上文字和剖面说明交代，
-         * 用虚线反而会让人以为连坐标都是假的。
-         */
-        dashArray: geometry.quality === "osm_waypoints" ? "6 5" : undefined,
-        lineJoin: "round",
-      }).addTo(map);
+      /*
+       * 轨迹：白色 halo + 品牌色实线，两层叠着画。
+       *
+       * 之前的 3px 深红实线在 Esri 地形图/等高线底图上对比不足，
+       * 点位示意路线还叠了虚线，远看直接消失。halo 是地图标注的通行做法：
+       * 先画比路线每侧宽 2px 的白线，彩色线永远有对比底色。
+       */
+      for (const pts of segments) {
+        if (pts.length < 2) continue;
+        L.polyline(pts, {
+          color: mapColors.routeHalo,
+          weight: 7,
+          opacity: 0.9,
+          lineJoin: "round",
+          lineCap: "round",
+        }).addTo(map);
+        L.polyline(pts, {
+          color: mapColors.route,
+          weight: 3,
+          opacity: 0.9,
+          lineJoin: "round",
+          lineCap: "round",
+        }).addTo(map);
+      }
 
       // 起终点
       const first = latlngs[0];
       const last = latlngs[latlngs.length - 1];
       L.circleMarker(first, {
         radius: 6,
-        color: "#fff",
+        color: mapColors.routeHalo,
         weight: 2,
-        fillColor: "#3f9142",
+        fillColor: mapColors.start,
         fillOpacity: 1,
-      }).addTo(map).bindTooltip("起点", { permanent: false });
+      }).addTo(map).bindTooltip(t("startPoint"), { permanent: false });
       L.circleMarker(last, {
         radius: 6,
-        color: "#fff",
+        color: mapColors.routeHalo,
         weight: 2,
-        fillColor: "#2f6fed",
+        fillColor: mapColors.end,
         fillOpacity: 1,
-      }).addTo(map).bindTooltip("终点", { permanent: false });
+      }).addTo(map).bindTooltip(t("endPoint"), { permanent: false });
 
       // 具名点位
       for (const w of geometry.waypoints) {
         const color =
-          w.kind === "summit" ? "#c0392b" : w.kind === "pass" ? "#c2620a" : w.kind === "camp" ? "#7a5c1e" : "#2f6fed";
+          w.kind === "summit"
+            ? mapColors.summit
+            : w.kind === "pass"
+              ? mapColors.pass
+              : w.kind === "camp"
+                ? mapColors.camp
+                : mapColors.other;
         L.circleMarker([w.lat, w.lon], {
           radius: 4.5,
-          color: "#fff",
+          color: mapColors.routeHalo,
           weight: 1.5,
           fillColor: color,
           fillOpacity: 1,
@@ -167,7 +266,7 @@ export function RouteMap({
       } catch (err) {
         // 静默失败的客户端组件最难查 —— 页面看起来"就是没渲染"，没有任何线索。
         // 这里至少把原因打到控制台。
-        console.error("[hikeer] 地图初始化失败：", err);
+        console.error("[hikeer] map init failed:", err);
       }
     })();
 
@@ -187,7 +286,7 @@ export function RouteMap({
       map = null;
       disposeMap(instance);
     };
-  }, [geometry, showLabels, interactive]);
+  }, [geometry, showLabels, interactive, t]);
 
   /* 没有几何数据时诚实说明，而不是显示一个空地图 */
   if (geometry.track.length < 2) {
@@ -196,10 +295,8 @@ export function RouteMap({
         className="flex flex-col items-center justify-center gap-1 rounded-lg border border-dashed border-line bg-paper"
         style={{ height }}
       >
-        <span className="text-[12.5px] text-ink-soft">暂无轨迹</span>
-        <span className="px-6 text-center text-[11px] leading-relaxed text-ink-faint">
-          我们没能在 OpenStreetMap 里找到这条线的轨迹或可用的具名点位
-        </span>
+        <span className="text-body text-ink-soft">{t("emptyTitle")}</span>
+        <span className="px-6 text-center text-ann text-ink-faint">{t("emptyBody")}</span>
       </div>
     );
   }
@@ -218,16 +315,75 @@ export function RouteMap({
   return (
     <div className="relative isolate overflow-hidden rounded-lg border border-line" style={{ height }}>
       <div ref={holder} className="h-full w-full bg-paper" />
-      <div className="pointer-events-none absolute left-2 top-2 z-[400] rounded-md bg-card/92 px-2 py-1 text-[10px] leading-tight text-ink-soft shadow-sm backdrop-blur">
+      <div className="pointer-events-none absolute left-2 top-2 z-[400] rounded-md bg-card/92 px-2 py-1 text-ann text-ink-soft shadow-card backdrop-blur">
         <span className="font-medium">{name}</span>
         <span className="ml-1.5 text-ink-faint">
           {geometry.quality === "osm_relation"
-            ? "实线 = 测绘轨迹"
+            ? t("legendSurveyed")
             : geometry.quality === "osm_routed"
-              ? "实线 = 沿山径求解"
-              : "虚线 = 点位示意连线"}
+              ? t("legendRouted")
+              : geometry.quality === "osm_waypoints"
+                ? t("legendWaypoints")
+                : t("legendTrack")}
         </span>
+        {breakCount > 0 && (
+          <span
+            className="ml-1.5 text-ink-faint"
+            title={t("breakNoteTitle")}
+          >
+            {t("breakNote", { n: breakCount })}
+          </span>
+        )}
       </div>
+
+      {/*
+        署名收进右下角「©」：默认不占地方，点开才显示完整署名。
+        Leaflet 自带的 attribution 控件已在初始化时 display:none ——
+        这里渲染的是同一份文案，两者不会同时出现。
+      */}
+      <div className="absolute bottom-2 right-2 z-[900]">
+        <button
+          type="button"
+          onClick={() => setAttrOpen((v) => !v)}
+          aria-expanded={attrOpen}
+          aria-controls="hikeer-routemap-attribution"
+          aria-label={attrOpen ? t("attrCollapse") : t("attrExpand")}
+          title={t("attrTitle")}
+          className="flex h-5 min-w-5 items-center justify-center rounded-md border border-line bg-card/92 px-1 text-ann font-medium text-ink-soft shadow-card backdrop-blur transition hover:bg-paper hover:text-ink"
+        >
+          ©
+        </button>
+        {attrOpen && (
+          <div
+            id="hikeer-routemap-attribution"
+            className="absolute bottom-7 right-0 w-60 rounded-lg border border-line bg-card/95 px-2 py-1.5 text-ann text-ink-faint shadow-card-lift backdrop-blur"
+          >
+            {t("attrPanelA")}
+            <a href="https://www.esri.com/" target="_blank" rel="noreferrer noopener" className="text-ink-soft underline-offset-2 hover:underline">
+              Esri
+            </a>
+            {t("attrPanelB")}
+            <a
+              href="https://www.openstreetmap.org/copyright"
+              target="_blank"
+              rel="noreferrer noopener"
+              className="text-ink-soft underline-offset-2 hover:underline"
+            >
+              OpenStreetMap
+            </a>
+            {t("attrPanelC")}
+            {geometry.quality === "official_gis" && geometry.attribution && (
+              <div className="mt-1 border-t border-line-soft pt-1">{geometry.attribution}</div>
+            )}
+          </div>
+        )}
+      </div>
+
+      {tileError && (
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[400] bg-warn-soft/95 px-2 py-1 pr-9 text-center text-ann text-warn-ink">
+          {t("tileError")}
+        </div>
+      )}
     </div>
   );
 }

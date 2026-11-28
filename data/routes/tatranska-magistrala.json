@@ -20,13 +20,13 @@
   },
   "intensity": {
     "distanceKm": 65.5,
-    "totalAscentM": 2342,
+    "totalAscentM": null,
     "totalDescentM": null,
     "daysMin": 3,
     "daysMax": 4,
     "maxAltitudeM": null,
     "difficulty": 4,
-    "difficultyRationale": "官方分四段给出 18.2 km/+1,054 m、8.5 km/+514 m、18.4 km/+674 m、20.4 km/+100 m（合计 65.5 km、+2,342 m、约 21 小时行走），其中 Ždiar–Zelené pleso 段翻越 Kopské sedlo，属长距离高海拔日；整体为红标山径，无技术攀爬，但天气与积雪会显著提高难度。",
+    "difficultyRationale": "官方 tatry.sk 四段连载只公布单段 Total Ascent（斯洛伐克语版同为 Prevýšenie）：18.2 km/+1,054 m、8.5 km/+514 m、18.4 km/+674 m、20.4 km/+100 m，合计 65.5 km、+2,342 m、约 21 小时行走；四段均无 Total Descent，全线累计下降无官方数字。为避免单边字段被误读为完整剖面，totalAscentM / totalDescentM 均留空，爬升数字仅在 reviewSummary 中作为官方单边说明保留。Ždiar–Zelené pleso 段翻越 Kopské sedlo，属长距离高海拔日；整体为红标山径，无技术攀爬，但天气与积雪会显著提高难度。",
     "acclimatizationDays": 0
   },
   "altitudeProfile": [
@@ -36,7 +36,7 @@
       "maxAltM": null,
       "distanceKm": 18.2,
       "ascentM": 1054,
-      "campName": "Chata pri Zelenom plese（Zelené pleso）",
+      "campName": "Chata pri Zelenom plese (Zelené pleso)",
       "note": "官方第 1 段：Ždiar→Monkova dolina→Kopské sedlo→Chata pri Zelenom plese，18.2 km，+1,054 m，约 7 小时 45 分；Kopské sedlo 为全段最高点附近。"
     },
     {
@@ -1851,7 +1851,7 @@
   },
   "access": {
     "nearestCity": "Poprad（波普拉德）/ Starý Smokovec",
-    "nearestAirport": "Poprad-Tatry（TAT）；Košice（KSC）；Kraków（KRK）",
+    "nearestAirport": "Poprad-Tatry (TAT); Košice (KSC); Kraków (KRK)",
     "driveHoursFromCity": null,
     "selfDriveOk": true,
     "charterNeeded": false,
@@ -1899,7 +1899,7 @@
       },
       {
         "day": 1,
-        "name": "Chata pri Zelenom plese（Zelené pleso）",
+        "name": "Chata pri Zelenom plese (Zelené pleso)",
         "altitudeM": null,
         "water": "山屋有饮水",
         "condition": "第 1 晚山屋，需预订",
@@ -1985,7 +1985,7 @@
       {
         "title": "Tatranská magistrála — Part Two（官方）",
         "url": "https://www.tatry.sk/en/tatranska-magistrala-part-two/",
-        "site": "tatry.sk（Visit Tatry）",
+        "site": "tatry.sk (Visit Tatry)",
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -1993,7 +1993,7 @@
       {
         "title": "Tatranská magistrála — Part Three（官方）",
         "url": "https://www.tatry.sk/en/tatranska-magistrala-part-three/",
-        "site": "tatry.sk（Visit Tatry）",
+        "site": "tatry.sk (Visit Tatry)",
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -2001,7 +2001,7 @@
       {
         "title": "Tatranská magistrála — Part Four（官方）",
         "url": "https://www.tatry.sk/en/tatranska-magistrala-part-four/",
-        "site": "tatry.sk（Visit Tatry）",
+        "site": "tatry.sk (Visit Tatry)",
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -2009,7 +2009,7 @@
       {
         "title": "Zimná uzávera chodníkov — TANAP 冬季封闭令",
         "url": "https://www.tatry.sk/infocentrum/tatransky-narodny-park-2/navstevny-poriadok/zimna-uzavera-chodnikov/",
-        "site": "tatry.sk（Správa TANAP）",
+        "site": "tatry.sk (Správa TANAP)",
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -2017,7 +2017,7 @@
       {
         "title": "Aktuálne obmedzenia na chodníkoch — 步道即时封闭",
         "url": "https://www.tatry.sk/aktualne-obmedzenia-na-chodnikoch/",
-        "site": "tatry.sk（Správa TANAP）",
+        "site": "tatry.sk (Správa TANAP)",
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -2033,7 +2033,7 @@
       {
         "title": "Úsek Tatranskej magistrály pri Hrebienku uzavreli",
         "url": "https://regiontatry.sk/usek-tatranskej-magistraly-pri-hrebienku-uzavreli",
-        "site": "regiontatry.sk（Region Tatry）",
+        "site": "regiontatry.sk (Region Tatry)",
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
@@ -2041,20 +2041,19 @@
       {
         "title": "Horská záchranná služba — 斯洛伐克山地救援",
         "url": "https://hzs.sk/",
-        "site": "hzs.sk（HZS）",
+        "site": "hzs.sk (HZS)",
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
       }
     ],
-    "reviewSummary": "官方（tatry.sk 的 Visit Tatry 四段连载）给出精确分段：Ždiar→Chata pri Zelenom plese 18.2 km/+1,054 m/7h45、→Zámkovského chata 8.5 km/+514 m/2h25（经 Skalnaté pleso 1,751 m）、→Popradské pleso 18.4 km/+674 m/6h05、→Podbanské 20.4 km/+100 m/5h；四段合计 65.5 km、+2,342 m、约 21 小时，因此 distanceKm 与 totalAscentM 取官方分段之和而非单页总数（官方未给全线合计）。官方未给全线最高点，maxAltitudeM 留空。TANAP 冬季封闭令（11/1–5/31）与 Hrebienok 段落石绕行分别来自 TANAP 与 Region Tatry 官方通告。",
+    "reviewSummary": "官方（tatry.sk 的 Visit Tatry 四段连载）给出精确分段：Ždiar→Chata pri Zelenom plese 18.2 km/+1,054 m/7h45、→Zámkovského chata 8.5 km/+514 m/2h25（经 Skalnaté pleso 1,751 m）、→Popradské pleso 18.4 km/+674 m/6h05、→Podbanské 20.4 km/+100 m/5h；四段合计 65.5 km、+2,342 m、约 21 小时，因此 distanceKm 取官方分段之和 65.5 km 而非单页总数（官方未给全线合计）；totalAscentM 因官方只公布单边爬升、无下降，按「不编造、不单边」规则置空（见文末说明）。官方未给全线最高点，maxAltitudeM 留空。TANAP 冬季封闭令（11/1–5/31）与 Hrebienok 段落石绕行分别来自 TANAP 与 Region Tatry 官方通告。 累计升降：tatry.sk 四段官方页（Part One–Four）每页只有 Total Ascent 一项，无 Total Descent；cs.wikipedia 另有高塔特拉段「2,800 m 上升 / 2,000 m 下降」与西段「600/400」等数字，但分段定义与本库采用的四段官方口径不同、不可直接相加，故不采用。按「不编造、不单边」原则，2026-11-25 起 totalAscentM 与 totalDescentM 均置 null，2,342 m 仅作为官方单边说明保留。",
     "crowdLevel": "moderate",
     "crowdNote": "Štrbské Pleso、Skalnaté pleso、Popradské pleso 等缆车/齿轨可达段游客多；Ždiar–Kopské sedlo 与 Podbanské 段明显清静。",
-    "lastVerifiedAt": "2026-11-22",
+    "lastVerifiedAt": "2026-11-25",
     "confidence": "high",
     "fieldConfidence": {
       "distanceKm": "high",
-      "totalAscentM": "high",
       "daysMin": "medium",
       "daysMax": "medium",
       "maxAltitudeM": "low",

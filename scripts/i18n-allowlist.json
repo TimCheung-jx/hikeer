@@ -1,0 +1,10 @@
+{
+  "_comment": "这些文件里还有中文，而且是有意的。新增条目必须写理由；UI 组件一律不许进这个表。用法见 scripts/check-ui-i18n.mjs 文件头。",
+  "files": {
+    "src/app/[locale]/admin/requests/page.tsx": "内部运营页（审批实测/清理数据），只在本地用、不在任何导航里，没有英文版；给它做双语没有用户价值。",
+    "src/lib/db.ts": "服务端数据层错误信息：只在 pnpm ingest / 测试里被看到，不会出现在页面上。",
+    "src/lib/ingest-core.ts": "入库脚本的错误与日志：给维护者看的，不经过任何页面渲染。",
+    "src/lib/freshness.ts": "新鲜度检查的状态原因串：由 API/日志消费；页面侧展示走各自的 copy()。",
+    "src/lib/community/db.ts": "社区数据层错误信息：只在服务端日志与测试里出现。"
+  }
+}

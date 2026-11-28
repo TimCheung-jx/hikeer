@@ -11,7 +11,7 @@
     "regionGroup": "南美",
     "province": "秘鲁",
     "area": "库斯科大区·Piscacucho（km 82）—Machu Picchu",
-    "startPoint": "Piscacucho（km 82）",
+    "startPoint": "Piscacucho (km 82)",
     "endPoint": "Machu Picchu（太阳门）"
   },
   "trail": {
@@ -63,7 +63,7 @@
       "maxAltM": 2730,
       "distanceKm": null,
       "ascentM": null,
-      "campName": "Machu Picchu／Aguas Calientes",
+      "campName": "Machu Picchu / Aguas Calientes",
       "note": "经 Inti Punku 太阳门（2,730米）进入马丘比丘，当日巴士与火车返库斯科。"
     }
   ],
@@ -2920,7 +2920,7 @@
       {
         "title": "Trekking hacia Machu Picchu: 5 consejos para aumentar tu resistencia física",
         "url": "https://www.peru.travel/es/inspirate/trekking-hacia-machupicchu-5-consejos-para-aumentar-tu-resistencia-fisica",
-        "site": "peru.travel（PROMPERÚ）",
+        "site": "peru.travel (PROMPERÚ)",
         "type": "景区/管理方",
         "publishedAt": "2021-07-09",
         "fetchedAt": "2026-11-21"

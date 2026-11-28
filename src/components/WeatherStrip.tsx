@@ -1,5 +1,133 @@
-import { addDays } from "@/lib/availability";
 import type { Geometry } from "@/lib/schema";
+import { copy, pickCopy } from "@/i18n/copy";
+import type { Locale } from "@/i18n/config";
+
+/**
+ * 天气条与天气面板共用的文案。
+ *
+ * WMO 天气码的措辞按码逐条列出来（而不是拼句子）：同一个码在图例、
+ * 卡片 tooltip 和详情标题里出现，三处必须说同一件事。
+ */
+const COPY = copy({
+  zh: {
+    anchorFallback: "轨迹起点",
+    dayLabel: "{n}日",
+    monthDay: "{m} 月 {d} 日",
+
+    "wmo.0": "晴",
+    "wmo.1": "少云",
+    "wmo.2": "多云",
+    "wmo.3": "阴",
+    "wmo.45": "雾",
+    "wmo.48": "雾凇",
+    "wmo.51": "小毛毛雨",
+    "wmo.53": "毛毛雨",
+    "wmo.55": "大毛毛雨",
+    "wmo.56": "冻毛毛雨",
+    "wmo.57": "冻毛毛雨",
+    "wmo.61": "小雨",
+    "wmo.63": "中雨",
+    "wmo.65": "大雨",
+    "wmo.66": "冻雨",
+    "wmo.67": "强冻雨",
+    "wmo.71": "小雪",
+    "wmo.73": "中雪",
+    "wmo.75": "大雪",
+    "wmo.77": "雪粒",
+    "wmo.80": "阵雨",
+    "wmo.81": "强阵雨",
+    "wmo.82": "暴雨",
+    "wmo.85": "阵雪",
+    "wmo.86": "强阵雪",
+    "wmo.95": "雷暴",
+    "wmo.96": "雷暴伴冰雹",
+    "wmo.99": "强雷暴冰雹",
+
+    sourceOpenMeteo: "Open-Meteo",
+    sourceMetNo: "MET Norway（挪威气象局）",
+
+    miniTitle: "{date} {weather}｜{max}°/{min}°｜降水 {precip}mm",
+    miniWettest: "{d}日 {mm}mm",
+
+    stripTitle: "{date} {weather}｜降水 {precip}mm｜最大风速 {wind}km/h",
+    stripPoint: "预报点：{label}（地形海拔 {alt}m）。",
+    stripPointNoAlt: "预报点：{label}。",
+    stripNearTrailhead: " 这是登山口附近的预报，不是山顶的",
+    stripPassNote:
+      "—— 高原上「沟口下雨、垭口下雪」是常态，垭口日可能低 10℃ 以上。",
+    stripWettest: " 其中 {date}降水 {mm}mm，值得留意。",
+  },
+  en: {
+    anchorFallback: "Trailhead",
+    dayLabel: "{n}",
+    monthDay: "{month} {d}",
+
+    "wmo.0": "Clear",
+    "wmo.1": "Mostly clear",
+    "wmo.2": "Partly cloudy",
+    "wmo.3": "Overcast",
+    "wmo.45": "Fog",
+    "wmo.48": "Rime fog",
+    "wmo.51": "Light drizzle",
+    "wmo.53": "Drizzle",
+    "wmo.55": "Heavy drizzle",
+    "wmo.56": "Freezing drizzle",
+    "wmo.57": "Freezing drizzle",
+    "wmo.61": "Light rain",
+    "wmo.63": "Rain",
+    "wmo.65": "Heavy rain",
+    "wmo.66": "Freezing rain",
+    "wmo.67": "Heavy freezing rain",
+    "wmo.71": "Light snow",
+    "wmo.73": "Snow",
+    "wmo.75": "Heavy snow",
+    "wmo.77": "Snow grains",
+    "wmo.80": "Rain showers",
+    "wmo.81": "Heavy rain showers",
+    "wmo.82": "Violent rain showers",
+    "wmo.85": "Snow showers",
+    "wmo.86": "Heavy snow showers",
+    "wmo.95": "Thunderstorm",
+    "wmo.96": "Thunderstorm with hail",
+    "wmo.99": "Severe thunderstorm with hail",
+
+    sourceOpenMeteo: "Open-Meteo",
+    sourceMetNo: "MET Norway",
+
+    miniTitle: "{date} {weather} | {max}°/{min}° | {precip} mm precipitation",
+    miniWettest: "{d} {mm} mm",
+
+    stripTitle: "{date} {weather} | {precip} mm precipitation | max wind {wind} km/h",
+    stripPoint: "Forecast point: {label} ({alt} m terrain elevation).",
+    stripPointNoAlt: "Forecast point: {label}.",
+    stripNearTrailhead: " This is the forecast near the trailhead, not the summit",
+    stripPassNote:
+      " — rain in the valley and snow on the pass is the norm at altitude, and pass days can be 10°C colder.",
+    stripWettest: " Watch {date}, with {mm} mm of precipitation.",
+  },
+});
+
+const MONTHS_EN = [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dec",
+];
+
+/** 面板里的短日期：中文「11 月 28 日」，英文「Nov 28」。 */
+export function monthDay(iso: string, locale: Locale): string {
+  const m = Number(iso.slice(5, 7));
+  const d = Number(iso.slice(8, 10));
+  return pickCopy(locale, COPY)("monthDay", { m, d, month: MONTHS_EN[m - 1] });
+}
 
 /**
  * 取天气的锚点坐标：优先轨迹起点（登山口），其次第一个具名点位。
@@ -9,6 +137,7 @@ import type { Geometry } from "@/lib/schema";
  */
 export function weatherAnchor(
   geometry: Geometry,
+  locale: Locale,
 ): { lat: number; lon: number; label: string } | null {
   if (geometry.track.length > 0) {
     const start =
@@ -16,7 +145,7 @@ export function weatherAnchor(
     return {
       lat: geometry.track[0][0],
       lon: geometry.track[0][1],
-      label: start?.name ?? "轨迹起点",
+      label: start?.name ?? pickCopy(locale, COPY)("anchorFallback"),
     };
   }
   if (geometry.waypoints.length > 0) {
@@ -42,35 +171,35 @@ export function weatherAnchor(
  *    界面上不喧宾夺主 —— 它是"临行前再看一眼"的东西，不是规划依据。
  */
 
-const WMO: Record<number, { label: string; icon: string }> = {
-  0: { label: "晴", icon: "☀" },
-  1: { label: "少云", icon: "🌤" },
-  2: { label: "多云", icon: "⛅" },
-  3: { label: "阴", icon: "☁" },
-  45: { label: "雾", icon: "🌫" },
-  48: { label: "雾凇", icon: "🌫" },
-  51: { label: "小毛毛雨", icon: "🌦" },
-  53: { label: "毛毛雨", icon: "🌦" },
-  55: { label: "大毛毛雨", icon: "🌦" },
-  56: { label: "冻毛毛雨", icon: "🌧" },
-  57: { label: "冻毛毛雨", icon: "🌧" },
-  61: { label: "小雨", icon: "🌦" },
-  63: { label: "中雨", icon: "🌧" },
-  65: { label: "大雨", icon: "🌧" },
-  66: { label: "冻雨", icon: "🌧" },
-  67: { label: "强冻雨", icon: "🌧" },
-  71: { label: "小雪", icon: "🌨" },
-  73: { label: "中雪", icon: "🌨" },
-  75: { label: "大雪", icon: "❄" },
-  77: { label: "雪粒", icon: "🌨" },
-  80: { label: "阵雨", icon: "🌦" },
-  81: { label: "强阵雨", icon: "🌧" },
-  82: { label: "暴雨", icon: "⛈" },
-  85: { label: "阵雪", icon: "🌨" },
-  86: { label: "强阵雪", icon: "❄" },
-  95: { label: "雷暴", icon: "⛈" },
-  96: { label: "雷暴伴冰雹", icon: "⛈" },
-  99: { label: "强雷暴冰雹", icon: "⛈" },
+const WMO: Record<number, { icon: string }> = {
+  0: { icon: "☀" },
+  1: { icon: "🌤" },
+  2: { icon: "⛅" },
+  3: { icon: "☁" },
+  45: { icon: "🌫" },
+  48: { icon: "🌫" },
+  51: { icon: "🌦" },
+  53: { icon: "🌦" },
+  55: { icon: "🌦" },
+  56: { icon: "🌧" },
+  57: { icon: "🌧" },
+  61: { icon: "🌦" },
+  63: { icon: "🌧" },
+  65: { icon: "🌧" },
+  66: { icon: "🌧" },
+  67: { icon: "🌧" },
+  71: { icon: "🌨" },
+  73: { icon: "🌨" },
+  75: { icon: "❄" },
+  77: { icon: "🌨" },
+  80: { icon: "🌦" },
+  81: { icon: "🌧" },
+  82: { icon: "⛈" },
+  85: { icon: "🌨" },
+  86: { icon: "❄" },
+  95: { icon: "⛈" },
+  96: { icon: "⛈" },
+  99: { icon: "⛈" },
 };
 
 /** 天气代码 → 图标。卡片和详情面板共用，避免两处对同一份 WMO 码给出不同图标 */
@@ -78,9 +207,9 @@ export function WMO_ICON(code: number): string {
   return WMO[code]?.icon ?? "·";
 }
 
-/** 天气代码 → 中文描述 */
-export function WMO_LABEL(code: number): string {
-  return WMO[code]?.label ?? "—";
+/** 天气代码 → 该语言的描述 */
+export function wmoLabel(code: number, locale: Locale): string {
+  return pickCopy(locale, COPY)(`wmo.${code}`) || "—";
 }
 
 export interface WeatherDay {
@@ -129,10 +258,10 @@ interface OpenMeteoResponse {
 
 export type WeatherSource = "open-meteo" | "met-no";
 
-export const WEATHER_SOURCE_LABEL: Record<WeatherSource, string> = {
-  "open-meteo": "Open-Meteo",
-  "met-no": "MET Norway（挪威气象局）",
-};
+export function weatherSourceLabel(source: WeatherSource, locale: Locale): string {
+  const t = pickCopy(locale, COPY);
+  return source === "open-meteo" ? t("sourceOpenMeteo") : t("sourceMetNo");
+}
 
 export interface WeatherResult {
   days: WeatherDay[];
@@ -351,13 +480,13 @@ export async function fetchWeather(lat: number, lon: number): Promise<WeatherRes
  * 只保留"哪天会下雨"这一个决策信息 —— 温度在高原上参考价值远低于降水，
  * 而降水是唯一会让人改计划的东西。降水日会被高亮。
  */
-export function WeatherMini({ days }: { days: WeatherDay[] }) {
+export function WeatherMini({ days, locale }: { days: WeatherDay[]; locale: Locale }) {
+  const t = pickCopy(locale, COPY);
   const wettest = days.reduce((m, d) => (d.precip > m.precip ? d : m), days[0]);
 
   return (
     <div className="flex items-center gap-1">
       {days.map((d) => {
-        const w = WMO[d.code] ?? { label: "—", icon: "·" };
         const wet = d.precip >= 1;
         return (
           <span
@@ -365,23 +494,32 @@ export function WeatherMini({ days }: { days: WeatherDay[] }) {
             className={`flex w-[34px] flex-col items-center rounded-md py-0.5 ${
               wet ? "bg-brand-soft text-brand" : "text-ink-faint"
             }`}
-            title={`${d.date} ${w.label}｜${Math.round(d.tMax)}°/${Math.round(d.tMin)}°｜降水 ${d.precip}mm`}
+            title={t("miniTitle", {
+              date: d.date,
+              weather: wmoLabel(d.code, locale),
+              max: Math.round(d.tMax),
+              min: Math.round(d.tMin),
+              precip: d.precip,
+            })}
           >
-            <span className="font-mono text-[9.5px] leading-tight tabular-nums">
+            <span className="font-mono text-ann leading-tight tabular-nums">
               {Number(d.date.slice(8, 10))}
             </span>
-            <span className="text-[12px] leading-tight" aria-hidden>
-              {w.icon}
+            <span className="text-aux leading-tight" aria-hidden>
+              {WMO_ICON(d.code)}
             </span>
-            <span className="font-mono text-[9.5px] leading-tight tabular-nums">
+            <span className="font-mono text-ann leading-tight tabular-nums">
               {Math.round(d.tMax)}°
             </span>
           </span>
         );
       })}
       {wettest.precip >= 1 && (
-        <span className="ml-auto shrink-0 font-mono text-[10px] tabular-nums text-brand">
-          {Number(wettest.date.slice(8, 10))}日 {wettest.precip.toFixed(0)}mm
+        <span className="ml-auto shrink-0 font-mono text-ann tabular-nums text-brand">
+          {t("miniWettest", {
+            d: Number(wettest.date.slice(8, 10)),
+            mm: wettest.precip.toFixed(0),
+          })}
         </span>
       )}
     </div>
@@ -392,12 +530,14 @@ export function WeatherStrip({
   days,
   demElevation,
   label,
+  locale,
 }: {
   days: WeatherDay[];
   demElevation: number | null;
   label: string;
+  locale: Locale;
 }) {
-  const today = new Date().toISOString().slice(0, 10);
+  const t = pickCopy(locale, COPY);
   // 找出降水最强的一天 —— 高原徒步里真正会改变计划的是降水，不是温度
   const wettest = days.reduce((m, d) => (d.precip > m.precip ? d : m), days[0]);
 
@@ -405,30 +545,33 @@ export function WeatherStrip({
     <div>
       <div className="grid grid-cols-7 gap-1">
         {days.map((d) => {
-          const w = WMO[d.code] ?? { label: "—", icon: "·" };
-          const isTripDay = d.date >= today && d.date <= addDays(today, 6);
           return (
             <div
               key={d.date}
               className={`rounded-lg px-1 py-1.5 text-center ${
                 d.date === wettest.date && wettest.precip >= 5
-                  ? "bg-[#eaf0fe] ring-1 ring-brand/25"
+                  ? "bg-brand-soft ring-1 ring-brand/25"
                   : "bg-paper"
               }`}
-              title={`${d.date} ${w.label}｜降水 ${d.precip}mm｜最大风速 ${d.windMax}km/h`}
+              title={t("stripTitle", {
+                date: d.date,
+                weather: wmoLabel(d.code, locale),
+                precip: d.precip,
+                wind: d.windMax,
+              })}
             >
-              <div className="font-mono text-[10px] tabular-nums text-ink-faint">
-                {Number(d.date.slice(8, 10))}日
+              <div className="font-mono text-ann tabular-nums text-ink-faint">
+                {t("dayLabel", { n: Number(d.date.slice(8, 10)) })}
               </div>
-              <div className="my-0.5 text-[15px] leading-none" aria-hidden>
-                {w.icon}
+              <div className="my-0.5 text-sub leading-none" aria-hidden>
+                {WMO_ICON(d.code)}
               </div>
-              <div className="font-mono text-[10.5px] tabular-nums text-ink-soft">
+              <div className="font-mono text-ann tabular-nums text-ink-soft">
                 {Math.round(d.tMax)}°
                 <span className="text-ink-faint">/{Math.round(d.tMin)}°</span>
               </div>
               {d.precip >= 0.5 && (
-                <div className="font-mono text-[9.5px] tabular-nums text-brand">
+                <div className="font-mono text-ann tabular-nums text-brand">
                   {d.precip.toFixed(0)}mm
                 </div>
               )}
@@ -437,16 +580,18 @@ export function WeatherStrip({
         })}
       </div>
 
-      <p className="mt-2 text-[11px] leading-relaxed text-ink-faint">
-        预报点：{label}
-        {demElevation ? `（地形海拔 ${demElevation}m）` : ""}。
-        <span className="text-ink-soft"> 这是登山口附近的预报，不是山顶的</span>——
-        高原上「沟口下雨、垭口下雪」是常态，垭口日可能低 10℃ 以上。
+      <p className="mt-2 text-ann leading-relaxed text-ink-faint">
+        {demElevation
+          ? t("stripPoint", { label, alt: demElevation.toLocaleString("en-US") })
+          : t("stripPointNoAlt", { label })}
+        <span className="text-ink-soft">{t("stripNearTrailhead")}</span>
+        {t("stripPassNote")}
         {wettest.precip >= 5 && (
           <span className="text-brand">
-            {" "}
-            其中 {Number(wettest.date.slice(5, 7))}月{Number(wettest.date.slice(8, 10))}日降水{" "}
-            {wettest.precip.toFixed(0)}mm，值得留意。
+            {t("stripWettest", {
+              date: monthDay(wettest.date, locale),
+              mm: wettest.precip.toFixed(0),
+            })}
           </span>
         )}
       </p>

@@ -2,65 +2,67 @@
  * 首页背景
  * ========
  *
- * 参考 DeepSeek 首页的质感：**柔和的径向光晕叠在浅底上**，
- * 颜色有层次但不抢内容。再叠一层真实地形等高线暗纹 —— 这是这个产品
- * 相对通用模板最不一样的地方：纹路是从我们自己采的 DEM 数据来的。
+ * 一页纸，不是一片天空。
  *
- * 四层结构：
+ * 上一版是 DeepSeek 式的四团蓝紫光晕 + 等高线暗纹。光晕本身没问题，
+ * 问题是四团叠加之后整屏变成了"科技渐变"，而 PRD §5.7 对视觉的第一条
+ * 约束恰恰是**不做旅游广告式的渐变**。等高线 —— 唯一真正属于这个产品的
+ * 材料 —— 反而被压在光晕底下，几乎看不见。
  *
- *   ① 基底    浅色纵向渐变，给页面一个"光从上面来"的底
- *   ② 光晕    四团低饱和径向渐变（品牌蓝 / 天青 / 靛 / 冷青）
- *   ③ 等高线  真实地形（梅里外转，高差 4,548m），multiply 混合
- *   ④ 颗粒    极淡噪点，把等高线的机械感磨掉一点
+ * 所以这一版把主次倒过来：
  *
- * ── 关于那两版失败的尝试 ──
+ *   ① 纸面    整屏就是 --color-paper，只在顶部留一层极薄的冷光，交代"光从上面来"
+ *   ② 等高线  真正的地形（梅里外转，50m 等高距），提到 0.07，成为唯一的花纹
+ *   ③ 留白    用遮罩把标题与搜索框所在的中间区域压淡，线条只在四周显影
+ *   ④ 颗粒    0.02，磨掉等高线的机械感，也让大块浅色不至于太"数字"
  *
- * 第一版拉满宽度：DEM 网格只有 22×26，一个单元被放大到 26px，
- * 山体变成几百像素的抽象色块。
- *
- * 第二版缩小平铺：出现瓷砖接缝。
- *
- * 两次我都归因于"数据分辨率不够"，**这个判断是错的**。真正的数字是：
- * 原始网格相邻格平均高差 417m，而我用了 200m 等高距 ——
- * 等于每个格子摊不到一条线，抽出来当然是一块块色斑。
- *
- * 修正只需两步：双三次插值 8 倍让格差降到 ~50m，再把等高距设成 50m。
- * 教训是**我调错了参数，却去怀疑数据**。
+ * 中间留白不是偷懒：等高线铺满整屏时，文字压在线条上会读得很累，
+ * 而这页只有一句话和一个输入框 —— 让它们落在一块安静的地方，
+ * 四周的地形才显得是"装裱"，不是"壁纸"。
  *
  * ⚠ 纹理是**纯装饰**：没有标注、没有比例尺、压到几乎看不见。
  * 谁都不该从这个背景里读出"哪座山在哪"。它只是让页面有山的意思。
  */
+
+import { palette, withAlpha } from "@/lib/palette";
 
 interface Props {
   /** 是否铺等高线纹理 */
   contours?: boolean;
 }
 
+/** 中间这块留给文字：遮罩在这里只放行 30% 的线条强度 */
+const TEXT_SAFE_AREA =
+  "radial-gradient(ellipse 58% 46% at 50% 40%, rgba(0,0,0,0.30) 0%, rgba(0,0,0,0.78) 62%, black 100%)";
+
 export function HeroBackdrop({ contours = true }: Props) {
   return (
     <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
-      {/* ① 基底：给页面一个"光从上面来"的底 */}
-      <div className="absolute inset-0 bg-[linear-gradient(178deg,#eef4fd_0%,#f4f8fd_28%,#f8fafc_62%,#eef2f8_100%)]" />
+      {/* ① 纸面：从上到下只差 5 个色阶，够交代"光"，不足以变成渐变背景 */}
+      <div
+        className="absolute inset-0"
+        style={{
+          background: `linear-gradient(180deg, ${palette.brandSoft} 0%, ${palette.paper} 36%, ${palette.paper} 100%)`,
+        }}
+      />
 
-      {/* ② 光晕 */}
+      {/*
+        ② 冷光
+
+        单团，压在标题上方偏外。上一版用了四团（蓝 / 天青 / 靛 / 冷青）
+        才"有空气感"，那种做法在深色底上是成立的，在纸上只会显得脏。
+      */}
       <div
         className="absolute inset-0"
         style={{
           /*
-           * 四团光晕，色相错开。
-           *
-           * 单团渐变会像一块污渍；三团以上错开才有"空气感"。
-           * 不透明度按 0.14~0.30 —— 再低就白得像没做，再高就开始压正文。
-           */
+            令牌里只有一个强调色：原来第二团是一档青蓝（sky-500），
+            不在调色板里。按「只有一个强调色」的约束并回品牌蓝，
+            两团靠位置、尺寸和透明度区分，不再引入第二种蓝。
+          */
           background: [
-            // 正上方：主光，托住标题
-            "radial-gradient(1250px 760px at 50% -18%, rgba(37,99,235,0.30), rgba(37,99,235,0) 66%)",
-            // 右上：天青，制造色相偏移，避免整屏一个蓝
-            "radial-gradient(950px 620px at 92% 2%, rgba(14,165,233,0.24), rgba(14,165,233,0) 68%)",
-            // 左侧：偏靛，把左边压住，避免视觉重心全在中间
-            "radial-gradient(880px 700px at 2% 30%, rgba(99,102,241,0.20), rgba(99,102,241,0) 70%)",
-            // 右下：冷青收边，给画面一个方向感
-            "radial-gradient(820px 560px at 96% 86%, rgba(56,189,248,0.16), rgba(56,189,248,0) 70%)",
+            `radial-gradient(1200px 640px at 50% -16%, ${withAlpha(palette.brand, 0.12)}, ${withAlpha(palette.brand, 0)} 64%)`,
+            `radial-gradient(760px 420px at 84% 0%, ${withAlpha(palette.brand, 0.07)}, ${withAlpha(palette.brand, 0)} 62%)`,
           ].join(","),
         }}
       />
@@ -73,33 +75,26 @@ export function HeroBackdrop({ contours = true }: Props) {
         **这是真实地形，不是随手画的装饰线。**
 
         用 multiply 混合：图是「白底 + 深线」，白色在 multiply 下不产生任何效果，
-        所以只有线条会压深底下的渐变 —— 不需要 alpha 通道，
+        所以只有线条会压深底下的纸面 —— 不需要 alpha 通道，
         也因此能压成调色板 PNG（带 alpha 的细线几乎压不动，2200px 时到过 564KB）。
+
+        不透明度 0.07 比上一版的 0.045 更高，但**只有四周到得了这个数**：
+        遮罩把中间压到 30%，文字区的实际强度约 0.02。
+        上一版是均匀 0.045 铺满，所以"看得见"和"不抢字"只能二选一；
+        现在靠遮罩同时拿到两头。
 
         数据源见 public/contour-texture.png 顶部的生成脚本说明。
       */}
       {contours && (
         <div
-          /*
-           * 不透明度 0.045。
-           *
-           * 一开始用了 0.085，实测下来**纹理太抢**：背景区域的灰度标准差 5.36、
-           * 极差 27，读者的视线会先落到纹路上而不是标题上。
-           *
-           * 逐档实测（同区域灰度统计 + 肉眼对比）：
-           *   0.085  σ 5.36  明显，抢内容
-           *   0.06   σ 3.98  仍偏强
-           *   0.045  σ 3.28  能看出有地形，但不拉走视线  ← 取这档
-           *   0.03   σ 2.71  接近消失，"有质感"这件事传达不到
-           *
-           * 判据是"要隐约可见" —— 既不能被忽略，也不能被注意。
-           */
-          className="absolute inset-0 opacity-[0.045] mix-blend-multiply"
+          className="absolute inset-0 opacity-[0.055] mix-blend-multiply sm:opacity-[0.07]"
           style={{
             backgroundImage: "url(/contour-texture.png)",
             backgroundSize: "cover",
-            backgroundPosition: "center 42%",
+            backgroundPosition: "center 40%",
             backgroundRepeat: "no-repeat",
+            maskImage: TEXT_SAFE_AREA,
+            WebkitMaskImage: TEXT_SAFE_AREA,
           }}
         />
       )}
@@ -113,7 +108,7 @@ export function HeroBackdrop({ contours = true }: Props) {
       */}
       {contours && (
         <div
-          className="absolute inset-0 opacity-[0.025] mix-blend-multiply"
+          className="absolute inset-0 opacity-[0.02] mix-blend-multiply"
           style={{
             backgroundImage:
               "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E\")",
@@ -122,8 +117,19 @@ export function HeroBackdrop({ contours = true }: Props) {
         />
       )}
 
-      {/* 底部渐隐，让背景自然收进页面底色 */}
-      <div className="absolute inset-x-0 bottom-0 h-40 bg-[linear-gradient(180deg,rgba(248,250,252,0)_0%,#f8fafc_85%)]" />
+      {/*
+        ⑤ 收边：底部渐隐回纸色。
+
+        底栏（版权 / 数据署名 / 关于）是 ann 档（11px）的小字，
+        让它压在等高线上读会发花。渐隐之后底栏落回干净纸面，
+        地形只留在"正文以上"这半页。
+      */}
+      <div
+        className="absolute inset-x-0 bottom-0 h-48"
+        style={{
+          background: `linear-gradient(180deg, ${withAlpha(palette.paper, 0)} 0%, ${palette.paper} 82%)`,
+        }}
+      />
     </div>
   );
 }

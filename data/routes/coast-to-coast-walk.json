@@ -3915,7 +3915,7 @@
       {
         "title": "“Wainwright way” becomes England’s newest National Trail（2026-03-26 正式启用）",
         "url": "https://www.gov.uk/government/news/wainwright-way-becomes-englands-newest-national-trail",
-        "site": "gov.uk（Defra / Natural England）",
+        "site": "gov.uk (Defra / Natural England)",
         "type": "官方公告",
         "publishedAt": "2026-03-26",
         "fetchedAt": "2026-11-21"
@@ -3923,7 +3923,7 @@
       {
         "title": "New National Trail status awarded for popular Coast to Coast route（2022-08-11 立项）",
         "url": "https://www.gov.uk/government/news/new-national-trail-status-awarded-for-popular-coast-to-coast-route",
-        "site": "gov.uk（Defra / Natural England）",
+        "site": "gov.uk (Defra / Natural England)",
         "type": "官方公告",
         "publishedAt": "2022-08-11",
         "fetchedAt": "2026-11-21"
@@ -3931,7 +3931,7 @@
       {
         "title": "National Trails: prepare for your visit（住宿、露营、天气）",
         "url": "https://www.gov.uk/guidance/national-trails-prepare-for-your-visit",
-        "site": "gov.uk（Natural England）",
+        "site": "gov.uk (Natural England)",
         "type": "官方公告",
         "publishedAt": "2026-06-24",
         "fetchedAt": "2026-11-21"
@@ -3939,7 +3939,7 @@
       {
         "title": "National Trails: maintaining the trails",
         "url": "https://www.gov.uk/guidance/national-trails-maintaining-the-trails",
-        "site": "gov.uk（Natural England）",
+        "site": "gov.uk (Natural England)",
         "type": "官方公告",
         "publishedAt": "2026-10-21",
         "fetchedAt": "2026-11-21"
@@ -3947,7 +3947,7 @@
       {
         "title": "Visit a National Trail in England（国家步道名录）",
         "url": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england",
-        "site": "gov.uk（Natural England）",
+        "site": "gov.uk (Natural England)",
         "type": "官方公告",
         "publishedAt": "2026-06-24",
         "fetchedAt": "2026-11-21"
@@ -3955,7 +3955,7 @@
       {
         "title": "Coast to Coast Walk — 全线 13–19 晚行程与售卖季（3/30–10/19）",
         "url": "https://www.contours.co.uk/coast-to-coast",
-        "site": "contours.co.uk（Contours Walking Holidays）",
+        "site": "contours.co.uk (Contours Walking Holidays)",
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
@@ -3971,7 +3971,7 @@
       {
         "title": "Coast to Coast Path — National Trail（页面由 JS/WAF 渲染，机器不可读，仅作官方入口）",
         "url": "https://www.nationaltrail.co.uk/en_GB/trails/coast-to-coast/",
-        "site": "nationaltrail.co.uk（National Trails）",
+        "site": "nationaltrail.co.uk (National Trails)",
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"

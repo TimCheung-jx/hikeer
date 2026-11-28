@@ -4,9 +4,65 @@ import { ElevationChart } from "@/components/ElevationChart";
 import { RouteMap } from "@/components/RouteMap";
 import { WeatherMini, type WeatherDay } from "@/components/WeatherStrip";
 import type { Availability } from "@/lib/availability";
-import { OPEN_ENDED_TRUST_DAYS, VERDICT_META, daysSinceVerification } from "@/lib/availability";
+import { OPEN_ENDED_TRUST_DAYS, daysSinceVerification, verdictMeta } from "@/lib/availability";
 import { altShort, ascent, days as fmtDays, km, permitSummary } from "@/lib/display";
-import type { Route } from "@/lib/schema";
+import { copy, pickCopy, type Translator } from "@/i18n/copy";
+import type { Locale } from "@/i18n/config";
+import { confidenceScale } from "@/lib/palette";
+import { confidenceLabel, regionGroupLabel, type Route } from "@/lib/schema";
+
+/**
+ * 卡片上的界面文案。数据字段（路线名/地区/装备/天气地点）由页面
+ * `localizeRoute` 之后传进来，**不在组件里翻数据**。
+ */
+const COPY = copy({
+  zh: {
+    maxAltitude: "最高海拔",
+    weatherPrefix: "未来 7 天 · ",
+    trailhead: "轨迹起点",
+    weatherSuffix: "附近（非山顶）",
+    announcementLink: "公告 ↗",
+    announcementLinkTitle: "查看官方公告原文",
+    confidence: "可信度",
+    sources: "{n} 源",
+    sourceOne: "{n} 源",
+    needsReview: "⚑ 待核实",
+    noTrack: "· 无轨迹",
+    reportUnit: "条实测",
+    reportUnits: "条实测",
+    compareFull: "对比已满",
+    added: "✓ 已加入",
+    compare: "对比",
+    workspace: "工作台",
+    verifyExpiredTitle:
+      "超过 {n} 天未核实：开放状态会被降级为「无法判断」，封禁类状态仍按保守方向取值",
+    verifyExpired: "· 核实已过期 {age} 天",
+    verifiedAgo: "· {age} 天前核实",
+  },
+  en: {
+    maxAltitude: "Max altitude",
+    weatherPrefix: "Next 7 days · ",
+    trailhead: "trailhead",
+    weatherSuffix: " nearby (not summit)",
+    announcementLink: "Official notice ↗",
+    announcementLinkTitle: "View the official announcement",
+    confidence: "Confidence",
+    sources: "{n} sources",
+    sourceOne: "{n} source",
+    needsReview: "⚑ Needs review",
+    noTrack: "· No track",
+    reportUnit: "field report",
+    reportUnits: "field reports",
+    compareFull: "Comparison full",
+    added: "✓ Added",
+    compare: "Compare",
+    workspace: "Workbench",
+    verifyExpiredTitle:
+      "Unverified for over {n} days: an open status is downgraded to “cannot determine”; closure-type statuses stay conservative",
+    verifyExpired: "· Verification expired {age} days ago",
+    verifiedAgo: "· Verified {age} days ago",
+  },
+});
 
 /**
  * 路线卡片
@@ -29,6 +85,8 @@ import type { Route } from "@/lib/schema";
 
 interface Props {
   route: Route;
+  /** 文案与日期格式都按语言走；调用方（页面）从 params.locale 取 */
+  locale: Locale;
   openHref: string;
   compareHref: string;
   inCompare: boolean;
@@ -48,6 +106,7 @@ interface Props {
 
 export function RouteCard({
   route,
+  locale,
   openHref,
   compareHref,
   inCompare,
@@ -58,35 +117,36 @@ export function RouteCard({
   reportCount = 0,
 }: Props) {
   const { intensity, location, experience, provenance, geometry } = route;
+  const t = pickCopy(locale, COPY);
   const isOpen = route.permit.status === "open";
-  const permit = permitSummary(route);
+  const permit = permitSummary(route, locale);
   const gear = experience.gearEssential.slice(0, 5);
 
   const permitTone =
     permit.tone === "danger"
-      ? "text-danger bg-danger-soft"
+      ? "text-danger-ink bg-danger-soft"
       : permit.tone === "warn"
-        ? "text-warn bg-warn-soft"
+        ? "text-warn-ink bg-warn-soft"
         : permit.tone === "ok"
-          ? "text-ok bg-ok-soft"
+          ? "text-ok-ink bg-ok-soft"
           : "text-ink-faint bg-paper";
 
   return (
-    <article className="group relative flex flex-col overflow-hidden rounded-xl border border-line bg-white shadow-[var(--shadow-card)] transition duration-200 hover:shadow-[var(--shadow-card-lift)]">
+    <article className="group relative flex flex-col overflow-hidden rounded-lg border border-line bg-card shadow-card transition duration-200 hover:shadow-card-lift">
       {/* 出发日判定条 —— 设置了日期才出现 */}
       {availability && (
         <div
-          className={`flex items-center gap-1.5 border-b px-4 py-1.5 text-[12px] font-medium ${
+          className={`flex items-center gap-1.5 border-b px-4 py-1.5 text-aux font-medium ${
             availability.verdict === "blocked"
-              ? "border-danger/15 bg-danger-soft text-danger"
+              ? "border-danger/15 bg-danger-soft text-danger-ink"
               : availability.verdict === "unknown"
                 ? "border-dashed border-line bg-paper text-ink-faint"
                 : availability.verdict === "restricted"
-                  ? "border-warn/15 bg-warn-soft text-warn"
-                  : "border-[#3f9142]/15 bg-ok-soft text-ok"
+                  ? "border-advisory/15 bg-advisory-soft text-advisory-ink"
+                  : "border-ok/15 bg-ok-soft text-ok-ink"
           }`}
         >
-          <span aria-hidden>{VERDICT_META[availability.verdict].icon}</span>
+          <span aria-hidden>{verdictMeta(availability.verdict, locale).icon}</span>
           <span>{availability.headline}</span>
         </div>
       )}
@@ -97,33 +157,33 @@ export function RouteCard({
       </div>
 
       <Link href={openHref} className="block px-5 pt-3.5 focus:outline-none">
-        <header className="flex items-start justify-between gap-3">
+        <header className="flex min-h-16 items-start justify-between gap-3">
           <div className="min-w-0">
-            <h3 className="truncate text-[17px] font-semibold tracking-tight text-ink">
+            <h3 className="truncate text-h font-semibold tracking-tight text-ink">
               {route.name}
             </h3>
-            <p className="mt-0.5 truncate text-[12px] text-ink-faint">
-              {location.regionGroup} · {location.area}
+            <p className="mt-0.5 line-clamp-2 text-aux text-ink-faint">
+              {regionGroupLabel(location.regionGroup, locale)} · {location.area}
             </p>
           </div>
           <div className="shrink-0 text-right">
-            <div className="font-mono text-[15px] font-semibold tabular-nums text-ink">
+            <div className="font-mono text-sub font-semibold tabular-nums text-ink">
               {altShort(intensity.maxAltitudeM)}
             </div>
-            <div className="text-[10px] tracking-wide text-ink-faint">最高海拔</div>
+            <div className="text-ann tracking-wide text-ink-faint">{t("maxAltitude")}</div>
           </div>
         </header>
 
         {/* 里程 · 天数 · 爬升 —— 数码要能对齐比较，所以用等宽字体 */}
         <div className="mt-2.5 flex items-baseline gap-2.5 font-mono tabular-nums text-ink-soft">
-          <span className="text-[16px] font-semibold text-ink">
+          <span className="text-h font-semibold text-ink">
             {intensity.distanceKm ? `${intensity.distanceKm}` : "—"}
-            <span className="ml-0.5 text-[11px] font-normal">km</span>
+            <span className="ml-0.5 text-ann font-normal">km</span>
           </span>
-          <span className="text-ink-faint/60">·</span>
-          <span className="text-[13px]">{fmtDays(intensity.daysMin, intensity.daysMax)}</span>
-          <span className="text-ink-faint/60">·</span>
-          <span className="text-[13px]">{ascent(intensity.totalAscentM)}</span>
+          <span className="text-body text-ink-faint/60">·</span>
+          <span className="text-body">{fmtDays(intensity.daysMin, intensity.daysMax, locale)}</span>
+          <span className="text-body text-ink-faint/60">·</span>
+          <span className="text-body">{ascent(intensity.totalAscentM)}</span>
         </div>
       </Link>
 
@@ -133,14 +193,17 @@ export function RouteCard({
           dailyFallback={route.altitudeProfile}
           variant="spark"
           quality={geometry.quality}
+          locale={locale}
         />
 
         {/* 未来 7 天天气 —— 用户明确要求放到卡片上 */}
         {weather && weather.length > 0 && (
           <div className="mt-2.5 border-t border-line-soft pt-2">
-            <WeatherMini days={weather} />
-            <p className="mt-1 text-[10px] leading-tight text-ink-faint">
-              未来 7 天 · {weatherLabel ?? "轨迹起点"}附近（非山顶）
+            <WeatherMini days={weather} locale={locale} />
+            <p className="mt-1 text-ann text-ink-faint">
+              {t("weatherPrefix")}
+              {weatherLabel ?? t("trailhead")}
+              {t("weatherSuffix")}
             </p>
           </div>
         )}
@@ -150,13 +213,13 @@ export function RouteCard({
             {gear.map((g) => (
               <span
                 key={g}
-                className="rounded-md bg-paper px-1.5 py-0.5 text-[11px] text-ink-soft"
+                className="rounded-full bg-paper px-1.5 py-0.5 text-ann text-ink-soft"
               >
                 {g}
               </span>
             ))}
             {experience.gearEssential.length > gear.length && (
-              <span className="px-1 py-0.5 text-[11px] text-ink-faint">
+              <span className="px-1 py-0.5 text-ann text-ink-faint">
                 +{experience.gearEssential.length - gear.length}
               </span>
             )}
@@ -166,7 +229,7 @@ export function RouteCard({
         {/* 准入：一句话 + 公告链接。不展开全文 —— 那是详情的事 */}
         <div className="mt-3 flex items-center justify-between gap-2 border-t border-line-soft pt-2.5">
           <span
-            className={`inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 text-[11.5px] font-medium ${permitTone}`}
+            className={`inline-flex items-center gap-1 rounded-full px-1.5 py-0.5 text-aux font-medium ${permitTone}`}
           >
             <span aria-hidden>{permit.tone === "ok" ? "✓" : permit.tone === "danger" ? "⛔" : permit.tone === "warn" ? "▣" : "?"}</span>
             {permit.text}
@@ -176,31 +239,28 @@ export function RouteCard({
               href={permit.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="shrink-0 text-[11px] text-ink-faint transition hover:text-brand"
-              title="查看官方公告原文"
+              className="shrink-0 text-ann text-ink-faint transition hover:text-brand"
+              title={t("announcementLinkTitle")}
             >
-              公告 ↗
+              {t("announcementLink")}
             </a>
           )}
         </div>
 
         {/* 底部操作 */}
         <div className="mt-2.5 flex items-center justify-between">
-          <span className="flex items-center gap-2.5 text-[11px] text-ink-faint">
+          <span className="flex items-center gap-2.5 text-ann text-ink-faint">
             <span
               className="inline-block h-1.5 w-1.5 rounded-full"
-              style={{
-                background:
-                  provenance.confidence === "high"
-                    ? "#3f9142"
-                    : provenance.confidence === "medium"
-                      ? "#d4a017"
-                      : "#c0392b",
-              }}
+              style={{ background: confidenceScale[provenance.confidence] }}
             />
-            可信度{" "}
-            {provenance.confidence === "high" ? "高" : provenance.confidence === "medium" ? "中" : "低"}
-            <span className="font-mono tabular-nums">{provenance.sources.length} 源</span>
+            {t("confidence")}{" "}
+            {confidenceLabel(provenance.confidence, locale)}
+            <span className="font-mono tabular-nums">
+                          {t(provenance.sources.length === 1 ? "sourceOne" : "sources", {
+              n: String(provenance.sources.length),
+            })}
+            </span>
             {/*
               「可信度」是抓取当时的判断，不是永久属性 —— 必须把它的年龄一起露出来。
 
@@ -209,9 +269,9 @@ export function RouteCard({
               进工作台才看到"无法判断"，那看起来像 bug 而不像纪律。
               把年龄放在这里，降级就有了可见的原因。
             */}
-            <VerifyAge lastVerifiedAt={provenance.lastVerifiedAt} />
-            {provenance.needsReview && <span className="text-warn">⚑ 待核实</span>}
-            {!isOpen && geometry.quality === "none" && <span>· 无轨迹</span>}
+            <VerifyAge lastVerifiedAt={provenance.lastVerifiedAt} t={t} />
+            {provenance.needsReview && <span className="text-warn-ink">{t("needsReview")}</span>}
+            {!isOpen && geometry.quality === "none" && <span>{t("noTrack")}</span>}
 
             {/*
               实测条数。**刻意用中性灰底，不用可信度那套红黄绿。**
@@ -223,8 +283,9 @@ export function RouteCard({
                 <span className="text-ink-faint/40" aria-hidden>
                   |
                 </span>
-                <span className="rounded bg-paper px-1.5 py-0.5 font-medium text-ink-soft">
-                  <span className="font-mono tabular-nums">{reportCount}</span> 条实测
+                <span className="rounded-full bg-paper px-1.5 py-0.5 font-medium text-ink-soft">
+                  <span className="font-mono tabular-nums">{reportCount}</span>{" "}
+                  {reportCount === 1 ? t("reportUnit") : t("reportUnits")}
                 </span>
               </>
             )}
@@ -232,22 +293,22 @@ export function RouteCard({
 
           <span className="flex items-center gap-2">
             {compareDisabled && !inCompare ? (
-              <span className="text-[11px] text-ink-faint">对比已满</span>
+              <span className="text-ann text-ink-faint">{t("compareFull")}</span>
             ) : (
               <Link
                 href={compareHref}
-                className={`rounded-full px-2.5 py-1 text-[11px] font-medium transition ${
+                className={`rounded-full px-2.5 py-1 text-ann font-medium transition ${
                   inCompare ? "bg-brand text-white" : "bg-brand-soft text-brand hover:bg-brand/15"
                 }`}
               >
-                {inCompare ? "✓ 已加入" : "对比"}
+                {inCompare ? t("added") : t("compare")}
               </Link>
             )}
             <Link
               href={openHref}
-              className="rounded-full bg-brand px-2.5 py-1 text-[11px] font-medium text-white transition hover:bg-brand/90"
+              className="rounded-full bg-brand px-2.5 py-1 text-ann font-medium text-white transition hover:bg-brand/90"
             >
-              工作台
+              {t("workspace")}
             </Link>
           </span>
         </div>
@@ -268,19 +329,19 @@ export function RouteCard({
  * 阈值复用 availability.ts 的 `OPEN_ENDED_TRUST_DAYS`，**不另设一个数** ——
  * 两处各写一个 90，改的时候必然只改一处。
  */
-function VerifyAge({ lastVerifiedAt }: { lastVerifiedAt: string }) {
+function VerifyAge({ lastVerifiedAt, t }: { lastVerifiedAt: string; t: Translator }) {
   const age = daysSinceVerification(lastVerifiedAt);
   if (age < 0) return null;
 
   if (age > OPEN_ENDED_TRUST_DAYS) {
     return (
       <span
-        className="text-warn"
-        title={`超过 ${OPEN_ENDED_TRUST_DAYS} 天未核实：开放状态会被降级为「无法判断」，封禁类状态仍按保守方向取值`}
+        className="text-warn-ink"
+        title={t("verifyExpiredTitle", { n: String(OPEN_ENDED_TRUST_DAYS) })}
       >
-        · 核实已过期 {age} 天
+        {t("verifyExpired", { age: String(age) })}
       </span>
     );
   }
-  return <span className="text-ink-faint/80">· {age} 天前核实</span>;
+  return <span className="text-ink-faint/80">{t("verifiedAgo", { age: String(age) })}</span>;
 }

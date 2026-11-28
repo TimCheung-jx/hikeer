@@ -1,4 +1,7 @@
+import { intlLocale, type Locale } from "@/i18n/config";
+import { copy, pickCopy } from "@/i18n/copy";
 import { UNKNOWN } from "@/lib/display";
+import { monthsLabel } from "@/lib/filter";
 
 /**
  * 窗口期时间轴
@@ -16,17 +19,49 @@ import { UNKNOWN } from "@/lib/display";
  * 这是这个产品里最不能容忍的一类错误。
  */
 
+const COPY = copy({
+  zh: {
+    best: "最佳",
+    ok: "可走",
+    closedLegend: "封山",
+    closedTitle: "封山/不宜",
+    unknown: "未核实",
+    missing: "⚠ 本月度数据尚缺失",
+    allClosed: "全年封山",
+  },
+  en: {
+    best: "Best",
+    ok: "Good",
+    closedLegend: "Closed",
+    closedTitle: "Closed/unsuitable",
+    unknown: "Unverified",
+    missing: "⚠ Monthly data is missing",
+    allClosed: "Closed year-round",
+  },
+});
+
 interface Props {
   best: number[];
   ok: number[];
   closed: number[];
   /** 紧凑模式用于卡片，完整模式用于详情（带月份数字） */
   variant?: "compact" | "full";
+  /** 月份标签与图例按语言走；调用方（页面）从 params.locale 取 */
+  locale: Locale;
 }
 
 const MONTHS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
 
-export function MonthTimeline({ best, ok, closed, variant = "compact" }: Props) {
+/** 月份短名：zh-CN → "6月"，en-US → "Jun" */
+function monthTag(m: number, locale: Locale): string {
+  return new Intl.DateTimeFormat(intlLocale(locale), {
+    month: "short",
+    timeZone: "UTC",
+  }).format(new Date(Date.UTC(2024, m - 1, 1)));
+}
+
+export function MonthTimeline({ best, ok, closed, variant = "compact", locale }: Props) {
+  const t = pickCopy(locale, COPY);
   const bestSet = new Set(best);
   const okSet = new Set(ok);
   const closedSet = new Set(closed);
@@ -47,31 +82,31 @@ export function MonthTimeline({ best, ok, closed, variant = "compact" }: Props) 
           const s = stateOf(m);
           const base =
             variant === "full"
-              ? "h-8 flex-1 rounded-[4px] flex items-center justify-center text-[11px] font-medium"
+              ? "h-8 flex-1 rounded-[2px] flex items-center justify-center text-ann font-medium"
               : "h-2.5 flex-1 rounded-[2px]";
 
           const cls =
             s === "best"
-              ? "bg-[#3f9142] text-white"
+              ? "bg-ok text-white"
               : s === "ok"
-                ? "bg-[#e0b64a] text-white"
+                ? "bg-warn text-white"
                 : s === "closed"
-                  ? "bg-[#e4e1da] text-ink-faint"
-                  : "bg-[#f6f5f1] text-ink-faint border border-dashed border-line";
+                  ? "bg-line text-ink-soft"
+                  : "bg-paper text-ink-faint border border-dashed border-line-soft";
 
           return (
             <div
               key={m}
               className={`${base} ${cls}`}
-              title={
+              title={`${monthTag(m, locale)} · ${t(
                 s === "best"
-                  ? `${m}月 · 最佳`
+                  ? "best"
                   : s === "ok"
-                    ? `${m}月 · 可走`
+                    ? "ok"
                     : s === "closed"
-                      ? `${m}月 · 封山/不宜`
-                      : `${m}月 · 未核实`
-              }
+                      ? "closedTitle"
+                      : "unknown",
+              )}`}
             >
               {variant === "full" ? m : null}
             </div>
@@ -81,12 +116,15 @@ export function MonthTimeline({ best, ok, closed, variant = "compact" }: Props) 
 
       {/* 图例只在完整模式显示，卡片上不占空间 */}
       {variant === "full" && (
-        <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-ink-faint">
-          <Legend className="bg-[#3f9142]" label="最佳" />
-          <Legend className="bg-[#e0b64a]" label="可走" />
-          <Legend className="bg-[#e4e1da]" label="封山" />
-          <Legend className="border border-dashed border-line bg-[#f6f5f1]" label="未核实" />
-          {!allKnown && <span className="text-warn">⚠ 本月度数据尚缺失</span>}
+        <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-ann text-ink-faint">
+          <Legend className="bg-ok" label={t("best")} />
+          <Legend className="bg-warn" label={t("ok")} />
+          <Legend className="bg-line" label={t("closedLegend")} />
+          <Legend
+            className="border border-dashed border-line-soft bg-paper"
+            label={t("unknown")}
+          />
+          {!allKnown && <span className="text-warn-ink">{t("missing")}</span>}
         </div>
       )}
     </div>
@@ -102,26 +140,15 @@ function Legend({ className, label }: { className: string; label: string }) {
   );
 }
 
-/** "6-10月" 这样的文字摘要，卡片上用 */
-export function monthSummary(best: number[], ok: number[], closed: number[]): string {
-  if (best.length > 0) return `${formatRuns(best)}月`;
-  if (ok.length > 0) return `${formatRuns(ok)}月`;
-  if (closed.length === 12) return "全年封山";
+/** "6-10月" 这样的文字摘要，卡片上用（月份区间格式统一走 `monthsLabel`） */
+export function monthSummary(
+  best: number[],
+  ok: number[],
+  closed: number[],
+  locale: Locale,
+): string {
+  if (best.length > 0) return monthsLabel(best, locale);
+  if (ok.length > 0) return monthsLabel(ok, locale);
+  if (closed.length === 12) return pickCopy(locale, COPY)("allClosed");
   return UNKNOWN;
-}
-
-function formatRuns(months: number[]): string {
-  const s = [...months].sort((a, b) => a - b);
-  const runs: string[] = [];
-  let start = s[0];
-  let prev = s[0];
-  for (let i = 1; i <= s.length; i++) {
-    const cur = s[i];
-    if (cur !== prev + 1) {
-      runs.push(start === prev ? `${start}` : `${start}-${prev}`);
-      start = cur;
-    }
-    prev = cur;
-  }
-  return runs.join(",");
 }

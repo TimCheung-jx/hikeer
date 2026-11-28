@@ -36,7 +36,7 @@
       "distanceKm": 7,
       "ascentM": null,
       "campName": "Soraypampa",
-      "note": "Mollepata→Soraypampa，4–5 h"
+      "note": "Mollepata→Soraypampa, 4–5 h"
     },
     {
       "day": 2,
@@ -1360,7 +1360,7 @@
   },
   "access": {
     "nearestCity": "Cusco",
-    "nearestAirport": "Aeropuerto Internacional Alejandro Velasco Astete（CUZ）",
+    "nearestAirport": "Aeropuerto Internacional Alejandro Velasco Astete (CUZ)",
     "driveHoursFromCity": 3,
     "selfDriveOk": true,
     "charterNeeded": false,
@@ -1448,7 +1448,7 @@
       "La Playa→Santa Teresa→Hidroeléctrica（公路）",
       "Aguas Calientes 乘火车下撤 Cusco"
     ],
-    "nearestHospital": "Cusco：Hospital Regional de Cusco",
+    "nearestHospital": "Cusco: Hospital Regional de Cusco",
     "rescueNote": "Salkantay 垭口无手机信号，商业团配卫星电话；最近医院 Cusco（车程 3–4 h）。 第 2 天从 3,886 m 升至 4,630 m 再降到 3,000 m，高反与膝伤常见；雨季注意滑坡。",
     "satelliteRequired": false,
     "signalCoverage": "Soraypampa 有微弱信号，垭口无；Challway 以下与 Aguas Calientes 有信号。"

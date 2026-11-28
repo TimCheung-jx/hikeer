@@ -2989,7 +2989,7 @@
   },
   "access": {
     "nearestCity": "Newcastle upon Tyne（纽卡斯尔，起点）/ Carlisle（卡莱尔，终点侧）",
-    "nearestAirport": "Newcastle（NCL）",
+    "nearestAirport": "Newcastle (NCL)",
     "driveHoursFromCity": 0.25,
     "selfDriveOk": true,
     "charterNeeded": false,
@@ -3120,7 +3120,7 @@
   "provenance": {
     "sources": [
       {
-        "title": "Hadrian's Wall Path National Trail — GOV.UK（Defra/Natural England）",
+        "title": "Hadrian's Wall Path National Trail — GOV.UK (Defra/Natural England)",
         "url": "https://www.gov.uk/government/publications/visit-a-national-trail-in-england/hadrians-wall-path-national-trail",
         "site": "gov.uk（英国政府）",
         "type": "官方公告",

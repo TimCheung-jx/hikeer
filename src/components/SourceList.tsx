@@ -1,5 +1,20 @@
+import type { Locale } from "@/i18n/config";
+import { copy, pickCopy, type Translator } from "@/i18n/copy";
 import { shortDate, UNKNOWN } from "@/lib/display";
 import type { Source } from "@/lib/schema";
+
+const COPY = copy({
+  zh: {
+    expand: "展开其余 {n} 条来源",
+    origin: "原文",
+    fetched: "抓取",
+  },
+  en: {
+    expand: "Show {n} more sources",
+    origin: "Published",
+    fetched: "Retrieved",
+  },
+});
 
 /**
  * 来源与可信度
@@ -40,6 +55,8 @@ function byPublishedDesc(a: Source, b: Source): number {
 
 interface Props {
   sources: Source[];
+  /** 语言：来源条目的「原文 / 抓取」标签和折叠文案都要按语言取 */
+  locale: Locale;
   /**
    * 只显示最新的 N 条，其余折进"展开全部"。
    * 不传则全部显示（打印页等需要完整清单的场景）。
@@ -47,7 +64,8 @@ interface Props {
   collapsedAfter?: number;
 }
 
-export function SourceList({ sources, collapsedAfter }: Props) {
+export function SourceList({ sources, locale, collapsedAfter }: Props) {
+  const t = pickCopy(locale, COPY);
   const ordered = collapsedAfter === undefined ? sources : [...sources].sort(byPublishedDesc);
   const head = collapsedAfter === undefined ? ordered : ordered.slice(0, collapsedAfter);
   const rest = collapsedAfter === undefined ? [] : ordered.slice(collapsedAfter);
@@ -56,21 +74,21 @@ export function SourceList({ sources, collapsedAfter }: Props) {
     <div className="space-y-2.5">
       <ul className="space-y-2.5">
         {head.map((s, i) => (
-          <SourceItem key={`${s.url}-${i}`} source={s} />
+          <SourceItem key={`${s.url}-${i}`} source={s} t={t} />
         ))}
       </ul>
 
       {rest.length > 0 && (
         <details className="group">
-          <summary className="cursor-pointer list-none rounded-lg border border-dashed border-line px-3 py-2 text-center text-[11.5px] font-medium text-ink-faint transition hover:border-line hover:text-ink-soft [&::-webkit-details-marker]:hidden">
-            展开其余 {rest.length} 条来源
+          <summary className="cursor-pointer list-none rounded-lg border border-dashed border-line px-3 py-2 text-center text-aux font-medium text-ink-faint transition hover:border-line hover:text-ink-soft [&::-webkit-details-marker]:hidden">
+            {t("expand", { n: rest.length })}
             <span className="ml-1 inline-block transition group-open:rotate-180" aria-hidden>
               ▾
             </span>
           </summary>
           <ul className="mt-2.5 space-y-2.5">
             {rest.map((s, i) => (
-              <SourceItem key={`${s.url}-rest-${i}`} source={s} />
+              <SourceItem key={`${s.url}-rest-${i}`} source={s} t={t} />
             ))}
           </ul>
         </details>
@@ -79,7 +97,13 @@ export function SourceList({ sources, collapsedAfter }: Props) {
   );
 }
 
-function SourceItem({ source: s }: { source: Source }) {
+function SourceItem({
+  source: s,
+  t,
+}: {
+  source: Source;
+  t: Translator;
+}) {
   return (
     <li className="group">
       <a
@@ -89,24 +113,25 @@ function SourceItem({ source: s }: { source: Source }) {
         className="block rounded-lg border border-line-soft px-3 py-2.5 transition hover:border-line hover:bg-paper"
       >
         <div className="flex items-start justify-between gap-2">
-          <span className="text-[13px] font-medium leading-snug text-ink group-hover:text-brand">
+          <span className="text-body font-medium leading-snug text-ink group-hover:text-brand">
             {s.title}
           </span>
-          <span className="mt-0.5 shrink-0 text-[10px] text-ink-faint">↗</span>
+          <span className="mt-0.5 shrink-0 text-ann text-ink-faint">↗</span>
         </div>
-        <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-ink-faint">
-          <span className="rounded bg-paper px-1.5 py-0.5">{s.type}</span>
+        <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-ann text-ink-faint">
+          <span className="rounded-md bg-paper px-1.5 py-0.5">{s.type}</span>
           <span>{s.site}</span>
           <span aria-hidden>·</span>
           <span>
-            原文{" "}
+            {t("origin")}{" "}
             <span className="font-mono tabular-nums">
               {s.publishedAt ? shortDate(s.publishedAt) : UNKNOWN}
             </span>
           </span>
           <span aria-hidden>·</span>
           <span>
-            抓取 <span className="font-mono tabular-nums">{shortDate(s.fetchedAt)}</span>
+            {t("fetched")}{" "}
+            <span className="font-mono tabular-nums">{shortDate(s.fetchedAt)}</span>
           </span>
         </div>
       </a>

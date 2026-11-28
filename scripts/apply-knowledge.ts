@@ -95,7 +95,15 @@ function emptyGeometry(): Route["geometry"] {
     note: "几何尚未采集。",
     // terrain 是 nullable 的；给一个 nx/ny = 0 的空网格会被 TerrainSchema 拒（必须是正整数）
     terrain: null,
-  } as Route["geometry"];
+    lengthKm: null,
+    rawLengthKm: null,
+    profileKm: null,
+    coverage: null,
+    profileQuality: null,
+    profileMaxAltM: null,
+    profileConsistent: null,
+    breaks: null,
+  };
 }
 
 function fail(msg: string): never {

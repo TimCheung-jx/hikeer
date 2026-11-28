@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+import { withLocale, type Locale } from "@/i18n/config";
+import { copy, pickCopy } from "@/i18n/copy";
 import type { Route } from "@/lib/schema";
 import { clearHref, MAX_COMPARE, toggleHref, type SearchParams } from "@/lib/urls";
 
@@ -11,21 +13,44 @@ import { clearHref, MAX_COMPARE, toggleHref, type SearchParams } from "@/lib/url
  * 是为了让屏幕在"没有对比需求"时保持干净。
  */
 
+const COPY = copy({
+  zh: {
+    heading: "对比",
+    remove: "从对比中移除 {name}",
+    compareCta: "对比",
+    pickMore: "再选 1 条",
+    clearAria: "清空对比",
+    clear: "清空",
+  },
+  en: {
+    heading: "Compare",
+    remove: "Remove {name} from comparison",
+    compareCta: "Compare",
+    pickMore: "Select 1 more",
+    clearAria: "Clear comparison",
+    clear: "Clear",
+  },
+});
+
 interface Props {
   sp: SearchParams;
   selected: Route[];
+  /** 界面文案按语言走；页面从 params.locale 取 */
+  locale: Locale;
 }
 
-export function CompareBar({ sp, selected }: Props) {
+export function CompareBar({ sp, selected, locale }: Props) {
+  const t = pickCopy(locale, COPY);
   if (selected.length === 0) return null;
 
   const ready = selected.length >= 2;
 
   return (
     <div className="pointer-events-none fixed inset-x-0 bottom-4 z-30 flex justify-center px-4">
-      <div className="pointer-events-auto flex max-w-full animate-fade-in items-center gap-3 rounded-full border border-line bg-card/95 py-2 pl-3 pr-2 shadow-[0_8px_32px_-10px_rgba(28,28,26,0.3)] backdrop-blur">
-        <span className="shrink-0 text-[12px] text-ink-faint">
-          对比 <span className="font-mono tabular-nums text-ink-soft">{selected.length}</span>/
+      <div className="pointer-events-auto flex max-w-full animate-fade-in items-center gap-3 rounded-full border border-line bg-card/95 py-2 pl-3 pr-2 shadow-card-lift backdrop-blur">
+        <span className="shrink-0 text-aux text-ink-faint">
+          {t("heading")}{" "}
+          <span className="font-mono tabular-nums text-ink-soft">{selected.length}</span>/
           {MAX_COMPARE}
         </span>
 
@@ -33,13 +58,13 @@ export function CompareBar({ sp, selected }: Props) {
           {selected.map((r) => (
             <span
               key={r.id}
-              className="inline-flex shrink-0 items-center gap-1 rounded-full bg-paper py-1 pl-2.5 pr-1 text-[12px] text-ink-soft"
+              className="inline-flex shrink-0 items-center gap-1 rounded-full bg-paper py-1 pl-2.5 pr-1 text-aux text-ink-soft"
             >
               {r.name}
               <Link
-                href={toggleHref(sp, "compare", r.id)}
+                href={withLocale(locale, toggleHref(sp, "compare", r.id))}
                 className="rounded-full px-1 text-ink-faint transition hover:bg-line hover:text-ink"
-                aria-label={`从对比中移除 ${r.name}`}
+                aria-label={t("remove", { name: r.name })}
               >
                 ×
               </Link>
@@ -49,25 +74,28 @@ export function CompareBar({ sp, selected }: Props) {
 
         {ready ? (
           <Link
-            href={`/compare?${new URLSearchParams(
-              selected.map((r) => ["c", r.id] as [string, string]),
-            ).toString()}`}
-            className="shrink-0 rounded-full bg-ink px-3.5 py-1.5 text-[12.5px] font-medium text-white transition hover:bg-ink/90"
+            href={withLocale(
+              locale,
+              `/compare?${new URLSearchParams(
+                selected.map((r) => ["c", r.id] as [string, string]),
+              ).toString()}`,
+            )}
+            className="shrink-0 rounded-full bg-ink px-3.5 py-1.5 text-body font-medium text-white transition hover:bg-ink/90"
           >
-            对比
+            {t("compareCta")}
           </Link>
         ) : (
-          <span className="shrink-0 rounded-full bg-line-soft px-3.5 py-1.5 text-[12.5px] text-ink-faint">
-            再选 1 条
+          <span className="shrink-0 rounded-full bg-line-soft px-3.5 py-1.5 text-body text-ink-faint">
+            {t("pickMore")}
           </span>
         )}
 
         <Link
-          href={clearHref(sp, "compare")}
-          className="shrink-0 rounded-full px-2 py-1 text-[12px] text-ink-faint transition hover:text-ink"
-          aria-label="清空对比"
+          href={withLocale(locale, clearHref(sp, "compare"))}
+          className="shrink-0 rounded-full px-2 py-1 text-aux text-ink-faint transition hover:text-ink"
+          aria-label={t("clearAria")}
         >
-          清空
+          {t("clear")}
         </Link>
       </div>
     </div>

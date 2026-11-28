@@ -11,8 +11,8 @@
     "regionGroup": "韩国",
     "province": "제주특별자치도",
     "area": "제주시 조천읍・성판악탐방로",
-    "startPoint": "성판악탐방지원센터（Seongpanak Trail Center）",
-    "endPoint": "성판악탐방지원센터（Seongpanak Trail Center）"
+    "startPoint": "성판악탐방지원센터 (Seongpanak Trail Center)",
+    "endPoint": "성판악탐방지원센터 (Seongpanak Trail Center)"
   },
   "trail": {
     "type": "往返",
@@ -59,14 +59,14 @@
   "permit": {
     "required": true,
     "types": [
-      "탐방예약（진달래밭〜백록담）"
+      "탐방예약 (진달래밭〜백록담)"
     ],
     "how": "한라산 탐방예약시스템에서 진달래밭~백록담 구간을 예약한다. 예약은 전월 첫 업무일 09:00 오픈, 1인 4명까지·주 1회. 예약 시간에만 입산 가능. 성판악 7.3km 진달래밭까지는 예약 없이 통행할 수 있다.",
     "guideRequired": "not_needed",
     "horseRequired": false,
     "requirements": [
       {
-        "name": "탐방예약（진달래밭〜백록담）",
+        "name": "탐방예약 (진달래밭〜백록담)",
         "mandatory": true,
         "free": true,
         "cost": "무료",

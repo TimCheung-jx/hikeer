@@ -21,7 +21,7 @@
   "intensity": {
     "distanceKm": 200,
     "totalAscentM": 11000,
-    "totalDescentM": null,
+    "totalDescentM": 11000,
     "daysMin": 5,
     "daysMax": 16,
     "maxAltitudeM": 2607,
@@ -3040,7 +3040,7 @@
         "hasLodge": null
       }
     ],
-    "resupplyPoints": "Ascu Stagnu；Vizzavona",
+    "resupplyPoints": "Ascu Stagnu; Vizzavona",
     "waterSources": "山屋有活水点；Prati—Usciolu 段7—8月可能缺水，出发前向山屋确认。",
     "lightPackPossible": null
   },
@@ -3079,7 +3079,7 @@
       "登山鞋",
       "头灯",
       "过滤水瓶与净水片",
-      "TopoGuide《À travers la Montagne Corse》Ref. 067"
+      "TopoGuide \"À travers la Montagne Corse\" Ref. 067"
     ],
     "suitableFor": [
       "有阿尔卑斯或长距离重装经验者",
@@ -3217,7 +3217,7 @@
         "fetchedAt": "2026-11-21"
       },
       {
-        "title": "Nos lignes de bus（Corsicar / Les Beaux Voyages）",
+        "title": "Nos lignes de bus (Corsicar / Les Beaux Voyages)",
         "url": "https://lesbeauxvoyages.corsica/nos-lignes-de-bus",
         "site": "lesbeauxvoyages.corsica",
         "type": "商业俱乐部",
@@ -3225,7 +3225,7 @@
         "fetchedAt": "2026-11-21"
       },
       {
-        "title": "Le réseau（Train Corse / CF Corse）",
+        "title": "Le réseau (Train Corse / CF Corse)",
         "url": "https://www.train-corse.com/fr/le-r%C3%A9seau",
         "site": "train-corse.com",
         "type": "景区/管理方",
@@ -3233,7 +3233,7 @@
         "fetchedAt": "2026-11-21"
       },
       {
-        "title": "GR20 hiking guide（PDF）",
+        "title": "GR20 hiking guide (PDF)",
         "url": "https://hikelist.com/pdf/gr20.pdf",
         "site": "hikelist.com",
         "type": "攻略集合站",
@@ -3249,14 +3249,15 @@
         "fetchedAt": "2026-11-21"
       }
     ],
-    "reviewSummary": "PNRC 官方确认 2026 山屋季为 5 月 16 日—10 月 4 日，所有山屋与 bivouac 过夜必须经 pnr-resa 预订，野营受市政令严格限制。2026-11-05 上科西嘉因暴雨曾一日禁行全部步道，禁令已到期，未发现持续性封山。全程 16 段、官网 monGR/FFRandonnée 写 200.0 km（维基 179 km、gr20-infos 180/186 km 与之冲突，本页取官方口径）；最高点 Pointe des Éboulis 2,607 m（Monte Cinto 2,706 m 不在主线）。累计爬升官方无数据，页面显示的 11,000 m 取自第三方（维基），仅作量级参考。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
+    "reviewSummary": "PNRC 官方确认 2026 山屋季为 5 月 16 日—10 月 4 日，所有山屋与 bivouac 过夜必须经 pnr-resa 预订，野营受市政令严格限制。2026-11-05 上科西嘉因暴雨曾一日禁行全部步道，禁令已到期，未发现持续性封山。全程 16 段、官网 monGR/FFRandonnée 写 200.0 km（维基 179 km、gr20-infos 180/186 km 与之冲突，本页取官方口径）；最高点 Pointe des Éboulis 2,607 m（Monte Cinto 2,706 m 不在主线）。累计爬升官方无数据，页面显示的 11,000 m 取自第三方（维基），仅作量级参考。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。 累计下降：官方页与维基/攻略站均只公布「累积爬升」，无累计下降数字；Calenzana 与 Conca 均为科西嘉西部低海拔村镇、全线净高差可忽略，故 totalDescentM 按同一官方累计爬升口径取等值 11,000 m（fc low）——此为按地形与口径的推算，非来源直接公布。",
     "crowdLevel": "many",
     "crowdNote": "年均约15,000人；Ortu di u Piobbu、Carrozzu、Usciolu 最早订满，6月初与9月初最抢手。",
-    "lastVerifiedAt": "2026-11-21",
+    "lastVerifiedAt": "2026-11-25",
     "confidence": "high",
     "fieldConfidence": {
       "intensity.totalAscentM": "low",
-      "intensity.distanceKm": "low"
+      "intensity.distanceKm": "low",
+      "intensity.totalDescentM": "low"
     },
     "needsReview": false
   },

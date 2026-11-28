@@ -1,3 +1,5 @@
+import type { Locale } from "@/i18n/config";
+import { slopeColors } from "@/lib/palette";
 import type { AltitudeDay, Geometry, Waypoint } from "@/lib/schema";
 
 /**
@@ -11,24 +13,25 @@ import type { AltitudeDay, Geometry, Waypoint } from "@/lib/schema";
  * `altitudeProfile` 有逐日里程、`waypoints` 有具名点位。地图和剖面要联动，
  * 就必须先把它们**对齐到同一条里程轴上**。这个文件只干这一件事。
  *
- * ⚠ 这里其实同时存在**三套里程**，必须显式换算，不能混用：
+ * ⚠ v2.1 起「同一条里程轴」有了明确含义：**轴 = `intensity.distanceKm`
+ * （官方/声明里程）**，取不到时退回 `geometry.profileKm`、逐日合计、最后是
+ * 轨迹弦长。选官方里程当轴，是因为它就是页面上那个大数字，也是用户心里的
+ * "这条线多长"；剖面、地图游标、逐日高亮全部按它读，三者才不会各说各话。
  *
- *   ① `cum[i]`         沿 400 点抽稀轨迹累计 —— 会系统性偏短（抽稀切掉折返）
- *   ② `elevation[].km` 沿**未抽稀的原始折线**累计 —— 采集时算的
- *   ③ 路线里程          逐日里程合计 —— 用户实际要走的路程，也是剖面 x 轴
- *
- * 三者比例并不相同。实测约翰缪尔步道：抽稀轨迹 258.2km / 原始折线 335.8km /
- * 路线 340km —— 如果拿 ②的公里数去查 ①的累计，剖面只会画到路线的 77%，
- * 而且不报错：曲线的右端被截断，KPI 写着 4,421m，剖面最高只到 3,715m。
- * 这种"两处数字对不上"的 bug 用户一眼能看出来，代码里却毫无痕迹。
- *
- * 所以下面每次查高程都做两次换算（路线 → 轨迹 → 原始折线），一步都不能省。
+ * 数据侧已经把 `elevation[].km` 等比缩放到 `geometry.profileKm` 这条轴上
+ * （见 `scripts/normalize-geometry.ts`），所以查高程不再需要"轨迹→原始折线"
+ * 的二段换算 —— 但**旧数据可能没缩放过**，因此这里仍按 `profileKm` 与轴的
+ * 比值兜一次底，代价只有一次乘法。
  */
+
+// i18n-allow-bilingual：本文件的中文只出现在「解析中文数据」的正则里（垭口名提取），不是界面文案；
+// 坡度图例走 slopeLabel(band, locale)。
+
 
 export interface TrackPoint {
   lat: number;
   lon: number;
-  /** 累计里程 km */
+  /** 累计里程 km（已映射到路线里程轴） */
   dist: number;
   /** 地形高程 m。null = 该点没有 DEM 采样 */
   ele: number | null;
@@ -36,6 +39,12 @@ export interface TrackPoint {
   grade: number | null;
   /** 所属行程日。null = 无法归属（没有逐日里程，或超出总里程） */
   dayId: number | null;
+  /**
+   * true = 这个点是折线的**新一段起点**：它与上一个点之间的跨度不是路
+   * （OSM 分片顺序错乱，见 schema 的 `geometry.breaks`）。
+   * 地图必须在此断开，不能把两点连成一条直线。
+   */
+  breakBefore: boolean;
 }
 
 export interface Milestone {
@@ -60,44 +69,69 @@ export function haversine(a: [number, number], b: [number, number]): number {
 }
 
 /**
+ * 一条路线该用多长的里程轴。
+ *
+ * 优先级：官方声明里程 → 剖面轴（数据侧写好的）→ 逐日合计 → 轨迹弦长。
+ * 与 `buildTrackProfile` 内部完全同一套规则，UI 上要显示"共多少公里"时
+ * 请用这个函数，不要各自再推一遍。
+ */
+export function routeAxisKm(
+  geometry: Geometry,
+  days: AltitudeDay[] = [],
+  distanceKm: number | null = null,
+): number {
+  if (distanceKm !== null && distanceKm > 0) return distanceKm;
+  if (geometry.profileKm !== null && geometry.profileKm > 0) return geometry.profileKm;
+  const daySum = days.reduce((n, d) => n + (d.distanceKm ?? 0), 0);
+  if (daySum > 0) return daySum;
+  return geometry.lengthKm ?? 0;
+}
+
+/**
  * 把轨迹点、高程采样、逐日里程合并成一条带标注的轨迹。
  *
  * 高程按里程就近取值 —— 不做插值。插值会在两个采样点之间"造"出
  * 一个不存在的高程，而这条线的采样本就稀疏，插出来的数字看着精确、其实没有依据。
  */
-export function buildTrackProfile(geometry: Geometry, days: AltitudeDay[]): TrackPoint[] {
+export function buildTrackProfile(
+  geometry: Geometry,
+  days: AltitudeDay[],
+  /** 官方声明里程。传进来就用它当轴；不传则按 routeAxisKm 的退路走 */
+  distanceKm: number | null = null,
+): TrackPoint[] {
   const { track, elevation } = geometry;
   if (track.length === 0) return [];
 
-  // 轨迹自身的累计里程
+  /*
+   * 轨迹自身的累计里程 —— **跳过断点**。
+   *
+   * 断点那一段不是路（GR11 有 432km 的拼接跳跃），算进累计里程会让弦长
+   * 凭空多出几百公里，比官方里程还长，比例缩放就全错了。
+   */
+  const breakSet = new Set(geometry.breaks ?? []);
   const cum: number[] = [0];
   for (let i = 1; i < track.length; i++) {
-    cum.push(cum[i - 1] + haversine(track[i - 1], track[i]));
+    const step = breakSet.has(i) ? 0 : haversine(track[i - 1], track[i]);
+    cum.push(cum[i - 1] + step);
   }
   const trackTotal = cum[cum.length - 1];
 
   /*
    * ⚠ 里程轴统一到**路线里程**，不是轨迹里程。
    *
-   * 这两者经常差得很远，实测：
-   *   亚丁大环线  轨迹 39.7km  逐日合计 74.2km
-   *   雨崩       轨迹 32.5km  逐日合计 50.0km
-   * 因为 osm_routed 是在已测绘山径上求解的，会抄近道；osm_waypoints 更是直线。
+   * 这两者经常差得很远，实测：GR10 官方 926km、400 点轨迹弦长只有 629km；
+   * 亚丁大环线 逐日 74km、轨迹 40km。轨迹被抽稀过，弦长必然偏短。
    *
-   * 用轨迹里程当轴会同时坏两件事：
-   *   ① 剖面的 x 轴到 39.7km 就结束，而 KPI 卡上写着 74.2km ——
-   *      同一屏出现两个"总里程"
-   *   ② 逐日累计里程累加到 74km 时轨迹只有 39.7km，
-   *      `pointAtKm` 把**后面的营地和按天高亮全夹到轨迹末端**
+   * 用轨迹里程当轴会同时坏三件事：
+   *   ① 剖面的 x 轴提前结束，而 KPI 卡上写着另一个"总里程"
+   *   ② 逐日累计里程跑到轨迹末端之外，营地与按天高亮全被夹到末点
+   *   ③ 地图游标与剖面读数对不上（质检报告 §1.2 的 27 条就是这件事）
    *
    * 所以按比例把轨迹里程映射到路线里程：轴的读数以用户实际要走的路程为准，
-   * 轨迹的形状按比例拉伸。几何本身的不确定性已经由 quality 标注了。
-   *
-   * 路线里程缺失时（没有逐日数据）退回轨迹里程 —— 不猜。
+   * 轨迹的形状按比例拉伸。几何本身的不确定性由 quality / profileQuality 标注。
    */
-  const routeTotal = days.reduce((n, d) => n + (d.distanceKm ?? 0), 0);
-  const scale =
-    routeTotal > 0 && trackTotal > 0 ? routeTotal / trackTotal : 1;
+  const axisKm = routeAxisKm(geometry, days, distanceKm);
+  const scale = axisKm > 0 && trackTotal > 0 ? axisKm / trackTotal : 1;
 
   // 逐日里程区间（累加得到每日的起止公里数）
   const dayRanges: { day: number; from: number; to: number }[] = [];
@@ -106,6 +140,19 @@ export function buildTrackProfile(geometry: Geometry, days: AltitudeDay[]): Trac
     if (d.distanceKm === null) continue;
     dayRanges.push({ day: d.day, from: acc, to: acc + d.distanceKm });
     acc += d.distanceKm;
+  }
+
+  /*
+   * 逐日区间也要缩放到同一根轴上：数据里逐日里程合计（如 183.6km）
+   * 与官方里程（200km）本来就可能不等，不缩放的话最后一天会提前结束。
+   * 缩放是等比的，日与日的相对长度不变。
+   */
+  if (acc > 0 && axisKm > 0 && Math.abs(axisKm - acc) > 0.05) {
+    const k = axisKm / acc;
+    for (const r of dayRanges) {
+      r.from *= k;
+      r.to *= k;
+    }
   }
 
   /*
@@ -124,25 +171,19 @@ export function buildTrackProfile(geometry: Geometry, days: AltitudeDay[]): Trac
   /**
    * 取某个**路线里程**处的地形高程。
    *
-   * ⚠ 必须先把路线里程换回轨迹里程再查 —— `elevation[].km` 是 DEM 采样时
-   * 按轨迹算出来的，和我们现在的里程轴差一个 scale。
-   * 不换算的话，整条高程曲线会相对里程轴错位。
-   */
-  /*
-   * `elevation[].km` 的终点是**原始折线**的总长，和抽稀后的轨迹总长不是一回事。
-   * 两者比值见上：约翰缪尔 1.30、GR20 1.23、仙境步道 1.25。
-   * 不换算就等于把整条高程曲线挤进前 `trackTotal/elevTotal` 那段轴上。
+   * `elevation[].km` 的终点是 `geometry.profileKm`（数据侧归一化后应等于轴长）。
+   * 若两者不等（旧数据未归一化），按比值把读数映射过去，整条曲线不会错位。
    */
   const elevTotal = elevation.length > 0 ? elevation[elevation.length - 1].km : 0;
-  const elevScale = elevTotal > 0 && trackTotal > 0 ? elevTotal / trackTotal : 1;
+  const elevScale = elevTotal > 0 && axisKm > 0 ? elevTotal / axisKm : 1;
 
   const eleAt = (routeKm: number): number | null => {
     if (elevation.length === 0) return null;
-    const trackKm = (scale > 0 ? routeKm / scale : routeKm) * elevScale;
+    const elevKm = routeKm * elevScale;
     let best = elevation[0];
     let bd = Infinity;
     for (const e of elevation) {
-      const d = Math.abs(e.km - trackKm);
+      const d = Math.abs(e.km - elevKm);
       if (d < bd) {
         bd = d;
         best = e;
@@ -153,7 +194,15 @@ export function buildTrackProfile(geometry: Geometry, days: AltitudeDay[]): Trac
 
   const out: TrackPoint[] = track.map(([lat, lon], i) => {
     const dist = cum[i] * scale;
-    return { lat, lon, dist, ele: null, grade: null, dayId: dayOf(dist) };
+    return {
+      lat,
+      lon,
+      dist,
+      ele: null,
+      grade: null,
+      dayId: dayOf(dist),
+      breakBefore: breakSet.has(i),
+    };
   });
 
   // 高程按里程就近赋值
@@ -163,8 +212,8 @@ export function buildTrackProfile(geometry: Geometry, days: AltitudeDay[]): Trac
    * 坡度：高差 / 水平距离。
    *
    * 分母用的是**路线里程**（已按比例拉伸），所以算出来的是"这条线实际要走
-   * 74km 时的平均坡度"，而不是"求解出的 40km 短路径上的坡度" —— 后者会
-   * 把坡度高估近一倍。用户爬的是真实路程，坡度就该按真实路程算。
+   * 200km 时的平均坡度"，而不是"简化轨迹 150km 上的坡度" —— 后者会把坡度
+   * 高估三成。用户爬的是真实路程，坡度就该按真实路程算。
    *
    * 跨度太小时不计算：分母趋零会把坡度算成天文数字。
    */
@@ -361,7 +410,29 @@ export function pointAtKm(profile: TrackPoint[], km: number): TrackPoint | null 
     ele: a.ele,
     grade: a.grade,
     dayId: a.dayId,
+    breakBefore: false,
   };
+}
+
+/**
+ * 把轨迹按断点切成若干段。
+ *
+ * 地图必须**分段绘制**：断点两边不是连着走的两步，而是一段缺失的路。
+ * 画成实线等于替数据编了一条不存在的路（GR11 那条会横穿法国南部）。
+ */
+export function trackSegments(profile: TrackPoint[]): TrackPoint[][] {
+  if (profile.length === 0) return [];
+  const segs: TrackPoint[][] = [];
+  let cur: TrackPoint[] = [];
+  for (const p of profile) {
+    if (p.breakBefore && cur.length > 0) {
+      segs.push(cur);
+      cur = [];
+    }
+    cur.push(p);
+  }
+  if (cur.length > 0) segs.push(cur);
+  return segs;
 }
 
 /** 某段里程内的轨迹点，用于高亮某一天 */
@@ -381,16 +452,33 @@ export function slopeBand(grade: number | null): SlopeBand {
   return "very_steep";
 }
 
+/* 坡度色带只留 4 档（质检报告 §2.6：图上 6 色、图例 4 档，读者对不上），
+   颜色一律取 palette 里的语义常量 —— 这里以前是裸 hex，属于 JS 侧第二套色系。 */
 export const SLOPE_COLOR: Record<SlopeBand, string> = {
-  flat: "#94a3b8",
-  gentle: "#059669",
-  steep: "#d97706",
-  very_steep: "#dc2626",
+  flat: slopeColors.flat,
+  gentle: slopeColors.gentle,
+  steep: slopeColors.steep,
+  very_steep: slopeColors.verySteep,
 };
 
-export const SLOPE_LABEL: Record<SlopeBand, string> = {
-  flat: "平缓 <5%",
-  gentle: "缓坡 5–12%",
-  steep: "陡坡 12–25%",
-  very_steep: "极陡 >25%",
+const SLOPE_LABEL_I18N: Record<Locale, Record<SlopeBand, string>> = {
+  zh: {
+    flat: "平缓 <5%",
+    gentle: "缓坡 5–12%",
+    steep: "陡坡 12–25%",
+    very_steep: "极陡 >25%",
+  },
+  en: {
+    flat: "Flat <5%",
+    gentle: "Gentle 5–12%",
+    steep: "Steep 12–25%",
+    very_steep: "Very steep >25%",
+  },
 };
+
+export function slopeLabel(band: SlopeBand, locale: Locale): string {
+  return SLOPE_LABEL_I18N[locale][band];
+}
+
+/** @deprecated 用 `slopeLabel(band, locale)`。 */
+export const SLOPE_LABEL: Record<SlopeBand, string> = SLOPE_LABEL_I18N.zh;

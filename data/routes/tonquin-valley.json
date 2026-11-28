@@ -11,8 +11,8 @@
     "regionGroup": "北美",
     "province": "加拿大·阿尔伯塔省",
     "area": "Jasper 国家公园：Portal Creek → Maccarib Pass → Amethyst Lake → Astoria River →（原 Astoria 步道口，现封闭）",
-    "startPoint": "Portal Creek Trailhead（Marmot Road）",
-    "endPoint": "Astoria Trailhead（Edith Cavell Road）"
+    "startPoint": "Portal Creek Trailhead (Marmot Road)",
+    "endPoint": "Astoria Trailhead (Edith Cavell Road)"
   },
   "trail": {
     "type": "多点进出",
@@ -1617,7 +1617,7 @@
       },
       {
         "day": 2,
-        "name": "Wates-Gibson Hut（ACC）",
+        "name": "Wates-Gibson Hut (ACC)",
         "altitudeM": null,
         "water": "需处理",
         "condition": "Alpine Club of Canada 小屋，Amethyst 南侧 8.3 km；另行向 ACC 预订",
