@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useMemo, useRef } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 import { altShort, km } from "@/lib/display";
 import { mapColors, palette } from "@/lib/palette";
@@ -100,6 +100,12 @@ export function ProfilePane({
   const t = useCopy(COPY);
   const locale = useLocale();
   const svgRef = useRef<SVGSVGElement>(null);
+  /** 拖动/悬停时的本地位移：先在本组件内画准，再节流通知父组件（地图与右栏高亮） */
+  const [localKm, setLocalKm] = useState<number | null>(null);
+  const pendingKmRef = useRef<number | null>(null);
+  const rafRef = useRef<number | null>(null);
+  const lastEmitRef = useRef(0);
+  const draggingRef = useRef(false);
 
   /*
    * 字段缺失一律按 schematic 兜底：新契约还没回填到的路线（data 里目前没有
@@ -209,6 +215,14 @@ export function ProfilePane({
     };
   }, [profile]);
 
+  /**
+   * 把屏幕横坐标换算成里程。
+   *
+   * 手指拖动时**每帧只做一次重绘**：指针事件在手机上会以 60–120Hz 密集触发，
+   * 每次都 setState 会让整棵工作台（地图 + 右栏）跟着重算，手指一动就掉帧、
+   * 看起来像"卡住"。这里先把位移画在本地 state（只重绘本组件），
+   * 再按 ~12fps 节流通知父组件去更新地图游标与右栏高亮。
+   */
   const scrub = useCallback(
     (clientX: number) => {
       const svg = svgRef.current;
@@ -219,9 +233,41 @@ export function ProfilePane({
       const vbX = ratio * W;
       const innerW = W - PAD_LEFT - PAD_RIGHT;
       const km = Math.max(0, Math.min(((vbX - PAD_LEFT) / innerW) * geom.total, geom.total));
-      onHover(km);
+      pendingKmRef.current = km;
+      if (rafRef.current !== null) return;
+      rafRef.current = requestAnimationFrame(() => {
+        rafRef.current = null;
+        const next = pendingKmRef.current;
+        if (next === null) return;
+        setLocalKm(next);
+        const now = performance.now();
+        // 拖动中 ~90ms 一次，够地图跟着走，也不抢主线程
+        if (!draggingRef.current || now - lastEmitRef.current >= 90) {
+          lastEmitRef.current = now;
+          onHover(next);
+        }
+      });
     },
     [geom, onHover],
+  );
+
+  const endScrub = useCallback(() => {
+    draggingRef.current = false;
+    if (rafRef.current !== null) {
+      cancelAnimationFrame(rafRef.current);
+      rafRef.current = null;
+    }
+    // 收尾补发最后一次位置，保证地图游标停在手指最后停留处
+    const last = pendingKmRef.current;
+    if (last !== null) onHover(last);
+    setLocalKm(null);
+  }, [onHover]);
+
+  useEffect(
+    () => () => {
+      if (rafRef.current !== null) cancelAnimationFrame(rafRef.current);
+    },
+    [],
   );
 
   /*
@@ -260,9 +306,12 @@ export function ProfilePane({
     ),
   );
 
+  // 优先用本地拖动位置：父组件的 activeKm 有节流延迟，直接用会看到"慢半拍"
+  const displayKm = localKm ?? activeKm;
+
   const activePoint =
-    activeKm !== null
-      ? pts.reduce((m, p) => (Math.abs(p.dist - activeKm) < Math.abs(m.dist - activeKm) ? p : m), pts[0])
+    displayKm !== null
+      ? pts.reduce((m, p) => (Math.abs(p.dist - displayKm) < Math.abs(m.dist - displayKm) ? p : m), pts[0])
       : null;
 
   return (
@@ -313,8 +362,24 @@ export function ProfilePane({
         viewBox={`0 0 ${W} ${H}`}
         preserveAspectRatio="none"
         className="h-full w-full cursor-crosshair touch-none select-none"
-        onMouseMove={(e) => scrub(e.clientX)}
-        onMouseLeave={() => onHover(null)}
+        onPointerDown={(e) => {
+          draggingRef.current = true;
+          e.currentTarget.setPointerCapture(e.pointerId);
+          scrub(e.clientX);
+        }}
+        onPointerMove={(e) => {
+          // 触摸只在按住时定位（否则页面滚动时会乱画），鼠标则始终跟随悬停
+          if (draggingRef.current || e.pointerType === "mouse") scrub(e.clientX);
+        }}
+        onPointerUp={endScrub}
+        onPointerCancel={endScrub}
+        onPointerLeave={(e) => {
+          if (e.pointerType === "mouse" && !draggingRef.current) {
+            setLocalKm(null);
+            pendingKmRef.current = null;
+            onHover(null);
+          }
+        }}
         role="img"
         aria-label={schematic ? t("ariaSchematic") : t("ariaSurveyed")}
       >
@@ -486,10 +551,10 @@ export function ProfilePane({
         )}
 
         {/* 游标 */}
-        {activeKm !== null && (
+        {displayKm !== null && (
           <line
-            x1={x(activeKm)}
-            x2={x(activeKm)}
+            x1={x(displayKm)}
+            x2={x(displayKm)}
             y1={PAD_TOP - 6}
             y2={bandY + bandH}
             stroke={mapColors.cursor}
@@ -499,14 +564,24 @@ export function ProfilePane({
       </svg>
 
       {/* 悬停读数浮层（HTML，不受 preserveAspectRatio 拉伸影响） */}
-      {activePoint && activeKm !== null && (
+      {activePoint && displayKm !== null && (
         <div
-          /* 夹在 6%~94%：贴边时居中的浮层会溢出容器 */
-          className="pointer-events-none absolute top-1 z-10 -translate-x-1/2 whitespace-nowrap rounded-lg border border-line bg-card px-2.5 py-1.5 shadow-card-lift"
-          style={{ left: `${Math.min(94, Math.max(6, (x(activeKm) / W) * 100))}%` }}
+          /*
+            贴边时不能一律居中：浮层有 200 多 px 宽，位于 90% 处时右半边会溢出容器
+            （手机上尤其明显，读数会被切掉）。按位置切换锚点 —— 靠右时右对齐，
+            靠左时左对齐，中间才居中；夹取范围也收窄到 2%~98%。
+          */
+          className={`pointer-events-none absolute top-1 z-10 whitespace-nowrap rounded-lg border border-line bg-card px-2.5 py-1.5 shadow-card-lift ${
+            (x(displayKm) / W) * 100 > 62
+              ? "-translate-x-full"
+              : (x(displayKm) / W) * 100 < 30
+                ? ""
+                : "-translate-x-1/2"
+          }`}
+          style={{ left: `${Math.min(98, Math.max(2, (x(displayKm) / W) * 100))}%` }}
         >
           <div className="flex items-baseline gap-2.5 font-mono text-aux tabular-nums">
-            <span className="font-semibold text-ink">{activeKm.toFixed(1)} km</span>
+            <span className="font-semibold text-ink">{displayKm.toFixed(1)} km</span>
             {activePoint.ele !== null && (
               <span className="text-ink-soft">{Math.round(activePoint.ele)} m</span>
             )}
