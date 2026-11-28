@@ -1,5 +1,8 @@
 # hikeer · 徒步路线决策引擎
 
+[![License: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
+[![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 > 线上地址：<https://hikeer.vip>（中英双语，HTTPS）
 
 不是"哪条线更美"，而是回答**「这条线现在能不能进、我出发那天能不能进、凭什么」**。
@@ -10,7 +13,7 @@
 - 双语：中文（根路径）+ English（`/en`），UI 与数据 100% 覆盖
 - 每条结论都能点回原文：来源标题、链接、发布时间、抓取时间、置信度
 
-> 状态：个人项目，持续维护中。仓库当前为私有；数据以官方公告为准，页面不构成通行许可。
+> 状态：个人项目，持续维护中，**代码 Apache-2.0、数据 CC BY 4.0 开源**（衍生作品需保留署名，见 [许可与署名](#许可与署名)）。数据以官方公告为准，页面不构成通行许可。
 
 ---
 
@@ -227,6 +230,7 @@ pnpm check:tokens     # 设计令牌：禁止裸 hex、任意字号、任意阴�
 - [设计令牌迁移](docs/设计令牌迁移-2026-11-25.md) · [右栏卡片化方案](docs/design/方案-右栏卡片化.md) · [配色方案](docs/design/配色方案.md)
 - [QA 修复记录](docs/QA修复记录-2026-11-28.md) · [质检报告](docs/质检报告-2026-11-24.md)
 - [数据修订记录](docs/数据修订-2026-11-25.md) · [新增梅里东坡](docs/数据新增-梅里东坡-2026-11-28.md)
+- [许可与署名（白话版）](docs/许可与署名.md)
 
 ## 数据来源与致谢
 
@@ -236,7 +240,16 @@ pnpm check:tokens     # 设计令牌：禁止裸 hex、任意字号、任意阴�
 - 实景照片：Wikimedia Commons（逐张署名）
 - 准入与许可：以文末来源列表中的官方公告原文为准
 
-代码与数据整理：个人项目，保留所有权利。若想引用数据，请连同来源链接与抓取日期一起引用。
+## 许可与署名
+
+- **代码**：[Apache License 2.0](LICENSE)。分发衍生作品时须保留 [NOTICE](NOTICE) 中的署名（作者 Tim Cheung、项目名 hikeer、链接 https://hikeer.vip）。
+- **路线数据与译文**（`data/` 及 `data/i18n/`）：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。引用须署名「hikeer（https://hikeer.vip）」并注明是否修改；上游数据（OpenStreetMap、政府公告、气象与高程服务）各自许可不变。
+- **署名要求（人话版）**：任何基于 hikeer 开发、修改或分发的项目，都要在文档或其「关于 / 致谢」页带上：
+
+  > © 2026 Tim Cheung · hikeer（https://hikeer.vip）
+
+  并链接到 https://hikeer.vip。去掉署名或改名冒充原创，不属于本许可授予的权利。
+- 若想引用数据，请连同来源链接与抓取日期一起引用。
 
 ---
 

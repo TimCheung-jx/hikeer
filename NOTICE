@@ -1,0 +1,45 @@
+hikeer
+======
+
+Copyright 2026 Tim Cheung
+
+This product includes software developed as part of the hikeer project:
+
+    hikeer — 徒步路线决策引擎 / hiking route decision engine
+    https://hikeer.vip
+    https://github.com/TimCheung-jx/hikeer
+
+Attribution
+-----------
+
+The NOTICE file above is part of the distributed Work. Under Section 4(d) of
+the Apache License 2.0, any derivative work that you distribute must include a
+readable copy of the attribution notices contained in this NOTICE file.
+
+In plain terms: if you build on, fork, or ship a modified version of hikeer,
+you must keep the author credit (Tim Cheung) and the project name
+(hikeer — https://hikeer.vip) visible in the derivative work's documentation
+and in its "about", credits, or equivalent user-facing surface, together with a
+link to https://hikeer.vip.
+
+Route data, translations and editorial text
+-------------------------------------------
+
+The route records under `data/` (including translations under `data/i18n/`) and
+the editorial text they carry are licensed separately under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0):
+
+    https://creativecommons.org/licenses/by/4.0/
+
+Reuse of that data must credit "hikeer (https://hikeer.vip)" and indicate
+whether changes were made. Upstream source data (OpenStreetMap contributors,
+open government notices, weather and elevation services) keeps its own licence —
+see the per-route `provenance.sources` field and the credits in the footer.
+
+Trademark
+---------
+
+This license does not grant permission to use the trade names, trademarks, or
+service marks of the project, except as required for reasonable and customary
+use in describing the origin of the Work and reproducing the content of the
+NOTICE file.
