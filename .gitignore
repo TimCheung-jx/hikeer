@@ -81,3 +81,7 @@ docs/screenshots/qa/
 
 # 部署私钥（本机使用，绝不入库）
 .deploy/
+
+# 视频/宣传物料（体积大，不进仓库）
+/hikeer-launch-*.png
+/hikeer-intro-*.mp4
