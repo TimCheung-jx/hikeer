@@ -1,0 +1,66 @@
+# hikeer.vip —— Caddy 反向代理配置
+#
+# 为什么用 Caddy 而不是 Nginx + certbot：
+#   ① 自动申请/续期 Let's Encrypt 证书，不用碰 cron；
+#   ② 默认就开 HTTP/2、HTTP/3，配置只有十来行；
+#   ③ 出错时日志直接说明哪一步失败（DNS 没生效时非常明显）。
+#
+# 证书签发前提：
+#   · 阿里云安全组放行 80 / 443
+#   · 域名 A 记录已经指向这台服务器（@ 和 www）
+#   两者任一没准备好，Caddy 会在日志里反复重试，但不会阻塞启动。
+
+{
+	# 证书过期提醒会发到这个邮箱；改成你自己的
+	email admin@hikeer.vip
+	# 日志统一放这里，方便 `journalctl -u caddy` 之外再翻
+	admin off
+}
+
+# www 永久 301 到主域：避免两份内容、cookie 与 canonical 分叉
+www.hikeer.vip {
+	redir https://hikeer.vip{uri} permanent
+}
+
+hikeer.vip {
+	encode zstd gzip
+
+	header {
+		# 一年 HSTS：证书稳定后开启。若以后要临时退回 http，先把它删掉再等 max-age 过期
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		# 不暴露服务器类型
+		-Server
+	}
+
+	# Next 的静态资源带内容哈希，可以放心长缓存
+	@immutable path /_next/static/*
+	header @immutable Cache-Control "public, max-age=31536000, immutable"
+
+	# 页面本身不缓存：数据会随 ingest / 公告更新而变化
+	@html {
+		not path /_next/* /api/* /icon.png /apple-icon.png /icons/* /manifest.webmanifest /logo.png
+	}
+	header @html Cache-Control "no-cache"
+
+	reverse_proxy 127.0.0.1:4321 {
+		header_up X-Real-IP {remote_host}
+		header_up X-Forwarded-For {remote_host}
+		header_up X-Forwarded-Proto {scheme}
+		# 社区实测会传照片，放宽到 12MB（应用侧另有自己的上限）
+		header_up X-Request-Start {time.now.unix_milli}
+	}
+
+	request_body {
+		max_size 12MB
+	}
+
+	log {
+		output file /var/log/caddy/hikeer.log {
+			roll_size 20MiB
+			roll_keep 5
+		}
+		format console
+	}
+}

@@ -1,0 +1,46 @@
+[Unit]
+Description=hikeer · 徒步路线决策引擎（Next.js 生产服务）
+Documentation=https://github.com/TimCheung-jx/hikeer
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=hikeer
+Group=hikeer
+WorkingDirectory=/srv/hikeer
+
+# 运行时开关（邀请码等）。文件不存在也能启动 —— 社区功能会自动失败关闭
+EnvironmentFile=-/etc/hikeer/hikeer.env
+Environment=NODE_ENV=production
+Environment=NEXT_TELEMETRY_DISABLED=1
+
+# 只监听回环，公网入口统一走 Caddy
+ExecStart=/usr/bin/node node_modules/next/dist/bin/next start -H :: -p 4321
+Restart=always
+RestartSec=3
+# 构建/重建索引可能吃满内存，先给 10 秒优雅退出
+TimeoutStopSec=15
+KillSignal=SIGINT
+
+# 数据目录必须可写：freshness 会自动重建索引，社区实测要写库与照片
+ReadWritePaths=/srv/hikeer/data /srv/hikeer/.next
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ProtectKernelTunables=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+# 内存上限（可按实例规格调；2C2G 给 1.2G 足够）
+MemoryMax=1200M
+
+# 为什么绑 :: 而不是 127.0.0.1：middleware 的内部 rewrite（/ → /zh）会让 Next
+# 以 http://localhost:4321 回源取页面，而 Ubuntu 的 localhost 只解析到 ::1，
+# 只绑 127.0.0.1 时这条内部请求会 connection refused → 整站 500。
+# 绑 :: 时同时接受 IPv4-mapped 连接，Caddy 仍反代 127.0.0.1:4321。
+
+[Install]
+WantedBy=multi-user.target

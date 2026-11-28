@@ -1,0 +1,65 @@
+# 发布时不同步到服务器的路径（rsync --exclude-from）
+#
+# 原则：只推「运行网站必需 + 需要 git 记录」的东西。
+# 大件（视频工程、过程截图、调研原始文件）留在本机，需要时另行分发。
+
+# 版本库与依赖
+.git/
+.gitignore
+node_modules/
+.cache/
+.npm/
+.pnpm-store/
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# 构建产物（服务器上重新 build）
+.next/
+.next-staging/
+.next-preview/
+out/
+
+# 本机环境变量（服务器用 /etc/hikeer/hikeer.env）
+.env.local
+.env.*.local
+.env
+
+# 索引与运行时数据：服务器自己 ingest / 写库，不要把本机状态带上去
+data/hikeer.db
+data/hikeer.db-wal
+data/hikeer.db-shm
+data/community.db
+data/community.db-wal
+data/community.db-shm
+data/uploads/
+data/gpx/
+data/routes-draft/
+data/routes-pending/
+
+# 大件与本地资产
+video/
+hikeer-intro-60s.mp4
+*.mp4
+.agents/
+.claude/
+skills-lock.json
+.deploy/
+Hikeer.app/
+*.command
+.memsearch/
+
+# 文档类大目录（README 用图体积小，单独保留）
+docs/screenshots/en/
+docs/screenshots/zh/
+docs/screenshots/qa/
+docs/screenshots/new/
+docs/screenshots/geometry/
+docs/screenshots/freshness/
+docs/screenshots/mapfix/
+docs/screenshots/community/
+docs/screenshots/new-routes/
+docs/screenshots/staleness/
+docs/screenshots/status-basis/
+docs/design/
+research/
+.hikeer-cache/

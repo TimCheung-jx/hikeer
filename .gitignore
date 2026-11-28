@@ -78,3 +78,6 @@ docs/design/**/*.png
 docs/screenshots/en/
 docs/screenshots/zh/
 docs/screenshots/qa/
+
+# 部署私钥（本机使用，绝不入库）
+.deploy/
