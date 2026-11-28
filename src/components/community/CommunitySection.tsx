@@ -229,7 +229,7 @@ export function CommunitySection({
     visible > 0
       ? `${t("countVisible", { n: visible })}${hidden > 0 ? t("countHiddenExtra", { m: hidden }) : ""}`
       : hidden > 0
-        ? t("countOnlyHidden", { n: hidden })
+        ? t("countHiddenOnly", { n: hidden })
         : t("countNone");
 
   return (

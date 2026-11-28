@@ -110,7 +110,7 @@ done
 if [[ "${https_code:-}" == "200" ]]; then
   ok "https://hikeer.vip → 200"
 else
-  echo "  ! HTTPS 还没通（HTTP $https_code）：多半是 DNS 未生效或安全组未开 443"
+  echo "  ! HTTPS 还没通（HTTP ${https_code}）：多半是 DNS 未生效或安全组未开 443"
   echo "    在服务器上看：journalctl -u caddy -n 40 --no-pager"
   echo "    DNS 检查：dig +short hikeer.vip"
 fi
