@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
 
 import { FreshnessNotice } from "@/components/FreshnessNotice";
-import { MachineNotice } from "@/components/MachineNotice";
 import { ensureFresh, ingestStatus } from "@/lib/freshness";
 import { palette } from "@/lib/palette";
 import { LocaleProvider } from "@/i18n/client";
@@ -124,8 +123,7 @@ export default async function LocaleLayout({
       <body className="bg-paper text-ink font-sans antialiased">
         <LocaleProvider locale={locale}>
           <FreshnessNotice status={freshness} locale={locale} />
-          {locale === "en" ? <MachineNotice /> : null}
-          {children}
+            {children}
         </LocaleProvider>
       </body>
     </html>

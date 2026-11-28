@@ -24,7 +24,8 @@
 
 import Link from "next/link";
 
-import { useCopy, useHref } from "@/i18n/client";
+import { useCopy, useHref, useLocale } from "@/i18n/client";
+import { LOCALE_COOKIE, LOCALE_COOKIE_MAX_AGE } from "@/i18n/config";
 import { copy } from "@/i18n/copy";
 
 const COPY = copy({
@@ -38,6 +39,8 @@ const COPY = copy({
       "轨迹与点位 © OpenStreetMap contributors（ODbL）或官方开放数据（香港渔护署 / CSDI，逐条标注） · 地形高程 © Open-Meteo / Copernicus DEM",
     basemapBefore: "底图 © OpenTopoMap（",
     basemapAfter: "）· 地图数据 © OpenStreetMap contributors",
+    machineNote: "英文版由机器翻译，中文原文为准。",
+    machineLink: "查看中文版",
   },
   en: {
     rights: "All rights reserved",
@@ -49,12 +52,17 @@ const COPY = copy({
       "Tracks & waypoints © OpenStreetMap contributors (ODbL) or official open data (HK AFCD / CSDI, itemized per route) · Elevation © Open-Meteo / Copernicus DEM",
     basemapBefore: "Basemap © OpenTopoMap (",
     basemapAfter: ") · Map data © OpenStreetMap contributors",
+    machineNote: "This English edition is machine-translated. The Chinese original prevails.",
+    machineLink: "Read the Chinese original",
   },
 });
 
 export function SiteFooter({ variant = "full" }: { variant?: "full" | "bar" }) {
   const t = useCopy(COPY);
   const href = useHref();
+  const locale = useLocale();
+  // 机器翻译披露里的「回中文原文」只对英文页有意义，所以直接指向首页中文版
+  const zhHomeHref = "/";
   const year = new Date().getFullYear();
 
   /*
@@ -130,6 +138,29 @@ export function SiteFooter({ variant = "full" }: { variant?: "full" | "bar" }) {
         <p className="sm:max-w-[64%] sm:text-right">
           {t("credit")} · {basemap}
         </p>
+        {locale === "en" && (
+          /*
+            这段原来是压在页面最顶部的横幅（MachineNotice）。挪到页脚的理由：
+            它需要被读到、但不该挡住首屏——首屏该说的是「这个站能帮你决定什么」。
+            留一个明确的「回中文原文」出口，披露义务仍然成立。
+          */
+          <p className="w-full text-ann text-ink-faint sm:text-right">
+            {t("machineNote")}{" "}
+            <Link
+              href={zhHomeHref}
+              onClick={() => {
+                /*
+                  只改 href 不够：中间件按 cookie 决定语言，
+                  英文用户点进来还会被 301 回 /en。这里先记住中文选择。
+                */
+                document.cookie = `${LOCALE_COOKIE}=zh; path=/; max-age=${LOCALE_COOKIE_MAX_AGE}; samesite=lax`;
+              }}
+              className="font-medium text-brand transition hover:underline"
+            >
+              {t("machineLink")}
+            </Link>
+          </p>
+        )}
       </div>
     </footer>
   );

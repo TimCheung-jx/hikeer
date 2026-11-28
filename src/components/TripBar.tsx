@@ -35,6 +35,9 @@ const COPY = copy({
     spanPlaceholder: "按线路",
     spanSuffix: "天",
     submit: "判定",
+    toggleTitle: "出发日判定",
+    toggleIdle: "按日期筛线路",
+    toggleActive: "已按 {start} 起判定",
     clearStart: "清除出发日",
     summaryTitle: "按你的日期判定：",
     walkable: "可进",
@@ -55,6 +58,9 @@ const COPY = copy({
     spanPlaceholder: "Per route",
     spanSuffix: "days",
     submit: "Check",
+    toggleTitle: "Check by date",
+    toggleIdle: "Filter routes by your dates",
+    toggleActive: "Checked from {start}",
     clearStart: "Clear start date",
     summaryTitle: "Verdict for your dates:",
     walkable: "Open",
@@ -97,10 +103,10 @@ export function TripBar({ sp, startISO, span, summary, locale }: Props) {
         ]
       : [];
 
-  return (
-    <div className="rounded-lg border border-line bg-card px-3 py-2.5">
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-        <form action={withLocale(locale, "/")} method="get" className="flex flex-wrap items-center gap-2">
+  const controls = (
+    <div className="flex flex-col gap-1">
+      <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 sm:gap-x-3 sm:gap-y-2">
+        <form action={withLocale(locale, "/")} method="get" className="flex flex-wrap items-center gap-1.5 sm:gap-2">
           {/* 保留其余筛选条件 */}
           {Object.entries(sp)
             .filter(([k]) => k !== "start" && k !== "span" && k !== "open")
@@ -118,11 +124,11 @@ export function TripBar({ sp, startISO, span, summary, locale }: Props) {
               name="start"
               lang={HTML_LANG[locale]}
               defaultValue={startISO ?? ""}
-              className="rounded-md border border-line bg-paper px-2 py-1 font-mono text-body tabular-nums text-ink focus:border-brand/50 focus:outline-none focus:ring-2 focus:ring-brand/12"
+              className="w-[8.5rem] rounded-md border border-line bg-paper px-2 py-1 font-mono text-body tabular-nums text-ink focus:border-brand/50 focus:outline-none focus:ring-2 focus:ring-brand/12 sm:w-auto"
             />
           </label>
 
-          <label className="flex items-center gap-1.5 text-body text-ink-soft">
+          <label className="order-3 flex items-center gap-1.5 text-body text-ink-soft sm:order-none">
             <span className="shrink-0">{t("spanPrefix")}</span>
             <input
               type="number"
@@ -131,14 +137,14 @@ export function TripBar({ sp, startISO, span, summary, locale }: Props) {
               max={MAX_TRIP_DAYS}
               defaultValue={span ?? ""}
               placeholder={t("spanPlaceholder")}
-              className="w-[68px] rounded-md border border-line bg-paper px-2 py-1 font-mono text-body tabular-nums text-ink placeholder:text-ink-faint/70 focus:border-brand/50 focus:outline-none focus:ring-2 focus:ring-brand/12"
+              className="w-[3.75rem] rounded-md border border-line bg-paper px-1.5 py-1 font-mono text-body tabular-nums text-ink placeholder:text-ink-faint/70 focus:border-brand/50 focus:outline-none focus:ring-2 focus:ring-brand/12 sm:w-[68px] sm:px-2"
             />
             <span className="shrink-0">{t("spanSuffix")}</span>
           </label>
 
           <button
             type="submit"
-            className="rounded-md bg-ink px-3 py-1 text-body font-medium text-white transition hover:bg-ink/90"
+            className="order-2 rounded-md bg-ink px-3 py-1 text-body font-medium text-white transition hover:bg-ink/90 sm:order-none"
           >
             {t("submit")}
           </button>
@@ -175,12 +181,38 @@ export function TripBar({ sp, startISO, span, summary, locale }: Props) {
       </div>
 
       {startISO === null && (
-        <p className="mt-1.5 text-ann text-ink-faint">
+        <p className="mt-1.5 hidden text-ann text-ink-faint sm:block">
           {t("hintBefore")}
           <b className="font-medium text-ink-soft">{t("hintBold")}</b>
           {t("hintAfter")}
         </p>
-      )}
+      )}    </div>
+  );
+
+  return (
+    <div className="rounded-lg border border-line bg-card sm:px-3 sm:py-2.5">
+      {/*
+        手机：默认收起成一行；桌面：始终展开。
+        列表页的主角是路线卡片，判定条只有在「我要按具体日期筛」时才需要展开 ——
+        一整块日期表单常驻会把第一张卡挤出首屏（用户反馈「信息太多」）。
+
+        为什么控制区要写两遍：`<details>` 关闭时会由浏览器隐藏内容，
+        CSS 的 `display` 覆盖不了它，所以桌面不能靠同一个 <details> 展开，
+        而用两个容器各自渲染一份（隐藏的那份不参与布局）。
+      */}
+      <details className="group sm:hidden">
+        <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 px-3 py-2 text-body text-ink-soft [&::-webkit-details-marker]:hidden">
+          <span className="flex items-center gap-1.5 font-medium text-ink">
+            <span aria-hidden className="text-ann text-ink-faint transition group-open:rotate-90">▶</span>
+            {t("toggleTitle")}
+          </span>
+          <span className="truncate text-ann text-ink-faint">
+            {startISO ? t("toggleActive", { start: startISO }) : t("toggleIdle")}
+          </span>
+        </summary>
+        <div className="px-3 pb-2">{controls}</div>
+      </details>
+      <div className="hidden sm:block">{controls}</div>
     </div>
   );
 }

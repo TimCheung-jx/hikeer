@@ -469,7 +469,7 @@ function Landing({
         <main
           id="main"
           tabIndex={-1}
-          className="flex flex-1 flex-col items-center justify-center px-5 pb-14 pt-6"
+          className="flex flex-1 flex-col items-center justify-center px-5 pb-10 pt-5 sm:pb-14 sm:pt-6"
         >
         {/*
           规范 §3.2：**移除与顶栏重复的居中 LOGO**，改用正文级标题。
@@ -482,7 +482,7 @@ function Landing({
         */}
         <h1
           lang={locale === "en" ? "la" : undefined}
-          className="landing-rise max-w-[820px] text-balance text-center font-display text-display font-normal leading-[1.32] tracking-[0.02em] text-ink"
+          className="landing-rise max-w-[820px] text-balance text-center font-display text-title font-normal leading-[1.28] tracking-[0.02em] text-ink sm:text-display sm:leading-[1.32]"
         >
           {t("heroTitle")}
         </h1>
@@ -491,7 +491,7 @@ function Landing({
           中间那个「·」把三件事并成一串同等重量的短句，读起来像标签栏；
           改成逗号与分号之后，"收录—覆盖"是一句，"可溯"是另一句，才有主次。
         */}
-        <p className="landing-rise mt-3.5 max-w-[540px] text-pretty text-center text-body leading-relaxed text-ink-faint">
+        <p className="landing-rise mt-2.5 max-w-[420px] text-pretty text-center text-body leading-relaxed text-ink-faint sm:mt-3.5 sm:max-w-[540px]">
           {t("heroBody", { routes: allRoutes.length, regions: regionsCovered })}
         </p>
 

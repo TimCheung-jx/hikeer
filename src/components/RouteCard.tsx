@@ -133,6 +133,18 @@ export function RouteCard({
 
   return (
     <article className="group relative flex flex-col overflow-hidden rounded-lg border border-line bg-card shadow-card transition duration-200 hover:shadow-card-lift">
+      {/*
+        整卡可点：地图、剖面、留白处都算点击目标。
+        用一层覆盖式链接而不是把 <article> 换成 <a> —— 卡片里还有「对比」「公告」
+        这类独立链接与按钮，嵌套 <a> 不合法，覆盖层能同时满足「整卡可点」和
+        「内部控件各自可点」。
+      */}
+      <Link
+        href={openHref}
+        prefetch={false}
+        aria-label={route.name}
+        className="absolute inset-0 z-[1] rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+      />
       {/* 出发日判定条 —— 设置了日期才出现 */}
       {availability && (
         <div
@@ -156,7 +168,7 @@ export function RouteCard({
         <RouteMap geometry={geometry} name={route.name} height={200} />
       </div>
 
-      <Link href={openHref} className="block px-5 pt-3.5 focus:outline-none">
+      <Link href={openHref} prefetch={false} className="relative z-[2] block px-5 pt-3.5 focus:outline-none">
         <header className="flex min-h-16 items-start justify-between gap-3">
           <div className="min-w-0">
             <h3 className="truncate text-h font-semibold tracking-tight text-ink">
@@ -239,7 +251,7 @@ export function RouteCard({
               href={permit.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="shrink-0 text-ann text-ink-faint transition hover:text-brand"
+              className="relative z-[2] shrink-0 text-ann text-ink-faint transition hover:text-brand"
               title={t("announcementLinkTitle")}
             >
               {t("announcementLink")}
@@ -297,7 +309,7 @@ export function RouteCard({
             ) : (
               <Link
                 href={compareHref}
-                className={`rounded-full px-2.5 py-1 text-ann font-medium transition ${
+                className={`relative z-[2] rounded-full px-2.5 py-1 text-ann font-medium transition ${
                   inCompare ? "bg-brand text-white" : "bg-brand-soft text-brand hover:bg-brand/15"
                 }`}
               >
@@ -306,7 +318,8 @@ export function RouteCard({
             )}
             <Link
               href={openHref}
-              className="rounded-full bg-brand px-2.5 py-1 text-ann font-medium text-white transition hover:bg-brand/90"
+              prefetch={false}
+              className="relative z-[2] rounded-full bg-brand px-2.5 py-1 text-ann font-medium text-white transition hover:bg-brand/90"
             >
               {t("workspace")}
             </Link>
