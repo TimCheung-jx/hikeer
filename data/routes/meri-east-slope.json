@@ -2412,6 +2412,25 @@
     "note": "不是单条 OSM 路线关系：南段主脊是几条无名实测 way（1020164358 / 1020164364 / 291930337），本条按共享节点串成连通最短路（不是 OSRM 求解）。两端仍缺测绘：南端与南宗垭口节点差 0.03km，北端止于距明永村约 1.5km 处，所以图示 15.8km 短于 2bulu 的 20km 口径；剖面按 20km 等比拉伸，属示意。",
     "terrain": null
   },
-  "photos": [],
+  "photos": [
+    {
+      "title": "卡瓦格博 南坡 2016.10.18",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A_%E5%8D%97%E5%9D%A1_2016.10.18.jpg/1920px-%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A_%E5%8D%97%E5%9D%A1_2016.10.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A_%E5%8D%97%E5%9D%A1_2016.10.18.jpg",
+      "author": "Xuhaoqing995",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-12-05"
+    },
+    {
+      "title": "Kawagebo 卡瓦格博, Meili Snow Mountains 梅里雪山, Yunnan, 2009",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Kawagebo_%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A%2C_Meili_Snow_Mountains_%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1%2C_Yunnan%2C_2009.jpg/1920px-Kawagebo_%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A%2C_Meili_Snow_Mountains_%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1%2C_Yunnan%2C_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kawagebo_%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A,_Meili_Snow_Mountains_%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1,_Yunnan,_2009.jpg",
+      "author": "Cogburn CC",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-12-05"
+    }
+  ],
   "updatedAt": "2026-11-28"
 }

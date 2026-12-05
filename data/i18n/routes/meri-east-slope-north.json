@@ -1,6 +1,6 @@
 {
   "id": "meri-east-slope-north",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-05",
   "source": {
     "access.nearestAirport": "迪庆香格里拉机场（DIG）",
     "access.nearestCity": "德钦（升平镇）",
@@ -67,6 +67,7 @@
     "permit.statusNote": "2026-04-30 德钦梅里雪山国家公园通告把整条梅里东坡（含南、北段）列入禁止进入，截至 2026-11-28 未见恢复公告。",
     "permit.types.0": "景区门票",
     "permit.types.1": "禁止进入通告",
+    "photos.0.title": "Mingyong Glacier 明永冰川, Yunnan, 2009",
     "provenance.crowdNote": "比南段更冷门：只有少量商业队伍与本地向导走过，山脊上通常整天见不到人。",
     "provenance.reviewSummary": "三个方面。①几何：斯农冰川环线的山脊段在 OSM 上没有任何测绘 —— 该区域只测绘到明永、斯农、扭巴三个村之间的山径与冰川路（最高约 3,100m），所以本页只用三个村做点位示意，不画连线、不做剖面，避免让直线被误读成线路；36km / +3,200m / −3,100m 采用 2bulu 作者口径，标为低置信。②强度：前两天无水源、需背两天水，第 1 天从 2,300m 拔到约 3,900m，最大日强度与南段相当或更高。③走法：习惯称「环线」，但实际是按明永进、扭巴出的穿越走（数据里的 type 记为穿越），出山后需接驳返回明永或德钦。④准入：与南段同属 2026-04-30 通告的「梅里东坡（梅里之眼）」禁止进入范围，因此判定恒为「禁止进入」，与日期无关；页面上的营地、水源、装备信息只是资料，不构成可以出发的暗示。",
     "provenance.sources.0.site": "两步路",
@@ -155,7 +156,9 @@
     "permit.statusNote": "The Deqin Meili Snow Mountain National Park notice of 2026-04-30 lists the entire Meili East Slope (south and north sections) as closed to entry; as of 2026-11-28 no reopening notice has been seen.",
     "permit.types.0": "Scenic area ticket",
     "permit.types.1": "Entry prohibition notice",
+    "photos.0.title": "Mingyong Glacier, Yunnan (2009)",
     "provenance.crowdNote": "Even quieter than the south section: only a few commercial groups and local guides have walked it, and you can usually spend a whole day on the ridge without seeing anyone.",
+    "provenance.reviewSummary": "(1) Geometry: the ridge section of the Sinong Glacier loop has no OSM mapping — only the paths and glacier roads between the three villages of Mingyong, Sinong and Niuba are mapped (DEM maximum about 3,100 m). The geometry therefore holds only three real points, left unconnected. The 36 km / +3,200 m / -3,100 m figures follow the 2bulu author and are quoted, not derived. (2) Intensity: no water for the first two days, so you carry two days of water; day 1 climbs from about 2,300 m to about 3,900 m, making the hardest day at least as hard as the south section. (3) How it is walked: habitually called a loop, but in practice it is a traverse from Mingyong in to Niuba out (recorded as a traverse in the data), with a transfer back to Mingyong or Deqin at the end. (4) Access: the same 2026-04-30 notice that covers the south section also prohibits the whole Meili east slope, so the verdict is always 'entry prohibited', regardless of date; camps, water and gear on this page are reference only and are not a suggestion that you can set out.",
     "provenance.sources.0.site": "2bulu",
     "provenance.sources.0.title": "Meili East Slope route introduction (Huangye Guyue)",
     "provenance.sources.0.type": "Personal trip report",
@@ -173,8 +176,7 @@
     "safety.rescueNote": "There is no road on the ridge, so rescue has to come in on foot and even the fastest response takes hours; with the route closed to entry, the difficulty and cost of rescue fall on the individual (the notice states this).",
     "safety.signalCoverage": "The author says there is mobile signal on the whole route (low confidence; the shaded side of the ridge and the glacier valley may have none).",
     "season.note": "The same east slope as the south section: spring (April–May) brings rhododendrons and lingering snow, and autumn (October–November) has the best visibility; July–August is the rainy season with heavy cloud, rockfall and leeches, and January–February brings snow and ice on the ridge. This is climate information only and does not change the fact that the route is closed to entry.",
-    "trail.type": "Traverse",
     "trail.summary": "Up onto the ridge from Mingyong village, past Mingyong Ridge and Sinong Glacier camps to the Niuba ridge, then out down to Niuba village; no water on the first two days, so carry it.",
-    "provenance.reviewSummary": "(1) Geometry: the ridge section of the Sinong Glacier loop has no OSM mapping — only the paths and glacier roads between the three villages of Mingyong, Sinong and Niuba are mapped (DEM maximum about 3,100 m). The geometry therefore holds only three real points, left unconnected. The 36 km / +3,200 m / -3,100 m figures follow the 2bulu author and are quoted, not derived. (2) Intensity: no water for the first two days, so you carry two days of water; day 1 climbs from about 2,300 m to about 3,900 m, making the hardest day at least as hard as the south section. (3) How it is walked: habitually called a loop, but in practice it is a traverse from Mingyong in to Niuba out (recorded as a traverse in the data), with a transfer back to Mingyong or Deqin at the end. (4) Access: the same 2026-04-30 notice that covers the south section also prohibits the whole Meili east slope, so the verdict is always 'entry prohibited', regardless of date; camps, water and gear on this page are reference only and are not a suggestion that you can set out."
+    "trail.type": "Traverse"
   }
 }

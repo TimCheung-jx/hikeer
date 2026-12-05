@@ -1,25 +1,16 @@
 "use client";
 
 /**
- * 路线实景照片。
+ * 路线实景照片与玻璃灯箱 v3
+ * =========================
  *
- * **为什么每张图都挂着作者和许可**
- *
- * 图片来自 Wikimedia Commons，绝大多数是 CC 授权 —— 署名是使用条件，
- * 不是礼貌。缩略图上有 title 提示，灯箱里给完整署名 + 可点的协议链接 +
- * 原文件页，三样齐全才算合规展示。这也是本项目「每条信息都能追溯」
- * 的规矩在图片上的延伸：你可以点进任意一张图，看它到底是谁拍的、
- * 按什么协议授权、什么时候采的。
- *
- * **为什么没有照片时不渲染**
- *
- * `photos` 为空表示这条线还没采到可用的实景图（不是「没有风景」）。
- * 渲染一个空画廊、或者放一张占位图，都会让人以为产品坏了或者图片丢了。
- * 干脆不出现 —— 入口在哪由内容自己决定。
+ * 完整保留每张 Wikimedia Commons 照片的 CC 署名、协议链接与原图入口；
+ * 放大缩略图比例与悬浮景深，灯箱升级为黑曜岩毛玻璃 + 顺滑缩放动画。
  */
 
 import { useCallback, useEffect, useState } from "react";
 
+import { ArrowUpRightIcon, ChevronLeftIcon, ChevronRightIcon, CloseIcon } from "@/components/Icons";
 import { SectionHead } from "@/components/workspace/SectionHead";
 import type { Photo } from "@/lib/schema";
 import { copy } from "@/i18n/copy";
@@ -71,7 +62,6 @@ export function PhotoStrip({ photos }: { photos: Photo[] }) {
       if (e.key === "ArrowLeft") step(-1);
     };
     window.addEventListener("keydown", onKey);
-    // 灯箱打开时锁住背景滚动，否则在手机上滑图会带着整页跑
     const prev = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     return () => {
@@ -87,7 +77,7 @@ export function PhotoStrip({ photos }: { photos: Photo[] }) {
   return (
     <section
       id="sec-photos"
-      className="scroll-mt-12 rounded-lg border border-line bg-card p-3.5 shadow-card"
+      className="scroll-mt-12 rounded-lg border border-line bg-card p-4 shadow-card"
     >
       <SectionHead
         icon="photos"
@@ -95,26 +85,24 @@ export function PhotoStrip({ photos }: { photos: Photo[] }) {
         meta={t("meta", { n: photos.length })}
       />
 
-      <div className="flex snap-x gap-2 overflow-x-auto pb-1">
+      <div className="no-scrollbar flex snap-x gap-2.5 overflow-x-auto pb-1">
         {photos.map((p, i) => (
           <button
             key={p.pageUrl}
             type="button"
             onClick={() => setOpenAt(i)}
             title={`${p.title} · ${p.author ?? t("unattributed")} · ${p.license}`}
-            className="group relative h-[86px] w-[124px] shrink-0 snap-start overflow-hidden rounded-lg border border-line bg-line-soft"
+            className="group relative h-[146px] w-[224px] shrink-0 cursor-pointer snap-start overflow-hidden rounded-lg border border-line bg-obsidian-soft shadow-card transition-all duration-300 hover:border-brand/50 hover:shadow-card-lift sm:h-[108px] sm:w-[164px]"
           >
-            {/* 用原生 img 而不是 next/image：图来自 Commons 的 thumb CDN，
-                导流优化收益很低，而 next/image 要为这个外部域名配 remotePatterns、
-                还要在托管环境跑图片优化，得不偿失 */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={p.thumbUrl}
               alt={t("imgAlt", { title: p.title, license: p.license })}
               loading="lazy"
-              className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+              className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
             />
-            <span className="pointer-events-none absolute inset-x-0 bottom-0 truncate bg-gradient-to-t from-black/55 to-transparent px-1.5 pb-1 text-ann text-white/85">
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-obsidian/70 via-transparent to-transparent" />
+            <span className="pointer-events-none absolute inset-x-0 bottom-0 truncate px-2 pb-1.5 text-left text-ann font-medium text-card/90">
               {p.author ?? p.license}
             </span>
           </button>
@@ -123,70 +111,84 @@ export function PhotoStrip({ photos }: { photos: Photo[] }) {
 
       {current && (
         <div
-          className="fixed inset-0 z-[1200] flex flex-col items-center justify-center bg-black/85 p-4"
+          className="fixed inset-0 z-[1200] flex animate-fade-in flex-col items-center justify-center bg-obsidian/90 p-4 backdrop-blur-md"
           role="dialog"
           aria-modal="true"
           onClick={close}
         >
-          <div className="flex max-h-full w-full max-w-[1100px] flex-col items-center gap-3" onClick={(e) => e.stopPropagation()}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={current.thumbUrl}
-              alt={t("imgAlt", { title: current.title, license: current.license })}
-              className="max-h-[74vh] w-auto max-w-full rounded-lg object-contain shadow-card-lift"
-            />
-            <div className="w-full text-center text-aux text-white/70">
-              <div className="text-white/90">{current.title}</div>
-              <div className="mt-1">
-                {current.author ?? t("unattributed")} ·{" "}
-                {current.licenseUrl ? (
+          <div
+            className="animate-lightbox flex max-h-full w-full max-w-[1120px] flex-col items-center gap-4"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="relative flex w-full items-center justify-center">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={current.thumbUrl}
+                alt={t("imgAlt", { title: current.title, license: current.license })}
+                className="max-h-[72vh] w-auto max-w-full rounded-stage border border-card/15 object-contain shadow-vault"
+              />
+            </div>
+
+            <div className="glass-dark flex w-full max-w-[780px] flex-col items-center gap-3 rounded-stage border border-card/15 px-5 py-4 text-center text-aux text-card/75 sm:flex-row sm:justify-between sm:text-left">
+              <div className="min-w-0">
+                <div className="truncate text-body font-semibold text-card">{current.title}</div>
+                <div className="mt-0.5 flex flex-wrap items-center justify-center gap-x-2 gap-y-0.5 text-ann sm:justify-start">
+                  <span>{current.author ?? t("unattributed")}</span>
+                  <span className="text-card/35">·</span>
+                  {current.licenseUrl ? (
+                    <a
+                      href={current.licenseUrl}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="underline decoration-card/30 hover:text-sage"
+                    >
+                      {current.license}
+                    </a>
+                  ) : (
+                    <span>{current.license}</span>
+                  )}
+                  <span className="text-card/35">·</span>
                   <a
-                    href={current.licenseUrl}
+                    href={current.pageUrl}
                     target="_blank"
                     rel="noreferrer noopener"
-                    className="underline decoration-white/30 hover:text-white"
+                    className="inline-flex items-center gap-0.5 text-sage hover:underline"
                   >
-                    {current.license}
+                    <span>{t("viewOriginal")}</span>
+                    <ArrowUpRightIcon className="size-3" />
                   </a>
-                ) : (
-                  current.license
-                )}{" "}
-                ·{" "}
-                <a
-                  href={current.pageUrl}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  className="underline decoration-white/30 hover:text-white"
-                >
-                  {t("viewOriginal")}
-                </a>
+                </div>
               </div>
-            </div>
-            <div className="flex items-center gap-3">
-              <button
-                type="button"
-                onClick={() => step(-1)}
-                className="rounded-md border border-white/25 px-3 py-1 text-aux text-white/80 hover:bg-white/10"
-              >
-                {t("prev")}
-              </button>
-              <span className="text-aux text-white/50">
-                {(openAt ?? 0) + 1} / {photos.length}
-              </span>
-              <button
-                type="button"
-                onClick={() => step(1)}
-                className="rounded-md border border-white/25 px-3 py-1 text-aux text-white/80 hover:bg-white/10"
-              >
-                {t("next")}
-              </button>
-              <button
-                type="button"
-                onClick={close}
-                className="rounded-md bg-white/15 px-3 py-1 text-aux text-white/90 hover:bg-white/25"
-              >
-                {t("close")}
-              </button>
+
+              <div className="flex shrink-0 items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => step(-1)}
+                  aria-label={t("prev")}
+                  className="inline-flex size-9 cursor-pointer items-center justify-center rounded-full border border-card/20 bg-card/10 text-card transition hover:bg-card/20"
+                >
+                  <ChevronLeftIcon className="size-4" />
+                </button>
+                <span className="min-w-[44px] text-center font-mono text-ann tabular-nums text-card/70">
+                  {(openAt ?? 0) + 1} / {photos.length}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => step(1)}
+                  aria-label={t("next")}
+                  className="inline-flex size-9 cursor-pointer items-center justify-center rounded-full border border-card/20 bg-card/10 text-card transition hover:bg-card/20"
+                >
+                  <ChevronRightIcon className="size-4" />
+                </button>
+                <button
+                  type="button"
+                  onClick={close}
+                  aria-label={t("close")}
+                  className="inline-flex size-9 cursor-pointer items-center justify-center rounded-full bg-blaze text-card transition hover:bg-blaze/90"
+                >
+                  <CloseIcon className="size-4" />
+                </button>
+              </div>
             </div>
           </div>
         </div>

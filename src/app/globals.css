@@ -1,112 +1,80 @@
 @import "tailwindcss";
 
 /*
- * hikeer 设计令牌
- * ================
+ * hikeer 设计令牌 v3.0 · 高山杂志 × 空间精度
+ * ============================================
  *
- * 定位（见 docs/PRD.md §5.7）："一本做得很好看的路书"。
- * 既不做旅游广告（大图 / 渐变），也不做仪表盘（边框网格 / 密集表格）。
+ * 视觉体系融合三层语言：
+ *   1. 编辑排版与精密克制（Mineral Alabaster 暖石纸面 + 高反差衬线标题 + 等宽遥测元信息）
+ *   2. 自然光影与鲜亮户外色（冰川松林绿 + 户外路标橙 Blaze + 植物鼠尾草绿 + 深邃岩黑展台）
+ *   3. 空间感与顺滑微交互（弹性缓动、毛玻璃浮岛、箭头帽按钮、可交互实景展台）
  *
- * 基调取自高原本身：岩灰的文字、雪白的卡片、稀薄的浅色底，
- * 只有一个强调色（高原蓝）用于交互，其余颜色全部让位给数据。
+ * 纪律不变：
+ *   - 语义状态色严格分离填充色与 *-ink 文字色（WCAG AA ≥ 4.5:1）
+ *   - 「无法判断」永不借用开放绿或警示红
+ *   - 所有动效遵循 prefers-reduced-motion: reduce
  */
 @theme {
   --font-sans:
-    ui-sans-serif, system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB",
-    "Microsoft YaHei", sans-serif;
-  /* 数字用等宽：里程 / 爬升 / 海拔要能对齐、能比较 */
-  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
-
-  /*
-   * 展示字体：宋体。
-   *
-   * 首屏那句「循此苦旅，以达繁星。」是这个产品唯一抒情的地方。
-   * 黑体把它读成 banner，宋体才读得像一本路书的扉页 —— 而"路书"
-   * 正是 PRD §5.7 给这个产品的定位。全站只在这一处用。
-   *
-   * 不引中文 webfont：一个字符集的子集动辄几 MB，而这条标题的差异
-   * 只在大字号下才看得出来，不值得用首屏时间换。系统字体按平台降级，
-   * 宋体 / 思源宋体 / SimSun 都是衬线，气质一致。
-   */
+    var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono:
+    var(--font-jbmono), ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
   --font-display:
-    "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", serif;
+    var(--font-editorial), "Songti SC", "Noto Serif SC", "Source Han Serif SC",
+    "STSong", "SimSun", serif;
 
-  /* ── v2.3 设计令牌：高山草甸 ──
-     v2.0 是 slate 中性灰蓝（"很素"），v2.2 试过赭石土林（暖纸 + 陶土红，
-     用户反馈"颜色太沉"）。v2.3 换成草甸绿：纸是带一点绿的米白、字是深墨绿、
-     强调色是松林绿（#2f6b4f），状态色同族。仍是只换值，版式与字号不动。 */
-  --color-paper: #f6f7f2; /* 草甸 · 纸色（米白带一点绿） */
-  --color-card: #ffffff; /* 卡片面 */
-  --color-line: #e2e6da; /* 描边（灰绿） */
-  --color-line-soft: #eef1e7; /* 分隔线 */
+  /* ── 浅色纸面系统（暖石膏纸面 + 洁白卡片 + 矿物细线） ── */
+  --color-paper: #f7f5ef;
+  --color-paper-deep: #efece3;
+  --color-card: #ffffff;
+  --color-line: #e2dfd5;
+  --color-line-soft: #eeece4;
 
-  --color-ink: #16241c; /* 主文字（深墨绿，15.0:1 on paper） */
-  --color-ink-soft: #33453a; /* 正文数据（9.5:1） */
-  --color-ink-faint: #5f7165; /* 说明与标注（4.83:1 on paper） */
+  /* ── 深色展台系统（高山黑曜岩，用于实景展台与强对比交互控件） ── */
+  --color-obsidian: #111915;
+  --color-obsidian-soft: #1b2822;
+  --color-obsidian-line: #2a3a32;
 
-  /* 品牌 / 轨迹主色：松林绿 */
-  --color-brand: #2f6b4f;
-  --color-brand-soft: #e9f2eb;
+  /* ── 文字色阶 ── */
+  --color-ink: #122119;
+  --color-ink-soft: #31443a;
+  --color-ink-faint: #5c6e63;
 
-  /* 警示：琥珀。实心底 + 白字 4.5:1，所以比原设计 #b87718 压深一档 */
-  --color-warn: #a8681a;
-  --color-warn-soft: #fdf3e2;
+  /* ── 品牌主色：冰川松林绿（比旧版更鲜活透亮） ── */
+  --color-brand: #146c4b;
+  --color-brand-bright: #1c8c62;
+  --color-brand-soft: #e4f4ec;
 
-  /* 危险：砖红。只留给「现在就是去不了」 */
-  --color-danger: #b23a2c;
-  --color-danger-soft: #fceceb;
+  /* ── 户外活力强调色：路标橙（Alpine Trail Blaze） ── */
+  --color-blaze: #e85525;
+  --color-blaze-soft: #fff0e9;
+  --color-blaze-ink: #b53a12;
 
-  /* 安全：草甸绿 */
-  --color-ok: #2f7d57;
-  --color-ok-soft: #eaf4ee;
+  /* ── 植物鼠尾草绿（有机自然呼应） ── */
+  --color-sage: #c7d4ae;
+  --color-sage-soft: #eef3e4;
 
-  /* 「可进但有风险」单独一色。它和「需手续」是两件事：
-     前者是自然条件（雨季落石），后者是行政门槛（要办通行证）。
-     用同一种琥珀会让用户分不清该防天气还是该跑手续。 */
-  --color-advisory: #8f6c1c;
-  --color-advisory-soft: #fbf5df;
+  /* ── 语义填充色 ── */
+  --color-ok: #168a5b;
+  --color-ok-soft: #e4f6ee;
 
-  /*
-   * ── 文字专用色（v2.1）──
-   *
-   * 上面那组是**填充色**：色块底、状态点、图表面积。
-   * 它们当文字色用会不达标 —— 实测对比度（白底）：
-   *   warn #d97706 → 3.19、ok #059669 → 3.77、danger #dc2626 → 4.83（勉强）
-   * 而这些颜色恰恰大量用在 11–12px 的小字上（状态标签、可信度），
-   * WCAG AA 对正文要求 4.5:1，小字尤其不能将就。
-   *
-   * 所以文字一律用 *-ink 这一组（同色相、加暗），
-   * 填充/边框继续用上面那组。两者不要混用：
-   *   bg-warn-soft + text-warn-ink   ✅
-   *   bg-warn-soft + text-warn       ❌ 3.07:1
-   */
-  --color-warn-ink: #8a5510; /* on warn-soft 5.6:1 · on white 6.2:1 */
-  --color-ok-ink: #1f6042; /* on ok-soft 6.7:1 · on white 7.5:1 */
-  --color-danger-ink: #8f2b1f; /* on danger-soft 7.2:1 · on white 8.3:1 */
-  --color-advisory-ink: #6b4f10; /* on advisory-soft 7.0:1 · on white 7.6:1 */
+  --color-warn: #d47108;
+  --color-warn-soft: #fef4e2;
 
-  /*
-   * ── 字号阶梯（v2.1）──
-   *
-   * 质检报告实测全站有 21 种字号（9 → 52px），11px 一种就出现 75 次。
-   * 这不是"精细"，是**没有体系**：读者分不清 11 和 11.5 的区别，
-   * 但会感觉到整页"字都在飘"。
-   *
-   * 收敛成 9 个具名档位（对应报告的 7 档语义：标注/辅助/正文/小标题/
-   * 卡片标题/小节/大数字/大标题），档内差 ≥2px 才看得出层次。
-   * 只允许用这 9 个类名，禁止再写 text-[12.5px] 这类任意值。
-   *
-   *   text-ann      11px  标注：单位、图例、角标、证据行
-   *   text-aux      12px  辅助：说明、次要信息、表格头
-   *   text-body     13px  正文·默认：段落、列表、按钮
-   *   text-sub      15px  小标题：分组标题、卡片副标题
-   *   text-h        18px  卡片标题：路线名、区块名（用 h 不用 card：--color-card 已占用同名）
-   *   text-title    24px  小节：页面内区块大标题
-   *   text-kpi      28px  数据：KPI 大数字
-   *   text-display  40px  大标题：页面主标题 / 首屏
-   *
-   * 正文最小 13px（移动端 15px，见下方 media query）。
-   */
+  --color-advisory: #a85b0a;
+  --color-advisory-soft: #fdf2e0;
+
+  --color-danger: #d93829;
+  --color-danger-soft: #feeceb;
+
+  /* ── 语义文字专用色（全部 WCAG AA 4.5:1+） ── */
+  --color-ok-ink: #0f6240;
+  --color-warn-ink: #924b04;
+  --color-advisory-ink: #763e05;
+  --color-danger-ink: #9c2216;
+
+  /* ── 字号阶梯（全站具名令牌） ── */
   --text-ann: 11px;
   --text-ann--line-height: 1.5;
   --text-aux: 12px;
@@ -116,75 +84,66 @@
   --text-sub: 15px;
   --text-sub--line-height: 1.5;
   --text-h: 18px;
-  --text-h--line-height: 1.4;
+  --text-h--line-height: 1.38;
   --text-title: 24px;
-  --text-title--line-height: 1.3;
+  --text-title--line-height: 1.28;
   --text-kpi: 28px;
-  --text-kpi--line-height: 1.15;
+  --text-kpi--line-height: 1.12;
   --text-display: 40px;
-  --text-display--line-height: 1.15;
+  --text-display--line-height: 1.14;
+  --text-hero: clamp(2.5rem, 5.2vw, 4.15rem);
+  --text-hero--line-height: 1.12;
 
-  /* 海拔剖面 */
-  --color-alt: #7c8a7f;
-  --color-alt-fill: #dfe5da;
+  /* ── 海拔剖面 ── */
+  --color-alt: #6e8074;
+  --color-alt-fill: #dce7df;
 
-  /* 规范 §4 指定的卡片阴影 */
-  --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.05);
-  --shadow-card-lift: 0 4px 16px -4px rgb(15 23 42 / 0.1);
+  /* ── 圆角语义档（舞台容器） ── */
+  --radius-stage: 1.5rem;
+
+  /* ── 阴影体系 ── */
+  --shadow-card: 0 1px 2px 0 rgb(18 33 25 / 0.04), 0 4px 12px -4px rgb(18 33 25 / 0.05);
+  --shadow-card-lift: 0 10px 28px -8px rgb(18 33 25 / 0.14), 0 2px 6px -2px rgb(18 33 25 / 0.06);
+  --shadow-float: 0 14px 36px -10px rgb(18 33 25 / 0.16), 0 1px 3px 0 rgb(18 33 25 / 0.06);
+  --shadow-vault: 0 24px 60px -16px rgb(0 0 0 / 0.55), 0 0 0 1px rgb(255 255 255 / 0.08);
+}
+
+:root {
+  --ease-expo: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 html {
-  /* 锚点跳转平滑，chips 切换时不跳动 */
   scroll-behavior: smooth;
-  /*
-   * 双击不缩放：移动端点 chip / 链接时，浏览器会等 300ms 判断是不是双击，
-   * 那 300ms 就是"点了没反应"的体感来源。pinch 缩放不受影响。
-   */
   touch-action: manipulation;
-  /* iOS 横屏时不自动放大字号（否则整页排版会变形） */
   -webkit-text-size-adjust: 100%;
 }
 
-/* 平滑滚动对前庭敏感的人是眩晕源，降级成瞬时跳转 */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
 }
 
-/*
- * ── 刘海屏安全区 ──
- *
- * 为什么不写成 Tailwind 任意值（`pt-[max(0.75rem,env(safe-area-inset-top))]`）：
- * 生成的选择器要把 `.` `(` `,` 全部转义成 `\\.` `\\(` `\\,`，Turbopack 的 CSS
- * 解析器在这类「带转义的任意值」上会吐控制字符（报 `Unexpected token
- * Delim('\u{2}')`），整个 globals.css 编译失败 —— 而 globals.css 挂了就是
- * **全站 500**。这类值一律写成普通 CSS 类，编译期不经过选择器转义。
- *
- * 无层（unlayered）优先级高于 @layer utilities 里的 Tailwind 工具类，
- * 所以用到这几个类的元素上不要再叠 pb-* / pt-*，会覆盖不掉。
- */
+/* ── 刘海屏安全区（普通 CSS 类，避免 Turbopack 转义任意值出错） ── */
 .safe-top {
   padding-top: max(0.75rem, env(safe-area-inset-top));
 }
 .safe-bottom {
   padding-bottom: max(1rem, env(safe-area-inset-bottom));
 }
-/* 工作台底栏更矮，留 6px 起 */
 .safe-bottom-tight {
   padding-bottom: max(0.375rem, env(safe-area-inset-bottom));
 }
-/* 跳转主内容链接浮在顶栏之上时的 top */
 .safe-float-top {
   top: max(1rem, env(safe-area-inset-top));
 }
 
 body {
-  /* 中文正文行高比英文略松一点更好读 */
   line-height: 1.65;
+  text-rendering: optimizeLegibility;
 }
 
-/* 隐藏滚动条但保留滚动能力（chip 行横向滚动用） */
+/* 隐藏滚动条但保留滚动能力 */
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
@@ -193,7 +152,78 @@ body {
   display: none;
 }
 
-/* 详情面板从右侧滑入。纯 CSS，不需要 JS 状态。 */
+/* ────────────────────────  质感与微交互系统  ──────────────────────── */
+
+/* 玻璃浮岛质感（顶栏、浮条、摄影叠加胶囊） */
+.glass-surface {
+  background: color-mix(in srgb, var(--color-card) 82%, transparent);
+  backdrop-filter: blur(18px) saturate(1.35);
+  -webkit-backdrop-filter: blur(18px) saturate(1.35);
+}
+
+.glass-dark {
+  background: color-mix(in srgb, var(--color-obsidian) 68%, transparent);
+  backdrop-filter: blur(16px) saturate(1.4);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+}
+
+/* 微妙的自然柔和光晕（灵感来自 Traced 数据卡片渐变） */
+.aurora-ok {
+  background:
+    radial-gradient(120% 100% at 100% 0%, color-mix(in srgb, var(--color-sage) 42%, transparent), transparent 60%),
+    radial-gradient(90% 90% at 0% 100%, color-mix(in srgb, var(--color-ok-soft) 90%, transparent), transparent 65%),
+    var(--color-card);
+}
+
+.aurora-warn {
+  background:
+    radial-gradient(120% 100% at 100% 0%, color-mix(in srgb, var(--color-warn-soft) 95%, transparent), transparent 62%),
+    radial-gradient(90% 90% at 0% 100%, color-mix(in srgb, var(--color-blaze-soft) 75%, transparent), transparent 65%),
+    var(--color-card);
+}
+
+.aurora-advisory {
+  background:
+    radial-gradient(120% 100% at 100% 0%, color-mix(in srgb, var(--color-advisory-soft) 95%, transparent), transparent 62%),
+    radial-gradient(90% 90% at 0% 100%, color-mix(in srgb, var(--color-sage-soft) 60%, transparent), transparent 65%),
+    var(--color-card);
+}
+
+.aurora-danger {
+  background:
+    radial-gradient(120% 100% at 100% 0%, color-mix(in srgb, var(--color-danger-soft) 95%, transparent), transparent 62%),
+    radial-gradient(90% 90% at 0% 100%, color-mix(in srgb, var(--color-blaze-soft) 55%, transparent), transparent 65%),
+    var(--color-card);
+}
+
+.aurora-neutral {
+  background:
+    radial-gradient(120% 100% at 100% 0%, color-mix(in srgb, var(--color-sage-soft) 70%, transparent), transparent 62%),
+    radial-gradient(90% 90% at 0% 100%, color-mix(in srgb, var(--color-paper-deep) 85%, transparent), transparent 65%),
+    var(--color-card);
+}
+
+/* 按钮内嵌箭头帽平滑位移 */
+.btn-arrow-cap {
+  transition: transform 280ms var(--ease-expo), background-color 220ms ease;
+}
+.group:hover .btn-arrow-cap {
+  transform: translateX(2px);
+}
+
+/* 卡片顺滑悬浮 */
+.card-lift {
+  transition:
+    transform 320ms var(--ease-expo),
+    box-shadow 320ms var(--ease-expo),
+    border-color 220ms ease;
+}
+.card-lift:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card-lift);
+}
+
+/* 详情面板滑入 */
 @keyframes slide-in-right {
   from {
     transform: translateX(24px);
@@ -205,7 +235,7 @@ body {
   }
 }
 .animate-slide-in {
-  animation: slide-in-right 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  animation: slide-in-right 0.24s var(--ease-expo);
 }
 
 @keyframes fade-in {
@@ -217,12 +247,9 @@ body {
   }
 }
 .animate-fade-in {
-  animation: fade-in 0.18s ease-out;
+  animation: fade-in 0.22s ease-out;
 }
 
-/* 卡片展开。用户要求"点开后动态张开"，而不是右侧弹出面板 —— 
-   所以展开的内容在卡片原位生长，视觉上必须有一个"张开"的过程，
-   否则会显得像页面跳变。 */
 @keyframes expand-in {
   from {
     opacity: 0;
@@ -234,27 +261,46 @@ body {
   }
 }
 .animate-expand {
-  animation: expand-in 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  animation: expand-in 0.26s var(--ease-expo);
 }
 
-/* ────────────────────────  首屏入场  ──────────────────────── */
+/* 实景灯箱柔和缩放 */
+@keyframes lightbox-zoom {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.animate-lightbox {
+  animation: lightbox-zoom 0.26s var(--ease-expo);
+}
 
-/*
- * 落地页只做**一次**编排：标题 → 副标题 → 搜索框 → 示例 → 次级动作 → 安全说明，
- * 依次浮起 10px。没有循环动效，没有视差 —— 首屏看完就结束。
- *
- * 为什么要动：空页面上一次出现六块内容，读者的眼睛不知道先落在哪；
- * 0.5 秒的错峰把阅读顺序说清楚了，代价是首帧之后不再有动效。
- *
- * 为什么用 keyframes 而不是 transition：服务端渲染的首帧就要是起点，
- * 否则会先画一遍终态再跳回去。`both` 保证延迟期间停在起点，不会闪。
- *
- * 降级：prefers-reduced-motion 时只保留透明度淡入，去掉位移。
- */
+/* 状态指示呼吸点 */
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+}
+.animate-pulse-soft {
+  animation: pulse-soft 2.6s ease-in-out infinite;
+}
+
+/* ────────────────────────  首屏编排入场  ──────────────────────── */
+
 @keyframes landing-rise {
   from {
     opacity: 0;
-    transform: translateY(10px);
+    transform: translateY(14px);
   }
   to {
     opacity: 1;
@@ -270,22 +316,22 @@ body {
   }
 }
 .landing-rise {
-  animation: landing-rise 0.52s cubic-bezier(0.23, 1, 0.32, 1) both;
+  animation: landing-rise 0.62s var(--ease-expo) both;
 }
 .landing-rise:nth-child(2) {
-  animation-delay: 45ms;
+  animation-delay: 55ms;
 }
 .landing-rise:nth-child(3) {
-  animation-delay: 90ms;
+  animation-delay: 110ms;
 }
 .landing-rise:nth-child(4) {
-  animation-delay: 135ms;
+  animation-delay: 165ms;
 }
 .landing-rise:nth-child(5) {
-  animation-delay: 180ms;
+  animation-delay: 220ms;
 }
 .landing-rise:nth-child(6) {
-  animation-delay: 225ms;
+  animation-delay: 275ms;
 }
 @media (prefers-reduced-motion: reduce) {
   .landing-rise,
@@ -293,40 +339,42 @@ body {
     animation: landing-fade 0.2s ease both;
     animation-delay: 0ms;
   }
+  .card-lift:hover {
+    transform: none;
+  }
+  .animate-pulse-soft {
+    animation: none;
+  }
 }
 
-/* Leaflet 的 tooltip 默认样式太"网页"，压一下让它像地图标注 */
+/* ────────────────────────  Leaflet 地图统一风格  ──────────────────────── */
+
 .hikeer-tip {
-  background: color-mix(in srgb, var(--color-card) 94%, transparent);
-  border: 1px solid var(--color-line);
-  border-radius: 6px;
+  background: color-mix(in srgb, var(--color-obsidian) 92%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-card) 14%, transparent);
+  border-radius: 8px;
   box-shadow: var(--shadow-card-lift);
-  color: var(--color-ink);
+  color: var(--color-card);
   font-size: 11px;
-  padding: 2px 6px;
+  font-weight: 500;
+  padding: 3px 8px;
 }
 .hikeer-tip::before {
   display: none;
 }
-/* Leaflet 容器必须有高度，否则地图不显示 */
 .leaflet-container {
   font-family: var(--font-sans);
-  background: var(--color-paper);
+  background: var(--color-paper-deep);
 }
-
-/*
- * Leaflet 自带样式表一律不跟随我们的令牌：#0078a8 的链接色、#333 的署名文字
- * 会作为"第 N 套色系"漏到页面上（实测一个列表页里 312 个链接是 #0078a8）。
- * 这里把它们压回语义令牌 —— 地图是第三方组件，但它的字色应该是我们的字色。
- */
 .leaflet-container a {
   color: var(--color-brand);
 }
 .leaflet-container .leaflet-control-attribution {
-  background: color-mix(in srgb, var(--color-card) 92%, transparent);
+  background: color-mix(in srgb, var(--color-card) 88%, transparent);
   color: var(--color-ink-faint);
   font-size: var(--text-ann);
-  padding: 0 4px;
+  padding: 1px 6px;
+  border-top-left-radius: 6px;
 }
 .leaflet-container .leaflet-control-attribution a {
   color: var(--color-ink-soft);
@@ -336,24 +384,24 @@ body {
   color: var(--color-brand);
   text-decoration: underline;
 }
+.leaflet-container .leaflet-bar {
+  border: 1px solid var(--color-line) !important;
+  border-radius: 10px !important;
+  overflow: hidden;
+  box-shadow: var(--shadow-card) !important;
+}
 .leaflet-container .leaflet-bar a {
   color: var(--color-ink-soft);
+  background: color-mix(in srgb, var(--color-card) 94%, transparent);
+  transition: background-color 150ms ease, color 150ms ease;
 }
 .leaflet-container .leaflet-bar a:hover {
   background: var(--color-paper);
   color: var(--color-ink);
 }
 
-
 /* ────────────────────────  打印 / 存为 PDF  ──────────────────────── */
 
-/*
- * 用户要"离线 PDF 攻略"。做真 PDF 要引渲染器，而浏览器自带的
- * 打印到 PDF 质量更好、零依赖 —— 所以 /print/[id] 只做纸面排版。
- *
- * 纸面和屏幕的约束是相反的：没有 hover、没有滚动、地图瓦片经常加载不出来。
- * 所以打印页根本不引 Leaflet，改画矢量轨迹图；这里再把装饰性元素去掉。
- */
 @media print {
   @page {
     margin: 14mm 12mm;
@@ -361,7 +409,6 @@ body {
   body {
     background: #fff;
   }
-  /* 折叠全部展开：纸面上点不开 details */
   details {
     display: block;
   }
@@ -375,7 +422,6 @@ body {
     text-decoration: none;
     color: inherit;
   }
-  /* 不要为了塞进一页把内容切在表格中间 */
   section,
   table,
   tr {
@@ -383,18 +429,13 @@ body {
   }
 }
 
-/* 地图上的"当前位置"游标。描边让它从一堆 POI 圆点里跳出来 */
+/* 地图游标 */
 .hikeer-cursor {
-  filter: drop-shadow(0 0 3px rgb(37 99 235 / 0.55));
+  filter: drop-shadow(0 0 5px rgb(232 85 37 / 0.65));
 }
 
 /* ────────────────────────  移动端字号下限  ──────────────────────── */
 
-/*
- * 报告要求「正文不小于 13px，移动端不小于 14px」。
- * 小屏上 13px 的中文在阳光下确实难读，所以窄屏把正文档抬到 14px。
- * 其余档位不动：11px 的标注在手机上仍是标注，抬了会挤乱信息密度。
- */
 @media (max-width: 640px) {
   :root {
     --text-body: 14px;

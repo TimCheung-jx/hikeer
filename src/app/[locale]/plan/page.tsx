@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import { ArrowLeftIcon } from "@/components/Icons";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 
@@ -171,22 +172,22 @@ export default async function PlanPage({
 
   return (
     <Shell routeCount={rows.length} locale={locale}>
-      <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+      <div className="mb-5 flex flex-wrap items-end justify-between gap-3 sm:mb-6 sm:gap-4">
         <div>
-          <h1 className="text-title font-semibold tracking-tight text-ink">
+          <h1 className="font-display text-title font-normal tracking-tight text-ink sm:text-display">
             {t("h1", { months: String(months) })}
           </h1>
-          <p className="mt-1.5 text-body text-ink-faint">{t("intro")}</p>
+          <p className="mt-2 hidden max-w-[740px] text-body text-ink-soft sm:block">{t("intro")}</p>
         </div>
-        <div className="flex items-center gap-1.5">
+        <div className="inline-flex items-center gap-1 rounded-full border border-line bg-card p-1 shadow-card">
           {[6, 12, 24].map((m) => (
             <Link
               key={m}
               href={withLocale(locale, `/plan?months=${m}`)}
-              className={`rounded-full px-3 py-1.5 text-body font-medium transition ${
+              className={`rounded-full px-3.5 py-1.5 text-aux font-semibold transition-all duration-200 ${
                 m === months
-                  ? "bg-ink text-white"
-                  : "border border-line text-ink-soft hover:border-ink-faint/40 hover:text-ink"
+                  ? "bg-obsidian text-card shadow-card"
+                  : "text-ink-soft hover:bg-paper-deep hover:text-ink"
               }`}
             >
               {t("monthsLabel", { months: String(m) })}
@@ -195,24 +196,27 @@ export default async function PlanPage({
         </div>
       </div>
 
-      <div className="mb-3 flex flex-wrap items-center gap-x-5 gap-y-1.5 text-aux text-ink-faint">
+      <div className="mb-4 flex flex-wrap items-center gap-2 text-aux text-ink-soft">
         {(["open", "advisory", "restricted", "blocked", "unknown"] as const).map((k) => (
-          <span key={k} className="inline-flex items-center gap-1.5">
+          <span
+            key={k}
+            className="inline-flex items-center gap-1.5 rounded-full border border-line bg-card px-3 py-1 shadow-card"
+          >
             <span
-              className="inline-block h-2.5 w-2.5 rounded-[2px]"
+              className="inline-block h-2.5 w-2.5 rounded-full"
               style={{ background: VERDICT_HEX[verdictMeta(k, locale).tone] }}
             />
-            {verdictMeta(k, locale).label}
+            <span className="font-medium">{verdictMeta(k, locale).label}</span>
           </span>
         ))}
       </div>
 
-      <div className="overflow-hidden rounded-lg bg-card shadow-card">
+      <div className="overflow-hidden rounded-stage border border-line bg-card shadow-card">
         <div className="overflow-x-auto">
           <div className="min-w-max">
             {/* 月份表头 */}
             <div className="flex border-b border-line bg-card">
-              <div className="sticky left-0 z-20 w-[360px] shrink-0 border-r border-line-soft bg-card px-5 py-2.5 text-ann text-ink-faint">
+              <div className="sticky left-0 z-20 w-[186px] shrink-0 border-r border-line-soft bg-card px-3 py-2.5 text-ann text-ink-faint sm:w-[300px] sm:px-5 lg:w-[360px]">
                 {t("routeColumn")}
               </div>
               <div className="flex items-end px-2 py-2.5">
@@ -239,7 +243,7 @@ export default async function PlanPage({
                 key={route.id}
                 className="flex border-b border-line-soft transition last:border-b-0 hover:bg-paper"
               >
-                <div className="sticky left-0 z-10 w-[360px] shrink-0 border-r border-line-soft bg-inherit px-5 py-2.5">
+                <div className="sticky left-0 z-10 w-[186px] shrink-0 border-r border-line-soft bg-inherit px-3 py-2.5 sm:w-[300px] sm:px-5 lg:w-[360px]">
                   <Link
                     href={withLocale(locale, `/?open=${route.id}`)}
                     className="block truncate text-body font-medium text-ink transition hover:text-brand"
@@ -327,9 +331,10 @@ function Shell({
         actions={
           <Link
             href={withLocale(locale, "/?browse=1")}
-            className="text-body font-medium text-brand transition hover:underline"
+            className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full border border-line bg-card px-2.5 py-1 text-ann font-semibold text-ink-soft shadow-card transition hover:border-brand/40 hover:bg-brand-soft hover:text-brand sm:gap-1.5 sm:px-3.5 sm:py-1.5 sm:text-aux"
           >
-            {t("backToRoutes")}
+            <ArrowLeftIcon className="size-3 sm:size-3.5" />
+            <span>{t("backToRoutes").replace(/^←\s*/, "")}</span>
           </Link>
         }
       />

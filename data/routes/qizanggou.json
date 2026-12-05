@@ -3074,5 +3074,15 @@
       "source": "Copernicus DEM via Open-Meteo（地形高程，不含植被与建筑）"
     }
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "Min Mountains with Mount Xuebaoding",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Min_Mountains_with_Mount_Xuebaoding.jpg/1920px-Min_Mountains_with_Mount_Xuebaoding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Min_Mountains_with_Mount_Xuebaoding.jpg",
+      "author": "Solarwindsj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-12-05"
+    }
+  ]
 }

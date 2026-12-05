@@ -3241,5 +3241,24 @@
       "source": "Copernicus DEM via Open-Meteo（地形高程，不含植被与建筑）"
     }
   },
-  "photos": []
+  "photos": [
+    {
+      "title": "毕棚沟",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/%E6%AF%95%E6%A3%9A%E6%B2%9F.jpg/1920px-%E6%AF%95%E6%A3%9A%E6%B2%9F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%E6%AF%95%E6%A3%9A%E6%B2%9F.jpg",
+      "author": "geoff leng",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-12-05"
+    },
+    {
+      "title": "四姑娘山景区 Mount Siguniang Scenic Area 03",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/%E5%9B%9B%E5%A7%91%E5%A8%98%E5%B1%B1%E6%99%AF%E5%8C%BA_Mount_Siguniang_Scenic_Area_03.jpg/1920px-%E5%9B%9B%E5%A7%91%E5%A8%98%E5%B1%B1%E6%99%AF%E5%8C%BA_Mount_Siguniang_Scenic_Area_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%A7%91%E5%A8%98%E5%B1%B1%E6%99%AF%E5%8C%BA_Mount_Siguniang_Scenic_Area_03.jpg",
+      "author": "George N",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "fetchedAt": "2026-12-05"
+    }
+  ]
 }

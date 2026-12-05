@@ -4,6 +4,13 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 
 import { DayItinerary } from "@/components/DayItinerary";
+import {
+  CalendarIcon,
+  ChevronRightIcon,
+  DownloadIcon,
+  PrinterIcon,
+  SearchIcon,
+} from "@/components/Icons";
 import { WeatherPanel } from "@/components/WeatherPanel";
 import type { WeatherDay, WeatherSource } from "@/components/WeatherStrip";
 import { Logo } from "@/components/Logo";
@@ -273,74 +280,82 @@ export function Workspace({
        */
     <div className="flex min-h-screen flex-col bg-paper xl:h-screen xl:overflow-hidden">
       {/* ─────────── 全局顶栏（规范 §2） ─────────── */}
-      <header className="shrink-0 border-b border-line bg-card">
-        {/*
-          窄屏这一条会换行：屏宽 390 时 Logo + 出发日 + 判定 已经占满一行，
-          「导出 GPX / 打印 PDF」落到第二行右侧。搜索框在 sm 以下隐藏 ——
-          手机上换一条线用返回列表，比在顶栏里挤一个输入框更顺手。
-        */}
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 px-3 py-2 sm:px-5 sm:py-2.5">
+      <header className="glass-surface shrink-0 border-b border-line/80">
+        <div className="flex flex-wrap items-center gap-x-2.5 gap-y-2 px-3 py-2 sm:px-5 sm:py-2.5 xl:flex-nowrap">
           <Logo size="sm" />
 
-          <span className="hidden shrink-0 truncate text-body text-ink-faint lg:inline">
-            {regionGroupLabel(route.location.regionGroup, locale)} · {route.name}
+          <span className="hidden shrink-0 items-center gap-1.5 rounded-full border border-line bg-paper px-2.5 py-0.5 text-aux font-medium text-ink-soft lg:inline-flex">
+            <span className="text-brand">{regionGroupLabel(route.location.regionGroup, locale)}</span>
+            <span className="text-ink-faint/40">·</span>
+            <span className="max-w-[170px] truncate text-ink">{route.name}</span>
           </span>
 
-          <form action={href("/")} method="get" className="hidden min-w-0 flex-1 sm:block sm:ml-2">
+          <form action={href("/")} method="get" className="relative hidden min-w-0 flex-1 sm:ml-1 sm:block">
+            <span
+              className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-faint"
+              aria-hidden
+            >
+              <SearchIcon className="size-3.5" />
+            </span>
             <input
               type="search"
               name="q"
               placeholder={t("searchPlaceholder")}
               aria-label={t("searchAria")}
-              className="w-full max-w-[320px] rounded-md border border-line bg-paper px-3 py-1.5 text-body text-ink placeholder:text-ink-faint focus:border-brand focus:bg-card focus:outline-none"
+              className="w-full max-w-[230px] rounded-full border border-line bg-paper py-1.5 pl-8 pr-3 text-body text-ink placeholder:text-ink-faint transition focus:border-brand/50 focus:bg-card focus:outline-none focus:ring-2 focus:ring-brand/12"
             />
           </form>
 
           <form
             action={href(`/route/${route.id}`)}
             method="get"
-            className="flex shrink-0 items-center gap-1.5"
+            className="order-3 flex w-full shrink-0 items-center gap-1.5 sm:order-none sm:w-auto"
           >
-            <label className="flex items-center gap-1.5 text-aux text-ink-faint">
-              {t("startDate")}
+            <label className="flex flex-1 items-center gap-1.5 text-aux font-medium text-ink-soft sm:flex-none">
+              <CalendarIcon className="size-3.5 shrink-0 text-brand" />
+              <span className="hidden sm:inline">{t("startDate")}</span>
               <input
                 type="date"
                 name="start"
                 defaultValue={startISO ?? ""}
-                className="rounded-md border border-line bg-paper px-2 py-1.5 font-mono text-aux tabular-nums text-ink focus:border-brand focus:bg-card focus:outline-none"
+                className="w-full rounded-full border border-line bg-paper px-2.5 py-1 font-mono text-aux tabular-nums text-ink transition focus:border-brand/50 focus:bg-card focus:outline-none focus:ring-2 focus:ring-brand/12 sm:w-auto"
               />
             </label>
             <button
               type="submit"
-              className="rounded-md bg-ink px-2.5 py-1.5 text-aux font-medium text-white transition hover:bg-ink/90"
+              className="shrink-0 cursor-pointer rounded-full bg-obsidian px-3.5 py-1.5 text-aux font-semibold text-card shadow-card transition hover:bg-brand active:scale-[0.98]"
             >
               {t("judge")}
             </button>
           </form>
 
           <div className="ml-auto flex shrink-0 items-center gap-1.5">
-            <Link
-              href={href(`/route/${route.id}`)}
-              className="hidden text-aux text-ink-faint transition hover:text-ink xl:inline"
-            >
-              {t("clearStart")}
-            </Link>
+            {startISO && (
+              <Link
+                href={href(`/route/${route.id}`)}
+                className="hidden rounded-full px-2 py-1 text-aux text-ink-faint transition hover:bg-paper-deep hover:text-ink xl:inline"
+              >
+                {t("clearStart")}
+              </Link>
+            )}
             <a
               href={`/api/routes/${route.id}/gpx`}
-              className="rounded-md border border-line px-2.5 py-1.5 text-aux font-medium text-ink-soft transition hover:border-brand/40 hover:text-brand"
+              aria-label={t("exportGpx")}
+              title={t("exportGpx")}
+              className="inline-flex size-8 items-center justify-center rounded-full border border-line bg-card text-aux font-medium text-ink-soft shadow-card transition hover:border-brand/40 hover:bg-brand-soft hover:text-brand sm:h-auto sm:w-auto sm:gap-1.5 sm:px-3 sm:py-1.5"
             >
-              {t("exportGpx")}
+              <DownloadIcon className="size-3.5" />
+              <span className="hidden sm:inline">{t("exportGpx")}</span>
             </a>
             <Link
               href={href(`/print/${route.id}${startISO ? `?start=${startISO}` : ""}`)}
-              className="rounded-md border border-line px-2.5 py-1.5 text-aux font-medium text-ink-soft transition hover:border-brand/40 hover:text-brand"
+              aria-label={t("printPdf")}
+              title={t("printPdf")}
+              className="inline-flex size-8 items-center justify-center rounded-full border border-line bg-card text-aux font-medium text-ink-soft shadow-card transition hover:border-brand/40 hover:bg-brand-soft hover:text-brand sm:h-auto sm:w-auto sm:gap-1.5 sm:px-3 sm:py-1.5"
             >
-              {t("printPdf")}
+              <PrinterIcon className="size-3.5" />
+              <span className="hidden sm:inline">{t("printPdf")}</span>
             </Link>
-            {/*
-              工作台是独立页面壳（不属于 SiteHeader），所以语言切换要在这里再放一次。
-              否则从搜索结果直接落到某条路线的人找不到切语言的地方。
-            */}
             <LocaleSwitch />
           </div>
         </div>
@@ -729,12 +744,12 @@ function PaneIndex({ items }: { items: { id: string; label: string }[] }) {
   }, [items]);
 
   return (
-    <div ref={stickyRef} className="sticky top-0 z-10 border-b border-line-soft bg-paper/95 px-3 py-1.5 backdrop-blur">
+    <div ref={stickyRef} className="glass-surface sticky top-0 z-10 border-b border-line/80 px-3 py-2">
       <div className="relative">
       <nav
         ref={navRef}
         aria-label={t("paneIndexAria")}
-        className="flex gap-0.5 overflow-x-auto pr-6 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="flex gap-1 overflow-x-auto pr-7 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {items.map((it) => {
           const on = active === it.id;
@@ -744,9 +759,9 @@ function PaneIndex({ items }: { items: { id: string; label: string }[] }) {
               type="button"
               onClick={() => jumpTo(it.id)}
               aria-current={on ? "true" : undefined}
-              className={`shrink-0 rounded-full px-1.5 py-1 text-ann transition ${
+              className={`shrink-0 cursor-pointer rounded-full px-2.5 py-1 text-ann font-medium transition-all duration-200 ${
                 on
-                  ? "bg-ink font-medium text-white"
+                  ? "bg-obsidian text-card shadow-card"
                   : "text-ink-faint hover:bg-card hover:text-ink"
               }`}
             >
@@ -758,11 +773,9 @@ function PaneIndex({ items }: { items: { id: string; label: string }[] }) {
       {overflowing && (
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-y-0 right-0 flex w-10 items-center justify-end bg-gradient-to-l from-paper to-transparent pr-0.5 text-ink-faint"
+          className="pointer-events-none absolute inset-y-0 right-0 flex w-10 items-center justify-end bg-gradient-to-l from-paper to-transparent pr-1 text-ink-faint"
         >
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-            <path d="m9 18 6-6-6-6" />
-          </svg>
+          <ChevronRightIcon className="size-3.5" />
         </div>
       )}
       </div>

@@ -262,20 +262,27 @@ export default async function ComparePage({
 
   return (
     <Shell locale={locale}>
-      <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+      <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h1 className="text-title font-semibold tracking-tight text-ink">
+          <h1 className="font-display text-display font-normal tracking-tight text-ink">
             {t("title", { n: routes.length })}
           </h1>
-          <p className="mt-1 text-body text-ink-faint">
+          <p className="mt-2 text-body">
             {unknownCount === 0 ? (
-              <span className="text-ok-ink">{t("allVerified")}</span>
+              <span className="inline-flex items-center rounded-full border border-ok/25 bg-ok-soft px-3 py-0.5 text-aux font-semibold text-ok-ink">
+                {t("allVerified")}
+              </span>
             ) : (
-              <span className="text-warn-ink">{t("unknownWarn", { n: unknownCount })}</span>
+              <span className="inline-flex items-center rounded-full border border-warn/25 bg-warn-soft px-3 py-0.5 text-aux font-semibold text-warn-ink">
+                {t("unknownWarn", { n: unknownCount })}
+              </span>
             )}
           </p>
         </div>
-        <Link href={withLocale(locale, "/")} className="text-body text-brand hover:underline">
+        <Link
+          href={withLocale(locale, "/?browse=1")}
+          className="rounded-full border border-line bg-card px-4 py-1.5 text-aux font-semibold text-ink-soft shadow-card transition hover:border-brand/40 hover:bg-brand-soft hover:text-brand"
+        >
           {t("backList")}
         </Link>
       </div>

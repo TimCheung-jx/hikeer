@@ -4,6 +4,7 @@ import type { Availability, RecommendedWindow } from "@/lib/availability";
 import { OPEN_ENDED_TRUST_DAYS, daysSinceVerification, verdictMeta } from "@/lib/availability";
 import { UNKNOWN, km } from "@/lib/display";
 import { SourceList } from "@/components/SourceList";
+import { VerdictIcon } from "@/components/Icons";
 import { PaneIcon, SectionHead } from "@/components/workspace/SectionHead";
 import type { Route } from "@/lib/schema";
 import { copy, pickCopy } from "@/i18n/copy";
@@ -292,21 +293,22 @@ export function VerdictCard({
     return (
       <section
         id="sec-verdict"
-        className="scroll-mt-12 rounded-lg border border-line bg-card p-3.5 shadow-card"
+        className="aurora-neutral scroll-mt-12 rounded-lg border border-line p-4 shadow-card"
       >
         <div className="flex flex-wrap items-center gap-2">
-          <span className="inline-flex items-center gap-1 rounded-full bg-paper px-2 py-0.5 text-ann font-semibold text-ink-faint">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-card/85 px-2.5 py-0.5 text-ann font-semibold text-ink-soft">
+            <span className="h-1.5 w-1.5 rounded-full bg-blaze" aria-hidden />
             {t("noDate")}
           </span>
           {bestMonths.length > 0 && (
-            <span className="ml-auto text-ann text-ink-faint">
+            <span className="ml-auto rounded-full bg-ok-soft px-2.5 py-0.5 text-ann font-medium text-ok-ink">
               {t("bestMonths", { months: monthsLabel(bestMonths, locale) })}
             </span>
           )}
         </div>
-        <p className="mt-1.5 text-body text-ink-soft">{t("noDateHint")}</p>
+        <p className="mt-2 text-body text-ink-soft">{t("noDateHint")}</p>
         {bestMonths.length > 0 && (
-          <div className="mt-2 flex flex-wrap items-center gap-1.5">
+          <div className="mt-3 flex flex-wrap items-center gap-1.5">
             {bestMonths.map((m) => {
               const year = new Date().getFullYear();
               const iso = `${year}-${String(m).padStart(2, "0")}-01`;
@@ -314,7 +316,7 @@ export function VerdictCard({
                 <Link
                   key={m}
                   href={withLocale(locale, `/route/${route.id}?start=${iso}`)}
-                  className="rounded-md border border-line px-2 py-1 text-ann text-ink-soft transition hover:border-brand/40 hover:bg-brand-soft hover:text-brand"
+                  className="rounded-full border border-line bg-card px-3 py-1 text-ann font-medium text-ink-soft shadow-card transition hover:-translate-y-0.5 hover:border-brand/40 hover:bg-brand hover:text-card"
                   title={t("monthChipTitle", {
                     year,
                     m,
@@ -335,101 +337,82 @@ export function VerdictCard({
   const tone =
     v === "blocked"
       ? {
-          rail: "border-l-danger",
-          pill: "bg-danger-soft text-danger-ink",
-          icon: "⚠",
-          text: "text-danger-ink",
+          surface: "aurora-danger border-danger/25",
+          pill: "border-danger/25 bg-danger-soft text-danger-ink",
+          iconTone: "danger" as const,
         }
       : v === "restricted"
         ? {
-            rail: "border-l-warn",
-            pill: "bg-warn-soft text-warn-ink",
-            icon: "▣",
-            text: "text-warn-ink",
+            surface: "aurora-advisory border-advisory/25",
+            pill: "border-advisory/25 bg-advisory-soft text-advisory-ink",
+            iconTone: "restricted" as const,
           }
         : v === "advisory"
           ? {
-              /*
-                 advisory = 能进，但有明确风险（封山季、封冻湖面、营地停业）。
-                 QA 报告说得对：以前它和「完全能进」共用绿色 → ✓ + 绿边，
-                 「有风险」三个字被绿底吃掉了。改成琥珀色 + 感叹号，和
-                restricted 用图标区分。
-              */
-              rail: "border-l-warn",
-              pill: "bg-warn-soft text-warn-ink",
-              icon: "!",
-              text: "text-warn-ink",
+              surface: "aurora-warn border-warn/25",
+              pill: "border-warn/25 bg-warn-soft text-warn-ink",
+              iconTone: "advisory" as const,
             }
-        : v === "unknown"
-          ? {
-              rail: "border-l-line",
-              pill: "bg-paper text-ink-faint",
-              icon: "?",
-              text: "text-ink-faint",
-            }
-          : {
-              rail: "border-l-ok",
-              pill: "bg-ok-soft text-ok-ink",
-              icon: "✓",
-              text: "text-ok-ink",
-            };
+          : v === "unknown"
+            ? {
+                surface: "aurora-neutral border-dashed border-line",
+                pill: "border-line bg-paper text-ink-faint",
+                iconTone: "unknown" as const,
+              }
+            : {
+                surface: "aurora-ok border-ok/25",
+                pill: "border-ok/25 bg-ok-soft text-ok-ink",
+                iconTone: "ok" as const,
+              };
 
   return (
     <section
       id="sec-verdict"
-      className={`scroll-mt-12 rounded-lg border border-l-2 border-line bg-card p-3.5 shadow-card ${tone.rail}`}
+      className={`scroll-mt-12 rounded-lg border p-4 shadow-card ${tone.surface}`}
     >
       <div className="flex flex-wrap items-center gap-2">
         <span
-          className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-ann font-semibold ${tone.pill}`}
+          className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-ann font-semibold ${tone.pill}`}
         >
-          <span aria-hidden>{tone.icon}</span>
+          <VerdictIcon tone={tone.iconTone} className="size-3.5" />
           {verdictMeta(v, locale).label}
         </span>
         {startISO && (
-          <span className="ml-auto text-ann text-ink-faint">
+          <span className="ml-auto rounded-full bg-card/75 px-2.5 py-0.5 font-mono text-ann tabular-nums text-ink-soft">
             {t("startRange", { start: startISO, n: daysNeeded })}
           </span>
         )}
       </div>
 
-      <p className="mt-1.5 text-sub font-medium leading-snug text-ink">{availability.headline}</p>
+      <p className="mt-2 text-h font-semibold leading-snug tracking-tight text-ink">
+        {availability.headline}
+      </p>
 
-      {/*
-        只显示第一条理由。旧版把 reasons[0] 完整铺开（line-clamp-3），
-        而 headlines 通常已经把结论说完 —— 第一条理由只是给"为什么"。
-      */}
       {availability.reasons.length > 0 && (
-        <p className="mt-1 text-body leading-snug text-ink-soft">{availability.reasons[0]}</p>
+        <p className="mt-1.5 text-body leading-relaxed text-ink-soft">{availability.reasons[0]}</p>
       )}
 
-      {/*
-        逐日判定有 60 天上限（availabilityFor 内部 clamp）。
-        旧版横幅仍写用户传入的全程天数，等于说"判了 150 天"其实只看了 60 天。
-        这里把上限如实说出来，并指路"分段判断"。
-      */}
       {requestedDays !== undefined && requestedDays > availability.days && (
-        <p className="mt-1.5 rounded-md bg-paper px-2 py-1.5 text-ann leading-snug text-ink-faint">
+        <p className="mt-2 rounded-md border border-line/70 bg-card/70 px-2.5 py-1.5 text-ann leading-snug text-ink-faint">
           {t("cappedRange", { covered: availability.days, requested: requestedDays })}
         </p>
       )}
 
-      {/* 建议窗口 = 可点的 chip，点一下就是把出发日改到那天 */}
       {(windows.length > 0 || bestMonths.length > 0) && (
-        <div className="mt-2 flex flex-wrap items-center gap-1.5">
+        <div className="mt-3 flex flex-wrap items-center gap-1.5">
           {windows.map((w) => (
             <Link
               key={w.start}
               href={withLocale(locale, `/route/${route.id}?start=${w.start}`)}
-              className="rounded-md border border-line px-2 py-1 text-ann transition hover:border-brand/40 hover:bg-brand-soft"
+              className="rounded-full border border-line bg-card/85 px-2.5 py-1 text-ann shadow-card transition hover:-translate-y-0.5 hover:border-brand/40 hover:bg-brand-soft"
               title={t("windowChipTitle", { date: w.start })}
             >
-              <span className="font-mono tabular-nums text-ink">
+              <span className="font-mono font-semibold tabular-nums text-ink">
                 {w.start.slice(5).replace("-", "/")} – {w.end.slice(5).replace("-", "/")}
               </span>
               <span className="ml-1 text-ink-faint">{t("windowDays", { n: w.days })}</span>
               <span
-                className={`ml-1 ${
+                className={`ml-1 font-medium ${
                   w.verdict === "open" || w.verdict === "advisory"
                     ? "text-ok-ink"
                     : "text-warn-ink"
@@ -440,7 +423,7 @@ export function VerdictCard({
             </Link>
           ))}
           {bestMonths.length > 0 && (
-            <span className="rounded-md bg-ok-soft px-2 py-1 text-ann font-medium text-ok-ink">
+            <span className="rounded-full border border-ok/20 bg-ok-soft px-2.5 py-1 text-ann font-semibold text-ok-ink">
               {t("bestMonths", { months: monthsLabel(bestMonths, locale) })}
             </span>
           )}
@@ -613,20 +596,20 @@ export function StatsCard({ route, locale }: { route: Route; locale: Locale }) {
             </div>
 
             {c.meter !== null && c.meter !== undefined && (
-              <div className="mt-1.5 h-1 overflow-hidden rounded-full bg-line-soft">
+              <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-paper-deep">
                 <div
-                  className={`h-full rounded-full ${c.meterTone}`}
-                  style={{ width: `${Math.max(2, Math.min(100, c.meter))}%` }}
+                  className={`h-full rounded-full transition-all duration-300 ${c.meterTone}`}
+                  style={{ width: `${Math.max(4, Math.min(100, c.meter))}%` }}
                 />
               </div>
             )}
 
             {c.ticks && (
-              <div className="mt-1.5 flex gap-1">
+              <div className="mt-2 flex gap-1">
                 {Array.from({ length: Math.max(c.ticks.total, 4) }, (_, k) => (
                   <span
                     key={k}
-                    className={`h-1 flex-1 rounded-full ${k < c.ticks!.lit ? "bg-brand/70" : "bg-line-soft"}`}
+                    className={`h-1.5 flex-1 rounded-full ${k < c.ticks!.lit ? "bg-brand" : "bg-paper-deep"}`}
                   />
                 ))}
               </div>
@@ -680,19 +663,19 @@ export function SeasonCard({ route, locale }: { route: Route; locale: Locale }) 
         }
       />
 
-      <div className="flex gap-1">
+      <div className="flex gap-1.5">
         {months.map((m) => {
           const tone = best.has(m)
-            ? "border-ok/30 bg-ok-soft text-ok-ink"
+            ? "border-ok/35 bg-ok-soft font-semibold text-ok-ink"
             : ok.has(m)
-              ? "border-warn/30 bg-warn-soft text-warn-ink"
+              ? "border-warn/35 bg-warn-soft font-medium text-warn-ink"
               : closed.has(m)
                 ? "border-line bg-paper text-ink-faint"
                 : "border-dashed border-line bg-card text-ink-faint";
           return (
             <div
               key={m}
-              className={`flex-1 rounded-md border py-1.5 text-center font-mono text-ann tabular-nums ${tone}`}
+              className={`flex-1 rounded-md border py-2 text-center font-mono text-ann tabular-nums transition-transform duration-150 hover:-translate-y-0.5 ${tone}`}
               title={
                 best.has(m)
                   ? t("monthTitleBest", { m, month: monthName(m, locale) })

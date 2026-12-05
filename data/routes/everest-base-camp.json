@@ -2761,17 +2761,8 @@
   },
   "photos": [
     {
-      "title": "Everest Base Camp Trek banne",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Everest_Base_Camp_Trek_banne.jpg/1280px-Everest_Base_Camp_Trek_banne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pageUrl": "https://commons.wikimedia.org/wiki/File:Everest_Base_Camp_Trek_banne.jpg",
-      "author": "Kyle Taylor https://www.flickr.com/photos/kyletaylor/",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "fetchedAt": "2026-11-22"
-    },
-    {
       "title": "View of Everest Base Camp Trek",
-      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/View_of_Everest_Base_Camp_Trek.jpg/1280px-View_of_Everest_Base_Camp_Trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/View_of_Everest_Base_Camp_Trek.jpg/1920px-View_of_Everest_Base_Camp_Trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "pageUrl": "https://commons.wikimedia.org/wiki/File:View_of_Everest_Base_Camp_Trek.jpg",
       "author": "Parashu98512",
       "license": "CC BY-SA 4.0",
@@ -2803,6 +2794,15 @@
       "author": "Trekking Planner Nepal",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fetchedAt": "2026-11-22"
+    },
+    {
+      "title": "Everest Base Camp Trek banne",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Everest_Base_Camp_Trek_banne.jpg/1280px-Everest_Base_Camp_Trek_banne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Everest_Base_Camp_Trek_banne.jpg",
+      "author": "Kyle Taylor https://www.flickr.com/photos/kyletaylor/",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "fetchedAt": "2026-11-22"
     }
   ]

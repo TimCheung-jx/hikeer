@@ -2,57 +2,55 @@
  * 语义色板（JS 侧）
  * ================
  *
- * 为什么需要这个文件：颜色本来只该写在 `globals.css` 的 `@theme` 里，
- * 用 `bg-* / text-* / border-*` 类使用。但有三类地方**拿不到 Tailwind 类**：
- *
- *   1. SVG / Canvas 的 `fill` `stroke` `stop-color`
- *   2. Leaflet 的 polyline / circleMarker 参数（JS 配置，不是 DOM 样式）
- *   3. 打印样式表里的内联样式（`@media print` 覆盖不了 JS 计算的颜色）
- *
- * 这些地方以前各自写裸 hex，于是全站出现了两套色系（旧的暖绿 `#3f9142`、
- * 旧黄 `#e0b64a` 和新的 slate/emerald 并存）。现在**所有 JS 侧颜色只允许
- * 从这里取**，值必须与 `globals.css` 的 `@theme` 一一对应。
- *
- * 约定：
- *   · 填充 / 边框 / 图形面积 → 用基色（obj 里的 `brand` `ok` `warn` …）
- *   · 文字 → 用 `*-ink` 那组（对比度达标，见 globals.css 注释）
- *   · 需要透明度时用 `withAlpha()`，不要手写 `#rrggbbaa` 或 `rgba()`
- *
- * CI 会 grep `src/` 与 `scripts/` 里的裸 `#hex`，只放行本文件与 globals.css。
+ * 与 `globals.css` 的 `@theme` 一一对应，供 SVG / Canvas / Leaflet / Print 使用。
+ * CI（`pnpm check:tokens`）保证 `src/` 中所有裸 `#hex` 只存在于本文件与 globals.css。
  */
 
 /** 与 globals.css `@theme` 中的 `--color-*` 完全一致的基色 */
 export const palette = {
-  paper: "#f6f7f2",
+  paper: "#f7f5ef",
+  paperDeep: "#efece3",
   card: "#ffffff",
-  line: "#e2e6da",
-  lineSoft: "#eef1e7",
+  line: "#e2dfd5",
+  lineSoft: "#eeece4",
 
-  ink: "#16241c",
-  inkSoft: "#33453a",
-  inkFaint: "#5f7165",
+  obsidian: "#111915",
+  obsidianSoft: "#1b2822",
+  obsidianLine: "#2a3a32",
 
-  brand: "#2f6b4f",
-  brandSoft: "#e9f2eb",
+  ink: "#122119",
+  inkSoft: "#31443a",
+  inkFaint: "#5c6e63",
 
-  warn: "#a8681a",
-  warnInk: "#8a5510",
-  warnSoft: "#fdf3e2",
+  brand: "#146c4b",
+  brandBright: "#1c8c62",
+  brandSoft: "#e4f4ec",
 
-  danger: "#b23a2c",
-  dangerInk: "#8f2b1f",
-  dangerSoft: "#fceceb",
+  blaze: "#e85525",
+  blazeSoft: "#fff0e9",
+  blazeInk: "#b53a12",
 
-  ok: "#2f7d57",
-  okInk: "#1f6042",
-  okSoft: "#eaf4ee",
+  sage: "#c7d4ae",
+  sageSoft: "#eef3e4",
 
-  advisory: "#8f6c1c",
-  advisoryInk: "#6b4f10",
-  advisorySoft: "#fbf5df",
+  warn: "#d47108",
+  warnInk: "#924b04",
+  warnSoft: "#fef4e2",
 
-  alt: "#7c8a7f",
-  altFill: "#dfe5da",
+  danger: "#d93829",
+  dangerInk: "#9c2216",
+  dangerSoft: "#feeceb",
+
+  ok: "#168a5b",
+  okInk: "#0f6240",
+  okSoft: "#e4f6ee",
+
+  advisory: "#a85b0a",
+  advisoryInk: "#763e05",
+  advisorySoft: "#fdf2e0",
+
+  alt: "#6e8074",
+  altFill: "#dce7df",
 } as const;
 
 /**
@@ -67,47 +65,31 @@ export function withAlpha(hex: string, alpha: number): string {
   return `rgb(${r} ${g} ${b} / ${alpha})`;
 }
 
-/**
- * 难度 1–5 的色阶：绿 → 黄绿 → 琥珀 → 橙 → 红。
- *
- * 全部取深色档（而非 `ok` / `warn` 那种填充色），因为难度点在 UI 里
- * 既是圆点又出现在文字旁边，同一套值两处都能用，不用记两套映射。
- * 中性灰用于「难度未核实」—— 未知不占用任何"危险"色相。
- */
+/** 难度 1–5 的色阶：绿 → 苔绿 → 琥珀 → 路标橙 → 红 */
 export const difficultyScale = [
   palette.okInk, // 1 轻松
-  "#4d7c0f", // 2 较轻松  lime-700
+  "#4a7c18", // 2 较轻松
   palette.warnInk, // 3 中等
-  "#c2410c", // 4 偏难    orange-700
+  palette.blazeInk, // 4 偏难
   palette.dangerInk, // 5 很难
 ] as const;
 
-/** 可信度三档 —— 与难度色阶同一套语义：高=绿、中=琥珀、低=红 */
+/** 可信度三档 —— 高=绿、中=琥珀、低=红 */
 export const confidenceScale = {
   high: palette.okInk,
   medium: palette.warnInk,
   low: palette.dangerInk,
 } as const;
 
-/**
- * 坡度四档色带。
- *
- * 报告指出地图图例只有 4 档、色带却有 6 色 —— 图例和色带必须同一套。
- * 这里就是唯一来源：剖面坡度带、地图色带、图例三处都引用它。
- * 阈值（°）写在 `src/lib/trackmath.ts` 的 SLOPE_BANDS，颜色写这里，
- * 避免"改颜色时漏改图例"。
- */
+/** 坡度四档色带（剖面、地图、图例三处唯一来源） */
 export const slopeColors = {
-  flat: "#9aa79b", // 灰绿  ≤8°
+  flat: "#8d9e92", // 平缓 ≤8°
   gentle: palette.ok, // 8–15°
   steep: palette.warn, // 15–25°
   verySteep: palette.danger, // >25°
 } as const;
 
-/**
- * 具体来源的署名色（地图路线、点位、起终点）。
- * 这些颜色表达"这是什么"，不表达"好坏"，所以不和状态色复用。
- */
+/** 地图路线、点位、起终点配色 */
 export const mapColors = {
   route: palette.brand,
   routeHalo: palette.card,
@@ -117,16 +99,20 @@ export const mapColors = {
   pass: palette.warn,
   camp: palette.advisory,
   other: palette.inkFaint,
-  cursor: palette.brand,
+  cursor: palette.blaze,
 } as const;
 
-/**
- * 打印色板。
- *
- * 屏幕上可以靠底色区分层级，纸上只有油墨：纸色一律白，靠 1px 线与
- * 灰阶分层。**不要**把屏幕色板直接拿去打印 —— `paper` 的 #f6f7f2
- * 印出来是一块脏灰，`warnSoft` 更是一整片色块。
- */
+/** 展台环境光色板（按路线气质自适应切换，灵感源自 The Vault） */
+export const vaultGlows = {
+  alpine: "#26a674",
+  glacier: "#2b8cc4",
+  amber: "#e87e25",
+  blaze: "#e85525",
+  cedar: "#6ea14e",
+  crimson: "#d94638",
+} as const;
+
+/** 打印色板（纸面纯白底 + 高对比油墨） */
 export const printPalette = {
   ink: "#111827",
   inkSoft: "#374151",
@@ -134,8 +120,8 @@ export const printPalette = {
   line: "#d1d5db",
   lineSoft: "#e5e7eb",
   paper: "#ffffff",
-  brand: "#245c43",
-  brandSoft: "#e2efe7",
-  danger: "#8f2b1f",
-  warn: "#7d4d0e",
+  brand: "#146c4b",
+  brandSoft: "#e4f4ec",
+  danger: "#9c2216",
+  warn: "#924b04",
 } as const;

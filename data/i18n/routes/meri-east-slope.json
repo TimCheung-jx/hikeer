@@ -1,6 +1,6 @@
 {
   "id": "meri-east-slope",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-05",
   "source": {
     "access.nearestAirport": "迪庆香格里拉机场（DIG）",
     "access.nearestCity": "德钦县城升平镇（最近县城）；香格里拉市为州府集散地",
@@ -69,6 +69,8 @@
     "permit.statusNote": "判为「禁止进入」的依据是德钦梅里雪山国家公园 2026-04-30 通告：景区未开发开放线路区域的雨崩笑农牧场（冰湖）、尼色湖、神湖、虫草线路和梅里东坡（梅里之眼）等线路禁止进入。截至 2026-11-28 未见恢复公告。",
     "permit.types.0": "景区门票",
     "permit.types.1": "未开发区域禁入",
+    "photos.0.title": "卡瓦格博 南坡 2016.10.18",
+    "photos.1.title": "Kawagebo 卡瓦格博, Meili Snow Mountains 梅里雪山, Yunnan, 2009",
     "provenance.crowdNote": "少数商业队与个人走过；没有公开客流数据。按游记发布频次与俱乐部发团情况判断为「少」，并非官方统计。",
     "provenance.reviewSummary": "三个方面都要说清楚。①几何：南段主脊在 OSM 上不是一条完整路线，而是几条无名实测 way（1020164358 / 1020164364 / 291930337）。本条用共享节点把它们串成一条连通最短路，得到 15.8km；两端仍缺测绘（南端与南宗垭口节点差 0.03km，北端止于距明永村约 1.5km 处），所以比两步路的 20km 口径短约 21%。它贴着真实山径走，但「走哪几条 way」是求解出来的，不等于每一个实际踏点。②强度：里程与升降采用 2bulu 作者的 20km / +900 / −2,300 口径（估算，标为低置信）；我们对 DEM 剖面做同样统计得到 +1,105 / −2,572，差异来自重采样与两端缺口，两边都保留。③准入：2026-04-30 通告点名禁止，因此本页的判定恒为「禁止进入」，与日期无关；页面上所有营地、水源、装备信息都只是资料，不构成可以出发的暗示。",
     "provenance.sources.0.site": "两步路",
@@ -163,6 +165,8 @@
     "permit.statusNote": "The 'entry prohibited' status rests on the Deqin Meili Snow Mountain National Park notice of 2026-04-30: routes in the scenic area's undeveloped, unopened route areas are closed to entry, including Yubeng Xiaonong farm (Ice Lake), Nise Lake, Sacred Lake, the Cordyceps line and Meili East Slope (Eye of Meili). As of 2026-11-28 no reopening notice has been seen.",
     "permit.types.0": "Scenic area ticket",
     "permit.types.1": "No entry to undeveloped areas",
+    "photos.0.title": "Kawagarbo South Face (2016)",
+    "photos.1.title": "Kawagarbo, Meili Snow Mountains, Yunnan (2009)",
     "provenance.crowdNote": "A few commercial groups and individuals have walked it; there are no public visitor figures. Judged 'few' from how often trip reports are published and clubs run departures, not from official statistics.",
     "provenance.reviewSummary": "Three points need to be clear. (1) Geometry: the south-section main ridge is not one complete route in OSM but several unnamed surveyed ways (1020164358 / 1020164364 / 291930337). This entry joins them through shared nodes into a connected shortest path, giving 15.8 km; surveying is still missing at both ends (the south end is 0.03 km from the Nanzong Pass node, the north end stops about 1.5 km from Mingyong village), so it is about 21% shorter than 2bulu's 20 km figure. It follows a real trail, but which ways are used comes from the solution and is not every actual footstep. (2) Effort: distance and elevation use the 2bulu author's 20 km / +900 / -2,300 figures (an estimate, marked low confidence); running the same statistics on our DEM profile gives +1,105 / -2,572, the difference coming from resampling and the gaps at both ends, and both sets are kept. (3) Access: the 2026-04-30 notice names it as prohibited, so the status on this page is always 'Entry prohibited' regardless of dates; all camp, water and gear information on the page is reference only and is not a hint that a departure is possible.",
     "provenance.sources.0.site": "2bulu",

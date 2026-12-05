@@ -1,36 +1,17 @@
 import Link from "next/link";
 
+import { CalendarIcon, ChevronRightIcon, CloseIcon } from "@/components/Icons";
 import { addDays, todayISO } from "@/lib/availability";
 import { HTML_LANG, withLocale, type Locale } from "@/i18n/config";
 import { copy, pickCopy } from "@/i18n/copy";
-import { MAX_TRIP_DAYS, setSpanHref, setStartHref, type SearchParams } from "@/lib/urls";
-
-/**
- * 出发日工具条
- * ============
- *
- * 这是「我 X 月 X 日出发、走 N 天，这条线能不能进」的入口。
- *
- * 设计取舍：
- *
- * ① **用原生 `<input type="date">`，不自己做日历组件。**
- *    移动端会唤起系统日期选择器，桌面端也够用；自己写一个只会更差。
- *
- * ② **用 form GET 提交，不做即时联动。**
- *    日期选择器在选的过程中会连续触发 change，即时联动会导致
- *    "选到一半就按半截日期重算"的闪烁。让它提交一次，结果更可控。
- *    其余筛选（chip）依然是即时收敛的 —— 两者交互性质不同。
- *
- * ③ **预设有意义，而不是"昨天/今天/明天"。**
- *    徒步是提前几周规划的事，"本周末""一个月后"才是有用的锚点。
- */
+import { MAX_TRIP_DAYS, setStartHref, type SearchParams } from "@/lib/urls";
 
 const COPY = copy({
   zh: {
     presetWeekend: "本周末",
     presetTwoWeeks: "两周后",
     presetOneMonth: "一个月后",
-    startDate: "我的出发日",
+    startDate: "出发日",
     spanPrefix: "走",
     spanPlaceholder: "按线路",
     spanSuffix: "天",
@@ -61,7 +42,7 @@ const COPY = copy({
     toggleTitle: "Check by date",
     toggleIdle: "Filter routes by your dates",
     toggleActive: "Checked from {start}",
-    clearStart: "Clear start date",
+    clearStart: "Clear date",
     summaryTitle: "Verdict for your dates:",
     walkable: "Open",
     restricted: "Permit needed",
@@ -78,15 +59,12 @@ interface Props {
   sp: SearchParams;
   startISO: string | null;
   span: number | null;
-  /** 界面文案按语言走；页面从 params.locale 取 */
   locale: Locale;
-  /** 判定结果统计，仅在设置了出发日时显示 */
   summary?: { walkable: number; restricted: number; blocked: number; unknown: number; total: number };
 }
 
-/** 下一个周六。今天就是周六则返回今天 */
 function nextSaturday(iso: string): string {
-  const dow = new Date(`${iso}T00:00:00Z`).getUTCDay(); // 0=周日
+  const dow = new Date(`${iso}T00:00:00Z`).getUTCDay();
   const delta = dow === 6 ? 0 : (6 - dow + 7) % 7;
   return addDays(iso, delta);
 }
@@ -104,10 +82,13 @@ export function TripBar({ sp, startISO, span, summary, locale }: Props) {
       : [];
 
   const controls = (
-    <div className="flex flex-col gap-1">
-      <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 sm:gap-x-3 sm:gap-y-2">
-        <form action={withLocale(locale, "/")} method="get" className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-          {/* 保留其余筛选条件 */}
+    <div className="flex flex-col gap-1.5">
+      <div className="flex flex-wrap items-center gap-x-2 gap-y-2 sm:gap-x-2.5">
+        <form
+          action={withLocale(locale, "/")}
+          method="get"
+          className="flex flex-wrap items-center gap-1.5 sm:gap-2"
+        >
           {Object.entries(sp)
             .filter(([k]) => k !== "start" && k !== "span" && k !== "open")
             .flatMap(([key, value]) => {
@@ -117,14 +98,15 @@ export function TripBar({ sp, startISO, span, summary, locale }: Props) {
                 .map((v, i) => <input key={`${key}-${i}`} type="hidden" name={key} value={v} />);
             })}
 
-          <label className="flex items-center gap-1.5 text-body text-ink-soft">
+          <label className="flex items-center gap-1.5 text-body font-medium text-ink-soft">
+            <CalendarIcon className="hidden size-3.5 text-brand sm:inline-block" />
             <span className="shrink-0">{t("startDate")}</span>
             <input
               type="date"
               name="start"
               lang={HTML_LANG[locale]}
               defaultValue={startISO ?? ""}
-              className="w-[8.5rem] rounded-md border border-line bg-paper px-2 py-1 font-mono text-body tabular-nums text-ink focus:border-brand/50 focus:outline-none focus:ring-2 focus:ring-brand/12 sm:w-auto"
+              className="w-[8.5rem] rounded-full border border-line bg-paper px-3 py-1 font-mono text-body tabular-nums text-ink transition focus:border-brand/50 focus:bg-card focus:outline-none focus:ring-2 focus:ring-brand/12 sm:w-auto"
             />
           </label>
 
@@ -137,14 +119,14 @@ export function TripBar({ sp, startISO, span, summary, locale }: Props) {
               max={MAX_TRIP_DAYS}
               defaultValue={span ?? ""}
               placeholder={t("spanPlaceholder")}
-              className="w-[3.75rem] rounded-md border border-line bg-paper px-1.5 py-1 font-mono text-body tabular-nums text-ink placeholder:text-ink-faint/70 focus:border-brand/50 focus:outline-none focus:ring-2 focus:ring-brand/12 sm:w-[68px] sm:px-2"
+              className="w-[5.25rem] rounded-full border border-line bg-paper px-2.5 py-1 font-mono text-body tabular-nums text-ink placeholder:text-ink-faint/70 transition focus:border-brand/50 focus:bg-card focus:outline-none focus:ring-2 focus:ring-brand/12 sm:w-[96px]"
             />
             <span className="shrink-0">{t("spanSuffix")}</span>
           </label>
 
           <button
             type="submit"
-            className="order-2 rounded-md bg-ink px-3 py-1 text-body font-medium text-white transition hover:bg-ink/90 sm:order-none"
+            className="order-2 cursor-pointer rounded-full bg-obsidian px-4 py-1 text-body font-semibold text-card shadow-card transition hover:bg-brand active:scale-[0.98] sm:order-none"
           >
             {t("submit")}
           </button>
@@ -154,7 +136,7 @@ export function TripBar({ sp, startISO, span, summary, locale }: Props) {
           <Link
             key={p.label}
             href={withLocale(locale, setStartHref(sp, p.value))}
-            className="rounded-full border border-line px-2.5 py-1 text-aux text-ink-soft transition hover:border-ink-faint/40 hover:text-ink"
+            className="rounded-full border border-line bg-paper/70 px-3 py-1 text-aux font-medium text-ink-soft transition hover:border-brand/40 hover:bg-brand-soft hover:text-brand"
           >
             {p.label}
           </Link>
@@ -163,14 +145,15 @@ export function TripBar({ sp, startISO, span, summary, locale }: Props) {
         {startISO !== null && (
           <Link
             href={withLocale(locale, setStartHref(sp, null))}
-            className="rounded-full px-2.5 py-1 text-aux text-ink-faint transition hover:text-ink"
+            className="inline-flex items-center gap-1 rounded-full border border-line px-2.5 py-1 text-aux text-ink-faint transition hover:border-danger/30 hover:bg-danger-soft hover:text-danger-ink"
           >
-            {t("clearStart")}
+            <CloseIcon className="size-3" />
+            <span>{t("clearStart")}</span>
           </Link>
         )}
 
         {summary && (
-          <div className="ml-auto flex flex-wrap items-center gap-x-3 gap-y-1 text-aux">
+          <div className="ml-auto flex flex-wrap items-center gap-x-2.5 gap-y-1 text-aux">
             <span className="text-ink-faint">{t("summaryTitle")}</span>
             <Chip n={summary.walkable} label={t("walkable")} tone="ok" />
             <Chip n={summary.restricted} label={t("restricted")} tone="advisory" />
@@ -181,36 +164,28 @@ export function TripBar({ sp, startISO, span, summary, locale }: Props) {
       </div>
 
       {startISO === null && (
-        <p className="mt-1.5 hidden text-ann text-ink-faint sm:block">
+        <p className="hidden text-ann text-ink-faint sm:block">
           {t("hintBefore")}
-          <b className="font-medium text-ink-soft">{t("hintBold")}</b>
+          <b className="font-semibold text-ink-soft">{t("hintBold")}</b>
           {t("hintAfter")}
         </p>
-      )}    </div>
+      )}
+    </div>
   );
 
   return (
-    <div className="rounded-lg border border-line bg-card sm:px-3 sm:py-2.5">
-      {/*
-        手机：默认收起成一行；桌面：始终展开。
-        列表页的主角是路线卡片，判定条只有在「我要按具体日期筛」时才需要展开 ——
-        一整块日期表单常驻会把第一张卡挤出首屏（用户反馈「信息太多」）。
-
-        为什么控制区要写两遍：`<details>` 关闭时会由浏览器隐藏内容，
-        CSS 的 `display` 覆盖不了它，所以桌面不能靠同一个 <details> 展开，
-        而用两个容器各自渲染一份（隐藏的那份不参与布局）。
-      */}
+    <div className="rounded-lg border border-line bg-card shadow-card sm:px-4 sm:py-2.5">
       <details className="group sm:hidden">
         <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 px-3 py-2 text-body text-ink-soft [&::-webkit-details-marker]:hidden">
-          <span className="flex items-center gap-1.5 font-medium text-ink">
-            <span aria-hidden className="text-ann text-ink-faint transition group-open:rotate-90">▶</span>
+          <span className="flex items-center gap-1.5 font-semibold text-ink">
+            <ChevronRightIcon className="size-3.5 text-brand transition group-open:rotate-90" />
             {t("toggleTitle")}
           </span>
-          <span className="truncate text-ann text-ink-faint">
+          <span className="truncate font-mono text-ann text-ink-faint">
             {startISO ? t("toggleActive", { start: startISO }) : t("toggleIdle")}
           </span>
         </summary>
-        <div className="px-3 pb-2">{controls}</div>
+        <div className="px-3 pb-3">{controls}</div>
       </details>
       <div className="hidden sm:block">{controls}</div>
     </div>
@@ -234,9 +209,10 @@ function Chip({
     unknown: "bg-line",
   };
   return (
-    <span className="inline-flex items-center gap-1 text-ink-soft">
+    <span className="inline-flex items-center gap-1.5 rounded-full bg-paper px-2 py-0.5 text-ink-soft">
       <span className={`inline-block h-2 w-2 rounded-full ${dot[tone]}`} />
-      {label} <span className="font-mono tabular-nums">{n}</span>
+      <span>{label}</span>
+      <span className="font-mono font-semibold tabular-nums text-ink">{n}</span>
     </span>
   );
 }

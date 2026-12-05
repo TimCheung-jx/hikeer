@@ -328,6 +328,16 @@
     "note": "OSM 没有测绘斯农冰川环线的山脊段：该区域只测绘到明永、斯农、扭巴三个村之间的山径与冰川路（DEM 最高约 3,100 m）。因此几何里只有三个真实点位、不连线（breaks 把三个点各自断开）——任何连线都会被误读成实际走法。36km / +3,200 m / −3,100 m 来自 2bulu 作者口径，属引用数字，不由几何派生。",
     "terrain": null
   },
-  "photos": [],
+  "photos": [
+    {
+      "title": "Mingyong Glacier 明永冰川, Yunnan, 2009",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Mingyong_Glacier_%E6%98%8E%E6%B0%B8%E5%86%B0%E5%B7%9D%2C_Yunnan%2C_2009_-_51992606670.jpg/1920px-Mingyong_Glacier_%E6%98%8E%E6%B0%B8%E5%86%B0%E5%B7%9D%2C_Yunnan%2C_2009_-_51992606670.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Mingyong_Glacier_%E6%98%8E%E6%B0%B8%E5%86%B0%E5%B7%9D,_Yunnan,_2009_-_51992606670.jpg",
+      "author": "Cogburn CC",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "fetchedAt": "2026-12-05"
+    }
+  ],
   "updatedAt": "2026-11-28"
 }
