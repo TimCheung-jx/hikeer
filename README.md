@@ -1,5 +1,7 @@
 # hikeer · 徒步路线决策引擎
 
+[中文](README.md) · [English](README.en.md)
+
 [![License: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
@@ -253,4 +255,4 @@ pnpm check:tokens     # 设计令牌：禁止裸 hex、任意字号、任意阴�
 
 ---
 
-<sub>English summary: hikeer is a bilingual (zh / en) hiking-route decision engine. For 106 routes it answers three questions — can I enter now, can I enter on my start date, and on what evidence. Access verdicts come only from official notices; when the data is unclear the verdict is explicitly "cannot determine". Geometry is graded, and distances/elevation are derived only from trusted geometry; schematic routes are labelled as such. Data is human-curated, machine-checked (schema, geometry, i18n, design-token audits) and fully traceable to sources.</sub>
+<sub>English version: [README.en.md](README.en.md) — hikeer is a bilingual (zh / en) hiking-route decision engine. For 106 routes it answers three questions — can I enter now, can I enter on my start date, and on what evidence. Access verdicts come only from official notices; when the data is unclear the verdict is explicitly "cannot determine". Geometry is graded, and distances/elevation are derived only from trusted geometry; schematic routes are labelled as such. Data is human-curated, machine-checked (schema, geometry, i18n, design-token audits) and fully traceable to sources.</sub>
