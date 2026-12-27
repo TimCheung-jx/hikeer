@@ -1,6 +1,6 @@
 {
   "id": "langtang-valley",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "客栈/民宿",
@@ -103,7 +103,7 @@
     "safety.escapeRoutes.0": "全程原路返回：Kyanjin Gompa → Langtang Village → Lama Hotel → Syabrubesi",
     "safety.escapeRoutes.1": "高海拔不适可就近下撤至 Lama Hotel（2,470 m）或 Syabrubesi（1,503 m），落差 1,400-2,400 m",
     "safety.escapeRoutes.2": "Syabrubesi 有公路，可随时搭吉普/巴士回加德满都",
-    "safety.rescueNote": "谷内无直升机常驻点，重伤需先下撤到 Syabrubesi 或 Dhunche 再转加德满都；救援直升机须从加德满都调机，天气窗口常受限。旅行保险需覆盖 4,000 米以上直升机救援。",
+    "safety.rescueNote": "尼泊尔旅游警察求助热线 1144。提前与向导和保险方核实高海拔救援保障、通信与撤离安排。直升机能否出动及到达时间不确定。",
     "safety.signalCoverage": "Syabrubesi、Lama Hotel、Langtang Village 有 Ncell/NTC 弱信号，Kyanjin Gompa 以上基本无信号。",
     "season.note": "NTB 官方口径：最佳为 10-11 月与 3-5 月（高海拔处偏冷），6-9 月为季风期，12-2 月为雪季。季风期并非禁止进入，但滑坡、塌方与蚂蟥风险显著上升；1-2 月 Kyanjin 以上常积雪，茶馆部分歇业。",
     "trail.summary": "加德满都北上 8 小时车程，Langtang 谷地往返，Kyanjin Ri 俯瞰 7,000 米级群峰",
@@ -111,7 +111,10 @@
     "windows.0.reason": "季风期强降雨，Rasuwa 公路与谷内步道多处滑坡、塌方，NTB 把 6-9 月列为 monsoon 季",
     "windows.0.scope": "加德满都—Syabrubesi 公路及谷内步道全线",
     "windows.1.reason": "Kyanjin 以上积雪，茶馆部分歇业，NTB 将 12-2 月标注为雪季",
-    "windows.1.scope": "Langtang Village 以上至高海拔侧线"
+    "windows.1.scope": "Langtang Village 以上至高海拔侧线",
+    "provenance.sources.8.type": "景区/管理方",
+    "safety.nearestHospital": "区域医疗参考：Dhunche 的 Rasuwa Hospital。请由当地急救人员确认接诊和转运。",
+    "provenance.sources.9.type": "景区/管理方"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -215,7 +218,7 @@
     "safety.escapeRoutes.0": "Retrace the whole route: Kyanjin Gompa → Langtang Village → Lama Hotel → Syabrubesi",
     "safety.escapeRoutes.1": "With altitude problems, descend to Lama Hotel (2,470 m) or Syabrubesi (1,503 m), a drop of 1,400-2,400 m",
     "safety.escapeRoutes.2": "Syabrubesi has a road, so a jeep/bus back to Kathmandu is always possible",
-    "safety.rescueNote": "There is no resident helicopter base in the valley; serious injury means descending to Syabrubesi or Dhunche first and then transferring to Kathmandu; rescue helicopters must be dispatched from Kathmandu and weather windows are often limited. Travel insurance must cover helicopter rescue above 4,000 m.",
+    "safety.rescueNote": "Nepal Tourist Police helpline 1144. Confirm high-altitude rescue coverage, communication and evacuation arrangements with your guide and insurer. Helicopter availability and arrival time are uncertain.",
     "safety.signalCoverage": "Weak Ncell/NTC signal at Syabrubesi, Lama Hotel and Langtang Village; essentially none above Kyanjin Gompa.",
     "season.note": "NTB official guidance: the best seasons are October-November and March-May (colder at altitude), June-September is the monsoon and December-February the snow season. The monsoon is not closed to entry, but landslide, rockfall and leech risk rise sharply; from January to February Kyanjin and above are often snow-covered and some tea houses close.",
     "trail.summary": "An 8-hour drive north of Kathmandu, then an out-and-back up the Langtang Valley, with Kyanjin Ri overlooking the 7,000 m peaks",
@@ -223,6 +226,9 @@
     "windows.0.reason": "Heavy monsoon rain brings landslides and washouts to the Rasuwa road and the valley trail; NTB lists June-September as the monsoon season",
     "windows.0.scope": "Kathmandu-Syabrubesi road and the whole valley trail",
     "windows.1.reason": "Snow above Kyanjin, some tea houses closed; NTB marks December-February as the snow season",
-    "windows.1.scope": "Above Langtang Village to the high side trails"
+    "windows.1.scope": "Above Langtang Village to the high side trails",
+    "provenance.sources.8.type": "Site / managing authority",
+    "safety.nearestHospital": "Regional facility: Rasuwa Hospital, Dhunche. Confirm care and transport with local emergency services.",
+    "provenance.sources.9.type": "Site / managing authority"
   }
 }

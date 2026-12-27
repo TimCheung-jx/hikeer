@@ -109,9 +109,11 @@ export function buildTrackProfile(
    * 凭空多出几百公里，比官方里程还长，比例缩放就全错了。
    */
   const breakSet = new Set(geometry.breaks ?? []);
+  const measured = geometry.trackKm;
   const cum: number[] = [0];
   for (let i = 1; i < track.length; i++) {
-    const step = breakSet.has(i) ? 0 : haversine(track[i - 1], track[i]);
+    const step = breakSet.has(i) ? 0 : measured
+      ? measured[i] - measured[i - 1] : haversine(track[i - 1], track[i]);
     cum.push(cum[i - 1] + step);
   }
   const trackTotal = cum[cum.length - 1];
@@ -208,21 +210,36 @@ export function buildTrackProfile(
   // 高程按里程就近赋值
   for (const p of out) p.ele = eleAt(p.dist);
 
-  /*
-   * 坡度：高差 / 水平距离。
-   *
-   * 分母用的是**路线里程**（已按比例拉伸），所以算出来的是"这条线实际要走
-   * 200km 时的平均坡度"，而不是"简化轨迹 150km 上的坡度" —— 后者会把坡度
-   * 高估三成。用户爬的是真实路程，坡度就该按真实路程算。
-   *
-   * 跨度太小时不计算：分母趋零会把坡度算成天文数字。
-   */
-  for (let i = 0; i < out.length; i++) {
-    const j = Math.min(i + 1, out.length - 1);
-    const dDist = out[j].dist - out[i].dist;
-    if (dDist < 0.05 || out[i].ele === null || out[j].ele === null) continue;
-    const dEle = out[j].ele! - out[i].ele!;
-    out[i].grade = (dEle / (dDist * 1000)) * 100;
+  // 用海拔采样点之间的距离计算坡度。不能把全部高差归到相邻的两个地图点。
+  if (geometry.profileQuality !== "surveyed" || breakSet.size || !elevTotal) return out;
+  // 原始里程有时只保留一位小数。同一位置的多个读数只在估算坡度时取均值。
+  const samples: { km: number; altM: number; count: number }[] = [];
+  for (const { km, altM } of elevation) {
+    const last = samples.at(-1);
+    if (last && last.km === km) {
+      last.count++;
+      last.altM += (altM - last.altM) / last.count;
+    } else {
+      samples.push({ km, altM, count: 1 });
+    }
+  }
+  let right = 1;
+  for (let i = 0; i + 1 < out.length; i++) {
+    const start = out[i].dist * elevScale;
+    const end = out[i + 1].dist * elevScale;
+    if (end <= start) continue;
+    while (right < samples.length && samples[right].km <= start) right++;
+    let rise = 0;
+    let covered = 0;
+    for (let j = right; j < samples.length && samples[j - 1].km < end; j++) {
+      const a = samples[j - 1], b = samples[j];
+      const span = b.km - a.km;
+      if (span < 0.05) continue;
+      const overlap = Math.min(end, b.km) - Math.max(start, a.km);
+      rise += (b.altM - a.altM) * overlap / span;
+      covered += overlap;
+    }
+    if (covered > 0 && covered >= end - start - 1e-9) out[i].grade = rise * elevScale / (covered * 10);
   }
 
   return out;
@@ -331,7 +348,7 @@ export function buildMilestones(
      * 优先匹配「翻X山口」这种带动作的写法 —— 它比裸露的地名更确定是这个点。
      */
     const dayOfPeak = days.find((d) => d.day === hi.dayId);
-    const note = dayOfPeak?.note ?? "";
+    const note = (dayOfPeak?.note ?? "").replace(/登山口/g, " ");
     const rawName =
       note.match(/翻([\u4e00-\u9fa5]{2,8}(?:垭口|山口|达坂))/)?.[1] ??
       note.match(/([\u4e00-\u9fa5]{2,8}(?:垭口|山口|达坂))/)?.[1] ??
@@ -399,6 +416,8 @@ export function pointAtKm(profile: TrackPoint[], km: number): TrackPoint | null 
     if (profile[mid].dist <= k) lo = mid;
     else hi = mid;
   }
+  if (k === total) return profile[profile.length - 1];
+  if (profile[hi].breakBefore) return profile[lo];
   const seg = profile[hi].dist - profile[lo].dist;
   const t = seg > 0 ? (k - profile[lo].dist) / seg : 0;
   const a = profile[lo];
@@ -407,7 +426,7 @@ export function pointAtKm(profile: TrackPoint[], km: number): TrackPoint | null 
     lat: a.lat + (b.lat - a.lat) * t,
     lon: a.lon + (b.lon - a.lon) * t,
     dist: k,
-    ele: a.ele,
+    ele: t < 0.5 ? a.ele : b.ele,
     grade: a.grade,
     dayId: a.dayId,
     breakBefore: false,

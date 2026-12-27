@@ -1,0 +1,25 @@
+.backdrop,.banner {
+  background: linear-gradient(180deg,var(--color-paper),transparent 38%),
+    linear-gradient(100deg,var(--color-paper) 4%,rgb(249 248 242 / 89%) 31%,transparent 77%),
+    url('/heroes/tour-du-mont-blanc-1280.webp') center 48% / cover;
+}
+.backdrop { position:absolute; inset:0 0 auto; height:46rem; mask-image:linear-gradient(black 75%,transparent); }
+.intro { width:min(100%,1296px); margin-inline:auto; }
+.intro h1 { font:700 clamp(2.3rem,5vw,5rem)/1.15 var(--font-sans); letter-spacing:-.045em; }
+.intro h1 span { display:block; font-style:normal; }
+.intro p { max-width:min(37rem,58%); }
+.intro nav { justify-content:flex-start; }
+.banner { padding:4rem max(4vw,(100% - 1296px)/2) 7rem; }
+.banner[data-compact=true] { padding-block:1.75rem 5rem; }
+.banner span { font:600 var(--text-ann) var(--font-sans); letter-spacing:.18em; }
+.banner span::before { content:"";display:inline-block; width:2rem; border-top:2px solid var(--color-blaze); vertical-align:middle;margin-right:.75rem; }
+.banner h1 { font-weight:700;letter-spacing:-.045em;font-size:clamp(2rem,4vw,4rem);color:var(--color-brand); }
+.filters { position:relative; z-index:10; width:min(94%,1296px);margin:-3.5rem auto 0;background:var(--color-card);border:1px solid var(--color-line);padding:1rem 1.4rem;border-radius:1.2rem;box-shadow:0 10px 40px #1428190a; }
+@media(max-width:720px){
+  .banner,.banner[data-compact=true]{padding:1.5rem 1rem 3.5rem}
+  .filters{padding:.75rem;margin-top:-2.5rem}
+  .intro{padding-top:1.5rem}
+  .intro p{max-width:80%}
+  .backdrop{height:32rem;background-position:60% center}
+}
+.intro > div:last-child { justify-content:flex-start }

@@ -35,7 +35,7 @@ import { after, before, describe, test } from "node:test";
 import { chromium, type Browser, type ConsoleMessage, type Page } from "playwright";
 
 const PORT = Number(process.env.E2E_PORT ?? 4399);
-const BASE = `http://127.0.0.1:${PORT}`;
+const BASE = `http://localhost:${PORT}`;
 
 let server: ChildProcess | null = null;
 let browser: Browser | null = null;
@@ -101,7 +101,7 @@ before(async () => {
    * 用 dev 而不是 build+start：冒烟测试要快，而且 hydration 那类问题
    * 恰恰在严格模式下更容易暴露。
    */
-  server = spawn("pnpm", ["dev", "--port", String(PORT)], {
+  server = spawn("pnpm", ["dev", "--hostname", "localhost", "--port", String(PORT)], {
     cwd: process.cwd(),
     stdio: "ignore",
     detached: true,
@@ -146,17 +146,239 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
    * 首页单独一条。
    *
    * 之前这套测试**从来没访问过 `/`** —— 只测了 `/?browse=1` 和工作台，
-   * 而首页是访问量最大的页面。背景纹理、页脚、hero 全都没有保护。
+   * 而首页是访问量最大的页面。山景头图、页脚、hero 全都没有保护。
    */
+  test("检索：地区、手机折叠和重置筛选", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ locale: "zh-CN", viewport: { width: 390, height: 844 } });
+    try {
+      await page.goto(`${BASE}/?q=华南&start=2027-01-09&span=4&compare=maclehose-trail`);
+      const regions = page.getByRole("navigation", { name: "地区" });
+      assert.match(await regions.locator('[aria-pressed="true"]').innerText({ timeout: 5000 }), /华南\s*2/);
+      assert.equal(await regions.getByText("欧洲").isVisible(), false);
+      await regions.getByRole("button", { name: /更多地区/ }).click();
+      assert.ok(await regions.getByText("欧洲").isVisible());
+      assert.ok(await page.getByText("手续与预约", { exact: false }).first().isVisible());
+      await page.getByText("重置筛选").click();
+      await page.waitForURL(url => !url.searchParams.has("q") && !url.searchParams.has("region"));
+      const sp = new URL(page.url()).searchParams;
+      assert.equal(sp.get("start"), "2027-01-09");
+      assert.equal(sp.get("span"), "4");
+      assert.equal(sp.get("compare"), "maclehose-trail");
+      assert.equal(sp.get("browse"), "1");
+    } finally {
+      await page.close();
+    }
+  });
+
+  test("检索：月份面板在中英文窄屏内完整显示", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ locale: "zh-CN" });
+    try {
+      for (const path of ["/?q=华南", "/en?q=South%20China"]) {
+        await page.goto(`${BASE}${path}`);
+        await page.locator("details details summary").last().click();
+        for (const width of [320, 390, 640, 768, 1024]) {
+          await page.setViewportSize({ width, height: 844 });
+          const box = await page.locator("details details[open] summary + div").boundingBox();
+          assert.ok(box && box.x >= 0 && box.x + box.width <= width, `${path} @ ${width}`);
+        }
+      }
+    } finally {
+      await page.close();
+    }
+  });
+
+  test("检索：多选翻页、对比返回、全年规划及旧链接", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ locale: "zh-CN" });
+    try {
+      await page.goto(`${BASE}/?browse=1&days=short&days=mid&compare=maclehose-trail&compare=lantau-trail`);
+      await page.locator('a[href*="page=2"]').first().click({ timeout: 5000 });
+      await page.waitForURL(/page=2/);
+      assert.deepEqual(new URL(page.url()).searchParams.getAll("days"), ["short", "mid"]);
+      await page.locator('a[href^="/compare?"]').first().click();
+      await page.waitForURL(/\/compare\?/);
+      await page.locator('a[href^="/?"][href*="page=2"]').first().click({ timeout: 5000 });
+      await page.waitForURL(url => url.pathname === "/" && url.searchParams.get("page") === "2");
+      const back = new URL(page.url()).searchParams;
+      assert.deepEqual(back.getAll("days"), ["short", "mid"]);
+      assert.deepEqual(back.getAll("compare"), ["maclehose-trail", "lantau-trail"]);
+      await page.goto(`${BASE}/plan`);
+      const planned = page.locator('a[href^="/route/"]').first();
+      const target = await planned.getAttribute("href", { timeout: 5000 });
+      await planned.click();
+      await page.waitForURL(url => url.pathname === target);
+      await page.goto(`${BASE}/?open=maclehose-trail&start=2027-01-09&span=4`);
+      assert.equal(new URL(page.url()).pathname, "/route/maclehose-trail");
+      assert.equal(new URL(page.url()).searchParams.get("span"), "4");
+    } finally {
+      await page.close();
+    }
+  });
+
+  test("路线详情：营地用水保留处理条件", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ locale: "zh-CN", viewport: { width: 390, height: 844 } });
+    try {
+      await page.goto(`${BASE}/route/abel-tasman-coast-track`);
+      assert.match(await page.locator("#sec-days").innerText(), /雨水罐与溪流（需煮沸）/);
+    } finally {
+      await page.close();
+    }
+  });
+
+  test("路线详情：手机首屏、地图、补给和跨年改期", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ locale: "zh-CN", viewport: { width: 390, height: 844 } });
+    attachErrorCollector(page);
+    const tilePaths: string[] = [];
+    page.on("request", (request) => {
+      const url = new URL(request.url());
+      if (/tile\.(opentopomap|openstreetmap)\.org$/.test(url.hostname) || url.pathname.includes("/MapServer/tile/")) {
+        tilePaths.push(url.pathname);
+      }
+    });
+    try {
+      await page.goto(`${BASE}/route/maclehose-trail?start=2027-01-09&span=4`);
+      const notice = page.locator("#route-notice");
+      assert.match(await notice.innerText({ timeout: 4000 }), /M021/);
+      const box = await notice.boundingBox();
+      assert.ok(box && box.y + box.height < 770);
+      assert.match(await page.locator("#sec-days").innerText(), /日均 25 km/);
+      assert.equal(await page.locator(".leaflet-container").count(), 0);
+      await page.getByText("展开全部 10 段").click();
+      await page.getByRole("button", { name: /田夫仔.*屯门/ }).click();
+      assert.match(await page.locator("#sec-days").innerText(), /高亮范围/);
+      await page.getByRole("button", { name: "路线与海拔" }).click();
+      await page.locator("dialog .leaflet-container").waitFor({ timeout: 6000 });
+      const label = page.locator("dialog svg[aria-label] text").filter({ hasText: /^\d{3,}$/ }).first();
+      await label.waitFor();
+      await page.waitForFunction(() => {
+        const svg = document.querySelector<SVGSVGElement>("dialog svg[aria-label]");
+        return svg && svg.viewBox.baseVal.width < 390;
+      }, undefined, { timeout: 4000 });
+      assert.ok(tilePaths.length > 0, "地图应请求底图");
+      assert.deepEqual(tilePaths.filter(path => /\/\d+\.\d+\//.test(path)), [], "瓦片层级必须为整数");
+      assert.ok((await label.boundingBox())!.width > 12, "手机海拔刻度太窄");
+      await page.keyboard.press("Escape");
+      await page.getByRole("button", { name: "补给与下撤" }).click();
+      assert.match(await page.locator("#sec-supply").innerText(), /饮水|水源/);
+      await page.locator("#edit-trip").click();
+      await page.fill('input[name="start"]', "2027-12-30");
+      await page.fill('input[name="span"]', "5");
+      await page.locator('form:has(input[name="start"]) button[type="submit"]').click();
+      await page.waitForURL(/span=5/);
+      assert.match(await page.locator("#edit-trip").innerText(), /2028\.01\.03/);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 390);
+    } finally {
+      await page.close();
+    }
+  });
+
+  test("出发判定：详情、改期、打印与对比保留同一行程", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ locale: "zh-CN" });
+    const query = "start=2026-11-28&span=3";
+    const path = "/route/siguniang-dafeng";
+    try {
+      await page.goto(`${BASE}${path}?${query}`);
+      assert.match(await page.locator("#sec-verdict").innerText(), /需手续/);
+      const form = page.locator('form:has(input[name="start"])');
+      assert.match(await page.locator("#edit-trip").innerText(), /3 天/);
+      await page.getByRole("button", { name: "行程与导出" }).click();
+      await page.locator('a[href^="/print/"]').click();
+      await page.waitForURL(/\/print\//);
+      assert.equal(new URL(page.url()).searchParams.get("span"), "3");
+      assert.match(await page.locator("body").innerText(), /2026\.11\.28 – 2026\.11\.30 · 共 3 天/);
+      assert.equal(await page.locator('a[href^="/route/"]').first().getAttribute("href"), `${path}?${query}`);
+
+      await page.goto(`${BASE}${path}?${query}`);
+      await page.locator("#edit-trip").click();
+      await form.locator('input[name="start"]').fill("2026-11-29");
+      await form.locator('button[type="submit"]').click();
+      await page.waitForURL(/start=2026-11-29/);
+      assert.equal(new URL(page.url()).searchParams.get("span"), "3");
+      assert.match(await page.locator("#sec-verdict").innerText(), /不可进入/);
+      await page.getByRole("button", { name: "行程与导出" }).click();
+      assert.equal(await page.locator('a[href*="/gpx"]').count(), 0);
+
+      await page.goto(`${BASE}/?browse=1&region=华南&compare=maclehose-trail&compare=siguniang-dafeng&start=2026-12-28&span=3`);
+      await page.locator('a[href^="/compare?"]').first().click();
+      await page.waitForURL(/\/compare\?/);
+      assert.match(await page.locator("tbody tr").first().innerText(), /不可进入/);
+      assert.equal(await page.locator(`a[href^="${path}"]`).first().getAttribute("href"), `${path}?start=2026-12-28&span=3`);
+    } finally {
+      await page.close();
+    }
+  });
+
+  test("出发判定：移动端停用雨崩旧路书，打印保留核实提示和行程天数", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ locale: "zh-CN", viewport: { width: 390, height: 844 } });
+    try {
+      await page.goto(`${BASE}/route/yubeng`);
+      assert.match(await page.locator("#sec-verdict").innerText(), /冰湖禁入支线/);
+      await page.getByRole("button", { name: "行程与导出" }).click();
+      assert.equal(await page.locator('a[href*="/gpx"]').count(), 0);
+      assert.equal(await page.locator("#sec-season, #sec-stats, #sec-days, #sec-weather").count(), 0);
+      await page.goto(`${BASE}/print/yubeng`);
+      assert.match(await page.locator("body").innerText(), /原行程含冰湖禁入支线/);
+      await page.goto(`${BASE}/print/west-highland-way?start=2027-02-19&span=5`);
+      assert.match(await page.locator("body").innerText(), /5 天中有 4 天待核实/);
+      await page.goto(`${BASE}/print/maclehose-trail?start=2027-01-09&span=4`);
+      const text = await page.locator("body").innerText();
+      assert.match(text, /2027\.01\.09 – 2027\.01\.12 · 共 4 天/);
+      assert.match(text, /轨迹来自官方开放地理数据/);
+    } finally {
+      await page.close();
+    }
+  });
+
+  test("直接访问英文详情时，GPX 跟随页面语言并保留行程", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    const page = await browser!.newPage({ locale: "en-US" });
+    try {
+      await page.goto(`${BASE}/en/route/maclehose-trail?start=2027-01-09&span=4`);
+      await page.getByRole("button", { name: "Trip & export" }).first().click();
+      const href = await page.locator('a[href*="/gpx"]').getAttribute("href");
+      assert.ok(href);
+      const url = new URL(href, BASE);
+      assert.equal(url.searchParams.get("start"), "2027-01-09");
+      assert.equal(url.searchParams.get("span"), "4");
+      const response = await page.request.get(url.href);
+      assert.equal(response.status(), 200);
+      assert.match(await response.text(), /<name>MacLehose Trail<\/name>/);
+    } finally {
+      await page.close();
+    }
+  });
+
+  test("出发判定：停用行程和禁行日期不能通过下载地址导出", async (t) => {
+    if (skipReason) return t.skip(skipReason);
+    for (const path of ["yubeng/gpx", "wusun-gudao/gpx", "siguniang-dafeng/gpx", "grand-canyon-rim-to-rim/gpx", "siguniang-dafeng/gpx?start=2026-11-28&span=4"]) {
+      const response = await fetch(`${BASE}/api/routes/${path}`);
+      assert.equal(response.status, 403, path);
+      assert.doesNotMatch(await response.text(), /<gpx|<wpt|<trk/);
+    }
+    for (const query of ["start=2027-02-29", "start=2026-11-28&span=3x", "start=2026-12-01&start=2026-11-01"]) {
+      const invalid = await fetch(`${BASE}/api/routes/siguniang-dafeng/gpx?${query}`);
+      assert.equal(invalid.status, 400);
+    }
+    const ok = await fetch(`${BASE}/api/routes/siguniang-dafeng/gpx?start=2026-11-28&span=3`);
+    assert.equal(ok.status, 200);
+    assert.match(await ok.text(), /<trkseg>/);
+  });
+
   test("首页：hero、统一搜索、版权页脚", async (t) => {
     if (skipReason) return t.skip(skipReason);
-    const page = await browser!.newPage({ viewport: { width: 1440, height: 900 } });
+    const page = await browser!.newPage({ locale: "zh-CN", viewport: { width: 1440, height: 900 } });
     attachErrorCollector(page);
 
-    // 记录背景纹理的响应状态 —— 缺了它页面不会报错，但会静默地少一层质感
-    let textureStatus: number | null = null;
+    // 记录山景头图的响应状态 —— 缺了它页面不会报错，但会静默地少一层质感
+    let heroStatus: number | null = null;
     page.on("response", (r) => {
-      if (r.url().includes("contour-texture")) textureStatus = r.status();
+      if (r.url().includes("torres-del-paine-w-1280.webp")) heroStatus = r.status();
     });
 
     await page.goto(BASE, { waitUntil: "networkidle" });
@@ -166,15 +388,7 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
     const slogan = (await page.locator("h1").innerText()).trim();
     assert.ok(slogan.length > 0, "h1 不应为空");
 
-    /*
-     * 首页搜索容器：**只有关键词 + 提交**。
-     *
-     * 日期字段被移走了 —— 首页的动作是"找路线"，用户还没定去哪条线时，
-     * "什么时候去"没有意义。时间属于具体路线（同一天，雨崩能走、
-     * 冈仁波齐可能封山），所以它在路线详情页。
-     *
-     * 断言日期输入**不存在**，是防止它被无意加回来。
-     */
+    // 参考天数和爬升用于选线，出发日期在详情页设置。
     const form = page.locator('form[role="search"]');
     assert.equal(await form.count(), 1, "应有统一搜索容器");
     assert.equal(await form.locator('input[name="q"]').count(), 1, "搜索容器缺少关键词输入");
@@ -193,7 +407,7 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
      * 但两句话本身必须在。
      */
     const body = await page.locator("body").innerText();
-    assert.ok(body.includes("本站内容仅供参考，不构成建议"), "首页缺少免责句");
+    assert.ok(body.includes("本站内容仅供参考，不构成通行许可"), "首页缺少免责句");
     assert.ok(body.includes("户外有风险，出行需谨慎"), "首页缺少风险提示句");
 
     // 版权
@@ -201,14 +415,29 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
     assert.ok(/©/.test(footer), "页脚缺少版权符号");
     assert.ok(footer.includes("hikeer.vip"), "页脚缺少域名");
 
-    assert.equal(textureStatus, 200, `背景纹理应返回 200，实际 ${textureStatus}`);
+    assert.equal(heroStatus, 200, `山景头图应返回 200，实际 ${heroStatus}`);
 
+    await form.locator('[name=q]').fill("麦理浩径");
+    await form.locator('[name=days]').selectOption("4-7");
+    await form.locator('[name=climb]').selectOption("1000");
+    await form.locator('button[type=submit]').click();
+    await page.getByText("匹配 0 条路线").waitFor();
+    await form.locator('[name=climb]').selectOption("6000");
+    await form.locator('button[type=submit]').click();
+    await page.getByRole("button", { name: /麦理浩径/ }).click();
+    await page.getByRole("link", { name: /进入路线工作台/ }).click();
+    await page.locator('[aria-controls=panel-review]').click();
+    const review = page.locator("#panel-review");
+    await review.locator("input").first().check();
+    await review.getByText("1 / 3").waitFor();
+    await review.getByRole("button", { name: /查看补给与下撤/ }).click();
+    await page.locator("#panel-supply").waitFor();
     await page.close();
   });
 
   test("列表页渲染出卡片与地图", async (t) => {
     if (skipReason) return t.skip(skipReason);
-    const page = await browser!.newPage({ viewport: { width: 1600, height: 950 } });
+    const page = await browser!.newPage({ locale: "zh-CN", viewport: { width: 1600, height: 950 } });
     attachErrorCollector(page);
 
     await page.goto(`${BASE}/?browse=1`, { waitUntil: "networkidle" });
@@ -217,38 +446,40 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
     const cards = await page.locator("article").count();
     assert.ok(cards >= 10, `卡片数应 ≥10，实际 ${cards}`);
 
-    const maps = await page.locator(".leaflet-container").count();
-    assert.ok(maps >= 10, `地图实例应 ≥10，实际 ${maps}`);
+    const card = page.locator("article").filter({ has: page.getByRole("button", { name: "地图", exact: true }) }).first();
+    await card.getByRole("button", { name: "地图", exact: true }).click();
+    await card.locator(".leaflet-container").waitFor({ timeout: 5000 });
+    await card.getByRole("button", { name: "实景", exact: true }).click();
+    await card.locator("img").first().waitFor();
 
     await page.close();
   });
 
   test("从列表点进工作台（这条路径曾经崩过）", async (t) => {
     if (skipReason) return t.skip(skipReason);
-    const page = await browser!.newPage({ viewport: { width: 1600, height: 950 } });
+    const page = await browser!.newPage({ locale: "zh-CN", viewport: { width: 1600, height: 950 } });
     attachErrorCollector(page);
 
     await page.goto(`${BASE}/?browse=1`, { waitUntil: "networkidle" });
     await page.waitForTimeout(4000);
 
     // 用 href 选择器而不是文案 —— 按钮改成"进入工作台"也不会让测试碎掉
-    const entry = page.locator('a[href^="/route/"]').first();
+    const entry = page.locator('a[href^="/route/"]:has(h3)').first();
     assert.ok((await entry.count()) > 0, "卡片上应有进入工作台的入口");
 
     await entry.click();
     await page.waitForURL(/\/route\//, { timeout: 20_000 });
     await page.waitForTimeout(6000);
 
-    // 卸载 15 张地图时若生命周期有问题，会在这里炸出来
     const maps = await page.locator(".leaflet-container").count();
     assert.equal(maps, 1, `工作台应只有 1 张地图，实际 ${maps}`);
 
     await page.close();
   });
 
-  test("工作台渲染出左栏空间与右栏决策七块", async (t) => {
+  test("工作台渲染出左栏地图、剖面与右栏各分区", async (t) => {
     if (skipReason) return t.skip(skipReason);
-    const page = await browser!.newPage({ viewport: { width: 1600, height: 950 } });
+    const page = await browser!.newPage({ locale: "zh-CN", viewport: { width: 1600, height: 950 } });
     attachErrorCollector(page);
 
     await page.goto(`${BASE}/route/kailash-kora`, { waitUntil: "networkidle" });
@@ -261,10 +492,12 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
       "应有地形剖面",
     );
 
-    // 右栏七块 —— 用 aria/语义定位，不绑具体文案
-    const text = await page.locator("body").innerText();
-    for (const section of ["总里程", "逐日分段", "准入与许可", "装备就绪度", "来源与时效"]) {
-      assert.ok(text.includes(section), `右栏缺少「${section}」`);
+    for (const id of ["sec-days", "sec-gear", "sec-weather", "sec-stats"]) {
+      assert.equal(await page.locator("#" + id).count(), 1, id);
+    }
+    for (const [tab, section] of [["policy", "permit"], ["supply", "supply"], ["sources", "sources"]]) {
+      await page.locator(`button[aria-controls="panel-${tab}"]`).click();
+      assert.ok(await page.locator("#sec-" + section).isVisible(), section);
     }
 
     /*
@@ -275,9 +508,7 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
      * 否则二三十条会把右栏淹掉。
      */
     const sources = await page.evaluate(() => {
-      const card = [...document.querySelectorAll("section")].find((el) =>
-        el.textContent.includes("来源与时效"),
-      );
+      const card = document.querySelector("#sec-sources");
       if (!card) return null;
       const all = card.querySelectorAll("li a[target='_blank']");
       const shown = [...all].filter((a) => !a.closest("details"));
@@ -294,13 +525,14 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
 
   test("剖面悬停驱动地图定位点（双栏联动契约）", async (t) => {
     if (skipReason) return t.skip(skipReason);
-    const page = await browser!.newPage({ viewport: { width: 1600, height: 950 } });
+    const page = await browser!.newPage({ locale: "zh-CN", viewport: { width: 1600, height: 950 } });
     attachErrorCollector(page);
 
     await page.goto(`${BASE}/route/kailash-kora`, { waitUntil: "networkidle" });
     await page.waitForTimeout(6000);
 
     const svg = page.locator('svg[aria-label*="地形剖面"]');
+    await svg.scrollIntoViewIfNeeded();
     const box = await svg.boundingBox();
     assert.ok(box, "剖面应有可见区域");
 
@@ -329,22 +561,29 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
 
   test("往返导航不残留地图实例", async (t) => {
     if (skipReason) return t.skip(skipReason);
-    const page = await browser!.newPage({ viewport: { width: 1600, height: 950 } });
+    const page = await browser!.newPage({ locale: "zh-CN", viewport: { width: 1600, height: 950 } });
     attachErrorCollector(page);
 
     await page.goto(`${BASE}/?browse=1`, { waitUntil: "networkidle" });
     await page.waitForTimeout(4000);
 
     for (let i = 0; i < 2; i++) {
-      await page.locator('a[href^="/route/"]').first().click();
+      await page.locator('a[href^="/route/"]:has(h3)').first().click();
       await page.waitForURL(/\/route\//, { timeout: 20_000 });
-      await page.waitForTimeout(3500);
+      await page.locator(".leaflet-container").waitFor();
       await page.goBack();
-      await page.waitForTimeout(3500);
+      const card = page.locator("article").filter({ has: page.getByRole("button", { name: "地图", exact: true }) }).first();
+      await card.waitFor();
+      assert.ok(await page.locator("article").count() >= 10);
+      // 卡片默认显示实景，按需打开地图后应只有一个实例。
+      const maps = page.locator(".leaflet-container");
+      assert.equal(await maps.count(), 0);
+      await card.getByRole("button", { name: "地图", exact: true }).click();
+      await card.locator(".leaflet-container").waitFor();
+      assert.equal(await maps.count(), 1);
+      await card.getByRole("button", { name: "实景", exact: true }).click();
+      await maps.waitFor({ state: "detached" });
     }
-
-    const maps = await page.locator(".leaflet-container").count();
-    assert.ok(maps >= 10, `返回列表后应重新渲染出卡片地图，实际 ${maps}`);
 
     await page.close();
   });
@@ -367,7 +606,7 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
    */
   test("三个底图图层都返回真实瓦片（不是占位图）", async (t) => {
     if (skipReason) return t.skip(skipReason);
-    const page = await browser!.newPage({ viewport: { width: 1400, height: 900 } });
+    const page = await browser!.newPage({ locale: "zh-CN", viewport: { width: 1400, height: 900 } });
     attachErrorCollector(page);
 
     /*
@@ -464,7 +703,7 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
    */
   test("底图源不可达时自动降级，且署名与提示同步", async (t) => {
     if (skipReason) return t.skip(skipReason);
-    const page = await browser!.newPage({ viewport: { width: 1400, height: 900 } });
+    const page = await browser!.newPage({ locale: "zh-CN", viewport: { width: 1400, height: 900 } });
     /*
      * ⚠ 这里**故意不挂**全局错误收集器。
      * 本测试主动拦截瓦片请求，浏览器必然报 ERR_CONNECTION_FAILED，
@@ -503,7 +742,7 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
       `降级后不该还在用被拦掉的源，实际 ${r.host}`,
     );
     assert.ok(
-      /Esri/i.test(r.attr) && !/OpenTopoMap/i.test(r.attr),
+      (r.host.includes("openstreetmap.org") ? /OpenStreetMap/i : /Esri/i).test(r.attr) && !/OpenTopoMap/i.test(r.attr),
       `署名应同步为降级后的源，实际「${r.attr}」`,
     );
     assert.ok(r.note && r.note.includes("降级"), "界面应提示已降级，而不是静默换源");
@@ -525,7 +764,7 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
     if (skipReason) return t.skip(skipReason);
 
     for (const width of [1280, 1440, 1600, 1920]) {
-      const page = await browser!.newPage({ viewport: { width, height: 950 } });
+      const page = await browser!.newPage({ locale: "zh-CN", viewport: { width, height: 950 } });
       attachErrorCollector(page);
       await page.goto(`${BASE}/route/changpinggou-bipenggou-traverse`, { waitUntil: "networkidle" });
       await page.waitForTimeout(4000);
@@ -571,7 +810,7 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
         // 文字不能掉进坡度热力带：拿坡带矩形的屏幕顶边比对
         const bandTops: number[] = [];
         svg.querySelectorAll("rect").forEach((el) => {
-          if (Number(el.getAttribute("height")) === 12) {
+          if (el.hasAttribute("data-slope-band")) {
             bandTops.push(el.getBoundingClientRect().top);
           }
         });
@@ -615,7 +854,7 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
   test("Leaflet 不越出地图容器（头栏不被地图盖住）", async (t) => {
     if (skipReason) return t.skip(skipReason);
     for (const width of [390, 1440]) {
-      const page = await browser!.newPage({ viewport: { width, height: 844 } });
+      const page = await browser!.newPage({ locale: "zh-CN", viewport: { width, height: 844 } });
       attachErrorCollector(page);
       await page.goto(`${BASE}/?browse=1`, { waitUntil: "domcontentloaded" });
       await page.waitForTimeout(6000);
@@ -664,36 +903,29 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
     }
   });
 
-  /*
-   * 滚动模型：移动端整页滚，桌面端固定一屏。
-   *
-   * 这是被真实反馈逼出来的。原来无条件 `h-screen overflow-hidden`，
-   * 在 iPhone 390×844 上实测：地图+剖面吃掉 515px，右栏只剩 **59px**，
-   * 而右栏有 3774px 内容要塞进这 59px 里滚 —— 用户的原话是
-   * "有的内容冻结，有的内容滑动，不协调"。
-   *
-   * 所以两种模式的边界必须钉死：小于 xl 交给整页滚动，xl 及以上才分栏。
-   * 断言的是**滚动归属**，不是具体像素 —— 版式可以调，但"内容区被压成一条缝"
-   * 这种结构性问题不该再出现。
-   */
-  test("滚动模型：移动端整页滚，桌面端固定一屏", async (t) => {
+  test("滚动模型：全幅头图下双端整页滚动，桌面地图吸顶", async (t) => {
     if (skipReason) return t.skip(skipReason);
 
     const probe = async (width: number) => {
-      const page = await browser!.newPage({ viewport: { width, height: 844 } });
+      const page = await browser!.newPage({ locale: "zh-CN", viewport: { width, height: 844 } });
       attachErrorCollector(page);
-      await page.goto(`${BASE}/route/yubeng`, { waitUntil: "domcontentloaded" });
+      await page.goto(`${BASE}/route/maclehose-trail`, { waitUntil: "domcontentloaded" });
       await page.waitForTimeout(5000);
+      if (width < 1024) {
+        await page.getByRole("button", { name: "路线与海拔" }).click();
+        await page.locator("dialog .leaflet-container").waitFor({ timeout: 6000 });
+      }
       const r = await page.evaluate(() => {
-        const kpi = [...document.querySelectorAll("div")].find(
-          (d) => d.textContent?.trim() === "总里程",
-        );
+        const map = document.querySelector(".leaflet-container");
+        let sticky = map?.parentElement;
+        while (sticky && getComputedStyle(sticky).position !== "sticky") sticky = sticky.parentElement;
+        const kpi = document.querySelector("#edit-trip");
         let box = kpi as HTMLElement | null;
         while (box && getComputedStyle(box).overflowY !== "auto") box = box.parentElement;
         return {
           pageScrollable: document.documentElement.scrollHeight > window.innerHeight + 2,
           innerScroll: box ? box.scrollHeight - box.clientHeight : 0,
-          boxHeight: box?.clientHeight ?? null,
+          mapSticky: !!sticky,
           mapHeight: Math.round(
             document.querySelector(".leaflet-container")?.getBoundingClientRect().height ?? 0,
           ),
@@ -709,12 +941,10 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
     assert.ok(mobile.mapHeight > 200, `移动端地图高度只有 ${mobile.mapHeight}px`);
 
     const desktop = await probe(1440);
-    assert.ok(!desktop.pageScrollable, "桌面端应当是固定一屏");
-    assert.ok(desktop.innerScroll > 500, `桌面端内容区应当内部滚动（实测溢出 ${desktop.innerScroll}px）`);
-    assert.ok(
-      (desktop.boxHeight ?? 0) > 400,
-      `桌面端内容区可视高度只有 ${desktop.boxHeight}px，太窄`,
-    );
+    assert.ok(desktop.pageScrollable);
+    assert.ok(desktop.mapSticky);
+    assert.equal(desktop.innerScroll, 0);
+    assert.ok(desktop.mapHeight > 200);
   });
 
   /*
@@ -731,7 +961,7 @@ describe("冒烟：流程能连起来，且控制台干净", () => {
    */
   test("全部路线页零控制台错误", async (t) => {
     if (skipReason) return t.skip(skipReason);
-    const page = await browser!.newPage({ viewport: { width: 1440, height: 900 } });
+    const page = await browser!.newPage({ locale: "zh-CN", viewport: { width: 1440, height: 900 } });
     attachErrorCollector(page);
 
     await page.goto(`${BASE}/?browse=1`, { waitUntil: "networkidle" });

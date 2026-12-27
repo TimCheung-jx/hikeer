@@ -1,6 +1,6 @@
 {
   "id": "annapurna-circuit",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "客栈/民宿",
@@ -93,10 +93,13 @@
     "provenance.sources.7.type": "官方公告",
     "provenance.sources.8.type": "官方公告",
     "provenance.sources.9.type": "官方公告",
-    "safety.signalCoverage": "大部分村落有信号，Thorong La 两侧与 Mustang 段有较长盲区。紧急电话 112；HRA 的 Thorong Phedi 诊所已停诊，最近医疗点在 Jomsom 与 Pokhara。",
+    "safety.signalCoverage": "大部分村落有信号，Thorong La 两侧与 Mustang 段有较长盲区。 有信号时，旅游警察 1144，警方协助 100。",
     "season.note": "NTB《Annapurna Conservation Area》官方 Best Season 原文：March-May; September-November。官方未宣布 Thorong La 冬季封闭，但高海拔垭口可能积雪，冬季翻垭口风险高。季风期 Manang / Mustang 属雨影区，相对可走（NTB《Trekking in Nepal》）。",
     "trail.summary": "绕安纳普尔纳峰一整圈，从亚热带峡谷走到青藏高原边缘再翻回。",
-    "trail.type": "穿越"
+    "trail.type": "穿越",
+    "safety.rescueNote": "出发前与向导和保险方确认失联预案、撤离方式和救援保障。警务求助不保证直升机派遣。Manang 救助站按季值守，须另核垭口两侧的医疗点及当季接驳。",
+    "provenance.sources.14.type": "官方公告",
+    "provenance.sources.15.type": "景区/管理方"
   },
   "en": {
     "access.lodging.0.at": "Endpoint",
@@ -190,9 +193,12 @@
     "provenance.sources.7.type": "Official notice",
     "provenance.sources.8.type": "Official notice",
     "provenance.sources.9.type": "Official notice",
-    "safety.signalCoverage": "Most villages have signal; there are long blind spots on both sides of Thorong La and in the Mustang section. Emergency number 112; the HRA clinic at Thorong Phedi has closed, and the nearest medical care is at Jomsom and Pokhara.",
+    "safety.signalCoverage": "Many villages have coverage. Expect gaps near Thorong La and in Mustang. With coverage, call 1144 for Tourist Police or 100 for police assistance.",
     "season.note": "NTB's Annapurna Conservation Area page gives the official Best Season as: March-May; September-November. It has not declared Thorong La closed in winter, but the high pass can hold snow and crossing it in winter is risky. In monsoon, Manang / Mustang lie in the rain shadow and remain relatively walkable (NTB 'Trekking in Nepal').",
     "trail.summary": "A full circuit of Annapurna, from subtropical gorges to the edge of the Tibetan plateau and back over the pass.",
-    "trail.type": "Traverse"
+    "trail.type": "Traverse",
+    "safety.rescueNote": "Agree on a lost-contact plan, evacuation and rescue coverage with your guide and insurer. Police assistance does not guarantee helicopter dispatch. The Manang aid post is seasonal. Confirm medical services and transport on both sides of the pass.",
+    "provenance.sources.14.type": "Official notice",
+    "provenance.sources.15.type": "Service provider"
   }
 }

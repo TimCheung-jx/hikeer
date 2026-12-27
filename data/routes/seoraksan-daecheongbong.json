@@ -2318,7 +2318,7 @@
       "오색 코스로 되돌아 하산",
       "한계령 방향 서북능선으로 우회 하산"
     ],
-    "nearestHospital": null,
+    "nearestHospital": "区域医疗参考：束草市束草医疗院区域急救中心。请由当地急救人员确认接诊和转运。",
     "rescueNote": "대청봉 정상은 강풍이 잦고 겨울 결빙 시 낙상 위험. 단독 산행 자제.",
     "satelliteRequired": null,
     "signalCoverage": "정상부 일부 통신 가능(미확인)."
@@ -2418,6 +2418,14 @@
         "type": "攻略集合站",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Sokcho Medical Center, Sokcho",
+        "url": "https://gwd.go.kr/portal/partinfo/health/medicalinstitutions%2C/hospital/emergencymedical",
+        "site": "gwd.go.kr",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "편도 5.0km·4시간, 왕복 10km·8시간은 KNPS 코스 안내 공식 값. 대청봉 1,708m는 KNPS 페이지에는 '한국 제3봉'만 있고 미터 표기가 없어 속초시 관광 페이지를 근거로 삼았다. 대피소 예약 규정은 KNPS 예약시스템 확인 필요.",

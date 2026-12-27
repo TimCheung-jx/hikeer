@@ -22,6 +22,7 @@
  *   pnpm tsx scripts/collect-geometry.ts --write    # 写入 data/routes/*.json
  */
 
+import { retainBends } from "./lib/track-sampling";
 import { execFileSync } from "node:child_process";
 import crypto from "node:crypto";
 import fs from "node:fs";
@@ -3109,12 +3110,6 @@ function indicesByDistance(pts: [number, number][], n: number): number[] {
   return out;
 }
 
-/** 按里程均匀抽稀到最多 max 个点（比 DP 简单可靠，轨迹显示够用） */
-function decimate(pts: [number, number][], max: number): [number, number][] {
-  if (pts.length <= max) return pts;
-  return indicesByDistance(pts, max).map((i) => pts[i]);
-}
-
 /* ────────────────────────  主流程  ──────────────────────── */
 
 const TARGET_TRACK_POINTS = 400;
@@ -3156,6 +3151,10 @@ async function processRoute(cfg: RouteConfig) {
   /** 非 OSM 来源的出处（官方开放数据等），写进 geometry.sources 供回溯 */
   let geometrySources: { title: string; url: string; license: string | null; fetchedAt: string }[] = [];
 
+  const prior = route.geometry as { quality?: string; track?: unknown[]; breaks?: number[] } | undefined;
+  if (prior?.quality === "osm_waypoints" && prior.track && prior.breaks?.length === prior.track.length - 1) {
+    return console.log("  · 仅保留独立航点，需人工核实后导入轨迹");
+  }
   if (ELEV_ONLY) {
     const prev = route.geometry as
       | {
@@ -3170,6 +3169,10 @@ async function processRoute(cfg: RouteConfig) {
       | undefined;
     if (!prev?.track || prev.track.length < 2) {
       console.log("     ✗ 没有可复用的轨迹（--elev-only 只补高程）");
+      return;
+    }
+    if ((route.geometry as { breaks?: number[] }).breaks?.length) {
+      console.log("     ✗ 分段轨迹须按原始分段文件采样，不能跨断点补高程");
       return;
     }
     track = prev.track;
@@ -3213,6 +3216,9 @@ async function processRoute(cfg: RouteConfig) {
       const ways: [number, number][][] = [];
       for (const el of d.elements as Record<string, unknown>[]) {
         if (el.type !== "way" || !el.geometry) continue;
+        const tags = el.tags as Record<string, string> | undefined;
+        if (!tags?.highway || tags.foot === "no") continue;
+        if (["private", "no"].includes(tags.access) && !["yes", "designated", "permissive"].includes(tags.foot)) continue;
         const pts = (el.geometry as { lat: number; lon: number }[]).map(
           (g) => [g.lat, g.lon] as [number, number],
         );
@@ -3436,6 +3442,7 @@ async function processRoute(cfg: RouteConfig) {
   }
 
   /* ③ 抽稀 + 采样真实高程 */
+  let trackKm: number[] | undefined;
   let elevation: { km: number; altM: number }[] = [];
   demUsed = new Set<DemProvider>();
 
@@ -3453,10 +3460,16 @@ async function processRoute(cfg: RouteConfig) {
       把两个数都打出来，才能判断"里程对不上"是采集问题还是抽稀问题。
       同时：**里程与高程按完整轨迹算，抽稀只影响画图**（见下面的 sampleElevation）。
     */
-    let rawKm = 0;
-    for (let i = 1; i < track.length; i++) rawKm += haversine(track[i - 1], track[i]);
     const fullTrack = track;
-    track = decimate(track, TARGET_TRACK_POINTS);
+    const cum = [0];
+    for (let i = 1; i < track.length; i++) cum.push(cum[i - 1] + haversine(track[i - 1], track[i]));
+    const rawKm = cum[cum.length - 1];
+    if (!ELEV_ONLY) {
+      const anchors = indicesByDistance(track, TARGET_TRACK_POINTS);
+      const indices = quality === "osm_waypoints" ? anchors : retainBends(track, anchors, rawKm);
+      track = indices.map(i => fullTrack[i]);
+      if (quality !== "osm_waypoints") trackKm = indices.map(i => cum[i]);
+    }
     console.log(
       `     · 抽稀至 ${track.length} 点；原始折线 ${rawKm.toFixed(1)} km`,
     );
@@ -3509,6 +3522,7 @@ async function processRoute(cfg: RouteConfig) {
 
   const geometry = {
     quality,
+    trackKm,
     track: track.map((p) => [Number(p[0].toFixed(5)), Number(p[1].toFixed(5))]),
     waypoints,
     elevation,
@@ -3541,7 +3555,9 @@ async function processRoute(cfg: RouteConfig) {
       console.log("     ✗ 采集未得到可信轨迹，不写入（保留原数据）");
       return;
     }
-    route.geometry = geometry;
+    route.geometry = ELEV_ONLY
+      ? { ...(route.geometry as object), elevation, terrain: terrainData ?? (route.geometry as { terrain?: unknown }).terrain }
+      : geometry;
     fs.writeFileSync(file, JSON.stringify(route, null, 2) + "\n");
     console.log(`     → 已写入（track ${geometry.track.length} 点, waypoints ${waypoints.length}, elev ${elevation.length}）`);
   } else {

@@ -1,6 +1,6 @@
 {
   "id": "pennine-way",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "酒店",
@@ -92,7 +92,24 @@
     "safety.signalCoverage": "村镇有 4G；Cross Fell、Cheviot 段信号弱或无。",
     "season.note": "官方标注全年开放；冬季高地积雪、泥炭地极度泥泞，且白昼短。多数人由南向北走（官方亦以 Edale→Kirk Yetholm 描述）。",
     "trail.summary": "纵贯英格兰北部的山脊长路，从峰区一路走到苏格兰边境",
-    "trail.type": "穿越"
+    "trail.type": "穿越",
+    "provenance.sources.8.type": "商业俱乐部",
+    "altitudeProfile.0.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.1.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.2.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.3.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.4.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.5.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.6.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.7.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.8.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.9.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.10.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.11.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.12.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.13.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.14.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.15.note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
   },
   "en": {
     "access.lodging.0.at": "End",
@@ -185,6 +202,23 @@
     "safety.signalCoverage": "4G in towns and villages; weak or no signal on the Cross Fell and Cheviot sections.",
     "season.note": "Officially open year-round; in winter the high ground holds snow, the peat is extremely muddy, and daylight is short. Most people walk south to north (the official description also runs Edale → Kirk Yetholm).",
     "trail.summary": "A ridge-long route down northern England, from the Peak District to the Scottish border",
-    "trail.type": "Traverse"
+    "trail.type": "Traverse",
+    "provenance.sources.8.type": "Commercial operator",
+    "altitudeProfile.0.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.1.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.2.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.3.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.4.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.5.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.6.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.7.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.8.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.9.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.10.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.11.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.12.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.13.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.14.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.15.note": "Mickledore 16-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation."
   }
 }

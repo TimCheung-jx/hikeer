@@ -4,7 +4,7 @@ import { ArrowRightIcon, CloseIcon, CompareIcon } from "@/components/Icons";
 import { withLocale, type Locale } from "@/i18n/config";
 import { copy, pickCopy } from "@/i18n/copy";
 import type { Route } from "@/lib/schema";
-import { clearHref, MAX_COMPARE, toggleHref, type SearchParams } from "@/lib/urls";
+import { clearHref, MAX_COMPARE, toggleHref, toSearchParams, type SearchParams } from "@/lib/urls";
 
 const COPY = copy({
   zh: {
@@ -36,6 +36,10 @@ export function CompareBar({ sp, selected, locale }: Props) {
   if (selected.length === 0) return null;
 
   const ready = selected.length >= 2;
+  const query = toSearchParams(sp);
+  query.delete("compare");
+  query.delete("c");
+  for (const route of selected) query.append("c", route.id);
 
   return (
     <div className="pointer-events-none fixed inset-x-0 bottom-5 z-30 flex justify-center px-4">
@@ -69,12 +73,7 @@ export function CompareBar({ sp, selected, locale }: Props) {
 
         {ready ? (
           <Link
-            href={withLocale(
-              locale,
-              `/compare?${new URLSearchParams(
-                selected.map((r) => ["c", r.id] as [string, string]),
-              ).toString()}`,
-            )}
+            href={withLocale(locale, `/compare?${query}`)}
             className="group inline-flex shrink-0 items-center gap-1.5 rounded-full bg-blaze py-1.5 pl-4 pr-2.5 text-body font-semibold text-card shadow-card transition hover:bg-brand"
           >
             <span>{t("compareCta")}</span>

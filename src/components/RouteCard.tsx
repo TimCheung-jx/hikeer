@@ -1,3 +1,4 @@
+import { mappedDays } from "@/lib/daily";
 import Link from "next/link";
 
 import { ElevationChart } from "@/components/ElevationChart";
@@ -9,6 +10,8 @@ import {
   VerdictIcon,
 } from "@/components/Icons";
 import { RouteVisualHeader } from "@/components/RouteVisualHeader";
+import { cardCoverUrl } from "@/lib/card-photo";
+import { previewGeometry } from "@/lib/geometry-preview";
 import { WeatherMini, type WeatherDay } from "@/components/WeatherStrip";
 import type { Availability } from "@/lib/availability";
 import { OPEN_ENDED_TRUST_DAYS, daysSinceVerification, verdictMeta } from "@/lib/availability";
@@ -151,8 +154,11 @@ export function RouteCard({
 
       {/* 视觉区：实景摄影 × 地形图切换 */}
       <RouteVisualHeader
-        geometry={geometry}
-        photos={route.photos}
+        geometry={previewGeometry(geometry)}
+        photos={route.photos.slice(0, 1).map((photo) => ({
+          ...photo,
+          thumbUrl: cardCoverUrl(route.id, photo.thumbUrl),
+        }))}
         name={route.name}
         regionLabel={regionName}
         altitudeLabel={altitudeText}
@@ -202,7 +208,7 @@ export function RouteCard({
       <div className="mt-auto px-5 pb-4 pt-3">
         <ElevationChart
           elevation={geometry.elevation}
-          dailyFallback={route.altitudeProfile}
+          dailyFallback={mappedDays(route)}
           variant="spark"
           quality={geometry.quality}
           locale={locale}

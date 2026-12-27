@@ -1,6 +1,6 @@
 {
   "id": "jiaming-lake",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "营地",
@@ -41,7 +41,7 @@
     "experience.suitableFor.0": "想完成百岳入門者",
     "experience.suitableFor.1": "3天2夜高山湖泊行程",
     "geometry.attribution": "轨迹 © OpenStreetMap contributors（ODbL 1.0）",
-    "geometry.note": "轨迹来自外部下载文件 jiaming-lake.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 23.6 km，抽稀到 356 点绘制；高程取自Copernicus/SRTM DEM。",
+    "geometry.note": "jiaming-lake.gpx 来自 OpenStreetMap 开放数据，图示已抽稀，高程为沿线 DEM 采样。",
     "geometry.terrain.source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）",
     "intensity.difficultyRationale": "官方建議3天2夜。向陽山3,603m、三叉山3,496m、嘉明湖3,310m。步道全長官方未公布，距離留空。",
     "location.area": "海端鄉・向陽國家森林遊樂區",
@@ -162,7 +162,7 @@
     "experience.suitableFor.0": "Beginners working toward their first Taiwan 100 Peaks summit",
     "experience.suitableFor.1": "A 3-day, 2-night alpine lake trip",
     "geometry.attribution": "Track © OpenStreetMap contributors (ODbL 1.0)",
-    "geometry.note": "Track comes from an external download file, jiaming-lake.gpx (official/open-data channel), not assembled from OSM relations. The file totals 23.6 km and is thinned to 356 points for drawing; elevation comes from the Copernicus/SRTM DEM.",
+    "geometry.note": "jiaming-lake.gpx uses OpenStreetMap data. The mapped line is simplified and elevations are DEM samples.",
     "geometry.terrain.source": "SRTM 30m (opentopodata.org) (terrain elevation only, no vegetation or buildings)",
     "intensity.difficultyRationale": "Officially suggested as 3 days, 2 nights. Xiangyang Mountain 3,603 m, Sancha Mountain 3,496 m, Jiaming Lake 3,310 m. The official pages do not publish the total distance, so the distance is left blank.",
     "location.area": "Haiduan Township · Xiangyang National Forest Recreation Area",

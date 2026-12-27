@@ -1,3 +1,4 @@
+import { mappedDays, partialDays } from "@/lib/daily";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -8,7 +9,7 @@ import { getRouteById } from "@/lib/db";
 import { altShort, days as fmtDays, km, metres, permitSummary, shortDate, UNKNOWN } from "@/lib/display";
 import { localizeRoute } from "@/lib/localize";
 import { pageLocale, pageMetadata } from "@/i18n/meta";
-import { tripStart, tripSpan } from "@/lib/urls";
+import { tripQuery, tripStart, tripSpan } from "@/lib/urls";
 import { printPalette } from "@/lib/palette";
 import { withLocale, type Locale } from "@/i18n/config";
 import { copy, pickCopy, type Translator } from "@/i18n/copy";
@@ -77,11 +78,14 @@ const SCALE_STEPS_KM = [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500];
 /* 打印页文案。中文照抄原稿，英文按 docs/翻译规范；键集由 zh 推导，漏一个键编译报错。 */
 const COPY = copy({
   zh: {
+    exampleTitle: "参考行程",
+    partialLabel: "（部分记录）",
+    endpoint: "日终点",
     backToPage: "← 回到页面",
     printHint:
       "按 ⌘P / Ctrl+P 存为 PDF。这一页已按纸面排版：不含交互控件与在线地图；页码与生成日期写在打印页边距里，浏览器开启「页眉页脚」即可看到。",
     cappedPrint:
-      "逐日判定上限 60 天：这里只核对了前 {covered} 天（按 {requested} 天行程），其余请分段判断。",
+      "这里只核对了前 {covered} 天（按 {requested} 天行程），其余请分段判断。",
     plannedStart: "计划出发 {date}",
     verdictPrefix: "出发日判定：",
     verdictSpan: "{from} – {to} · 共 {n} 天",
@@ -109,6 +113,7 @@ const COPY = copy({
     profileReal: "地形剖面",
     noProfileNoSamples: "无地形剖面（高程采样不足 4 点），只有点位与里程",
     noProfile: "无地形剖面",
+    qualityOfficial: "轨迹来自官方开放地理数据。",
     qualityRelation: "轨迹为 OpenStreetMap 实测测绘路线。",
     qualityRouted: "轨迹为沿 OSM 已测绘山径求解的路径，实际走法可能不同。",
     qualityWaypoints: "轨迹为点位之间的直线连线，仅供定位参考，切勿据此导航。",
@@ -145,7 +150,7 @@ const COPY = copy({
 
     safetyTitle: "下撤与通讯",
     rowEscape: "下撤路线",
-    rowHospital: "最近医院",
+    rowHospital: "医疗机构参考",
     rowSatellite: "卫星通讯",
     valueRecommended: "建议携带",
     valueNotRequired: "非必需",
@@ -173,11 +178,14 @@ const COPY = copy({
     pageCounter: "第 {page} 页 / 共 {pages} 页",
   },
   en: {
+    exampleTitle: "Sample itinerary",
+    partialLabel: " (partial)",
+    endpoint: "Day end",
     backToPage: "← Back to the route",
     printHint:
       "Press ⌘P / Ctrl+P to save as PDF. This page is laid out for paper: no interactive controls and no online map. Page numbers and the generation date live in the print margins — enable “Headers and footers” in the print dialog to see them.",
     cappedPrint:
-      "Day-by-day checks are capped at 60 days: only the first {covered} days of a {requested}-day trip were checked; judge the rest in segments.",
+      "Only the first {covered} days of a {requested}-day trip were checked; judge the rest in segments.",
     plannedStart: "Planned start {date}",
     verdictPrefix: "Verdict for your start date: ",
     verdictSpan: "{from} – {to} · {n} days",
@@ -205,6 +213,7 @@ const COPY = copy({
     profileReal: "Terrain profile",
     noProfileNoSamples: "No terrain profile (fewer than four elevation samples) — waypoints and distance only",
     noProfile: "No terrain profile",
+    qualityOfficial: "The track comes from official open GIS data.",
     qualityRelation: "The track is a surveyed OpenStreetMap route.",
     qualityRouted: "The track is a path solved along surveyed OSM trails; the actual route may differ.",
     qualityWaypoints: "The track is straight lines between waypoints — for orientation only; never navigate by it.",
@@ -241,7 +250,7 @@ const COPY = copy({
 
     safetyTitle: "Escape and communication",
     rowEscape: "Escape routes",
-    rowHospital: "Nearest hospital",
+    rowHospital: "Medical facilities",
     rowSatellite: "Satellite communicator",
     valueRecommended: "Recommended",
     valueNotRequired: "Not required",
@@ -361,8 +370,9 @@ export default async function PrintPage({
    * `routeAxisKm` 与 `buildTrackProfile` 内部是同一套优先级（官方里程 → 剖面轴 →
    * 逐日合计 → 轨迹弦长），所以剖面 x 轴终点、地图比例尺、KPI 里程能互相对上。
    */
-  const profile = buildTrackProfile(g, route.altitudeProfile, route.intensity.distanceKm);
-  const axisRaw = routeAxisKm(g, route.altitudeProfile, route.intensity.distanceKm);
+  const mapDays = mappedDays(route);
+  const profile = buildTrackProfile(g, mapDays, route.intensity.distanceKm);
+  const axisRaw = routeAxisKm(g, mapDays, route.intensity.distanceKm);
   const axisKm = axisRaw > 0 ? axisRaw : (profile[profile.length - 1]?.dist ?? 0);
 
   /*
@@ -451,7 +461,7 @@ export default async function PrintPage({
    * （buildMilestones 用 profile 取当日累计里程处的点，再 pointAtKm 插值回经纬度）。
    */
   const campMarks = projection
-    ? buildMilestones(g.waypoints, profile, route.altitudeProfile)
+    ? buildMilestones(g.waypoints, profile, mapDays)
         .filter((m) => m.source === "camp")
         .flatMap((m) => {
           const p = pointAtKm(profile, m.dist);
@@ -626,7 +636,7 @@ export default async function PrintPage({
       {/* 屏幕上的操作条，打印时消失 */}
       <div className="mb-6 flex flex-wrap items-center gap-3 print:hidden">
         <Link
-          href={withLocale(locale, `/?open=${route.id}`)}
+          href={withLocale(locale, `/route/${route.id}${tripQuery(startISO, tripSpan(sp, 0))}`)}
           className="text-aux text-brand hover:underline"
         >
           {t("backToPage")}
@@ -686,6 +696,8 @@ export default async function PrintPage({
         </div>
       )}
 
+      {!route.permit.itinerarySuspended && (
+      <>
       {/* ── 关键数字 ── */}
       <div className="mt-4 grid grid-cols-4 gap-3 break-inside-avoid border-y border-line py-3">
         {[
@@ -716,7 +728,7 @@ export default async function PrintPage({
           {axisKm > 0 && t("axisNote", { km: kmTick(axisKm) })}
           {t("sentenceEnd")}
         </p>
-        <div className="flex gap-4">
+        <div className="print-route-figures flex gap-4">
           <figure className="shrink-0">
             {projection && trackSegments.length > 0 ? (
               <svg
@@ -1050,7 +1062,7 @@ export default async function PrintPage({
           </figure>
         </div>
         <p className="mt-1.5 text-ann leading-relaxed text-ink-faint">
-          {g.quality === "osm_relation"
+          {g.quality === "official_gis" ? t("qualityOfficial") : g.quality === "osm_relation"
             ? t("qualityRelation")
             : g.quality === "osm_routed"
               ? t("qualityRouted")
@@ -1062,11 +1074,13 @@ export default async function PrintPage({
           {t("sentenceEnd")}
         </p>
       </section>
+      </>
+      )}
 
       {/* ── 逐日行程 ── */}
       {route.altitudeProfile.length > 0 && (
         <section className="mt-4 break-inside-avoid">
-          <h2 className="mb-2 text-sub font-semibold text-ink">{t("dailyTitle")}</h2>
+          <h2 className="mb-2 text-sub font-semibold text-ink">{route.exampleItinerary ? t("exampleTitle") : t("dailyTitle")}{partialDays(route) && t("partialLabel")}</h2>
           <table className="w-full border-collapse text-body">
             <thead>
               <tr className="border-b border-line text-left text-ann text-ink-faint">
@@ -1075,7 +1089,7 @@ export default async function PrintPage({
                 <th className="py-1 pr-2 text-right font-normal">{t("thAscent")}</th>
                 <th className="py-1 pr-2 text-right font-normal">{t("thMaxAltToday")}</th>
                 <th className="py-1 pr-2 text-right font-normal">{t("thCampAlt")}</th>
-                <th className="py-1 font-normal">{t("thCamp")}</th>
+                <th className="py-1 font-normal">{route.exampleItinerary ? t("endpoint") : t("thCamp")}</th>
               </tr>
             </thead>
             <tbody className="font-mono tabular-nums">

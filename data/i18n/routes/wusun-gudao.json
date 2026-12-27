@@ -1,6 +1,6 @@
 {
   "id": "wusun-gudao",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "青旅",
@@ -162,7 +162,9 @@
     "windows.0.reason": "南北两个入口自 2025-07-30 起同步关闭，且此后未再正式恢复：拜城县文旅局 7 月 30 日公告关闭黑英山乡南入口（高温、雷电、短时强降水导致冰雪融化、山洪增多、河床水位上涨），伊犁文旅同日公告特克斯县关闭琼库什台村北入口与乔拉克铁热克镇阿热善温泉入口（「当前已不具备徒步穿越活动的安全条件」）。公告原文均写「待符合开放条件后第一时间开放」——即这是暂停，不是永久封闭；但截至 2026-10-29 未见任何恢复公告。",
     "windows.0.scope": "北入口（琼库什台村、阿热善温泉）与南入口（黑英山乡）双向关闭",
     "windows.1.reason": "拜城县文旅局 2026-04-10 公告：严禁任何组织、个人在乌孙古道全线山区开展任何形式的徒步、穿越、登山、户外露营、野炊、骑马野骑、车辆探险穿越；严禁任何机构及个人组织、招揽、承接上述活动。违规进山依法依规严肃处理，因违规进山造成事故、产生救援费用的一切后果与费用由当事人自行承担。这不是「暂停开放」而是禁止性规定，故单列一条，与上一条的「暂停」区分开。",
-    "windows.1.scope": "乌孙古道全线山区（拜城县文旅局辖区口径；北侧特克斯县另发同类禁令）"
+    "windows.1.scope": "乌孙古道全线山区（拜城县文旅局辖区口径；北侧特克斯县另发同类禁令）",
+    "provenance.sources.12.type": "景区/管理方",
+    "safety.nearestHospital": "区域医疗参考：北侧特克斯县人民医院。路线维持禁入。请由当地急救人员确认接诊和转运。"
   },
   "en": {
     "access.lodging.0.at": "End",
@@ -325,6 +327,8 @@
     "windows.0.reason": "Both the north and south entrances have been closed simultaneously since 2025-07-30 and have not been formally reopened since: the Baicheng county culture and tourism bureau's 30 July notice closed the Heiyingshan township south entrance (high temperatures, thunderstorms and short-duration heavy rain causing snow and ice to melt, more flash floods and a rising riverbed water level), and Ili tourism announced the same day that Tekes county was closing the Qiongkushitai village north entrance and the Areshan hot-spring entrance in Qiaolake Terek township (“currently no longer safe conditions for hiking traverses”). Both notices say “to be reopened at the first opportunity once conditions permit” — i.e. this is a suspension, not a permanent closure; but as of 2026-10-29 no reopening notice has appeared.",
     "windows.0.scope": "The north entrances (Qiongkushitai village, Areshan hot spring) and the south entrance (Heiyingshan township) closed in both directions",
     "windows.1.reason": "Baicheng county culture and tourism bureau notice of 2026-04-10: any organisation or individual is strictly prohibited from conducting any form of hiking, traverse, mountaineering, outdoor camping, open-air cooking, horse riding or off-road vehicle exploration across the entire mountain area of the Wusun Ancient Trail; any institution or individual is strictly prohibited from organising, soliciting or undertaking such activities. Illegal entry will be dealt with seriously according to law, and all consequences and costs of accidents or rescue caused by illegal entry shall be borne by the individuals concerned. This is a prohibitive rule rather than a “suspension”, so it is listed separately to distinguish it from the suspension in the previous item.",
-    "windows.1.scope": "The entire mountain area of the Wusun Ancient Trail (within Baicheng county culture and tourism bureau's jurisdiction; the north side, Tekes county, has issued a similar ban)"
+    "windows.1.scope": "The entire mountain area of the Wusun Ancient Trail (within Baicheng county culture and tourism bureau's jurisdiction; the north side, Tekes county, has issued a similar ban)",
+    "provenance.sources.12.type": "Site / managing authority",
+    "safety.nearestHospital": "Regional facility: Tekes County People’s Hospital on the northern side. Entry remains prohibited. Confirm care and transport with local emergency services."
   }
 }

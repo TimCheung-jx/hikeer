@@ -1,6 +1,6 @@
 {
   "id": "mount-assiniboine",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "营地",
@@ -36,7 +36,7 @@
     "experience.suitableFor.1": "想看不列颠哥伦比亚省落基山标志性山峰的人",
     "experience.suitableFor.2": "能接受无信号、无补给的人",
     "geometry.attribution": "轨迹 © OpenStreetMap contributors（ODbL 1.0）",
-    "geometry.note": "轨迹来自外部下载文件 mount-assiniboine.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 50.0 km，抽稀到 384 点绘制；高程取自Copernicus/SRTM DEM。",
+    "geometry.note": "mount-assiniboine.gpx 来自 OpenStreetMap 开放数据，图示已抽稀，高程为沿线 DEM 采样。",
     "geometry.terrain.source": "Open-Meteo / Copernicus DEM（地形高程，不含植被与建筑）",
     "geometry.waypoints.0.note": "OSM 名称：Og Lake Campground",
     "intensity.difficultyRationale": "官方给 Sunshine Village→Magog 27 km / 约 8 h、爬升 488 m、最高 2,408 m；Wonder Pass 线到 Mount Shark 为 22 km + 4.5 km、爬升 700 m、最高 2,378 m。两天各 8 小时以上负重行进，无公路、无补给，天气窗口短。",
@@ -140,7 +140,7 @@
     "experience.suitableFor.1": "People who want to see British Columbia's signature Rockies peak",
     "experience.suitableFor.2": "People who accept no signal and no resupply",
     "geometry.attribution": "Track © OpenStreetMap contributors (ODbL 1.0)",
-    "geometry.note": "The track comes from an external download, mount-assiniboine.gpx (an official/open-data channel), not from joined OSM relations. The file totals 50.0 km and was thinned to 384 points for drawing; elevation comes from Copernicus/SRTM DEM.",
+    "geometry.note": "mount-assiniboine.gpx uses OpenStreetMap data. The mapped line is simplified and elevations are DEM samples.",
     "geometry.terrain.source": "Open-Meteo / Copernicus DEM (terrain elevation, no vegetation or buildings)",
     "geometry.waypoints.0.note": "OSM name: Og Lake Campground",
     "intensity.difficultyRationale": "Officially Sunshine Village→Magog is 27 km / about 8 h with 488 m of ascent and a high point of 2,408 m; the Wonder Pass line to Mount Shark is 22 km + 4.5 km with 700 m of ascent and a high point of 2,378 m. Both days mean 8+ hours under load, with no road and no resupply, in a short weather window.",

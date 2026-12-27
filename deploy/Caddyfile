@@ -25,6 +25,43 @@ www.hikeer.vip {
 hikeer.vip {
 	encode zstd gzip
 
+	handle /site-visits.sealed {
+		root * /srv/hikeer/public
+		header Cache-Control "no-store"
+		file_server
+	}
+
+	# Anonymous, write-only counters. Discard the complete request and response headers.
+	log visits {
+		no_hostname
+		output file /var/log/caddy/visits.json {
+			roll_size 5MiB
+			roll_keep 6
+		}
+		format filter {
+			wrap json
+			fields {
+				request delete
+				resp_headers delete
+			}
+		}
+	}
+	@visit {
+		method POST
+		path /_visit/0 /_visit/1 /_visit/u
+		header_regexp Origin ^https://(www[.])?(timcheung[.]cn|gacc[.]hk)$
+	}
+	route /_visit/* {
+		log_name visits
+		handle @visit {
+			log_append site {http.request.header.Origin}
+			log_append kind {http.request.uri.path}
+			respond 204
+		}
+		respond 404
+	}
+
+
 	header {
 		# 一年 HSTS：证书稳定后开启。若以后要临时退回 http，先把它删掉再等 max-age 过期
 		Strict-Transport-Security "max-age=31536000; includeSubDomains"
@@ -38,11 +75,14 @@ hikeer.vip {
 	@immutable path /_next/static/*
 	header @immutable Cache-Control "public, max-age=31536000, immutable"
 
-	# 页面本身不缓存：数据会随 ingest / 公告更新而变化
-	@html {
-		not path /_next/* /api/* /icon.png /apple-icon.png /icons/* /manifest.webmanifest /logo.png
-	}
-	header @html Cache-Control "no-cache"
+	# 落地页实景图与卡片缩略图（scripts/build-*.mjs 生成）的缓存头在
+	# next.config.ts 的 headers() 里设置 —— Caddy 这边再覆盖会写出两个
+	# 同名 Cache-Control 响应头，反而让浏览器的行为不确定。
+
+	# 页面缓存由应用层负责（server.mjs 的微缓存会给出
+	# `public, max-age=60, stale-while-revalidate=600`）。
+	# 这里不要再覆盖成 no-cache：否则浏览器每次都要回源校验，
+	# 白白多一个 RTT —— 实测线上 TTFB 有 1.4s 就是这么堆出来的。
 
 	reverse_proxy 127.0.0.1:4321 {
 		header_up X-Real-IP {remote_host}

@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 
-import { km } from "@/lib/display";
+
 import { disposeMap, resetLeafletContainer } from "@/lib/leaflet-lifecycle";
 import { mapColors, palette } from "@/lib/palette";
 import { pointAtKm, trackSegments, type Milestone, type TrackPoint } from "@/lib/trackmath";
@@ -63,6 +63,14 @@ interface TileSource {
   maxZoom: number;
 }
 
+const streetTiles: TileSource = {
+      id: "osm",
+      labelKey: "srcOsm",
+      url: "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+      attrKey: "attrOsm",
+      maxZoom: 19,
+    };
+
 const SOURCES: Record<BaseLayer, TileSource[]> = {
   topo: [
     {
@@ -72,6 +80,7 @@ const SOURCES: Record<BaseLayer, TileSource[]> = {
       attrKey: "attrOpenTopo",
       maxZoom: 17,
     },
+    streetTiles,
     {
       id: "esri-topo",
       labelKey: "srcEsriTopo",
@@ -104,13 +113,7 @@ const SOURCES: Record<BaseLayer, TileSource[]> = {
     },
   ],
   street: [
-    {
-      id: "osm",
-      labelKey: "srcOsm",
-      url: "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
-      attrKey: "attrOsm",
-      maxZoom: 19,
-    },
+    streetTiles,
     {
       id: "esri-street",
       labelKey: "srcEsriStreet",
@@ -120,9 +123,6 @@ const SOURCES: Record<BaseLayer, TileSource[]> = {
     },
   ],
 };
-
-/** 一个源连续失败多少次就判定它不可用。太小会被偶发超时误伤，太大用户已经看到空白了 */
-const FAIL_THRESHOLD = 3;
 
 /**
  * 看门狗：这么多毫秒内**一张瓦片都没加载出来**，就判定该源不可用。
@@ -169,12 +169,12 @@ const COPY = copy({
 
     trackGap: "图示轨迹 {track} · 官方 {official}",
     trackGapTitle:
-      "轨迹是等距抽稀到 400 点的简化折线，弦长会比真实路线短；KPI 里的总里程仍用官方/声明值。",
+      "地图显示简化轨迹，弯道细节和覆盖范围会影响图示长度。总里程采用官方或路线资料中的数值。",
     breakNote: "轨迹 {n} 处不连续 · 断点未连线",
     breakNoteTitle:
       "OSM 数据分片顺序错乱造成的拼接跳跃，断点两边不是连着的路；地图上按段绘制，断点之间不连线。",
 
-    zoomIn: "放大",
+    retry: "重新加载底图", stage: "第 {n} 段", startPin: "起", endPin: "终", loopPin: "起终", zoomIn: "放大",
     zoomOut: "缩小",
     attrCollapse: "收起地图署名",
     attrExpand: "展开地图署名与版权",
@@ -218,12 +218,12 @@ const COPY = copy({
 
     trackGap: "Mapped track {track} · official {official}",
     trackGapTitle:
-      "The track is a simplified polyline thinned to 400 points, so its chord length runs shorter than the real route; key numbers still use the official/stated distance.",
+      "The map uses a simplified track. Bends and route coverage affect its length. Total distance follows the published route data.",
     breakNote: "{n} breaks in the track · not connected",
     breakNoteTitle:
       "Jumps caused by unordered OSM fragments — the two sides of a break aren't a continuous path, so the map draws each segment separately.",
 
-    zoomIn: "Zoom in",
+    retry: "Retry map", stage: "Stage {n}", startPin: "S", endPin: "F", loopPin: "S/F", zoomIn: "Zoom in",
     zoomOut: "Zoom out",
     attrCollapse: "Hide map attribution",
     attrExpand: "Show map attribution and credits",
@@ -292,8 +292,7 @@ interface Props {
   /** 当前里程对应的高程，显示在角标上 */
   activeEle: number | null;
   routeName: string;
-  /** 官方/声明里程；与 geometry.lengthKm 差 >8% 时在图上注明「图示轨迹有多长」 */
-  distanceKm: number | null;
+  stages: boolean;
 }
 
 export function MapPane({
@@ -306,7 +305,8 @@ export function MapPane({
   onLayerChange,
   activeEle,
   routeName,
-  distanceKm,
+  stages,
+
 }: Props) {
   const t = useCopy(COPY);
   const locale = useLocale();
@@ -350,9 +350,9 @@ export function MapPane({
    * 不该被街道图的失败牵连。
    * `failed` 按源 id 记，全局共享：同一个源在别处失败过，这里就不必再试一遍。
    */
-  const [idx, setIdx] = useState<Record<BaseLayer, number>>({ topo: 0, satellite: 0, street: 0 });
+
   const [failed, setFailed] = useState<string[]>([]);
-  const errCountRef = useRef(0);
+
   /** 记住"降级到了哪个源"而不是记住一句话 —— 文案要跟着语言走 */
   const [fallbackSrc, setFallbackSrc] = useState<TileSource | null>(null);
   /** 署名默认收起 —— 常驻一条署名会吃掉 10–15% 的地图高度，还换行不齐 */
@@ -373,20 +373,6 @@ export function MapPane({
   const allFailed = usable < 0;
   /** 当前源的版权行（按语言取）—— 换源时 add/remove 用的就是这一条 */
   const attribution = pickCopy(locale, ATTR_COPY)(source.attrKey);
-
-  /*
-   * 图示轨迹 vs 官方里程。
-   *
-   * geometry.track 是原始折线等距抽稀到 400 点的结果，弦长系统性偏短
-   * （GR10：官方 926km、图上 629km）。差得明显时要在图上说清楚，
-   * 否则用户会把「图上量出来的 629km」当成路线真实长度。
-   */
-  const trackLengthKm = geometry.lengthKm;
-  const trackGap =
-    distanceKm !== null &&
-    distanceKm > 0 &&
-    trackLengthKm !== null &&
-    Math.abs(trackLengthKm - distanceKm) / distanceKm > 0.08;
 
   const latlngs = useMemo(
     () => profile.map((p) => [p.lat, p.lon] as [number, number]),
@@ -420,18 +406,9 @@ export function MapPane({
         resetLeafletContainer(holder.current);
 
         const map = L.map(holder.current, {
-          /*
-            缩放按钮**不用 Leaflet 自带的**。
-
-            自带的会被钉在 top-left 的 10px 处，而那里正好是路线名牌的位置 ——
-            两者曾经完全叠在一起（实测：都在 x=21 / y=77）。更麻烦的是它的尺寸
-            由 Leaflet 的 CSS 决定，改名牌位置就得赌它多高，换个字体就错位。
-
-            改成自己渲染（见下面 render 里的纵向布局），把名牌和按钮放进同一个
-            flex 列：**结构上就不可能再重叠**，也不依赖任何魔数间距。
-          */
           zoomControl: false,
-          scrollWheelZoom: true, // 桌面端可以滚轮缩放，符合仪表盘预期
+          zoomSnap: 0.1,
+          scrollWheelZoom: false,
           attributionControl: true,
         });
         // import 是异步的，await 期间可能已经卸载 —— 这时不能把实例留在文档外
@@ -452,9 +429,9 @@ export function MapPane({
          * 实测切三次之后地图右下角同时挂着三个源的署名。
          */
         const tile = L.tileLayer(SOURCES[layer][0].url, {
-          maxZoom: SOURCES[layer][0].maxZoom,
+          maxZoom: 19, maxNativeZoom: SOURCES[layer][0].maxZoom,
           attribution: "",
-        }).addTo(map);
+        });
         tileRef.current = tile;
 
         // （瓦片失败与挂起的检测统一放在下面的换源 effect 里，避免两处重复计数）
@@ -473,7 +450,7 @@ export function MapPane({
           baseHaloRef.current.push(
             L.polyline(pts, {
               color: mapColors.routeHalo,
-              weight: 7,
+              weight: 9,
               opacity: 0.9,
               lineJoin: "round",
               lineCap: "round",
@@ -481,8 +458,8 @@ export function MapPane({
           );
           baseLayerRef.current.push(
             L.polyline(pts, {
-              color: mapColors.route,
-              weight: 3,
+              color: palette.blaze,
+              weight: 4,
               opacity: 0.9,
               lineJoin: "round",
               lineCap: "round",
@@ -547,7 +524,16 @@ export function MapPane({
           geometryAttrRef.current = geometry.attribution;
         }
 
-        map.fitBounds(L.latLngBounds(latlngs), { padding: [24, 24] });
+        const last = latlngs[latlngs.length - 1];
+        const loop = map.distance(latlngs[0], last) < 100;
+        const labels = loop ? [t("loopPin")] : [t("startPin"), t("endPin")];
+        labels.forEach((text, i) => {
+          L.marker(i ? last : latlngs[0], {
+            interactive: false, keyboard: false,
+            icon: L.divIcon({ className: i ? "trail-end" : "trail-start", html: text, iconSize: [loop ? 36 : 26, 26] }),
+          }).addTo(map);
+        });
+        map.fitBounds(L.latLngBounds(latlngs), { paddingTopLeft: [24, 68], paddingBottomRight: [48, 32] });
         readyRef.current = true;
         setMapReady(true);
       } catch (err) {
@@ -560,9 +546,11 @@ export function MapPane({
       disposeMap(mapRef.current);
       mapRef.current = null;
       readyRef.current = false;
+      appliedAttrRef.current = null;
+      setMapReady(false);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [latlngs, segments]);
+  }, [latlngs, segments, locale]);
 
   /* ── 图层切换：只换瓦片，不重建地图 ──
      重建会让视野、缩放全部归零，用户每切一次图就要重新找位置 */
@@ -586,10 +574,9 @@ export function MapPane({
       appliedAttrRef.current = attribution;
     }
 
-    t.setUrl(source.url);
-    t.options.maxZoom = source.maxZoom;
-    // 换源后必须重画，否则旧瓦片会留在画布上
-    t.redraw();
+    t.setUrl(source.url, true);
+    t.options.maxNativeZoom = source.maxZoom;
+
 
     /*
      * 两条失败通路，缺一不可：
@@ -621,29 +608,18 @@ export function MapPane({
     const onLoad = (e: { tile?: HTMLImageElement }) => {
       if (e.tile && e.tile.naturalWidth > 0) {
         okLoads += 1;
-        errCountRef.current = 0;
       }
     };
     const onError = (e: { tile?: HTMLImageElement }) => {
-      /*
-       * 单张瓦片失败时先把这张图藏掉。
-       *
-       * 不藏的话 Leaflet 会留一个破图/灰块，GR20 的地图上就是一格一格的空洞。
-       * 藏掉后露出的是容器的 paper 底色（见初始化里的 getContainer().style.background），
-       * 视觉上等于「这一格暂时没图」，而不是「这条路线断了」。
-       *
-       * 不用 errorTileUrl：透明占位图会被 naturalWidth 统计成"加载成功"，
-       * 看门狗因此永远不会降级。
-       */
+      // Successful neighbours must not hide a missing tile. Switch the whole layer.
       if (e.tile) e.tile.style.visibility = "hidden";
-      errCountRef.current += 1;
-      if (errCountRef.current >= FAIL_THRESHOLD) {
-        errCountRef.current = 0;
-        setFailed((prev) => (prev.includes(source.id) ? prev : [...prev, source.id]));
-      }
+      setFailed((prev) => (prev.includes(source.id) ? prev : [...prev, source.id]));
     };
     t.on("tileload", onLoad);
     t.on("tileerror", onError);
+    // Leaflet redraw() uses the fractional viewport zoom as a tile index.
+    // Mounting the layer computes an integer tile level and preserves the map view.
+    t.addTo(map);
 
     const watchdog = setTimeout(() => {
       if (okLoads === 0) {
@@ -657,6 +633,7 @@ export function MapPane({
     return () => {
       t.off("tileload", onLoad);
       t.off("tileerror", onError);
+      t.remove();
       clearTimeout(watchdog);
     };
   }, [
@@ -708,8 +685,8 @@ export function MapPane({
     group.clearLayers();
 
     if (activeDay === null) {
-      for (const l of baseLayerRef.current) l.setStyle({ opacity: 0.9, weight: 3 });
-      for (const l of baseHaloRef.current) l.setStyle({ opacity: 0.9, weight: 7 });
+      for (const l of baseLayerRef.current) l.setStyle({ opacity: 1, weight: 4 });
+      for (const l of baseHaloRef.current) l.setStyle({ opacity: 1, weight: 9 });
       return;
     }
 
@@ -769,24 +746,11 @@ export function MapPane({
     <div className="relative isolate h-full w-full overflow-hidden rounded-lg border border-line bg-card">
       <div ref={holder} className="h-full w-full" />
 
-      {/*
-        图层切换。
-        桌面放在右上角；移动端不能放右上 —— 390px 宽时它和左上角名牌必然重叠，
-        实测名牌被压掉一截、最小的那个图层按钮被完全盖住。
-        移动端于是把它挪进左上角那一列（名牌下方），按钮也更紧凑。
-      */}
-      <div className="absolute right-2.5 top-2.5 z-[400] hidden sm:block">{layerSwitcher}</div>
-
-      {/*
-        左上：路线名 + 几何来源 + 缩放按钮，**同一个纵向 flex 列**。
-
-        为什么放在一列里：这两样以前各自绝对定位，结果完全叠在一起
-        （Leaflet 的 zoom 控件和我方名牌都在 top-left 10px 处）。
-        放进同一个 normal-flow 列之后，名牌换行变高也好、字体变化也好，
-        下面的按钮会自动跟着走 —— 结构上不可能重叠，不需要猜偏移量。
-
-        宽度上限留出右上角图层切换器的位置（约 177px），否则长路线名会压过去。
-      */}
+      <div className="absolute right-2.5 top-2.5 z-[450] hidden sm:block">{layerSwitcher}</div>
+      <select className="absolute right-2 top-2 z-[450] rounded-md border border-line bg-card p-2 text-ann sm:hidden"
+        aria-label={t(LAYER_KEY[layer])} value={layer} onChange={e => onLayerChange(e.target.value as BaseLayer)}>
+        {(Object.keys(SOURCES) as BaseLayer[]).map(k => <option key={k} value={k}>{t(LAYER_KEY[k])}</option>)}
+      </select>
       <div className="pointer-events-none absolute left-2.5 top-2.5 z-[400] flex max-w-[calc(100%-9rem)] flex-col items-start gap-1.5 sm:max-w-[calc(100%-13rem)]">
         <div
           data-map-overlay="name"
@@ -838,16 +802,6 @@ export function MapPane({
                     ? t("qualityWaypoints")
                     : t("qualityNone")}
           </div>
-          {/*
-            图示轨迹长度 vs 官方里程。
-            轨迹是等距抽稀到 400 点的简化折线，弦长系统性偏短（GR10：官方 926km / 图上 629km）。
-            差得明显时单独写一行，不把两个数揉成一个。
-          */}
-          {trackGap && trackLengthKm !== null && distanceKm !== null && (
-            <div className="text-ann text-ink-faint" title={t("trackGapTitle")}>
-              {t("trackGap", { track: km(trackLengthKm), official: km(distanceKm) })}
-            </div>
-          )}
           {breakCount > 0 && (
             <div className="text-ann text-ink-faint" title={t("breakNoteTitle")}>
               {t("breakNote", { n: breakCount })}
@@ -856,13 +810,13 @@ export function MapPane({
           </div>
         </div>
 
-        <div className="pointer-events-auto sm:hidden">{layerSwitcher}</div>
+      </div>
 
         {/* 只有地图就绪后按钮才有意义 */}
         {mapReady && (
           <div
             data-map-overlay="zoom"
-            className="pointer-events-auto flex flex-col overflow-hidden rounded-lg border border-line bg-card/95 shadow-card backdrop-blur"
+            className="absolute bottom-12 right-2.5 z-[450] pointer-events-auto flex flex-col overflow-hidden rounded-lg border border-line bg-card/95 shadow-card backdrop-blur"
           >
             <button
               type="button"
@@ -885,7 +839,6 @@ export function MapPane({
             </button>
           </div>
         )}
-      </div>
 
       {/*
         署名收进右下角「©」按钮，点开才显示。
@@ -916,7 +869,7 @@ export function MapPane({
         地形细节、路网密度都变了，用户有权知道自己在看什么。
       */}
       {fallbackSrc && !allFailed && (
-        <div className="absolute bottom-11 right-2.5 z-[400] flex items-center gap-2 rounded-lg border border-warn/30 bg-warn-soft/95 px-2.5 py-1.5 text-ann text-warn-ink shadow-card backdrop-blur">
+        <div className="absolute bottom-11 right-14 z-[400] max-w-[72%] flex items-center gap-2 rounded-lg border border-warn/30 bg-warn-soft/95 px-2.5 py-1.5 text-ann text-warn-ink shadow-card backdrop-blur">
           <span aria-hidden>⚠</span>
           {t("fallbackNote", { source: t(fallbackSrc.labelKey) })}
           <span className="text-warn-ink/70">{t("fallbackSuffix")}</span>
@@ -935,13 +888,14 @@ export function MapPane({
             <b className="font-medium text-ink">{t("allFailedB")}</b>
             {t("allFailedC")}
           </p>
+          <button className="mt-2 font-medium text-brand underline" onClick={() => setFailed([])}>{t("retry")}</button>
         </div>
       )}
 
       {/* 读数角标 */}
       {activeKm !== null && activePoint && (
         <div className="pointer-events-none absolute bottom-2.5 left-2.5 z-[400] rounded-lg bg-ink/90 px-3 py-1.5 font-mono text-aux tabular-nums text-white shadow-card-lift">
-          <div className="flex items-baseline gap-3">
+          <div className="flex flex-wrap items-baseline gap-x-2">
             <span>
               <span className="text-white/55">{t("readKm")}</span>
               {activeKm.toFixed(1)} km
@@ -960,7 +914,7 @@ export function MapPane({
               </span>
             )}
             {activePoint.dayId !== null && (
-              <span className="text-white/55">D{activePoint.dayId}</span>
+              <span className="text-white/55">{stages ? t("stage", { n: activePoint.dayId }) : `D${activePoint.dayId}`}</span>
             )}
           </div>
         </div>

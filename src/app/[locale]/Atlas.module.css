@@ -1,0 +1,80 @@
+.atlas{margin:0; background:#faf9f4; color:#142e24; font:15px/1.55 system-ui,"PingFang SC",sans-serif; --green:#104d39}
+.atlas button:not([aria-pressed]), .atlas input, .atlas select {cursor:pointer}
+.atlas button:hover, .atlas a:hover {opacity:.78}
+.atlas a {color:inherit}
+.atlas header, .atlas nav, .atlas .row, .atlas form, .atlas .stats {display:flex; align-items:center}
+.atlas header, .atlas .row {justify-content:space-between}
+.atlas header {height:78px; position:absolute; inset:0 6% auto; z-index:2}
+.atlas nav {gap:27px; font-size:14px; font-weight:550}
+.atlas header svg {display:block}
+.atlas .action {background:var(--green); color:white; border-radius:32px; padding:12px 22px; font-weight:550}
+.atlas .scene {position:relative; background:linear-gradient(#faf9f4 0%,#faf9f4b3 12%,transparent 38%),linear-gradient(95deg,#faf9f4 2%,#faf9f4e0 var(--fade,24%),#faf9f4a8 var(--edge,44%),transparent var(--end,69%)),url(/heroes/torres-del-paine-w-1280.webp) center 47%/cover; min-height:clamp(490px,58vh,740px); padding:125px 7% 105px; display:flex; align-items:center}
+.atlas .eyebrow {font:600 11px/1.5 system-ui; letter-spacing:.22em; text-transform:uppercase}
+.atlas .eyebrow:before {content:""; width:32px; height:2px; display:inline-block; background:#d77936; margin:0 12px 4px 0}
+.atlas h1 {font-size:clamp(56px,5.1vw,88px); line-height:1.16; letter-spacing:-.055em; margin:20px 0}
+.atlas h1 span {color:#15533d}
+.atlas .scene p {max-width:400px; font-weight:500; text-wrap:balance}
+.atlas .by {position:absolute; bottom:60px; right:3%; color:white; text-shadow:0 1px 5px black; font-size:11px}
+.atlas form {z-index:1; position:relative; width:86%; margin:-45px auto 0; border:1px solid #233c281a; background:#fffefa; border-radius:20px; padding:20px 24px; box-shadow:0 10px 35px #1228150d; gap:25px}
+.atlas label {flex:1; display:grid; gap:3px; font-weight:650; font-size:13px}
+.atlas label:first-child {flex:1.6}
+.atlas label+label {padding-left:24px; border-left:1px solid #dde1d8}
+.atlas input, .atlas select {min-width:0; width:100%; font-weight:400; color:#425349; font-size:15px; padding:0; cursor:auto}
+.atlas main, .atlas .notes {width:86%; margin:46px auto}
+.atlas h2 {font-size:28px; letter-spacing:-.035em; margin:0}
+.atlas .all {font-size:14px; color:var(--green); font-weight:600}
+.atlas .grid {display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin:20px 0}
+.atlas .card {text-align:left; display:flex; flex-direction:column; justify-content:end; position:relative; color:white; border-radius:16px; padding:21px; min-height:clamp(225px,19vw,340px); background-size:cover; background-position:center; overflow:hidden}
+.atlas .card strong {font-size:21px; line-height:1.3; margin:6px 0}
+.atlas .card small {font-size:12px}
+.atlas .card span {font-size:14px}
+.atlas .card i {position:absolute; top:14px; right:14px; background:#14271d54; border:1px solid #fff8; border-radius:50%; padding:4px 9px; font-style:normal}
+.atlas dialog {margin:auto; border:1px solid #dedfd6; border-radius:20px; background:#fffefa; color:inherit; width:min(440px,92vw); padding:24px}
+.atlas dialog::backdrop {background:#0b251c77}
+.atlas dialog img {width:100%; height:180px; object-fit:cover; border-radius:12px}
+.atlas dialog small, .atlas .notes {font-size:12px; color:#53655a}
+.atlas .muted {color:#55665c; font-size:14px}
+.atlas .stats {gap:16px; flex-wrap:wrap; border-block:1px solid #ddd; padding:13px 0; margin:15px auto}
+.atlas .more {display:block; margin:auto}
+.atlas .grid:empty {display:none}
+
+@media(max-width:850px){.atlas .grid {grid-template-columns:repeat(2,1fr)}
+.atlas nav {display:none}
+.atlas header {height:60px}
+.atlas header svg {width:108px}
+.atlas .action {font-size:13px; padding:10px 15px}
+.atlas .scene {--fade:37%; --edge:54%; --end:76%; padding:95px 6% 84px; min-height:380px; background-position:60% center}
+.atlas .scene p {max-width:172px; font-size:14px}
+.atlas .eyebrow {font-size:9px}
+.atlas h1 {font-size:clamp(38px,10vw,58px); margin:15px 0}
+.atlas form {width:92%; display:grid; grid-template-columns:1fr 1fr; gap:13px; padding:16px; margin-top:-52px; border-radius:15px}
+.atlas label:first-child, .atlas form button {grid-column:1/-1}
+.atlas label:first-child {border-bottom:1px solid #e0e3d8; padding-bottom:10px}
+.atlas label+label {border:none; padding:0}
+.atlas label {font-size:12px; min-width:0}
+.atlas input, .atlas select {font-size:14px}
+.atlas main, .atlas .notes {width:91%; margin:28px auto}
+.atlas h2 {font-size:21px}
+.atlas .grid {gap:10px; margin-top:14px}
+.atlas .card {min-height:200px; padding:48px 13px 13px}
+.atlas .card strong {font-size:17px}
+.atlas .card span, .atlas .card small, .atlas .all {font-size:12px}
+.atlas .card i {top:10px; right:10px}
+.atlas .by {bottom:65px}
+.atlas .muted {font-size:12px}
+}
+
+.atlas h1, .atlas h2 { font-weight: 700; }
+.atlas .card { min-width: 0; background-color: #164132; overflow-wrap: anywhere; }
+.atlas dialog h2 { margin: 12px 0; line-height: 1.25; }
+.atlas dialog .action { display: inline-block; margin-top: 16px; }
+.atlas dialog p { margin: 8px 0; }
+
+.atlas main { scroll-margin-top: 24px; }
+.atlas .notes a { text-decoration: underline; }
+@media(max-width: 540px) {
+  .atlas header button { white-space: nowrap; }
+  .atlas header [aria-pressed] { font-size: 12px; padding: 6px; }
+  .atlas header svg { width: 90px; }
+  .atlas header .action { padding: 9px; font-size: 12px; }
+}

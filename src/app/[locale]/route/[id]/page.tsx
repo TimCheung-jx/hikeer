@@ -1,3 +1,4 @@
+import covers from "@/lib/route-covers.json";
 import { notFound } from "next/navigation";
 
 import { fetchWeather, weatherAnchor } from "@/components/WeatherStrip";
@@ -11,6 +12,7 @@ import { days, km } from "@/lib/display";
 import { buildCommunityView } from "@/lib/community/view";
 import { getRouteById } from "@/lib/db";
 import { pageLocale, pageMetadata } from "@/i18n/meta";
+import { canExportGpx, gpxBlocked } from "@/lib/gpx";
 import { tripStart, tripSpan } from "@/lib/urls";
 import { copy, pickCopy } from "@/i18n/copy";
 import { regionGroupLabel } from "@/lib/schema";
@@ -64,8 +66,8 @@ export async function generateMetadata({
 export const dynamic = "force-dynamic";
 
 const COPY = copy({
-  zh: { trackStart: "轨迹起点" },
-  en: { trackStart: "Track start" },
+  zh: { risk: "查看所选日期的季节风险", trackStart: "轨迹起点" },
+  en: { risk: "Seasonal risks for these dates", trackStart: "Track start" },
 });
 
 export default async function RouteWorkspacePage({
@@ -111,7 +113,26 @@ export default async function RouteWorkspacePage({
   const weather = anchor ? await fetchWeather(anchor.lat, anchor.lon) : null;
 
   /* ── 服务端渲染的右栏面板 ── */
-  const riskSlot = (
+  const cover = covers[route.id as keyof typeof covers];
+  const image = cover ? `/heroes/routes/${route.id}` : null;
+  const photos = cover ? [
+    { ...cover, thumbUrl: `${image}.webp`, fetchedAt: "2026-12-26" },
+    ...route.photos.filter(photo => photo.pageUrl !== cover.pageUrl),
+  ] : route.photos;
+
+  // 改道公告优先展示。保留季节风险，禁行、手续和未知判定仍置顶。
+  const noticeOnly = route.id === "maclehose-trail" && !route.permit.itinerarySuspended &&
+    (!availability || availability.verdict === "open" || availability.verdict === "advisory");
+  const riskSlot = noticeOnly ? (
+    <section id="sec-verdict" className="text-aux text-ink-soft">
+      {availability && availability.reasons.length > 0 && (
+        <details>
+          <summary className="cursor-pointer py-1 font-medium">{t("risk")}</summary>
+          {availability.reasons.map((reason, i) => <p key={i}>{reason}</p>)}
+        </details>
+      )}
+    </section>
+  ) : (
     <VerdictCard
       key="risk"
       route={route}
@@ -140,9 +161,19 @@ export default async function RouteWorkspacePage({
 
   return (
     <Workspace
-      route={route}
+      key={route.id}
+      review={sp.review === "1"}
+      cover={cover && image ? {
+        desktop: `${image}.webp`, mobile: `${image}-sm.webp`,
+        x: cover.x, y: cover.y, shade: cover.shade, regional: cover.regional,
+      } : null}
+      coveredDays={coveredDays}
+      endISO={availability?.to ?? null}
+      noticeOnly={noticeOnly}
+      allowGpx={!gpxBlocked(route, availability?.verdict) && canExportGpx(route.geometry)}
+      route={{ ...route, photos }}
       startISO={startISO}
-      daysNeeded={coveredDays}
+      span={tripSpan(sp, 0)}
       weather={weather}
       weatherLabel={anchor?.label ?? t("trackStart")}
       weatherHasCoord={anchor !== null}

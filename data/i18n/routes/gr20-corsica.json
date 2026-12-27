@@ -1,6 +1,6 @@
 {
   "id": "gr20-corsica",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "酒店",
@@ -131,13 +131,16 @@
     "safety.escapeRoutes.1": "Ascu Stagnu（公路）",
     "safety.escapeRoutes.2": "Calenzana（公路）",
     "safety.escapeRoutes.3": "Conca（预约接驳）",
-    "safety.rescueNote": "112（可经卫星）、17 宪兵、18 消防；PGHM Corse 04 95 24 24 00。 Cirque de la Solitude 自2015年落石事故后禁入，须走官方绕行；Calenzana 11:00后禁止出发（防火令）；6月中—9月中 massif 可因火险临时关闭。",
+    "safety.rescueNote": "紧急情况拨 112。山区不能假定手机有信号或支持卫星求救。出发前另查火险管制和官方绕行公告。",
     "safety.signalCoverage": "Ortu di u Piobbu、Carrozzu、Tighjettu、Ciottulu di i Mori、Manganu、L'Onda、Usciolu、Paliri 附近手机信号缺失或不可靠。",
     "season.note": "PNRC 山屋有人看守期为5月16日—10月4日；6月初与9月初最抢手，7—8月最热且人多；冬季山屋关闭、积雪，不适合按标准行程穿越。",
     "trail.summary": "纵贯科西嘉岛的高山长距离步道，16段山屋串联，以花岗岩脊线著称。",
     "trail.type": "穿越",
     "windows.0.reason": "PNRC 山屋有人看守季为 5/16–10/4，季外全部山屋、补给点与救援驻点关闭；野生野营受市政令禁止，只允许山屋附近或指定 bivouac 区，因此标准 16 段行程不可行。步道本身无法律封闭，冬季穿越属高山技术路线，需自备全套露营与冰雪装备。",
-    "windows.0.scope": "山屋季外（11 月 1 日—次年 5 月 15 日）"
+    "windows.0.scope": "山屋季外（11 月 1 日—次年 5 月 15 日）",
+    "provenance.sources.20.type": "景区/管理方",
+    "safety.nearestHospital": "区域医疗参考：阿雅克肖医院急诊科（科西嘉岛西南部）。请由当地急救人员确认接诊和转运。",
+    "provenance.sources.21.type": "景区/管理方"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -269,12 +272,15 @@
     "safety.escapeRoutes.1": "Ascu Stagnu (road)",
     "safety.escapeRoutes.2": "Calenzana (road)",
     "safety.escapeRoutes.3": "Conca (booked shuttle)",
-    "safety.rescueNote": "112 (works via satellite), 17 gendarmerie, 18 fire service; PGHM Corse 04 95 24 24 00. The Cirque de la Solitude has been closed since the 2015 rockfall, so take the official bypass; departure from Calenzana is prohibited after 11:00 (fire order); the massif can be closed temporarily for fire risk from mid-June to mid-September.",
+    "safety.rescueNote": "Call 112 in an emergency. Do not assume mobile coverage or satellite SOS support. Check fire restrictions and official detours before departure.",
     "safety.signalCoverage": "Mobile signal is absent or unreliable near Ortu di u Piobbu, Carrozzu, Tighjettu, Ciottulu di i Mori, Manganu, L'Onda, Usciolu and Paliri.",
     "season.note": "PNRC refuge guardians are on duty from May 16 to October 4; early June and early September are the most contested, July-August is hottest and busiest; in winter the refuges close and the route holds snow, so the standard itinerary is not suitable.",
     "trail.summary": "A long-distance high mountain trail down the length of Corsica, linking 16 stages of refuges and famous for its granite ridgelines.",
     "trail.type": "Traverse",
     "windows.0.reason": "PNRC refuge guardians are on duty 5/16-10/4; outside that window all refuges, resupply points and rescue posts are closed. Wild camping is prohibited by municipal bylaw and only allowed near refuges or in designated bivouac areas, so the standard 16-stage itinerary is not feasible. The trail itself is not legally closed; a winter traverse is an alpine route that needs full camping and snow/ice gear.",
-    "windows.0.scope": "Outside the refuge season (November 1 to May 15 the following year)"
+    "windows.0.scope": "Outside the refuge season (November 1 to May 15 the following year)",
+    "provenance.sources.20.type": "Site / managing authority",
+    "safety.nearestHospital": "Regional facility: Centre Hospitalier d’Ajaccio emergency department, southwest Corsica. Confirm care and transport with local emergency services.",
+    "provenance.sources.21.type": "Site / managing authority"
   }
 }

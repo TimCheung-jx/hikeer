@@ -14,6 +14,7 @@ export const palette = {
   line: "#e2dfd5",
   lineSoft: "#eeece4",
 
+  atlasShade: "#041b18de",
   obsidian: "#111915",
   obsidianSoft: "#1b2822",
   obsidianLine: "#2a3a32",

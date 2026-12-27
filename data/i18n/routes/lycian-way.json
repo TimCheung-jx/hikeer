@@ -1,6 +1,6 @@
 {
   "id": "lycian-way",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "酒店",
@@ -91,7 +91,13 @@
     "windows.0.reason": "盛夏酷热（常超 35 °C）、水源枯竭，不建议全程徒步。",
     "windows.0.scope": "全线",
     "windows.1.reason": "冬季多雨、部分土路泥泞与溪流涨水，山区段能见度差。",
-    "windows.1.scope": "全线"
+    "windows.1.scope": "全线",
+    "altitudeProfile.0.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.1.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.2.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.3.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.4.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.5.note": "按原档案营地日序列出，里程和住宿另核。"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -183,6 +189,12 @@
     "windows.0.reason": "Midsummer heat (often above 35 °C) and dried-up water sources make a full traverse inadvisable.",
     "windows.0.scope": "Full route",
     "windows.1.reason": "Winter rain, muddy dirt roads and swollen streams, with poor visibility in the mountains.",
-    "windows.1.scope": "Full route"
+    "windows.1.scope": "Full route",
+    "altitudeProfile.0.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.1.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.2.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.3.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.4.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.5.note": "From the recorded camp sequence. Check distance and lodging separately."
   }
 }

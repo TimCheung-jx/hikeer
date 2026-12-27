@@ -1,6 +1,6 @@
 {
   "id": "xueshan-main-east",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "山屋",
@@ -44,16 +44,12 @@
     "experience.photographySpots.3": "主峰三角點",
     "experience.suitableFor.0": "有百岳經驗者",
     "experience.suitableFor.1": "2天1夜高山行程",
-    "geometry.attribution": "轨迹 © OpenStreetMap contributors（ODbL 1.0）",
-    "geometry.note": "轨迹来自外部下载文件 xueshan-main-east.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 20.1 km，抽稀到 398 点绘制；高程取自Copernicus/SRTM DEM。",
+    "geometry.attribution": "参考点 © OpenStreetMap contributors（ODbL 1.0）",
+    "geometry.note": "原 GPX 经过标有禁入的草原路段（OSM way 1222030823）。现仅列参考点，通行情况与改道须向管理处核实。",
     "geometry.terrain.source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）",
     "geometry.waypoints.0.name": "雪山登山口",
     "geometry.waypoints.0.note": "OSM 名称：Xueshan Trailhead",
     "geometry.waypoints.1.name": "七卡",
-    "geometry.waypoints.2.name": "三六九",
-    "geometry.waypoints.2.note": "OSM 名称：三六九山莊,雪山主峰,凱蘭特崑山岔路口",
-    "geometry.waypoints.3.name": "雪山主峰",
-    "geometry.waypoints.3.note": "OSM 名称：三六九山莊,雪山主峰,凱蘭特崑山岔路口",
     "intensity.difficultyRationale": "官方單程10.9公里、登山口2,140m至主峰3,886m（高度差1,746m）。第二天由三六九山莊輕裝往返主峰，圈谷碎石坡與冬季結冰是主要難點。",
     "location.area": "雪霸國家公園・武陵遊憩區",
     "location.endPoint": "雪山登山口（Xueshan Trailhead, Wuling）",
@@ -91,7 +87,7 @@
     "permit.types.1": "入山證（警政署）",
     "permit.types.2": "山屋床位抽籤",
     "provenance.crowdNote": "假日與雪季前後三六九山莊抽籤競爭激烈。",
-    "provenance.reviewSummary": "距離21.8km＝官方單程10.9km×2（原路往返），官方未直接給往返里程與累積爬升，故爬升null。東峰3,201m、山莊床位數、入園證作業細節未取得官方頁面（雪霸官網當日無法連線），以申請系統頁面為據。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
+    "provenance.reviewSummary": "旧资料有单程 10.9 km 和轨迹往返 20.1 km 两种记录，施工路段及当前里程待管理处核实。東峰3,201m、山莊床位數、入園證作業細節未取得官方頁面（雪霸官網當日無法連線），以申請系統頁面為據。",
     "provenance.sources.0.site": "內政部國家公園署",
     "provenance.sources.0.title": "雪山主東線步道（國家公園署）",
     "provenance.sources.0.type": "官方公告",
@@ -126,7 +122,8 @@
     "windows.0.reason": "雪季：圈谷與主峰步道結冰積雪，需雪地裝備與經驗，國家公園另有雪季管制。",
     "windows.0.scope": "主峰至圈谷一帶",
     "windows.1.reason": "颱風季與午後雷陣雨，步道可能臨時封閉。",
-    "windows.1.scope": "全線"
+    "windows.1.scope": "全線",
+    "provenance.sources.8.type": "景区/管理方"
   },
   "en": {
     "access.lodging.0.at": "End",
@@ -171,16 +168,12 @@
     "experience.photographySpots.3": "Summit trig point on the main peak",
     "experience.suitableFor.0": "Hikers with experience of Taiwan's 100 Peaks",
     "experience.suitableFor.1": "Suited to a 2-day, 1-night high-mountain trip",
-    "geometry.attribution": "Track © OpenStreetMap contributors (ODbL 1.0)",
-    "geometry.note": "The track comes from an external download file xueshan-main-east.gpx (official/open-data channel), not assembled from OSM relations. The file totals 20.1 km, thinned to 398 points for drawing; elevation from Copernicus/SRTM DEM.",
+    "geometry.attribution": "Reference points © OpenStreetMap contributors (ODbL 1.0)",
+    "geometry.note": "The previous GPX crossed a prairie section marked access=no (OSM way 1222030823). Only waypoints are shown. Confirm access and rerouting with the park.",
     "geometry.terrain.source": "SRTM 30m (opentopodata.org) (terrain elevation; excludes vegetation and buildings)",
     "geometry.waypoints.0.name": "Xueshan Trailhead",
     "geometry.waypoints.0.note": "OSM name: Xueshan Trailhead",
     "geometry.waypoints.1.name": "Qika",
-    "geometry.waypoints.2.name": "Sanliujiu",
-    "geometry.waypoints.2.note": "OSM name: Sanliujiu Hut, Xueshan Main Peak, Kailantekun Shan junction",
-    "geometry.waypoints.3.name": "Xueshan Main Peak",
-    "geometry.waypoints.3.note": "OSM name: Sanliujiu Hut, Xueshan Main Peak, Kailantekun Shan junction",
     "intensity.difficultyRationale": "The official one-way distance is 10.9 km, climbing from the trailhead at 2,140 m to the main peak at 3,886 m (1,746 m of ascent). On day two you go light from Sanliujiu Hut to the main peak and back; the main difficulties are the scree slopes in the cirque and ice in winter.",
     "location.area": "Shei-Pa National Park · Wuling Recreation Area",
     "location.endPoint": "Xueshan Trailhead, Wuling",
@@ -218,7 +211,7 @@
     "permit.types.1": "Mountain entry permit (National Police Agency)",
     "permit.types.2": "Hut bed lottery",
     "provenance.crowdNote": "Competition for Sanliujiu Hut is fierce on holidays and around the snow season.",
-    "provenance.reviewSummary": "Distance 21.8 km = official one-way 10.9 km × 2 (out-and-back); the official source gives no round-trip distance or cumulative ascent, so ascent is null. The East Peak's 3,201 m, hut bed counts and permit processing details could not be taken from official pages (the Shei-Pa site was unreachable that day), so the application-system pages are used. Distance, ascent and maximum elevation are derived from geometry: DEM elevation sampled every 100 m along the track, cumulative ascent filtered with a 10 m threshold (to strip DEM noise and avoid counting error as a hill), maximum elevation taken as the larger of the DEM and existing elevation samples. These are estimates, not published source figures.",
+    "provenance.reviewSummary": "Earlier sources give 10.9 km one way and the old track measured 20.1 km round trip. Confirm current distance and construction detours with the park. The East Peak's 3,201 m, hut bed counts and permit processing details could not be taken from official pages (the Shei-Pa site was unreachable that day), so the application-system pages are used. Distance, ascent and maximum elevation are derived from geometry: DEM elevation sampled every 100 m along the track, cumulative ascent filtered with a 10 m threshold (to strip DEM noise and avoid counting error as a hill), maximum elevation taken as the larger of the DEM and existing elevation samples. These are estimates, not published source figures.",
     "provenance.sources.0.site": "National Park Service, Ministry of the Interior (Taiwan)",
     "provenance.sources.0.title": "Xueshan Main-East Trail (National Park Service)",
     "provenance.sources.0.type": "Official notice",
@@ -253,6 +246,7 @@
     "windows.0.reason": "Snow season: the cirque and main-peak trail are iced and snow-covered, requiring snow gear and experience; the national park also imposes snow-season controls.",
     "windows.0.scope": "Main peak and the cirque area",
     "windows.1.reason": "Typhoon season and afternoon thunderstorms may close the trail at short notice.",
-    "windows.1.scope": "Entire trail"
+    "windows.1.scope": "Entire trail",
+    "provenance.sources.8.type": "Site / managing authority"
   }
 }

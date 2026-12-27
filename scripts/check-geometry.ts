@@ -27,7 +27,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-import { deriveGeometryMetrics, COVERAGE_SURVEYED, PROFILE_ALT_TOLERANCE_M } from "../src/lib/geometry-metrics";
+import { deriveGeometryMetrics, COVERAGE_FLOOR, COVERAGE_SURVEYED, PROFILE_ALT_TOLERANCE_M } from "../src/lib/geometry-metrics";
 import { ROUTES_DIR } from "../src/lib/ingest-core";
 import { RouteSchema, type Route } from "../src/lib/schema";
 
@@ -36,8 +36,6 @@ const LENGTH_TOLERANCE = 0.08;
 /** 剖面轴终点与声明里程的允许偏差。 */
 const AXIS_TOLERANCE = 0.03;
 /** 跳变判据：最大间距 > max(5, 8 × 中位间距) 时视为拼接错误（见 checkRoute 内注释）。 */
-/** 覆盖率低于此值视为"几何只覆盖了一段"，进 warn。 */
-const COVERAGE_FLOOR = 0.5;
 
 const HARD = process.argv.includes("--strict");
 
@@ -164,11 +162,11 @@ function checkRoute(route: Route, errors: Finding[], warns: Finding[]): void {
         .map((i) => gaps[i - 1])
         .sort((a, b) => b - a)
         .slice(0, 3)
-        .map((d) => `${fmt(d, 0)}km`)
+        .map((d) => `${fmt(d, 3)}km`)
         .join("/");
       warns.push({
         rule: "轨迹断点",
-        detail: `${id}: ${breaks.length} 处断点（最大 ${spans}，本线中位间距 ${fmt(median, 2)}km）—— 地图已断开绘制，弦长不计入`,
+        detail: `${id}: ${breaks.length} 处分段边界（最大 ${spans}，本线中位间距 ${fmt(median, 2)}km）—— 地图已断开绘制，弦长不计入`,
       });
     } else if (!trusted && worst > Math.max(5, median * 8)) {
       warns.push({
@@ -188,7 +186,9 @@ function checkRoute(route: Route, errors: Finding[], warns: Finding[]): void {
     const why: string[] = [];
     if (g.profileQuality === "none") why.push(`高程点 ${g.elevation.length} 个`);
     else {
-      if (g.elevation.length < 20) why.push(`高程点 ${g.elevation.length} < 20`);
+      if (g.breaks?.length) why.push("存在断点");
+      const positions = new Set(g.elevation.map(e => e.km)).size;
+      if (positions < 20) why.push(`独立高程位置 ${positions} < 20`);
       if (g.coverage === null) why.push("覆盖率未知");
       else if (g.coverage < COVERAGE_SURVEYED) why.push(`覆盖率 ${(g.coverage * 100).toFixed(0)}%`);
       if (g.profileConsistent === false) {

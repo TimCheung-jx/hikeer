@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 import type { Availability, RecommendedWindow } from "@/lib/availability";
-import { OPEN_ENDED_TRUST_DAYS, daysSinceVerification, verdictMeta } from "@/lib/availability";
+import { addDays, OPEN_ENDED_TRUST_DAYS, daysSinceVerification, verdictMeta } from "@/lib/availability";
 import { UNKNOWN, km } from "@/lib/display";
 import { SourceList } from "@/components/SourceList";
 import { VerdictIcon } from "@/components/Icons";
@@ -55,9 +55,13 @@ const COPY = copy({
     monthChipTitle: "把出发日改成 {year} 年 {m} 月 1 日",
     cappedRange:
       "逐日判定最多覆盖 {covered} 天；这次只核对了前 {covered} 天（你选了 {requested} 天），其余部分请分段确认。",
+    closure: "行程含 {date}，处于本次公告暂停登山的时段内。",
+    recheckWindow: "请在出发前复核当季公告。",
+    shift: "改至 {date} 出发 →", deadline: "按 {n} 天含首尾计算，最晚 {date} 出发。",
     startRange: "{start} 起 {n} 天",
     windowChipTitle: "把出发日改成 {date}",
     windowDays: "{n} 天可走",
+    basis: "查看封山依据",
     whyVerdict: "为什么是这个判定（{n} 条依据）",
 
     /* 关键数字 */
@@ -74,7 +78,7 @@ const COPY = copy({
     subTrackGap: "图示 {km}（差 {pct}%）",
     subTrack: "图示 {km}",
     titleMileage:
-      "总里程是官方/声明的全程里程；地图上的轨迹是等距抽稀到 400 点的简化折线，弦长会系统性偏短，两者不能混为一个数。",
+      "总里程采用官方或路线资料中的数值。图示长度按地图折线计算，可能与总里程有差异。",
     subDaysStable: "按最少天数安排最稳",
     titleDays: "官方/声明值给的是一个区间，不是精确天数",
     subDescent: "下降 −{n}",
@@ -145,9 +149,13 @@ const COPY = copy({
     monthChipTitle: "Set the start date to {month} 1, {year}",
     cappedRange:
       "Day-by-day checks cover at most {covered} days; only the first {covered} of the {requested} days you selected were checked. Please check the rest in segments.",
+    closure: "{date} falls within the announced mountaineering closure.",
+    recheckWindow: "Check seasonal notices before departure.",
+    shift: "Start on {date} →", deadline: "For {n} days including both endpoints, start by {date}.",
     startRange: "From {start} · {n} days",
     windowChipTitle: "Set the start date to {date}",
     windowDays: "{n} days open",
+    basis: "Closure details and sources",
     whyVerdict: "Why this verdict ({n} reasons)",
 
     statsTitle: "Key numbers",
@@ -160,10 +168,10 @@ const COPY = copy({
     estimateBadge: "Estimated",
     estimateTitle:
       "This figure isn't published directly by a source — it's derived from the geometry or comes from a third-party convention. See 'How reliable is this?' for the basis.",
-    subTrackGap: "Track {km} ({pct}% short)",
+    subTrackGap: "Track {km} ({pct}% difference)",
     subTrack: "Track {km}",
     titleMileage:
-      "Total distance is the official/claimed end-to-end figure; the track on the map is a simplified polyline decimated to 400 points, so its chord length is systematically short. The two are not the same number.",
+      "Total distance follows the published route data. The mapped length is measured along the simplified track and may differ.",
     subDaysStable: "Safest to plan for the minimum",
     titleDays: "The official/claimed figure is a range, not a precise day count",
     subDescent: "Descent −{n}",
@@ -264,7 +272,6 @@ export function VerdictCard({
   route,
   availability,
   windows,
-  startISO,
   daysNeeded,
   requestedDays,
   locale,
@@ -273,7 +280,7 @@ export function VerdictCard({
   availability: Availability | null;
   windows: RecommendedWindow[];
   startISO: string | null;
-  /** 实际判定的天数（availability.days，可能是被 60 天上限截断后的值） */
+  /** 实际判定的天数（availability.days，可能是被天数上限截断后的值） */
   daysNeeded: number;
   /** 用户实际要求的行程天数；超过判定上限时用来解释为什么只覆盖前 N 天 */
   requestedDays?: number;
@@ -289,6 +296,9 @@ export function VerdictCard({
    * 最想知道的东西（这条线现在能不能去）也缺席。
    * 所以这里给一张矮卡，直接引导去选日期，并把最佳月份做成可点的 chip。
    */
+  if (route.permit.itinerarySuspended) {
+    return <section id="sec-verdict" className="scroll-mt-12 font-medium text-danger">{route.trail.summary}</section>;
+  }
   if (!availability) {
     return (
       <section
@@ -315,7 +325,7 @@ export function VerdictCard({
               return (
                 <Link
                   key={m}
-                  href={withLocale(locale, `/route/${route.id}?start=${iso}`)}
+                  href={withLocale(locale, `/route/${route.id}?start=${iso}&span=${daysNeeded}`)}
                   className="rounded-full border border-line bg-card px-3 py-1 text-ann font-medium text-ink-soft shadow-card transition hover:-translate-y-0.5 hover:border-brand/40 hover:bg-brand hover:text-card"
                   title={t("monthChipTitle", {
                     year,
@@ -334,6 +344,10 @@ export function VerdictCard({
   }
 
   const v = availability.verdict;
+  const closure = route.id === "siguniang-dafeng" && v === "blocked"
+    ? availability.hits.find(h => h.window.level === "blocked" && h.window.span.type === "dates")
+    : undefined;
+  const suggestion = windows[0];
   const tone =
     v === "blocked"
       ? {
@@ -377,18 +391,13 @@ export function VerdictCard({
           <VerdictIcon tone={tone.iconTone} className="size-3.5" />
           {verdictMeta(v, locale).label}
         </span>
-        {startISO && (
-          <span className="ml-auto rounded-full bg-card/75 px-2.5 py-0.5 font-mono text-ann tabular-nums text-ink-soft">
-            {t("startRange", { start: startISO, n: daysNeeded })}
-          </span>
-        )}
       </div>
 
       <p className="mt-2 text-h font-semibold leading-snug tracking-tight text-ink">
-        {availability.headline}
+        {closure ? t("closure", { date: closure.coveredFrom.replaceAll("-", ".") }) : availability.headline}
       </p>
 
-      {availability.reasons.length > 0 && (
+      {!closure && v !== "blocked" && availability.reasons.length > 0 && (
         <p className="mt-1.5 text-body leading-relaxed text-ink-soft">{availability.reasons[0]}</p>
       )}
 
@@ -400,29 +409,20 @@ export function VerdictCard({
 
       {(windows.length > 0 || bestMonths.length > 0) && (
         <div className="mt-3 flex flex-wrap items-center gap-1.5">
-          {windows.map((w) => (
-            <Link
-              key={w.start}
-              href={withLocale(locale, `/route/${route.id}?start=${w.start}`)}
-              className="rounded-full border border-line bg-card/85 px-2.5 py-1 text-ann shadow-card transition hover:-translate-y-0.5 hover:border-brand/40 hover:bg-brand-soft"
-              title={t("windowChipTitle", { date: w.start })}
-            >
-              <span className="font-mono font-semibold tabular-nums text-ink">
-                {w.start.slice(5).replace("-", "/")} – {w.end.slice(5).replace("-", "/")}
-              </span>
-              <span className="ml-1 text-ink-faint">{t("windowDays", { n: w.days })}</span>
-              <span
-                className={`ml-1 font-medium ${
-                  w.verdict === "open" || w.verdict === "advisory"
-                    ? "text-ok-ink"
-                    : "text-warn-ink"
-                }`}
-              >
-                {verdictMeta(w.verdict, locale).label}
-              </span>
-            </Link>
-          ))}
-          {bestMonths.length > 0 && (
+          {suggestion && (
+            <div>
+              <Link className="inline-flex rounded-md border border-danger/25 bg-card px-3 py-2 text-body font-semibold text-danger-ink"
+                href={withLocale(locale, `/route/${route.id}?start=${suggestion.start}&span=${daysNeeded}`)}>
+                {t("shift", { date: suggestion.start.replaceAll("-", ".") })}
+              </Link>
+              <p className="mt-1 text-aux text-ink-soft">
+                {verdictMeta(suggestion.verdict, locale).label} · {suggestion.endsBeforeClosure ? t("deadline", {
+                  n: daysNeeded, date: addDays(suggestion.end, 1 - daysNeeded).replaceAll("-", "."),
+                }) : t("recheckWindow")}
+              </p>
+            </div>
+          )}
+          {v !== "blocked" && bestMonths.length > 0 && (
             <span className="rounded-full border border-ok/20 bg-ok-soft px-2.5 py-1 text-ann font-semibold text-ok-ink">
               {t("bestMonths", { months: monthsLabel(bestMonths, locale) })}
             </span>
@@ -430,13 +430,14 @@ export function VerdictCard({
         </div>
       )}
 
-      {availability.reasons.length > 1 && (
+      {availability.reasons.length > (v === "blocked" ? 0 : 1) && (
         <details className="mt-2 border-t border-line-soft pt-1.5">
           <summary className="cursor-pointer list-none text-ann font-medium text-ink-faint transition hover:text-ink-soft [&::-webkit-details-marker]:hidden">
-            {t("whyVerdict", { n: availability.reasons.length })}
-            <span aria-hidden> ▾</span>
+            {closure ? t("basis") : t("whyVerdict", { n: availability.reasons.length })}
+
           </summary>
           <ul className="mt-1.5 space-y-1">
+            {closure?.window.sourceUrl && <li><a className="text-brand underline" href={closure.window.sourceUrl} target="_blank" rel="noopener noreferrer">{t("basis")} ↗</a></li>}
             {availability.reasons.map((r, i) => (
               <li key={i} className="text-aux leading-relaxed text-ink-soft">
                 {r}

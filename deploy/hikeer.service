@@ -16,7 +16,7 @@ Environment=NODE_ENV=production
 Environment=NEXT_TELEMETRY_DISABLED=1
 
 # 只监听回环，公网入口统一走 Caddy
-ExecStart=/usr/bin/node node_modules/next/dist/bin/next start -H :: -p 4321
+ExecStart=/usr/bin/node server.mjs
 Restart=always
 RestartSec=3
 # 构建/重建索引可能吃满内存，先给 10 秒优雅退出
@@ -37,6 +37,7 @@ LockPersonality=true
 # 内存上限（可按实例规格调；2C2G 给 1.2G 足够）
 MemoryMax=1200M
 
+# server.mjs = Next + 页面微缓存（见文件头注释）。端口：公网 4321，Next 内部 4322。
 # 为什么绑 :: 而不是 127.0.0.1：middleware 的内部 rewrite（/ → /zh）会让 Next
 # 以 http://localhost:4321 回源取页面，而 Ubuntu 的 localhost 只解析到 ::1，
 # 只绑 127.0.0.1 时这条内部请求会 connection refused → 整站 500。

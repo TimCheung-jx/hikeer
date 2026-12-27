@@ -143,6 +143,9 @@ type Span = {
 };
 
 export function compactWindow(span: Span, locale: Locale): string {
+  if (span.type === "dates" && span.from && span.to) {
+    return [span.from, span.to].join(" – ").replaceAll("-", ".");
+  }
   if (locale === "en") return compactWindowEn(span);
 
   const m = (n: number) => `${n}月`;
@@ -188,6 +191,8 @@ function compactWindowEn(span: Span): string {
  */
 export function permitSummary(route: {
   permit: {
+    itinerarySuspended?: boolean;
+    statusSourceUrl?: string | null;
     status: string | null;
     types: string[];
     guideRequired: string | null;
@@ -207,6 +212,13 @@ export function permitSummary(route: {
       tone: "danger",
       text: zh ? "官方禁止进入" : "Entry prohibited",
       link: blocked[0]?.sourceUrl ?? null,
+    };
+  }
+  if (route.permit.itinerarySuspended) {
+    return {
+      tone: "danger",
+      text: zh ? "原行程暂停 · 含禁入支线" : "Itinerary suspended · prohibited section",
+      link: route.permit.statusSourceUrl ?? null,
     };
   }
   if (s === "temp_closed") {

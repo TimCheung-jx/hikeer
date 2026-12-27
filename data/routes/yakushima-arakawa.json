@@ -196,7 +196,7 @@
       "node/2579982415"
     ],
     "sources": [],
-    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "note": "仅标荒川登山口与高塚小屋，未记录绳文杉观景台及往返步道。",
     "terrain": {
       "bbox": [
         30.3282,
@@ -704,7 +704,7 @@
       "トロッコ道を荒川登山口まで引き返す（全区間で最も確実）",
       "大株歩道入口からトロッコ道へ戻る"
     ],
-    "nearestHospital": null,
+    "nearestHospital": "区域医疗参考：屋久岛德洲会医院。请由当地急救人员确认接诊和转运。",
     "rescueNote": "携帯電話は圏外区間が多い。単独行を避け、ヘッドランプと雨具を必ず携行。積雪期は入山しない。",
     "satelliteRequired": null,
     "signalCoverage": "登山道の大半で圏外との報告があるが未検証。"
@@ -808,6 +808,22 @@
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Yakushima Tokushukai Hospital",
+        "url": "https://www.yakushimatokushukai.com/",
+        "site": "yakushimatokushukai.com",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
+      },
+      {
+        "title": "Ministry of the Environment – Jomon Sugi trail",
+        "url": "https://www.env.go.jp/park/yakushima/ywhcc/tozan/jyoumon.html",
+        "site": "env.go.jp",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "距離22km・標高差610m・9〜10時間は観光協会の表記。縄文杉の標高は観光協会1,280mと協議会1,300mで食い違うため観光協会値を採用。荒川登山口・高塚小屋の標高は公式記載がなくnull。バス運賃・協力金は協議会ページの2026年時点の額。",

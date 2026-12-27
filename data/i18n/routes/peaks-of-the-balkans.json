@@ -1,6 +1,6 @@
 {
   "id": "peaks-of-the-balkans",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "酒店",
@@ -116,7 +116,18 @@
     "windows.0.reason": "高海拔垭口（多在 1,700–2,000 m 以上）积雪，山村住宿与山屋多在冬季关闭；官方未公布统一封山期，此为据季节与住宿营业期的通行判断。",
     "windows.0.scope": "全线高海拔垭口与山屋",
     "windows.1.reason": "初夏残雪与融雪溪水上涨；跨境许可需按实际行程日期申请，改期需重新办理。",
-    "windows.1.scope": "全线"
+    "windows.1.scope": "全线",
+    "provenance.sources.8.type": "攻略集合站",
+    "altitudeProfile.0.note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.1.note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.2.note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.3.note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.4.note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.5.note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.6.note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.7.note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.8.note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.9.note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
   },
   "en": {
     "access.lodging.0.at": "End",
@@ -233,6 +244,17 @@
     "windows.0.reason": "High passes (mostly above 1,700–2,000 m) hold snow, and village lodging and mountain huts are mostly closed in winter; no official uniform closure period is published, so this is a judgement based on seasons and lodging availability.",
     "windows.0.scope": "High passes and mountain huts along the whole route",
     "windows.1.reason": "Early-summer snow patches and rising snowmelt streams; permits must be applied for with the actual itinerary dates, and changes require reapplying.",
-    "windows.1.scope": "Whole route"
+    "windows.1.scope": "Whole route",
+    "provenance.sources.8.type": "Travel guide",
+    "altitudeProfile.0.note": "Travel in Albania 10-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.1.note": "Travel in Albania 10-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.2.note": "Travel in Albania 10-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.3.note": "Travel in Albania 10-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.4.note": "Travel in Albania 10-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.5.note": "Travel in Albania 10-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.6.note": "Travel in Albania 10-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.7.note": "Travel in Albania 10-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.8.note": "Travel in Albania 10-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.9.note": "Travel in Albania 10-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation."
   }
 }

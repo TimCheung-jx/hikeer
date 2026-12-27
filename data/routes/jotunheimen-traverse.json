@@ -1602,7 +1602,7 @@
       }
     ],
     "resupplyPoints": "Gjendesheim、Memurubu、Gjendebu、Torfinnsbu、Fondsbu 山屋提供餐食与少量补给；无商店，需自带行动粮。",
-    "waterSources": "山屋有饮水；溪流与湖泊水可直接饮用（挪威山区水质好），仍建议过滤。",
+    "waterSources": "请提前确认山屋饮用水供应。清澈的溪流和湖水也可能含致病微生物。不要直接饮用未经处理的天然水，遵守当地水质警示。",
     "lightPackPossible": true
   },
   "safety": {
@@ -1716,6 +1716,14 @@
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Water treatment when hiking, camping or traveling",
+        "url": "https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html",
+        "site": "CDC",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "DNT 官方「Historic Trail Jotunheimen」给出：59 km、4 天、累计爬升 3,209 m、季节 6–10 月、Red/Challenging，分段为 Gjendesheim→Memurubu 13 km（+800 m，Besseggen 山脊）、→Gjendebu 10 km（Bukkelægeret 铁链）、→Torfinnsbu 15 km、→Fondsbu 22 km，终点 Eidsbugarden 有巴士。DNT 的 Besseggen 单页另给约 14 km、约 1,100 m 爬升、6–8 小时，与 13 km/+800 m 的口径略有出入，本条目以历史路线页的分段数字为准。官方未公布全线最高点，maxAltitudeM 留空（Besseggen 1,743 m 一说未在官方页面确认）。jotunheimen.com 为商业运营方（Jotunheimen Travel），其 6–8 天套餐不计入官方数字。 累计升降：DNT 官方页整段原文为「Length and duration: 59 km | 4 days | One way, from A-B」「Elevation profile: 3 209 elevation metres in total.」——只给单边累计爬升，无累计下降；分腿 Gjendesheim–Memurubu 13 km、Memurubu–Gjendebu 10 km、Gjendebu–Torfinnsbu 15 km、Torfinnsbu–Fondsbu 22 km 也不含下降数字。按「不编造、不单边」原则，2026-11-25 起 totalAscentM 与 totalDescentM 均置 null，3,209 m 仅作为官方单边说明保留。",

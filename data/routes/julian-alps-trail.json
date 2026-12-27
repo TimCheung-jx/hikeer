@@ -2800,7 +2800,7 @@
       }
     ],
     "resupplyPoints": "沿线每 10–20 km 有村镇，Bled、Bohinjska Bistrica、Tolmin、Kobarid、Bovec 有超市与户外店；无需背多日食物。",
-    "waterSources": "村镇自来水可直饮；山间溪水普遍可饮，仍建议过滤。",
+    "waterSources": "请在村镇确认饮用水供应。清澈的溪流和湖水也可能含致病微生物。不要直接饮用未经处理的天然水，遵守当地水质警示。",
     "lightPackPossible": true
   },
   "safety": {
@@ -2911,6 +2911,14 @@
         "type": "景区/管理方",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Water treatment when hiking, camping or traveling",
+        "url": "https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html",
+        "site": "CDC",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "★ 命名与性质：中文常说的『朱利安阿尔卑斯步道 / Julian Alps Trail』官方名称是 Juliana Trail，是绕朱利安阿尔卑斯山脚、Triglav 国家公园边缘的 270 km 环线（16 段），不登顶任何山峰，沿线没有山屋（官方原文）。用户 brief 的『全长约 270 km』与官方一致。★ 数据冲突：官方介绍页正文称累计升降各 10,000 m，而同站的 overall tour 记录写 269.9 km、85:35 h、ascent 7,412 m / descent 7,412 m。两者相差约 2,600 m，本条目采用介绍页的 10,000 m（整数口径，且与 16 段设计一致），并在 fieldConfidence 标为 medium；评审时若以轨迹实测为准应改为 7,412 m。★ 天数：官方给 16 段（每日一段即 16 天），商业接驳行程常压到 8–12 天；本条目取 daysMin=12（压缩行程常见下限）、daysMax=20（含休整）。",

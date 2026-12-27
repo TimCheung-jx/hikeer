@@ -53,6 +53,7 @@ const COPY = copy({
     emptyBefore: "还没有数据。先运行 ",
     emptyAfter: "。",
     backToRoutes: "← 回到路线库",
+    backShort: "← 路线库",
   },
   en: {
     h1: "Which routes can I hike in the next {months} months",
@@ -74,6 +75,7 @@ const COPY = copy({
     emptyBefore: "No data yet. Run ",
     emptyAfter: " first.",
     backToRoutes: "← Back to routes",
+    backShort: "← Routes",
   },
 });
 
@@ -245,7 +247,7 @@ export default async function PlanPage({
               >
                 <div className="sticky left-0 z-10 w-[186px] shrink-0 border-r border-line-soft bg-inherit px-3 py-2.5 sm:w-[300px] sm:px-5 lg:w-[360px]">
                   <Link
-                    href={withLocale(locale, `/?open=${route.id}`)}
+                    href={withLocale(locale, `/route/${route.id}`)}
                     className="block truncate text-body font-medium text-ink transition hover:text-brand"
                   >
                     {route.name}
@@ -331,10 +333,12 @@ function Shell({
         actions={
           <Link
             href={withLocale(locale, "/?browse=1")}
-            className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full border border-line bg-card px-2.5 py-1 text-ann font-semibold text-ink-soft shadow-card transition hover:border-brand/40 hover:bg-brand-soft hover:text-brand sm:gap-1.5 sm:px-3.5 sm:py-1.5 sm:text-aux"
+            aria-label={t("backToRoutes")}
+            className="library-return inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full border border-line bg-card px-2.5 py-1 text-ann font-semibold text-ink-soft shadow-card transition hover:border-brand/40 hover:bg-brand-soft hover:text-brand sm:gap-1.5 sm:px-3.5 sm:py-1.5 sm:text-aux"
           >
-            <ArrowLeftIcon className="size-3 sm:size-3.5" />
-            <span>{t("backToRoutes").replace(/^←\s*/, "")}</span>
+            <ArrowLeftIcon className="hidden sm:block sm:size-3.5" />
+            <span className="hidden sm:inline">{t("backToRoutes").replace(/^←\s*/, "")}</span>
+            <span className="sm:hidden">{t("backShort")}</span>
           </Link>
         }
       />

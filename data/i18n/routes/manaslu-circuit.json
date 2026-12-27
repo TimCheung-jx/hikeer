@@ -1,6 +1,6 @@
 {
   "id": "manaslu-circuit",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "酒店",
@@ -47,11 +47,10 @@
     "experience.suitableFor.0": "有 5 天以上高海拔徒步经验者",
     "experience.suitableFor.1": "想走 EBC 之外的 8,000 米级环线",
     "experience.suitableFor.2": "能接受 12-16 天长线的人",
-    "geometry.attribution": "轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © SRTM 30m（opentopodata.org）",
-    "geometry.note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
-    "geometry.terrain.source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）",
+    "geometry.attribution": "点位 © OpenStreetMap contributors（ODbL）；原有点位高程来自 SRTM。",
+    "geometry.note": "仅列沿途村镇与检查站。Samdo 至 Bimthang 缺垭口轨迹，不能直连。",
     "geometry.waypoints.1.note": "OSM 名称：Namrung Police Check Point",
-    "geometry.waypoints.3.note": "OSM 名称：Samdo Himal",
+    "geometry.waypoints.3.note": "Samdo 村参考点，住宿位置另核。",
     "intensity.difficultyRationale": "11-13 个徒步日、日均 5-8 小时，累计爬升近 9,000 米；从 900 米的 Machhakhola 一路升到 5,106 米垭口，落差 4,200 米，只有 1 个正式适应日（Samagaon）。翻垭口当天 8-9 小时且清晨出发，暴露感强但无技术攀爬。真正的难点是海拔与连续长日，不是地形。",
     "location.area": "Gorkha 与 Manang 交界 · Manaslu 保护区（Soti Khola–Larkya La–Tilije）",
     "location.province": "巴格马蒂省 Bagmati / 甘达基省 Gandaki",
@@ -122,7 +121,7 @@
     "safety.escapeRoutes.1": "Samdo 或 Dharamsala 遇高原反应，可下撤回 Samagaon（3,530 m）",
     "safety.escapeRoutes.2": "翻过 Larkya La 后只能继续下撤至 Bimthang–Tilije，无横向撤出路线",
     "safety.escapeRoutes.3": "Samagaon 有简易诊所与卫星电话，可呼叫直升机",
-    "safety.rescueNote": "Dharamsala 至 Bimthang 段无直升机降落点，救援需从 Samagaon 或 Bimthang 草甸吊运；加德满都调机约 2-4 小时，云层常阻挡。保险须覆盖 5,000 米以上直升机救援。",
+    "safety.rescueNote": "尼泊尔旅游警察求助热线 1144。提前与向导和保险方核实高海拔救援保障、通信与撤离安排。直升机能否出动及到达时间不确定。",
     "safety.signalCoverage": "Jagat 以下有 Ncell 弱信号，Namrung 以上基本无信号，Samagaon 有卫星电话（收费）。",
     "season.note": "春秋两季（3-5 月、9-11 月）视野与路况最好，9-11 月也是限制区许可最贵的时段。7-8 月季风降雨集中、塌方多；12-2 月 Larkya La 积雪，商业队伍基本停发。",
     "trail.summary": "绕世界第八高峰一圈，翻 5,106 米 Larkya La，从亚热带河谷走到藏式高原村",
@@ -130,7 +129,12 @@
     "windows.0.reason": "季风期降雨集中，Budhi Gandaki 峡谷段塌方与落石风险上升，Larkya La 两侧湿滑",
     "windows.0.scope": "Machhakhola–Deng 峡谷段与 Larkya La 两侧",
     "windows.1.reason": "Larkya La（5,106 m）冬季积雪，垭口常不可通行，Dharamsala 营地关闭",
-    "windows.1.scope": "Samdo 以上至 Bimthang"
+    "windows.1.scope": "Samdo 以上至 Bimthang",
+    "provenance.sources.8.type": "景区/管理方",
+    "safety.nearestHospital": "区域医疗参考：Gorkha Hospital（廓尔喀市）。请由当地急救人员确认接诊和转运。",
+    "provenance.sources.9.type": "攻略集合站",
+    "provenance.sources.10.type": "攻略集合站",
+    "provenance.sources.11.type": "景区/管理方"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -178,11 +182,10 @@
     "experience.suitableFor.0": "People with 5+ days of high-altitude hiking experience",
     "experience.suitableFor.1": "People who want an 8,000 m-class circuit other than EBC",
     "experience.suitableFor.2": "People who can handle a 12-16 day route",
-    "geometry.attribution": "Track and waypoints © OpenStreetMap contributors (ODbL); terrain elevation © SRTM 30m (opentopodata.org)",
-    "geometry.note": "Collated from a batch survey; relations are mostly split or unnamed, so ways were joined by name first and then fell back to point markers",
-    "geometry.terrain.source": "SRTM 30m (opentopodata.org) (terrain elevation; no vegetation or buildings)",
+    "geometry.attribution": "Points © OpenStreetMap contributors (ODbL). Retained elevations from SRTM.",
+    "geometry.note": "Village and checkpoint references only. No verified pass track from Samdo to Bimthang.",
     "geometry.waypoints.1.note": "OSM name: Namrung Police Check Point",
-    "geometry.waypoints.3.note": "OSM name: Samdo Himal",
+    "geometry.waypoints.3.note": "Samdo village reference. Check accommodation separately.",
     "intensity.difficultyRationale": "11-13 walking days of 5-8 hours each and almost 9,000 m of total ascent; from Machhakhola at 900 m to the 5,106 m pass is a 4,200 m gain, with only one proper acclimatisation day (Samagaon). Pass day is 8-9 hours with a pre-dawn start; exposure is high but there is no technical climbing. The real difficulty is altitude and consecutive long days, not the terrain.",
     "location.area": "Border of Gorkha and Manang · Manaslu Conservation Area (Soti Khola-Larkya La-Tilije)",
     "location.province": "Bagmati Province / Gandaki Province",
@@ -253,7 +256,7 @@
     "safety.escapeRoutes.1": "If altitude sickness strikes at Samdo or Dharamsala, retreat to Samagaon (3,530 m)",
     "safety.escapeRoutes.2": "After Larkya La the only way out is down to Bimthang-Tilije; there is no lateral escape",
     "safety.escapeRoutes.3": "Samagaon has a basic clinic and satellite phone and can call a helicopter",
-    "safety.rescueNote": "There is no helicopter landing site between Dharamsala and Bimthang; rescue must be slung from Samagaon or the Bimthang meadow, and a helicopter from Kathmandu takes about 2-4 hours and is often blocked by cloud. Insurance must cover helicopter rescue above 5,000 m.",
+    "safety.rescueNote": "Nepal Tourist Police helpline 1144. Confirm high-altitude rescue coverage, communication and evacuation arrangements with your guide and insurer. Helicopter availability and arrival time are uncertain.",
     "safety.signalCoverage": "Weak Ncell signal below Jagat; essentially none above Namrung, and Samagaon has a satellite phone (charged).",
     "season.note": "Spring and autumn (March-May, September-November) have the best views and trail conditions, and September-November is also the most expensive restricted-area permit period. The monsoon of July-August brings concentrated rain and landslides; in December-February Larkya La holds snow and commercial groups largely stop.",
     "trail.summary": "A circuit around the world's eighth-highest mountain, crossing the 5,106 m Larkya La from a subtropical valley to Tibetan-style plateau villages.",
@@ -261,6 +264,11 @@
     "windows.0.reason": "Monsoon rain is concentrated, with higher landslide and rockfall risk in the Budhi Gandaki gorge, and both sides of Larkya La are slippery.",
     "windows.0.scope": "The Machhakhola-Deng gorge and both sides of Larkya La",
     "windows.1.reason": "Larkya La (5,106 m) holds snow in winter and the pass is often impassable, and the Dharamsala camp is closed.",
-    "windows.1.scope": "Above Samdo to Bimthang"
+    "windows.1.scope": "Above Samdo to Bimthang",
+    "provenance.sources.8.type": "Site / managing authority",
+    "safety.nearestHospital": "Regional facility: Gorkha Hospital, Gorkha Municipality. Confirm care and transport with local emergency services.",
+    "provenance.sources.9.type": "Travel guide",
+    "provenance.sources.10.type": "Travel guide",
+    "provenance.sources.11.type": "Site / managing authority"
   }
 }

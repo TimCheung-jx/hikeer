@@ -430,7 +430,9 @@ export type Terrain = z.infer<typeof TerrainSchema>;
 
 export const GeometrySchema = z.object({
   quality: GeometryQualitySchema,
-  /** 轨迹折线 [lat, lon][]，已抽稀到 ≤400 点 */
+  /** 与轨迹点对应的原始累计里程，断点两侧里程相同。 */
+  trackKm: z.array(z.number().nonnegative()).optional(),
+  /** 轨迹折线 [lat, lon][]，按里程抽稀并保留转弯与分段端点。 */
   track: z.array(z.tuple([z.number(), z.number()])).default([]),
   waypoints: z.array(WaypointSchema).default([]),
   /** 沿轨迹的等距高程采样，用于绘制真实地形剖面 */
@@ -444,7 +446,7 @@ export const GeometrySchema = z.object({
    * 简化轨迹是**画图与导出能承受的点数**下的弦长。以前页面把三者混着用，
    * 于是地图、剖面、GPX 各说各话。现在把三者都存下来，UI 按场景各取所需：
    *
-   *   lengthKm      简化轨迹（track ≤400 点）的弦长 —— 地图/GPX 实际长度
+   *   lengthKm      简化轨迹（track）的弦长 —— 地图/GPX 实际长度
    *   rawLengthKm   原始折线累计长度 —— 判断"轨迹覆盖了路线多少"的分母分子
    *   profileKm     剖面 x 轴终点 = distanceKm ?? rawLengthKm
    *                 （elevation[].km 已按此轴等比缩放，所以剖面与里程轴闭合）
@@ -506,7 +508,12 @@ export const GeometrySchema = z.object({
    * 三维地形网格。null = 还没采。给了它才能画三维地形。
    */
   terrain: TerrainSchema.nullable().default(null),
-});
+}).refine(({ trackKm, track, breaks }) => {
+  if (!trackKm) return true;
+  const gaps = new Set(breaks);
+  return trackKm.length === track.length && trackKm.every((km, i) =>
+    i === 0 ? km === 0 : gaps.has(i) ? km === trackKm[i - 1] : km >= trackKm[i - 1]);
+}, { message: "trackKm 必须与轨迹逐点对应，从零递增且断点不累计里程" });
 export type Geometry = z.infer<typeof GeometrySchema>;
 export type Waypoint = z.infer<typeof WaypointSchema>;
 
@@ -657,6 +664,8 @@ export const RouteSchema = z.object({
   }),
 
   /** 逐日海拔剖面。空数组 = 尚未核到 */
+  /** 参考走法未与轨迹逐段配准，不参与位置推算。 */
+  exampleItinerary: z.boolean().optional(),
   altitudeProfile: z.array(AltitudeDaySchema).default([]),
 
   /* ── C. 窗口期与封山 ────────────────────────────────────────── */
@@ -690,6 +699,7 @@ export const RouteSchema = z.object({
      * 见 PermitRequirementSchema 上方注释：这是为了消除"信息墙"。
      */
     requirements: z.array(PermitRequirementSchema).default([]),
+    itinerarySuspended: z.boolean().optional(), // 原行程停用，地区本身可能仍开放
     status: PermitStatusSchema.nullable(),
     /** 状态的依据：生效时间、预计恢复时间、公告出处。闭园状态会过期，这里要写清楚是什么时候的事 */
     statusNote: z.string().nullable(),

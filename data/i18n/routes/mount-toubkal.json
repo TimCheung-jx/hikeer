@@ -1,6 +1,6 @@
 {
   "id": "mount-toubkal",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "酒店",
@@ -85,13 +85,16 @@
     "provenance.sources.7.type": "商业俱乐部",
     "safety.escapeRoutes.0": "沿 Ait Mizane 山谷原路返回 Imlil",
     "safety.escapeRoutes.1": "Refuge 可呼叫向导/骡队协助下撤",
-    "safety.rescueNote": "Imlil 以上大部分无手机信号；高山救援由宪兵/民防组织，商业团通常含向导应急与保险。 顶峰前碎石坡陡滑，冬季结冰；高原反应与失温是主要风险，不要在午后强行登顶。",
+    "safety.rescueNote": "提前与向导核实通信和撤离方案，单独确认保险承保范围，勿假定团费已含救援。",
     "safety.signalCoverage": "Imlil 有信号，Refuge 以上大部分无信号。",
     "season.note": "最佳 5–10 月，天气稳定、无技术装备即可登顶；11–4 月积雪结冰、雪崩风险高，需冰爪、冰镐与冬季经验。",
     "trail.summary": "从 Imlil 出发 2 天登顶北非最高峰 4,167 m，住 3,207 m 高山避难所。",
     "trail.type": "往返",
     "windows.0.reason": "冬季至早春积雪结冰、雪崩风险高，需冰爪、冰镐与冬季登山技能；商业向导多在此时段要求冬季装备。",
-    "windows.0.scope": "Refuge 以上至顶峰"
+    "windows.0.scope": "Refuge 以上至顶峰",
+    "provenance.sources.8.type": "景区/管理方",
+    "safety.nearestHospital": "区域医疗参考：马拉喀什 Ibn Tofail 医院，山区转诊需另行安排。请由当地急救人员确认接诊和转运。",
+    "provenance.sources.9.type": "攻略集合站"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -177,12 +180,15 @@
     "provenance.sources.7.type": "Commercial club",
     "safety.escapeRoutes.0": "Return down the Ait Mizane valley the way you came to Imlil",
     "safety.escapeRoutes.1": "The Refuge can call a guide or mule team to help with the descent",
-    "safety.rescueNote": "There is mostly no mobile signal above Imlil; high-mountain rescue is organised by the gendarmerie and civil defence, and commercial groups usually include guide support and insurance. The scree before the summit is steep and slippery and ices up in winter; altitude sickness and hypothermia are the main risks, so do not push for the summit in the afternoon.",
+    "safety.rescueNote": "Check communications and evacuation with your guide. Confirm insurance separately. Do not assume a tour includes rescue.",
     "safety.signalCoverage": "Signal in Imlil, mostly none above the Refuge.",
     "season.note": "Best from May to October, with stable weather and no technical gear needed for the summit; from November to April there is snow and ice and high avalanche risk, requiring crampons, an ice axe and winter experience.",
     "trail.summary": "Two days from Imlil to the 4,167 m summit, North Africa's highest, with a night at a 3,207 m mountain refuge.",
     "trail.type": "Out-and-back",
     "windows.0.reason": "Snow and ice from winter to early spring with high avalanche risk, requiring crampons, an ice axe and winter skills; commercial guides usually require winter gear in this period.",
-    "windows.0.scope": "Above the Refuge to the summit"
+    "windows.0.scope": "Above the Refuge to the summit",
+    "provenance.sources.8.type": "Site / managing authority",
+    "safety.nearestHospital": "Regional facility: Hôpital Ibn Tofail, Marrakech. Mountain transfer requires separate arrangements. Confirm care and transport with local emergency services.",
+    "provenance.sources.9.type": "Travel guide"
   }
 }

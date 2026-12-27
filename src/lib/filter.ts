@@ -19,7 +19,7 @@
 // i18n-allow-bilingual：本文件只保留筛选契约（范围/阈值/月份格式），展示文案在组件层 copy()。
 
 import type { Locale } from "../i18n/config";
-import { REGION_GROUPS, type Confidence, type CrowdLevel, type RegionGroup } from "./schema";
+import { REGION_GROUPS, regionGroupLabel, type Confidence, type CrowdLevel, type RegionGroup } from "./schema";
 
 /* ────────────────────────  天数分段  ──────────────────────── */
 
@@ -150,10 +150,13 @@ export function parseFilter(params: ParamBag): RouteFilter {
   );
 
   const q = many(params.q)[0]?.trim();
+  const region = q && REGION_GROUPS.find(
+    (r) => r === q || regionGroupLabel(r, "en").toLowerCase() === q.toLowerCase(),
+  );
 
   return {
-    q: q || undefined,
-    regions,
+    q: region ? undefined : q || undefined,
+    regions: region ? [region] : regions,
     days,
     minAltitude,
     months,

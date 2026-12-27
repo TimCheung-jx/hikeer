@@ -20,6 +20,8 @@
  */
 
 import { copy, type Translator } from "@/i18n/copy";
+import { COVERAGE_SURVEYED } from "./geometry-metrics";
+import type { Verdict } from "./availability";
 import type { Geometry, GeometryQuality, Route } from "@/lib/schema";
 
 export const GPX_COPY = copy({
@@ -32,8 +34,11 @@ export const GPX_COPY = copy({
     qualityOsmWaypoints:
       "点位示意，非实际轨迹 —— 点与点之间只是定位参考的直线连线，切勿据此导航",
     qualityNone: "无轨迹数据",
+    gaps: "轨迹有断点，分段之间不可按直线通行",
+    partial: "图示里程不足档案里程的 85%，可能不完整，勿单独用于导航",
     sourceLine: "来源：{title}{license}",
     sourceLicense: "（许可：{license}）",
+    exportPaused: "行程停用、禁入或禁入时段尚未核清，暂停导出 GPX。",
     routeNotFound: "路线不存在",
     noTrack: "路线「{name}」没有轨迹数据，无法导出 GPX。",
     dayLabel: "第 {n} 天",
@@ -47,8 +52,11 @@ export const GPX_COPY = copy({
     qualityOsmWaypoints:
       "Waypoint schematic, not an actual track — the straight lines between points are for locating only; do not navigate with this",
     qualityNone: "No track data",
+    gaps: "Track gaps. Do not navigate straight across breaks",
+    partial: "Mapped distance is under 85% of the recorded distance. Possibly incomplete. Do not rely on this file alone",
     sourceLine: "Source: {title}{license}",
     sourceLicense: " (license: {license})",
+    exportPaused: "GPX unavailable for suspended trips, closures or unresolved closure dates.",
     routeNotFound: "Route not found",
     noTrack: 'Route "{name}" has no track data, so GPX export is not possible.',
     dayLabel: "Day {n}",
@@ -120,11 +128,25 @@ export function splitTrackByBreaks(
 /** 质量说明 + 来源许可，合成写进 `<desc>` 的一句话（GPX 里没有第二个说明位）。 */
 export function buildGpxDesc(geometry: Geometry, t: Translator): string {
   const parts = [t(QUALITY_KEY[geometry.quality] ?? "qualityNone")];
+  if (geometry.breaks?.length) parts.push(t("gaps"));
+  if (geometry.coverage !== null && geometry.coverage < COVERAGE_SURVEYED) parts.push(t("partial"));
+  if (geometry.attribution && !geometry.sources.length) parts.push(geometry.attribution);
   for (const source of geometry.sources) {
     const license = source.license ? t("sourceLicense", { license: source.license }) : "";
     parts.push(t("sourceLine", { title: source.title, license }));
   }
   return parts.join(" · ");
+}
+
+export function needsGpxDates(route: Route): boolean {
+  return route.permit.status === "temp_closed" || route.permit.status === "seasonal_closed"
+    || route.windows.some(w => w.level === "blocked");
+}
+
+export function gpxBlocked(route: Route, verdict?: Verdict): boolean {
+  if (route.permit.itinerarySuspended || route.permit.status === "forbidden" || verdict === "blocked") return true;
+  // 有禁入记录时，缺少日期或管控依据已过期都不能确认行程避开了禁入时段。
+  return needsGpxDates(route) && (verdict === undefined || verdict === "unknown");
 }
 
 /**
@@ -133,7 +155,8 @@ export function buildGpxDesc(geometry: Geometry, t: Translator): string {
  * `route` 必须是**已按界面语言本地化**的路线（名字、航点名由 `localizeRoute`
  * 覆盖），`t` 取 `GPX_COPY` 的对应语言 —— 这样文件里的说明文字与页面一致。
  */
-export function buildGpx({ route, t }: { route: Route; t: Translator }): string {
+export function buildGpx({ route, t, verdict }: { route: Route; t: Translator; verdict?: Verdict }): string {
+  if (gpxBlocked(route, verdict)) throw new Error(t("exportPaused"));
   const { geometry } = route;
   const desc = buildGpxDesc(geometry, t);
 

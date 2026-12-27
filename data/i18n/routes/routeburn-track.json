@@ -1,6 +1,6 @@
 {
   "id": "routeburn-track",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "营地",
@@ -92,7 +92,8 @@
     "safety.signalCoverage": "无手机信号（DOC 明示）。",
     "season.note": "Great Walks 季 11/1–4/30；5–10 月仍开放但设施缩减、桥梁拆除、雪崩风险，需 alpine 技能；雪崩风险可延至12月。",
     "trail.summary": "穿越南阿尔卑斯山脊，连接阿斯帕林山与峡湾国家公园的高山步道。",
-    "trail.type": "穿越"
+    "trail.type": "穿越",
+    "logistics.resupplyPoints": "出发前备齐全程正餐、零食和应急余粮。沿线不要依赖购物补给。"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -185,6 +186,7 @@
     "safety.signalCoverage": "No mobile signal (stated by DOC).",
     "season.note": "Great Walks season 11/1-4/30; May-October it stays open but with reduced facilities, removed bridges and avalanche risk, needing alpine skills; avalanche risk can last into December.",
     "trail.summary": "An alpine trail crossing the Southern Alps ridge and linking Mount Aspiring and Fiordland national parks.",
-    "trail.type": "Traverse"
+    "trail.type": "Traverse",
+    "logistics.resupplyPoints": "Pack all meals, snacks and extra food before setting out. Do not rely on buying food on the track."
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "tahoe-rim-trail",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "酒店",
@@ -31,7 +31,7 @@
     "experience.suitableFor.1": "希望环线穿越且补给点较多的高海拔徒步者",
     "experience.suitableFor.2": "可自行安排分段接驳者",
     "geometry.attribution": "轨迹 © OpenStreetMap contributors（ODbL 1.0）",
-    "geometry.note": "轨迹来自外部下载文件 tahoe-rim-trail.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 269.9 km，抽稀到 400 点绘制；高程取自Copernicus/SRTM DEM。",
+    "geometry.note": "tahoe-rim-trail.gpx 来自 OpenStreetMap 开放数据，图示已抽稀，高程为沿线 DEM 采样。",
     "geometry.terrain.source": "Open-Meteo / Copernicus DEM（地形高程，不含植被与建筑）",
     "intensity.difficultyRationale": "全程约 165 英里、累计升降 24,400 英尺（约 7,437m），日爬升可达 1,000m 以上；路径多为成熟单轨，但高海拔雪况、雷暴与东岸缺水增加难度。无技术路段。",
     "location.area": "太浩湖盆地（Lake Tahoe Basin）环线",
@@ -100,7 +100,8 @@
     "windows.0.reason": "Desolation Wilderness 配额季（Memorial Day 前周五–9/30），过夜须持配额许可；具体起始日随阵亡将士纪念日浮动。",
     "windows.0.scope": "Desolation Wilderness 段（约全线 1/4）",
     "windows.1.reason": "冬季雪盖：路标被雪埋、步道无标识，需 GPS 与雪地经验；官方未设关闭日期，仅提示雪况。",
-    "windows.1.scope": "全线，尤其高海拔与北坡"
+    "windows.1.scope": "全线，尤其高海拔与北坡",
+    "provenance.sources.8.type": "景区/管理方"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -132,7 +133,7 @@
     "experience.suitableFor.1": "High-altitude hikers who want a loop with plenty of resupply points",
     "experience.suitableFor.2": "People who can arrange their own section transfers",
     "geometry.attribution": "Track © OpenStreetMap contributors (ODbL 1.0)",
-    "geometry.note": "Track from an externally downloaded file, tahoe-rim-trail.gpx (official/open-data channel), not assembled from OSM relations. The file totals 269.9 km, thinned to 400 points for drawing; elevation taken from Copernicus/SRTM DEM.",
+    "geometry.note": "tahoe-rim-trail.gpx uses OpenStreetMap data. The mapped line is simplified and elevations are DEM samples.",
     "geometry.terrain.source": "Open-Meteo / Copernicus DEM (terrain elevation, no vegetation or buildings)",
     "intensity.difficultyRationale": "About 165 miles in total with 24,400 ft (about 7,437 m) of cumulative gain and loss, and daily ascent can exceed 1,000 m; the path is mostly established singletrack, but high-altitude snow, thunderstorms and the dry east shore add difficulty. There are no technical sections.",
     "location.area": "Lake Tahoe Basin loop",
@@ -201,6 +202,7 @@
     "windows.0.reason": "Desolation Wilderness quota season (Friday before Memorial Day – 9/30); overnight stays require a quota permit; the exact start date shifts with Memorial Day.",
     "windows.0.scope": "Desolation Wilderness section (about a quarter of the route)",
     "windows.1.reason": "Winter snow cover: signs buried, trail unmarked, so GPS and snow experience are needed; there is no official closing date, only snow-condition advice.",
-    "windows.1.scope": "Whole route, especially high altitude and north-facing slopes"
+    "windows.1.scope": "Whole route, especially high altitude and north-facing slopes",
+    "provenance.sources.8.type": "Site / managing authority"
   }
 }

@@ -2644,7 +2644,7 @@
         "hasLodge": true
       }
     ],
-    "resupplyPoints": null,
+    "resupplyPoints": "全程食物需自行携带，出发前按公园清单核对。",
     "waterSources": "各 hut 雨水箱；溪流与湖泊水需煮沸/过滤；干旱期部分水源可能枯竭。",
     "lightPackPossible": false
   },

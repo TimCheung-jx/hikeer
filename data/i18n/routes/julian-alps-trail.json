@@ -1,6 +1,6 @@
 {
   "id": "julian-alps-trail",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "客栈/民宿",
@@ -73,7 +73,7 @@
     "logistics.camps.9.condition": "村庄旅馆",
     "logistics.camps.9.water": "自来水",
     "logistics.resupplyPoints": "沿线每 10–20 km 有村镇，Bled、Bohinjska Bistrica、Tolmin、Kobarid、Bovec 有超市与户外店；无需背多日食物。",
-    "logistics.waterSources": "村镇自来水可直饮；山间溪水普遍可饮，仍建议过滤。",
+    "logistics.waterSources": "请在村镇确认饮用水供应。清澈的溪流和湖水也可能含致病微生物。不要直接饮用未经处理的天然水，遵守当地水质警示。",
     "name": "朱利安阿尔卑斯步道（Juliana Trail）",
     "permit.how": "全线无需通行许可或预约。步道多段穿过 Triglav 国家公园外围与保护区，须遵守国家公园行为规范（禁止指定区外露营过夜、禁止生火、禁飞无人机、禁止在高山湖与溪流游泳、狗须牵绳）。",
     "permit.note": "官方站点明确『Juliana Trail 沿线没有山屋』，住宿全部在沿途村镇的旅馆/民宿；这是与多数阿尔卑斯长线最大的不同。",
@@ -110,7 +110,8 @@
     "windows.0.reason": "Stage 8 的 Vrh Bače 山口海拔 1,273 m，官方称冬季无合适高山装备不可通行；冬季高处路段需冰爪/雪鞋与冬季导航能力。",
     "windows.0.scope": "Stage 8（Bohinjska Bistrica–Podbrdo）及 Pokljuka 高处路段",
     "windows.1.reason": "夏季午后强对流与雷暴频繁，高处与山脊段暴露；官方游客指南建议早出发、避开午后雷雨。",
-    "windows.1.scope": "全线高处路段"
+    "windows.1.scope": "全线高处路段",
+    "provenance.sources.9.type": "官方公告"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -184,7 +185,7 @@
     "logistics.camps.9.condition": "Village hotel",
     "logistics.camps.9.water": "Tap water",
     "logistics.resupplyPoints": "There are villages every 10-20 km, and Bled, Bohinjska Bistrica, Tolmin, Kobarid and Bovec have supermarkets and outdoor shops; you do not need to carry multi-day food.",
-    "logistics.waterSources": "Village tap water is drinkable; mountain streams are generally drinkable too, though filtering is still recommended.",
+    "logistics.waterSources": "Check drinking water availability in villages. Even clear streams and lakes can carry pathogens. Avoid untreated surface water and follow local water advisories.",
     "name": "Juliana Trail",
     "permit.how": "No permit or booking is needed for the whole route. Many stages pass through the edge of Triglav National Park and protected areas, so the park's rules apply (no camping or overnighting outside designated areas, no fires, no drones, no swimming in alpine lakes and streams, dogs on a leash).",
     "permit.note": "The official site states clearly that there are no mountain huts along the Juliana Trail and all accommodation is in hotels and guesthouses in the villages along the way; this is what most distinguishes it from other long Alpine routes.",
@@ -221,6 +222,7 @@
     "windows.0.reason": "The Vrh Bače pass on Stage 8 is at 1,273 m and is officially not passable in winter without suitable alpine gear; high winter sections need crampons/snowshoes and winter navigation skills.",
     "windows.0.scope": "Stage 8 (Bohinjska Bistrica-Podbrdo) and the high Pokljuka sections",
     "windows.1.reason": "Strong afternoon convection and thunderstorms are frequent in summer, exposing high and ridge sections; the official visitor guide advises starting early and avoiding afternoon storms.",
-    "windows.1.scope": "All high sections of the route"
+    "windows.1.scope": "All high sections of the route",
+    "provenance.sources.9.type": "Official notice"
   }
 }

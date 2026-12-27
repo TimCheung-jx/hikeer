@@ -1,6 +1,6 @@
 {
   "id": "kepler-track",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "客栈/民宿",
@@ -96,7 +96,11 @@
     "safety.rescueNote": "DOC 装备清单建议携带 distress beacon/PLB；Luxmore 段天气变化快，遇险应退回 hut 或下撤。 Luxmore→Iris Burn 暴露，无可靠水源；冬季雪崩路径多，DOC 可关闭 alpine 段；kea 会破坏帐篷与装备。",
     "season.note": "Great Walks 季 10/27–4/30；5–10 月非 Great Walk，Luxmore 仍需预订，其余先到先得；冬季雪崩频繁。",
     "trail.summary": "环绕蒂阿瑙湖与马纳普里湖的环线，登 Luxmore 山脊俯瞰峡湾。",
-    "trail.type": "环线"
+    "trail.type": "环线",
+    "provenance.sources.8.type": "景区/管理方",
+    "logistics.resupplyPoints": "出发前备齐全程正餐、零食和应急余粮。沿线不要依赖购物补给。",
+    "provenance.sources.9.type": "景区/管理方",
+    "safety.signalCoverage": "沿线手机信号无保障，提前约定失联预案。"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -193,6 +197,10 @@
     "safety.rescueNote": "DOC's gear list recommends a distress beacon/PLB; weather on the Luxmore section changes fast, so if in trouble retreat to the hut or descend. The Luxmore→Iris Burn section is exposed with no reliable water; avalanche paths are many in winter and DOC may close the alpine section; kea can damage tents and gear.",
     "season.note": "Great Walks season 10/27-4/30; May-October is outside the Great Walk season, when Luxmore still needs booking and the rest is first come, first served; avalanches are frequent in winter.",
     "trail.summary": "A loop around Lakes Te Anau and Manapouri, climbing the Luxmore ridge for views over Fiordland.",
-    "trail.type": "Loop"
+    "trail.type": "Loop",
+    "provenance.sources.8.type": "Site / managing authority",
+    "logistics.resupplyPoints": "Pack all meals, snacks and extra food before setting out. Do not rely on buying food on the track.",
+    "provenance.sources.9.type": "Site / managing authority",
+    "safety.signalCoverage": "Mobile coverage is not guaranteed. Agree on a missed check-in plan in advance."
   }
 }

@@ -23,7 +23,7 @@
     "totalDescentM": 1774,
     "daysMin": 3,
     "daysMax": 3,
-    "maxAltitudeM": 3521,
+    "maxAltitudeM": 3603,
     "difficulty": 3,
     "difficultyRationale": "官方建議3天2夜。向陽山3,603m、三叉山3,496m、嘉明湖3,310m。步道全長官方未公布，距離留空。",
     "acclimatizationDays": 1
@@ -162,7 +162,7 @@
     }
   ],
   "geometry": {
-    "quality": "official_gis",
+    "quality": "osm_relation",
     "track": [
       [
         23.2488603,
@@ -2161,7 +2161,7 @@
       "way/1088703043"
     ],
     "sources": [],
-    "note": "轨迹来自外部下载文件 jiaming-lake.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 23.6 km，抽稀到 356 点绘制；高程取自Copernicus/SRTM DEM。",
+    "note": "jiaming-lake.gpx 来自 OpenStreetMap 开放数据，图示已抽稀，高程为沿线 DEM 采样。",
     "terrain": {
       "bbox": [
         23.23807,

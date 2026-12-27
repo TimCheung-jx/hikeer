@@ -12,7 +12,7 @@
  * 数据量很小（个位数到几十条），逐个组合查一遍完全无所谓。
  */
 
-import { queryRoutes } from "./db";
+import { countRoutes, queryRoutes } from "./db";
 import {
   ALTITUDE_STEPS,
   DAY_BUCKETS,
@@ -38,7 +38,7 @@ export interface Facets {
 
 /** 在当前筛选上叠加一个选项，返回命中数 */
 function countWith(filter: RouteFilter, patch: Partial<RouteFilter>): number {
-  return queryRoutes({ ...filter, ...patch }).length;
+  return countRoutes({ ...filter, ...patch });
 }
 
 function merge<T>(current: T[], value: T): T[] {
@@ -73,7 +73,7 @@ export function computeFacets(filter: RouteFilter): Facets {
   }
 
   return {
-    total: queryRoutes(filter).length,
+    total: countWith(filter, { regions: [] }),
     regions,
     days,
     alt,

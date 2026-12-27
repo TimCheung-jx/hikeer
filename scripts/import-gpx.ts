@@ -7,10 +7,10 @@
  * 这类路线的正确解法是拿官方或开放数据渠道发布的整条线轨迹。
  *
  * ── 导入后 geometry 的变化 ──
- *   quality:   official_gis（官方/权威渠道的测绘线）
- *   track:     抽稀到 400 点（按里程等距抽稀，不是按点序 —— 见 indicesByDistance）
- *   elevation: 140–420 个点（按线长自适应），高程优先用文件里的 <ele>，没有才取 DEM
- *   note:      写明来源、许可与「这条轨迹不是我们拼的」
+ *   quality:   按来源区分官方 GIS、OSM 关系与 OSM 路网
+ *   track:     按里程取锚点并保留分段端点与转弯
+ *   elevation: 140–420 个锚点及文件峰谷（按线长自适应），高程优先用文件里的 <ele>，没有才取 DEM
+ *   note:      记录源文件、里程和抽稀结果
  *
  * 里程不覆盖 `intensity.distanceKm` —— 那是官方公布的规划里程，
  * 和轨迹累计长度本来就会差 3–8%（官方常取整、且含渡船/绕行）。只有原本为空时才填。
@@ -19,8 +19,10 @@
  *   pnpm tsx scripts/import-gpx.ts <id> [<id>...] [--write]
  *   pnpm tsx scripts/import-gpx.ts --all [--write]
  */
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import { retainBends, retainExtremes } from "./lib/track-sampling";
 import { fetchDem } from "./lib/dem";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
@@ -32,7 +34,7 @@ const WRITE = ARGS.includes("--write");
 const ALL = ARGS.includes("--all");
 const ONLY = ARGS.filter((a) => !a.startsWith("--"));
 
-const MAX_TRACK = 400;
+const TRACK_ANCHORS = 400;
 const ELEV_MIN = 140;
 const ELEV_MAX = 420;
 
@@ -47,36 +49,39 @@ function haversine(a: [number, number], b: [number, number]): number {
   return 2 * R * Math.asin(Math.sqrt(s));
 }
 
-function pathLength(pts: [number, number][], segments: { start: number; end: number }[]): number {
-  let m = 0;
-  for (const seg of segments) {
-    for (let i = seg.start + 1; i < seg.end; i++) m += haversine(pts[i - 1], pts[i]);
+/** 跨段不累计距离，抽稀时强制保留每一段的首尾。 */
+function sampleIndices(cum: number[], segments: ParsedTrack["segments"], limit: number): number[] {
+  const keep = new Set<number>();
+  for (const { start, end } of segments) {
+    keep.add(start);
+    keep.add(end - 1);
   }
-  return m;
+  if (keep.size > limit) throw new Error("分段端点数超过采样上限，不能安全抽稀");
+  if (cum.length <= limit) return cum.map((_, i) => i);
+  const total = cum[cum.length - 1];
+  const count = limit - keep.size;
+  let j = 0;
+  for (let i = 1; i <= count; i++) {
+    const target = total * i / (count + 1);
+    while (j < cum.length - 1 && cum[j] < target) j++;
+    keep.add(j);
+  }
+  return [...keep].sort((a, b) => a - b);
 }
 
-/**
- * 按**里程**等距取索引，不是按点序。
- *
- * 外部 GPX 的点密度极不均匀：城镇里可能 5 m 一个点，山脊上 200 m 一个点。
- * 按点序抽稀会让密集段占满名额、稀疏段被整段跳过 —— 这个坑在
- * `collect-geometry.ts` 里踩过一次（安纳普尔纳环线整个 Thorong La 段被抹掉）。
- */
-function indicesByDistance(pts: [number, number][], n: number): number[] {
-  if (pts.length <= n) return pts.map((_, i) => i);
-  const cum: number[] = [0];
-  for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + haversine(pts[i - 1], pts[i]));
-  const total = cum[cum.length - 1];
-  if (!(total > 0)) return Array.from({ length: n }, (_, i) => Math.round((i * (pts.length - 1)) / (n - 1)));
-  const out: number[] = [];
-  let j = 0;
-  for (let i = 0; i < n; i++) {
-    const target = (i / (n - 1)) * total;
-    while (j < pts.length - 1 && cum[j] < target) j++;
-    if (out.length === 0 || out[out.length - 1] !== j) out.push(j);
+function sampleTrack(loaded: ParsedTrack) {
+  const cum = [0];
+  for (const { start, end } of loaded.segments) {
+    if (start) cum[start] = cum[start - 1];
+    for (let i = start + 1; i < end; i++) {
+      cum[i] = cum[i - 1] + haversine(loaded.points[i - 1], loaded.points[i]);
+    }
   }
-  if (out[out.length - 1] !== pts.length - 1) out.push(pts.length - 1);
-  return out;
+  const indices = retainBends(loaded.points, sampleIndices(cum, loaded.segments, TRACK_ANCHORS), cum[cum.length - 1] / 1000);
+  const breaks = loaded.segments.slice(1).map(s => indices.indexOf(s.start));
+  const track = indices.map(i => loaded.points[i]);
+  const trackKm = indices.map(i => cum[i] / 1000);
+  return { cum, track, trackKm, breaks };
 }
 
 interface ParsedTrack {
@@ -212,6 +217,11 @@ function loadTrack(id: string): (ParsedTrack & { file: string }) | null {
   if (!hit) return null;
   const file = path.join(GPX_DIR, hit);
   const text = fs.readFileSync(file, "utf8");
+  // 旧雪山文件穿过 OSM way 1222030823 的施工限制段。仅拦截已核查的旧版本。
+  if (id === "xueshan-main-east" && createHash("sha256").update(text).digest("hex") ===
+    "8f4697789ff031f86b1546fb8bc9415548e6d7e0613fbc972b0782be4d44360a") {
+    throw new Error("旧轨迹含施工限制段，请核实并更换源文件");
+  }
   const ext = path.extname(hit).toLowerCase();
   const parsed = ext === ".geojson" || ext === ".json" ? parseGeoJson(text) : ext === ".kml" ? parseKml(text) : parseGpx(text);
   return { ...parsed, file };
@@ -227,12 +237,9 @@ async function importOne(id: string): Promise<string> {
 
   const raw = JSON.parse(fs.readFileSync(routeFile, "utf8")) as Record<string, any>;
   const trackRaw = loaded.points;
-  const rawKm = pathLength(trackRaw, loaded.segments) / 1000;
+  const { cum, track, trackKm, breaks } = sampleTrack(loaded);
+  const rawKm = cum[cum.length - 1] / 1000;
   const claimed = typeof raw.intensity?.distanceKm === "number" ? raw.intensity.distanceKm : null;
-
-  // 抽稀到 400 点
-  const trackIdx = indicesByDistance(trackRaw, MAX_TRACK);
-  const track = trackIdx.map((i) => trackRaw[i]);
 
   // 高程点数按线长自适应
   const samples = Math.min(ELEV_MAX, Math.max(ELEV_MIN, Math.round((rawKm / 0.6))));
@@ -240,52 +247,17 @@ async function importOne(id: string): Promise<string> {
   // 优先用文件自带的高程；覆盖不足 60% 才改用 DEM
   const fileEle = loaded.ele.filter((e): e is number => e !== null);
   const eleCoverage = loaded.ele.length > 0 ? fileEle.length / loaded.ele.length : 0;
-  let eleSource: string;
-  const elevPts = indicesByDistance(trackRaw, samples).map((i) => trackRaw[i]);
-  /**
-   * 每个点沿线的累计里程 —— **分段之间不累加**。
-   *
-   * 跨段累加会把「上一段末点 → 下一段首点」的直线距离算进去：
-   * Via Alpina 有 40 段，那样算出来 3,354 km，而实际轨迹长度是 2,575 km（多 30%）。
-   */
-  const cum = (() => {
-    const c: number[] = new Array(trackRaw.length).fill(0);
-    for (const seg of loaded.segments) {
-      for (let i = seg.start + 1; i < seg.end; i++) {
-        c[i] = c[i - 1] + haversine(trackRaw[i - 1], trackRaw[i]);
-      }
-      // 段末之后的点，起点里程沿用（不跨段累加）
-      for (let i = seg.end; i < c.length; i++) c[i] = c[seg.end - 1] ?? c[i];
-    }
-    return c;
-  })();
-  const idxToKm = (i: number) => Math.round((cum[i] / 1000) * 10) / 10;
-
-  let alt: number[];
-  if (eleCoverage >= 0.6) {
-    const idx = indicesByDistance(trackRaw, samples);
-    alt = idx.map((i) => {
-      const e = loaded.ele[i];
-      if (e !== null) return Math.round(e);
-      // 缺的点用最近的非空值兜底
-      for (let d = 1; d < 50; d++) {
-        const prev = loaded.ele[i - d];
-        if (prev !== null && prev !== undefined) return Math.round(prev);
-        const next = loaded.ele[i + d];
-        if (next !== null && next !== undefined) return Math.round(next);
-      }
-      return 0;
-    });
-    eleSource = "文件自带高程";
-  } else {
-    alt = (await fetchDem(elevPts)).map((e) => Math.round(e));
-    eleSource = "Copernicus/SRTM DEM";
-  }
-
-  const elevation = indicesByDistance(trackRaw, samples).map((i, k) => ({
-    km: idxToKm(i),
-    altM: alt[k],
-  }));
+  const anchors = sampleIndices(cum, loaded.segments, samples);
+  const idx = eleCoverage >= 0.6 ? retainExtremes(loaded.ele, anchors) : anchors;
+  const alt = eleCoverage >= 0.6
+    ? idx.map(i => loaded.ele[i])
+    : await fetchDem(idx.map(i => trackRaw[i]));
+  const eleSource = eleCoverage >= 0.6 ? "文件自带高程" : "Copernicus/SRTM DEM";
+  // 缺失值不以零海拔或相邻分段的采样替代。
+  const elevation = idx.flatMap((i, k) => {
+    const h = alt[k];
+    return h == null || !Number.isFinite(h) ? [] : [{ km: cum[i] / 1000, altM: Math.round(h) }];
+  });
 
   /**
    * 长度校验：拿到的轨迹必须和本条路线的声明里程对得上，否则宁可不导入。
@@ -314,14 +286,18 @@ async function importOne(id: string): Promise<string> {
 
   if (WRITE) {
     const g = (raw.geometry ??= {});
-    g.quality = "official_gis";
+    g.quality = /openstreetmap|odbl/i.test(loaded.desc ?? "")
+      ? (/hiking-way network/i.test(loaded.desc ?? "") ? "osm_routed" : "osm_relation")
+      : "official_gis";
     g.track = track;
+    g.trackKm = trackKm;
+    g.breaks = breaks.length ? breaks : null;
     g.elevation = elevation;
     g.attribution = attributionFromDesc(loaded.desc);
     g.terrain = g.terrain ?? null;
     const srcName = path.basename(loaded.file);
     g.note =
-      `轨迹来自外部下载文件 ${srcName}（官方/开放数据渠道），不是由 OSM 关系拼接。` +
+      `轨迹来自外部下载文件 ${srcName}，按源文件分段保留端点。` +
       `文件内累计 ${rawKm.toFixed(1)} km，抽稀到 ${track.length} 点绘制；高程取自${eleSource}。` +
       (isRoundTrip ? ` 轨迹只覆盖单程，本页里程按往返计。` : "");
     if (raw.intensity && raw.intensity.distanceKm === null && (ratio === null || isRoundTrip)) {

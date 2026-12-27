@@ -1,6 +1,6 @@
 {
   "id": "kalalau-trail",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "营地",
@@ -29,7 +29,7 @@
     "experience.suitableFor.1": "可负重 2 天以上自持的徒步者",
     "experience.suitableFor.2": "能接受无信号、无补给环境者",
     "geometry.attribution": "轨迹 © OpenStreetMap contributors（ODbL 1.0）",
-    "geometry.note": "轨迹来自外部下载文件 kalalau-trail.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 16.4 km，抽稀到 399 点绘制；高程取自Copernicus/SRTM DEM。",
+    "geometry.note": "kalalau-trail.gpx 来自 OpenStreetMap 开放数据，图示已抽稀，高程为沿线 DEM 采样。",
     "geometry.terrain.source": "Open-Meteo / Copernicus DEM（地形高程，不含植被与建筑）",
     "geometry.waypoints.0.note": "OSM 名称：Hanakoa Falls",
     "geometry.waypoints.1.note": "OSM 名称：Kalalau Trail Head",
@@ -115,7 +115,7 @@
     "experience.suitableFor.1": "Hikers able to self-support for 2 days or more with a pack",
     "experience.suitableFor.2": "Those comfortable with no signal and no resupply",
     "geometry.attribution": "Track © OpenStreetMap contributors (ODbL 1.0)",
-    "geometry.note": "The track comes from an external download, kalalau-trail.gpx (official/open-data channel), not stitched from OSM relations. The file totals 16.4 km and was thinned to 399 points for drawing; elevation from Copernicus/SRTM DEM.",
+    "geometry.note": "kalalau-trail.gpx uses OpenStreetMap data. The mapped line is simplified and elevations are DEM samples.",
     "geometry.terrain.source": "Open-Meteo / Copernicus DEM (terrain elevation, no vegetation or buildings)",
     "geometry.waypoints.0.note": "OSM name: Hanakoa Falls",
     "geometry.waypoints.1.note": "OSM name: Kalalau Trail Head",

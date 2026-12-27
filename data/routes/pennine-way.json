@@ -28,7 +28,152 @@
     "difficultyRationale": "官方口径 268 英里（431 km）、16-19 天，且指出 Dufton–Alston 段单日爬升超过 3,000 英尺（1,000 m）为全线最难段；大量泥炭沼泽与裸露山脊，天气恶劣时导航难度高。官方未公布全线累计爬升与最高海拔。",
     "acclimatizationDays": 0
   },
-  "altitudeProfile": [],
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 24,
+      "ascentM": null,
+      "campName": "Torside",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 21,
+      "ascentM": null,
+      "campName": "Standedge",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 24,
+      "ascentM": null,
+      "campName": "Hebden Bridge",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 27,
+      "ascentM": null,
+      "campName": "Ickornshaw",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 29,
+      "ascentM": null,
+      "campName": "Malham",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 6,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 24,
+      "ascentM": null,
+      "campName": "Horton in Ribblesdale",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 7,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 23,
+      "ascentM": null,
+      "campName": "Hawes",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 8,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 21,
+      "ascentM": null,
+      "campName": "Keld",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 9,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 34,
+      "ascentM": null,
+      "campName": "Middleton-in-Teesdale",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 10,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 32,
+      "ascentM": null,
+      "campName": "Dufton",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 11,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 31,
+      "ascentM": null,
+      "campName": "Alston",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 12,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 27,
+      "ascentM": null,
+      "campName": "Greenhead",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 13,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 35,
+      "ascentM": null,
+      "campName": "Bellingham",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 14,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 24,
+      "ascentM": null,
+      "campName": "Byrness",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 15,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 24,
+      "ascentM": null,
+      "campName": "Trows Farm",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 16,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 26,
+      "ascentM": null,
+      "campName": "Kirk Yetholm",
+      "note": "Mickledore 16 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    }
+  ],
   "season": {
     "bestMonths": [
       5,
@@ -4067,6 +4212,14 @@
         "type": "地图/轨迹库",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Mickledore – 16-day itinerary",
+        "url": "https://www.mickledore.co.uk/walking-holiday/edale-to-kirk-yetholm-in-16-days-walking/",
+        "site": "mickledore.co.uk",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "431 km 与 16-19 天取自 GOV.UK 国家步道页面（2026-06-24）；官方未公布累计爬升与最高海拔，只给「Dufton–Alston 段单日爬升超过 3,000 英尺」这一条，因此 totalAscentM/maxAltitudeM 留 null。camps 为官方 16 个分段的终点，天数即分段序号，用于生成地图点位，不代表唯一合法过夜点（多数段内还有农庄/B&B）。GOV.UK 明确 Greg's Hut 是 Dufton–Garrigill 段唯一避难点。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
@@ -4137,5 +4290,6 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "fetchedAt": "2026-11-22"
     }
-  ]
+  ],
+  "exampleItinerary": true
 }

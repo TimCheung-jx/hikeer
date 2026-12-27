@@ -1,6 +1,6 @@
 {
   "id": "seoraksan-daecheongbong",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "山屋",
@@ -31,7 +31,9 @@
     "provenance.sources.6.type": "官方公告",
     "provenance.sources.7.type": "官方公告",
     "provenance.sources.8.type": "攻略集合站",
-    "trail.type": "往返"
+    "trail.type": "往返",
+    "provenance.sources.9.type": "景区/管理方",
+    "safety.nearestHospital": "区域医疗参考：束草市束草医疗院区域急救中心。请由当地急救人员确认接诊和转运。"
   },
   "en": {
     "access.lodging.0.at": "End point",
@@ -63,6 +65,8 @@
     "provenance.sources.6.type": "Official notice",
     "provenance.sources.7.type": "Official notice",
     "provenance.sources.8.type": "Guide aggregator",
-    "trail.type": "Out-and-back"
+    "trail.type": "Out-and-back",
+    "provenance.sources.9.type": "Site / managing authority",
+    "safety.nearestHospital": "Regional facility: Sokcho Medical Center, Sokcho. Confirm care and transport with local emergency services."
   }
 }

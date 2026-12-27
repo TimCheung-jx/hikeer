@@ -29,7 +29,98 @@
     "difficultyRationale": "距离长（192 km）、累计爬升大，日行常达 15–20 km 且多次翻越 1,700–2,000 m 以上的垭口；真正的门槛是跨境手续：必须提前拿到三国各自的 border-crossing permission，且许可绑定日期与过境点，走错口岸或误期即无法通过。官方站点当前不可达，里程与最高点只能引用二手口径，故 maxAltitudeM 留 null。",
     "acclimatizationDays": 0
   },
-  "altitudeProfile": [],
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 13.9,
+      "ascentM": 1068,
+      "campName": "Valbonë",
+      "note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 19.8,
+      "ascentM": 541,
+      "campName": "Çerem",
+      "note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 15.64,
+      "ascentM": 1025,
+      "campName": "Dobërdol",
+      "note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 18.2,
+      "ascentM": 915,
+      "campName": "Milishevc",
+      "note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 16.24,
+      "ascentM": 863,
+      "campName": "Rekë e Allagës",
+      "note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 6,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 23.26,
+      "ascentM": 1257,
+      "campName": "Drelaj / Kuqishtë",
+      "note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 7,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 15.8,
+      "ascentM": 1151,
+      "campName": "Babino Polje",
+      "note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 8,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 20.31,
+      "ascentM": 719,
+      "campName": "Plav",
+      "note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 9,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 27.4,
+      "ascentM": null,
+      "campName": "Vusanje",
+      "note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 10,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 21.35,
+      "ascentM": 1111,
+      "campName": "Theth",
+      "note": "Travel in Albania 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    }
+  ],
   "season": {
     "bestMonths": [
       7,
@@ -2887,6 +2978,14 @@
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Travel in Albania – 10-day itinerary",
+        "url": "https://www.travelinalbania.org/peaks-of-the-balkans/itinerary",
+        "site": "travelinalbania.org",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "★ 最大限制：Peaks of the Balkans 官方网站（peaks-of-the-balkans.com）在核实日不可达（fetch failed / 503，Wayback 无快照），因此 192 km、10–13 天、最高点均无法从官方页面复核；192 km 与 10–13 天为长期通行的口径，本条目保留但在 fieldConfidence 标为 low。跨境许可的现行流程取自商业运营商 Hike Balkans（页面标注 Last updated November 2026），与科索沃警察在线门户交叉一致；三国官方旅游/保护区站点只能佐证『存在跨境徒步与保护区』，不能佐证许可细节，故 requirement 的 where/leadTime 多来自该商业来源，已如实标 商业俱乐部。★ 季节：官方无推荐月份，season 与窗口均为本库推断。",
@@ -2924,5 +3023,6 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "fetchedAt": "2026-11-22"
     }
-  ]
+  ],
+  "exampleItinerary": true
 }

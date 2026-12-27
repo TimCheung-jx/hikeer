@@ -1,6 +1,6 @@
 {
   "id": "offas-dyke-path",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "酒店",
@@ -33,7 +33,7 @@
     "experience.suitableFor.1": "首次长距离穿越者",
     "experience.suitableFor.2": "对边境史与文学地景感兴趣的人",
     "geometry.attribution": "轨迹 © Natural England / Defra（OGL v3.0）",
-    "geometry.note": "轨迹来自外部下载文件 offas-dyke-path.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 291.5 km，抽稀到 396 点绘制；高程取自Copernicus/SRTM DEM。",
+    "geometry.note": "offas-dyke-path.gpx 原文件共 7 段，保留各段首尾，图示共 2546 点。分段之间不推算路径。高程沿用原 DEM 采样。",
     "geometry.terrain.source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）",
     "geometry.waypoints.1.note": "OSM 名称：Millennium Milepost Monmouthshire Canal",
     "intensity.difficultyRationale": "官方口径 177 英里（285 km）、「约两周」，最高点 Hatterrall Ridge 约 2,300 英尺（700 m）；Knighton–Brompton Crossroads 段以连续急转爬升著称，其余为农田、林地与堤岸。无技术难度。",
@@ -87,7 +87,22 @@
     "trail.summary": "沿威尔士与英格兰边境的奥法堤岸，从塞文河走到北威尔士海岸",
     "trail.type": "穿越",
     "windows.0.reason": "Buttington Bridge–Llanymynech 段沿 Severn 河漫滩，秋冬季积水与泥泞常导致临时改线，需按官方绕行指示走。",
-    "windows.0.scope": "Buttington Bridge–Llanymynech 段"
+    "windows.0.scope": "Buttington Bridge–Llanymynech 段",
+    "provenance.sources.8.type": "商业俱乐部",
+    "altitudeProfile.0.note": "Mickledore 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.1.note": "Mickledore 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.2.note": "Mickledore 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.3.note": "Mickledore 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.4.note": "Mickledore 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.5.note": "Mickledore 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.6.note": "Mickledore 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.7.note": "Mickledore 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.8.note": "Mickledore 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.9.note": "Mickledore 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.10.note": "Mickledore 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.11.note": "Mickledore 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.12.note": "Mickledore 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.13.note": "Mickledore 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -121,7 +136,7 @@
     "experience.suitableFor.1": "First-time long-distance walkers",
     "experience.suitableFor.2": "Those interested in border history and literary landscapes",
     "geometry.attribution": "Track © Natural England / Defra (OGL v3.0)",
-    "geometry.note": "The track comes from an external download, offas-dyke-path.gpx (official/open-data channel), not stitched from OSM relations. The file totals 291.5 km and was thinned to 396 points for drawing; elevation from Copernicus/SRTM DEM.",
+    "geometry.note": "offas-dyke-path.gpx has 7 source segments. The 2546 mapped points retain each segment’s endpoints. No route is inferred between segments. Existing DEM samples are retained.",
     "geometry.terrain.source": "SRTM 30m (opentopodata.org) (terrain elevation, no vegetation or buildings)",
     "geometry.waypoints.1.note": "OSM name: Millennium Milepost Monmouthshire Canal",
     "intensity.difficultyRationale": "Officially 177 miles (285 km) and about two weeks, with the high point on Hatterrall Ridge at about 2,300 ft (700 m); the Knighton–Brompton Crossroads section is known for relentless steep switchback climbing, while the rest is farmland, woodland and dike earthworks. No technical difficulty.",
@@ -175,6 +190,21 @@
     "trail.summary": "Along Offa's Dyke on the Wales–England border, from the Severn estuary to the North Wales coast",
     "trail.type": "Traverse",
     "windows.0.reason": "The Buttington Bridge–Llanymynech section follows the Severn floodplain, where autumn and winter flooding and mud often force temporary diversions; follow the official diversion signs.",
-    "windows.0.scope": "Buttington Bridge–Llanymynech section"
+    "windows.0.scope": "Buttington Bridge–Llanymynech section",
+    "provenance.sources.8.type": "Commercial operator",
+    "altitudeProfile.0.note": "Mickledore 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.1.note": "Mickledore 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.2.note": "Mickledore 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.3.note": "Mickledore 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.4.note": "Mickledore 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.5.note": "Mickledore 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.6.note": "Mickledore 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.7.note": "Mickledore 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.8.note": "Mickledore 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.9.note": "Mickledore 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.10.note": "Mickledore 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.11.note": "Mickledore 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.12.note": "Mickledore 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.13.note": "Mickledore 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation."
   }
 }

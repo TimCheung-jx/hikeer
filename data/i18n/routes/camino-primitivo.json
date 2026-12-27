@@ -1,6 +1,6 @@
 {
   "id": "camino-primitivo",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "客栈/民宿",
@@ -33,7 +33,7 @@
     "experience.suitableFor.1": "有 2 周假期的徒步者",
     "experience.suitableFor.2": "喜欢山地段的背包客",
     "geometry.attribution": "轨迹 © OpenStreetMap contributors（ODbL 1.0）",
-    "geometry.note": "轨迹来自外部下载文件 camino-primitivo.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 312.9 km，抽稀到 400 点绘制；高程取自Copernicus/SRTM DEM。",
+    "geometry.note": "camino-primitivo.gpx 原文件共 12 段，保留各段首尾，图示共 3072 点。分段之间不推算路径。高程沿用原 DEM 采样。",
     "geometry.terrain.source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）",
     "geometry.waypoints.1.note": "OSM 名称：Grau / Grado",
     "geometry.waypoints.3.note": "OSM 名称：Campoastur Tineo Gasolinera 3",
@@ -79,7 +79,21 @@
     "safety.signalCoverage": "村镇有 4G；Hospitales 山口段信号弱或无。",
     "season.note": "全年可行；12-2 月 Hospitales 高段可能积雪结冰，风雨季（11-3 月）能见度差。7-8 月床位紧张。",
     "trail.summary": "从 Oviedo 出发的最古老朝圣路，翻越山口后汇入法国之路",
-    "trail.type": "穿越"
+    "trail.type": "穿越",
+    "altitudeProfile.0.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.1.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.2.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.3.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.4.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.5.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.6.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.7.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.8.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.9.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.10.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.11.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.12.note": "按原档案营地日序列出，里程和住宿另核。",
+    "altitudeProfile.13.note": "按原档案营地日序列出，里程和住宿另核。"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -113,7 +127,7 @@
     "experience.suitableFor.1": "Walkers with two weeks of holiday",
     "experience.suitableFor.2": "Backpackers who like mountain sections",
     "geometry.attribution": "Track © OpenStreetMap contributors (ODbL 1.0)",
-    "geometry.note": "Track taken from an external download, camino-primitivo.gpx (official/open-data channel), not assembled from OSM relations. The file totals 312.9 km and was thinned to 400 points for drawing; elevation from Copernicus/SRTM DEM.",
+    "geometry.note": "camino-primitivo.gpx has 12 source segments. The 3072 mapped points retain each segment’s endpoints. No route is inferred between segments. Existing DEM samples are retained.",
     "geometry.terrain.source": "SRTM 30m (opentopodata.org) (terrain elevation, excluding vegetation and buildings)",
     "geometry.waypoints.1.note": "OSM name: Grau / Grado",
     "geometry.waypoints.3.note": "OSM name: Campoastur Tineo Gasolinera 3",
@@ -159,6 +173,20 @@
     "safety.signalCoverage": "4G in villages; weak or no signal on the Hospitales pass.",
     "season.note": "Walkable year-round; the high Hospitales section can be snowy and icy in December–February, and visibility is poor in the wet and windy season (November–March). Beds are scarce in July–August.",
     "trail.summary": "The oldest pilgrimage route, starting in Oviedo and joining the Camino Francés after crossing the passes",
-    "trail.type": "Traverse"
+    "trail.type": "Traverse",
+    "altitudeProfile.0.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.1.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.2.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.3.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.4.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.5.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.6.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.7.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.8.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.9.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.10.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.11.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.12.note": "From the recorded camp sequence. Check distance and lodging separately.",
+    "altitudeProfile.13.note": "From the recorded camp sequence. Check distance and lodging separately."
   }
 }

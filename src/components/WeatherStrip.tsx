@@ -270,17 +270,8 @@ export interface WeatherResult {
   source: WeatherSource;
 }
 
-export async function fetchOpenMeteo(lat: number, lon: number): Promise<WeatherResult | null> {
-  const url =
-    `https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(4)}&longitude=${lon.toFixed(4)}` +
-    `&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_sum,windspeed_10m_max` +
-    `&timezone=Asia%2FShanghai&forecast_days=7`;
-
-  const res = await fetch(url, { next: { revalidate: 3600 } });
-  if (!res.ok) return null;
-  const j = (await res.json()) as OpenMeteoResponse;
+function parseOpenMeteo(j: OpenMeteoResponse): WeatherResult | null {
   if (!j.daily?.time?.length) return null;
-
   const days: WeatherDay[] = j.daily.time.map((t, i) => ({
     date: t,
     code: j.daily!.weathercode[i],
@@ -290,6 +281,46 @@ export async function fetchOpenMeteo(lat: number, lon: number): Promise<WeatherR
     windMax: j.daily!.windspeed_10m_max?.[i] ?? 0,
   }));
   return { days, demElevation: j.elevation ?? null, source: "open-meteo" };
+}
+
+export async function fetchOpenMeteo(
+  lat: number,
+  lon: number,
+  signal?: AbortSignal,
+): Promise<WeatherResult | null> {
+  const url =
+    `https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(4)}&longitude=${lon.toFixed(4)}` +
+    `&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_sum,windspeed_10m_max` +
+    `&timezone=Asia%2FShanghai&forecast_days=7`;
+
+  const res = await fetch(url, { next: { revalidate: 1800 }, signal });
+  if (!res.ok) return null;
+  return parseOpenMeteo((await res.json()) as OpenMeteoResponse);
+}
+
+/**
+ * 一次取多个点。Open-Meteo 支持逗号分隔的经纬度，返回同序数组。
+ *
+ * 列表页有 100+ 条路线，逐条请求就是 100+ 个外部连接 —— 服务器上实测
+ * 每个都超时 10s，整页被拖死。批量后最多 5 个请求。
+ */
+export async function fetchOpenMeteoBatch(
+  points: { lat: number; lon: number }[],
+  signal?: AbortSignal,
+): Promise<(WeatherResult | null)[]> {
+  if (points.length === 0) return [];
+  const lat = points.map((p) => p.lat.toFixed(4)).join(",");
+  const lon = points.map((p) => p.lon.toFixed(4)).join(",");
+  const url =
+    `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}` +
+    `&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_sum,windspeed_10m_max` +
+    `&timezone=Asia%2FShanghai&forecast_days=7`;
+
+  const res = await fetch(url, { next: { revalidate: 1800 }, signal });
+  if (!res.ok) return points.map(() => null);
+  const json = (await res.json()) as OpenMeteoResponse | OpenMeteoResponse[];
+  const list = Array.isArray(json) ? json : [json];
+  return points.map((_, i) => (list[i] ? parseOpenMeteo(list[i]) : null));
 }
 
 /**
@@ -360,7 +391,11 @@ interface MetNoResponse {
   };
 }
 
-export async function fetchMetNo(lat: number, lon: number): Promise<WeatherResult | null> {
+export async function fetchMetNo(
+  lat: number,
+  lon: number,
+  signal?: AbortSignal,
+): Promise<WeatherResult | null> {
   const url = `https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=${lat.toFixed(4)}&lon=${lon.toFixed(4)}`;
 
   /*
@@ -369,7 +404,8 @@ export async function fetchMetNo(lat: number, lon: number): Promise<WeatherResul
    */
   const res = await fetch(url, {
     headers: { "User-Agent": "hikeer/0.1 (personal hiking decision tool)" },
-    next: { revalidate: 3600 },
+    next: { revalidate: 1800 },
+    signal,
   });
   if (!res.ok) return null;
   const j = (await res.json()) as MetNoResponse;
@@ -458,17 +494,117 @@ export async function fetchMetNo(lat: number, lon: number): Promise<WeatherResul
  * 而不是显示一片空白让人以为"这几天没天气"。
  */
 export async function fetchWeather(lat: number, lon: number): Promise<WeatherResult | null> {
-  try {
-    const primary = await fetchOpenMeteo(lat, lon);
-    if (primary) return primary;
-  } catch {
-    /* 落到备选 */
+  const key = weatherKey(lat, lon);
+  const cached = readCache(key);
+  if (cached !== undefined) return cached;
+
+  const pending = inFlight.get(key);
+  if (pending) return pending;
+
+  const job = (async () => {
+    const signal = AbortSignal.timeout(FETCH_TIMEOUT_MS);
+    let result: WeatherResult | null = null;
+    try {
+      result = await fetchOpenMeteo(lat, lon, signal);
+    } catch {
+      /* 落到备选 */
+    }
+    if (!result && !signal.aborted) {
+      try {
+        result = await fetchMetNo(lat, lon, signal);
+      } catch {
+        /* 两个源都拿不到 —— 缓存住这个失败，别每个请求都再试 */
+      }
+    }
+    runtime.set(key, { at: Date.now(), result });
+    return result;
+  })().finally(() => inFlight.delete(key));
+
+  inFlight.set(key, job);
+  return job;
+}
+
+/* ────────────────────────  运行时缓存与批量取数  ──────────────────────── */
+
+/**
+ * 为什么要自己做一层缓存
+ * ---------------------
+ *
+ * ① **天气是列表页最大的外部依赖。** 每条路线一次请求，服务器上每个都
+ *    10s 超时 —— 整页 TTFB 被拖到秒级。这里改成批量 + 2.5s 超时。
+ * ② **失败必须负缓存。** 网络不通时若每个请求都重试，"慢"会变成"永远慢"。
+ * ③ **TTL 要短于"天气变化"但长于"用户刷新"。** 30 分钟足够。
+ */
+const OK_TTL_MS = 30 * 60 * 1000;
+const FAIL_TTL_MS = 5 * 60 * 1000;
+const FETCH_TIMEOUT_MS = 2_500;
+const BATCH_SIZE = 25;
+
+interface CachedWeather {
+  at: number;
+  result: WeatherResult | null;
+}
+
+const runtime = new Map<string, CachedWeather>();
+const inFlight = new Map<string, Promise<WeatherResult | null>>();
+
+export function weatherKey(lat: number, lon: number): string {
+  // 坐标取 3 位小数：同一登山口的路线共用一次预报（~100m 精度）
+  return `${lat.toFixed(3)},${lon.toFixed(3)}`;
+}
+
+/** undefined = 没有可用缓存；null = 缓存住了"取不到" */
+function readCache(key: string): WeatherResult | null | undefined {
+  const entry = runtime.get(key);
+  if (!entry) return undefined;
+  const ttl = entry.result ? OK_TTL_MS : FAIL_TTL_MS;
+  return Date.now() - entry.at < ttl ? entry.result : undefined;
+}
+
+/**
+ * 批量取一批坐标的天气。命中缓存的不发请求；未命中的按 25 个一批并发。
+ * **永不抛异常**：整批失败就当作"没有天气"，页面照常渲染。
+ */
+export async function fetchWeatherBatch(
+  points: { lat: number; lon: number }[],
+): Promise<Map<string, WeatherResult>> {
+  const out = new Map<string, WeatherResult>();
+  const need: { key: string; lat: number; lon: number }[] = [];
+  const seen = new Set<string>();
+
+  for (const point of points) {
+    const key = weatherKey(point.lat, point.lon);
+    if (seen.has(key)) continue;
+    seen.add(key);
+
+    const cached = readCache(key);
+    if (cached !== undefined) {
+      if (cached) out.set(key, cached);
+      continue;
+    }
+    need.push({ key, lat: point.lat, lon: point.lon });
   }
-  try {
-    return await fetchMetNo(lat, lon);
-  } catch {
-    return null;
-  }
+
+  const chunks: (typeof need)[] = [];
+  for (let i = 0; i < need.length; i += BATCH_SIZE) chunks.push(need.slice(i, i + BATCH_SIZE));
+
+  await Promise.all(
+    chunks.map(async (chunk) => {
+      try {
+        const results = await fetchOpenMeteoBatch(chunk, AbortSignal.timeout(FETCH_TIMEOUT_MS));
+        chunk.forEach((item, i) => {
+          const result = results[i] ?? null;
+          runtime.set(item.key, { at: Date.now(), result });
+          if (result) out.set(item.key, result);
+        });
+      } catch {
+        const at = Date.now();
+        for (const item of chunk) runtime.set(item.key, { at, result: null });
+      }
+    }),
+  );
+
+  return out;
 }
 
 /* ────────────────────────  视图  ──────────────────────── */

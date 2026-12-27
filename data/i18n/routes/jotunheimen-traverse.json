@@ -1,6 +1,6 @@
 {
   "id": "jotunheimen-traverse",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "山屋",
@@ -53,7 +53,7 @@
     "logistics.camps.4.condition": "终点 DNT 山屋，有巴士",
     "logistics.camps.4.water": "山屋有饮水",
     "logistics.resupplyPoints": "Gjendesheim、Memurubu、Gjendebu、Torfinnsbu、Fondsbu 山屋提供餐食与少量补给；无商店，需自带行动粮。",
-    "logistics.waterSources": "山屋有饮水；溪流与湖泊水可直接饮用（挪威山区水质好），仍建议过滤。",
+    "logistics.waterSources": "请提前确认山屋饮用水供应。清澈的溪流和湖水也可能含致病微生物。不要直接饮用未经处理的天然水，遵守当地水质警示。",
     "name": "约通黑门穿越（Jotunheimen traverse）",
     "permit.how": "无需许可；必须提前预订 DNT 山屋床位（会员价），并预订 Gjende 湖渡船（Besseggen 段常以船接驳）。Jotunheimen 国家公园内遵守露营规则（距山屋/湖岸一定距离）。",
     "permit.note": "DNT 另有一条「MASSIV Jotunheimen」66.1 km/4 天（Sognefjellshytta→Slettningsbu，+2,796 m，7–9 月），与本条 59 km 历史路线不同，勿混淆。",
@@ -92,7 +92,8 @@
     "windows.0.reason": "DNT 山屋关闭、高段积雪，Besseggen 山脊在湿滑/结冰时危险；此窗口需帐篷与冬季装备，不属常规徒步季。",
     "windows.0.scope": "山屋与高段",
     "windows.1.reason": "Besseggen 与山屋的绝对高峰，渡船与床位需提前数月预订；午后雷暴时山脊暴露。",
-    "windows.1.scope": "Besseggen 段"
+    "windows.1.scope": "Besseggen 段",
+    "provenance.sources.9.type": "官方公告"
   },
   "en": {
     "access.lodging.0.at": "End",
@@ -146,7 +147,7 @@
     "logistics.camps.4.condition": "DNT hut at the finish, bus connection",
     "logistics.camps.4.water": "Drinking water at the hut",
     "logistics.resupplyPoints": "The huts at Gjendesheim, Memurubu, Gjendebu, Torfinnsbu and Fondsbu serve meals and sell a little resupply; there are no shops, so bring your own trail food.",
-    "logistics.waterSources": "The huts have drinking water; stream and lake water can be drunk straight (Norwegian mountain water is clean), though filtering is still recommended.",
+    "logistics.waterSources": "Confirm potable water at huts in advance. Even clear streams and lakes can carry pathogens. Avoid untreated surface water and follow local water advisories.",
     "name": "Jotunheimen Traverse",
     "permit.how": "No permit needed; you must book DNT hut beds in advance (member rate) and book the Lake Gjende ferry (the Besseggen section is often linked by boat). Follow the camping rules inside Jotunheimen National Park (keep a set distance from huts and lake shores).",
     "permit.note": "DNT also runs a separate 'MASSIV Jotunheimen' route of 66.1 km / 4 days (Sognefjellshytta→Slettningsbu, +2,796 m, July–September), which is not this 59 km historic route — do not confuse the two.",
@@ -185,6 +186,7 @@
     "windows.0.reason": "DNT huts are closed and the high sections hold snow; the Besseggen ridge is dangerous when wet or icy. This window needs a tent and winter gear and is not part of the normal hiking season.",
     "windows.0.scope": "Huts and high sections",
     "windows.1.reason": "The absolute peak for Besseggen and the huts; the ferry and beds must be booked months ahead, and the ridge is exposed during afternoon thunderstorms.",
-    "windows.1.scope": "Besseggen section"
+    "windows.1.scope": "Besseggen section",
+    "provenance.sources.9.type": "Official notice"
   }
 }

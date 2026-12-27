@@ -1743,8 +1743,8 @@
       "沿 Ait Mizane 山谷原路返回 Imlil",
       "Refuge 可呼叫向导/骡队协助下撤"
     ],
-    "nearestHospital": null,
-    "rescueNote": "Imlil 以上大部分无手机信号；高山救援由宪兵/民防组织，商业团通常含向导应急与保险。 顶峰前碎石坡陡滑，冬季结冰；高原反应与失温是主要风险，不要在午后强行登顶。",
+    "nearestHospital": "区域医疗参考：马拉喀什 Ibn Tofail 医院，山区转诊需另行安排。请由当地急救人员确认接诊和转运。",
+    "rescueNote": "提前与向导核实通信和撤离方案，单独确认保险承保范围，勿假定团费已含救援。",
     "satelliteRequired": false,
     "signalCoverage": "Imlil 有信号，Refuge 以上大部分无信号。"
   },
@@ -1844,6 +1844,22 @@
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Hôpital Ibn Tofail, Marrakech",
+        "url": "https://www.sante.gov.ma/Documents/2016/11/Couverture%20Sanitaire%20COP22_16%2C5x23%2C5.pdf#page=20",
+        "site": "sante.gov.ma",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
+      },
+      {
+        "title": "Marrakech city guide – hospital directory",
+        "url": "https://sport.akhbaralfajr.ma/wp-content/uploads/2025/12/can2025-le-guide-ultime_251214_162744.pdf#page=18",
+        "site": "sport.akhbaralfajr.ma",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "摩洛哥官方仅 maroc.ma 2025-08-12 文章明确：地方当局在通往 Toubkal 顶峰的道路设检查站，并对每次登山强制配持证向导；未见官方公园门票/许可证页面（ANEF 等站点不可用）。距离 30 km 取 waymarkroutes，morocco-escape 记 22 km，冲突；Imlil 海拔 1,740 m（morocco-escape）与 1,800 m（waymarkroutes）两说；强制向导起始年份 2018（atlas-toubkal-trek）与 2019（waymarkroutes）两说。最高峰 4,167 m 各源一致。",

@@ -28,7 +28,62 @@
     "difficultyRationale": "540 km、近一个月，日行 18–22 km，连续爬升与碎石古道多；补给点分散、部分路段标记缺失，需自行导航与分段规划。",
     "acclimatizationDays": 0
   },
-  "altitudeProfile": [],
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": 320,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Faralya",
+      "note": "按原档案营地日序列出，里程和住宿另核。"
+    },
+    {
+      "day": 2,
+      "campAltM": 236,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Kabak",
+      "note": "按原档案营地日序列出，里程和住宿另核。"
+    },
+    {
+      "day": 3,
+      "campAltM": 739,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Alınca",
+      "note": "按原档案营地日序列出，里程和住宿另核。"
+    },
+    {
+      "day": 4,
+      "campAltM": 634,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Yediburunlar",
+      "note": "按原档案营地日序列出，里程和住宿另核。"
+    },
+    {
+      "day": 5,
+      "campAltM": 658,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Bel",
+      "note": "按原档案营地日序列出，里程和住宿另核。"
+    },
+    {
+      "day": 6,
+      "campAltM": 7,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Patara",
+      "note": "按原档案营地日序列出，里程和住宿另核。"
+    }
+  ],
   "season": {
     "bestMonths": [
       3,

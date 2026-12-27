@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
-import { altShort, km } from "@/lib/display";
+import { altShort } from "@/lib/display";
 import { mapColors, palette } from "@/lib/palette";
 import type { ProfileQuality } from "@/lib/schema";
 import { SLOPE_COLOR, slopeBand, slopeLabel, type SlopeBand, type Milestone, type TrackPoint } from "@/lib/trackmath";
@@ -27,11 +27,11 @@ import { useCopy, useLocale } from "@/i18n/client";
 
 const COPY = copy({
   zh: {
-    trackNote: "图示轨迹弦长 {track} · 剖面按官方里程 {official} 等比拉伸",
     emptyNoProfile: "无可用剖面（未附地形数据）",
     emptyNoDem: "没有 DEM 采样，无法绘制地形剖面",
     slope: "坡度",
-    slopeHint: "每格一天，颜色表示该段的陡缓",
+    slopeHint: "按距离展示沿途坡度",
+    slopeUnknown: "采样不足，坡度待核",
     schematicBadge: "示意剖面 · 非实测地形",
     schematicPoints: "（{n} 个高程点）",
     schematicTitle: "剖面由点位高程或简化轨迹生成，不是实测地形，不能据此判断最高点",
@@ -41,12 +41,11 @@ const COPY = copy({
     ariaSurveyed: "地形剖面，可拖动联动地图",
   },
   en: {
-    trackNote:
-      "Mapped track chord {track} · profile stretched to the official {official} distance",
     emptyNoProfile: "No usable profile (no terrain data attached)",
     emptyNoDem: "No DEM samples, so a terrain profile can't be drawn",
     slope: "Slope",
-    slopeHint: "One cell per day; colour shows how steep that stretch is",
+    slopeHint: "Grade by distance",
+    slopeUnknown: "Grade unavailable",
     schematicBadge: "Schematic profile · not surveyed terrain",
     schematicPoints: " ({n} elevation points)",
     schematicTitle:
@@ -60,8 +59,6 @@ const COPY = copy({
 
 const SLOPE_BANDS: SlopeBand[] = ["flat", "gentle", "steep", "very_steep"];
 
-const W = 1000;
-const H = 240;
 const PAD_TOP = 28;
 const PAD_BOTTOM = 46;
 const PAD_LEFT = 52;
@@ -79,10 +76,6 @@ interface Props {
    * 字段缺失按 schematic 兜底 —— 宁可说「示意」，也不能把示意当实测地形宣称。
    */
   quality?: ProfileQuality | null;
-  /** 官方/声明里程，用来解释剖面轴被拉伸到哪条尺子上 */
-  distanceKm?: number | null;
-  /** 简化轨迹弦长；与官方里程相差 >8% 时在图上注明 */
-  trackLengthKm?: number | null;
   onHover: (km: number | null) => void;
 }
 
@@ -93,13 +86,23 @@ export function ProfilePane({
   activeDay,
   dayRanges,
   quality,
-  distanceKm,
-  trackLengthKm,
   onHover,
 }: Props) {
   const t = useCopy(COPY);
   const locale = useLocale();
   const svgRef = useRef<SVGSVGElement>(null);
+  // 随容器改变坐标轴尺寸，避免手机弹窗把原本的千像素剖面和标签一起压缩。
+  const [{ W, H }, setSize] = useState({ W: 640, H: 180 });
+  useEffect(() => {
+    const svg = svgRef.current;
+    if (!svg) return;
+    const observer = new ResizeObserver(([entry]) => {
+      const { width, height } = entry.contentRect;
+      if (width && height) setSize({ W: Math.round(width), H: Math.max(148, Math.round(height)) });
+    });
+    observer.observe(svg);
+    return () => observer.disconnect();
+  }, [profile]);
   /** 拖动/悬停时的本地位移：先在本组件内画准，再节流通知父组件（地图与右栏高亮） */
   const [localKm, setLocalKm] = useState<number | null>(null);
   const pendingKmRef = useRef<number | null>(null);
@@ -114,14 +117,6 @@ export function ProfilePane({
   const effectiveQuality: ProfileQuality =
     quality === "surveyed" || quality === "none" ? quality : "schematic";
   const schematic = effectiveQuality === "schematic";
-
-  /* 图示轨迹比官方里程短 >8% 时，把「图上画的是哪条尺子」说清楚，而不是把两个数揉成一个 */
-  const trackNote = (() => {
-    if (distanceKm === null || distanceKm === undefined || distanceKm <= 0) return null;
-    if (trackLengthKm === null || trackLengthKm === undefined) return null;
-    if (Math.abs(trackLengthKm - distanceKm) / distanceKm <= 0.08) return null;
-    return t("trackNote", { track: km(trackLengthKm), official: km(distanceKm) });
-  })();
 
   const geom = useMemo(() => {
     const pts = profile.filter((p) => p.ele !== null);
@@ -189,12 +184,13 @@ export function ProfilePane({
     const EPS = 1e-6;
 
     // 等高线刻度
-    const step = span > 2500 ? 1000 : span > 1000 ? 500 : 250;
+    const step = Math.max(250, Math.ceil((yMax - yMin) / (innerH / 24) / 250) * 250);
     const ticks: number[] = [];
     for (let v = Math.ceil(yMin / step) * step; v <= yMax + EPS; v += step) ticks.push(v);
 
     // 里程刻度
-    const kmStep = total > 120 ? 30 : total > 60 ? 20 : total > 25 ? 10 : 5;
+    const baseStep = total > 120 ? 30 : total > 60 ? 20 : total > 25 ? 10 : 5;
+    const kmStep = baseStep * Math.max(1, Math.ceil(total / baseStep / Math.max(1, Math.floor(innerW / 50))));
     const kmTicks: number[] = [];
     for (let v = 0; v <= total + EPS; v += kmStep) kmTicks.push(v);
 
@@ -213,7 +209,7 @@ export function ProfilePane({
       innerH,
       sparse: pts.length < 8,
     };
-  }, [profile]);
+  }, [profile, W, H]);
 
   /**
    * 把屏幕横坐标换算成里程。
@@ -248,7 +244,7 @@ export function ProfilePane({
         }
       });
     },
-    [geom, onHover],
+    [geom, onHover, W],
   );
 
   const endScrub = useCallback(() => {
@@ -295,8 +291,30 @@ export function ProfilePane({
   }
 
   const { pts, total, x, y, line, area, ticks, kmTicks, innerH } = geom;
+  const peakX = x(pts.reduce((m, p) => (p.ele! > m.ele! ? p : m), pts[0]).dist);
   const bandY = PAD_TOP + innerH + 6;
-  const bandH = 12;
+  const bandH = 16;
+  // Use distance-weighted absolute grades so climbs and descents cannot cancel out.
+  const bandCount = Math.max(1, Math.floor(geom.innerW / 5));
+  const bins = Array.from({ length: bandCount }, () => ({ sum: 0, length: 0 }));
+  const stepKm = geom.total / bandCount;
+  for (let i = 1; i < pts.length; i++) {
+    const point = pts[i - 1];
+    if (point.grade === null || pts[i].breakBefore || !stepKm) continue;
+    const stop = pts[i].dist;
+    for (let j = Math.max(0, Math.floor(point.dist / stepKm)); j < bandCount && j * stepKm < stop; j++) {
+      const len = Math.min(stop, (j + 1) * stepKm) - Math.max(point.dist, j * stepKm);
+      bins[j].length += len;
+      bins[j].sum += Math.abs(point.grade) * len;
+    }
+  }
+  const selected = dayRanges.find(d => d.day === activeDay);
+  // 同一营地可能同时是前一天终点和次日起点。为峰值和已显示的地名预留空间。
+  const labelBoxes = schematic ? [] : [{
+    left: peakX > W - 60 ? peakX - 55 : peakX,
+    right: peakX > W - 60 ? peakX : peakX + 55,
+    baseline: y(geom.hi) + 4,
+  }];
 
   // 每个里程碑在轨迹上的对应点，用来把圆点钉在曲线上
   const profileOrdered = milestones.map((m) =>
@@ -324,7 +342,7 @@ export function ProfilePane({
       <div className="mb-1 flex shrink-0 flex-wrap items-center justify-between gap-x-3 gap-y-1">
         <span className="text-ann font-medium text-ink-faint">
           {t("slope")}
-          <span className="ml-1.5 font-normal text-ink-faint/80">{t("slopeHint")}</span>
+          <span className="ml-1.5 font-normal text-ink-faint/80">{t(bins.some(b => b.length > 0) ? "slopeHint" : "slopeUnknown")}</span>
           {schematic ? (
             <span
               className="ml-2 rounded-[2px] bg-warn-soft px-1.5 py-px font-normal text-warn-ink"
@@ -342,9 +360,9 @@ export function ProfilePane({
             </span>
           ) : null}
         </span>
-        <div className="flex items-center gap-2.5 text-ann text-ink-faint">
+        <div className="grid grid-cols-2 gap-x-3 gap-y-1 text-ann text-ink-faint lg:flex lg:flex-wrap">
           {SLOPE_BANDS.map((k) => (
-            <span key={k} className="inline-flex items-center gap-1">
+            <span key={k} className="inline-flex whitespace-nowrap items-center gap-1">
               <span
                 className="inline-block h-2 w-2.5 rounded-[2px]"
                 style={{ background: SLOPE_COLOR[k] }}
@@ -353,7 +371,7 @@ export function ProfilePane({
             </span>
           ))}
         </div>
-        {trackNote && <span className="w-full text-ann text-ink-faint">{trackNote}</span>}
+
       </div>
 
       <div className="relative min-h-0 flex-1">
@@ -429,38 +447,19 @@ export function ProfilePane({
         <path d={line} fill="none" stroke={palette.brand} strokeWidth={2} strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
 
         {/* 坡度热力带 */}
-        {pts.map((p, i) => {
-          const next = pts[i + 1];
-          if (!next) return null;
-          const band = slopeBand(p.grade);
-          const w = Math.max(Math.round((x(next.dist) - x(p.dist)) * 100) / 100, 0.6);
-          return (
-            <rect
-              /*
-               * ⚠ 不能只用 dist 当 key。
-               *
-               * 轨迹里如果有**重复坐标点**（OSM way 在路口复用节点时很常见），
-               * 两个点的 dist 完全相同 → key 冲突 → React 报
-               * "Encountered two children with the same key"。
-               * 崎藏沟的轨迹就会触发。
-               */
-              key={`${i}-${p.dist}`}
-              x={x(p.dist)}
-              y={bandY}
-              width={w}
-              height={bandH}
-              fill={SLOPE_COLOR[band]}
-              opacity={activeDay !== null && p.dayId !== activeDay ? 0.25 : 0.85}
-            />
-          );
-        })}
+        {bins.map(({sum, length}, i) => (
+          <rect key={i} data-slope-band="" x={x(i * stepKm)} y={bandY}
+            width={geom.innerW / bandCount + .2} height={bandH}
+            fill={length > 0 ? SLOPE_COLOR[slopeBand(sum / length)] : "none"}
+            opacity={selected && (i * stepKm >= selected.to || (i + 1) * stepKm <= selected.from) ? .25 : .9} />
+        ))}
         {/* 里程刻度 */}
         {kmTicks.map((v) => (
           <text
             key={v}
             x={x(v)}
             y={H - 12}
-            textAnchor={v === 0 ? "start" : "middle"}
+            textAnchor={v === 0 ? "start" : x(v) > W - 30 ? "end" : "middle"}
             fontSize={11}
             fill={palette.inkFaint}
             fontFamily="var(--font-mono)"
@@ -497,6 +496,18 @@ export function ProfilePane({
             : cy + 38 > bandY - 2 // 下方放得下（bandY 是坡度带顶边）
               ? true
               : false;
+          const label = m.name.replace(/[（(].*?[)）]/g, "").slice(0, 9);
+          const width = label.length * 12;
+          const anchor = cx < 70 ? "start" : cx > W - 70 ? "end" : "middle";
+          const left = cx - (anchor === "start" ? 0 : anchor === "end" ? width : width / 2);
+          const right = left + width;
+          const baseline = cy + (above ? -26 : 34);
+          if (baseline + 5 >= bandY || baseline < 12 || labelBoxes.some((box) =>
+            Math.abs(box.baseline - baseline) < 16 && left < box.right + 4 && right > box.left - 4
+          )) {
+            return <circle key={i} cx={cx} cy={cy} r={3} fill={palette.brand}><title>{m.name}</title></circle>;
+          }
+          labelBoxes.push({ left, right, baseline });
           const dim = activeDay !== null && m.dayId !== null && m.dayId !== activeDay;
           // key 带上下标：同名同距离的两个里程碑并不违反数据约束
           return (
@@ -517,13 +528,13 @@ export function ProfilePane({
               */}
               <text
                 x={cx}
-                y={cy + (above ? -26 : 34)}
-                textAnchor={cx < 70 ? "start" : cx > W - 70 ? "end" : "middle"}
+                y={baseline}
+                textAnchor={anchor}
                 fontSize={11}
                 fill={palette.inkSoft}
                 fontWeight={500}
               >
-                {m.name.replace(/[（(].*?[)）]/g, "").slice(0, 9)}
+                {label}
               </text>
             </g>
           );
@@ -536,9 +547,10 @@ export function ProfilePane({
         */}
         {!schematic && (
           <>
-            <circle cx={x(pts.reduce((m, p) => (p.ele! > m.ele! ? p : m), pts[0]).dist)} cy={y(geom.hi)} r={4} fill={palette.danger} />
+            <circle cx={peakX} cy={y(geom.hi)} r={4} fill={palette.danger} />
             <text
-              x={x(pts.reduce((m, p) => (p.ele! > m.ele! ? p : m), pts[0]).dist) + 8}
+              x={peakX + (peakX > W - 60 ? -8 : 8)}
+              textAnchor={peakX > W - 60 ? "end" : "start"}
               y={y(geom.hi) + 4}
               fontSize={11}
               fontWeight={600}

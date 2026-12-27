@@ -20,6 +20,21 @@ const nextConfig: NextConfig = {
    */
   distDir: process.env.NEXT_DIST_DIR || ".next",
 
+  /**
+   * 本地图片的缓存头。
+   *
+   * `public/` 下的文件 Next 默认给 `Cache-Control: public, max-age=0`，也就是
+   * 每次访问都要发一次条件请求 —— 卡片一屏十几张，就白白多出十几条 RTT。
+   * 这些图（`scripts/build-*.mjs` 生成）改动时跟着代码一起发布，给一天缓存够用。
+   */
+  async headers() {
+    const imageCache = "public, max-age=86400, stale-while-revalidate=604800";
+    return [
+      { source: "/cards/:path*", headers: [{ key: "Cache-Control", value: imageCache }] },
+      { source: "/heroes/:path*", headers: [{ key: "Cache-Control", value: imageCache }] },
+    ];
+  },
+
   // node:sqlite 是 Node 内置模块，无需 externalize
   serverExternalPackages: [],
 };

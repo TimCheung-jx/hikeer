@@ -146,8 +146,8 @@
         "toMonth": 12,
         "toDay": 31
       },
-      "reason": "水质：官方禁止头部浸入河水、禁饮原水（蓝藻毒素），只能用饮用水源或处理过的泉水。",
-      "sourceUrl": "https://www.nps.gov/zion/planyourvisit/conditions.htm",
+      "reason": "不要饮用维尔京河或支流水。常用户外过滤和消毒方法无法可靠去除蓝藻毒素。不要把头浸入水中。",
+      "sourceUrl": "https://www.nps.gov/zion/planyourvisit/toxic-cyanobacteria-bloom-in-the-virgin-river-and-the-streams-of-zion-national-park.htm",
       "scope": "全线"
     }
   ],
@@ -670,7 +670,7 @@
       }
     ],
     "resupplyPoints": "Springdale 有补给；峡谷内无补给，全部食物须背负。",
-    "waterSources": "维尔京河河水（官方禁饮原水，因蓝藻毒素）；神秘泉（Mystery Spring）等泉水需处理后饮用。",
+    "waterSources": "不要饮用维尔京河或支流水。常用户外过滤和消毒方法无法可靠去除蓝藻毒素。优先使用饮用水，迫不得已时才直接从泉眼取水并处理。",
     "lightPackPossible": false
   },
   "safety": {
@@ -775,6 +775,14 @@
         "type": "个人游记",
         "publishedAt": "2025-09-15",
         "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Toxic Cyanobacteria in Zion",
+        "url": "https://www.nps.gov/zion/planyourvisit/toxic-cyanobacteria-bloom-in-the-virgin-river-and-the-streams-of-zion-national-park.htm",
+        "site": "National Park Service",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "距离取官方 top-down 16 mi（25.7 km）。**CFS 阈值两处官方口径不一致**：Narrows 专页写 >120 CFS 时 top-down 全线关闭且不发许可，当前状况页写 >150 CFS 或 NWS 山洪预警时关闭；本条目 windows 采用专页的 120 CFS 口径并在 permit.note 标注差异。峡谷入口与营地的绝对海拔官方未给，maxAltitudeM 与全部营地海拔为 null；altitudeProfile 的两日里程是按 16 mi 折半的示意拆分，非官方逐段数据。",

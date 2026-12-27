@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { disposeMap, resetLeafletContainer } from "@/lib/leaflet-lifecycle";
 import { mapColors } from "@/lib/palette";
-import type { Geometry } from "@/lib/schema";
+import type { MapGeometry } from "@/lib/geometry-preview";
 import { copy } from "@/i18n/copy";
 import { useCopy } from "@/i18n/client";
 
@@ -82,7 +82,7 @@ const COPY = copy({
 });
 
 interface Props {
-  geometry: Geometry;
+  geometry: MapGeometry;
   name: string;
   /** 卡片里用紧凑高度，展开后用大高度 */
   height?: number;

@@ -2867,7 +2867,7 @@
         "hasLodge": true
       }
     ],
-    "resupplyPoints": null,
+    "resupplyPoints": "出发前备齐全程正餐、零食和应急余粮。沿线不要依赖购物补给。",
     "waterSources": "三间 hut 有冷水与雨水箱；沿途溪流可补水但需过滤/煮沸；冬季室内供水关闭。",
     "lightPackPossible": false
   },
@@ -2985,6 +2985,14 @@
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "DOC – milford track packing advice",
+        "url": "https://www.doc.govt.nz/milfordtrack/what-to-take",
+        "site": "doc.govt.nz",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "DOC 2026/27 季（2026-11-01–2027-04-30）正常开放，三晚 hut 必须预订；53.5 km 为 DOC 四天里程（5+17.5+13+18）相加，官方未给单一总里程。DOC 页面在非旺季一处模板文字称仍须预订、另一处 Bookings 段称不需预订，采信后者并在此记录冲突。旺季价格为 NZ$106/国际游客 NZ$152，2026-05-12 开放预订。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",

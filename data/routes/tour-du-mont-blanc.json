@@ -29,7 +29,107 @@
     "difficultyRationale": "官方技术页标注 Difficulty: Difficult：170 km、累计爬升约 10,000 m，连续多日翻越 2,000–2,600 m 垭口；无技术攀爬，但天气突变、残雪与山屋床位紧张是主要风险。",
     "acclimatizationDays": 0
   },
-  "altitudeProfile": [],
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Les Contamines",
+      "note": "Nurse to Nomad 11 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Les Chapieux",
+      "note": "Nurse to Nomad 11 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Rifugio Elisabetta",
+      "note": "Nurse to Nomad 11 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Courmayeur",
+      "note": "Nurse to Nomad 11 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Rifugio Bonatti",
+      "note": "Nurse to Nomad 11 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 6,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "La Fouly",
+      "note": "Nurse to Nomad 11 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 7,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Champex",
+      "note": "Nurse to Nomad 11 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 8,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Col de la Forclaz",
+      "note": "Nurse to Nomad 11 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 9,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Tré-le-Champ",
+      "note": "Nurse to Nomad 11 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 10,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Refuge La Flégère",
+      "note": "Nurse to Nomad 11 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 11,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Les Houches",
+      "note": "Nurse to Nomad 11 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    }
+  ],
   "season": {
     "bestMonths": [
       7,
@@ -3002,6 +3102,14 @@
         "type": "攻略集合站",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Nurse to Nomad – 11-day itinerary",
+        "url": "https://www.nursetonomad.com/wp-content/uploads/2020/03/Day-1.pdf?x49722=#page=1",
+        "site": "nursetonomad.com",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "里程与爬升取官方技术页（170 km / 10,000 m / 最高 2,600 m / Difficult）；天数取山屋协会 FAQ「7–12 天」（La Chamoniarde 另称平均 8–10 天，属口径差异而非冲突）。冲突点：官方技术页写最高海拔 2,600 m 但未点名地点，而线路上最常被引用的高点 Grand Col Ferret 为 2,537 m——本库取官方 2,600 m 并在此说明。另有 168 km 一说（La Chamoniarde），相差 2 km，采用官方 170 km。官方技术页只给「Difference in altitude 10,000 m」且写明出发与抵达为同一地点（Les Houches 出发的环线）；环线口径下累计下降必然等于累计上升，故 totalDescentM 与 totalAscentM 同取 10,000 m（fc medium）。status=open 依据官网首页：仅瑞士段落石改线，无全线封闭。",
@@ -3070,5 +3178,6 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "fetchedAt": "2026-11-22"
     }
-  ]
+  ],
+  "exampleItinerary": true
 }

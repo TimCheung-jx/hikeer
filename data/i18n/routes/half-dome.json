@@ -1,6 +1,6 @@
 {
   "id": "half-dome",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "营地",
@@ -32,7 +32,7 @@
     "experience.suitableFor.1": "不恐高、能接受钢缆段暴露感的人",
     "experience.suitableFor.2": "愿意参加抽签并严格按日期出行的人",
     "geometry.attribution": "轨迹 © U.S. National Park Service（公有领域）",
-    "geometry.note": "轨迹来自外部下载文件 half-dome.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 24.4 km，抽稀到 398 点绘制；高程取自Copernicus/SRTM DEM。",
+    "geometry.note": "half-dome.gpx 原文件共 5 段，保留各段首尾，图示共 703 点。分段之间不推算路径。高程沿用原 DEM 采样。",
     "geometry.terrain.source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）",
     "geometry.waypoints.1.note": "OSM 名称：Yosemite Valley Backpackers Campground",
     "intensity.difficultyRationale": "官方 14–16 mi 往返、累计爬升 4,800 ft / 1,463 m，多数人 10–12 小时；最后 400 ft 为钢缆段，湿滑是致死首因，雷暴时禁止登顶。",
@@ -128,7 +128,7 @@
     "experience.suitableFor.1": "People not afraid of heights who can handle the exposure of the cables",
     "experience.suitableFor.2": "People willing to enter the lottery and travel strictly on their permit date",
     "geometry.attribution": "Track © U.S. National Park Service (public domain)",
-    "geometry.note": "The track comes from an external download, half-dome.gpx (official/open-data channel), not from stitching OSM relations. It totals 24.4 km in the file and is thinned to 398 points for drawing; elevation is taken from Copernicus/SRTM DEM.",
+    "geometry.note": "half-dome.gpx has 5 source segments. The 703 mapped points retain each segment’s endpoints. No route is inferred between segments. Existing DEM samples are retained.",
     "geometry.terrain.source": "SRTM 30m (opentopodata.org) (terrain elevation; no vegetation or buildings)",
     "geometry.waypoints.1.note": "OSM name: Yosemite Valley Backpackers Campground",
     "intensity.difficultyRationale": "Officially 14-16 mi out-and-back with 4,800 ft / 1,463 m of cumulative ascent, 10-12 hours for most people; the final 400 ft is the cable section, where wet rock is the leading cause of death, and summiting is prohibited during thunderstorms.",

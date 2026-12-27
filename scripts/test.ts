@@ -11,6 +11,7 @@
  * 用法：pnpm test
  */
 
+import { mappedDays, partialDays } from "../src/lib/daily";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
@@ -37,6 +38,7 @@ const {
   spanCovers,
   isValidISODate,
   availabilityFor,
+  recommendedWindows,
   windowState,
   evergreenFloor,
   openStatusStale,
@@ -292,6 +294,14 @@ describe("门槛筛选", () => {
 });
 
 describe("组合与自由文本", () => {
+  it("地区名精确搜索复用地区筛选，保留其他筛选", () => {
+    for (const [text, region] of [[" 华南 ", "华南"], ["Europe", "欧洲"], ["south china", "华南"], ["川西", "川西"]]) {
+      assert.deepEqual(parseFilter({ q: text, region: "西藏", days: ["short", "mid"] }),
+        parseFilter({ region, days: ["short", "mid"] }));
+    }
+    assert.equal(parseFilter({ q: "欧洲步道" }).q, "欧洲步道");
+  });
+
   it("地区 + 难度", () => {
     assert.deepEqual(q({ regions: ["川西"], difficulties: [5] }), ["autumn-long"]);
   });
@@ -548,9 +558,9 @@ describe("可用性判定", () => {
     assert.equal(availabilityFor(r, "2026-10-19", 3).verdict, "open", "区间不重叠时不应误伤");
   });
 
-  it("禁行日不能被同一行程里的未知日盖住（真实反例：长穿毕 2027-04-27）", () => {
+  it("禁行日不能被同一行程里的未知日盖住（真实反例：长穿毕 2027-02-25）", () => {
     /*
-      真实反例：长坪沟—毕棚沟 2027-04-27 出发走 5 天，前 4 天逐日「不可进入」、
+      真实反例：长坪沟—毕棚沟 2027-02-25 出发走 5 天，前 4 天逐日「不可进入」、
       最后 1 天「未知」。旧代码取 LEVEL 最大值（unknown=4 > blocked=3），
       整段被输出成「无法判断」—— 等于把库里的禁令藏起来。
     */
@@ -559,7 +569,7 @@ describe("可用性判定", () => {
       "utf8",
     );
     const r = RouteSchema.parse(JSON.parse(raw));
-    const a = availabilityFor(r, "2027-04-27", 5);
+    const a = availabilityFor(r, "2027-02-25", 5);
     assert.equal(a.perDay.filter((d) => d.verdict === "blocked").length, 4);
     assert.equal(a.perDay.at(-1)?.verdict, "unknown");
     assert.equal(a.verdict, "blocked", "已知禁行应压过未知");
@@ -569,7 +579,56 @@ describe("可用性判定", () => {
     );
   });
 
-  it("整段都没有已知状态时才判「无法判断」", () => {
+  it("基础准入未知时，已生效的禁令仍决定当天和整个行程", () => {
+    const r = availRoute("av-null-closed", null, [dates("2026-10-21", "2026-10-21")]);
+    const a = availabilityFor(r, "2026-10-20", 2);
+    assert.deepEqual(a.perDay.map((d) => d.verdict), ["unknown", "blocked"]);
+    assert.equal(a.perDay[1].unknownReason, null);
+    assert.equal(a.verdict, "blocked");
+    assert.match(a.reasons[0], /10 月 21 日/);
+  });
+
+  it("暂停的行程只提示核实，已知禁行日优先，不能推荐替代日期", () => {
+    const r = availRoute("av-suspended", "managed", [dates("2026-10-23", "2026-10-23")]);
+    r.permit.itinerarySuspended = true;
+    const a = availabilityFor(r, "2026-10-20", 3);
+    assert.equal(a.verdict, "unknown");
+    assert.equal(a.reasons[0], r.trail.summary);
+    assert.equal(availabilityFor(r, "2026-10-20", 4).verdict, "blocked");
+    assert.deepEqual(recommendedWindows(r, "2026-10-20", 3, "zh", 1, 10), []);
+    r.permit.status = "forbidden";
+    assert.equal(availabilityFor(r, "2026-10-20", 1).verdict, "blocked");
+  });
+
+  it("西高地之路跨核实期限，不能凭首日判定 5 天可进，也不能推荐该窗口", () => {
+    const raw = fs.readFileSync(path.join(process.cwd(), "data/routes/west-highland-way.json"), "utf8");
+    const r = RouteSchema.parse(JSON.parse(raw));
+    const a = availabilityFor(r, "2027-02-19", 5);
+    assert.deepEqual(a.perDay.map((d) => d.verdict), ["open", "unknown", "unknown", "unknown", "unknown"]);
+    assert.equal(a.verdict, "unknown");
+    assert.match(a.headline, /5 天中有 4 天待核实/);
+    assert.match(a.reasons[0], /2 月 20 日/);
+    assert.doesNotMatch(a.reasons.join(""), /按正常流程进入/);
+    const en = availabilityFor(r, "2027-02-19", 5, "en");
+    assert.match(en.headline, /4 of 5 days/);
+    assert.match(en.reasons[0], /Feb 20/);
+    assert.deepEqual(recommendedWindows(r, "2027-02-19", 5, "zh", 1, 5), []);
+  });
+
+  it("部分日期未知时，保留已知风险、许可要求和办理方式", () => {
+    const r = availRoute("av-mixed", "open", [
+      { ...dates("2027-01-05", "2027-01-05", "advisory"), reason: "落石风险" },
+      { ...dates("2027-01-06", "2027-01-06", "restricted"), reason: "营地许可" },
+    ], "向管理处申请");
+    const a = availabilityFor(r, "2027-01-04", 3);
+    assert.equal(a.verdict, "unknown");
+    assert.match(a.headline, /3 天中有 1 天待核实/);
+    for (const reason of ["落石风险", "营地许可", "向管理处申请"]) {
+      assert.ok(a.reasons.some((line) => line.includes(reason)), reason);
+    }
+  });
+
+  it("整段都没有已知状态时判「无法判断」", () => {
     const r = availRoute("av-all-unknown", null);
     assert.equal(availabilityFor(r, "2026-10-20", 3).verdict, "unknown");
   });
@@ -604,10 +663,16 @@ describe("可用性判定", () => {
     assert.equal(a.hits.length, 2, "两个约束都要报出来，不能只报最严的那个");
   });
 
-  it("天数被夹在 1..60，防止误传把页面拖死", () => {
+  it("天数被夹在 1..160，防止误传把页面拖死", () => {
     const r = availRoute("av-clamp", "open");
     assert.equal(availabilityFor(r, "2026-10-20", 0).days, 1);
-    assert.equal(availabilityFor(r, "2026-10-20", 9999).days, 60);
+    assert.equal(availabilityFor(r, "2026-10-20", 9999).days, 160);
+  });
+
+  it("长线覆盖末日限制，不能止于第 60 天", () => {
+    const r = availRoute("av-long", "open", [dates("2027-01-01", "2027-01-01", "blocked")]);
+    assert.equal(availabilityFor(r, "2026-10-20", 60).verdict, "open");
+    assert.equal(availabilityFor(r, "2026-10-20", 74).verdict, "blocked");
   });
 
   it("没有时段数据时会明确提示「可进」并不等于已验证", () => {
@@ -823,7 +888,7 @@ describe("「正常开放」本身的保鲜期", () => {
   });
 
   it("更严重的结论优先：open + 年度封山时段命中时，仍是「不可进」", () => {
-    // 四姑娘山大峰就是这种形态：正常开放，但每年 11-01 ~ 04-30 封山
+    // 模拟具有固定年度禁入期的路线，独立于单季公告。
     const r = route("av-open-with-closure", "开放但封山", {
       permit: { ...BASE.permit, status: "open" },
       windows: [annual(11, 1, 4, 30, "blocked")],
@@ -1065,5 +1130,19 @@ describe("天气源适配：MET Norway symbol_code → WMO", () => {
   it("认不出的符号退回「阴」，而不是编一个具体天气", () => {
     // 宁可显示"阴"这种模糊但不会错的，也不要猜成"晴"
     assert.equal(symbolToWmo("some_future_symbol_2027"), 3);
+  });
+});
+
+describe("逐日资料与轨迹", () => {
+  const route = availRoute("daily", "open");
+  const day = { day: 1, distanceKm: 12, ascentM: null, maxAltM: null, campAltM: null, campName: null, note: null };
+  const trip = { intensity: { ...route.intensity, daysMin: 2 }, altitudeProfile: [day, { ...day, day: 2 }] };
+
+  it("仅连续且完整的主线记录参与定位", () => {
+    assert.equal(mappedDays(trip).length, 2);
+    assert.equal(mappedDays({ ...trip, exampleItinerary: true }).length, 0);
+    assert.equal(mappedDays({ ...trip, altitudeProfile: [{ ...day, day: 11 }] }).length, 0);
+    assert.ok(partialDays({ ...trip, altitudeProfile: [day, { ...day, day: 3 }] }));
+    assert.equal(mappedDays({ ...trip, altitudeProfile: [day, { ...day, day: 2, distanceKm: null }, { ...day, day: 3 }] }).length, 0);
   });
 });

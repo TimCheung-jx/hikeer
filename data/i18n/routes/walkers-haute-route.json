@@ -1,6 +1,6 @@
 {
   "id": "walkers-haute-route",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "酒店",
@@ -79,7 +79,22 @@
     "windows.0.reason": "多数山屋 9 月中至次年 6 月中关闭，高海拔垭口积雪，常规徒步季结束；此段仅适合有冬季技术且自给的人。",
     "windows.0.scope": "全线（山屋营业期）",
     "windows.1.reason": "初夏残雪：Fenêtre d'Arpette（2,665 m）、Verbier 上方垭口、Forcletta 与 Augstbordpass 可能积雪到 7 月初，chamonix.net 称此期「冰爪与冰镐是必需品」。",
-    "windows.1.scope": "2,500 m 以上垭口"
+    "windows.1.scope": "2,500 m 以上垭口",
+    "provenance.sources.8.type": "攻略集合站",
+    "altitudeProfile.0.note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.1.note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.2.note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.3.note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.4.note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.5.note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.6.note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.7.note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.8.note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.9.note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.10.note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.11.note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.12.note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.13.note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
   },
   "en": {
     "access.lodging.0.at": "Finish",
@@ -159,6 +174,21 @@
     "windows.0.reason": "Most huts close from mid-September to mid-June, high cols hold snow and the regular hiking season is over; this period suits only self-sufficient parties with winter skills.",
     "windows.0.scope": "Whole route (hut season)",
     "windows.1.reason": "Early-summer snow: Fenêtre d'Arpette (2,665 m), the col above Verbier, Forcletta and Augstbordpass can hold snow into early July; chamonix.net calls crampons and ice axe essential in this period.",
-    "windows.1.scope": "Cols above 2,500 m"
+    "windows.1.scope": "Cols above 2,500 m",
+    "provenance.sources.8.type": "Travel guide",
+    "altitudeProfile.0.note": "Get Oot 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.1.note": "Get Oot 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.2.note": "Get Oot 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.3.note": "Get Oot 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.4.note": "Get Oot 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.5.note": "Get Oot 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.6.note": "Get Oot 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.7.note": "Get Oot 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.8.note": "Get Oot 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.9.note": "Get Oot 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.10.note": "Get Oot 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.11.note": "Get Oot 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.12.note": "Get Oot 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.13.note": "Get Oot 14-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation."
   }
 }

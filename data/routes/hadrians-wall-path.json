@@ -28,7 +28,62 @@
     "difficultyRationale": "官方口径 84 英里（135 km）、有经验者 6-7 天，最高点 Windshield Crags 345 m；路线平缓但连续，中段（Chollerford–Birdoswald）为起伏最多的 23 英里。无技术难度。",
     "acclimatizationDays": 0
   },
-  "altitudeProfile": [],
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 24,
+      "ascentM": null,
+      "campName": "Heddon on the Wall",
+      "note": "Mickledore 6 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 24,
+      "ascentM": null,
+      "campName": "Humshaugh",
+      "note": "Mickledore 6 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 21,
+      "ascentM": null,
+      "campName": "Twice Brewed",
+      "note": "Mickledore 6 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 23,
+      "ascentM": null,
+      "campName": "Lanercost",
+      "note": "Mickledore 6 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 24,
+      "ascentM": null,
+      "campName": "Carlisle",
+      "note": "Mickledore 6 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 6,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 23,
+      "ascentM": null,
+      "campName": "Bowness on Solway",
+      "note": "Mickledore 6 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    }
+  ],
   "season": {
     "bestMonths": [
       5,
@@ -3182,6 +3237,14 @@
         "type": "地图/轨迹库",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Mickledore – 6-day itinerary",
+        "url": "https://www.mickledore.co.uk/walking-holiday/wallsend-to-bowness-in-6-days-walking/",
+        "site": "mickledore.co.uk",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "135 km、6-7 天、最高点 345 m 均取自 GOV.UK 国家步道页面（2026-06-24），官方还给出 6 个分段的英里/公里数，camps 即按此分段（6 天版）。潮汐淹没段（Dykesfield–Drumburgh、Port Carlisle–Bowness-on-Solway）官方明确列出，但未给固定日期区间，因此没有写进 windows，只在 season.note 与 permit.note 说明。Trail Passport 7 处印章为复活节至 10 月开放。累计爬升官方未公布，留 null。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
@@ -3253,5 +3316,6 @@
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "fetchedAt": "2026-11-22"
     }
-  ]
+  ],
+  "exampleItinerary": true
 }

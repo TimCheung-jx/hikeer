@@ -24,7 +24,7 @@
     "totalDescentM": 1621,
     "daysMin": 4,
     "daysMax": 5,
-    "maxAltitudeM": 2371,
+    "maxAltitudeM": 2408,
     "difficulty": 4,
     "difficultyRationale": "官方给 Sunshine Village→Magog 27 km / 约 8 h、爬升 488 m、最高 2,408 m；Wonder Pass 线到 Mount Shark 为 22 km + 4.5 km、爬升 700 m、最高 2,378 m。两天各 8 小时以上负重行进，无公路、无补给，天气窗口短。",
     "acclimatizationDays": 0
@@ -179,7 +179,7 @@
     }
   ],
   "geometry": {
-    "quality": "official_gis",
+    "quality": "osm_routed",
     "track": [
       [
         51.067848,
@@ -2318,7 +2318,7 @@
       "nominatim"
     ],
     "sources": [],
-    "note": "轨迹来自外部下载文件 mount-assiniboine.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 50.0 km，抽稀到 384 点绘制；高程取自Copernicus/SRTM DEM。",
+    "note": "mount-assiniboine.gpx 来自 OpenStreetMap 开放数据，图示已抽稀，高程为沿线 DEM 采样。",
     "terrain": {
       "bbox": [
         50.89168,

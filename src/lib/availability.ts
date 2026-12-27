@@ -36,6 +36,7 @@
 
 // i18n-allow-bilingual：本文件用 t(locale, zh, en) 并排生成双语句子，不走组件层 copy()。
 
+import { MAX_TRIP_DAYS } from "./urls";
 import type { Locale } from "@/i18n/config";
 import { palette } from "@/lib/palette";
 
@@ -58,12 +59,13 @@ function t(locale: Locale, zh: string, en: string): string {
 
 /* ────────────────────────  判定等级  ──────────────────────── */
 
+// 已知禁行优先，其余情况下任一天未知都不能断言全程可进。
 export const LEVEL = {
   open: 0,
   advisory: 1,
   restricted: 2,
-  blocked: 3,
-  unknown: 4,
+  unknown: 3,
+  blocked: 4,
 } as const;
 
 export type Verdict = keyof typeof LEVEL;
@@ -78,8 +80,8 @@ const NUM_TO_VERDICT: Record<number, Verdict> = {
   0: "open",
   1: "advisory",
   2: "restricted",
-  3: "blocked",
-  4: "unknown",
+  3: "unknown",
+  4: "blocked",
 };
 
 /** 基础准入等级。-1 表示"这两个状态完全交给时段判断" */
@@ -295,9 +297,9 @@ export interface DayVerdict {
  *
  *      这条规则同时解决了两个真实的反例：
  *        · 白马雪山：法律层面禁入（基础 blocked）不会被一条过期的
- *          道路封闭通告削弱成"不知道" —— 3 > 3 不成立，仍是 blocked
+ *          道路封闭通告削弱成"不知道" —— 两者等级相同，仍是 blocked
  *        · 贡嘎 2027 年：防火期 restricted 命中，而封闭令已过保鲜期。
- *          被封禁的可能性(3) 高于确定等级(2) → 正确报"无法判断"
+ *          被封禁的可能性高于确定等级 → 正确报"无法判断"
  *
  *   ③ unknown 状态：准入未核实，或季节性闭园但完全没有时段数据
  */
@@ -313,6 +315,10 @@ export function verdictOnDate(route: Route, iso: string, locale: Locale = "zh"):
   const hitNum = hits.reduce((m, w) => Math.max(m, WINDOW_NUM[w.level]), -1);
   const base = baseLevel(route.permit.status);
   const floor = evergreenFloor(route);
+
+  if (route.permit.itinerarySuspended && base !== LEVEL.blocked && hitNum !== LEVEL.blocked) {
+    return { date: iso, verdict: "unknown", hits, staleHits, unknownReason: route.trail.summary };
+  }
 
   /* ③-A 季节性封山 / 临时闭园，且完全没有时段数据 → 不知道 */
   if (base < 0 && route.windows.length === 0) {
@@ -355,10 +361,10 @@ export function verdictOnDate(route: Route, iso: string, locale: Locale = "zh"):
       unknownReason: t(
         locale,
         `这条线在最后一次核实（${ref}）时仍处于关闭或管控状态，` +
-          `那次核实距你的出发日已有 ${gap} 天（超过 ${OPEN_ENDED_TRUST_DAYS} 天），` +
+          `到 ${iso} 已有 ${gap} 天（超过 ${OPEN_ENDED_TRUST_DAYS} 天），` +
           `我们无法判断是否已经恢复开放`,
         `At the last verification (${ref}) this route was still closed or restricted. ` +
-          `That was ${gap} days before your start date (over ${OPEN_ENDED_TRUST_DAYS} days), ` +
+          `That was ${gap} days before ${iso} (over ${OPEN_ENDED_TRUST_DAYS} days), ` +
           `so we cannot tell whether access has resumed.`,
       ),
     };
@@ -383,9 +389,9 @@ export function verdictOnDate(route: Route, iso: string, locale: Locale = "zh"):
       unknownReason: t(
         locale,
         `这条线最后一次核实「正常开放」是在 ${ref}，` +
-          `距你的出发日已有 ${gap} 天（超过 ${OPEN_ENDED_TRUST_DAYS} 天）。` +
+          `到 ${iso} 已有 ${gap} 天（超过 ${OPEN_ENDED_TRUST_DAYS} 天）。` +
           `开放状态可能已经变化，我们不知道它现在是否仍然开放`,
-        `“Open” was last verified on ${ref}, ${gap} days before your start date ` +
+        `“Open” was last verified on ${ref}, ${gap} days before ${iso} ` +
           `(over ${OPEN_ENDED_TRUST_DAYS} days). The status may have changed since, ` +
           `and we do not know whether it is still open.`,
       ),
@@ -398,7 +404,7 @@ export function verdictOnDate(route: Route, iso: string, locale: Locale = "zh"):
     hits,
     staleHits,
     unknownReason:
-      base === LEVEL.unknown
+      definite === LEVEL.unknown
         ? t(locale, "这条线的准入状态尚未核实", "The access status of this route has not been verified.")
         : null,
   };
@@ -463,23 +469,14 @@ export function availabilityFor(
   days: number,
   locale: Locale = "zh",
 ): Availability {
-  const n = Math.max(1, Math.min(Math.round(days) || 1, 60));
+  const n = Math.max(1, Math.min(Math.round(days) || 1, MAX_TRIP_DAYS));
   const to = addDays(startISO, n - 1);
   const dates = Array.from({ length: n }, (_, i) => addDays(startISO, i));
   const perDay = dates.map((d) => verdictOnDate(route, d, locale));
 
-  /*
-    逐日聚合：**已知的禁行优先于未知**。
-
-    这里曾经直接取 LEVEL 的最大值，而 unknown(4) 排在 blocked(3) 之后 ——
-    于是「4 天明确禁行 + 1 天状态未知」会被判成「无法判断」，
-    等于把库里的禁令藏了起来。从决策上讲：只要有一天已知进不去，
-    整段行程就该改期；未知只降低置信度（会在理由里如实说明），不推翻结论。
-  */
   const unknownDays = perDay.filter((d) => d.verdict === "unknown").map((d) => d.date);
-  const knownDays = perDay.filter((d) => d.verdict !== "unknown");
-  const worstNum = knownDays.reduce((m, d) => Math.max(m, LEVEL[d.verdict]), -1);
-  const verdict: Verdict = worstNum === -1 ? "unknown" : NUM_TO_VERDICT[worstNum];
+  const worstNum = perDay.reduce((m, d) => Math.max(m, LEVEL[d.verdict]), 0);
+  const verdict = NUM_TO_VERDICT[worstNum];
 
   const hits = aggregate(perDay, (d) => d.hits);
   const staleHits = aggregate(perDay, (d) => d.staleHits);
@@ -554,7 +551,7 @@ function explain(
   hits: WindowHit[],
   staleHits: WindowHit[],
   unknownReason: string | null,
-  trip: { from: string; to: string; n: number; locale: Locale; unknownDays?: string[] },
+  trip: { from: string; to: string; n: number; locale: Locale; unknownDays: string[] },
 ): { headline: string; reasons: string[] } {
   const locale = trip.locale;
   const range =
@@ -562,28 +559,6 @@ function explain(
       ? fmt(trip.from, locale)
       : `${fmt(trip.from, locale)} — ${fmt(trip.to, locale)}`;
   const reasons: string[] = [];
-
-  if (verdict === "unknown") {
-    const out: string[] = [];
-    if (unknownReason) out.push(unknownReason);
-    for (const h of staleHits) {
-      out.push(
-        t(
-          locale,
-          `相关记录：「${spanText(h.window.span, locale)}」—— ${h.window.reason}（核实于 ${route.provenance.lastVerifiedAt}）`,
-          `Related record: "${spanText(h.window.span, locale)}" — ${h.window.reason} (verified ${route.provenance.lastVerifiedAt})`,
-        ),
-      );
-    }
-    out.push(
-      t(
-        locale,
-        "这不等于「没问题」——请向官方确认后再定行程。",
-        "This does not mean the route is fine — confirm with the official source before booking.",
-      ),
-    );
-    return { headline: t(locale, `${range} 无法判断`, `${range}: cannot determine`), reasons: out };
-  }
 
   for (const h of hits) {
     const w = h.window;
@@ -604,23 +579,47 @@ function explain(
     );
   }
 
-  // 已有明确结论时，仍要如实交代「另有一些天状态未知」——
-  // 否则用户会以为整段行程都被核实过了。
-  const unknownDays = trip.unknownDays ?? [];
-  if (unknownDays.length > 0) {
-    const sep = locale === "zh" ? "、" : ", ";
-    const shown = unknownDays
-      .slice(0, 3)
-      .map((d) => fmt(d, locale))
-      .join(sep);
-    const more = unknownDays.length > 3 ? (locale === "zh" ? " 等" : ", …") : "";
+  const { unknownDays } = trip;
+  if (verdict === "unknown" && unknownReason) reasons.unshift(unknownReason);
+  if (unknownDays.length > 0 && unknownDays.length < trip.n) {
+    const first = unknownDays[0];
+    const last = unknownDays[unknownDays.length - 1];
+    const shown = first !== last && daysBetween(first, last) === unknownDays.length - 1
+      ? `${fmt(first, locale)} — ${fmt(last, locale)}`
+      : unknownDays.map((d) => fmt(d, locale)).join(locale === "zh" ? "、" : ", ");
+    const note = t(
+      locale,
+      `${shown} 的准入状态未知，需向管理方确认。`,
+      `Access is unverified for ${shown}. Check with the route authority.`,
+    );
+    if (verdict === "blocked") reasons.push(note);
+    else reasons.unshift(note);
+  }
+
+  if (verdict === "unknown") {
+    for (const h of staleHits) {
+      reasons.push(
+        t(
+          locale,
+          `相关记录：「${spanText(h.window.span, locale)}」—— ${h.window.reason}（核实于 ${route.provenance.lastVerifiedAt}）`,
+          `Related record: "${spanText(h.window.span, locale)}" — ${h.window.reason} (verified ${route.provenance.lastVerifiedAt})`,
+        ),
+      );
+    }
+    if (route.permit.how && (route.permit.status === "managed" || evergreenFloor(route) === LEVEL.restricted || hits.some(h => h.window.level === "restricted"))) {
+      reasons.push(t(locale, `手续：${route.permit.how}`, `Permit: ${route.permit.how}`));
+    }
     reasons.push(
       t(
         locale,
-        `另有 ${unknownDays.length} 天（${shown}${more}）的准入状态未知，那几天仍需按官方信息单独确认。`,
-        `${unknownDays.length} other day(s) are unknown (${shown}${more}); those still need to be confirmed separately with the official source.`,
+        "这不等于「没问题」——请向官方确认后再定行程。",
+        "This does not mean the route is fine — confirm with the official source before booking.",
       ),
     );
+    const headline = trip.n === 1
+      ? t(locale, `${range} 无法判断`, `${range}: cannot determine`)
+      : t(locale, `${trip.n} 天中有 ${unknownDays.length} 天待核实`, `Access unverified for ${unknownDays.length} of ${trip.n} days`);
+    return { headline, reasons };
   }
 
   if (verdict === "blocked") {
@@ -754,6 +753,8 @@ export const VERDICT_HEX: Record<VerdictMeta["tone"], string> = {
 /* ────────────────────────  推荐窗口  ──────────────────────── */
 
 export interface RecommendedWindow {
+  /** 扫描边界和未知日期不是封山公告。 */
+  endsBeforeClosure: boolean;
   start: string;
   end: string;
   /** 这段窗口里最差的一天决定整体性质 */
@@ -841,6 +842,7 @@ export function recommendedWindows(
         out.push({
           start: runStart,
           end: addDays(iso, -1),
+          endsBeforeClosure: v === "blocked",
           verdict: runVerdict,
           days: runDays,
         });
@@ -857,6 +859,7 @@ export function recommendedWindows(
     out.push({
       start: runStart,
       end: addDays(fromISO, horizonDays - 1),
+      endsBeforeClosure: false,
       verdict: runVerdict,
       days: runDays,
     });

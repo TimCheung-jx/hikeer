@@ -1,6 +1,6 @@
 {
   "id": "kumano-kodo-nakahechi",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "青旅",
@@ -110,7 +110,11 @@
     "windows.0.reason": "台风季：官方设 Typhoon 专节，台风可能致 JR 停运与山道封闭；原话「Typhoons can be unpredictable, and officials are uncertain how the storm will affect the area」",
     "windows.0.scope": "全线",
     "windows.1.reason": "冬季低温：官方提示 12 月下旬–2 月底可能出现结冰与积雪，石阶湿滑风险显著上升",
-    "windows.1.scope": "全线"
+    "windows.1.scope": "全线",
+    "provenance.sources.16.type": "景区/管理方",
+    "provenance.sources.17.type": "商业俱乐部",
+    "safety.escapeRoutes.0": "近露（Chikatsuyu）可查往纪伊田边方向的巴士，事先确认站点及末班时间。",
+    "safety.signalCoverage": "山区手机信号不稳定，请提前下载离线地图。"
   },
   "en": {
     "access.lodging.0.at": "Finish",
@@ -221,6 +225,10 @@
     "windows.0.reason": "Typhoon season: there is an official Typhoon section; typhoons can stop JR trains and close mountain trails; original wording 'Typhoons can be unpredictable, and officials are uncertain how the storm will affect the area'",
     "windows.0.scope": "Whole route",
     "windows.1.reason": "Winter cold: officially ice and snow are possible from late December to the end of February, and the risk of slipping on stone steps rises sharply",
-    "windows.1.scope": "Whole route"
+    "windows.1.scope": "Whole route",
+    "provenance.sources.16.type": "Site / managing authority",
+    "provenance.sources.17.type": "Commercial operator",
+    "safety.escapeRoutes.0": "At Chikatsuyu check buses toward Kii-Tanabe. Confirm the stop and last departure.",
+    "safety.signalCoverage": "Mountain reception can be patchy. Download offline maps in advance."
   }
 }

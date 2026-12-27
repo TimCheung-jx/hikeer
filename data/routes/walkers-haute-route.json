@@ -29,7 +29,134 @@
     "difficultyRationale": "Cicerone 2026 版：215 km、14 个 stage、约 14,500 m 爬升与 13,920 m 下降、11 座垭口，最高约 2,964 m；官方/指南一致描述为 demanding but non-technical（无需冰川行进或攀岩），但连续高山日、暴露地形与短天气窗口使其强度高于 TMB。",
     "acclimatizationDays": 3
   },
-  "altitudeProfile": [],
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 9.3,
+      "ascentM": 287,
+      "campName": "Argentière",
+      "note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 14.7,
+      "ascentM": 1052,
+      "campName": "Trient",
+      "note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 14,
+      "ascentM": 1307,
+      "campName": "Champex-Lac",
+      "note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 14.9,
+      "ascentM": 210,
+      "campName": "Cotterg",
+      "note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 6.3,
+      "ascentM": 985,
+      "campName": "Verbier",
+      "note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 6,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 19.4,
+      "ascentM": 1462,
+      "campName": "Cabane de Prafleuri",
+      "note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 7,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 17.5,
+      "ascentM": 695,
+      "campName": "Arolla",
+      "note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 8,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 11.7,
+      "ascentM": 360,
+      "campName": "La Sage",
+      "note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 9,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 10.4,
+      "ascentM": 1627,
+      "campName": "Cabane de Moiry",
+      "note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 10,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 18.1,
+      "ascentM": 512,
+      "campName": "Zinal",
+      "note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 11,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 16.8,
+      "ascentM": 1197,
+      "campName": "Gruben",
+      "note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 12,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 16.6,
+      "ascentM": 1046,
+      "campName": "Sankt Niklaus",
+      "note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 13,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 13,
+      "ascentM": 1330,
+      "campName": "Gere",
+      "note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 14,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": 19.6,
+      "ascentM": 775,
+      "campName": "Zermatt",
+      "note": "Get Oot 14 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    }
+  ],
   "season": {
     "bestMonths": [
       7,
@@ -2355,6 +2482,14 @@
         "type": "地图/轨迹库",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Get Oot – 14-day itinerary",
+        "url": "https://getoot.app/trails/walkers-haute-route/14-days/",
+        "site": "getoot.app",
+        "type": "攻略集合站",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "里程取 Cicerone 2026 第 8 版（215 km、14 stage、14,500 m 上升、13,920 m 下降）；chamonix.net 另给「10–12 天」并明确最高垭口 2,964 m，Cicerone 只说「数个垭口接近 3,000 m 但不过冰川」，两者不冲突，取 2,964 m。天数区间取 Cicerone 10–14 天（12 天为常规）。任务书里的约 180 km 是旧版/走捷径（巴士、缆车、跳过 Stage 1）的常见里程，与 2026 版实测 215 km 不同，此处采用可复核的 215 km 并在卡片上以 10–14 天呈现。最大不确定性：2,964 m 这一高点 chamonix.net 未点名是哪座垭口，仅 Cicerone 给出「接近 3,000 m」的区间描述。",
@@ -2414,5 +2549,6 @@
       "licenseUrl": null,
       "fetchedAt": "2026-11-22"
     }
-  ]
+  ],
+  "exampleItinerary": true
 }

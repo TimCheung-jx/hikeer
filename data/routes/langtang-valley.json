@@ -1674,8 +1674,8 @@
       "高海拔不适可就近下撤至 Lama Hotel（2,470 m）或 Syabrubesi（1,503 m），落差 1,400-2,400 m",
       "Syabrubesi 有公路，可随时搭吉普/巴士回加德满都"
     ],
-    "nearestHospital": null,
-    "rescueNote": "谷内无直升机常驻点，重伤需先下撤到 Syabrubesi 或 Dhunche 再转加德满都；救援直升机须从加德满都调机，天气窗口常受限。旅行保险需覆盖 4,000 米以上直升机救援。",
+    "nearestHospital": "区域医疗参考：Dhunche 的 Rasuwa Hospital。请由当地急救人员确认接诊和转运。",
+    "rescueNote": "尼泊尔旅游警察求助热线 1144。提前与向导和保险方核实高海拔救援保障、通信与撤离安排。直升机能否出动及到达时间不确定。",
     "satelliteRequired": false,
     "signalCoverage": "Syabrubesi、Lama Hotel、Langtang Village 有 Ncell/NTC 弱信号，Kyanjin Gompa 以上基本无信号。"
   },
@@ -1771,6 +1771,22 @@
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Rasuwa Hospital, Dhunche",
+        "url": "https://giwmscdnone.gov.np/media/pdf_upload/Annual%20Report%202083%20Rasuwa%20Hospital%20Book%20Final_lry2u8p.pdf#page=110",
+        "site": "giwmscdnone.gov.np",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
+      },
+      {
+        "title": "Nepal Tourism Board – Tourist Police",
+        "url": "https://ntb.gov.np/plan-your-trip/before-you-come/tourist-police",
+        "site": "ntb.gov.np",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "里程与逐日海拔只有一个商业行程页可核（77 km / 47.8 miles、Kyanjin Ri 4,773 m），其余来源只覆盖许可与季节，因此里程置信度中等。该页把 Tserko Ri 写成 5,450 m，与通行数据（约 4,984 m）相差近 500 m，属明显错误，未采用。NTB Langtang 页的尼泊尔人票价（25）与公园费页（100）冲突，采用公园费页。",

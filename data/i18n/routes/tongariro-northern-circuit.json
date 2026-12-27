@@ -1,6 +1,6 @@
 {
   "id": "tongariro-northern-circuit",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "酒店",
@@ -93,7 +93,8 @@
     "safety.signalCoverage": "大部分路段尚可，Waihohonu Hut 附近无或极弱。",
     "season.note": "Great Walks 季 10/23–4/30；5–10 月仍可走但非 Great Walk，需冰爪/冰镐/雪崩三件套，7–10 月雪崩风险最高。",
     "trail.summary": "穿越汤加里罗火山高原，2026/27 因火情改为单程穿越。",
-    "trail.type": "穿越"
+    "trail.type": "穿越",
+    "logistics.resupplyPoints": "出发前备齐全程正餐、零食和应急余粮。沿线不要依赖购物补给。"
   },
   "en": {
     "access.lodging.0.at": "Start point",
@@ -187,6 +188,7 @@
     "safety.signalCoverage": "Reasonable for most of the route, absent or very weak near Waihohonu Hut.",
     "season.note": "Great Walks season 10/23–4/30; May–October is still walkable but outside the Great Walk season, requiring crampons, an ice axe and avalanche gear, with the highest avalanche risk from July to October.",
     "trail.summary": "A traverse of the Tongariro volcanic plateau, rerouted as a one-way crossing for 2026/27 because of the fire.",
-    "trail.type": "Traverse"
+    "trail.type": "Traverse",
+    "logistics.resupplyPoints": "Pack all meals, snacks and extra food before setting out. Do not rely on buying food on the track."
   }
 }

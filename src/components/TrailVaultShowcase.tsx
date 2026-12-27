@@ -39,6 +39,8 @@ export interface VaultSlide {
   permitTone: "ok" | "advisory" | "restricted" | "danger" | "unknown";
   sourcesCount: number;
   photoUrl: string;
+  /** 本地 WebP 的 srcset（存在时优先用；不存在就退回远端缩略图） */
+  photoSrcSet?: string;
   photoAuthor: string | null;
   photoLicense: string;
   photoPageUrl: string;
@@ -252,8 +254,11 @@ export function TrailVaultShowcase({ slides }: { slides: VaultSlide[] }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={slides[prevIdx].photoUrl}
+              srcSet={slides[prevIdx].photoSrcSet}
+              sizes="34vw"
               alt={slides[prevIdx].name}
               loading="lazy"
+              decoding="async"
               className="h-full w-full object-cover brightness-75 transition-transform duration-500 group-hover:scale-105"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/35 to-transparent" />
@@ -280,8 +285,11 @@ export function TrailVaultShowcase({ slides }: { slides: VaultSlide[] }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={slides[nextIdx].photoUrl}
+              srcSet={slides[nextIdx].photoSrcSet}
+              sizes="34vw"
               alt={slides[nextIdx].name}
               loading="lazy"
+              decoding="async"
               className="h-full w-full object-cover brightness-75 transition-transform duration-500 group-hover:scale-105"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/35 to-transparent" />
@@ -310,7 +318,11 @@ export function TrailVaultShowcase({ slides }: { slides: VaultSlide[] }) {
           <img
             key={current.id}
             src={current.photoUrl}
+            srcSet={current.photoSrcSet}
+            sizes="(min-width: 780px) 780px, 100vw"
             alt={current.name}
+            fetchPriority="high"
+            decoding="async"
             className="h-full w-full animate-fade-in object-cover"
           />
 
@@ -437,8 +449,11 @@ export function TrailVaultShowcase({ slides }: { slides: VaultSlide[] }) {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={s.photoUrl}
+                  srcSet={s.photoSrcSet}
+                  sizes="64px"
                   alt={s.shortLabel}
                   loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover"
                 />
                 <span

@@ -28,7 +28,98 @@
     "difficultyRationale": "日均徒步 5–8 小时、连续翻 8 座 4,650–5,080 m 垭口，最高营地 4,500 m；全程露营无补给点，高反与天气是主要难点。",
     "acclimatizationDays": 3
   },
-  "altitudeProfile": [],
+  "altitudeProfile": [
+    {
+      "day": 1,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Quartelhuain",
+      "note": "Huayhuash Team 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 2,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Janca (Mitucocha)",
+      "note": "Huayhuash Team 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 3,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Laguna Carhuacocha",
+      "note": "Huayhuash Team 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 4,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Huayhuash",
+      "note": "Huayhuash Team 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 5,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Laguna Viconga",
+      "note": "Huayhuash Team 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 6,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Cuyocpampa",
+      "note": "Huayhuash Team 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 7,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Huayllapa",
+      "note": "Huayhuash Team 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 8,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Gashpapampa",
+      "note": "Huayhuash Team 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 9,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Laguna Jahuacocha",
+      "note": "Huayhuash Team 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    },
+    {
+      "day": 10,
+      "campAltM": null,
+      "maxAltM": null,
+      "distanceKm": null,
+      "ascentM": null,
+      "campName": "Llamac → Huaraz",
+      "note": "Huayhuash Team 10 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
+    }
+  ],
   "season": {
     "bestMonths": [
       5,
@@ -873,6 +964,14 @@
         "type": "攻略集合站",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Huayhuash Team – 10-day itinerary",
+        "url": "https://huayhuashteam.com/tour/huayhuash-trekking-10-dias/",
+        "site": "huayhuashteam.com",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "官方仅能确认 Huayhuash 位于 Huascarán 生物圈/国家公园南缘，无统一许可与价目；距离 115–120 km、8–10 天来自商业团与攻略站，社区费 S/150–290 为 2025–2026 商业报价，需现场复核。",
@@ -943,5 +1042,6 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "fetchedAt": "2026-11-22"
     }
-  ]
+  ],
+  "exampleItinerary": true
 }

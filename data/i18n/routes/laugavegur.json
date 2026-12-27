@@ -1,6 +1,6 @@
 {
   "id": "laugavegur",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "山屋",
@@ -58,7 +58,7 @@
     "logistics.camps.3.condition": "FÍ 营地与山屋（Þórsmörk 73 人），有巴士",
     "logistics.camps.3.water": "自来水",
     "logistics.resupplyPoints": "沿线无商店，只有山屋小卖部（有限食品与燃气）；Landmannalaugar 与 Þórsmörk 有少量补给。必须自带全部食物。",
-    "logistics.waterSources": "溪流与湖泊水可直接饮用（冰岛惯例），仍建议过滤；山屋有自来水。",
+    "logistics.waterSources": "请提前确认山屋饮用水供应。清澈的溪流和湖水也可能含致病微生物。不要直接饮用未经处理的天然水，遵守当地水质警示。",
     "name": "劳加维格步道（Laugavegur，Landmannalaugar–Þórsmörk）",
     "permit.how": "步道本身无通行许可，但沿线山屋与营地由 FÍ 运营，必须提前在 FÍ 官网预订；FÍ 明确『出发前应已确认山屋或营地预订』，无预订不保证住宿。若自驾，Landmannalaugar 在 6/20–9/13 的 9:00–16:00 需提前预约停车并付费。",
     "permit.note": "Fjallabak 自然保护区（环境署 ust.is 管辖）：禁止离开标记路径、禁止在非指定地点露营，火山岩与苔藓极脆弱。",
@@ -102,7 +102,8 @@
     "windows.0.reason": "FÍ 山屋与营地关闭期：官方公布开放期为 6 月 25 日–9 月 15 日，此后山屋上锁、无补给与避难。",
     "windows.0.scope": "全线山屋与营地",
     "windows.1.reason": "初夏融雪使河水上涨，蹚水段风险最高；FÍ 建议出发前查 road.is 与 safetravel.is 的路况与水情。",
-    "windows.1.scope": "Álftavatn–Emstrur 之间的渡河段"
+    "windows.1.scope": "Álftavatn–Emstrur 之间的渡河段",
+    "provenance.sources.8.type": "官方公告"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -161,7 +162,7 @@
     "logistics.camps.3.condition": "FÍ campsite and huts (Þórsmörk 73 beds), bus service",
     "logistics.camps.3.water": "Tap water",
     "logistics.resupplyPoints": "No shops along the route, only small hut shops (limited food and gas); Landmannalaugar and Þórsmörk have a little resupply. You must carry all your food.",
-    "logistics.waterSources": "Stream and lake water can be drunk straight (the Icelandic custom), though filtering is still recommended; huts have tap water.",
+    "logistics.waterSources": "Confirm potable water at huts in advance. Even clear streams and lakes can carry pathogens. Avoid untreated surface water and follow local water advisories.",
     "name": "Laugavegur (Landmannalaugar-Þórsmörk)",
     "permit.how": "The trail itself needs no permit, but the huts and campsites are run by FÍ and must be booked in advance on the FÍ website; FÍ states clearly that your hut or campsite booking should be confirmed before setting out, and without a booking accommodation is not guaranteed. If driving, Landmannalaugar requires a paid parking booking between 09:00 and 16:00 from 6/20 to 9/13.",
     "permit.note": "Fjallabak Nature Reserve (managed by the Environment Agency, ust.is): do not leave marked paths, do not camp outside designated sites; volcanic rock and moss are extremely fragile.",
@@ -205,6 +206,7 @@
     "windows.0.reason": "FÍ hut and campsite closure: the official season is 25 June to 15 September; after that the huts are locked and there is no resupply or shelter.",
     "windows.0.scope": "All huts and campsites along the route",
     "windows.1.reason": "Early-summer snowmelt raises the rivers, making the wading sections the highest risk; FÍ advises checking road.is and safetravel.is for road and water conditions before setting out.",
-    "windows.1.scope": "The river crossings between Álftavatn and Emstrur"
+    "windows.1.scope": "The river crossings between Álftavatn and Emstrur",
+    "provenance.sources.8.type": "Official notice"
   }
 }

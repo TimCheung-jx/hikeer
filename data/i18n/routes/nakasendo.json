@@ -1,6 +1,6 @@
 {
   "id": "nakasendo",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "酒店",
@@ -84,7 +84,9 @@
     "safety.signalCoverage": "宿场与公路沿线有手机信号，林间段较弱。",
     "season.note": "JNTO 与妻笼宿官方未公布推荐月份；沿线属温带气候，攻略站常推荐4–5月新绿与10–11月红叶。12–2月马笼峠一带可能积雪结冰，出发前应向当地观光协会确认路况。",
     "trail.summary": "江户五街道之一中山道的精华段，8公里石板路连接马笼与妻笼两个保存完好的宿场。",
-    "trail.type": "穿越"
+    "trail.type": "穿越",
+    "provenance.sources.8.type": "景区/管理方",
+    "safety.nearestHospital": "区域医疗参考：中津川市民医院急诊科。请由当地急救人员确认接诊和转运。"
   },
   "en": {
     "access.lodging.0.at": "Trailhead",
@@ -169,6 +171,8 @@
     "safety.signalCoverage": "Mobile signal at the post towns and along the road; weaker in the forest sections.",
     "season.note": "JNTO and the Tsumago-juku authorities do not publish recommended months; the route has a temperate climate, and guide sites usually recommend April–May for fresh green and October–November for autumn colour. Snow and ice are possible around Magome Pass from December to February, so confirm conditions with the local tourist association before setting out.",
     "trail.summary": "The highlight section of the Nakasendo, one of the Edo Five Routes: 8 km of stone-paved path linking the well-preserved post towns of Magome and Tsumago.",
-    "trail.type": "Traverse"
+    "trail.type": "Traverse",
+    "provenance.sources.8.type": "Site / managing authority",
+    "safety.nearestHospital": "Regional facility: Nakatsugawa Municipal General Hospital emergency department. Confirm care and transport with local emergency services."
   }
 }

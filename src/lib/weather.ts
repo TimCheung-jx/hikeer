@@ -131,7 +131,7 @@ export function altitudeBands(route: Route, locale: Locale): AltitudeBand[] {
   const bands: AltitudeBand[] = [];
 
   const profile = route.altitudeProfile;
-  if (profile.length > 0) {
+  if (profile[0]?.day === 1) {
     const first = profile[0];
     if (first.campAltM !== null) {
       bands.push({

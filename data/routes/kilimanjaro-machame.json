@@ -2967,7 +2967,7 @@
         "hasLodge": false
       }
     ],
-    "resupplyPoints": null,
+    "resupplyPoints": "部分马切姆线团队提供山上餐食。预订时逐日核对含餐范围，自备个人加餐。",
     "waterSources": "运营商从山门运水并处理；营地水源不可直接饮用，需过滤/化学处理。",
     "lightPackPossible": true
   },
@@ -3079,6 +3079,14 @@
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Machame trek – example meal arrangements",
+        "url": "https://www.gadventures.com/trips/kilimanjaro-machame-serengeti-adventure/DTKS/",
+        "site": "gadventures.com",
+        "type": "商业俱乐部",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "TANAPA 公园页确认 Kibo 5,895 m、公园面积 1,712 km²、1973 gazetted/1987 UNESCO；费用来自 TANAPA 官网仍挂出的 2023/24 费率表（页面标 Valid until June 2024），非 2026 年新价，实际以运营商报价为准。Machame 62 km/7 天、营地海拔来自运营商行程，TANAPA 未公布逐日里程。持证向导要求由 TANAPA 许可制度与运营商说明支撑，官网无单独条文页。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",

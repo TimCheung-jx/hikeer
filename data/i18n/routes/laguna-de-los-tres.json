@@ -1,6 +1,6 @@
 {
   "id": "laguna-de-los-tres",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "青旅",
@@ -37,7 +37,7 @@
     "experience.suitableFor.1": "想近距离看 Fitz Roy 的摄影爱好者",
     "experience.suitableFor.2": "可接受强风与碎石坡的徒步者",
     "geometry.attribution": "轨迹 © OpenStreetMap contributors（ODbL 1.0）",
-    "geometry.note": "轨迹来自外部下载文件 laguna-de-los-tres.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 21.8 km，抽稀到 400 点绘制；高程取自Copernicus/SRTM DEM。",
+    "geometry.note": "laguna-de-los-tres.gpx 来自 OpenStreetMap 开放数据，图示已抽稀，高程为沿线 DEM 采样。",
     "geometry.terrain.source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）",
     "intensity.difficultyRationale": "官方记 25 km 往返、中等偏高难度；末段 1 小时陡升约 400 m 的碎石坡，风雨天危险；单日 8–10 小时。",
     "location.area": "Los Glaciares National Park / El Chaltén（Fitz Roy 北侧）",
@@ -135,7 +135,7 @@
     "experience.suitableFor.1": "Photographers who want a close view of Fitz Roy",
     "experience.suitableFor.2": "Hikers comfortable with strong wind and scree slopes",
     "geometry.attribution": "Track © OpenStreetMap contributors (ODbL 1.0)",
-    "geometry.note": "The track comes from an external download, laguna-de-los-tres.gpx (official/open-data channel), not from stitching OSM relations. It totals 21.8 km in the file and is thinned to 400 points for drawing; elevation is taken from Copernicus/SRTM DEM.",
+    "geometry.note": "laguna-de-los-tres.gpx uses OpenStreetMap data. The mapped line is simplified and elevations are DEM samples.",
     "geometry.terrain.source": "SRTM 30m (opentopodata.org) (terrain elevation; no vegetation or buildings)",
     "intensity.difficultyRationale": "Officially recorded as 25 km out and back at moderately high difficulty; the final hour climbs about 400 m up a scree slope that is dangerous in wind and rain; 8-10 hours in a day.",
     "location.area": "Los Glaciares National Park / El Chaltén (north side of Fitz Roy)",

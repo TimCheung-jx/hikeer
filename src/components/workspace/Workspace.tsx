@@ -1,15 +1,17 @@
 "use client";
 
+import { mappedDays, partialDays } from "@/lib/daily";
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 
+import { MAX_TRIP_DAYS, tripQuery } from "@/lib/urls";
 import { DayItinerary } from "@/components/DayItinerary";
 import {
   CalendarIcon,
   ChevronRightIcon,
   DownloadIcon,
   PrinterIcon,
-  SearchIcon,
+  ArrowLeftIcon, CloseIcon, MapIcon, SearchIcon,
 } from "@/components/Icons";
 import { WeatherPanel } from "@/components/WeatherPanel";
 import type { WeatherDay, WeatherSource } from "@/components/WeatherStrip";
@@ -22,35 +24,33 @@ import { SectionHead } from "@/components/workspace/SectionHead";
 import { MapPane, type BaseLayer } from "@/components/workspace/MapPane";
 import { PhotoStrip } from "@/components/workspace/PhotoStrip";
 import { ProfilePane } from "@/components/workspace/ProfilePane";
+import { needsGpxDates } from "@/lib/gpx";
 import { classifyGear } from "@/lib/gear";
 import { buildMilestones, buildTrackProfile, routeAxisKm } from "@/lib/trackmath";
-import { regionGroupLabel, type Route } from "@/lib/schema";
+import type { Route } from "@/lib/schema";
 import { LocaleSwitch } from "@/components/LocaleSwitch";
 import { copy } from "@/i18n/copy";
 import { useCopy, useHref, useLocale } from "@/i18n/client";
 
-/**
- * 双栏决策工作台
- * ==============
- *
- * 产品规范 §2 的布局：左侧空间、右侧决策，两侧共享一个 `activeKm` / `activeDay`。
- *
- * ── 为什么左侧必须常驻 ──
- *
- * 规范的原话是"without loss of spatial context"。这条是整个设计的立足点：
- * 在单栏页面里向下滚到"装备清单"时，地图早就滚出屏幕了 ——
- * 于是"这条线的哪一段要冰爪"这个问题就没法在同一个视野里回答。
- * 左栏固定之后，右侧滚到任何一块，地图和剖面都还在。
- *
- * ── 断点 ──
- *
- * 规范写明「最小 1440px、标准 1920px」。所以双栏从 `xl`（1280px）起启用，
- * 更窄的视口退回纵向堆叠 —— 在 1024px 上硬挤两栏，两边都会变得没法看。
- */
+import { days, km, metres } from "@/lib/display";
+import { stageEnds, StageGuide, StageChecklist, TrailNotice } from "./MacLehose";
+import { TripReview } from "./TripReview";
+import { Supply } from "./Supply";
+import styles from "./Workspace.module.css";
+
 interface Props {
+  review: boolean;
   route: Route;
   startISO: string | null;
-  daysNeeded: number;
+  span: number;
+  coveredDays: number;
+  endISO: string | null;
+  cover: {
+    desktop: string; mobile: string;
+    x: number; y: number; shade: string; regional: boolean;
+  } | null;
+  noticeOnly: boolean;
+  allowGpx: boolean;
   weather: { days: WeatherDay[]; demElevation: number | null; source: WeatherSource } | null;
   weatherLabel: string;
   /**
@@ -66,12 +66,13 @@ interface Props {
   kpiSlot: ReactNode;
   policySlot: ReactNode;
   sourcesSlot: ReactNode;
-  /** 实测分区。插在装备之后、来源之前 —— 位置理由见 CommunitySection 的注释 */
   communitySlot?: ReactNode;
 }
 
 const COPY = copy({
   zh: {
+    exampleTitle: "参考行程",
+    partialLabel: "仅部分日程，未映射到全线",
     searchPlaceholder: "搜路线或地区…",
     searchAria: "搜索路线",
     startDate: "出发日",
@@ -99,21 +100,20 @@ const COPY = copy({
     gearTitle: "装备准备度",
     gearMeta: "共 {n} 项，其中安全底线 {safety} 项",
 
-    paneIndexAria: "右栏索引",
-
-    "pane.verdict": "判定",
-    "pane.stats": "关键数字",
-    "pane.season": "季节",
-    "pane.photos": "实景",
-    "pane.days": "逐日行程",
-    "pane.weather": "天气",
-    "pane.permit": "准入",
-    "pane.access": "交通",
-    "pane.gear": "装备",
-    "pane.community": "实测",
-    "pane.sources": "来源",
+    library: "路线库", edit: "修改", plan: "出发计划", choose: "选择出发日", duration: "行程天数",
+    review: "行前核对", stages: "路段", policy: "准入与露营", supply: "补给与下撤", sources: "来源",
+    terrain: "路线与海拔", actions: "行程与导出", close: "关闭", more: "详细数据",
+    distance: "全程里程", estimate: "预计用时", climb: "累计爬升估算",
+    macLocation: "中国香港　/　新界", macEndpoints: "北潭涌 → 屯门　｜　全程 10 段",
+    photos: "实景", macPhoto: "第 8 段", photoCredit: "封面来源", regionCredit: "区域参考图", crop: "已转为 WebP，按屏幕裁切展示", check: "待核实清单",
+    seasonal: "季节与天气", noGpx: "当前行程不可导出 GPX", dateForGpx: "请先选择出发日和天数，核对禁入时段后再导出 GPX。",
+    trackNote: "图示轨迹约 {track}，全程 {total}。请核对改道，勿仅凭图示导航。",
+    noTrack: "仅供参考，出发前请核对最新路线和现场指示。",
+    itinerary: "行程", verified: "路线资料核实于 {date}",
   },
   en: {
+    exampleTitle: "Sample itinerary",
+    partialLabel: "Partial itinerary, not mapped",
     searchPlaceholder: "Search routes or regions…",
     searchAria: "Search routes",
     startDate: "Start date",
@@ -143,26 +143,32 @@ const COPY = copy({
     gearTitle: "Gear readiness",
     gearMeta: "{n} items, {safety} of them core safety",
 
-    paneIndexAria: "Panel index",
-
-    "pane.verdict": "Verdict",
-    "pane.stats": "Numbers",
-    "pane.season": "Seasons",
-    "pane.photos": "Photos",
-    "pane.days": "Days",
-    "pane.weather": "Weather",
-    "pane.permit": "Permits",
-    "pane.access": "Access",
-    "pane.gear": "Gear",
-    "pane.community": "Reports",
-    "pane.sources": "Sources",
+    library: "Routes", edit: "Edit", plan: "Trip dates", choose: "Choose a start date", duration: "Days",
+    review: "Review", stages: "Trail", policy: "Permits", supply: "Supplies & exits", sources: "Sources",
+    terrain: "Map & profile", actions: "Trip & export", close: "Close", more: "Detailed stats",
+    distance: "Distance", estimate: "Est. time", climb: "Est. ascent",
+    macLocation: "Hong Kong　/　New Territories", macEndpoints: "Pak Tam Chung → Tuen Mun · 10 stages",
+    photos: "Photos", macPhoto: "Stage 8", photoCredit: "Cover credit", regionCredit: "Regional reference photo", crop: "Converted to WebP and cropped to fit the screen", check: "Checklist",
+    seasonal: "Seasons & weather", noGpx: "GPX unavailable for this trip", dateForGpx: "Set the start date and duration to check closures before exporting GPX.",
+    trackNote: "Displayed track ~{track}, full length {total}. Check diversions and do not navigate by this alone.",
+    noTrack: "For reference only. Check current trail conditions and signs.",
+    itinerary: "Itinerary", verified: "Route data verified {date}",
   },
 });
 
+type Panel = "review" | "stages" | "policy" | "supply" | "sources";
+type Modal = "terrain" | "actions" | "plan" | "check" | "photos";
+
 export function Workspace({
   route,
+  review,
   startISO,
-  daysNeeded,
+  span,
+  coveredDays,
+  endISO,
+  cover,
+  noticeOnly,
+  allowGpx,
   weather,
   weatherLabel,
   weatherHasCoord,
@@ -175,30 +181,27 @@ export function Workspace({
   const t = useCopy(COPY);
   const locale = useLocale();
   const href = useHref();
+  const query = tripQuery(startISO, span);
 
   const [activeKm, setActiveKm] = useState<number | null>(null);
   const [activeDay, setActiveDay] = useState<number | null>(null);
   const [layer, setLayer] = useState<BaseLayer>("topo");
 
-  /**
-   * 唯一里程轴：官方/声明里程 > 剖面终点 > 逐日合计 > 轨迹弦长。
-   *
-   * 地图游标、剖面 x 轴、逐日高亮、读数角标全部用这一条轴上的 km，
-   * 不再各自从 geometry 推一遍 —— 否则 GR20 会出现「KPI 200km /
-   * 剖面止 183.6km / track 149.7km」三套尺子打架。
-   */
+  const mapDays = useMemo(() => mappedDays(route), [route]);
   const axisKm = useMemo(
-    () => routeAxisKm(route.geometry, route.altitudeProfile, route.intensity.distanceKm),
-    [route.geometry, route.altitudeProfile, route.intensity.distanceKm],
+    () => routeAxisKm(route.geometry, mapDays, route.intensity.distanceKm),
+    [route.geometry, mapDays, route.intensity.distanceKm],
   );
 
-  const profile = useMemo(
-    () => buildTrackProfile(route.geometry, route.altitudeProfile, route.intensity.distanceKm),
-    [route.geometry, route.altitudeProfile, route.intensity.distanceKm],
-  );
+  const mac = route.id === "maclehose-trail" && !route.permit.itinerarySuspended;
+  const profile = useMemo(() => {
+    const points = buildTrackProfile(route.geometry, mapDays, route.intensity.distanceKm);
+    if (!mac) return points;
+    return points.map(p => ({ ...p, dayId: 1 + stageEnds.findIndex((end, i) => p.dist <= end || i === stageEnds.length - 1) }));
+  }, [mac, route.geometry, mapDays, route.intensity.distanceKm]);
   const milestones = useMemo(
-    () => buildMilestones(route.geometry.waypoints, profile, route.altitudeProfile),
-    [route.geometry.waypoints, profile, route.altitudeProfile],
+    () => buildMilestones(route.geometry.waypoints, profile, mapDays),
+    [route.geometry.waypoints, profile, mapDays],
   );
 
   /**
@@ -208,20 +211,21 @@ export function Workspace({
    * 这里用同一条规则（>0.05km 才缩放），否则剖面里高亮的日区间会与地形曲线错位。
    */
   const dayRanges = useMemo(() => {
+    if (mac) return stageEnds.map((to, i) => ({ day: i + 1, from: stageEnds[i - 1] ?? 0, to }));
     let acc = 0;
-    const ranges = route.altitudeProfile
+    const ranges = mapDays
       .filter((d) => d.distanceKm !== null)
       .map((d) => {
         const from = acc;
         acc += d.distanceKm ?? 0;
         return { day: d.day, from, to: acc };
       });
-    if (ranges.length > 0 && axisKm > 0 && Math.abs(axisKm - acc) > 0.05) {
+    if (ranges.length > 0 && acc > 0 && axisKm > 0 && Math.abs(axisKm - acc) > 0.05) {
       const k = axisKm / acc;
       return ranges.map((r) => ({ day: r.day, from: r.from * k, to: r.to * k }));
     }
     return ranges;
-  }, [route.altitudeProfile, axisKm]);
+  }, [mapDays, axisKm, mac]);
 
   /*
    * 装备这一块的 meta 需要知道"安全底线有几项"。
@@ -233,18 +237,7 @@ export function Workspace({
     [route.experience.gearEssential],
   );
 
-  /*
-   * 吸顶索引的条目。只列真实存在的块 —— 没有实景照片的线不出现「实景」。
-   */
-  const paneItems = useMemo(
-    () =>
-      PANE_ITEMS.filter((it) => it.id !== "sec-photos" || route.photos.length > 0).map((it) => ({
-        id: it.id,
-        label: t(it.labelKey),
-      })),
-    [route.photos.length, t],
-  );
-
+  const suspended = route.permit.itinerarySuspended;
   const activeEle = useMemo(() => {
     if (activeKm === null || profile.length === 0) return null;
     let best = profile[0];
@@ -261,168 +254,194 @@ export function Workspace({
 
   const selectDay = (day: number | null) => {
     setActiveDay(day);
+    if (day === null) setActiveKm(null);
     if (day !== null) {
       const r = dayRanges.find((x) => x.day === day);
       if (r) setActiveKm((r.from + r.to) / 2);
     }
   };
 
+  const [panel, setPanel] = useState<Panel>(review ? "review" : "stages");
+  const [modal, setModal] = useState<Modal | null>(null);
+  const [wide, setWide] = useState(false);
+  const dialog = useRef<HTMLDialogElement>(null);
+
+  const tabs: Panel[] = suspended ? ["policy", "sources"] : ["review", "stages", "policy", "supply", "sources"];
+  const current = suspended && panel !== "sources" ? "policy" : panel;
+
+  useEffect(() => {
+    const media = window.matchMedia("(min-width: 1024px)");
+    const sync = () => {
+      setWide(media.matches);
+      if (media.matches) setModal((open) => open === "terrain" ? null : open);
+    };
+    sync();
+    media.addEventListener("change", sync);
+    return () => media.removeEventListener("change", sync);
+  }, []);
+
+  useEffect(() => {
+    if (modal) dialog.current?.showModal();
+    else dialog.current?.close();
+  }, [modal]);
+
+  const end = endISO && endISO !== startISO
+    ? endISO.slice(endISO.slice(0, 4) === startISO?.slice(0, 4) ? 5 : 0)
+    : null;
+  const dateRange = startISO ? [startISO, end].filter(Boolean).join(" – ").replaceAll("-", ".") : t("choose");
+  const { distanceKm, totalAscentM, daysMin, daysMax } = route.intensity;
+  const track = route.geometry.lengthKm;
+  const photo = route.photos[0];
+  const endpoints = [route.location.startPoint, route.location.endPoint]
+    .map((point) => point?.split(/[（(；;]/)[0]).filter(Boolean).join(" → ");
+  const title = route.name.replace(/\s*[（(]([^()（）]+)[）)]$/, "").trim() || route.name;
+  const alias = route.name.slice(title.length).replace(/[()（）]/g, "").trim();
+  const terrain = (
+    <div className={styles.terrain}>
+      <div className={styles.map}>
+        <MapPane
+          geometry={route.geometry}
+          profile={profile}
+          milestones={milestones}
+          activeKm={activeKm}
+          activeDay={activeDay}
+          layer={layer}
+          onLayerChange={setLayer}
+          activeEle={activeEle}
+          stages={mac}
+          routeName={title}
+        />
+      </div>
+      <div className={styles.profile}>
+        <ProfilePane
+          profile={profile}
+          milestones={milestones}
+          activeKm={activeKm}
+          activeDay={activeDay}
+          dayRanges={dayRanges}
+          quality={route.geometry.profileQuality}
+          onHover={setActiveKm}
+        />
+      </div>
+      <p>{track && distanceKm && Math.abs(track - distanceKm) > 0.5
+        ? t("trackNote", { track: km(track), total: km(distanceKm) }) : t("noTrack")}</p>
+    </div>
+  );
+
   return (
-    /*
-       * ⚠ 固定一屏只在 xl（≥1280）成立。
-       *
-       * 原来无条件 `h-screen overflow-hidden`，在手机上就把地图+剖面
-       * 钉死在顶部（实测 iPhone 390×844：左栏占 515px，右栏只剩 59px），
-       * 而右栏有 3774px 内容要塞进这 59px 里滚 —— 根本没法用。
-       *
-       * 移动端改回**正常文档流 + 整页滚动**：地图 → 剖面 → 内容依次排下去，
-       * 手指滑动就是滚页面，不存在"有的冻结有的滑动"。
-       */
-    <div className="flex min-h-screen flex-col bg-paper xl:h-screen xl:overflow-hidden">
-      {/* ─────────── 全局顶栏（规范 §2） ─────────── */}
-      <header className="glass-surface shrink-0 border-b border-line/80">
-        <div className="flex flex-wrap items-center gap-x-2.5 gap-y-2 px-3 py-2 sm:px-5 sm:py-2.5 xl:flex-nowrap">
-          <Logo size="sm" />
-
-          <span className="hidden shrink-0 items-center gap-1.5 rounded-full border border-line bg-paper px-2.5 py-0.5 text-aux font-medium text-ink-soft lg:inline-flex">
-            <span className="text-brand">{regionGroupLabel(route.location.regionGroup, locale)}</span>
-            <span className="text-ink-faint/40">·</span>
-            <span className="max-w-[170px] truncate text-ink">{route.name}</span>
-          </span>
-
-          <form action={href("/")} method="get" className="relative hidden min-w-0 flex-1 sm:ml-1 sm:block">
-            <span
-              className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-faint"
-              aria-hidden
-            >
-              <SearchIcon className="size-3.5" />
-            </span>
-            <input
-              type="search"
-              name="q"
-              placeholder={t("searchPlaceholder")}
-              aria-label={t("searchAria")}
-              className="w-full max-w-[230px] rounded-full border border-line bg-paper py-1.5 pl-8 pr-3 text-body text-ink placeholder:text-ink-faint transition focus:border-brand/50 focus:bg-card focus:outline-none focus:ring-2 focus:ring-brand/12"
-            />
-          </form>
-
-          <form
-            action={href(`/route/${route.id}`)}
-            method="get"
-            className="order-3 flex w-full shrink-0 items-center gap-1.5 sm:order-none sm:w-auto"
-          >
-            <label className="flex flex-1 items-center gap-1.5 text-aux font-medium text-ink-soft sm:flex-none">
-              <CalendarIcon className="size-3.5 shrink-0 text-brand" />
-              <span className="hidden sm:inline">{t("startDate")}</span>
-              <input
-                type="date"
-                name="start"
-                defaultValue={startISO ?? ""}
-                className="w-full rounded-full border border-line bg-paper px-2.5 py-1 font-mono text-aux tabular-nums text-ink transition focus:border-brand/50 focus:bg-card focus:outline-none focus:ring-2 focus:ring-brand/12 sm:w-auto"
-              />
-            </label>
-            <button
-              type="submit"
-              className="shrink-0 cursor-pointer rounded-full bg-obsidian px-3.5 py-1.5 text-aux font-semibold text-card shadow-card transition hover:bg-brand active:scale-[0.98]"
-            >
-              {t("judge")}
-            </button>
-          </form>
-
-          <div className="ml-auto flex shrink-0 items-center gap-1.5">
-            {startISO && (
-              <Link
-                href={href(`/route/${route.id}`)}
-                className="hidden rounded-full px-2 py-1 text-aux text-ink-faint transition hover:bg-paper-deep hover:text-ink xl:inline"
-              >
-                {t("clearStart")}
-              </Link>
-            )}
-            <a
-              href={`/api/routes/${route.id}/gpx`}
-              aria-label={t("exportGpx")}
-              title={t("exportGpx")}
-              className="inline-flex size-8 items-center justify-center rounded-full border border-line bg-card text-aux font-medium text-ink-soft shadow-card transition hover:border-brand/40 hover:bg-brand-soft hover:text-brand sm:h-auto sm:w-auto sm:gap-1.5 sm:px-3 sm:py-1.5"
-            >
-              <DownloadIcon className="size-3.5" />
-              <span className="hidden sm:inline">{t("exportGpx")}</span>
-            </a>
-            <Link
-              href={href(`/print/${route.id}${startISO ? `?start=${startISO}` : ""}`)}
-              aria-label={t("printPdf")}
-              title={t("printPdf")}
-              className="inline-flex size-8 items-center justify-center rounded-full border border-line bg-card text-aux font-medium text-ink-soft shadow-card transition hover:border-brand/40 hover:bg-brand-soft hover:text-brand sm:h-auto sm:w-auto sm:gap-1.5 sm:px-3 sm:py-1.5"
-            >
-              <PrinterIcon className="size-3.5" />
-              <span className="hidden sm:inline">{t("printPdf")}</span>
-            </Link>
-            <LocaleSwitch />
-          </div>
-        </div>
+    <div className={styles.page}>
+      <header className={styles.header}>
+        <Link href={href(`/?browse=1${query.replace("?", "&")}`)} aria-label={t("library")}>
+          <ArrowLeftIcon className="size-5" />
+        </Link>
+        <Logo size="sm" tone="light" href={href("/")} />
+        <nav className={styles.crumb}>
+          <Link href={href(`/?browse=1${query.replace("?", "&")}`)}>{t("library")}</Link>
+          {tabs.filter(tab => tab !== "sources").map(tab => (
+            <a key={tab} href="#route-tabs" onClick={() => setPanel(tab)}>{t(tab)}</a>
+          ))}
+        </nav>
+        <form action={href("/")} method="get" className={styles.search}>
+          <SearchIcon className="size-4" />
+          <input type="search" name="q" placeholder={t("searchPlaceholder")} aria-label={t("searchAria")} />
+        </form>
+        <LocaleSwitch className={styles.locale} />
+        <button className={styles.primary} onClick={() => setModal("actions")}>{t("actions")} <ChevronRightIcon className="size-4 rotate-90" /></button>
       </header>
 
-      {/* ─────────── 双栏 ─────────── */}
-      <div className="flex min-h-0 flex-1 flex-col xl:flex-row">
-        {/* 左栏：空间上下文，常驻不滚 */}
-        <div className="flex shrink-0 flex-col gap-2.5 border-b border-line p-2.5 xl:h-full xl:min-h-0 xl:w-[55%] xl:border-b-0 xl:border-r">
-          <div className="h-[46vh] min-h-[260px] shrink-0 xl:h-auto xl:min-h-0 xl:flex-[65]">
-            <MapPane
-              geometry={route.geometry}
-              profile={profile}
-              milestones={milestones}
-              activeKm={activeKm}
-              activeDay={activeDay}
-              layer={layer}
-              onLayerChange={setLayer}
-              activeEle={activeEle}
-              routeName={route.name}
-              distanceKm={route.intensity.distanceKm}
-            />
-          </div>
-          <div className="h-[26vh] min-h-[190px] shrink-0 xl:h-auto xl:min-h-0 xl:flex-[35]">
-            <ProfilePane
-              profile={profile}
-              milestones={milestones}
-              activeKm={activeKm}
-              activeDay={activeDay}
-              dayRanges={dayRanges}
-              quality={route.geometry.profileQuality}
-              distanceKm={route.intensity.distanceKm}
-              trackLengthKm={route.geometry.lengthKm}
-              onHover={setActiveKm}
-            />
-          </div>
-        </div>
-
-        {/* 右栏：决策内容，独立滚动 */}
-        {/*
-            右栏：内部滚动**只在 xl**。
-            移动端交给整页滚动 —— 否则又变成"上面的固定、下面的在小框里滚"。
-          */}
-        <div className="xl:min-h-0 xl:flex-1 xl:overflow-y-auto">
-          {/*
-            吸顶索引。
-
-            右栏改版后仍然有十块内容（2200px 左右），"想单独看装备"还是要滚。
-            这条索引把十块折成一行可点的 chip，并随滚动高亮当前所在区块 ——
-            它是"这一栏有多长"的地图，而不是又一个装饰条。
-            只列真实存在的块：没有实景照片的线不出现「实景」。
-          */}
-          <PaneIndex items={paneItems} />
-
-          <div className="space-y-2.5 p-3">
-            {riskSlot}
-            {kpiSlot}
-            <SeasonCard route={route} locale={locale} />
-
-            {/*
-              长距离路线的单位提醒。
-
-              用「天」当规划单位，对 20 天以内的线是对的；但 Via Alpina 是 116–150 天、
-              GR10 是 45–60 天 —— 这类线几乎没人一次走完，都是分段走。
-              界面上的「推荐耗时」「出发日窗口」全部按全程算，不说清楚会让人
-              误以为这站不切实际（或者真的想请三个月假）。
-            */}
+      <section
+        className={styles.hero}
+        data-shade={cover?.shade}
+        style={{
+          "--desktop": `url("${cover?.desktop ?? `/cards/${route.id}.webp`}")`,
+          "--mobile": cover ? `url("${cover.mobile}")` : "var(--desktop)",
+          "--focus-x": `${cover?.x ?? 50}%`,
+          "--focus-y": `${cover?.y ?? 42}%`,
+        } as CSSProperties}
+      >
+        <div>{mac ? t("macLocation") : route.location.province}</div>
+        <h1>{title}</h1>
+        {!suspended && <p>{alias || (mac ? t("macEndpoints") : endpoints)}</p>}
+          {!suspended && (
+            <dl className={styles.stats}>
+              {[
+                [t("distance"), km(distanceKm)],
+                [t("estimate"), days(daysMin, daysMax, locale)],
+                [t("climb"), metres(totalAscentM)],
+              ].map(([label, value]) => (
+                <div key={label}>
+                  <dt>{label}</dt>
+                  <dd>{value.split(" ")[0]} <small>{value.split(" ").slice(1).join(" ")}</small></dd>
+                </div>
+              ))}
+            </dl>
+          )}
+      </section>
+      <main className={styles.layout} data-suspended={!!suspended}>
+        {!suspended && <div className={styles.left}>{wide && terrain}</div>}
+        <div className={styles.right}>
+          {!suspended && (
+            <button id="edit-trip" className={styles.date} onClick={() => setModal("plan")}>
+              <CalendarIcon className="size-5" />
+              <strong>{dateRange}</strong>
+              {(startISO || span > 0) && <b>{days(coveredDays, coveredDays, locale)}</b>}
+              <span>{startISO ? t("edit") : t("judge")} <ChevronRightIcon className="size-4 rotate-90" /></span>
+            </button>
+          )}
+          {!noticeOnly && riskSlot}
+          {mac && <TrailNotice locale={locale} dated={!!startISO} />}
+          {noticeOnly && riskSlot}
+          <nav id="route-tabs" className={styles.tabs} aria-label={t("itinerary")}>
+            {tabs.map((tab) => (
+              <button key={tab} aria-pressed={tab === current} aria-controls={`panel-${tab}`} onClick={() => setPanel(tab)}>
+                {t(tab)}
+              </button>
+            ))}
+          </nav>
+          {!suspended && <div id="panel-review" hidden={current !== "review"} className={styles.panel}>
+            <TripReview key={query} route={route} title={title}
+              peak={route.geometry.profileMaxAltM}
+              open={tab => {
+                setPanel(tab);
+                document.getElementById("route-tabs")?.scrollIntoView();
+              }} />
+          </div>}
+          {!suspended && <div id="panel-stages" hidden={current !== "stages"} className={styles.panel}>
+            {mac ? <StageGuide active={activeDay} select={selectDay} locale={locale} span={span || (startISO ? coveredDays : 0)} onCheck={() => setModal("check")} /> : (
+              <section
+                id="sec-days"
+                className="scroll-mt-12 rounded-lg border border-line bg-card p-3.5 shadow-card"
+              >
+                <SectionHead
+                  icon="route"
+                  title={route.exampleItinerary ? t("exampleTitle") : t("daysTitle")}
+                  meta={route.altitudeProfile.length && partialDays(route)
+                    ? t("partialLabel")
+                    : activeDay === null && dayRanges.length ? t("daysMeta") : undefined}
+                  action={
+                    activeDay !== null ? (
+                      <button
+                        type="button"
+                        onClick={() => setActiveDay(null)}
+                        className="text-ann text-brand hover:underline"
+                      >
+                        {t("clearHighlight")}
+                      </button>
+                    ) : undefined
+                  }
+                />
+                <DayItinerary
+                  days={route.altitudeProfile}
+                  camps={route.logistics.camps}
+                  exampleItinerary={route.exampleItinerary}
+                  routeMaxAlt={route.intensity.maxAltitudeM}
+                  activeDay={activeDay}
+                  onSelect={selectDay}
+                  profile={profile}
+                  dayRanges={dayRanges}
+                />
+              </section>
+            )}
             {route.intensity.daysMin !== null && route.intensity.daysMin >= 20 && (
               <p className="rounded-lg border border-line bg-card/60 px-3 py-2 text-aux text-ink-faint shadow-card">
                 <b className="font-medium text-ink-soft">{t("longRouteLabel")}</b>
@@ -438,84 +457,44 @@ export function Workspace({
                 {t("longRouteC")}
               </p>
             )}
-
-            {/* 实景：放在数字之后、行程之前。
-                做计划的人先看数字（多远、多高、几天），紧接着想确认
-                「这条线到底长什么样」——风景是决定去不去的直接依据，
-                但不能盖过准入判定，所以不在整栏最顶上。 */}
-            <PhotoStrip photos={route.photos} />
-
-            {/* §3.1 每天走多少 */}
-            <section
-              id="sec-days"
-              className="scroll-mt-12 rounded-lg border border-line bg-card p-3.5 shadow-card"
-            >
-              <SectionHead
-                icon="route"
-                title={t("daysTitle")}
-                meta={activeDay === null ? t("daysMeta") : undefined}
-                action={
-                  activeDay !== null ? (
-                    <button
-                      type="button"
-                      onClick={() => setActiveDay(null)}
-                      className="text-ann text-brand hover:underline"
-                    >
-                      {t("clearHighlight")}
-                    </button>
-                  ) : undefined
-                }
-              />
-              <DayItinerary
-                days={route.altitudeProfile}
-                camps={route.logistics.camps}
-                routeMaxAlt={route.intensity.maxAltitudeM}
-                activeDay={activeDay}
-                onSelect={selectDay}
-                profile={profile}
-                dayRanges={dayRanges}
-              />
-            </section>
-
-            {/* §3.5 那几天天气 */}
-            <section
-              id="sec-weather"
-              className="scroll-mt-12 rounded-lg border border-line bg-card p-3.5 shadow-card"
-            >
-              <SectionHead
-                icon="weather"
-                title={t("weatherTitle")}
-                meta={
-                  weather
-                    ? t("weatherPoint", { label: weatherLabel })
-                    : weatherHasCoord
-                      ? t("weatherUnavailable")
-                      : t("weatherNoCoord")
-                }
-              />
-              {weather ? (
-                <WeatherPanel
-                  route={route}
-                  days={weather.days}
-                  refAltM={weather.demElevation}
-                  refLabel={weatherLabel}
-                  source={weather.source}
-                  tripStartISO={startISO}
+            <details className={styles.fold}>
+              <summary>{t("more")}</summary>
+              {kpiSlot}
+            </details>
+            <details className={styles.fold}>
+              <summary>{t("seasonal")}</summary>
+              <SeasonCard route={route} locale={locale} />
+              <section
+                id="sec-weather"
+                className="scroll-mt-12 rounded-lg border border-line bg-card p-3.5 shadow-card"
+              >
+                <SectionHead
+                  icon="weather"
+                  title={t("weatherTitle")}
+                  meta={
+                    weather
+                      ? t("weatherPoint", { label: weatherLabel })
+                      : weatherHasCoord
+                        ? t("weatherUnavailable")
+                        : t("weatherNoCoord")
+                  }
                 />
-              ) : (
-                <p className="rounded-lg border border-dashed border-line bg-paper px-3 py-2.5 text-body text-ink-faint">
-                  {weatherHasCoord ? t("weatherError") : t("weatherNoCoordBody")}
-                </p>
-              )}
-            </section>
-
-            {/* §3.4 要办什么手续 */}
-            {policySlot}
-
-            {/* §3.7 怎么去·住哪 */}
-            <AccessCard route={route} locale={locale} />
-
-            {/* §3.6 要带什么 */}
+                {weather ? (
+                  <WeatherPanel
+                    route={route}
+                    days={weather.days}
+                    refAltM={weather.demElevation}
+                    refLabel={weatherLabel}
+                    source={weather.source}
+                    tripStartISO={startISO}
+                  />
+                ) : (
+                  <p className="rounded-lg border border-dashed border-line bg-paper px-3 py-2.5 text-body text-ink-faint">
+                    {weatherHasCoord ? t("weatherError") : t("weatherNoCoordBody")}
+                  </p>
+                )}
+              </section>
+            </details>
             <section
               id="sec-gear"
               className="scroll-mt-12 rounded-lg border border-line bg-card p-3.5 shadow-card"
@@ -535,250 +514,65 @@ export function Workspace({
                 items={route.experience.gearEssential}
               />
             </section>
-
-            {/*
-              实测 —— **必须**排在有出处的硬情报之后。
-              若提到「要办什么手续」上面，读者会先读到"我 10 月 15 号进去了"、
-              后读到"这条线当前禁止进入"；顺序反过来，结论就反过来了。
-            */}
+            <PhotoStrip photos={route.photos} mobileCover={cover?.mobile} />
             {communitySlot}
-
-            {/* §3.7 这些信息可靠吗（默认收起） */}
+          </div>}
+          <div id="panel-policy" hidden={current !== "policy"} className={styles.panel}>
+            {policySlot}
+            {suspended && communitySlot}
+          </div>
+          {!suspended && <div id="panel-supply" hidden={current !== "supply"} className={styles.panel}>
+            <Supply route={route} locale={locale} />
+            <AccessCard route={route} locale={locale} />
+          </div>}
+          <div id="panel-sources" hidden={current !== "sources"} className={styles.panel}>
+            <p>{t("verified", { date: route.provenance.lastVerifiedAt.replaceAll("-", ".") })}</p>
+            {mac && <StageChecklist locale={locale} />}
+            {photo && <button onClick={() => setModal("photos")}>{t(cover?.regional ? "regionCredit" : "photoCredit")} · {photo.author ?? photo.license}</button>}
             {sourcesSlot}
           </div>
+          <SiteFooter variant="bar" />
         </div>
+      </main>
+      <div className={styles.dock}>
+        {!suspended && <button className={styles.primary} onClick={() => setModal("terrain")}><MapIcon className="size-5" />{t("terrain")}</button>}
+        <button onClick={() => setModal("actions")}><DownloadIcon className="size-4" />{t("actions")}</button>
       </div>
 
-      {/*
-        常驻底栏，**不放在右栏的滚动内容里**。
-        用户最可能截图分享的就是这一页 —— 页脚要是跟着右栏滚走了，
-        截图里就永远看不到域名和来源署名，而那正是最该出现的场合。
-      */}
-      <SiteFooter variant="bar" />
-    </div>
-  );
-}
-
-/* ────────────────────  吸顶索引  ──────────────────── */
-
-/**
- * 右栏的区块清单。id 与各区块上的 `id` / `scroll-mt-12` 一一对应。
- * 顺序 = 阅读顺序：先"能不能去"，最后才是"这些信息可靠吗"。
- * 标签存的是文案键，渲染时才按当前语言取。
- */
-const PANE_ITEMS: { id: string; labelKey: string }[] = [
-  { id: "sec-verdict", labelKey: "pane.verdict" },
-  { id: "sec-stats", labelKey: "pane.stats" },
-  { id: "sec-season", labelKey: "pane.season" },
-  { id: "sec-photos", labelKey: "pane.photos" },
-  { id: "sec-days", labelKey: "pane.days" },
-  { id: "sec-weather", labelKey: "pane.weather" },
-  { id: "sec-permit", labelKey: "pane.permit" },
-  { id: "sec-access", labelKey: "pane.access" },
-  { id: "sec-gear", labelKey: "pane.gear" },
-  { id: "sec-community", labelKey: "pane.community" },
-  { id: "sec-sources", labelKey: "pane.sources" },
-];
-
-/**
- * 吸顶索引
- * ========
- *
- * 两个细节值得说明：
- *
- * ① **高亮用 IntersectionObserver 而不是滚动监听算 offsetTop**。
- *    右栏在 xl 是内部滚动容器、在移动端是整页滚动，两种滚动方式都成立；
- *    监听 scroll 再比位置既要在两种容器间切换，又每帧触发一次 layout。
- *
- * ② **跳转用 scrollIntoView**。它会滚最近的滚动祖先 —— 正好就是我们想要的行为
- *    （xl 滚右栏、移动端滚整页），不需要知道当前是哪一种。
- *    `scroll-mt-12` 是给吸顶条自己留的高度，否则跳过去标题会被压住。
- */
-/**
- * 从某个元素往上找真正滚动的那一层。
- * xl 上是右栏自己滚（`xl:overflow-y-auto`），移动端是整页滚（文档），
- * 所以要按实际计算出来的 overflow 找，而不是写死某一个容器。
- */
-function findScrollParent(from: HTMLElement | null): HTMLElement | null {
-  let el = from?.parentElement ?? null;
-  while (el && el !== document.body) {
-    const oy = getComputedStyle(el).overflowY;
-    if ((oy === "auto" || oy === "scroll") && el.scrollHeight > el.clientHeight + 1) return el;
-    el = el.parentElement;
-  }
-  return null;
-}
-
-function PaneIndex({ items }: { items: { id: string; label: string }[] }) {
-  const t = useCopy(COPY);
-  const [active, setActive] = useState<string | null>(null);
-  const stickyRef = useRef<HTMLDivElement | null>(null);
-  const navRef = useRef<HTMLElement | null>(null);
-  const itemsKey = items.map((it) => it.id).join(",");
-  /*
-    点击后的一小段"锁定"。
-    滚到底时最后两三块的顶边永远越不过读数线（没有更多内容可滚了），
-    按几何只能算出一块 —— 点「装备」会亮成「交通」。所以点击后锁住用户点的那块，
-    等平滑滚动结束再放开；期间用户手动滚动会立刻解锁（见 update）。
-  */
-  const lockRef = useRef<{ id: string; until: number } | null>(null);
-
-  /*
-    高亮为什么不用 IntersectionObserver 了
-    --------------------------------------
-    用 IO 时 root 默认是视口，而右栏在 xl 是内部滚动容器：吸顶条（34px）和容器顶部
-    都落在视口上沿那一小段里，于是「关键数字」会在滚动后仍被判为压线，而点「季节」
-    跳过去时第一个命中的还是上一块 —— 点季节高亮数字，就是这个问题。
-
-    现在直接按"区块顶边是否越过读数线"算：读数线 = 容器视口顶部 + 吸顶条高度 + 4px。
-    取最后一个越过这条线的区块，正好是"当前正在读的那一块"，跳转后也必然命中目标。
-  */
-  useEffect(() => {
-    if (items.length === 0) return;
-    const stickyEl = stickyRef.current;
-    const container = findScrollParent(navRef.current);
-
-    const readLine = () => {
-      const stickyH = stickyEl?.offsetHeight ?? 0;
-      const top = container ? container.getBoundingClientRect().top : 0;
-      return top + stickyH + 4;
-    };
-
-    let frame = 0;
-    const update = () => {
-      frame = 0;
-      const lock = lockRef.current;
-      if (lock) {
-        if (Date.now() < lock.until) {
-          setActive((prev) => (prev === lock.id ? prev : lock.id));
-          return;
-        }
-        lockRef.current = null;
-      }
-
-      const y = readLine();
-      let current = items[0].id;
-      for (const it of items) {
-        const el = document.getElementById(it.id);
-        if (!el) continue;
-        // 允许 1px 误差：小数像素、边框舍入都会让"刚好对齐"变成 0.5 之差
-        if (el.getBoundingClientRect().top - 1 <= y) current = it.id;
-      }
-
-      // 滚到底时最后几块的顶边永远越不过读数线，按"最靠下且还看得见"取，
-      // 否则停在底部高亮会一直卡在倒数第三块上。
-      const atBottom = container
-        ? container.scrollTop + container.clientHeight >= container.scrollHeight - 2
-        : window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
-      if (atBottom) {
-        const bottomEdge = container
-          ? container.getBoundingClientRect().bottom
-          : window.innerHeight;
-        for (const it of items) {
-          const el = document.getElementById(it.id);
-          if (!el) continue;
-          if (el.getBoundingClientRect().top < bottomEdge - 24) current = it.id;
-        }
-      }
-
-      setActive((prev) => (prev === current ? prev : current));
-    };
-    const schedule = () => {
-      // 平滑滚动是程序触发的，不该打断点击锁定；手动滚动（滚轮/触摸）才解锁
-      if (frame === 0) frame = requestAnimationFrame(update);
-    };
-
-    update();
-    const target: HTMLElement | Window = container ?? window;
-    target.addEventListener("scroll", schedule, { passive: true });
-    window.addEventListener("resize", schedule);
-    return () => {
-      target.removeEventListener("scroll", schedule);
-      window.removeEventListener("resize", schedule);
-      if (frame !== 0) cancelAnimationFrame(frame);
-    };
-  }, [itemsKey, items]);
-
-  /*
-    跳转为什么要自己算 scrollTop
-    ----------------------------
-    `scrollIntoView` 只保证区块顶边到"滚动容器上沿"，但上沿被吸顶条压着 34px，
-    于是每次跳过去都少一截（标题被盖住、还露出上一块的尾巴）。
-    这里显式把区块顶边挪到"吸顶条下沿 + 4px"，xl 滚右栏、移动端滚整页，都准。
-  */
-  const jumpTo = (id: string) => {
-    const el = document.getElementById(id);
-    if (!el) return;
-    const stickyH = stickyRef.current?.offsetHeight ?? 0;
-    const container = findScrollParent(navRef.current);
-    lockRef.current = { id, until: Date.now() + 900 };
-    setActive(id);
-    if (container) {
-      const delta = el.getBoundingClientRect().top - container.getBoundingClientRect().top - stickyH - 4;
-      container.scrollTo({ top: container.scrollTop + delta, behavior: "smooth" });
-    } else {
-      const delta = el.getBoundingClientRect().top - stickyH - 4;
-      window.scrollTo({ top: window.scrollY + delta, behavior: "smooth" });
-    }
-  };
-
-  /*
-    英文标签比中文长（汉字一两个字符，英文一个词），648px 的右栏放不下 11 个 chip。
-    所以这里允许横向滚动，并在**真的滚得动**时才画右侧渐隐 + 一个箭头 ——
-    否则用户会以为「来源」那一块不存在。中文版宽度够，不出现这个提示。
-  */
-  const [overflowing, setOverflowing] = useState(false);
-
-  useEffect(() => {
-    const el = navRef.current;
-    if (!el) return;
-    const check = () => setOverflowing(el.scrollWidth - el.clientWidth > 2);
-    check();
-    const ro = new ResizeObserver(check);
-    ro.observe(el);
-    el.addEventListener("scroll", check, { passive: true });
-    return () => {
-      ro.disconnect();
-      el.removeEventListener("scroll", check);
-    };
-  }, [items]);
-
-  return (
-    <div ref={stickyRef} className="glass-surface sticky top-0 z-10 border-b border-line/80 px-3 py-2">
-      <div className="relative">
-      <nav
-        ref={navRef}
-        aria-label={t("paneIndexAria")}
-        className="flex gap-1 overflow-x-auto pr-7 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-      >
-        {items.map((it) => {
-          const on = active === it.id;
-          return (
-            <button
-              key={it.id}
-              type="button"
-              onClick={() => jumpTo(it.id)}
-              aria-current={on ? "true" : undefined}
-              className={`shrink-0 cursor-pointer rounded-full px-2.5 py-1 text-ann font-medium transition-all duration-200 ${
-                on
-                  ? "bg-obsidian text-card shadow-card"
-                  : "text-ink-faint hover:bg-card hover:text-ink"
-              }`}
-            >
-              {it.label}
-            </button>
-          );
-        })}
-      </nav>
-      {overflowing && (
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-y-0 right-0 flex w-10 items-center justify-end bg-gradient-to-l from-paper to-transparent pr-1 text-ink-faint"
-        >
-          <ChevronRightIcon className="size-3.5" />
+      <dialog className={styles.modal} ref={dialog} aria-labelledby="modal-title" onClose={() => setModal(null)}>
+        <div className={styles.modalTitle}>
+          <h2 id="modal-title">{modal && t(modal)}</h2>
+          <button aria-label={t("close")} onClick={() => dialog.current?.close()}><CloseIcon className="size-5" /></button>
         </div>
-      )}
-      </div>
+        {modal === "terrain" && !wide && terrain}
+        {modal === "check" && mac && <StageChecklist locale={locale} />}
+        {modal === "photos" && photo && (
+          <>
+            <a href={photo.pageUrl} target="_blank" rel="noopener noreferrer">{t(cover?.regional ? "regionCredit" : "photoCredit")} · {photo.author ?? photo.title}</a>
+            {" · "}{photo.licenseUrl ? <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer">{photo.license}</a> : photo.license}
+            {cover && <p>{photo.title} · {t("crop")}</p>}
+            <PhotoStrip photos={route.photos} mobileCover={cover?.mobile} />
+          </>
+        )}
+        {modal === "plan" && (
+          <form className={styles.controls} method="get" action={href(`/route/${route.id}`)}>
+            <label>{t("startDate")}<input type="date" name="start" required defaultValue={startISO ?? ""} /></label>
+            <label>{t("duration")}<input type="number" min="1" max={MAX_TRIP_DAYS} name="span" required defaultValue={span || Math.min(coveredDays, MAX_TRIP_DAYS)} /></label>
+            <button type="submit" className={styles.primary}>{t("judge")}</button>
+            {startISO && <a href={href(`/route/${route.id}`)}>{t("clearStart")}</a>}
+          </form>
+        )}
+        {modal === "actions" && (
+          <div className={styles.controls}>
+            {startISO && <b>{dateRange} · {days(coveredDays, coveredDays, locale)}</b>}
+            {mac && <StageChecklist locale={locale} />}
+            {allowGpx ? (
+              <a className={styles.primary} href={`/api/routes/${route.id}/gpx${query}${query ? "&" : "?"}lang=${locale}`}><DownloadIcon className="size-4" />{t("exportGpx")}</a>
+            ) : <p>{t(!startISO && !suspended && route.permit.status !== "forbidden" && needsGpxDates(route) ? "dateForGpx" : "noGpx")}</p>}
+            <Link href={href(`/print/${route.id}${query}`)}><PrinterIcon className="size-4" />{t("printPdf")}</Link>
+          </div>
+        )}
+      </dialog>
     </div>
   );
 }

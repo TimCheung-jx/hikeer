@@ -1,6 +1,6 @@
 {
   "id": "milford-track",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "山屋",
@@ -105,7 +105,9 @@
     "windows.0.reason": "非 Great Walks 季：hut 不作为 Great Walk 运营，桥梁拆除、无 ranger、设施缩减；需冰镐、冰爪、雪崩三件套与 PLB，且需自行承担救援风险。",
     "windows.0.scope": "全线",
     "windows.1.reason": "雪崩风险可延续至 12 月；DOC 可能在危险路段安排付费直升机飞越。",
-    "windows.1.scope": "McKinnon Pass 及雪崩路段"
+    "windows.1.scope": "McKinnon Pass 及雪崩路段",
+    "provenance.sources.9.type": "景区/管理方",
+    "logistics.resupplyPoints": "出发前备齐全程正餐、零食和应急余粮。沿线不要依赖购物补给。"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -211,6 +213,8 @@
     "windows.0.reason": "Outside the Great Walks season: huts are not run as Great Walks, bridges are removed, there is no ranger and facilities are reduced; you need an ice axe, crampons, avalanche gear and a PLB, and you take on the rescue risk yourself.",
     "windows.0.scope": "Whole route",
     "windows.1.reason": "Avalanche risk can last into December; DOC may arrange paid helicopter flights over hazardous sections.",
-    "windows.1.scope": "McKinnon Pass and the avalanche sections"
+    "windows.1.scope": "McKinnon Pass and the avalanche sections",
+    "provenance.sources.9.type": "Site / managing authority",
+    "logistics.resupplyPoints": "Pack all meals, snacks and extra food before setting out. Do not rely on buying food on the track."
   }
 }

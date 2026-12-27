@@ -55,6 +55,7 @@ const COPY = copy({
     tagNetLoss: "净降 {n}m",
     tagNetTitle: "与前一晚营地相比的净海拔变化",
 
+    endAt: "到 ",
     nightAt: "宿 ",
 
     metricDistance: "里程",
@@ -93,6 +94,7 @@ const COPY = copy({
     tagNetLoss: "Net loss {n} m",
     tagNetTitle: "Net elevation change from the previous night's camp",
 
+    endAt: "To ",
     nightAt: "Sleeping at ",
 
     metricDistance: "Distance",
@@ -126,6 +128,7 @@ function missingFields(d: AltitudeDay): string[] {
 interface Props {
   days: AltitudeDay[];
   camps: Camp[];
+  exampleItinerary?: boolean;
   /** 全线最高海拔，用于识别"垭口日" */
   routeMaxAlt: number | null;
   activeDay: number | null;
@@ -181,21 +184,10 @@ function sparkPaths(
   return { line, area };
 }
 
-/**
- * 把营地水源说明压成一个短标签。
- *
- * 取第一个逗号 / 句号 / 括号前的短句（「无可靠水源，需自带」→「无可靠水源」），
- * 仍超长就截断加省略号。原则：标签本身要能回答「能不能在这里补水」，
- * 而不是只标一个「水源」再让用户去猜。
- */
-function waterChip(text: string): string {
-  const head = text.split(/[，,。；;（(：:]/)[0]?.trim() || text;
-  return head.length > 12 ? `${head.slice(0, 12)}…` : head;
-}
-
 export function DayItinerary({
   days,
   camps,
+  exampleItinerary,
   routeMaxAlt,
   activeDay,
   onSelect,
@@ -216,7 +208,7 @@ export function DayItinerary({
   }
 
   const campOf = (name: string | null, day: number): Camp | undefined =>
-    camps.find((c) => c.name === name) ?? camps.find((c) => c.day === day);
+    camps.find((c) => c.name === name) ?? (exampleItinerary ? undefined : camps.find((c) => c.day === day));
 
   const rangeOf = (day: number) => dayRanges?.find((r) => r.day === day);
 
@@ -243,7 +235,7 @@ export function DayItinerary({
 
       <div className="divide-y divide-line-soft">
         {days.map((d, i) => {
-          const prev = i > 0 ? days[i - 1] : null;
+          const prev = i > 0 && days[i - 1].day === d.day - 1 ? days[i - 1] : null;
           const camp = campOf(d.campName, d.day);
           const on = activeDay === d.day;
           const open = openDay === d.day;
@@ -259,15 +251,6 @@ export function DayItinerary({
             tags.push({ text: t("tagLodge"), tone: "ok", title: t("tagLodgeTitle") });
           } else if (camp?.hasLodge === false) {
             tags.push({ text: t("tagCamp"), tone: "muted", title: t("tagCampTitle") });
-          }
-          if (camp?.water) {
-            /*
-              旧版这里固定显示「水源」二字，只把原文塞进 title ——
-              手机上标题没有 hover，于是「无可靠水源，需自带」
-              「无水，需背夫携带」也会被读成「这里有水」。
-              现在直接把原文的首句压进标签，完整句子留在 title 和当日详情里。
-            */
-            tags.push({ text: waterChip(camp.water), tone: "muted", title: camp.water });
           }
           const isHighPoint = d.maxAltM !== null && routeMaxAlt !== null && d.maxAltM >= routeMaxAlt;
           if (isHighPoint) {
@@ -364,7 +347,7 @@ export function DayItinerary({
                     </span>
                     {d.campName && (
                       <span className="min-w-0 truncate font-sans text-ann text-ink-faint">
-                        {t("nightAt")}
+                        {t(exampleItinerary ? "endAt" : "nightAt")}
                         <b className="font-medium text-ink-soft">{d.campName}</b>
                         {d.campAltM !== null && (
                           <span className="ml-1 font-mono tabular-nums">
@@ -374,6 +357,12 @@ export function DayItinerary({
                       </span>
                     )}
                   </div>
+                  {/* 处理条件常在括号或逗号后面，水源说明必须完整展示。 */}
+                  {camp?.water && (
+                    <p className="mt-1 text-left text-aux text-ink-soft">
+                      {t("metricCampWater")} · {camp.water}
+                    </p>
+                  )}
                   {tags.length > 0 && (
                     <div className="mt-0.5 flex flex-wrap items-center gap-1">
                       {tags.map((tag) => (
@@ -435,7 +424,7 @@ export function DayItinerary({
                           : `${netM > 0 ? "+" : "−"}${fmt(Math.abs(netM))} m`
                       }
                     />
-                    <Metric emptyLabel={t("unverified")} label={t("metricCampWater")} value={camp?.water ?? null} />
+                    {!camp?.water && <Metric emptyLabel={t("unverified")} label={t("metricCampWater")} value={null} />}
                     <Metric emptyLabel={t("unverified")} label={t("metricCampCondition")} value={camp?.condition ?? null} />
                     <Metric
                       emptyLabel={t("unverified")}

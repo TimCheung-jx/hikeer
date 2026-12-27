@@ -762,7 +762,7 @@
       }
     ],
     "resupplyPoints": "沿线无商店，只有山屋小卖部（有限食品与燃气）；Landmannalaugar 与 Þórsmörk 有少量补给。必须自带全部食物。",
-    "waterSources": "溪流与湖泊水可直接饮用（冰岛惯例），仍建议过滤；山屋有自来水。",
+    "waterSources": "请提前确认山屋饮用水供应。清澈的溪流和湖水也可能含致病微生物。不要直接饮用未经处理的天然水，遵守当地水质警示。",
     "lightPackPossible": true
   },
   "safety": {
@@ -867,6 +867,14 @@
         "type": "官方公告",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Water treatment when hiking, camping or traveling",
+        "url": "https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html",
+        "site": "CDC",
+        "type": "官方公告",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "FÍ 官方步道页同时给出两个数字：结构化字段写 Distance 54 km、Estimated walking time 4 days，正文写『55-kilometer』。本次取 54 km（结构化字段），并在 trail.summary 里保留 4 天口径。daysMin=4 对应官方 4 天经典分段（12/12/16/15 km），daysMax=6 覆盖慢速队伍与加走 Fimmvörðuháls 前的缓冲——FÍ 官方 FAQ 另称多数徒步者在步道上住 5 晚（即 5–6 天），两者并不矛盾，已在 season.note 与 intensity 说明。用户 brief 的『约 55 km、4 天』与官方一致。爬升官方未给，留 null。",

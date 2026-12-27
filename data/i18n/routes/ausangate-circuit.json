@@ -1,6 +1,6 @@
 {
   "id": "ausangate-circuit",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "客栈/民宿",
@@ -38,7 +38,7 @@
     "experience.suitableFor.1": "想 5 天看彩虹山与冰川湖的人",
     "experience.suitableFor.2": "可接受社区营地与简易旅馆者",
     "geometry.attribution": "轨迹 © OpenStreetMap contributors（ODbL 1.0）",
-    "geometry.note": "轨迹来自外部下载文件 ausangate-circuit.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 63.5 km，抽稀到 392 点绘制；高程取自Copernicus/SRTM DEM。",
+    "geometry.note": "ausangate-circuit.gpx 原文件共 3 段，保留各段首尾，图示共 398 点。分段之间不推算路径。高程沿用原 DEM 采样。",
     "geometry.terrain.source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）",
     "geometry.waypoints.1.note": "OSM 名称：Campamento Upis",
     "geometry.waypoints.2.note": "OSM 名称：Laguna Pucacocha",
@@ -115,7 +115,8 @@
     "windows.0.reason": "雨季高峰：彩虹山与垭口常被云雾/积雪覆盖，河谷涨水，商业团减班。",
     "windows.0.scope": "全线",
     "windows.1.reason": "旱季旺季，Vinicunca 彩虹山日均数千游客，Pacchanta 温泉与营地拥挤。",
-    "windows.1.scope": "Vinicunca 与 Pacchanta"
+    "windows.1.scope": "Vinicunca 与 Pacchanta",
+    "provenance.sources.8.type": "商业俱乐部"
   },
   "en": {
     "access.lodging.0.at": "Finish",
@@ -154,7 +155,7 @@
     "experience.suitableFor.1": "People who want Rainbow Mountain and glacial lakes in 5 days",
     "experience.suitableFor.2": "Those comfortable with community campsites and basic lodgings",
     "geometry.attribution": "Track © OpenStreetMap contributors (ODbL 1.0)",
-    "geometry.note": "Track taken from an external download, ausangate-circuit.gpx (official/open-data channel), not assembled from OSM relations. The file totals 63.5 km and was thinned to 392 points for drawing; elevation from Copernicus/SRTM DEM.",
+    "geometry.note": "ausangate-circuit.gpx has 3 source segments. The 398 mapped points retain each segment’s endpoints. No route is inferred between segments. Existing DEM samples are retained.",
     "geometry.terrain.source": "SRTM 30m (opentopodata.org) (terrain elevation, excluding vegetation and buildings)",
     "geometry.waypoints.1.note": "OSM name: Campamento Upis",
     "geometry.waypoints.2.note": "OSM name: Laguna Pucacocha",
@@ -231,6 +232,7 @@
     "windows.0.reason": "Peak rainy season: Rainbow Mountain and the passes are often covered in cloud or snow, rivers rise and commercial groups run fewer departures.",
     "windows.0.scope": "Whole route",
     "windows.1.reason": "Dry-season peak: Vinicunca (Rainbow Mountain) draws thousands of visitors a day, and the Pacchanta hot springs and campsites are crowded.",
-    "windows.1.scope": "Vinicunca and Pacchanta"
+    "windows.1.scope": "Vinicunca and Pacchanta",
+    "provenance.sources.8.type": "Commercial operator"
   }
 }

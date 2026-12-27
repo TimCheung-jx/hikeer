@@ -1,6 +1,6 @@
 {
   "id": "yakushima-arakawa",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "山屋",
@@ -36,7 +36,7 @@
     "experience.suitableFor.0": "日帰り長時間歩行に慣れた人",
     "experience.suitableFor.1": "世界遺産の森を歩きたい人",
     "geometry.attribution": "轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © SRTM 30m（opentopodata.org）",
-    "geometry.note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "geometry.note": "仅标荒川登山口与高塚小屋，未记录绳文杉观景台及往返步道。",
     "geometry.terrain.source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）",
     "geometry.waypoints.0.name": "荒川登山口",
     "geometry.waypoints.0.note": "OSM 名称：Arakawa Trail Start",
@@ -119,7 +119,10 @@
     "windows.1.reason": "冬季は積雪・凍結で登山道が危険。公式は「積雪時は登山不向き」と明記し、バスも運休する。",
     "windows.1.scope": "縄文杉ルート全体",
     "windows.2.reason": "台風・大雨で町道荒川線が通行止めになる。2026年9月にも規制され、9月16日に解除された。",
-    "windows.2.scope": "町道荒川線"
+    "windows.2.scope": "町道荒川線",
+    "provenance.sources.9.type": "景区/管理方",
+    "safety.nearestHospital": "区域医疗参考：屋久岛德洲会医院。请由当地急救人员确认接诊和转运。",
+    "provenance.sources.10.type": "景区/管理方"
   },
   "en": {
     "access.lodging.0.at": "End",
@@ -156,7 +159,7 @@
     "experience.suitableFor.0": "People used to long day hikes",
     "experience.suitableFor.1": "People who want to walk the World Heritage forest",
     "geometry.attribution": "Tracks and waypoints © OpenStreetMap contributors (ODbL); terrain elevation © SRTM 30m (opentopodata.org)",
-    "geometry.note": "Collected in a batch survey; relations are mostly segmented or unnamed — joined by way name first, then fell back to illustrative points",
+    "geometry.note": "Arakawa trailhead and Takatsuka hut only. The Jomon Sugi viewing deck and return trail are not mapped.",
     "geometry.terrain.source": "SRTM 30m (opentopodata.org) (terrain elevation; excludes vegetation and buildings)",
     "geometry.waypoints.0.name": "Arakawa Trailhead",
     "geometry.waypoints.0.note": "OSM name: Arakawa Trail Start",
@@ -239,6 +242,9 @@
     "windows.1.reason": "In winter, snow and ice make the trail dangerous. The official guidance states it is ‘unsuitable for climbing when there is snow cover’ and the bus is suspended.",
     "windows.1.scope": "Entire Jomon Sugi route",
     "windows.2.reason": "Typhoons and heavy rain close the town road Arakawa Line. It was also restricted in September 2026 and reopened on 16 September.",
-    "windows.2.scope": "Town road Arakawa Line"
+    "windows.2.scope": "Town road Arakawa Line",
+    "provenance.sources.9.type": "Site / managing authority",
+    "safety.nearestHospital": "Regional facility: Yakushima Tokushukai Hospital. Confirm care and transport with local emergency services.",
+    "provenance.sources.10.type": "Site / managing authority"
   }
 }

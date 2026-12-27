@@ -1,6 +1,6 @@
 {
   "id": "inca-trail",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "营地",
@@ -74,10 +74,16 @@
     "provenance.sources.7.type": "景区/管理方",
     "provenance.sources.8.type": "商业俱乐部",
     "provenance.sources.9.type": "商业俱乐部",
-    "safety.rescueNote": "最高约4,215米，建议提前1—2天适应；2月为年度维护关闭；须随授权旅行社与官方向导行动。",
+    "safety.rescueNote": "最高约4,215米，建议提前1—2天适应；2月为年度维护关闭；须随授权旅行社与官方向导行动。不适时立即告知向导，由向导评估撤离。具体下撤点待核实。",
     "season.note": "旱季5—10月最佳，6—8月天空最清但人最多；4月与11月为肩季；11—3月为雨季，1—2月雨最多；2月全线年度维护关闭。",
     "trail.summary": "沿安第斯古道翻越两座垭口，经太阳门进入马丘比丘的经典4日线。",
-    "trail.type": "穿越"
+    "trail.type": "穿越",
+    "provenance.sources.11.type": "商业俱乐部",
+    "provenance.sources.12.type": "攻略集合站",
+    "provenance.sources.13.type": "商业俱乐部",
+    "logistics.waterSources": "经典四日团部分运营商在餐时提供处理过的水。首段自带饮水，提前确认补水安排。",
+    "logistics.resupplyPoints": "经典四日团可含餐，确认首末日及个人饮食需求，另备零食。",
+    "safety.signalCoverage": "大部分路段无稳定手机信号，提前确认团队应急通信方式。"
   },
   "en": {
     "access.lodging.0.at": "Finish",
@@ -152,9 +158,15 @@
     "provenance.sources.7.type": "Site / managing authority",
     "provenance.sources.8.type": "Commercial operator",
     "provenance.sources.9.type": "Commercial operator",
-    "safety.rescueNote": "The high point is about 4,215 m, so acclimatise for 1-2 days beforehand; the route is closed for annual maintenance in February; you must travel with an authorised agency and official guide.",
+    "safety.rescueNote": "The high point is about 4,215 m, so acclimatise for 1-2 days beforehand; the route is closed for annual maintenance in February; you must travel with an authorised agency and official guide. Report symptoms immediately to your guide for evacuation assessment. Specific exits remain unverified.",
     "season.note": "The dry season from May to October is best; June-August has the clearest skies but the most people; April and November are shoulder months; November-March is the rainy season, with the most rain in January-February; the whole route closes for annual maintenance in February.",
     "trail.summary": "The classic 4-day route over two Andean passes, entering Machu Picchu through the Sun Gate.",
-    "trail.type": "Traverse"
+    "trail.type": "Traverse",
+    "provenance.sources.11.type": "Commercial operator",
+    "provenance.sources.12.type": "Travel guide",
+    "provenance.sources.13.type": "Commercial operator",
+    "logistics.waterSources": "Some classic four-day operators supply treated water at meals. Carry water for the first stretch and confirm refills.",
+    "logistics.resupplyPoints": "Classic four-day packages may include meals. Check first and last day coverage and dietary needs. Bring snacks.",
+    "safety.signalCoverage": "Most of the trail lacks reliable mobile coverage. Confirm emergency communications with your team."
   }
 }

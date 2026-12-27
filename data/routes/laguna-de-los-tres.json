@@ -128,7 +128,7 @@
     }
   ],
   "geometry": {
-    "quality": "official_gis",
+    "quality": "osm_relation",
     "track": [
       [
         -49.321108,
@@ -2299,7 +2299,7 @@
       "relation/4485261"
     ],
     "sources": [],
-    "note": "轨迹来自外部下载文件 laguna-de-los-tres.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 21.8 km，抽稀到 400 点绘制；高程取自Copernicus/SRTM DEM。",
+    "note": "laguna-de-los-tres.gpx 来自 OpenStreetMap 开放数据，图示已抽稀，高程为沿线 DEM 采样。",
     "terrain": {
       "bbox": [
         -49.33459,

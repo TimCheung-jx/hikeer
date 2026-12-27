@@ -1,3 +1,6 @@
+"use client";
+
+import { useState } from "react";
 import Link from "next/link";
 
 import { withLocale, type Locale } from "@/i18n/config";
@@ -7,8 +10,8 @@ import { REGION_GROUPS, regionGroupLabel, type RegionGroup } from "@/lib/schema"
 import { clearHref, toggleHref, type SearchParams } from "@/lib/urls";
 
 const COPY = copy({
-  zh: { regionAria: "地区", all: "全部地区" },
-  en: { regionAria: "Region", all: "All regions" },
+  zh: { regionAria: "地区", all: "全部地区", more: "更多地区", less: "收起地区" },
+  en: { regionAria: "Region", all: "All regions", more: "More regions", less: "Show less" },
 });
 
 interface Props {
@@ -19,6 +22,7 @@ interface Props {
 
 export function RegionPills({ sp, facets, locale }: Props) {
   const t = pickCopy(locale, COPY);
+  const [expanded, setExpanded] = useState(false);
   const raw = sp.region;
   const active = new Set(raw === undefined ? [] : Array.isArray(raw) ? raw : [raw]);
   const isAll = active.size === 0;
@@ -34,6 +38,17 @@ export function RegionPills({ sp, facets, locale }: Props) {
         <Count n={facets.total} active={isAll} />
       </Link>
 
+      {REGION_GROUPS.some((r) => !active.has(r) && facets.regions[r] > 0) && (
+        <button
+          type="button"
+          aria-expanded={expanded}
+          onClick={() => setExpanded(!expanded)}
+          className="order-1 ml-auto min-h-8 px-1 text-aux font-medium text-brand sm:hidden"
+        >
+          {expanded ? t("less") : t("more")} <span aria-hidden>{expanded ? "⌃" : "⌄"}</span>
+        </button>
+      )}
+
       {REGION_GROUPS.map((r) => {
         const on = active.has(r);
         const n = facets.regions[r as RegionGroup] ?? 0;
@@ -43,7 +58,7 @@ export function RegionPills({ sp, facets, locale }: Props) {
           <Link
             key={r}
             href={withLocale(locale, toggleHref(sp, "region", r))}
-            className={pill(on)}
+            className={`${pill(on)} ${on ? "" : expanded ? "order-2 sm:order-none" : "max-sm:hidden"}`}
             aria-pressed={on}
           >
             {regionGroupLabel(r as RegionGroup, locale)}

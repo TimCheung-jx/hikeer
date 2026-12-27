@@ -59,6 +59,17 @@ export function middleware(request: NextRequest) {
     return NextResponse.next();
   }
 
+  /*
+   * 默认语言前缀是「隐性」的：`/zh` 并不是一个真实路由（真实路由是 `/` 重写后的
+   * `/zh/...`），所以直接访问 `/zh`、`/zh/route/x` 会 404。这里把它们送回
+   * 无前缀地址，而不是把 404 摆到用户面前。
+   */
+  if (pathname === `/${DEFAULT_LOCALE}` || pathname.startsWith(`/${DEFAULT_LOCALE}/`)) {
+    const url = request.nextUrl.clone();
+    url.pathname = pathname.slice(DEFAULT_LOCALE.length + 1) || "/";
+    return NextResponse.redirect(url);
+  }
+
   /* 已经带语言前缀 → 直接放行。 */
   if (PREFIXES.some((locale) => pathname === `/${locale}` || pathname.startsWith(`/${locale}/`))) {
     return NextResponse.next();

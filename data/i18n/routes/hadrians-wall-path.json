@@ -1,6 +1,6 @@
 {
   "id": "hadrians-wall-path",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "客栈/民宿",
@@ -79,7 +79,14 @@
     "safety.signalCoverage": "大部分路段有 4G，个别长城谷地较弱。",
     "season.note": "官方标注全年开放，推荐复活节至 10 月；7-8 月最挤，路面泥泞。Dykesfield–Drumburgh 与 Port Carlisle–Bowness-on-Solway 两段受潮汐影响，涨潮时需绕行公路。",
     "trail.summary": "沿着罗马帝国最北边界，从纽卡斯尔走到索尔韦湾",
-    "trail.type": "穿越"
+    "trail.type": "穿越",
+    "provenance.sources.8.type": "商业俱乐部",
+    "altitudeProfile.0.note": "Mickledore 6 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.1.note": "Mickledore 6 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.2.note": "Mickledore 6 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.3.note": "Mickledore 6 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.4.note": "Mickledore 6 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。",
+    "altitudeProfile.5.note": "Mickledore 6 天参考行程，日终点可能与住宿地不同。另核接驳、走法及住宿。"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -159,6 +166,13 @@
     "safety.signalCoverage": "4G on most of the route, weaker in some of the Wall valleys.",
     "season.note": "Officially open year-round, with Easter to October recommended; July-August is busiest and the path is muddy. The Dykesfield-Drumburgh and Port Carlisle-Bowness-on-Solway sections are affected by tides, with a road detour at high tide.",
     "trail.summary": "Follow the northernmost frontier of the Roman Empire from Newcastle to the Solway Firth",
-    "trail.type": "Traverse"
+    "trail.type": "Traverse",
+    "provenance.sources.8.type": "Commercial operator",
+    "altitudeProfile.0.note": "Mickledore 6-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.1.note": "Mickledore 6-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.2.note": "Mickledore 6-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.3.note": "Mickledore 6-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.4.note": "Mickledore 6-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation.",
+    "altitudeProfile.5.note": "Mickledore 6-day example. Walking endpoints can differ from lodging. Verify transfers, alignment and accommodation."
   }
 }

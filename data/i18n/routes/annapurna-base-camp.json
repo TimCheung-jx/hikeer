@@ -1,6 +1,6 @@
 {
   "id": "annapurna-base-camp",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "客栈/民宿",
@@ -88,10 +88,12 @@
     "provenance.sources.8.type": "官方公告",
     "provenance.sources.9.title": "Travel Updates（最新条目 Travel Advisory: Heavy Rainfall，2026-10-29）",
     "provenance.sources.9.type": "官方公告",
-    "safety.signalCoverage": "Chhomrong 以下信号断续，Bamboo 以上基本无信号。紧急电话 112。",
+    "safety.signalCoverage": "Chhomrong 以下信号断续，Bamboo 以上基本无信号。 有信号时，旅游警察 1144，警方协助 100。",
     "season.note": "NTB《Annapurna Conservation Area》官方 Best Season 原文：March-May; September-November。官方未列封闭月份。6–9 月为季风降雨（蚂蟥、滑坡风险）；12–2 月高海拔寒冷积雪，ABC 一带客栈多关闭。",
     "trail.summary": "沿 Modi Khola 峡谷上行，走到被 7,000 m 级群峰围住的安纳普尔纳大本营。",
-    "trail.type": "往返"
+    "trail.type": "往返",
+    "safety.rescueNote": "出发前与向导和保险方确认失联预案、撤离方式和救援保障。警务求助不保证直升机派遣。",
+    "provenance.sources.11.type": "官方公告"
   },
   "en": {
     "access.lodging.0.at": "Trailhead",
@@ -180,9 +182,11 @@
     "provenance.sources.8.type": "Official notice",
     "provenance.sources.9.title": "Travel Updates (latest entry: Travel Advisory: Heavy Rainfall, 2026-10-29)",
     "provenance.sources.9.type": "Official notice",
-    "safety.signalCoverage": "Signal is patchy below Chhomrong and essentially absent above Bamboo. Emergency number 112.",
+    "safety.signalCoverage": "Coverage is intermittent below Chhomrong and very limited above Bamboo. With coverage, call 1144 for Tourist Police or 100 for police assistance.",
     "season.note": "NTB's Annapurna Conservation Area page gives the official Best Season as: March-May; September-November. It lists no closed months. June–September brings monsoon rain (leeches, landslide risk); December–February is cold and snowy at altitude, when many guesthouses around ABC close.",
     "trail.summary": "Up the Modi Khola valley to Annapurna Base Camp, ringed by 7,000 m peaks.",
-    "trail.type": "Out-and-back"
+    "trail.type": "Out-and-back",
+    "safety.rescueNote": "Agree on a lost-contact plan, evacuation and rescue coverage with your guide and insurer. Police assistance does not guarantee helicopter dispatch.",
+    "provenance.sources.11.type": "Official notice"
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "sentiero-degli-dei",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "酒店",
@@ -28,8 +28,8 @@
     "experience.suitableFor.0": "一日徒步者",
     "experience.suitableFor.1": "摄影爱好者",
     "experience.suitableFor.2": "家庭（体力一般者需留足时间）",
-    "geometry.attribution": "轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © SRTM 30m（opentopodata.org）",
-    "geometry.note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "geometry.attribution": "轨迹与点位 © OpenStreetMap contributors（ODbL）；剖面高程 © Open-Meteo / Copernicus DEM",
+    "geometry.note": "Bomerano 至 Nocelle，不含下行至 Positano 的延伸段。轨迹来源为 OpenStreetMap 关系 4757514（Waymarked Trails），高程取自沿线 DEM 采样。",
     "geometry.terrain.source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）",
     "intensity.difficultyRationale": "路线沿山腰横切，起伏不大，但暴露感强、部分路段碎石与台阶多，且夏季暴晒；适合一般体力的一日徒步。官方旅游门户只确认线路连接 Agerola 与 Positano，未给出官方里程、爬升与最高点，故这些数字留空。",
     "location.area": "Agerola（Bomerano）→ Positano（Nocelle），沿 Lattari 山崖",
@@ -73,7 +73,7 @@
     "safety.escapeRoutes.0": "Nocelle 有巴士下到 Positano",
     "safety.escapeRoutes.1": "从 Colle Serra 可原路返回 Bomerano",
     "safety.escapeRoutes.2": "Positano 有渡轮，可沿海路撤离",
-    "safety.nearestHospital": "Sorrento 与 Salerno 有医院；Positano 有基层医疗点。",
+    "safety.nearestHospital": "区域医疗参考：索伦托医院急诊科。请由当地急救人员确认接诊和转运。",
     "safety.rescueNote": "山区救援由 CNSAS Campania 与消防队负责，紧急电话 112；暴露路段无护栏，注意落石与强风。",
     "safety.signalCoverage": "大部分路段有手机信号；崖壁背阴处断续。",
     "season.note": "春秋最舒适；7–8 月正午极热且无遮阴，建议清晨出发；冬季多雨，石阶湿滑。",
@@ -82,7 +82,8 @@
     "windows.0.reason": "夏季高温暴晒、沿途无补水点，午后易中暑；建议 7 点前出发并带足水。",
     "windows.0.scope": "全线",
     "windows.1.reason": "冬季降雨使石阶湿滑，部分路段泥泞；暴雨后局部塌方需绕行。",
-    "windows.1.scope": "全线"
+    "windows.1.scope": "全线",
+    "provenance.sources.8.type": "景区/管理方"
   },
   "en": {
     "access.lodging.0.at": "End",
@@ -111,8 +112,8 @@
     "experience.suitableFor.0": "Day hikers",
     "experience.suitableFor.1": "Photographers",
     "experience.suitableFor.2": "Families (allow extra time at average fitness)",
-    "geometry.attribution": "Track and waypoints © OpenStreetMap contributors (ODbL); terrain elevation © SRTM 30m (opentopodata.org)",
-    "geometry.note": "Compiled from batch research; relations are mostly segmented or unnamed, so ways were joined by name first, with schematic points as the fallback",
+    "geometry.attribution": "Track and waypoints © OpenStreetMap contributors (ODbL). Profile elevations © Open-Meteo / Copernicus DEM.",
+    "geometry.note": "Bomerano to Nocelle, excluding the descent to Positano. Track from OpenStreetMap relation 4757514 via Waymarked Trails. Heights are DEM samples.",
     "geometry.terrain.source": "SRTM 30m (opentopodata.org) (terrain elevation, no vegetation or buildings)",
     "intensity.difficultyRationale": "The route traverses the mountainside with little elevation change, but it is exposed, has many loose stones and steps, and bakes in the summer sun; suitable as a day hike for average fitness. The official tourism portal only confirms that the path connects Agerola and Positano and gives no official distance, ascent or high point, so those figures are left blank.",
     "location.area": "Agerola (Bomerano) → Positano (Nocelle), along the Lattari cliffs",
@@ -156,7 +157,7 @@
     "safety.escapeRoutes.0": "Bus from Nocelle down to Positano",
     "safety.escapeRoutes.1": "Return to Bomerano the same way from Colle Serra",
     "safety.escapeRoutes.2": "Ferries from Positano allow escape by sea",
-    "safety.nearestHospital": "Hospitals in Sorrento and Salerno; a basic medical point in Positano.",
+    "safety.nearestHospital": "Regional facility: Sorrento Hospital emergency department. Confirm care and transport with local emergency services.",
     "safety.rescueNote": "Mountain rescue is handled by CNSAS Campania and the fire brigade; emergency number 112. Exposed sections have no railings; watch for rockfall and strong wind.",
     "safety.signalCoverage": "Mobile signal on most of the route; patchy on shaded cliff faces.",
     "season.note": "Spring and autumn are most comfortable; July–August is extremely hot at midday with no shade, so start early; winters are wet and the stone steps slippery.",
@@ -165,6 +166,7 @@
     "windows.0.reason": "Summer heat and exposure with no water along the route make afternoon heatstroke a risk; start before 7 a.m. and carry enough water.",
     "windows.0.scope": "Entire route",
     "windows.1.reason": "Winter rain makes the stone steps slippery and some sections muddy; after heavy rain, local landslides require detours.",
-    "windows.1.scope": "Entire route"
+    "windows.1.scope": "Entire route",
+    "provenance.sources.8.type": "Site / managing authority"
   }
 }

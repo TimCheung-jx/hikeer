@@ -1,6 +1,6 @@
 {
   "id": "kilimanjaro-machame",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "营地",
@@ -122,7 +122,9 @@
     "windows.0.reason": "长雨季：步道湿滑、云层遮蔽、登顶成功率显著下降；部分运营商减少出发班期。",
     "windows.0.scope": "全线",
     "windows.1.reason": "短雨季：午后阵雨与山顶降雪常见，需预留机动日。",
-    "windows.1.scope": "全线"
+    "windows.1.scope": "全线",
+    "provenance.sources.8.type": "商业俱乐部",
+    "logistics.resupplyPoints": "部分马切姆线团队提供山上餐食。预订时逐日核对含餐范围，自备个人加餐。"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -245,6 +247,8 @@
     "windows.0.reason": "Long rains: slippery trails, cloud cover and a marked drop in summit success; some operators reduce departure dates.",
     "windows.0.scope": "Whole route",
     "windows.1.reason": "Short rains: afternoon showers and summit snow are common, so allow a buffer day.",
-    "windows.1.scope": "Whole route"
+    "windows.1.scope": "Whole route",
+    "provenance.sources.8.type": "Commercial operator",
+    "logistics.resupplyPoints": "Some Machame operators provide mountain meals. Confirm each meal with your operator and pack personal snacks."
   }
 }

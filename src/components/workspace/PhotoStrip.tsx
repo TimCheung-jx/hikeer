@@ -39,7 +39,7 @@ const COPY = copy({
   },
 });
 
-export function PhotoStrip({ photos }: { photos: Photo[] }) {
+export function PhotoStrip({ photos, mobileCover }: { photos: Photo[]; mobileCover?: string }) {
   const t = useCopy(COPY);
   const [openAt, setOpenAt] = useState<number | null>(null);
 
@@ -94,13 +94,16 @@ export function PhotoStrip({ photos }: { photos: Photo[] }) {
             title={`${p.title} · ${p.author ?? t("unattributed")} · ${p.license}`}
             className="group relative h-[146px] w-[224px] shrink-0 cursor-pointer snap-start overflow-hidden rounded-lg border border-line bg-obsidian-soft shadow-card transition-all duration-300 hover:border-brand/50 hover:shadow-card-lift sm:h-[108px] sm:w-[164px]"
           >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={p.thumbUrl}
-              alt={t("imgAlt", { title: p.title, license: p.license })}
-              loading="lazy"
-              className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-            />
+            <picture className="contents">
+              {i === 0 && mobileCover && <source media="(max-width: 899px)" srcSet={mobileCover} />}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={p.thumbUrl}
+                alt={t("imgAlt", { title: p.title, license: p.license })}
+                loading="lazy"
+                className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+            </picture>
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-obsidian/70 via-transparent to-transparent" />
             <span className="pointer-events-none absolute inset-x-0 bottom-0 truncate px-2 pb-1.5 text-left text-ann font-medium text-card/90">
               {p.author ?? p.license}

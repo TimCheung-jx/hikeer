@@ -87,9 +87,24 @@ export function localizeRoute<T extends Route>(route: T, locale: Locale): T {
   return applied > 0 ? localized : route;
 }
 
+/**
+ * 英文覆盖层是按路由对象缓存的。
+ *
+ * 页面上同一批路线会被 localize 两三次（列表 + 对比栏），每次 structuredClone
+ * 106 条大约 60ms —— 全部白做。路线对象来自 db 的进程内缓存，引用稳定，
+ * 所以用 WeakMap 挂在原对象上即可；db 缓存换代后对象换了，这里自然失效。
+ */
+const localizedMemo = new WeakMap<Route, Route>();
+
 export function localizeRoutes<T extends Route>(routes: T[], locale: Locale): T[] {
   if (locale === DEFAULT_LOCALE) return routes;
-  return routes.map((route) => localizeRoute(route, locale));
+  return routes.map((route) => {
+    const memo = localizedMemo.get(route);
+    if (memo) return memo as T;
+    const localized = localizeRoute(route, locale);
+    if (localized !== route) localizedMemo.set(route, localized);
+    return localized;
+  });
 }
 
 /** 供 `/en` 页面判断"是否还有中文残留"用（页头提示语据此调整措辞）。 */

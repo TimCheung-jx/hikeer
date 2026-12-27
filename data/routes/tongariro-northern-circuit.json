@@ -2795,7 +2795,7 @@
         "hasLodge": true
       }
     ],
-    "resupplyPoints": null,
+    "resupplyPoints": "出发前备齐全程正餐、零食和应急余粮。沿线不要依赖购物补给。",
     "waterSources": "hut 与营地有冷水；冬季室内供水可能关闭，取室外水箱或溪流，建议处理后再饮。",
     "lightPackPossible": true
   },

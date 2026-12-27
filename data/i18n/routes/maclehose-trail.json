@@ -1,6 +1,6 @@
 {
   "id": "maclehose-trail",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "酒店",
@@ -110,7 +110,9 @@
     "trail.type": "穿越",
     "windows.0.reason": "雷暴、台风、大骤雨期（渔护署官方季节风险表：五月至十一月「雷暴、台风、大骤雨等会引至水浸、山洪暴发或山泥倾泻。炎夏高温可能会引致中暑或热衰竭」）。这条线在这个窗口内不会封闭，但风险是实质的：本线大量路段贴海岸（第一、二段）或暴露山脊（第三、四、八段），台风过后官方会因山泥倾泻临时封闭个别路段（同页 2025-10-10 的南大屿封闭即为一例）。官方指引同时要求「避免在酷热、湿度高、无风、天气恶劣、不稳定时远足」。",
     "windows.1.reason": "大雾期（渔护署官方季节风险表：三月至四月「大雾可能引致迷途」）。大帽山一带是官方点名的多雾区（大帽山郊野公园页面写「假若在山上遇上云雾聚合，则又是另一番腾云驾雾的感觉」），第八段与第七段在能见度低时容易走岔。",
-    "windows.2.reason": "寒潮与山火期（渔护署官方季节风险表：十一月至二月「气温急降引致暴寒。风高物燥，易生山火」）。大帽山是香港最冷的地方，冬季寒潮时山上可结霜；同期草木干燥，山火风险最高，官方禁止在非指定地点生火。"
+    "windows.2.reason": "寒潮与山火期（渔护署官方季节风险表：十一月至二月「气温急降引致暴寒。风高物燥，易生山火」）。大帽山是香港最冷的地方，冬季寒潮时山上可结霜；同期草木干燥，山火风险最高，官方禁止在非指定地点生火。",
+    "provenance.sources.10.type": "景区/管理方",
+    "safety.escapeRoutes.0": "第 2 段终点北潭凹可查九巴 94，出发前核对班次。"
   },
   "en": {
     "access.lodging.0.at": "Finish",
@@ -221,6 +223,8 @@
     "trail.type": "Traverse",
     "windows.0.reason": "Thunderstorm, typhoon and heavy rain period (AFCD official seasonal risk table: May-November 'thunderstorms, typhoons and heavy showers can cause flooding, flash floods or landslides. Summer heat can cause heat stroke or heat exhaustion'). The trail does not close in this window, but the risk is real: much of it hugs the coast (Sections 1-2) or exposed ridges (Sections 3, 4, 8), and after typhoons the AFCD temporarily closes individual sections for landslides (the Lantau closure of 2025-10-10 on the same page is one example). The official guidance also says to 'avoid hiking in extreme heat, high humidity, no wind, bad weather or unstable conditions'.",
     "windows.1.reason": "Fog period (AFCD official seasonal risk table: March-April 'fog may cause people to lose their way'). The Tai Mo Shan area is officially named as fog-prone (the Tai Mo Shan Country Park page says 'if clouds gather on the mountain, it is another experience of riding the clouds'), and Sections 7 and 8 are easy to lose when visibility drops.",
-    "windows.2.reason": "Cold snap and hill fire period (AFCD official seasonal risk table: November-February 'temperatures drop sharply causing cold snaps. Dry, windy weather makes hill fires likely'). Tai Mo Shan is the coldest place in Hong Kong, with frost possible on the summit during winter cold snaps; vegetation is dry in the same period and hill fire risk is highest, and fires outside designated sites are prohibited."
+    "windows.2.reason": "Cold snap and hill fire period (AFCD official seasonal risk table: November-February 'temperatures drop sharply causing cold snaps. Dry, windy weather makes hill fires likely'). Tai Mo Shan is the coldest place in Hong Kong, with frost possible on the summit during winter cold snaps; vegetation is dry in the same period and hill fire risk is highest, and fires outside designated sites are prohibited.",
+    "provenance.sources.10.type": "Site / managing authority",
+    "safety.escapeRoutes.0": "Check KMB route 94 at Pak Tam Au at the end of Section 2."
   }
 }

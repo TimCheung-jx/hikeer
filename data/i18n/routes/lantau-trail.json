@@ -1,6 +1,6 @@
 {
   "id": "lantau-trail",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "酒店",
@@ -101,7 +101,9 @@
     "windows.0.scope": "仅凤凰径第七段部分路段（分流、狗岭涌至分水坳一带，含二澳村路段）与煎鱼湾营地；其余十一段及第七段其余路段不在封闭范围内",
     "windows.1.reason": "雷暴、台风、大骤雨期（渔护署官方季节风险表：五月至十一月「雷暴、台风、大骤雨等会引至水浸、山洪爆发或山泥倾泻。炎夏高温可能会引致中暑或热衰竭」）。凤凰径对这个窗口最敏感：2025-10-10 的第七段封闭就是台风与大雨造成的，本线南段（分流、狗岭涌）暴露且补给稀薄。官方另要求「避免在酷热、湿度高、无风、天气恶劣、不稳定时远足」。",
     "windows.2.reason": "大雾期（渔护署官方季节风险表：三月至四月「大雾可能引致迷途」）。凤凰山与东涌道一带春季浓雾常见，官方对第三段的描述是「凤凰山高耸入云，在山中容易遇到云雾缭绕的状况」；山脊段在雾中容易偏离石阶。",
-    "windows.3.reason": "寒潮与山火期（渔护署官方季节风险表：十一月至二月「气温急降引致暴寒。风高物燥，易生山火」）。凤凰山 934 米与大东山一线冬季风大、体感低温，看日出的队伍多在凌晨上山，暴寒风险比海拔数字看起来更高。"
+    "windows.3.reason": "寒潮与山火期（渔护署官方季节风险表：十一月至二月「气温急降引致暴寒。风高物燥，易生山火」）。凤凰山 934 米与大东山一线冬季风大、体感低温，看日出的队伍多在凌晨上山，暴寒风险比海拔数字看起来更高。",
+    "provenance.sources.11.type": "景区/管理方",
+    "safety.escapeRoutes.0": "第 2 段终点伯公坳可转乘巴士，出发前核对班次。"
   },
   "en": {
     "access.lodging.0.at": "Start",
@@ -203,6 +205,8 @@
     "windows.0.scope": "Only part of Section 7 (the Fan Lau and Kau Ling Chung to Fan Shui Au area, including the Yi O village stretch) and Jianyu Wan Campsite; the other eleven sections and the rest of Section 7 are outside the closure",
     "windows.1.reason": "Thunderstorm, typhoon and heavy-rain season (AFCD's seasonal risk table for May to November: thunderstorms, typhoons and downpours bring flooding, flash floods and landslides, and summer heat can cause heat stroke or exhaustion). The trail is especially exposed in this window: the 2025-10-10 closure of Section 7 came from a typhoon and heavy rain, and the southern sections at Fan Lau and Kau Ling Chung are exposed with thin resupply. AFCD also advises against hiking in extreme heat, high humidity, still air or bad, unstable weather.",
     "windows.2.reason": "Fog season (AFCD's seasonal risk table for March to April: fog can cause hikers to lose the way). Spring fog is common around Lantau Peak and Tung Chung Road, and AFCD describes Section 3 as the peak rising into the clouds, where mist is easy to meet and the ridge section is easy to lose off the stone steps.",
-    "windows.3.reason": "Cold snaps and hill fires (AFCD's seasonal risk table for November to February: temperatures fall sharply and dry, windy weather makes hill fires likely). The 934 m Lantau Peak and Sunset Peak line is windy and feels cold in winter, and sunrise parties often climb before dawn, so the risk of exposure runs higher than the elevation suggests."
+    "windows.3.reason": "Cold snaps and hill fires (AFCD's seasonal risk table for November to February: temperatures fall sharply and dry, windy weather makes hill fires likely). The 934 m Lantau Peak and Sunset Peak line is windy and feels cold in winter, and sunrise parties often climb before dawn, so the risk of exposure runs higher than the elevation suggests.",
+    "provenance.sources.11.type": "Site / managing authority",
+    "safety.escapeRoutes.0": "Check bus departures at Pak Kung Au at the end of Section 2."
   }
 }

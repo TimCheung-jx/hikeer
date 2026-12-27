@@ -207,9 +207,15 @@ export function readAndValidate(onlyIds: string[] = []): ValidationResult {
       却会稀释库的可信度。写成硬校验，新路线就**不可能**悄悄溜进来。
 
       允许的最低标准是 `osm_waypoints`（有地图上的示意线 + 地形剖面），
-      真正没有几何的 `none` 一律拒绝。
+      仅停用的行程可以不含几何，保留准入公告。
     */
-    if (route.geometry.quality === "none") {
+    if (route.permit.itinerarySuspended) {
+      const g = route.geometry;
+      if (g.quality !== "none" || g.track.length || g.waypoints.length || g.elevation.length || route.altitudeProfile.length) {
+        errors.push(`${file} 停用行程不能保留轨迹、航点、剖面或逐日路书`);
+        continue;
+      }
+    } else if (route.geometry.quality === "none") {
       errors.push(
         `${file}\n    没有轨迹/地图的路线不收录（geometry.quality = "none"）。` +
           `\n    先用 pnpm tsx scripts/collect-geometry.ts ${route.id} 采集几何，dry-run 确认后再 --write。`,

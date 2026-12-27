@@ -1,6 +1,6 @@
 {
   "id": "via-alpina-red-1",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "客栈/民宿",
@@ -33,7 +33,7 @@
     "experience.suitableFor.1": "可分段完成的背包客",
     "experience.suitableFor.2": "能独立辨路的徒步者",
     "geometry.attribution": "轨迹 © OpenStreetMap contributors（ODbL 1.0）",
-    "geometry.note": "轨迹来自外部下载文件 via-alpina-red-1.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 2574.9 km，抽稀到 319 点绘制；高程取自Copernicus/SRTM DEM。",
+    "geometry.note": "via-alpina-red-1.gpx 原文件共 40 段，保留各段首尾，图示共 20794 点。分段之间不推算路径。高程沿用原 DEM 采样。",
     "geometry.terrain.source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）",
     "geometry.waypoints.0.note": "OSM 名称：Trieste Lisert",
     "geometry.waypoints.4.note": "OSM 名称：Das Monaco's",
@@ -133,7 +133,7 @@
     "experience.suitableFor.1": "Backpackers walking it in sections",
     "experience.suitableFor.2": "Hikers able to navigate independently",
     "geometry.attribution": "Track © OpenStreetMap contributors (ODbL 1.0)",
-    "geometry.note": "Track from an externally downloaded file, via-alpina-red-1.gpx (official/open-data channel), not assembled from OSM relations. The file totals 2,574.9 km, thinned to 319 points for drawing; elevation taken from Copernicus/SRTM DEM.",
+    "geometry.note": "via-alpina-red-1.gpx has 40 source segments. The 20794 mapped points retain each segment’s endpoints. No route is inferred between segments. Existing DEM samples are retained.",
     "geometry.terrain.source": "SRTM 30m (opentopodata.org) (terrain elevation, no vegetation or buildings)",
     "geometry.waypoints.0.note": "OSM name: Trieste Lisert",
     "geometry.waypoints.4.note": "OSM name: Das Monaco's",

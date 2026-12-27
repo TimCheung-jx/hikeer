@@ -112,8 +112,8 @@ export function tripStart(sp: SearchParams): string | null {
   return v;
 }
 
-/** 行程天数上限。超过 60 天的行程不是这个工具的目标场景 */
-export const MAX_TRIP_DAYS = 60;
+/** 行程天数上限。覆盖路线库最长的 Via Dinarica 行程 */
+export const MAX_TRIP_DAYS = 160;
 
 /**
  * 行程天数。未设置或非法时返回 fallback（调用方传该路线自身的天数）。
@@ -125,6 +125,14 @@ export function tripSpan(sp: SearchParams, fallback: number): number {
   const v = Number.parseInt(first(sp.span) ?? "", 10);
   if (!Number.isInteger(v) || v < 1) return fallback;
   return Math.min(v, MAX_TRIP_DAYS);
+}
+
+/** 跨页只传已选择的行程条件，未指定天数时仍由各路线自行计算。 */
+export function tripQuery(startISO: string | null, span: number | null): string {
+  const usp = new URLSearchParams();
+  if (startISO) usp.set("start", startISO);
+  if (span) usp.set("span", String(span));
+  return usp.size ? `?${usp}` : "";
 }
 
 export function setStartHref(sp: SearchParams, iso: string | null): string {

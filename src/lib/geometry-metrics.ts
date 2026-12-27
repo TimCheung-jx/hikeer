@@ -44,6 +44,8 @@ export const PROFILE_ALT_TOLERANCE_M = 80;
 
 /** "几何基本覆盖了整条路线"的覆盖率下限。 */
 export const COVERAGE_SURVEYED = 0.85;
+/** 低于此覆盖率时不将逐日记录定位到整条轨迹。 */
+export const COVERAGE_FLOOR = 0.5;
 
 /** 高程点少于此数，剖面连形状都不可信。 */
 export const MIN_ELEVATION_POINTS = 4;
@@ -131,7 +133,10 @@ export function deriveGeometryMetrics(geometry: Geometry, intensity: Route["inte
    * 点与点之间留几公里直线是它的构造方式（TMB 318 点、最大间距 19km），
    * 不是拼接错误；把它切成碎片反而比一条示意线更令人误解。
    */
-  const breaks = TRUSTED_GEOMETRY.has(geometry.quality) ? findBreaks(geometry.track) : [];
+  const detected = TRUSTED_GEOMETRY.has(geometry.quality) ? findBreaks(geometry.track) : [];
+  // 人工标记的断点也适用于点位示意，不能被自动检测覆盖。
+  const declared = (geometry.breaks ?? []).filter(i => i > 0 && i < geometry.track.length);
+  const breaks = [...new Set([...declared, ...detected])].sort((a, b) => a - b);
   const breakList = breaks.length > 0 ? breaks : null;
   const lengthKm = polylineLengthKm(geometry.track, breaks);
 
@@ -139,10 +144,10 @@ export function deriveGeometryMetrics(geometry: Geometry, intensity: Route["inte
     geometry.elevation.length > 0 ? geometry.elevation[geometry.elevation.length - 1].km : null;
 
   /*
-   * 原始折线长度：优先用高程采样的终点里程 —— 它是沿着**未抽稀**的原始折线
+   * 原始折线长度：优先用分段累计里程，缺失时用高程采样的终点里程 —— 它是沿着**未抽稀**的原始折线
    * 累计出来的，正是"实际采集到的路有多长"。没有高程采样时退回弦长。
    */
-  const rawLengthKm = elevTotalKm !== null && elevTotalKm > 0 ? elevTotalKm : lengthKm;
+  const rawLengthKm = geometry.trackKm?.at(-1) ?? (elevTotalKm !== null && elevTotalKm > 0 ? elevTotalKm : lengthKm);
 
   const distanceKm =
     intensity.distanceKm !== null && intensity.distanceKm > 0 ? intensity.distanceKm : null;
@@ -154,7 +159,7 @@ export function deriveGeometryMetrics(geometry: Geometry, intensity: Route["inte
   const profileKm = distanceKm ?? rawLengthKm;
 
   const coverage =
-    distanceKm !== null && rawLengthKm !== null && rawLengthKm > 0
+    distanceKm !== null && rawLengthKm !== null
       ? rawLengthKm / distanceKm
       : null;
 
@@ -174,8 +179,9 @@ export function deriveGeometryMetrics(geometry: Geometry, intensity: Route["inte
   if (geometry.elevation.length < MIN_ELEVATION_POINTS || profileKm === null || profileKm <= 0) {
     profileQuality = "none";
   } else if (
+    breaks.length === 0 &&
     TRUSTED_GEOMETRY.has(geometry.quality) &&
-    geometry.elevation.length >= SURVEYED_MIN_ELEVATION_POINTS &&
+    new Set(geometry.elevation.map(e => e.km)).size >= SURVEYED_MIN_ELEVATION_POINTS &&
     coverage !== null &&
     coverage >= COVERAGE_SURVEYED &&
     profileConsistent !== false

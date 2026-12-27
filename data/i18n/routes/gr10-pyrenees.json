@@ -1,6 +1,6 @@
 {
   "id": "gr10-pyrenees",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "客栈/民宿",
@@ -28,7 +28,7 @@
     "experience.suitableFor.1": "有独立导航能力的背包客",
     "experience.suitableFor.2": "分段完成的休假型徒步者",
     "geometry.attribution": "轨迹 © OpenStreetMap contributors（ODbL 1.0）",
-    "geometry.note": "轨迹来自外部下载文件 gr10-pyrenees.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 926.1 km，抽稀到 400 点绘制；高程取自Copernicus/SRTM DEM。",
+    "geometry.note": "gr10-pyrenees.gpx 原文件共 2 段，保留各段首尾，图示共 7449 点。分段之间不推算路径。高程沿用原 DEM 采样。",
     "geometry.terrain.source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）",
     "intensity.difficultyRationale": "全程约 900 km、累计爬升 5 万米以上，需连续翻越 2,000 m 级垭口；路线成熟但补给点稀疏，雪季需冰雪装备。无技术攀爬。",
     "location.area": "比利牛斯山·Hendaye → Banyuls-sur-Mer",
@@ -109,7 +109,7 @@
     "experience.suitableFor.1": "Backpackers able to navigate independently",
     "experience.suitableFor.2": "Holiday hikers walking it in sections",
     "geometry.attribution": "Track © OpenStreetMap contributors (ODbL 1.0)",
-    "geometry.note": "The track comes from an external download, gr10-pyrenees.gpx (official/open-data channel), not from stitching OSM relations. It totals 926.1 km in the file and is thinned to 400 points for drawing; elevation is taken from Copernicus/SRTM DEM.",
+    "geometry.note": "gr10-pyrenees.gpx has 2 source segments. The 7449 mapped points retain each segment’s endpoints. No route is inferred between segments. Existing DEM samples are retained.",
     "geometry.terrain.source": "SRTM 30m (opentopodata.org) (terrain elevation; no vegetation or buildings)",
     "intensity.difficultyRationale": "About 900 km in total with more than 50,000 m of cumulative ascent, crossing 2,000 m passes continuously; the route is established but resupply is sparse, and snow season requires snow and ice gear. No technical climbing.",
     "location.area": "Pyrenees · Hendaye → Banyuls-sur-Mer",

@@ -3,7 +3,9 @@ import { cookies } from "next/headers";
 import { pickCopy } from "@/i18n/copy";
 import { DEFAULT_LOCALE, LOCALE_COOKIE, isLocale } from "@/i18n/config";
 import { getRouteById } from "@/lib/db";
-import { GPX_COPY, buildGpx, canExportGpx } from "@/lib/gpx";
+import { availabilityFor, daysNeededFor } from "@/lib/availability";
+import { MAX_TRIP_DAYS, tripSpan, tripStart } from "@/lib/urls";
+import { GPX_COPY, gpxBlocked, buildGpx, canExportGpx } from "@/lib/gpx";
 import { localizeRoute } from "@/lib/localize";
 
 /**
@@ -24,18 +26,33 @@ import { localizeRoute } from "@/lib/localize";
  */
 
 export async function GET(
-  _req: Request,
+  req: Request,
   { params }: { params: Promise<{ id: string }> },
 ) {
   const { id } = await params;
   const route = getRouteById(id);
 
   const cookieLocale = (await cookies()).get(LOCALE_COOKIE)?.value;
-  const locale = isLocale(cookieLocale) ? cookieLocale : DEFAULT_LOCALE;
+  const query = new URL(req.url).searchParams;
+  const requestedLocale = query.get("lang");
+  const locale = isLocale(requestedLocale)
+    ? requestedLocale
+    : isLocale(cookieLocale) ? cookieLocale : DEFAULT_LOCALE;
   const t = pickCopy(locale, GPX_COPY);
 
   if (!route) {
     return new Response(t("routeNotFound"), { status: 404 });
+  }
+  const sp = Object.fromEntries(query);
+  const start = tripStart(sp);
+  if (query.getAll("start").length > 1 || query.getAll("span").length > 1 ||
+      (query.has("start") && !start) ||
+      (query.has("span") && (!/^[1-9]\d*$/.test(sp.span) || Number(sp.span) > MAX_TRIP_DAYS))) {
+    return new Response(null, { status: 400, headers: { "Cache-Control": "no-store" } });
+  }
+  const verdict = start ? availabilityFor(route, start, tripSpan(sp, daysNeededFor(route)), locale).verdict : undefined;
+  if (gpxBlocked(route, verdict)) {
+    return new Response(t("exportPaused"), { status: 403, headers: { "Cache-Control": "no-store" } });
   }
   if (!canExportGpx(route.geometry)) {
     return new Response(t("noTrack", { name: route.name }), { status: 404 });
@@ -43,7 +60,7 @@ export async function GET(
 
   // 航点名称、路线名同样跟界面语言走 —— 英文用户导出的文件里不该出现中文地名
   const localized = localizeRoute(route, locale);
-  const gpx = buildGpx({ route: localized, t });
+  const gpx = buildGpx({ route: localized, t, verdict });
 
   // 中文文件名要用 RFC 5987 编码，否则某些浏览器会存成乱码
   const filename = `${route.id}.gpx`;
@@ -53,7 +70,7 @@ export async function GET(
     headers: {
       "Content-Type": "application/gpx+xml; charset=utf-8",
       "Content-Disposition": `attachment; filename="${filename}"; filename*=UTF-8''${utf8}`,
-      "Cache-Control": "public, max-age=3600",
+      "Cache-Control": "private, no-store",
     },
   });
 }

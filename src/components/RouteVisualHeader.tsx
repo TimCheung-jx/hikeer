@@ -15,7 +15,8 @@ import { CameraIcon, MapIcon, MountainIcon } from "@/components/Icons";
 import { RouteMap } from "@/components/RouteMap";
 import { useCopy } from "@/i18n/client";
 import { copy } from "@/i18n/copy";
-import type { Photo, Route } from "@/lib/schema";
+import type { MapGeometry } from "@/lib/geometry-preview";
+import type { Photo } from "@/lib/schema";
 
 const COPY = copy({
   zh: {
@@ -33,7 +34,7 @@ const COPY = copy({
 });
 
 interface Props {
-  geometry: Route["geometry"];
+  geometry: MapGeometry;
   photos: Photo[];
   name: string;
   regionLabel: string;

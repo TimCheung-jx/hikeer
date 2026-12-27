@@ -2563,7 +2563,7 @@
       "中途可在马笼峠附近折返，原路回马笼宿",
       "沿线有公路与巴士站，可搭车撤回马笼或妻笼"
     ],
-    "nearestHospital": null,
+    "nearestHospital": "区域医疗参考：中津川市民医院急诊科。请由当地急救人员确认接诊和转运。",
     "rescueNote": "路线短、海拔低，救援压力小；冬季结冰时滑倒受伤是主要风险，建议穿防滑鞋并告知住宿方行程。",
     "satelliteRequired": false,
     "signalCoverage": "宿场与公路沿线有手机信号，林间段较弱。"
@@ -2658,6 +2658,14 @@
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "Nakatsugawa Municipal General Hospital emergency department",
+        "url": "https://nakatsugawa-hp.jp/gairai/emergencyvisits.html",
+        "site": "nakatsugawa-hp.jp",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "JNTO 的 534km／69 宿场与 8–9km 精华段口径，与 TrailSplits 的 7.5km、+256m／−449m 略有差异；本条目取 8km（官方区间中值），爬升与下降取 TrailSplits。中山道全程约534km，本条只覆盖马笼—妻笼精华段，不代表全程强度。",

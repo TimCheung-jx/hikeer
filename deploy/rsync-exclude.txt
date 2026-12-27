@@ -31,6 +31,7 @@ data/hikeer.db-shm
 data/community.db
 data/community.db-wal
 data/community.db-shm
+public/site-visits.sealed
 data/uploads/
 data/gpx/
 data/routes-draft/

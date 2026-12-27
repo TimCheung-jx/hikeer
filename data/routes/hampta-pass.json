@@ -237,7 +237,7 @@
       "node/806257004"
     ],
     "sources": [],
-    "note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
+    "note": "图示仅含 Jobra 与 Chika 的位置，未覆盖垭口及另一侧下撤。",
     "terrain": {
       "bbox": [
         32.18517,
@@ -766,8 +766,8 @@
       "Chatru 有公路，经 Atal Tunnel 回 Manali",
       "垭口雪崩风险高时改走 Jobra 原路"
     ],
-    "nearestHospital": "Manali 镇内医院；重伤转 Kullu 或 Chandigarh",
-    "rescueNote": "垭口两侧无直升机起降条件，救援靠背夫与马匹下撤到 Jobra 或 Chatru 公路；保险需含 4,000 米以上徒步。",
+    "nearestHospital": "区域医疗参考：马纳利方向的 Manali 公立医院。请由当地急救人员确认接诊和转运。",
+    "rescueNote": "翻越垭口前与向导核实两侧撤离方案、公路接驳与保险承保海拔，不保证空中救援。",
     "satelliteRequired": false,
     "signalCoverage": "Jobra 以上基本无信号，垭口与 Shea Goru 无覆盖；Chatru 有微弱信号。"
   },
@@ -863,6 +863,14 @@
         "type": "商业俱乐部",
         "publishedAt": null,
         "fetchedAt": "2026-11-22"
+      },
+      {
+        "title": "Civil Hospital Manali, on the Manali side",
+        "url": "https://trekking.hp.gov.in/trekdetail/119",
+        "site": "trekking.hp.gov.in",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "这条线的官方证据最薄：喜马偕尔邦旅游局（himachaltourism.gov.in）、邦森林部门（hpforest.nic.in）与 HPTDC 站点在本环境全部不可达，能用的官方来源只有马纳利的国家登山学院与 India Tourism 的邦/市/县页面，而它们都不描述 Hampta Pass 本身，也不给许可金额。里程有两种口径 23 km 与 26 km（同一家行程页前后不一致），取 26 km。垭口高度 4,270 m（两家）与 4,310 m（一家）并存，取 4,310 m 作为最高点并在 note 说明差异。营地海拔 Chika 3,078（或 3,100）、Balu ka Ghera 3,783（或 3,600）、Shea Goru 3,735，来源间有 100-200 米出入。",

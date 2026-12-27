@@ -1,3 +1,4 @@
+import { mappedDays } from "@/lib/daily";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -7,9 +8,11 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { AltitudeProfile } from "@/components/AltitudeProfile";
 import { GateTags } from "@/components/bits";
 import { MonthTimeline } from "@/components/MonthTimeline";
+import { availabilityFor, daysNeededFor, verdictMeta } from "@/lib/availability";
 import { altShort, ascent, days as fmtDays, km, shortDate, UNKNOWN } from "@/lib/display";
 import { getAllRoutes, getRouteById } from "@/lib/db";
 import { localizeRoutes } from "@/lib/localize";
+import { toQuery, toSearchParams, tripQuery, tripSpan, tripStart } from "@/lib/urls";
 import { withLocale, type Locale } from "@/i18n/config";
 import { copy, pickCopy, type Translator } from "@/i18n/copy";
 import { pageLocale, pageMetadata } from "@/i18n/meta";
@@ -72,6 +75,7 @@ const COPY = copy({
     unverifiedTitle: "这个字段我们没能核实到可靠出处",
     rowUnknownTitle: "此行有未核实项",
     backLibrary: "← 回到路线库",
+    backShort: "← 路线库",
 
     groupAccess: "准入",
     groupIntensity: "强度",
@@ -81,7 +85,8 @@ const COPY = copy({
     groupSafety: "安全",
     groupConfidence: "可信度",
 
-    rowStatus: "准入状态",
+    rowStatus: "行程准入",
+    rowUsualStatus: "常态准入",
     rowDays: "天数",
     rowDistance: "总里程",
     rowAscent: "累计爬升",
@@ -100,7 +105,7 @@ const COPY = copy({
     rowResupply: "补给点",
     rowWater: "水源",
     rowEscape: "下撤路线",
-    rowHospital: "最近医院",
+    rowHospital: "医疗机构参考",
     rowSatellite: "卫星通讯",
     rowSignal: "手机信号",
     rowCrowd: "人流量",
@@ -135,6 +140,7 @@ const COPY = copy({
     unverifiedTitle: "We could not verify this field against a reliable source",
     rowUnknownTitle: "This row has unverified cells",
     backLibrary: "← Back to the route library",
+    backShort: "← Routes",
 
     groupAccess: "Access",
     groupIntensity: "Effort",
@@ -144,7 +150,8 @@ const COPY = copy({
     groupSafety: "Safety",
     groupConfidence: "Confidence",
 
-    rowStatus: "Access status",
+    rowStatus: "Trip access",
+    rowUsualStatus: "General access",
     rowDays: "Days",
     rowDistance: "Total distance",
     rowAscent: "Total ascent",
@@ -163,7 +170,7 @@ const COPY = copy({
     rowResupply: "Resupply points",
     rowWater: "Water sources",
     rowEscape: "Escape routes",
-    rowHospital: "Nearest hospital",
+    rowHospital: "Medical facilities",
     rowSatellite: "Satellite communicator",
     rowSignal: "Mobile signal",
     rowCrowd: "Crowd level",
@@ -225,12 +232,22 @@ export default async function ComparePage({
   const locale = await pageLocale(params);
   const t = pickCopy(locale, COPY);
   const sp = await searchParams;
+  const startISO = tripStart(sp);
+  const span = tripSpan(sp, 0) || null;
+  const trip = tripQuery(startISO, span);
   const raw = sp.c;
   const ids = (raw === undefined ? [] : Array.isArray(raw) ? raw : [raw])
     .flatMap((v) => v.split(","))
     .map((v) => v.trim())
     .filter(Boolean)
     .slice(0, 3);
+
+  const libraryParams = toSearchParams(sp);
+  libraryParams.delete("c");
+  libraryParams.delete("compare");
+  libraryParams.set("browse", "1");
+  for (const id of ids) libraryParams.append("compare", id);
+  const libraryHref = withLocale(locale, toQuery(libraryParams));
 
   // 译文 overlay 在数据层叠加：路线名、地区、许可说明、后勤与安全字段都在这里换语言。
   const routes = localizeRoutes(
@@ -240,11 +257,11 @@ export default async function ComparePage({
 
   if (routes.length < 2) {
     return (
-      <Shell locale={locale}>
+      <Shell locale={locale} libraryHref={libraryHref}>
         <div className="rounded-lg border border-dashed border-line bg-paper px-6 py-16 text-center">
           <p className="text-sub text-ink-soft">{t("emptyTitle")}</p>
           <Link
-            href={withLocale(locale, "/")}
+            href={libraryHref}
             className="mt-5 inline-block rounded-full bg-ink px-4 py-2 text-body font-medium text-white"
           >
             {t("emptyBack")}
@@ -254,14 +271,11 @@ export default async function ComparePage({
     );
   }
 
-  const rows = buildRows(routes, locale, t);
-  const unknownCount = rows.reduce(
-    (acc, r) => acc + r.values.filter((v) => v === null).length,
-    0,
-  );
+  const rows = buildRows(routes, locale, t, startISO, span);
+  const unknownCount = rows.reduce((acc, r) => acc + unknownCells(r), 0);
 
   return (
-    <Shell locale={locale}>
+    <Shell locale={locale} libraryHref={libraryHref}>
       <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="font-display text-display font-normal tracking-tight text-ink">
@@ -280,7 +294,7 @@ export default async function ComparePage({
           </p>
         </div>
         <Link
-          href={withLocale(locale, "/?browse=1")}
+          href={libraryHref}
           className="rounded-full border border-line bg-card px-4 py-1.5 text-aux font-semibold text-ink-soft shadow-card transition hover:border-brand/40 hover:bg-brand-soft hover:text-brand"
         >
           {t("backList")}
@@ -292,14 +306,14 @@ export default async function ComparePage({
         {routes.map((r) => (
           <div key={r.id} className="rounded-lg border border-line-soft bg-card p-3">
             <Link
-              href={withLocale(locale, `/?open=${r.id}`)}
+              href={withLocale(locale, `/route/${r.id}${trip}`)}
               className="text-body font-medium text-ink hover:text-brand"
             >
               {r.name}
             </Link>
             <div className="mt-2">
               <AltitudeProfile
-                profile={r.altitudeProfile}
+                profile={mappedDays(r)}
                 maxAltitudeM={r.intensity.maxAltitudeM}
                 variant="spark"
                 locale={locale}
@@ -338,7 +352,7 @@ export default async function ComparePage({
               {routes.map((r) => (
                 <th key={r.id} className="px-4 py-3 text-left align-bottom">
                   <Link
-                    href={withLocale(locale, `/?open=${r.id}`)}
+                    href={withLocale(locale, `/route/${r.id}${trip}`)}
                     className="text-body font-semibold text-ink hover:text-brand"
                   >
                     {r.name}
@@ -393,17 +407,43 @@ interface Row {
 
 type Getter = (r: Route) => string | null;
 
-function buildRows(routes: Route[], locale: Locale, t: Translator): Row[] {
+function unknownCells(row: Row): number {
+  return row.values.filter((v, i) => v === null || row.severities?.[i] === "unknown").length;
+}
+
+function buildRows(
+  routes: Route[],
+  locale: Locale,
+  t: Translator,
+  startISO: string | null,
+  span: number | null,
+): Row[] {
   /*
    * 准入状态单独拎出来做第一行，并且带上逐格严重度用于着色。
    * 对比三条线时，"其中一条现在去不了"应该是扫一眼就看到的，
    * 而不是要在一堆等宽文字里逐行读。
    */
+  const access = routes.map((r) => {
+    if (!startISO) {
+      if (r.permit.itinerarySuspended) return { value: r.trail.summary, severity: "danger" as const };
+      return {
+        value: r.permit.status ? permitStatusLabel(r.permit.status, locale) : null,
+        severity: permitStatusSeverity(r.permit.status),
+      };
+    }
+    const trip = availabilityFor(r, startISO, span ?? daysNeededFor(r), locale);
+    const { label, tone } = verdictMeta(trip.verdict, locale);
+    const status = trip.verdict === "unknown" || trip.verdict === "blocked" ? trip.headline : label;
+    return {
+      value: `${trip.from} · ${fmtDays(trip.days, trip.days, locale)} · ${status}`,
+      severity: tone === "advisory" || tone === "restricted" ? "warn" as const : tone,
+    };
+  });
   const statusRow: Row = {
     group: "access",
-    label: t("rowStatus"),
-    values: routes.map((r) => (r.permit.status ? permitStatusLabel(r.permit.status, locale) : null)),
-    severities: routes.map((r) => permitStatusSeverity(r.permit.status)),
+    label: t(startISO ? "rowStatus" : "rowUsualStatus"),
+    values: access.map((a) => a.value),
+    severities: access.map((a) => a.severity),
   };
 
   // 列表分隔符跟语言走：中文顿号/分号，英文逗号/分号
@@ -549,10 +589,9 @@ function buildRows(routes: Route[], locale: Locale, t: Translator): Row[] {
 /* ────────────────────────  行渲染  ──────────────────────── */
 
 function Row({ row, count, t }: { row: Row; count: number; t: Translator }) {
-  const known = row.values.filter((v) => v !== null);
+  const hasUnknown = unknownCells(row) > 0;
   // 全部相同（且都有值）→ 不是差异行
-  const allKnownSame = known.length === count && new Set(known).size === 1;
-  const hasUnknown = known.length < count;
+  const allKnownSame = !hasUnknown && new Set(row.values).size === 1;
   const differs = !allKnownSame;
 
   return (
@@ -606,7 +645,7 @@ function Row({ row, count, t }: { row: Row; count: number; t: Translator }) {
 
 /* ────────────────────────  外壳  ──────────────────────── */
 
-function Shell({ locale, children }: { locale: Locale; children: React.ReactNode }) {
+function Shell({ locale, libraryHref, children }: { locale: Locale; libraryHref: string; children: React.ReactNode }) {
   // Shell 是独立组件，取不到页面作用域的变量 —— 这里自己查一次。
   // 它只是个计数，走的是内存里已加载的文档，没有额外开销。
   const routeCount = getAllRoutes().length;
@@ -617,10 +656,12 @@ function Shell({ locale, children }: { locale: Locale; children: React.ReactNode
         routeCount={routeCount}
         actions={
           <Link
-            href={withLocale(locale, "/?browse=1")}
-            className="text-body font-medium text-brand transition hover:underline"
+            href={libraryHref}
+            aria-label={t("backLibrary")}
+            className="library-return text-body font-medium text-brand transition hover:underline"
           >
-            {t("backLibrary")}
+            <span className="hidden sm:inline">{t("backLibrary")}</span>
+            <span className="sm:hidden">{t("backShort")}</span>
           </Link>
         }
       />

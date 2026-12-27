@@ -22,7 +22,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { DatabaseSync } from "node:sqlite";
 
-import { buildWhere, monthsToMask, EMPTY_FILTER, type RouteFilter } from "./filter";
+import { buildWhere, monthsToMask, type RouteFilter } from "./filter";
 import { RouteSchema, type Route } from "./schema";
 
 export const DB_PATH =
@@ -122,7 +122,7 @@ export function openWritable(): DatabaseSync {
  */
 export function dbReady(): boolean {
   try {
-    readOnly().prepare("SELECT 1 FROM routes LIMIT 1").get();
+    loadCache();
     return true;
   } catch {
     return false;
@@ -305,24 +305,110 @@ function fromDoc(doc: string, id: string): Route {
   return parsed.data;
 }
 
-/** 按筛选条件查询。数据量小，一次全取 doc，排序在 SQL 里做。 */
+/* ────────────────────────  进程内缓存  ──────────────────────── */
+
+/**
+ * 为什么要有这一层
+ * ---------------
+ *
+ * 每个页面打开都会查 1–40 次库。原来每次查询都把 106 条路线的 doc 列
+ * 取出来、`JSON.parse`、再过一遍 zod —— 单次 20–40ms，结果页叠加起来
+ * 轻松超过 250ms，而数据一分钟都不变。
+ *
+ * 这里把「解析 + 校验」做成进程内缓存，筛选仍然走 SQL（只取 id），
+ * 所以筛选语义一个字没变，只是不再重复解析。
+ *
+ * 失效靠 `PRAGMA data_version`：任何**别的连接**提交写事务，这个值就会变。
+ * 自动保鲜（`ingestAll`）用的就是另一个写连接，所以重建索引后缓存会
+ * 在下一个请求自动换代 —— 不需要谁记得手动清缓存。
+ */
+interface RouteCache {
+  routes: Route[];
+  byId: Map<string, Route>;
+  meta: Map<string, string | null>;
+  version: number;
+}
+
+let cache: RouteCache | null = null;
+
+const ORDER_BY = `
+  ORDER BY
+    -- 信息更可靠的排前面；同可信度下海拔高的排前面（高原用户更关心）
+    CASE confidence WHEN 'high' THEN 0 WHEN 'medium' THEN 1 ELSE 2 END,
+    COALESCE(max_altitude_m, 0) DESC,
+    name ASC
+`;
+
+function dataVersion(): number {
+  try {
+    const row = readOnly().prepare("PRAGMA data_version").get() as
+      | { data_version?: number }
+      | undefined;
+    return Number(row?.data_version ?? -1);
+  } catch {
+    return -1;
+  }
+}
+
+function loadCache(): RouteCache {
+  const version = dataVersion();
+  if (cache && cache.version === version) return cache;
+
+  const rows = readOnly()
+    .prepare(`SELECT id, doc FROM routes ${ORDER_BY}`)
+    .all() as { id: string; doc: string }[];
+
+  const routes: Route[] = [];
+  const byId = new Map<string, Route>();
+  for (const row of rows) {
+    const route = fromDoc(row.doc, row.id);
+    routes.push(route);
+    byId.set(row.id, route);
+  }
+
+  cache = { routes, byId, meta: new Map(), version };
+  return cache;
+}
+
+/** 按筛选条件查询。数据量小：SQL 只取 id，文档来自进程内缓存。 */
 export function queryRoutes(filter: RouteFilter): Route[] {
-  if (!dbReady()) return [];
+  let current: RouteCache;
+  try {
+    current = loadCache();
+  } catch {
+    return [];
+  }
   const { clause, params } = buildWhere(filter);
-  const sql = `
-    SELECT id, doc FROM routes
-    ${clause}
-    ORDER BY
-      -- 信息更可靠的排前面；同可信度下海拔高的排前面（高原用户更关心）
-      CASE confidence WHEN 'high' THEN 0 WHEN 'medium' THEN 1 ELSE 2 END,
-      COALESCE(max_altitude_m, 0) DESC,
-      name ASC
-  `;
-  const rows = readOnly().prepare(sql).all(...(params as never[])) as {
-    id: string;
-    doc: string;
-  }[];
-  return rows.map((r) => fromDoc(r.doc, r.id));
+  const rows = readOnly()
+    .prepare(`SELECT id FROM routes ${clause} ${ORDER_BY}`)
+    .all(...(params as never[])) as { id: string }[];
+
+  const out: Route[] = [];
+  for (const row of rows) {
+    const route = current.byId.get(row.id);
+    if (route) out.push(route);
+  }
+  return out;
+}
+
+/**
+ * 只数命中数，不还原文档。
+ *
+ * 分面（chips 上的"点了还剩几条"）要跑 30+ 次计数，原来每次都把
+ * 命中的路线 JSON.parse 一遍 —— 只为拿一个 `.length`。这里下推到
+ * `COUNT(*)`，语义与 `queryRoutes(f).length` 完全一致。
+ */
+export function countRoutes(filter: RouteFilter): number {
+  try {
+    loadCache();
+  } catch {
+    return 0;
+  }
+  const { clause, params } = buildWhere(filter);
+  const row = readOnly()
+    .prepare(`SELECT COUNT(*) AS n FROM routes ${clause}`)
+    .get(...(params as never[])) as { n: number } | undefined;
+  return Number(row?.n ?? 0);
 }
 
 /**
@@ -332,25 +418,33 @@ export function queryRoutes(filter: RouteFilter): Route[] {
  * 手写的话，每次往 RouteFilter 加字段都会漏掉这一处（已经发生过两次）。
  */
 export function getAllRoutes(): Route[] {
-  return queryRoutes(EMPTY_FILTER);
+  try {
+    // 返回副本：调用方可能 sort/splice，缓存里的数组不能被就地改动
+    return [...loadCache().routes];
+  } catch {
+    return [];
+  }
 }
 
 export function getRouteById(id: string): Route | null {
-  if (!dbReady()) return null;
-  const row = readOnly()
-    .prepare("SELECT doc FROM routes WHERE id = ?")
-    .get(id) as { doc: string } | undefined;
-  return row ? fromDoc(row.doc, id) : null;
+  try {
+    return loadCache().byId.get(id) ?? null;
+  } catch {
+    return null;
+  }
 }
 
 /** 库的元信息，用于页面底部显示"数据更新于" */
 export function getMeta(key: string): string | null {
-  if (!dbReady()) return null;
   try {
+    const current = loadCache();
+    if (current.meta.has(key)) return current.meta.get(key) ?? null;
     const row = readOnly().prepare("SELECT value FROM meta WHERE key = ?").get(key) as
       | { value: string }
       | undefined;
-    return row?.value ?? null;
+    const value = row?.value ?? null;
+    current.meta.set(key, value);
+    return value;
   } catch {
     return null;
   }

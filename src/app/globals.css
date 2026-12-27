@@ -43,6 +43,7 @@
 
   /* ── 品牌主色：冰川松林绿（比旧版更鲜活透亮） ── */
   --color-brand: #146c4b;
+  --color-library-return: #174937;
   --color-brand-bright: #1c8c62;
   --color-brand-soft: #e4f4ec;
 
@@ -398,6 +399,36 @@ body {
 .leaflet-container .leaflet-bar a:hover {
   background: var(--color-paper);
   color: var(--color-ink);
+}
+
+@media screen and (width < 40rem) {
+  .library-return {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 0 4px;
+    white-space: nowrap;
+    font-size: var(--text-aux);
+    color: var(--color-library-return);
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+  }
+
+  .print-route-figures {
+    flex-direction: column;
+  }
+  .print-route-figures > figure {
+    width: 100%;
+    flex: none;
+  }
+  .print-route-figures > figure > svg {
+    width: 100%;
+    height: auto;
+  }
+  .print-route-figures > figure > div {
+    max-width: 100%;
+  }
 }
 
 /* ────────────────────────  打印 / 存为 PDF  ──────────────────────── */

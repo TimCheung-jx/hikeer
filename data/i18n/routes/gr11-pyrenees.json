@@ -1,6 +1,6 @@
 {
   "id": "gr11-pyrenees",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "起点",
     "access.lodging.0.kind": "营地",
@@ -32,7 +32,7 @@
     "experience.suitableFor.1": "能独立导航的背包客",
     "experience.suitableFor.2": "分段完成的休假型徒步者",
     "geometry.attribution": "轨迹 © OpenStreetMap contributors（ODbL 1.0）",
-    "geometry.note": "轨迹来自外部下载文件 gr11-pyrenees.gpx（官方/开放数据渠道），不是由 OSM 关系拼接。文件内累计 803.9 km，抽稀到 258 点绘制；高程取自Copernicus/SRTM DEM。",
+    "geometry.note": "gr11-pyrenees.gpx 原文件共 4 段，保留各段首尾，图示共 6186 点。分段之间不推算路径。高程沿用原 DEM 采样。",
     "geometry.terrain.source": "Open-Meteo / Copernicus DEM（地形高程，不含植被与建筑）",
     "geometry.waypoints.1.note": "OSM 名称：Far del Cap de Creus",
     "intensity.difficultyRationale": "官方阶段表 46 段合计 824.4 km、累计爬升约 40,300 m，平均每段爬升近 900 m；南坡日照强、水源少，Ordesa 与 Aigüestortes 段为高海拔岩石地形，无技术攀爬但需良好体能与导航。",
@@ -116,7 +116,7 @@
     "experience.suitableFor.1": "Backpackers who can navigate independently",
     "experience.suitableFor.2": "Holiday hikers walking it in sections",
     "geometry.attribution": "Track © OpenStreetMap contributors (ODbL 1.0)",
-    "geometry.note": "The track comes from an external download file, gr11-pyrenees.gpx (official/open-data channels), and was not stitched from OSM relations. The file totals 803.9 km and was thinned to 258 points for drawing; elevation comes from Copernicus/SRTM DEM.",
+    "geometry.note": "gr11-pyrenees.gpx has 4 source segments. The 6186 mapped points retain each segment’s endpoints. No route is inferred between segments. Existing DEM samples are retained.",
     "geometry.terrain.source": "Open-Meteo / Copernicus DEM (terrain elevation, excluding vegetation and buildings)",
     "geometry.waypoints.1.note": "OSM name: Far del Cap de Creus",
     "intensity.difficultyRationale": "The official stage table totals 824.4 km over 46 stages, with about 40,300 m of total ascent — nearly 900 m per stage on average. The south-facing slopes are sun-exposed with little water, and the Ordesa and Aigüestortes sections are high rocky terrain: no technical climbing, but good fitness and navigation are needed.",

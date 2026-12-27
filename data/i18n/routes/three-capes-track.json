@@ -32,9 +32,8 @@
     "experience.suitableFor.0": "想住山屋、不愿露营的 4 天徒步者",
     "experience.suitableFor.1": "首次多日徒步但体力良好者",
     "experience.suitableFor.2": "摄影爱好者（海崖地貌）",
-    "geometry.attribution": "轨迹与点位 © OpenStreetMap contributors（ODbL）；地形高程 © SRTM 30m（opentopodata.org）",
-    "geometry.note": "批量调研收编；关系多为分段或缺名，先按 way 名拼接，再退回点位示意",
-    "geometry.terrain.source": "SRTM 30m（opentopodata.org）（地形高程，不含植被与建筑）",
+    "geometry.attribution": "轨迹与点位 © OpenStreetMap contributors（ODbL）；剖面高程 © Open-Meteo / Copernicus DEM",
+    "geometry.note": "Denmans Cove 至 Fortescue Bay，不含进场船程。轨迹来源为 OpenStreetMap 关系 5693084（Waymarked Trails），高程取自沿线 DEM 采样。",
     "geometry.waypoints.2.note": "OSM 名称：Munro Bight",
     "intensity.difficultyRationale": "4 天 48 km、日行 4–7 h，路径为修整过的碎石与木栈道；难点是每日 600 m 级起伏、负重 4 天食物与暴露海崖天气。",
     "location.area": "Tasman National Park（Tasman Peninsula，Port Arthur 附近）",
@@ -95,7 +94,8 @@
     "windows.0.reason": "冬季湿冷、日照短，海崖路段风大；出发日班次减少。",
     "windows.0.scope": "全线",
     "windows.1.reason": "圣诞—新年旺季，48 人/日名额常提前数月售罄。",
-    "windows.1.scope": "预订"
+    "windows.1.scope": "预订",
+    "geometry.terrain.source": "Open-Meteo / Copernicus DEM（地形高程，不含植被与建筑）"
   },
   "en": {
     "access.lodging.0.at": "End",
@@ -128,9 +128,8 @@
     "experience.suitableFor.0": "4-day hikers who want huts instead of camping",
     "experience.suitableFor.1": "First-time multi-day hikers in good shape",
     "experience.suitableFor.2": "Photographers (sea-cliff landscapes)",
-    "geometry.attribution": "Track and points © OpenStreetMap contributors (ODbL); terrain elevation © SRTM 30m (opentopodata.org)",
-    "geometry.note": "Collected through bulk research; most relations are partial or unnamed, so ways were stitched by name first and otherwise reduced to point markers.",
-    "geometry.terrain.source": "SRTM 30m (opentopodata.org) (terrain elevation, no vegetation or buildings)",
+    "geometry.attribution": "Track and waypoints © OpenStreetMap contributors (ODbL). Profile elevations © Open-Meteo / Copernicus DEM.",
+    "geometry.note": "Denmans Cove to Fortescue Bay, excluding the boat transfer. Track from OpenStreetMap relation 5693084 via Waymarked Trails. Heights are DEM samples.",
     "geometry.waypoints.2.note": "OSM name: Munro Bight",
     "intensity.difficultyRationale": "4 days and 48 km, walking 4–7 h a day on graded gravel and timber boardwalk; the challenges are daily 600 m-scale ups and downs, carrying 4 days of food, and exposed sea-cliff weather.",
     "location.area": "Tasman National Park (Tasman Peninsula, near Port Arthur)",
@@ -191,6 +190,7 @@
     "windows.0.reason": "Winter is wet and cold with short daylight, the cliff sections are windy, and departures are fewer.",
     "windows.0.scope": "Whole route",
     "windows.1.reason": "Christmas–New Year peak season: the 48-person daily slots often sell out months ahead.",
-    "windows.1.scope": "Booking"
+    "windows.1.scope": "Booking",
+    "geometry.terrain.source": "Open-Meteo / Copernicus DEM (terrain elevation; no vegetation or buildings)"
   }
 }

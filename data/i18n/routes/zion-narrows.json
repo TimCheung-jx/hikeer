@@ -1,6 +1,6 @@
 {
   "id": "zion-narrows",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-26",
   "source": {
     "access.lodging.0.at": "终点",
     "access.lodging.0.kind": "营地",
@@ -40,7 +40,7 @@
     "logistics.camps.0.name": "Narrows 指定营地（12 个，位于峡谷中点一带）",
     "logistics.camps.0.water": "维尔京河及支流的水不要喝：蓝藻毒素无法用常规户外过滤或消毒去除。请自带全程饮水；若计划途中补水，出发前向公园确认泉眼出水情况，只在泉眼取水并按公园指引处理",
     "logistics.resupplyPoints": "Springdale 有补给；峡谷内无补给，全部食物须背负。",
-    "logistics.waterSources": "维尔京河河水（官方禁饮原水，因蓝藻毒素）；神秘泉（Mystery Spring）等泉水需处理后饮用。",
+    "logistics.waterSources": "不要饮用维尔京河或支流水。常用户外过滤和消毒方法无法可靠去除蓝藻毒素。优先使用饮用水，迫不得已时才直接从泉眼取水并处理。",
     "name": "锡安 窄道",
     "permit.how": "top-down 单日走 Canyoneering 许可：可在 Recreation.gov 提前预订（至少提前 1 天），或参加每日抽签（提前 2 天，00:00–15:00 MT 申请，约 16:00 MT 出结果；每人限 1 个申请、最多选 4 条峡谷）。过夜走 Overnight Narrows 许可（至少提前 1 天）。所有许可须到 Zion Canyon Visitor Center 的 Wilderness Desk 现场领取，预留 ≥20 分钟，并带车辆 make/model/车牌。",
     "permit.note": "状态是「当日流量驱动」的，出发当天必须查 USGS 流量与 NWS 预警；两处 CFS 阈值不一致已在 reviewSummary 标注。",
@@ -90,8 +90,9 @@
     "windows.0.scope": "Chamberlain's Ranch 至 Temple of Sinawava 全线",
     "windows.1.reason": "季风期山洪：NWS 发布山洪预警期间关闭，预警解除后至少再闭 2 小时；峡谷内无高地可撤。",
     "windows.1.scope": "全线",
-    "windows.2.reason": "水质：官方禁止头部浸入河水、禁饮原水（蓝藻毒素），只能用饮用水源或处理过的泉水。",
-    "windows.2.scope": "全线"
+    "windows.2.reason": "不要饮用维尔京河或支流水。常用户外过滤和消毒方法无法可靠去除蓝藻毒素。不要把头浸入水中。",
+    "windows.2.scope": "全线",
+    "provenance.sources.8.type": "官方公告"
   },
   "en": {
     "access.lodging.0.at": "End",
@@ -132,7 +133,7 @@
     "logistics.camps.0.name": "Designated Narrows campsites (12, around mid-canyon)",
     "logistics.camps.0.water": "Do not drink from the Virgin River or its tributaries: cyanotoxins are not reliably removed by standard backcountry filters or chemical disinfection. Carry all your drinking water; if you plan to refill, check spring flow with the park before you go and collect only at springs, following park guidance.",
     "logistics.resupplyPoints": "Springdale has supplies; there is none in the canyon, so carry all food.",
-    "logistics.waterSources": "Virgin River water (raw water is officially banned because of cyanotoxins); springs such as Mystery Spring must be treated before drinking.",
+    "logistics.waterSources": "Do not drink from the Virgin River or its tributaries. Recreational filters and disinfection cannot reliably remove cyanotoxins. Use potable water. Only as a last resort, collect directly at a spring and treat the water.",
     "name": "The Narrows, Zion",
     "permit.how": "For a top-down day trip, get a Canyoneering permit: reserve on Recreation.gov (at least 1 day ahead) or enter the daily lottery (2 days ahead, apply 00:00–15:00 MT, results around 16:00 MT; one application per person, up to 4 canyons). For an overnight trip, get the Overnight Narrows permit (at least 1 day ahead). All permits must be collected in person at the Wilderness Desk in the Zion Canyon Visitor Center; allow ≥20 minutes and bring the vehicle make/model/licence plate.",
     "permit.note": "Status is driven by the day's flow; check USGS flow and NWS warnings on the day of departure. The two differing CFS thresholds are flagged in reviewSummary.",
@@ -182,7 +183,8 @@
     "windows.0.scope": "Entire route from Chamberlain's Ranch to Temple of Sinawava",
     "windows.1.reason": "Monsoon flash floods: closed while the NWS has a flash-flood warning and for at least 2 more hours after it lifts; there is no high ground to escape to in the canyon.",
     "windows.1.scope": "Entire route",
-    "windows.2.reason": "Water quality: the park bans submerging your head in the river and drinking raw water (cyanotoxins); use only potable sources or treated spring water.",
-    "windows.2.scope": "Entire route"
+    "windows.2.reason": "Do not drink from the Virgin River or its tributaries. Recreational filters and disinfection cannot reliably remove cyanotoxins. Keep your head above water.",
+    "windows.2.scope": "Entire route",
+    "provenance.sources.8.type": "Official notice"
   }
 }

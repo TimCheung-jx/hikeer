@@ -2803,7 +2803,7 @@
         "hasLodge": true
       }
     ],
-    "resupplyPoints": null,
+    "resupplyPoints": "出发前备齐全程正餐、零食和应急余粮。沿线不要依赖购物补给。",
     "waterSources": "Luxmore 出发前装满水；Luxmore→Iris Burn alpine 段无可靠水源；hut 有冷水。",
     "lightPackPossible": true
   },
@@ -2816,7 +2816,7 @@
     "nearestHospital": null,
     "rescueNote": "DOC 装备清单建议携带 distress beacon/PLB；Luxmore 段天气变化快，遇险应退回 hut 或下撤。 Luxmore→Iris Burn 暴露，无可靠水源；冬季雪崩路径多，DOC 可关闭 alpine 段；kea 会破坏帐篷与装备。",
     "satelliteRequired": false,
-    "signalCoverage": null
+    "signalCoverage": "沿线手机信号无保障，提前约定失联预案。"
   },
   "experience": {
     "highlights": [
@@ -2915,6 +2915,22 @@
         "type": "景区/管理方",
         "publishedAt": null,
         "fetchedAt": "2026-11-21"
+      },
+      {
+        "title": "DOC – kepler track packing advice",
+        "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/fiordland-national-park/things-to-do/tracks/kepler-track/",
+        "site": "doc.govt.nz",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
+      },
+      {
+        "title": "DOC – Kepler Track walking guide",
+        "url": "https://www.doc.govt.nz/globalassets/documents/parks-and-recreation/tracks-and-walks/southland/kepler-track-walking-guide-brochure.pdf#page=4",
+        "site": "doc.govt.nz",
+        "type": "景区/管理方",
+        "publishedAt": null,
+        "fetchedAt": "2026-12-26"
       }
     ],
     "reviewSummary": "DOC 2026/27 季（10/27–4/30）开放；60.1 km 环线、典型4天3晚，三间 hut 共144床、两处营地。限流通过强制预订与床位/营地容量实现，DOC 称2025/26夏季入住率约91%。alpine 段暴露、无可靠水源，冬季雪崩频繁。 里程、爬升与最高海拔由几何派生：沿轨迹每 100 m 取一次 DEM 高程，累计爬升按 10 m 阈值滤波（滤掉 DEM 噪声，避免把误差当成山），最高海拔取 DEM 与已有高程采样的较大值。不是来源公布的数字，属估算。",
