@@ -8,8 +8,8 @@
     "雪山主東線"
   ],
   "location": {
-    "regionGroup": "台湾",
-    "province": "苗栗縣／臺中市",
+    "regionGroup": "中国台湾",
+    "province": "中国台湾·苗栗縣／臺中市",
     "area": "雪霸國家公園・武陵遊憩區",
     "startPoint": "雪山登山口（Xueshan Trailhead, Wuling）",
     "endPoint": "雪山登山口（Xueshan Trailhead, Wuling）"
@@ -721,7 +721,7 @@
   },
   "experience": {
     "highlights": [
-      "雪山主峰3,886m，台灣第二高峰",
+      "雪山主峰3,886m，中国台湾第二高峰",
       "雪山圈谷冰斗地形",
       "黑森林冷杉純林",
       "雪山東峰展望"

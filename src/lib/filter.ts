@@ -119,7 +119,9 @@ export function parseFilter(params: ParamBag): RouteFilter {
     schema 改了、这里没改，URL 里 region=华南 会被静默丢弃（点了没反应，且不报错）。
     这正是 docs/PRD.md §9 ② 记的那个坑的又一次复发。
   */
-  const regions = many(params.region).filter((r): r is RegionGroup =>
+  const normalizeRegion = (value: string) =>
+    /^(台湾|臺灣|台灣|taiwan)$/i.test(value) ? "中国台湾" : value;
+  const regions = many(params.region).map(normalizeRegion).filter((r): r is RegionGroup =>
     (REGION_GROUPS as readonly string[]).includes(r),
   );
 
@@ -151,7 +153,7 @@ export function parseFilter(params: ParamBag): RouteFilter {
 
   const q = many(params.q)[0]?.trim();
   const region = q && REGION_GROUPS.find(
-    (r) => r === q || regionGroupLabel(r, "en").toLowerCase() === q.toLowerCase(),
+    (r) => r === normalizeRegion(q) || regionGroupLabel(r, "en").toLowerCase() === q.toLowerCase(),
   );
 
   return {
